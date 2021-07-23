@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.tts
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## TtsService {#TtsService}
-*Defined in [fuchsia.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tts/tts.fidl;l=9)*
+*Defined in [fuchsia.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tts/tts.fidl;l=7)*
 
 
 ### Say {#TtsService.Say}
@@ -14,7 +16,7 @@
 <p>Speak the string of words provided.  Return the provided token to the
 caller when the speaking has finished.</p>
 
-#### Request
+#### Request {#TtsService.Say_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -30,7 +32,7 @@ caller when the speaking has finished.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TtsService.Say_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

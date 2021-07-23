@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.rawnand
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## RawNand {#RawNand}
-*Defined in [fuchsia.hardware.rawnand/rawnand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.rawnand/rawnand.fidl;l=12)*
+*Defined in [fuchsia.hardware.rawnand/rawnand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.rawnand/rawnand.fidl;l=11)*
 
 
 ### EraseBlock {#RawNand.EraseBlock}
@@ -14,7 +16,7 @@
 <p>Erase NAND block.</p>
 <p>Should return ZX_ERR_IO <em>only</em> when error ocurred due to underlying hardware.</p>
 
-#### Request
+#### Request {#RawNand.EraseBlock_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -25,7 +27,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#RawNand.EraseBlock_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -38,13 +40,13 @@
 ### GetNandInfo {#RawNand.GetNandInfo}
 
 
-#### Request
+#### Request {#RawNand.GetNandInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#RawNand.GetNandInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -63,7 +65,7 @@
 
 <p>Read one NAND page and its out-of-band data with hardware ECC.</p>
 
-#### Request
+#### Request {#RawNand.ReadPageHwecc_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -74,7 +76,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#RawNand.ReadPageHwecc_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -104,7 +106,7 @@
 <p>Write one NAND page and its out-of-band data with hardware ECC.</p>
 <p>Should return ZX_ERR_IO <em>only</em> when an error ocurred due to underlying hardware.</p>
 
-#### Request
+#### Request {#RawNand.WritePageHwecc_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -125,7 +127,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#RawNand.WritePageHwecc_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

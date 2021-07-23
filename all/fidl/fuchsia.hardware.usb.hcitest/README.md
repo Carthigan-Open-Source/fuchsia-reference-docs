@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.usb.hcitest
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.usb.hcitest/usb-hci.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.hcitest/usb-hci.test.fidl;l=18)*
+*Defined in [fuchsia.hardware.usb.hcitest/usb-hci.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.hcitest/usb-hci.test.fidl;l=16)*
 
 
 ### Run {#Device.Run}
 
 <p>Runs the tests</p>
 
-#### Request
+#### Request {#Device.Run_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.Run_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -33,8 +35,8 @@
 
 ## **STRUCTS**
 
-### Device_Run_Response {#Device_Run_Response}
-*Defined in [fuchsia.hardware.usb.hcitest/usb-hci.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.hcitest/usb-hci.test.fidl;l=20)*
+### Device_Run_Response  {#Device_Run_Response data-text="Device_Run_Response"}
+*Defined in [fuchsia.hardware.usb.hcitest/usb-hci.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.hcitest/usb-hci.test.fidl;l=18)*
 
 
 
@@ -49,8 +51,8 @@
         </tr>
 </table>
 
-### TestResults {#TestResults}
-*Defined in [fuchsia.hardware.usb.hcitest/usb-hci.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.hcitest/usb-hci.test.fidl;l=10)*
+### TestResults  {#TestResults data-text="TestResults"}
+*Defined in [fuchsia.hardware.usb.hcitest/usb-hci.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.hcitest/usb-hci.test.fidl;l=8)*
 
 
 
@@ -101,8 +103,8 @@
 
 ## **UNIONS**
 
-### Device_Run_Result {#Device_Run_Result}
-*Defined in [fuchsia.hardware.usb.hcitest/usb-hci.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.hcitest/usb-hci.test.fidl;l=20)*
+### Device_Run_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_Run_Result data-text="Device_Run_Result"}
+*Defined in [fuchsia.hardware.usb.hcitest/usb-hci.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.hcitest/usb-hci.test.fidl;l=18)*
 
 
 <table>

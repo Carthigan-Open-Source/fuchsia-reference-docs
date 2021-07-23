@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # llcpptest.handleraii.test
@@ -6,19 +8,19 @@
 ## **PROTOCOLS**
 
 ## HandleProvider {#HandleProvider}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=58)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=56)*
 
 
 ### GetArrayOfArrayOfArrayOfHandle {#HandleProvider.GetArrayOfArrayOfArrayOfHandle}
 
 
-#### Request
+#### Request {#HandleProvider.GetArrayOfArrayOfArrayOfHandle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleProvider.GetArrayOfArrayOfArrayOfHandle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -31,13 +33,13 @@
 ### GetArrayOfArrayOfArrayOfHandleStruct {#HandleProvider.GetArrayOfArrayOfArrayOfHandleStruct}
 
 
-#### Request
+#### Request {#HandleProvider.GetArrayOfArrayOfArrayOfHandleStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleProvider.GetArrayOfArrayOfArrayOfHandleStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -50,13 +52,13 @@
 ### GetArrayOfArrayOfHandle {#HandleProvider.GetArrayOfArrayOfHandle}
 
 
-#### Request
+#### Request {#HandleProvider.GetArrayOfArrayOfHandle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleProvider.GetArrayOfArrayOfHandle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -69,13 +71,13 @@
 ### GetArrayOfArrayOfHandleStruct {#HandleProvider.GetArrayOfArrayOfHandleStruct}
 
 
-#### Request
+#### Request {#HandleProvider.GetArrayOfArrayOfHandleStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleProvider.GetArrayOfArrayOfHandleStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -88,13 +90,13 @@
 ### GetArrayOfHandle {#HandleProvider.GetArrayOfHandle}
 
 
-#### Request
+#### Request {#HandleProvider.GetArrayOfHandle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleProvider.GetArrayOfHandle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -107,13 +109,13 @@
 ### GetArrayOfHandleStruct {#HandleProvider.GetArrayOfHandleStruct}
 
 
-#### Request
+#### Request {#HandleProvider.GetArrayOfHandleStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleProvider.GetArrayOfHandleStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -126,13 +128,13 @@
 ### GetArrayStruct {#HandleProvider.GetArrayStruct}
 
 
-#### Request
+#### Request {#HandleProvider.GetArrayStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleProvider.GetArrayStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -145,13 +147,13 @@
 ### GetHandle {#HandleProvider.GetHandle}
 
 
-#### Request
+#### Request {#HandleProvider.GetHandle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleProvider.GetHandle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -164,13 +166,13 @@
 ### GetHandleStruct {#HandleProvider.GetHandleStruct}
 
 
-#### Request
+#### Request {#HandleProvider.GetHandleStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleProvider.GetHandleStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -183,7 +185,7 @@
 ### GetHandleStructOptionalStruct {#HandleProvider.GetHandleStructOptionalStruct}
 
 
-#### Request
+#### Request {#HandleProvider.GetHandleStructOptionalStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -194,7 +196,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetHandleStructOptionalStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -207,13 +209,13 @@
 ### GetHandleStructStruct {#HandleProvider.GetHandleStructStruct}
 
 
-#### Request
+#### Request {#HandleProvider.GetHandleStructStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleProvider.GetHandleStructStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -226,7 +228,7 @@
 ### GetHandleTable {#HandleProvider.GetHandleTable}
 
 
-#### Request
+#### Request {#HandleProvider.GetHandleTable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -237,7 +239,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetHandleTable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -250,7 +252,7 @@
 ### GetHandleTableStruct {#HandleProvider.GetHandleTableStruct}
 
 
-#### Request
+#### Request {#HandleProvider.GetHandleTableStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -261,7 +263,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetHandleTableStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -274,7 +276,7 @@
 ### GetHandleUnion {#HandleProvider.GetHandleUnion}
 
 
-#### Request
+#### Request {#HandleProvider.GetHandleUnion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -285,7 +287,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetHandleUnion_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -298,7 +300,7 @@
 ### GetHandleUnionOptionalStruct {#HandleProvider.GetHandleUnionOptionalStruct}
 
 
-#### Request
+#### Request {#HandleProvider.GetHandleUnionOptionalStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -314,7 +316,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetHandleUnionOptionalStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -327,7 +329,7 @@
 ### GetHandleUnionStruct {#HandleProvider.GetHandleUnionStruct}
 
 
-#### Request
+#### Request {#HandleProvider.GetHandleUnionStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -338,7 +340,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetHandleUnionStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -351,7 +353,7 @@
 ### GetMixed1 {#HandleProvider.GetMixed1}
 
 
-#### Request
+#### Request {#HandleProvider.GetMixed1_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -362,7 +364,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetMixed1_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -375,7 +377,7 @@
 ### GetMixed2 {#HandleProvider.GetMixed2}
 
 
-#### Request
+#### Request {#HandleProvider.GetMixed2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -386,7 +388,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetMixed2_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -399,13 +401,13 @@
 ### GetMultiArgs {#HandleProvider.GetMultiArgs}
 
 
-#### Request
+#### Request {#HandleProvider.GetMultiArgs_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleProvider.GetMultiArgs_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -428,13 +430,13 @@
 ### GetMultiFieldStruct {#HandleProvider.GetMultiFieldStruct}
 
 
-#### Request
+#### Request {#HandleProvider.GetMultiFieldStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleProvider.GetMultiFieldStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -447,7 +449,7 @@
 ### GetOptionalHandleStruct {#HandleProvider.GetOptionalHandleStruct}
 
 
-#### Request
+#### Request {#HandleProvider.GetOptionalHandleStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -458,7 +460,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetOptionalHandleStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -471,7 +473,7 @@
 ### GetOptionalHandleTableStruct {#HandleProvider.GetOptionalHandleTableStruct}
 
 
-#### Request
+#### Request {#HandleProvider.GetOptionalHandleTableStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -487,7 +489,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetOptionalHandleTableStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -500,7 +502,7 @@
 ### GetOptionalHandleUnion {#HandleProvider.GetOptionalHandleUnion}
 
 
-#### Request
+#### Request {#HandleProvider.GetOptionalHandleUnion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -511,7 +513,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetOptionalHandleUnion_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -524,7 +526,7 @@
 ### GetOptionalHandleUnionStruct {#HandleProvider.GetOptionalHandleUnionStruct}
 
 
-#### Request
+#### Request {#HandleProvider.GetOptionalHandleUnionStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -540,7 +542,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetOptionalHandleUnionStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -553,7 +555,7 @@
 ### GetVectorOfHandle {#HandleProvider.GetVectorOfHandle}
 
 
-#### Request
+#### Request {#HandleProvider.GetVectorOfHandle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -564,7 +566,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetVectorOfHandle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -577,7 +579,7 @@
 ### GetVectorOfHandleStruct {#HandleProvider.GetVectorOfHandleStruct}
 
 
-#### Request
+#### Request {#HandleProvider.GetVectorOfHandleStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -588,7 +590,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetVectorOfHandleStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -601,7 +603,7 @@
 ### GetVectorOfVectorOfHandle {#HandleProvider.GetVectorOfVectorOfHandle}
 
 
-#### Request
+#### Request {#HandleProvider.GetVectorOfVectorOfHandle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -617,7 +619,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetVectorOfVectorOfHandle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -630,7 +632,7 @@
 ### GetVectorOfVectorOfHandleStruct {#HandleProvider.GetVectorOfVectorOfHandleStruct}
 
 
-#### Request
+#### Request {#HandleProvider.GetVectorOfVectorOfHandleStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -646,7 +648,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetVectorOfVectorOfHandleStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -659,7 +661,7 @@
 ### GetVectorOfVectorOfVectorOfHandle {#HandleProvider.GetVectorOfVectorOfVectorOfHandle}
 
 
-#### Request
+#### Request {#HandleProvider.GetVectorOfVectorOfVectorOfHandle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -680,7 +682,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetVectorOfVectorOfVectorOfHandle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -693,7 +695,7 @@
 ### GetVectorOfVectorOfVectorOfHandleStruct {#HandleProvider.GetVectorOfVectorOfVectorOfHandleStruct}
 
 
-#### Request
+#### Request {#HandleProvider.GetVectorOfVectorOfVectorOfHandleStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -714,7 +716,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetVectorOfVectorOfVectorOfHandleStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -727,7 +729,7 @@
 ### GetVectorStruct {#HandleProvider.GetVectorStruct}
 
 
-#### Request
+#### Request {#HandleProvider.GetVectorStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -738,7 +740,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetVectorStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -752,8 +754,8 @@
 
 ## **STRUCTS**
 
-### ArrayStruct {#ArrayStruct}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=32)*
+### ArrayStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ArrayStruct data-text="ArrayStruct"}
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=30)*
 
 
 
@@ -768,8 +770,8 @@
         </tr>
 </table>
 
-### HandleStruct {#HandleStruct}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=10)*
+### HandleStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HandleStruct data-text="HandleStruct"}
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=8)*
 
 
 
@@ -784,8 +786,8 @@
         </tr>
 </table>
 
-### HandleStructOptionalStruct {#HandleStructOptionalStruct}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=24)*
+### HandleStructOptionalStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HandleStructOptionalStruct data-text="HandleStructOptionalStruct"}
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=22)*
 
 
 
@@ -800,8 +802,8 @@
         </tr>
 </table>
 
-### HandleStructStruct {#HandleStructStruct}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=14)*
+### HandleStructStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HandleStructStruct data-text="HandleStructStruct"}
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=12)*
 
 
 
@@ -816,8 +818,8 @@
         </tr>
 </table>
 
-### HandleTableStruct {#HandleTableStruct}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=54)*
+### HandleTableStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HandleTableStruct data-text="HandleTableStruct"}
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=52)*
 
 
 
@@ -832,8 +834,8 @@
         </tr>
 </table>
 
-### HandleUnionOptionalStruct {#HandleUnionOptionalStruct}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=45)*
+### HandleUnionOptionalStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HandleUnionOptionalStruct data-text="HandleUnionOptionalStruct"}
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=43)*
 
 
 
@@ -848,8 +850,8 @@
         </tr>
 </table>
 
-### HandleUnionStruct {#HandleUnionStruct}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=41)*
+### HandleUnionStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HandleUnionStruct data-text="HandleUnionStruct"}
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=39)*
 
 
 
@@ -864,8 +866,8 @@
         </tr>
 </table>
 
-### MultiFieldStruct {#MultiFieldStruct}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=18)*
+### MultiFieldStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MultiFieldStruct data-text="MultiFieldStruct"}
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=16)*
 
 
 
@@ -894,8 +896,8 @@
         </tr>
 </table>
 
-### VectorStruct {#VectorStruct}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=28)*
+### VectorStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VectorStruct data-text="VectorStruct"}
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=26)*
 
 
 
@@ -916,10 +918,10 @@
 
 ## **TABLES**
 
-### HandleTable {#HandleTable}
+### HandleTable [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HandleTable data-text="HandleTable"}
 
 
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=49)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=47)*
 
 
 
@@ -945,8 +947,8 @@
 
 ## **UNIONS**
 
-### HandleUnion {#HandleUnion}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=36)*
+### HandleUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HandleUnion data-text="HandleUnion"}
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=34)*
 
 
 <table>

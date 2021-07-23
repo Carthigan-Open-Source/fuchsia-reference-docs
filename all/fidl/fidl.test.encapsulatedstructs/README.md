@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.encapsulatedstructs
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### ArrayInt16Int8 {#ArrayInt16Int8}
-*Defined in [fidl.test.encapsulatedstructs/encapsulated_structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/encapsulated_structs.test.fidl;l=18)*
+### ArrayInt16Int8  {#ArrayInt16Int8 data-text="ArrayInt16Int8"}
+*Defined in [fidl.test.encapsulatedstructs/encapsulated_structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/encapsulated_structs.test.fidl;l=17)*
 
 
 
@@ -23,8 +25,8 @@
         </tr>
 </table>
 
-### Int16Int8 {#Int16Int8}
-*Defined in [fidl.test.encapsulatedstructs/encapsulated_structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/encapsulated_structs.test.fidl;l=12)*
+### Int16Int8  {#Int16Int8 data-text="Int16Int8"}
+*Defined in [fidl.test.encapsulatedstructs/encapsulated_structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/encapsulated_structs.test.fidl;l=11)*
 
 
 
@@ -46,8 +48,8 @@
         </tr>
 </table>
 
-### Int8Int32 {#Int8Int32}
-*Defined in [fidl.test.encapsulatedstructs/encapsulated_structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/encapsulated_structs.test.fidl;l=6)*
+### Int8Int32  {#Int8Int32 data-text="Int8Int32"}
+*Defined in [fidl.test.encapsulatedstructs/encapsulated_structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/encapsulated_structs.test.fidl;l=5)*
 
 
 
@@ -69,8 +71,8 @@
         </tr>
 </table>
 
-### NonInlineStructTestStruct {#NonInlineStructTestStruct}
-*Defined in [fidl.test.encapsulatedstructs/encapsulated_structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/encapsulated_structs.test.fidl;l=34)*
+### NonInlineStructTestStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NonInlineStructTestStruct data-text="NonInlineStructTestStruct"}
+*Defined in [fidl.test.encapsulatedstructs/encapsulated_structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/encapsulated_structs.test.fidl;l=33)*
 
 
 
@@ -92,8 +94,8 @@
         </tr>
 </table>
 
-### StructPaddingTestStruct {#StructPaddingTestStruct}
-*Defined in [fidl.test.encapsulatedstructs/encapsulated_structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/encapsulated_structs.test.fidl;l=23)*
+### StructPaddingTestStruct  {#StructPaddingTestStruct data-text="StructPaddingTestStruct"}
+*Defined in [fidl.test.encapsulatedstructs/encapsulated_structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/encapsulated_structs.test.fidl;l=22)*
 
 
 
@@ -122,8 +124,8 @@
         </tr>
 </table>
 
-### TopLevelStruct {#TopLevelStruct}
-*Defined in [fidl.test.encapsulatedstructs/encapsulated_structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/encapsulated_structs.test.fidl;l=40)*
+### TopLevelStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TopLevelStruct data-text="TopLevelStruct"}
+*Defined in [fidl.test.encapsulatedstructs/encapsulated_structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/encapsulated_structs.test.fidl;l=39)*
 
 
 

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.ethernet.board
@@ -6,19 +8,19 @@
 ## **PROTOCOLS**
 
 ## EthBoard {#EthBoard}
-*Defined in [fuchsia.hardware.ethernet.board/ethernet-board.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet.board/ethernet-board.fidl;l=11)*
+*Defined in [fuchsia.hardware.ethernet.board/ethernet-board.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet.board/ethernet-board.fidl;l=10)*
 
 
 ### ResetPhy {#EthBoard.ResetPhy}
 
 
-#### Request
+#### Request {#EthBoard.ResetPhy_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#EthBoard.ResetPhy_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

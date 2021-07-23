@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.union
@@ -13,8 +15,8 @@
 
 ## **UNIONS**
 
-### FormerlyWithoutOrdinal {#FormerlyWithoutOrdinal}
-*Defined in [banjo.examples.union/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/union.test.fidl;l=8)*
+### FormerlyWithoutOrdinal [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FormerlyWithoutOrdinal data-text="FormerlyWithoutOrdinal"}
+*Defined in [banjo.examples.union/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/union.test.fidl;l=6)*
 
 
 <table>
@@ -38,8 +40,8 @@
             <td></td>
         </tr></table>
 
-### WithOrdinal {#WithOrdinal}
-*Defined in [banjo.examples.union/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/union.test.fidl;l=14)*
+### WithOrdinal [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#WithOrdinal data-text="WithOrdinal"}
+*Defined in [banjo.examples.union/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/union.test.fidl;l=12)*
 
 
 <table>

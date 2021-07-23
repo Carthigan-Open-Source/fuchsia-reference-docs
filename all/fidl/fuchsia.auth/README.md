@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.auth
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## AttestationSigner {#AttestationSigner}
-*Defined in [fuchsia.auth/attestation_signer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/attestation_signer.fidl;l=24)*
+*Defined in [fuchsia.auth/attestation_signer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/attestation_signer.fidl;l=22)*
 
 
 ### SignData {#AttestationSigner.SignData}
@@ -16,7 +18,7 @@ crypto key configured at initialization.</p>
 <p>Returns the raw bytes of the <code>signature</code> string on success. Otherwise,
 an error status is returned.</p>
 
-#### Request
+#### Request {#AttestationSigner.SignData_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -27,7 +29,7 @@ an error status is returned.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#AttestationSigner.SignData_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,7 +45,7 @@ an error status is returned.</p>
         </tr></table>
 
 ## AuthenticationContextProvider {#AuthenticationContextProvider}
-*Defined in [fuchsia.auth/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/token_manager.fidl;l=96)*
+*Defined in [fuchsia.auth/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/token_manager.fidl;l=94)*
 
 <p>Implemented by a privileged system component with the ability to display UI
 to the end user.</p>
@@ -55,7 +57,7 @@ user.</p>
 ### GetAuthenticationUIContext {#AuthenticationContextProvider.GetAuthenticationUIContext}
 
 
-#### Request
+#### Request {#AuthenticationContextProvider.GetAuthenticationUIContext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -68,7 +70,7 @@ user.</p>
 
 
 ## AuthenticationUIContext {#AuthenticationUIContext}
-*Defined in [fuchsia.auth/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/auth_provider.fidl;l=38)*
+*Defined in [fuchsia.auth/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/auth_provider.fidl;l=36)*
 
 <p>This interface is implemented by base shell. It is used to notify the
 base shell that a view for login needs to be started / stopped.</p>
@@ -79,7 +81,7 @@ base shell that a view for login needs to be started / stopped.</p>
 Another call to StartOverlay() will not be made until StopOverlay()
 has been called.</p>
 
-#### Request
+#### Request {#AuthenticationUIContext.StartOverlay_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -95,7 +97,7 @@ has been called.</p>
 
 <p>Requests base shell to stop displaying the auth view.</p>
 
-#### Request
+#### Request {#AuthenticationUIContext.StopOverlay_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -103,7 +105,7 @@ has been called.</p>
 
 
 ## TokenManager {#TokenManager}
-*Defined in [fuchsia.auth/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/token_manager.fidl;l=128)*
+*Defined in [fuchsia.auth/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/token_manager.fidl;l=131)*
 
 <p>This interface manages OAuth tokens at the Fuchsia system level for different
 auth identity providers.</p>
@@ -137,7 +139,7 @@ profile information in <code>user_profile_info</code> such as the user's email,
 image_url, profile_url, and first and last names as configured on the auth
 provider backend system.</p>
 
-#### Request
+#### Request {#TokenManager.Authorize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -168,7 +170,7 @@ provider backend system.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TokenManager.Authorize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -202,7 +204,7 @@ then steps 2&amp;3 will be performed and the method will return OK even if
 step 1 fails, ensuring the local credentials are wiped in all
 circumstances.</p>
 
-#### Request
+#### Request {#TokenManager.DeleteAllTokens_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -223,7 +225,7 @@ circumstances.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TokenManager.DeleteAllTokens_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -247,7 +249,7 @@ calls.</p>
 provider is used to exchange the persistent credential for a new access
 token.</p>
 
-#### Request
+#### Request {#TokenManager.GetAccessToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -268,7 +270,7 @@ token.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TokenManager.GetAccessToken_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -296,7 +298,7 @@ Authorize() call.</p>
 provider is used to exchange the persistant credential for a new identity
 token.</p>
 
-#### Request
+#### Request {#TokenManager.GetIdToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -317,7 +319,7 @@ token.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TokenManager.GetIdToken_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -337,7 +339,7 @@ token.</p>
 <p>Returns a vector of all currently authorized user_profile_ids for a
 component's OAuth configuration provided in <code>app_config</code>.</p>
 
-#### Request
+#### Request {#TokenManager.ListProfileIds_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -348,7 +350,7 @@ component's OAuth configuration provided in <code>app_config</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TokenManager.ListProfileIds_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -379,7 +381,7 @@ of auth providers specified in <code>auth_provider_configs</code>.</p>
 TokenManager methods that require UI, unless the caller of those methods
 supplies an alternative AuthenticationUIContext.</p>
 
-#### Request
+#### Request {#TokenManagerFactory.GetTokenManager_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -415,8 +417,8 @@ supplies an alternative AuthenticationUIContext.</p>
 
 ## **STRUCTS**
 
-### AppConfig {#AppConfig}
-*Defined in [fuchsia.auth/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/token_manager.fidl;l=72)*
+### AppConfig  {#AppConfig data-text="AppConfig"}
+*Defined in [fuchsia.auth/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/token_manager.fidl;l=70)*
 
 <p>Stores OAuth configuration details for a given client application. These
 details are used in the OAuth authorization step.</p>
@@ -461,8 +463,8 @@ This field is optional and will only be used on calls to Authorize.</p>
         </tr>
 </table>
 
-### AuthProviderConfig {#AuthProviderConfig}
-*Defined in [fuchsia.auth/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/token_manager.fidl;l=50)*
+### AuthProviderConfig  {#AuthProviderConfig data-text="AuthProviderConfig"}
+*Defined in [fuchsia.auth/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/token_manager.fidl;l=48)*
 
 <p>Stores configuration parameters required to connect to available
 <code>AuthProvider</code>s. It is used by TokenManager to instantiate all auth providers
@@ -505,8 +507,8 @@ Spotify: Uses Spotify as an identity provider.</p>
         </tr>
 </table>
 
-### ServiceProviderAccount {#ServiceProviderAccount}
-*Defined in [fuchsia.auth/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/common.fidl;l=15)*
+### ServiceProviderAccount  {#ServiceProviderAccount data-text="ServiceProviderAccount"}
+*Defined in [fuchsia.auth/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/common.fidl;l=13)*
 
 <p>A unique identifier for an account with some service provider, comprised of
 the identity of the service provider and an account identity supplied by that
@@ -535,8 +537,8 @@ opaque string.</p>
         </tr>
 </table>
 
-### UserProfileInfo {#UserProfileInfo}
-*Defined in [fuchsia.auth/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/auth_provider.fidl;l=13)*
+### UserProfileInfo  {#UserProfileInfo data-text="UserProfileInfo"}
+*Defined in [fuchsia.auth/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/auth_provider.fidl;l=11)*
 
 <p>User attributes returned to callers on authorizing a new user at any auth
 provider. These attributes are generated by calling the auth provider's
@@ -592,10 +594,10 @@ the user at the given identity provider.</p>
 
 ## **ENUMS**
 
-### AttestationSignerStatus {#AttestationSignerStatus}
+### AttestationSignerStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AttestationSignerStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.auth/attestation_signer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/attestation_signer.fidl;l=13)*
+*Defined in [fuchsia.auth/attestation_signer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/attestation_signer.fidl;l=11)*
 
 <p>This file contains an interface to cryptographically sign any plain text data
 using any crypto key. This interface is useful for signing JWT's in device
@@ -623,10 +625,10 @@ signature algorithms from the underlying crypto library.</p>
 </td>
         </tr></table>
 
-### Status {#Status}
+### Status [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Status}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.auth/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/token_manager.fidl;l=9)*
+*Defined in [fuchsia.auth/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/token_manager.fidl;l=7)*
 
 <p>Specifies the success/failure status of TokenManager calls.</p>
 

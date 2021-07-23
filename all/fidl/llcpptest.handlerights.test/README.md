@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # llcpptest.handlerights.test
@@ -6,19 +8,19 @@
 ## **PROTOCOLS**
 
 ## HandleRights {#HandleRights}
-*Defined in [llcpptest.handlerights.test/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_rights.test.fidl;l=10)*
+*Defined in [llcpptest.handlerights.test/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_rights.test.fidl;l=8)*
 
 
 ### AsyncGetHandleWithTooFewRights {#HandleRights.AsyncGetHandleWithTooFewRights}
 
 
-#### Request
+#### Request {#HandleRights.AsyncGetHandleWithTooFewRights_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleRights.AsyncGetHandleWithTooFewRights_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -31,13 +33,13 @@
 ### AsyncGetHandleWithTooManyRights {#HandleRights.AsyncGetHandleWithTooManyRights}
 
 
-#### Request
+#### Request {#HandleRights.AsyncGetHandleWithTooManyRights_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleRights.AsyncGetHandleWithTooManyRights_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -50,13 +52,13 @@
 ### AsyncGetHandleWithWrongType {#HandleRights.AsyncGetHandleWithWrongType}
 
 
-#### Request
+#### Request {#HandleRights.AsyncGetHandleWithWrongType_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleRights.AsyncGetHandleWithWrongType_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -69,7 +71,7 @@
 ### SendChannel {#HandleRights.SendChannel}
 
 
-#### Request
+#### Request {#HandleRights.SendChannel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -84,7 +86,7 @@
 ### SendEventWithTransferAndSignal {#HandleRights.SendEventWithTransferAndSignal}
 
 
-#### Request
+#### Request {#HandleRights.SendEventWithTransferAndSignal_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -99,13 +101,13 @@
 ### SyncGetHandleWithTooFewRights {#HandleRights.SyncGetHandleWithTooFewRights}
 
 
-#### Request
+#### Request {#HandleRights.SyncGetHandleWithTooFewRights_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleRights.SyncGetHandleWithTooFewRights_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -118,13 +120,13 @@
 ### SyncGetHandleWithTooManyRights {#HandleRights.SyncGetHandleWithTooManyRights}
 
 
-#### Request
+#### Request {#HandleRights.SyncGetHandleWithTooManyRights_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleRights.SyncGetHandleWithTooManyRights_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -137,13 +139,13 @@
 ### SyncGetHandleWithWrongType {#HandleRights.SyncGetHandleWithWrongType}
 
 
-#### Request
+#### Request {#HandleRights.SyncGetHandleWithWrongType_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleRights.SyncGetHandleWithWrongType_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

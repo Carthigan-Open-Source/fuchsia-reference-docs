@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.fibonacci
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## FibonacciService {#FibonacciService}
-*Defined in [fuchsia.fibonacci/fibonacci_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/dart/fuchsia_modular/fidl/fibonacci_service.fidl;l=8)*
+*Defined in [fuchsia.fibonacci/fibonacci_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/dart/fuchsia_modular/fidl/fibonacci_service.fidl;l=7)*
 
 
 ### CalcFibonacci {#FibonacciService.CalcFibonacci}
 
 
-#### Request
+#### Request {#FibonacciService.CalcFibonacci_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#FibonacciService.CalcFibonacci_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

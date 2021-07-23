@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.net.interfaces
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## State {#State}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=90)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=92)*
 
 <p>Network interface state inspection and observation.</p>
 
@@ -23,7 +25,7 @@ closed.</p>
 observed.</li>
 </ul>
 
-#### Request
+#### Request {#State.GetWatcher_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -41,7 +43,7 @@ observed.</li>
 
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=106)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=111)*
 
 <p>Observer protocol for changes to network interfaces (addition, deletion, and
 interface property changes).</p>
@@ -70,13 +72,13 @@ changes); while other fields will only be present with the new value
 if the property has changed.</li>
 </ul>
 
-#### Request
+#### Request {#Watcher.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Watcher.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -90,8 +92,8 @@ if the property has changed.</li>
 
 ## **STRUCTS**
 
-### Empty {#Empty}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=13)*
+### Empty  {#Empty data-text="Empty"}
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=17)*
 
 
 
@@ -105,10 +107,10 @@ if the property has changed.</li>
 
 ## **TABLES**
 
-### Address {#Address}
+### Address  {#Address data-text="Address"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=47)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=50)*
 
 <p>An address and its properties.</p>
 
@@ -140,10 +142,10 @@ generated and no meaning across host restarts.</p>
 </td>
         </tr></table>
 
-### Properties {#Properties}
+### Properties  {#Properties data-text="Properties"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=64)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=67)*
 
 <p>Properties of a network interface.</p>
 
@@ -203,16 +205,16 @@ even if the device is removed and subsequently re-added. Immutable.</p>
             <td>7</td>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#interface_name'>interface_name</a></code>
+                <code><a class='link' href='#name'>name</a></code>
             </td>
             <td><p>The name of the interface. Immutable.</p>
 </td>
         </tr></table>
 
-### WatcherOptions {#WatcherOptions}
+### WatcherOptions  {#WatcherOptions data-text="WatcherOptions"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=85)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=88)*
 
 <p>Options for configuring the interface state watcher.</p>
 
@@ -225,8 +227,8 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 
 ## **UNIONS**
 
-### DeviceClass {#DeviceClass}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=37)*
+### DeviceClass [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DeviceClass data-text="DeviceClass"}
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=40)*
 
 <p>An interface's device class.</p>
 
@@ -247,8 +249,8 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 </td>
         </tr></table>
 
-### Event {#Event}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=17)*
+### Event [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Event data-text="Event"}
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=20)*
 
 <p>An interface-state change event.</p>
 
@@ -297,5 +299,31 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 
 
 
+## **CONSTANTS**
 
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="INTERFACE_NAME_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=12">INTERFACE_NAME_LENGTH</a></td>
+            <td>
+                    <code>15</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>The maximum length of an interface name.</p>
+</td>
+        </tr>
+    
+</table>
+
+
+
+## **TYPE ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="name">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=15">name</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#INTERFACE_NAME_LENGTH'>INTERFACE_NAME_LENGTH</a></code>]</td>
+            <td><p>An interface name as a sequence of bytes.</p>
+</td>
+        </tr></table>
 

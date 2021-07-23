@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.media.tuning
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## AudioTuner {#AudioTuner}
-*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl;l=95)*
+*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl;l=93)*
 
 
 ### DeleteAudioDeviceProfile {#AudioTuner.DeleteAudioDeviceProfile}
@@ -14,7 +16,7 @@
 <p>Deletes the current, tunable audio effects configuration and volume settings
 for the given device.</p>
 
-#### Request
+#### Request {#AudioTuner.DeleteAudioDeviceProfile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -25,7 +27,7 @@ for the given device.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#AudioTuner.DeleteAudioDeviceProfile_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -40,7 +42,7 @@ for the given device.</p>
 <p>Provides the current, tunable audio effects configuration and
 volume settings for the given device.</p>
 
-#### Request
+#### Request {#AudioTuner.GetAudioDeviceProfile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -51,7 +53,7 @@ volume settings for the given device.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#AudioTuner.GetAudioDeviceProfile_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -65,13 +67,13 @@ volume settings for the given device.</p>
 
 <p>Provides names of audio effects classes available for tuning.</p>
 
-#### Request
+#### Request {#AudioTuner.GetAvailableAudioEffects_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#AudioTuner.GetAvailableAudioEffects_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -86,7 +88,7 @@ volume settings for the given device.</p>
 <p>Provides the device's current default audio effects configuration and
 volume settings, which are read-only and unaffected by the audio tuner.</p>
 
-#### Request
+#### Request {#AudioTuner.GetDefaultAudioDeviceProfile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -97,7 +99,7 @@ volume settings, which are read-only and unaffected by the audio tuner.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#AudioTuner.GetDefaultAudioDeviceProfile_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -112,7 +114,7 @@ volume settings, which are read-only and unaffected by the audio tuner.</p>
 <p>Updates the audio effects configuration and volume settings of the given
 device with the provided profile.</p>
 
-#### Request
+#### Request {#AudioTuner.SetAudioDeviceProfile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -128,7 +130,7 @@ device with the provided profile.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#AudioTuner.SetAudioDeviceProfile_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -148,7 +150,7 @@ to the specified device.</p>
 <p>For example, two 'equalizer' effect instances named 'equalizer1' and 'equalizer2'
 can be applied to the same media pipeline.</p>
 
-#### Request
+#### Request {#AudioTuner.SetAudioEffectConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -164,7 +166,7 @@ can be applied to the same media pipeline.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#AudioTuner.SetAudioEffectConfig_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -178,8 +180,8 @@ can be applied to the same media pipeline.</p>
 
 ## **STRUCTS**
 
-### AudioMixGroup {#AudioMixGroup}
-*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl;l=67)*
+### AudioMixGroup  {#AudioMixGroup data-text="AudioMixGroup"}
+*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl;l=65)*
 
 <p>Audio effects configuration details applied to audio streams within
 a device's media pipeline.</p>
@@ -247,8 +249,8 @@ additional rechannelization.</p>
         </tr>
 </table>
 
-### Volume {#Volume}
-*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl;l=58)*
+### Volume  {#Volume data-text="Volume"}
+*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl;l=56)*
 
 <p>Association of a volume level with its decibel value.</p>
 
@@ -277,10 +279,10 @@ additional rechannelization.</p>
 
 ## **ENUMS**
 
-### StreamType {#StreamType}
+### StreamType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StreamType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl;l=11)*
+*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl;l=9)*
 
 <p>Usage annotating the purpose of the stream that may be processed in tuning.</p>
 
@@ -325,10 +327,10 @@ renderer is explicitly created with fuchsia.ultrasound.Factory.</p>
 
 ## **TABLES**
 
-### AudioDeviceTuningProfile {#AudioDeviceTuningProfile}
+### AudioDeviceTuningProfile  {#AudioDeviceTuningProfile data-text="AudioDeviceTuningProfile"}
 
 
-*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl;l=87)*
+*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl;l=85)*
 
 <p>Specification of the audio effects mixes and volume curve for a device.</p>
 
@@ -353,10 +355,10 @@ renderer is explicitly created with fuchsia.ultrasound.Factory.</p>
 </td>
         </tr></table>
 
-### AudioEffectConfig {#AudioEffectConfig}
+### AudioEffectConfig  {#AudioEffectConfig data-text="AudioEffectConfig"}
 
 
-*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl;l=45)*
+*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl;l=43)*
 
 <p>Details of an audio effect and its configuration to be applied to an audio stream(s).</p>
 <p>An audio effect type can be instantiated multiple times, differentiable by its unique
@@ -401,10 +403,10 @@ is in addition to channelization provided by the AudioMixGroup.</p>
 </td>
         </tr></table>
 
-### AudioEffectType {#AudioEffectType}
+### AudioEffectType  {#AudioEffectType data-text="AudioEffectType"}
 
 
-*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl;l=33)*
+*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl;l=31)*
 
 <p>Specification of an audio stream effect name and compiled library module.</p>
 <p>A valid <code>AudioEffectType</code> includes a specific module and audio effect name,

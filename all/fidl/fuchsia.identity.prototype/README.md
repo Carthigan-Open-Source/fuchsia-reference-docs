@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.identity.prototype
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## PrototypeAccountTransferControl {#PrototypeAccountTransferControl}
-*Defined in [fuchsia.identity.prototype/account_transfer_prototype.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer_prototype.fidl;l=18)*
+*Defined in [fuchsia.identity.prototype/account_transfer_prototype.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer_prototype.fidl;l=16)*
 
 <p>A temporary control interface exposed by Account Manager for prototyping.
 Once the functionality is ready to be brought out of prototype stage this
@@ -27,7 +29,7 @@ device</p>
 successfully.  Fails with an UNSUPPORTED_OPERATION error if the account
 is already present on the remote device.</p>
 
-#### Request
+#### Request {#PrototypeAccountTransferControl.TransferAccount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -48,7 +50,7 @@ is already present on the remote device.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#PrototypeAccountTransferControl.TransferAccount_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -62,8 +64,8 @@ is already present on the remote device.</p>
 
 ## **STRUCTS**
 
-### PrototypeAccountTransferControl_TransferAccount_Response {#PrototypeAccountTransferControl_TransferAccount_Response}
-*Defined in [fuchsia.identity.prototype/account_transfer_prototype.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer_prototype.fidl;l=36)*
+### PrototypeAccountTransferControl_TransferAccount_Response  {#PrototypeAccountTransferControl_TransferAccount_Response data-text="PrototypeAccountTransferControl_TransferAccount_Response"}
+*Defined in [fuchsia.identity.prototype/account_transfer_prototype.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer_prototype.fidl;l=35)*
 
 
 
@@ -79,8 +81,8 @@ is already present on the remote device.</p>
 
 ## **UNIONS**
 
-### PrototypeAccountTransferControl_TransferAccount_Result {#PrototypeAccountTransferControl_TransferAccount_Result}
-*Defined in [fuchsia.identity.prototype/account_transfer_prototype.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer_prototype.fidl;l=36)*
+### PrototypeAccountTransferControl_TransferAccount_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PrototypeAccountTransferControl_TransferAccount_Result data-text="PrototypeAccountTransferControl_TransferAccount_Result"}
+*Defined in [fuchsia.identity.prototype/account_transfer_prototype.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer_prototype.fidl;l=35)*
 
 
 <table>

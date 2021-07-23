@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.vulkan.loader
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
-*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=27)*
+*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=26)*
 
 <p>Service to provide Vulkan libraries to the loader.</p>
 
@@ -16,7 +18,7 @@
 potentially relevant to ICDs.  /dev/<devname> will be served under
 <devname> in this directory.</p>
 
-#### Request
+#### Request {#Loader.ConnectToDeviceFs_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -37,7 +39,7 @@ for a description of the manifest file format.  Manifests will always
 appear in this directory after the relevant device appears in
 <code>ConnectToDeviceFs()</code>.</p>
 
-#### Request
+#### Request {#Loader.ConnectToManifestFs_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -60,7 +62,7 @@ appear in this directory after the relevant device appears in
 service. Returns a VMO suitable for loading as a dynamic library on
 success, a null handle on failure.</p>
 
-#### Request
+#### Request {#Loader.Get_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -71,7 +73,7 @@ success, a null handle on failure.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Loader.Get_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -85,13 +87,13 @@ success, a null handle on failure.</p>
 
 <p>Returns the set of features the loader service supports.</p>
 
-#### Request
+#### Request {#Loader.GetSupportedFeatures_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Loader.GetSupportedFeatures_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -115,10 +117,10 @@ success, a null handle on failure.</p>
 
 ## **BITS**
 
-### ConnectToManifestOptions {#ConnectToManifestOptions}
+### ConnectToManifestOptions [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ConnectToManifestOptions}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=19)*
+*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=17)*
 
 
 
@@ -131,10 +133,10 @@ operations before completing the connection.</p>
 </td>
         </tr></table>
 
-### Features {#Features}
+### Features [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Features}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=10)*
+*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=8)*
 
 
 

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.order5
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### BlablaSomethingRequest {#BlablaSomethingRequest}
-*Defined in [banjo.examples.order5/order5.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order5.test.fidl;l=12)*
+### BlablaSomethingRequest  {#BlablaSomethingRequest data-text="BlablaSomethingRequest"}
+*Defined in [banjo.examples.order5/order5.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order5.test.fidl;l=10)*
 
 
 
@@ -30,8 +32,8 @@
         </tr>
 </table>
 
-### BlablaSomethingResponse {#BlablaSomethingResponse}
-*Defined in [banjo.examples.order5/order5.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order5.test.fidl;l=17)*
+### BlablaSomethingResponse  {#BlablaSomethingResponse data-text="BlablaSomethingResponse"}
+*Defined in [banjo.examples.order5/order5.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order5.test.fidl;l=15)*
 
 
 
@@ -76,7 +78,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GreatType">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order5.test.fidl;l=10">GreatType</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order5.test.fidl;l=8">GreatType</a></td>
             <td>
                 <code>uint16</code></td>
             <td></td>

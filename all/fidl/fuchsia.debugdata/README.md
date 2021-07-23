@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.debugdata
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## DebugData {#DebugData}
-*Defined in [fuchsia.debugdata/debugdata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugdata/debugdata.fidl;l=17)*
+*Defined in [fuchsia.debugdata/debugdata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugdata/debugdata.fidl;l=16)*
 
 <p>DebugData defines the interface for instrumentation configuration and data
 publishing.</p>
@@ -19,7 +21,7 @@ data from.  The sanitizer runtimes use this to allow large options
 text to be stored in a file rather than passed directly in environment
 strings.</p>
 
-#### Request
+#### Request {#DebugData.LoadConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -30,7 +32,7 @@ strings.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DebugData.LoadConfig_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -60,7 +62,7 @@ process the VMO until the <code>vmo_token</code> channel is closed. Therefore,
 the client should retain the <code>vmo_token</code> channel until it has
 completed all writes to the VMO.</p>
 
-#### Request
+#### Request {#DebugData.Publish_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -83,7 +85,7 @@ completed all writes to the VMO.</p>
 
 
 ## DebugDataVmoToken {#DebugDataVmoToken}
-*Defined in [fuchsia.debugdata/debugdata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugdata/debugdata.fidl;l=48)*
+*Defined in [fuchsia.debugdata/debugdata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugdata/debugdata.fidl;l=55)*
 
 <p>DebugDataVmoToken is an empty protocol used by a client calling
 <code>DebugData.Publish</code> to indicate when the reciever may begin processing a
@@ -107,7 +109,7 @@ VMO. See <code>DebugData.Publish</code> for more details.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugdata/debugdata.fidl;l=12">MAX_NAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugdata/debugdata.fidl;l=10">MAX_NAME</a></td>
             <td>
                     <code>1024</code>
                 </td>

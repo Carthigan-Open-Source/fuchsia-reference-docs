@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.memorypressure
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.memorypressure/memorypressure.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memorypressure/memorypressure.fidl;l=47)*
+*Defined in [fuchsia.memorypressure/memorypressure.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memorypressure/memorypressure.fidl;l=46)*
 
 <p>Registration protocol</p>
 
@@ -24,7 +26,7 @@ memory pressure messages in transit at the same time.
 Also, the more context a job has, the better equipped it will be to react to
 memory pressure by controlling the behavior of children jobs in its tree.</p>
 
-#### Request
+#### Request {#Provider.RegisterWatcher_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -37,7 +39,7 @@ memory pressure by controlling the behavior of children jobs in its tree.</p>
 
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.memorypressure/memorypressure.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memorypressure/memorypressure.fidl;l=66)*
+*Defined in [fuchsia.memorypressure/memorypressure.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memorypressure/memorypressure.fidl;l=67)*
 
 <p>Watcher protocol
 To be implemented by clients who wish to be notified on memory pressure level changes.</p>
@@ -80,7 +82,7 @@ needs to be taken.</p>
 </li>
 </ol>
 
-#### Request
+#### Request {#Watcher.OnLevelChanged_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -91,7 +93,7 @@ needs to be taken.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Watcher.OnLevelChanged_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -104,10 +106,10 @@ needs to be taken.</p>
 
 ## **ENUMS**
 
-### Level {#Level}
+### Level [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Level}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.memorypressure/memorypressure.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memorypressure/memorypressure.fidl;l=8)*
+*Defined in [fuchsia.memorypressure/memorypressure.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memorypressure/memorypressure.fidl;l=7)*
 
 <p>Indicates the memory pressure level.</p>
 

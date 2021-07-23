@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.thermal.test
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## TemperatureLogger {#TemperatureLogger}
-*Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl;l=18)*
+*Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl;l=16)*
 
 <p>A protocol for managing on-demand temperature logging.</p>
 
@@ -27,7 +29,7 @@ than <code>interval_ms</code>. After this duration, temperature polling and logg
 failed.</li>
 </ul>
 
-#### Request
+#### Request {#TemperatureLogger.StartLogging_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,7 +45,7 @@ failed.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#TemperatureLogger.StartLogging_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -66,7 +68,7 @@ this interval.</li>
 failed.</li>
 </ul>
 
-#### Request
+#### Request {#TemperatureLogger.StartLoggingForever_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -77,7 +79,7 @@ failed.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#TemperatureLogger.StartLoggingForever_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -91,13 +93,13 @@ failed.</li>
 
 <p>Terminates logging if active. It is valid to call this method when logging is inactive.</p>
 
-#### Request
+#### Request {#TemperatureLogger.StopLogging_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TemperatureLogger.StopLogging_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -106,8 +108,8 @@ failed.</li>
 
 ## **STRUCTS**
 
-### TemperatureLogger_StartLoggingForever_Response {#TemperatureLogger_StartLoggingForever_Response}
-*Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl;l=45)*
+### TemperatureLogger_StartLoggingForever_Response  {#TemperatureLogger_StartLoggingForever_Response data-text="TemperatureLogger_StartLoggingForever_Response"}
+*Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl;l=48)*
 
 
 
@@ -115,8 +117,8 @@ failed.</li>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### TemperatureLogger_StartLogging_Response {#TemperatureLogger_StartLogging_Response}
-*Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl;l=33)*
+### TemperatureLogger_StartLogging_Response  {#TemperatureLogger_StartLogging_Response data-text="TemperatureLogger_StartLogging_Response"}
+*Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl;l=34)*
 
 
 
@@ -128,10 +130,10 @@ failed.</li>
 
 ## **ENUMS**
 
-### TemperatureLoggerError {#TemperatureLoggerError}
+### TemperatureLoggerError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TemperatureLoggerError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl;l=9)*
+*Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl;l=7)*
 
 <p>Errors associated with TemperatureLogger methods.</p>
 
@@ -155,8 +157,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### TemperatureLogger_StartLoggingForever_Result {#TemperatureLogger_StartLoggingForever_Result}
-*Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl;l=45)*
+### TemperatureLogger_StartLoggingForever_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TemperatureLogger_StartLoggingForever_Result data-text="TemperatureLogger_StartLoggingForever_Result"}
+*Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl;l=48)*
 
 
 <table>
@@ -174,8 +176,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### TemperatureLogger_StartLogging_Result {#TemperatureLogger_StartLogging_Result}
-*Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl;l=33)*
+### TemperatureLogger_StartLogging_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TemperatureLogger_StartLogging_Result data-text="TemperatureLogger_StartLogging_Result"}
+*Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl;l=34)*
 
 
 <table>

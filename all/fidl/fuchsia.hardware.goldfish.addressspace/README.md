@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.goldfish.addressspace
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## GoldfishAddressSpace {#GoldfishAddressSpace}
-*Defined in [fuchsia.hardware.goldfish.addressspace/goldfish-address-space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.addressspace/goldfish-address-space.fidl;l=19)*
+*Defined in [fuchsia.hardware.goldfish.addressspace/goldfish-address-space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.addressspace/goldfish-address-space.fidl;l=18)*
 
 <p>Interface for the Goldfish address space driver.
 See //sdk/fidl/fuchsia.hardware.goldfish for details.</p>
@@ -14,7 +16,7 @@ See //sdk/fidl/fuchsia.hardware.goldfish for details.</p>
 ### OpenChildDriver {#GoldfishAddressSpace.OpenChildDriver}
 
 
-#### Request
+#### Request {#GoldfishAddressSpace.OpenChildDriver_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -30,7 +32,7 @@ See //sdk/fidl/fuchsia.hardware.goldfish for details.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#GoldfishAddressSpace.OpenChildDriver_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -48,10 +50,10 @@ See //sdk/fidl/fuchsia.hardware.goldfish for details.</p>
 
 ## **ENUMS**
 
-### AddressSpaceChildDriverType {#AddressSpaceChildDriverType}
+### AddressSpaceChildDriverType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AddressSpaceChildDriverType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.goldfish.addressspace/goldfish-address-space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.addressspace/goldfish-address-space.fidl;l=10)*
+*Defined in [fuchsia.hardware.goldfish.addressspace/goldfish-address-space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.addressspace/goldfish-address-space.fidl;l=8)*
 
 
 

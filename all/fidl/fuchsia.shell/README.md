@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.shell
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Shell {#Shell}
-*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=195)*
+*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=193)*
 
 <p>Defines the protocol to communicate with a shell interpreter.</p>
 
@@ -22,7 +24,7 @@ That means that you should do a depth first traversal of your graph to generate 
 calls.</li>
 </ul>
 
-#### Request
+#### Request {#Shell.AddNodes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -53,7 +55,7 @@ that the id is unique. A context_id can be reused as soon as OnExecutionDone is
 received.</li>
 </ul>
 
-#### Request
+#### Request {#Shell.CreateExecutionContext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -76,7 +78,7 @@ are dumped.</p>
 CreateExecutionContext.</li>
 </ul>
 
-#### Request
+#### Request {#Shell.DumpExecutionContext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -102,7 +104,7 @@ If you need to execute more instructions, you need to create another execution c
 CreateExecutionContext.</li>
 </ul>
 
-#### Request
+#### Request {#Shell.ExecuteExecutionContext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -123,7 +125,7 @@ CreateExecutionContext.</li>
 
 
 
-#### Response
+#### Response {#Shell.OnDumpDone_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -150,7 +152,7 @@ For global errors (not relative to a file), this is empty.</li>
 
 
 
-#### Response
+#### Response {#Shell.OnError_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -183,7 +185,7 @@ Once this event is called, the execution context is destroyed.</p>
 
 
 
-#### Response
+#### Response {#Shell.OnExecutionDone_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -216,7 +218,7 @@ called. All the nodes must be used to reconstruct the original value.</li>
 
 
 
-#### Response
+#### Response {#Shell.OnResult_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -254,7 +256,7 @@ called. All the results must be concatenated to reconstruct the original text.</
 
 
 
-#### Response
+#### Response {#Shell.OnTextResult_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -282,13 +284,13 @@ called. All the results must be concatenated to reconstruct the original text.</
 empty).</li>
 </ul>
 
-#### Request
+#### Request {#Shell.Shutdown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Shell.Shutdown_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -302,8 +304,8 @@ empty).</li>
 
 ## **STRUCTS**
 
-### Addition {#Addition}
-*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=134)*
+### Addition  {#Addition data-text="Addition"}
+*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=132)*
 
 <p>Defines an addition.</p>
 
@@ -336,8 +338,8 @@ empty).</li>
         </tr>
 </table>
 
-### Assignment {#Assignment}
-*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=126)*
+### Assignment  {#Assignment data-text="Assignment"}
+*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=124)*
 
 <p>Defines an assignment.</p>
 
@@ -362,8 +364,8 @@ empty).</li>
         </tr>
 </table>
 
-### IntegerLiteral {#IntegerLiteral}
-*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=89)*
+### IntegerLiteral  {#IntegerLiteral data-text="IntegerLiteral"}
+*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=87)*
 
 <p>Defines an integer value.</p>
 
@@ -390,8 +392,8 @@ There is no negative zero. That means that, for zero, negative should be false.<
         </tr>
 </table>
 
-### NodeDefinition {#NodeDefinition}
-*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=172)*
+### NodeDefinition  {#NodeDefinition data-text="NodeDefinition"}
+*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=170)*
 
 <p>Defines a node which has to be inserted in the AST. The node will stay pending until it is used
 by another node.</p>
@@ -434,8 +436,8 @@ ExecuteExecutionContext is called.</p>
         </tr>
 </table>
 
-### NodeId {#NodeId}
-*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=21)*
+### NodeId  {#NodeId data-text="NodeId"}
+*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=19)*
 
 <p>Defines a unique identifier for an AST node.</p>
 
@@ -460,8 +462,8 @@ ExecuteExecutionContext is called.</p>
         </tr>
 </table>
 
-### ObjectDefinition {#ObjectDefinition}
-*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=106)*
+### ObjectDefinition  {#ObjectDefinition data-text="ObjectDefinition"}
+*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=104)*
 
 <p>Defines an object value.</p>
 
@@ -485,8 +487,8 @@ ExecuteExecutionContext is called.</p>
         </tr>
 </table>
 
-### ObjectFieldDefinition {#ObjectFieldDefinition}
-*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=98)*
+### ObjectFieldDefinition  {#ObjectFieldDefinition data-text="ObjectFieldDefinition"}
+*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=96)*
 
 
 
@@ -510,8 +512,8 @@ ExecuteExecutionContext is called.</p>
         </tr>
 </table>
 
-### ObjectFieldSchemaDefinition {#ObjectFieldSchemaDefinition}
-*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=67)*
+### ObjectFieldSchemaDefinition  {#ObjectFieldSchemaDefinition data-text="ObjectFieldSchemaDefinition"}
+*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=65)*
 
 <p>A definition of a field of an object.</p>
 
@@ -536,8 +538,8 @@ ExecuteExecutionContext is called.</p>
         </tr>
 </table>
 
-### ObjectSchemaDefinition {#ObjectSchemaDefinition}
-*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=74)*
+### ObjectSchemaDefinition  {#ObjectSchemaDefinition data-text="ObjectSchemaDefinition"}
+*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=72)*
 
 
 
@@ -552,8 +554,8 @@ ExecuteExecutionContext is called.</p>
         </tr>
 </table>
 
-### VariableDefinition {#VariableDefinition}
-*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=114)*
+### VariableDefinition  {#VariableDefinition data-text="VariableDefinition"}
+*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=112)*
 
 <p>Defines a variable.</p>
 
@@ -598,10 +600,10 @@ ExecuteExecutionContext is called.</p>
 
 ## **ENUMS**
 
-### BuiltinType {#BuiltinType}
+### BuiltinType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BuiltinType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=35)*
+*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=33)*
 
 <p>Defines the builtin types.</p>
 
@@ -679,10 +681,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### ExecuteResult {#ExecuteResult}
+### ExecuteResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ExecuteResult}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=9)*
+*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=7)*
 
 <p>Result of a ExecutePendingInstructions.</p>
 
@@ -714,10 +716,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### Location {#Location}
+### Location  {#Location data-text="Location"}
 
 
-*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=29)*
+*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=27)*
 
 <p>Defines a Location for an error.</p>
 
@@ -738,8 +740,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Node {#Node}
-*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=144)*
+### Node [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Node data-text="Node"}
+*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=142)*
 
 <p>Defines a node (expression, instruction, ...).</p>
 
@@ -820,8 +822,8 @@ definition using its name.</p>
 </td>
         </tr></table>
 
-### ShellType {#ShellType}
-*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=79)*
+### ShellType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ShellType data-text="ShellType"}
+*Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=77)*
 
 <p>Defines a type used by the shell.</p>
 

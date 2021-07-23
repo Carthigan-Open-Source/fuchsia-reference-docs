@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.llcpp.basictypes
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## TestInterface {#TestInterface}
-*Defined in [fidl.test.llcpp.basictypes/basictypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/llcpp_interop_tests/basictypes.test.fidl;l=19)*
+*Defined in [fidl.test.llcpp.basictypes/basictypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/llcpp_interop_tests/basictypes.test.fidl;l=17)*
 
 <p>Test interface implemented by both C and LLCPP</p>
 
@@ -15,7 +17,7 @@
 <p>Verifies that all the handles are valid channels, then returns
 <code>ZX_OK</code> and loops back the field member. Otherwise, returns an error.</p>
 
-#### Request
+#### Request {#TestInterface.ConsumeSimpleStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -26,7 +28,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#TestInterface.ConsumeSimpleStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -45,8 +47,8 @@
 
 ## **STRUCTS**
 
-### SimpleStruct {#SimpleStruct}
-*Defined in [fidl.test.llcpp.basictypes/basictypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/llcpp_interop_tests/basictypes.test.fidl;l=11)*
+### SimpleStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SimpleStruct data-text="SimpleStruct"}
+*Defined in [fidl.test.llcpp.basictypes/basictypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/llcpp_interop_tests/basictypes.test.fidl;l=9)*
 
 
 

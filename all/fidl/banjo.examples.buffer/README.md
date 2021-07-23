@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.buffer
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## SomeMethods {#SomeMethods}
-*Defined in [banjo.examples.buffer/buffer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/buffer.test.fidl;l=13)*
+*Defined in [banjo.examples.buffer/buffer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/buffer.test.fidl;l=12)*
 
 
 ### DoSomething {#SomeMethods.DoSomething}
 
 
-#### Request
+#### Request {#SomeMethods.DoSomething_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SomeMethods.DoSomething_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -32,8 +34,8 @@
 
 ## **STRUCTS**
 
-### SomeData {#SomeData}
-*Defined in [banjo.examples.buffer/buffer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/buffer.test.fidl;l=8)*
+### SomeData  {#SomeData data-text="SomeData"}
+*Defined in [banjo.examples.buffer/buffer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/buffer.test.fidl;l=6)*
 
 
 

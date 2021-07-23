@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.inheritance
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## sub {#sub}
-*Defined in [fidl.test.inheritance/inheritance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/inheritance.test.fidl;l=8)*
+*Defined in [fidl.test.inheritance/inheritance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/inheritance.test.fidl;l=11)*
 
 
 ### foo {#sub.foo}
 
 
-#### Request
+#### Request {#sub.foo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#sub.foo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,13 +36,13 @@
         </tr></table>
 
 ## super {#super}
-*Defined in [fidl.test.inheritance/inheritance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/inheritance.test.fidl;l=4)*
+*Defined in [fidl.test.inheritance/inheritance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/inheritance.test.fidl;l=3)*
 
 
 ### foo {#super.foo}
 
 
-#### Request
+#### Request {#super.foo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -51,7 +53,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#super.foo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

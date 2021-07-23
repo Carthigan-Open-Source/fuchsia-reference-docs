@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.modular.internal
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## BasemgrDebug {#BasemgrDebug}
-*Defined in [fuchsia.modular.internal/basemgr_debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.internal/basemgr_debug.fidl;l=11)*
+*Defined in [fuchsia.modular.internal/basemgr_debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.internal/basemgr_debug.fidl;l=9)*
 
 <p>A debug interface exposed by <code>basemgr</code> to allow developer tools to control
 state within the <code>basemgr</code> process.</p>
@@ -21,13 +23,13 @@ started with a stable ID the new session will use the same ID.</p>
 current session.</p>
 <p>If no session is running, does nothing.</p>
 
-#### Request
+#### Request {#BasemgrDebug.RestartSession_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BasemgrDebug.RestartSession_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -37,7 +39,7 @@ current session.</p>
 <p>Kills the running instance of basemgr.</p>
 <p>Closes the channel with ZX_OK after successful shutdown.</p>
 
-#### Request
+#### Request {#BasemgrDebug.Shutdown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -49,7 +51,7 @@ current session.</p>
 <p>Starts a new session using a randomly generated session ID.</p>
 <p>This has no effect if a session is already running.</p>
 
-#### Request
+#### Request {#BasemgrDebug.StartSessionWithRandomId_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -64,7 +66,7 @@ current session.</p>
 ### GetPresentation {#SessionContext.GetPresentation}
 
 
-#### Request
+#### Request {#SessionContext.GetPresentation_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -80,7 +82,7 @@ current session.</p>
 
 <p>Restarts the session.</p>
 
-#### Request
+#### Request {#SessionContext.Restart_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -92,7 +94,7 @@ current session.</p>
 <p>Restarts the session due to an unrecoverable error. This may reboot the
 device.</p>
 
-#### Request
+#### Request {#SessionContext.RestartDueToCriticalFailure_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -100,7 +102,7 @@ device.</p>
 
 
 ## Sessionmgr {#Sessionmgr}
-*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl;l=15)*
+*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl;l=13)*
 
 <p>The basemgr application (there is no <code>Basemgr</code> service) requests
 an instance of this service in order to launch and display a <code>Sessionmgr</code>.</p>
@@ -114,7 +116,7 @@ given <code>session_id</code>, and this will crash if we try to create an
 environment with a pre-existing name, because the services sessionmgr
 tries to access won't be available.</p>
 
-#### Request
+#### Request {#Sessionmgr.Initialize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -161,10 +163,10 @@ tries to access won't be available.</p>
 
 ## **TABLES**
 
-### StoryData {#StoryData}
+### StoryData [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StoryData data-text="StoryData"}
 
 
-*Defined in [fuchsia.modular.internal/story_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.internal/story_data.fidl;l=12)*
+*Defined in [fuchsia.modular.internal/story_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.internal/story_data.fidl;l=10)*
 
 <p>Metadata and summary information about a single story.  Does not contain the
 data necessary to run a story: see story_model.fidl for that.</p>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # llcpptest.dispatcher.handle.ownership.test
@@ -6,19 +8,19 @@
 ## **PROTOCOLS**
 
 ## Protocol {#Protocol}
-*Defined in [llcpptest.dispatcher.handle.ownership.test/dispatcher_handle_ownership.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/dispatcher_handle_ownership.test.fidl;l=14)*
+*Defined in [llcpptest.dispatcher.handle.ownership.test/dispatcher_handle_ownership.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/dispatcher_handle_ownership.test.fidl;l=12)*
 
 
 ### GetResource {#Protocol.GetResource}
 
 
-#### Request
+#### Request {#Protocol.GetResource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Protocol.GetResource_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -33,7 +35,7 @@
 
 
 
-#### Response
+#### Response {#Protocol.ResourceEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -46,7 +48,7 @@
 ### SendResource {#Protocol.SendResource}
 
 
-#### Request
+#### Request {#Protocol.SendResource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -68,10 +70,10 @@
 
 ## **TABLES**
 
-### Resource {#Resource}
+### Resource [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Resource data-text="Resource"}
 
 
-*Defined in [llcpptest.dispatcher.handle.ownership.test/dispatcher_handle_ownership.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/dispatcher_handle_ownership.test.fidl;l=10)*
+*Defined in [llcpptest.dispatcher.handle.ownership.test/dispatcher_handle_ownership.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/dispatcher_handle_ownership.test.fidl;l=8)*
 
 
 

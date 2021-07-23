@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.bluetooth.avrcp.test
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ControllerExt {#ControllerExt}
-*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=25)*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=26)*
 
 <p>Provides additional methods not in <code>Controller</code> that are strictly for testing and debug.</p>
 
@@ -14,7 +16,7 @@
 
 <p>Explicitly attempt to connect to the remote peer.</p>
 
-#### Request
+#### Request {#ControllerExt.Connect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -25,7 +27,7 @@
 
 <p>Explicitly disconnect any L2CAP channels, if any, to the remote peer.</p>
 
-#### Request
+#### Request {#ControllerExt.Disconnect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -38,13 +40,13 @@
 Sends GetCapabilties(0x03 (<code>EVENTS_SUPPORTED</code>)) command for all events supported by
 the negoitated version of AVRCP.</p>
 
-#### Request
+#### Request {#ControllerExt.GetEventsSupported_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ControllerExt.GetEventsSupported_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -58,13 +60,13 @@ the negoitated version of AVRCP.</p>
 
 <p>Returns whether there is an underlying connection open with the remote device currently.</p>
 
-#### Request
+#### Request {#ControllerExt.IsConnected_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ControllerExt.IsConnected_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -80,7 +82,7 @@ the negoitated version of AVRCP.</p>
 Returns the entire response packet including the headers or error if the remote endpoint
 disconnects or does not return a response in set amount of time.</p>
 
-#### Request
+#### Request {#ControllerExt.SendRawVendorDependentCommand_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -96,7 +98,7 @@ disconnects or does not return a response in set amount of time.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ControllerExt.SendRawVendorDependentCommand_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -107,7 +109,7 @@ disconnects or does not return a response in set amount of time.</p>
         </tr></table>
 
 ## PeerManagerExt {#PeerManagerExt}
-*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=13)*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=11)*
 
 
 ### GetControllerForTarget {#PeerManagerExt.GetControllerForTarget}
@@ -120,7 +122,7 @@ WARNING: This test controller can cause breaking side-effects for other controll
 connected to this the same peer. Use with caution and avoid having additional primary
 controller clients interacting with the same remote peer while using the test controller.</p>
 
-#### Request
+#### Request {#PeerManagerExt.GetControllerForTarget_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -136,7 +138,7 @@ controller clients interacting with the same remote peer while using the test co
         </tr></table>
 
 
-#### Response
+#### Response {#PeerManagerExt.GetControllerForTarget_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -150,8 +152,8 @@ controller clients interacting with the same remote peer while using the test co
 
 ## **STRUCTS**
 
-### ControllerExt_GetEventsSupported_Response {#ControllerExt_GetEventsSupported_Response}
-*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=32)*
+### ControllerExt_GetEventsSupported_Response  {#ControllerExt_GetEventsSupported_Response data-text="ControllerExt_GetEventsSupported_Response"}
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=35)*
 
 
 
@@ -166,8 +168,8 @@ controller clients interacting with the same remote peer while using the test co
         </tr>
 </table>
 
-### ControllerExt_SendRawVendorDependentCommand_Response {#ControllerExt_SendRawVendorDependentCommand_Response}
-*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=43)*
+### ControllerExt_SendRawVendorDependentCommand_Response  {#ControllerExt_SendRawVendorDependentCommand_Response data-text="ControllerExt_SendRawVendorDependentCommand_Response"}
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=51)*
 
 
 
@@ -182,8 +184,8 @@ controller clients interacting with the same remote peer while using the test co
         </tr>
 </table>
 
-### PeerManagerExt_GetControllerForTarget_Response {#PeerManagerExt_GetControllerForTarget_Response}
-*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=21)*
+### PeerManagerExt_GetControllerForTarget_Response  {#PeerManagerExt_GetControllerForTarget_Response data-text="PeerManagerExt_GetControllerForTarget_Response"}
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=22)*
 
 
 
@@ -199,8 +201,8 @@ controller clients interacting with the same remote peer while using the test co
 
 ## **UNIONS**
 
-### ControllerExt_GetEventsSupported_Result {#ControllerExt_GetEventsSupported_Result}
-*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=32)*
+### ControllerExt_GetEventsSupported_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ControllerExt_GetEventsSupported_Result data-text="ControllerExt_GetEventsSupported_Result"}
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=35)*
 
 
 <table>
@@ -218,8 +220,8 @@ controller clients interacting with the same remote peer while using the test co
             <td></td>
         </tr></table>
 
-### ControllerExt_SendRawVendorDependentCommand_Result {#ControllerExt_SendRawVendorDependentCommand_Result}
-*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=43)*
+### ControllerExt_SendRawVendorDependentCommand_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ControllerExt_SendRawVendorDependentCommand_Result data-text="ControllerExt_SendRawVendorDependentCommand_Result"}
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=51)*
 
 
 <table>
@@ -237,8 +239,8 @@ controller clients interacting with the same remote peer while using the test co
             <td></td>
         </tr></table>
 
-### PeerManagerExt_GetControllerForTarget_Result {#PeerManagerExt_GetControllerForTarget_Result}
-*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=21)*
+### PeerManagerExt_GetControllerForTarget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PeerManagerExt_GetControllerForTarget_Result data-text="PeerManagerExt_GetControllerForTarget_Result"}
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=22)*
 
 
 <table>

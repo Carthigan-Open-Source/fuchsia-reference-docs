@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.api
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Api {#Api}
-*Defined in [banjo.examples.api/api.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/api.test.fidl;l=11)*
+*Defined in [banjo.examples.api/api.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/api.test.fidl;l=9)*
 
 
 ### bool {#Api.bool}
 
 
-#### Request
+#### Request {#Api.bool_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -28,7 +30,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.bool_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -41,7 +43,7 @@
 ### duration {#Api.duration}
 
 
-#### Request
+#### Request {#Api.duration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -57,7 +59,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.duration_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -70,7 +72,7 @@
 ### float32 {#Api.float32}
 
 
-#### Request
+#### Request {#Api.float32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -86,7 +88,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.float32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -99,7 +101,7 @@
 ### float64 {#Api.float64}
 
 
-#### Request
+#### Request {#Api.float64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -115,7 +117,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.float64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -128,7 +130,7 @@
 ### int16 {#Api.int16}
 
 
-#### Request
+#### Request {#Api.int16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -144,7 +146,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.int16_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -157,7 +159,7 @@
 ### int32 {#Api.int32}
 
 
-#### Request
+#### Request {#Api.int32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -173,7 +175,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.int32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -186,7 +188,7 @@
 ### int64 {#Api.int64}
 
 
-#### Request
+#### Request {#Api.int64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -202,7 +204,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.int64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -215,7 +217,7 @@
 ### int8 {#Api.int8}
 
 
-#### Request
+#### Request {#Api.int8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -231,7 +233,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.int8_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -244,7 +246,7 @@
 ### koid {#Api.koid}
 
 
-#### Request
+#### Request {#Api.koid_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -260,7 +262,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.koid_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -273,7 +275,7 @@
 ### output_bool {#Api.output_bool}
 
 
-#### Request
+#### Request {#Api.output_bool_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -284,7 +286,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.output_bool_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -302,7 +304,7 @@
 ### output_duration {#Api.output_duration}
 
 
-#### Request
+#### Request {#Api.output_duration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -313,7 +315,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.output_duration_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -331,7 +333,7 @@
 ### output_float32 {#Api.output_float32}
 
 
-#### Request
+#### Request {#Api.output_float32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -342,7 +344,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.output_float32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -360,7 +362,7 @@
 ### output_float64 {#Api.output_float64}
 
 
-#### Request
+#### Request {#Api.output_float64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -371,7 +373,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.output_float64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -389,7 +391,7 @@
 ### output_int16 {#Api.output_int16}
 
 
-#### Request
+#### Request {#Api.output_int16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -400,7 +402,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.output_int16_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -418,7 +420,7 @@
 ### output_int32 {#Api.output_int32}
 
 
-#### Request
+#### Request {#Api.output_int32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -429,7 +431,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.output_int32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -447,7 +449,7 @@
 ### output_int64 {#Api.output_int64}
 
 
-#### Request
+#### Request {#Api.output_int64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -458,7 +460,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.output_int64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -476,7 +478,7 @@
 ### output_int8 {#Api.output_int8}
 
 
-#### Request
+#### Request {#Api.output_int8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -487,7 +489,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.output_int8_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -505,7 +507,7 @@
 ### output_koid {#Api.output_koid}
 
 
-#### Request
+#### Request {#Api.output_koid_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -516,7 +518,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.output_koid_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -534,7 +536,7 @@
 ### output_paddr {#Api.output_paddr}
 
 
-#### Request
+#### Request {#Api.output_paddr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -545,7 +547,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.output_paddr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -563,7 +565,7 @@
 ### output_signals {#Api.output_signals}
 
 
-#### Request
+#### Request {#Api.output_signals_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -574,7 +576,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.output_signals_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -592,7 +594,7 @@
 ### output_time {#Api.output_time}
 
 
-#### Request
+#### Request {#Api.output_time_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -603,7 +605,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.output_time_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -621,7 +623,7 @@
 ### output_uint16 {#Api.output_uint16}
 
 
-#### Request
+#### Request {#Api.output_uint16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -632,7 +634,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.output_uint16_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -650,7 +652,7 @@
 ### output_uint32 {#Api.output_uint32}
 
 
-#### Request
+#### Request {#Api.output_uint32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -661,7 +663,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.output_uint32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -679,7 +681,7 @@
 ### output_uint64 {#Api.output_uint64}
 
 
-#### Request
+#### Request {#Api.output_uint64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -690,7 +692,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.output_uint64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -708,7 +710,7 @@
 ### output_uint8 {#Api.output_uint8}
 
 
-#### Request
+#### Request {#Api.output_uint8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -719,7 +721,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.output_uint8_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -737,7 +739,7 @@
 ### output_vaddr {#Api.output_vaddr}
 
 
-#### Request
+#### Request {#Api.output_vaddr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -748,7 +750,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.output_vaddr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -766,7 +768,7 @@
 ### paddr {#Api.paddr}
 
 
-#### Request
+#### Request {#Api.paddr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -782,7 +784,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.paddr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -795,7 +797,7 @@
 ### return_status {#Api.return_status}
 
 
-#### Request
+#### Request {#Api.return_status_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -806,7 +808,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.return_status_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -819,7 +821,7 @@
 ### return_ticks {#Api.return_ticks}
 
 
-#### Request
+#### Request {#Api.return_ticks_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -830,7 +832,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.return_ticks_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -843,7 +845,7 @@
 ### return_time {#Api.return_time}
 
 
-#### Request
+#### Request {#Api.return_time_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -854,7 +856,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.return_time_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -867,7 +869,7 @@
 ### return_uint32 {#Api.return_uint32}
 
 
-#### Request
+#### Request {#Api.return_uint32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -878,7 +880,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.return_uint32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -891,7 +893,7 @@
 ### return_uint64 {#Api.return_uint64}
 
 
-#### Request
+#### Request {#Api.return_uint64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -902,7 +904,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.return_uint64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -915,7 +917,7 @@
 ### return_void {#Api.return_void}
 
 
-#### Request
+#### Request {#Api.return_void_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -926,7 +928,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.return_void_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -934,7 +936,7 @@
 ### signals {#Api.signals}
 
 
-#### Request
+#### Request {#Api.signals_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -950,7 +952,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.signals_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -963,7 +965,7 @@
 ### time {#Api.time}
 
 
-#### Request
+#### Request {#Api.time_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -979,7 +981,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.time_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -992,7 +994,7 @@
 ### uint16 {#Api.uint16}
 
 
-#### Request
+#### Request {#Api.uint16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1008,7 +1010,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.uint16_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1021,7 +1023,7 @@
 ### uint32 {#Api.uint32}
 
 
-#### Request
+#### Request {#Api.uint32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1037,7 +1039,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.uint32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1050,7 +1052,7 @@
 ### uint64 {#Api.uint64}
 
 
-#### Request
+#### Request {#Api.uint64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1066,7 +1068,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.uint64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1079,7 +1081,7 @@
 ### uint8 {#Api.uint8}
 
 
-#### Request
+#### Request {#Api.uint8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1095,7 +1097,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.uint8_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1108,7 +1110,7 @@
 ### vaddr {#Api.vaddr}
 
 
-#### Request
+#### Request {#Api.vaddr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1124,7 +1126,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Api.vaddr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

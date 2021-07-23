@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.order3
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Bar {#Bar}
-*Defined in [banjo.examples.order3/order3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order3.test.fidl;l=13)*
+*Defined in [banjo.examples.order3/order3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order3.test.fidl;l=11)*
 
 
 ### World {#Bar.World}
 
 
-#### Request
+#### Request {#Bar.World_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Bar.World_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -36,10 +38,10 @@
 
 ## **ENUMS**
 
-### Foo {#Foo}
+### Foo [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Foo}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.order3/order3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order3.test.fidl;l=8)*
+*Defined in [banjo.examples.order3/order3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order3.test.fidl;l=6)*
 
 
 

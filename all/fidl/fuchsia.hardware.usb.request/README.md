@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.usb.request
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## UsbRequestCompleteCallback {#UsbRequestCompleteCallback}
-*Defined in [fuchsia.hardware.usb.request/usb-request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.request/usb-request.fidl;l=94)*
+*Defined in [fuchsia.hardware.usb.request/usb-request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.request/usb-request.fidl;l=95)*
 
 
 ### Callback {#UsbRequestCompleteCallback.Callback}
 
 
-#### Request
+#### Request {#UsbRequestCompleteCallback.Callback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#UsbRequestCompleteCallback.Callback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -32,8 +34,8 @@
 
 ## **STRUCTS**
 
-### UsbHeader {#UsbHeader}
-*Defined in [fuchsia.hardware.usb.request/usb-request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.request/usb-request.fidl;l=13)*
+### UsbHeader  {#UsbHeader data-text="UsbHeader"}
+*Defined in [fuchsia.hardware.usb.request/usb-request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.request/usb-request.fidl;l=11)*
 
 <p>Should be set by the requestor.</p>
 
@@ -81,8 +83,8 @@
         </tr>
 </table>
 
-### UsbRequest {#UsbRequest}
-*Defined in [fuchsia.hardware.usb.request/usb-request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.request/usb-request.fidl;l=40)*
+### UsbRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#UsbRequest data-text="UsbRequest"}
+*Defined in [fuchsia.hardware.usb.request/usb-request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.request/usb-request.fidl;l=38)*
 
 
 
@@ -226,8 +228,8 @@ hardware.</p>
         </tr>
 </table>
 
-### UsbResponse {#UsbResponse}
-*Defined in [fuchsia.hardware.usb.request/usb-request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.request/usb-request.fidl;l=27)*
+### UsbResponse  {#UsbResponse data-text="UsbResponse"}
+*Defined in [fuchsia.hardware.usb.request/usb-request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.request/usb-request.fidl;l=25)*
 
 <p>Response data.
 (Filled in by processor before |UsbRequestComplete()| is called)</p>

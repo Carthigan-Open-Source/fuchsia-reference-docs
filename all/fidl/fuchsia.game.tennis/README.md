@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.game.tennis
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Paddle {#Paddle}
-*Defined in [fuchsia.game.tennis/tennis.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.game.tennis/tennis.fidl;l=27)*
+*Defined in [fuchsia.game.tennis/tennis.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.game.tennis/tennis.fidl;l=30)*
 
 
 ### Down {#Paddle.Down}
@@ -14,7 +16,7 @@
 
 
 
-#### Response
+#### Response {#Paddle.Down_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -22,7 +24,7 @@
 ### NewGame {#Paddle.NewGame}
 
 
-#### Request
+#### Request {#Paddle.NewGame_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -39,7 +41,7 @@
 
 
 
-#### Response
+#### Response {#Paddle.Stop_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -49,25 +51,25 @@
 
 
 
-#### Response
+#### Response {#Paddle.Up_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## TennisService {#TennisService}
-*Defined in [fuchsia.game.tennis/tennis.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.game.tennis/tennis.fidl;l=9)*
+*Defined in [fuchsia.game.tennis/tennis.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.game.tennis/tennis.fidl;l=7)*
 
 
 ### GetState {#TennisService.GetState}
 
 
-#### Request
+#### Request {#TennisService.GetState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TennisService.GetState_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -80,7 +82,7 @@
 ### RegisterPaddle {#TennisService.RegisterPaddle}
 
 
-#### Request
+#### Request {#TennisService.RegisterPaddle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -101,8 +103,8 @@
 
 ## **STRUCTS**
 
-### GameState {#GameState}
-*Defined in [fuchsia.game.tennis/tennis.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.game.tennis/tennis.fidl;l=14)*
+### GameState  {#GameState data-text="GameState"}
+*Defined in [fuchsia.game.tennis/tennis.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.game.tennis/tennis.fidl;l=17)*
 
 
 

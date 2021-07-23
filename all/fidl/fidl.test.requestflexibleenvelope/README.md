@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.requestflexibleenvelope
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Protocol {#Protocol}
-*Defined in [fidl.test.requestflexibleenvelope/request_flexible_envelope.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/request_flexible_envelope.test.fidl;l=14)*
+*Defined in [fidl.test.requestflexibleenvelope/request_flexible_envelope.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/request_flexible_envelope.test.fidl;l=13)*
 
 
 ### RequestFlexibleResponseStrict {#Protocol.RequestFlexibleResponseStrict}
 
 
-#### Request
+#### Request {#Protocol.RequestFlexibleResponseStrict_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Protocol.RequestFlexibleResponseStrict_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -36,7 +38,7 @@
 ### RequestStrictResponseFlexible {#Protocol.RequestStrictResponseFlexible}
 
 
-#### Request
+#### Request {#Protocol.RequestStrictResponseFlexible_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -47,7 +49,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Protocol.RequestStrictResponseFlexible_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -69,8 +71,8 @@
 
 ## **UNIONS**
 
-### FlexibleFoo {#FlexibleFoo}
-*Defined in [fidl.test.requestflexibleenvelope/request_flexible_envelope.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/request_flexible_envelope.test.fidl;l=4)*
+### FlexibleFoo [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FlexibleFoo data-text="FlexibleFoo"}
+*Defined in [fidl.test.requestflexibleenvelope/request_flexible_envelope.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/request_flexible_envelope.test.fidl;l=3)*
 
 
 <table>
@@ -88,8 +90,8 @@
             <td></td>
         </tr></table>
 
-### StrictFoo {#StrictFoo}
-*Defined in [fidl.test.requestflexibleenvelope/request_flexible_envelope.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/request_flexible_envelope.test.fidl;l=9)*
+### StrictFoo [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StrictFoo data-text="StrictFoo"}
+*Defined in [fidl.test.requestflexibleenvelope/request_flexible_envelope.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/request_flexible_envelope.test.fidl;l=8)*
 
 
 <table>

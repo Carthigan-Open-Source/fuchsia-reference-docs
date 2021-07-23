@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.dangerous.table.names.lower2
@@ -11,7 +13,7 @@
 
 ## **TABLES**
 
-### DangerousMembers {#DangerousMembers}
+### DangerousMembers  {#DangerousMembers data-text="DangerousMembers"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=62)*
@@ -407,7 +409,7 @@
             <td></td>
         </tr></table>
 
-### alignas {#alignas}
+### alignas  {#alignas data-text="alignas"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=7)*
@@ -425,7 +427,7 @@
             <td></td>
         </tr></table>
 
-### as {#as}
+### as  {#as data-text="as"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=8)*
@@ -443,7 +445,7 @@
             <td></td>
         </tr></table>
 
-### atomic_cancel {#atomic_cancel}
+### atomic_cancel  {#atomic_cancel data-text="atomic_cancel"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=9)*
@@ -461,7 +463,7 @@
             <td></td>
         </tr></table>
 
-### await {#await}
+### await  {#await data-text="await"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=10)*
@@ -479,7 +481,7 @@
             <td></td>
         </tr></table>
 
-### bool {#bool}
+### bool  {#bool data-text="bool"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=11)*
@@ -497,7 +499,7 @@
             <td></td>
         </tr></table>
 
-### case {#case}
+### case  {#case data-text="case"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=12)*
@@ -515,7 +517,7 @@
             <td></td>
         </tr></table>
 
-### char16_t {#char16_t}
+### char16_t  {#char16_t data-text="char16_t"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=13)*
@@ -533,7 +535,7 @@
             <td></td>
         </tr></table>
 
-### co_await {#co_await}
+### co_await  {#co_await data-text="co_await"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=14)*
@@ -551,7 +553,7 @@
             <td></td>
         </tr></table>
 
-### compl {#compl}
+### compl  {#compl data-text="compl"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=15)*
@@ -569,7 +571,7 @@
             <td></td>
         </tr></table>
 
-### constexpr {#constexpr}
+### constexpr  {#constexpr data-text="constexpr"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=16)*
@@ -587,7 +589,7 @@
             <td></td>
         </tr></table>
 
-### crate {#crate}
+### crate  {#crate data-text="crate"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=17)*
@@ -605,7 +607,7 @@
             <td></td>
         </tr></table>
 
-### default {#default}
+### default  {#default data-text="default"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=18)*
@@ -623,7 +625,7 @@
             <td></td>
         </tr></table>
 
-### do {#do}
+### do  {#do data-text="do"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=19)*
@@ -641,7 +643,7 @@
             <td></td>
         </tr></table>
 
-### else {#else}
+### else  {#else data-text="else"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=20)*
@@ -659,7 +661,7 @@
             <td></td>
         </tr></table>
 
-### enum {#enum}
+### enum  {#enum data-text="enum"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=21)*
@@ -677,7 +679,7 @@
             <td></td>
         </tr></table>
 
-### export {#export}
+### export  {#export data-text="export"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=22)*
@@ -695,7 +697,7 @@
             <td></td>
         </tr></table>
 
-### factory {#factory}
+### factory  {#factory data-text="factory"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=23)*
@@ -713,7 +715,7 @@
             <td></td>
         </tr></table>
 
-### final {#final}
+### final  {#final data-text="final"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=24)*
@@ -731,7 +733,7 @@
             <td></td>
         </tr></table>
 
-### for {#for}
+### for  {#for data-text="for"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=25)*
@@ -749,7 +751,7 @@
             <td></td>
         </tr></table>
 
-### future {#future}
+### future  {#future data-text="future"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=26)*
@@ -767,7 +769,7 @@
             <td></td>
         </tr></table>
 
-### goto {#goto}
+### goto  {#goto data-text="goto"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=27)*
@@ -785,7 +787,7 @@
             <td></td>
         </tr></table>
 
-### impl {#impl}
+### impl  {#impl data-text="impl"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=28)*
@@ -803,7 +805,7 @@
             <td></td>
         </tr></table>
 
-### index {#index}
+### index  {#index data-text="index"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=29)*
@@ -821,7 +823,7 @@
             <td></td>
         </tr></table>
 
-### int32 {#int32}
+### int32  {#int32 data-text="int32"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=30)*
@@ -839,7 +841,7 @@
             <td></td>
         </tr></table>
 
-### internal_tag {#internal_tag}
+### internal_tag  {#internal_tag data-text="internal_tag"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=31)*
@@ -857,7 +859,7 @@
             <td></td>
         </tr></table>
 
-### library {#library}
+### library  {#library data-text="library"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=32)*
@@ -875,7 +877,7 @@
             <td></td>
         </tr></table>
 
-### macro {#macro}
+### macro  {#macro data-text="macro"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=33)*
@@ -893,7 +895,7 @@
             <td></td>
         </tr></table>
 
-### mod {#mod}
+### mod  {#mod data-text="mod"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=34)*
@@ -911,7 +913,7 @@
             <td></td>
         </tr></table>
 
-### mutable {#mutable}
+### mutable  {#mutable data-text="mutable"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=35)*
@@ -929,7 +931,7 @@
             <td></td>
         </tr></table>
 
-### no_such_method {#no_such_method}
+### no_such_method  {#no_such_method data-text="no_such_method"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=36)*
@@ -947,7 +949,7 @@
             <td></td>
         </tr></table>
 
-### not_eq {#not_eq}
+### not_eq  {#not_eq data-text="not_eq"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=37)*
@@ -965,7 +967,7 @@
             <td></td>
         </tr></table>
 
-### object {#object}
+### object  {#object data-text="object"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=38)*
@@ -983,7 +985,7 @@
             <td></td>
         </tr></table>
 
-### on_open {#on_open}
+### on_open  {#on_open data-text="on_open"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=39)*
@@ -1001,7 +1003,7 @@
             <td></td>
         </tr></table>
 
-### or_eq {#or_eq}
+### or_eq  {#or_eq data-text="or_eq"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=40)*
@@ -1019,7 +1021,7 @@
             <td></td>
         </tr></table>
 
-### priv {#priv}
+### priv  {#priv data-text="priv"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=41)*
@@ -1037,7 +1039,7 @@
             <td></td>
         </tr></table>
 
-### proxy {#proxy}
+### proxy  {#proxy data-text="proxy"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=42)*
@@ -1055,7 +1057,7 @@
             <td></td>
         </tr></table>
 
-### range {#range}
+### range  {#range data-text="range"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=43)*
@@ -1073,7 +1075,7 @@
             <td></td>
         </tr></table>
 
-### requires {#requires}
+### requires  {#requires data-text="requires"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=44)*
@@ -1091,7 +1093,7 @@
             <td></td>
         </tr></table>
 
-### rhs {#rhs}
+### rhs  {#rhs data-text="rhs"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=45)*
@@ -1109,7 +1111,7 @@
             <td></td>
         </tr></table>
 
-### self {#self}
+### self  {#self data-text="self"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=46)*
@@ -1127,7 +1129,7 @@
             <td></td>
         </tr></table>
 
-### short {#short}
+### short  {#short data-text="short"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=47)*
@@ -1145,7 +1147,7 @@
             <td></td>
         </tr></table>
 
-### static {#static}
+### static  {#static data-text="static"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=48)*
@@ -1163,7 +1165,7 @@
             <td></td>
         </tr></table>
 
-### string {#string}
+### string  {#string data-text="string"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=49)*
@@ -1181,7 +1183,7 @@
             <td></td>
         </tr></table>
 
-### switch {#switch}
+### switch  {#switch data-text="switch"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=50)*
@@ -1199,7 +1201,7 @@
             <td></td>
         </tr></table>
 
-### thread_local {#thread_local}
+### thread_local  {#thread_local data-text="thread_local"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=51)*
@@ -1217,7 +1219,7 @@
             <td></td>
         </tr></table>
 
-### try {#try}
+### try  {#try data-text="try"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=52)*
@@ -1235,7 +1237,7 @@
             <td></td>
         </tr></table>
 
-### typename {#typename}
+### typename  {#typename data-text="typename"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=53)*
@@ -1253,7 +1255,7 @@
             <td></td>
         </tr></table>
 
-### uint64 {#uint64}
+### uint64  {#uint64 data-text="uint64"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=54)*
@@ -1271,7 +1273,7 @@
             <td></td>
         </tr></table>
 
-### unknown_bytes {#unknown_bytes}
+### unknown_bytes  {#unknown_bytes data-text="unknown_bytes"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=55)*
@@ -1289,7 +1291,7 @@
             <td></td>
         </tr></table>
 
-### unsized {#unsized}
+### unsized  {#unsized data-text="unsized"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=56)*
@@ -1307,7 +1309,7 @@
             <td></td>
         </tr></table>
 
-### value_of {#value_of}
+### value_of  {#value_of data-text="value_of"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=57)*
@@ -1325,7 +1327,7 @@
             <td></td>
         </tr></table>
 
-### vec {#vec}
+### vec  {#vec data-text="vec"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=58)*
@@ -1343,7 +1345,7 @@
             <td></td>
         </tr></table>
 
-### wchar_t {#wchar_t}
+### wchar_t  {#wchar_t data-text="wchar_t"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=59)*
@@ -1361,7 +1363,7 @@
             <td></td>
         </tr></table>
 
-### with {#with}
+### with  {#with data-text="with"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=60)*
@@ -1379,7 +1381,7 @@
             <td></td>
         </tr></table>
 
-### yield {#yield}
+### yield  {#yield data-text="yield"}
 
 
 *Defined in [fidl.test.dangerous.table.names.lower2/fidl.test.dangerous.table.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.lower2.test.fidl;l=61)*

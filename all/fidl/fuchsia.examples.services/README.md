@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.examples.services
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ReadOnlyAccount {#ReadOnlyAccount}
-*Defined in [fuchsia.examples.services/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/components/services/test.fidl;l=14)*
+*Defined in [fuchsia.examples.services/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/components/services/test.fidl;l=13)*
 
 <p>Provides read-only access to a bank account.</p>
 
@@ -14,13 +16,13 @@
 
 <p>Returns the bank account's current balance in cents.</p>
 
-#### Request
+#### Request {#ReadOnlyAccount.GetBalance_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ReadOnlyAccount.GetBalance_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,13 +36,13 @@
 
 <p>Returns the bank account owner's name.</p>
 
-#### Request
+#### Request {#ReadOnlyAccount.GetOwner_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ReadOnlyAccount.GetOwner_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -51,7 +53,7 @@
         </tr></table>
 
 ## ReadWriteAccount {#ReadWriteAccount}
-*Defined in [fuchsia.examples.services/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/components/services/test.fidl;l=23)*
+*Defined in [fuchsia.examples.services/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/components/services/test.fidl;l=26)*
 
 <p>Provides read-write access to a bank account.</p>
 
@@ -59,7 +61,7 @@
 
 <p>Deposits <code>amount</code> cents to the bank account.</p>
 
-#### Request
+#### Request {#ReadWriteAccount.Credit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -70,7 +72,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ReadWriteAccount.Credit_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -80,7 +82,7 @@
 <p>Withdraws <code>amount</code> cents from the bank account.
 Returns false if the account had insufficient funds.</p>
 
-#### Request
+#### Request {#ReadWriteAccount.Debit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -91,7 +93,7 @@ Returns false if the account had insufficient funds.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ReadWriteAccount.Debit_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -105,13 +107,13 @@ Returns false if the account had insufficient funds.</p>
 
 <p>Returns the bank account's current balance in cents.</p>
 
-#### Request
+#### Request {#ReadWriteAccount.GetBalance_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ReadWriteAccount.GetBalance_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -125,13 +127,13 @@ Returns false if the account had insufficient funds.</p>
 
 <p>Returns the bank account owner's name.</p>
 
-#### Request
+#### Request {#ReadWriteAccount.GetOwner_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ReadWriteAccount.GetOwner_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

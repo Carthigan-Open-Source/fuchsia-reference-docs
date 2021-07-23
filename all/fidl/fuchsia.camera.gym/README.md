@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.camera.gym
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=52)*
+*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=50)*
 
 
 ### SendCommand {#Controller.SendCommand}
 
 
-#### Request
+#### Request {#Controller.SendCommand_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.SendCommand_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -37,8 +39,8 @@
 
 ## **STRUCTS**
 
-### AddStreamCommand {#AddStreamCommand}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=21)*
+### AddStreamCommand  {#AddStreamCommand data-text="AddStreamCommand"}
+*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=19)*
 
 <p>&quot;add-stream&quot; command shall add the specified stream to the collage.</p>
 
@@ -61,7 +63,7 @@
         </tr>
 </table>
 
-### Controller_SendCommand_Response {#Controller_SendCommand_Response}
+### Controller_SendCommand_Response  {#Controller_SendCommand_Response data-text="Controller_SendCommand_Response"}
 *Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=56)*
 
 
@@ -70,8 +72,8 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SetConfigCommand {#SetConfigCommand}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=15)*
+### SetConfigCommand  {#SetConfigCommand data-text="SetConfigCommand"}
+*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=13)*
 
 <p>&quot;set-config&quot; command shall call SetCurrentConfiguration for current camera.</p>
 
@@ -94,8 +96,8 @@
         </tr>
 </table>
 
-### SetCropCommand {#SetCropCommand}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=27)*
+### SetCropCommand  {#SetCropCommand data-text="SetCropCommand"}
+*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=25)*
 
 <p>&quot;set-crop&quot; command shall set the crop region for the specified stream.</p>
 
@@ -146,8 +148,8 @@
         </tr>
 </table>
 
-### SetResolutionCommand {#SetResolutionCommand}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=37)*
+### SetResolutionCommand  {#SetResolutionCommand data-text="SetResolutionCommand"}
+*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=35)*
 
 <p>&quot;set-resolution&quot; command shall set the output resolution for the specified stream.</p>
 
@@ -188,10 +190,10 @@
 
 ## **ENUMS**
 
-### CommandError {#CommandError}
+### CommandError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CommandError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=10)*
+*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=8)*
 
 <p>CommandError is the return status for the transactions between the camera-gym CLI front end and
 the instance of camera-gym running.</p>
@@ -210,8 +212,8 @@ the instance of camera-gym running.</p>
 
 ## **UNIONS**
 
-### Command {#Command}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=44)*
+### Command [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Command data-text="Command"}
+*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=42)*
 
 
 <table>
@@ -241,7 +243,7 @@ the instance of camera-gym running.</p>
             <td></td>
         </tr></table>
 
-### Controller_SendCommand_Result {#Controller_SendCommand_Result}
+### Controller_SendCommand_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_SendCommand_Result data-text="Controller_SendCommand_Result"}
 *Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=56)*
 
 

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # benchmarkfidlstructtree
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### StructTree1 {#StructTree1}
-*Defined in [benchmarkfidlstructtree/benchmarkfidlstructtree_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructtree_struct_tree.gen.test.fidl;l=10)*
+### StructTree1  {#StructTree1 data-text="StructTree1"}
+*Defined in [benchmarkfidlstructtree/benchmarkfidlstructtree_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructtree_struct_tree.gen.test.fidl;l=8)*
 
 
 
@@ -30,8 +32,8 @@
         </tr>
 </table>
 
-### StructTree2 {#StructTree2}
-*Defined in [benchmarkfidlstructtree/benchmarkfidlstructtree_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructtree_struct_tree.gen.test.fidl;l=15)*
+### StructTree2  {#StructTree2 data-text="StructTree2"}
+*Defined in [benchmarkfidlstructtree/benchmarkfidlstructtree_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructtree_struct_tree.gen.test.fidl;l=13)*
 
 
 
@@ -53,8 +55,8 @@
         </tr>
 </table>
 
-### StructTree3 {#StructTree3}
-*Defined in [benchmarkfidlstructtree/benchmarkfidlstructtree_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructtree_struct_tree.gen.test.fidl;l=20)*
+### StructTree3  {#StructTree3 data-text="StructTree3"}
+*Defined in [benchmarkfidlstructtree/benchmarkfidlstructtree_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructtree_struct_tree.gen.test.fidl;l=18)*
 
 
 
@@ -76,8 +78,8 @@
         </tr>
 </table>
 
-### StructTree4 {#StructTree4}
-*Defined in [benchmarkfidlstructtree/benchmarkfidlstructtree_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructtree_struct_tree.gen.test.fidl;l=25)*
+### StructTree4  {#StructTree4 data-text="StructTree4"}
+*Defined in [benchmarkfidlstructtree/benchmarkfidlstructtree_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructtree_struct_tree.gen.test.fidl;l=23)*
 
 
 
@@ -99,8 +101,8 @@
         </tr>
 </table>
 
-### StructTree5 {#StructTree5}
-*Defined in [benchmarkfidlstructtree/benchmarkfidlstructtree_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructtree_struct_tree.gen.test.fidl;l=30)*
+### StructTree5  {#StructTree5 data-text="StructTree5"}
+*Defined in [benchmarkfidlstructtree/benchmarkfidlstructtree_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructtree_struct_tree.gen.test.fidl;l=28)*
 
 
 
@@ -122,8 +124,8 @@
         </tr>
 </table>
 
-### StructTree6 {#StructTree6}
-*Defined in [benchmarkfidlstructtree/benchmarkfidlstructtree_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructtree_struct_tree.gen.test.fidl;l=35)*
+### StructTree6  {#StructTree6 data-text="StructTree6"}
+*Defined in [benchmarkfidlstructtree/benchmarkfidlstructtree_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructtree_struct_tree.gen.test.fidl;l=33)*
 
 
 
@@ -145,8 +147,8 @@
         </tr>
 </table>
 
-### StructTree7 {#StructTree7}
-*Defined in [benchmarkfidlstructtree/benchmarkfidlstructtree_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructtree_struct_tree.gen.test.fidl;l=40)*
+### StructTree7  {#StructTree7 data-text="StructTree7"}
+*Defined in [benchmarkfidlstructtree/benchmarkfidlstructtree_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructtree_struct_tree.gen.test.fidl;l=38)*
 
 
 
@@ -168,8 +170,8 @@
         </tr>
 </table>
 
-### StructTree8 {#StructTree8}
-*Defined in [benchmarkfidlstructtree/benchmarkfidlstructtree_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructtree_struct_tree.gen.test.fidl;l=45)*
+### StructTree8  {#StructTree8 data-text="StructTree8"}
+*Defined in [benchmarkfidlstructtree/benchmarkfidlstructtree_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructtree_struct_tree.gen.test.fidl;l=43)*
 
 
 

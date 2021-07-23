@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.bindingsdenylist
@@ -6,23 +8,23 @@
 ## **PROTOCOLS**
 
 ## OnlyCppAndDeps {#OnlyCppAndDeps}
-*Defined in [fidl.test.bindingsdenylist/bindings_denylist.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/bindings_denylist.test.fidl;l=46)*
+*Defined in [fidl.test.bindingsdenylist/bindings_denylist.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/bindings_denylist.test.fidl;l=42)*
 
 
 ## OnlyLibfuzzerAndDeps {#OnlyLibfuzzerAndDeps}
-*Defined in [fidl.test.bindingsdenylist/bindings_denylist.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/bindings_denylist.test.fidl;l=39)*
+*Defined in [fidl.test.bindingsdenylist/bindings_denylist.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/bindings_denylist.test.fidl;l=35)*
 
 
 ### LibfuzzerNeedsNonemptyProtocol {#OnlyLibfuzzerAndDeps.LibfuzzerNeedsNonemptyProtocol}
 
 
-#### Request
+#### Request {#OnlyLibfuzzerAndDeps.LibfuzzerNeedsNonemptyProtocol_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#OnlyLibfuzzerAndDeps.LibfuzzerNeedsNonemptyProtocol_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -31,8 +33,8 @@
 
 ## **STRUCTS**
 
-### OnlyGo {#OnlyGo}
-*Defined in [fidl.test.bindingsdenylist/bindings_denylist.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/bindings_denylist.test.fidl;l=24)*
+### OnlyGo  {#OnlyGo data-text="OnlyGo"}
+*Defined in [fidl.test.bindingsdenylist/bindings_denylist.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/bindings_denylist.test.fidl;l=22)*
 
 
 
@@ -44,10 +46,10 @@
 
 ## **ENUMS**
 
-### OnlyDart {#OnlyDart}
+### OnlyDart [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OnlyDart}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.bindingsdenylist/bindings_denylist.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/bindings_denylist.test.fidl;l=19)*
+*Defined in [fidl.test.bindingsdenylist/bindings_denylist.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/bindings_denylist.test.fidl;l=17)*
 
 
 
@@ -62,10 +64,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### OnlyRust {#OnlyRust}
+### OnlyRust  {#OnlyRust data-text="OnlyRust"}
 
 
-*Defined in [fidl.test.bindingsdenylist/bindings_denylist.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/bindings_denylist.test.fidl;l=28)*
+*Defined in [fidl.test.bindingsdenylist/bindings_denylist.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/bindings_denylist.test.fidl;l=25)*
 
 
 
@@ -77,8 +79,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### OnlyLlcpp {#OnlyLlcpp}
-*Defined in [fidl.test.bindingsdenylist/bindings_denylist.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/bindings_denylist.test.fidl;l=32)*
+### OnlyLlcpp [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#OnlyLlcpp data-text="OnlyLlcpp"}
+*Defined in [fidl.test.bindingsdenylist/bindings_denylist.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/bindings_denylist.test.fidl;l=28)*
 
 
 <table>
@@ -94,10 +96,10 @@ Type: <code>uint32</code>
 
 ## **BITS**
 
-### OnlySyzkaller {#OnlySyzkaller}
+### OnlySyzkaller [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OnlySyzkaller}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.bindingsdenylist/bindings_denylist.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/bindings_denylist.test.fidl;l=14)*
+*Defined in [fidl.test.bindingsdenylist/bindings_denylist.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/bindings_denylist.test.fidl;l=12)*
 
 
 
@@ -114,7 +116,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="AllBindings">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/bindings_denylist.test.fidl;l=11">AllBindings</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/bindings_denylist.test.fidl;l=9">AllBindings</a></td>
             <td>
                     <code>0</code>
                 </td>

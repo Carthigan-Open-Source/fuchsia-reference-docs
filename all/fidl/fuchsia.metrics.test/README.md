@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.metrics.test
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## MetricEventLoggerQuerier {#MetricEventLoggerQuerier}
-*Defined in [fuchsia.metrics.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics.test/query.test.fidl;l=25)*
+*Defined in [fuchsia.metrics.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics.test/query.test.fidl;l=23)*
 
 <p>LoggerQuerier provides a way to query mock metrics services to check that
 clients of metrics are logging events as expected.</p>
@@ -19,7 +21,7 @@ given <code>project_id</code>.</p>
 Notably, it does <em>not</em> create a new logger with <code>project_id</code> if one
 does not already exist.</p>
 
-#### Request
+#### Request {#MetricEventLoggerQuerier.ResetLogger_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -48,7 +50,7 @@ after the first N events.</p>
 events are logged with that method, enabling tests to synchronize
 without sleeps or timeouts.</p>
 
-#### Request
+#### Request {#MetricEventLoggerQuerier.WatchLogs_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -64,7 +66,7 @@ without sleeps or timeouts.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MetricEventLoggerQuerier.WatchLogs_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -87,10 +89,10 @@ without sleeps or timeouts.</p>
 
 ## **ENUMS**
 
-### LogMethod {#LogMethod}
+### LogMethod [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LogMethod}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.metrics.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics.test/query.test.fidl;l=14)*
+*Defined in [fuchsia.metrics.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics.test/query.test.fidl;l=12)*
 
 <p>This is currently not exhaustive.</p>
 
@@ -130,7 +132,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_QUERY_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics.test/query.test.fidl;l=11">MAX_QUERY_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics.test/query.test.fidl;l=9">MAX_QUERY_LENGTH</a></td>
             <td>
                     <code>64</code>
                 </td>

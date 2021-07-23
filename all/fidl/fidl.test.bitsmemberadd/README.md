@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.bitsmemberadd
@@ -15,10 +17,10 @@
 
 ## **BITS**
 
-### Flags {#Flags}
+### Flags [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Flags}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.bitsmemberadd/step_00_before.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/bits-member-add/fidl/step_00_before.test.fidl;l=8)*
+*Defined in [fidl.test.bitsmemberadd/step_00_before.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/bits-member-add/fidl/step_00_before.test.fidl;l=7)*
 
 
 
@@ -33,10 +35,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Flags {#Flags}
+### Flags [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Flags}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.bitsmemberadd/step_01_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/bits-member-add/fidl/step_01_after.test.fidl;l=8)*
+*Defined in [fidl.test.bitsmemberadd/step_01_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/bits-member-add/fidl/step_01_after.test.fidl;l=7)*
 
 
 

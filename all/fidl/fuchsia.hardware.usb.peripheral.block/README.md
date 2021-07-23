@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.usb.peripheral.block
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.usb.peripheral.block/usb-peripheral-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.peripheral.block/usb-peripheral-block.fidl;l=14)*
+*Defined in [fuchsia.hardware.usb.peripheral.block/usb-peripheral-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.peripheral.block/usb-peripheral-block.fidl;l=12)*
 
 <p>Represents a simulated USB block device whose cache can be controlled.
 This allows for integration testing of USB mass storage devices
@@ -19,13 +21,13 @@ of the call. Calling it when the device is connected will result in undefined be
 Disabling this cache will cause any writes to be written immediately to non-volatile storage
 before returning to the caller.</p>
 
-#### Request
+#### Request {#Device.DisableWritebackCache_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.DisableWritebackCache_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -42,13 +44,13 @@ to be disconnected at the time of the call. Calling it when the device is connec
 will result in undefined behavior.
 All writes will be buffered until a BLOCK_OP_FLUSH is received.</p>
 
-#### Request
+#### Request {#Device.EnableWritebackCache_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.EnableWritebackCache_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -68,7 +70,7 @@ host. If set to false, the writeback caching capabilities will NOT be reported.
 This can be used to test host drivers to ensure that they respond properly
 when the device does not report its caching capabilities.</p>
 
-#### Request
+#### Request {#Device.SetWritebackCacheReported_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -79,7 +81,7 @@ when the device does not report its caching capabilities.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SetWritebackCacheReported_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

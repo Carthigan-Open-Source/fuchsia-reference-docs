@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.netemul.internal
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## NetworkDeviceInstance {#NetworkDeviceInstance}
-*Defined in [fuchsia.netemul.internal/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/internal.fidl;l=18)*
+*Defined in [fuchsia.netemul.internal/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/internal.fidl;l=16)*
 
 <p>A Network Device instance which also implements <code>fuchsia.device/Controller</code>.</p>
 <p>Netemul's network devices implement this protocol instead of just
@@ -22,7 +24,7 @@ and <code>fuchsia.device/Controller</code> are served on the same channel.</p>
 shared object for the driver e.g. &quot;fvm.so&quot;. A full path can be specified but this is
 deprecated.</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.Bind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -33,7 +35,7 @@ deprecated.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.Bind_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -47,7 +49,7 @@ deprecated.</p>
 
 <p>Configure autosuspend of device to this deepest sleep state.</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.ConfigureAutoSuspend_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -63,7 +65,7 @@ deprecated.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.ConfigureAutoSuspend_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -80,13 +82,13 @@ out_state is the state_id published via GetDevicePerformanceStates.
 If the device is in non-working state, this will be the performance
 state that the device will be in, after it is resumed.</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.GetCurrentPerformanceState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.GetCurrentPerformanceState_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -103,7 +105,7 @@ state that the device will be in, after it is resumed.</p>
 <li>request <code>device</code> device handle.</li>
 </ul>
 
-#### Request
+#### Request {#NetworkDeviceInstance.GetDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -119,13 +121,13 @@ state that the device will be in, after it is resumed.</p>
 
 <p>Return the name of the device</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.GetDeviceName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.GetDeviceName_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -140,13 +142,13 @@ state that the device will be in, after it is resumed.</p>
 <p>Gets the device performance states. Used by the system wide power manager
 to manage power for this device.</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.GetDevicePerformanceStates_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.GetDevicePerformanceStates_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -166,13 +168,13 @@ to manage power for this device.</p>
 <p>Gets the device power capabilities. Used by the system wide power manager
 to manage power for this device.</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.GetDevicePowerCaps_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.GetDevicePowerCaps_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -186,13 +188,13 @@ to manage power for this device.</p>
 
 <p>Return the current logging flags for this device's driver</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.GetDriverLogFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.GetDriverLogFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -211,13 +213,13 @@ to manage power for this device.</p>
 
 <p>Return the name of the driver managing this the device</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.GetDriverName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.GetDriverName_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -236,13 +238,13 @@ to manage power for this device.</p>
 
 <p>Get an event for monitoring device conditions (see <code>DEVICE_SIGNAL_*</code> constants)</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.GetEventHandle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.GetEventHandle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -262,13 +264,13 @@ to manage power for this device.</p>
 <p>Get the mapping between system power states to device power states. Used by the system
 wide power manager to manage power for this device.</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.GetPowerStateMapping_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.GetPowerStateMapping_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -282,13 +284,13 @@ wide power manager to manage power for this device.</p>
 
 <p>Return the topological path for this device</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.GetTopologicalPath_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.GetTopologicalPath_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -305,7 +307,7 @@ requested driver. If the driver is empty, it will autobind.
 The Rebind will not return until the bind completes. The name is the same as for the Bind
 call.</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.Rebind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -316,7 +318,7 @@ call.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.Rebind_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -342,13 +344,13 @@ performance state the device is in.</p>
 provided by the driver. The out_power_state and out_perf_state do not mean anything
 in this case.</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.Resume_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.Resume_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -375,7 +377,7 @@ The <code>hook_wait_time</code> is the time that the driver expects to take for
 each device hook in nanoseconds.
 Returns whether the driver passed the compatibility check.</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.RunCompatibilityTests_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -386,7 +388,7 @@ Returns whether the driver passed the compatibility check.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.RunCompatibilityTests_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -401,13 +403,13 @@ Returns whether the driver passed the compatibility check.</p>
 <p>Disconnect this device and allow its parent to be bound again.
 This may not complete before it returns.</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.ScheduleUnbind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.ScheduleUnbind_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -423,7 +425,7 @@ This may not complete before it returns.</p>
 Each set bit in <code>clear_flags</code> will be cleared in the log flags state.
 Each set bit in <code>set_flags</code> will then be set in the log flags state.</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.SetDriverLogFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -439,7 +441,7 @@ Each set bit in <code>set_flags</code> will then be set in the log flags state.<
         </tr></table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.SetDriverLogFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -463,7 +465,7 @@ requested_state successfully. out_state will be same as requested_state.
 Returns error status, if switching to the requested_state was unsuccessful. out_state
 is the state that the device is currently in.</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.SetPerformanceState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -474,7 +476,7 @@ is the state that the device is currently in.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.SetPerformanceState_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -496,7 +498,7 @@ state.
 On success, the out_state is same as requested_state.
 On failure, the out_state is the state the device is currently in.</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.Suspend_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -507,7 +509,7 @@ On failure, the out_state is the state the device is currently in.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.Suspend_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -527,13 +529,13 @@ On failure, the out_state is the state the device is currently in.</p>
 <p>This api will unbind all the children of this device synchronously.
 This will avoid watching for device removal by the clients.</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.UnbindChildren_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.UnbindChildren_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -548,7 +550,7 @@ This will avoid watching for device removal by the clients.</p>
 <p>Updates the mapping between system power states to device power states. Used by the system
 wide power manager to manage power for this device</p>
 
-#### Request
+#### Request {#NetworkDeviceInstance.UpdatePowerStateMapping_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -559,7 +561,7 @@ wide power manager to manage power for this device</p>
         </tr></table>
 
 
-#### Response
+#### Response {#NetworkDeviceInstance.UpdatePowerStateMapping_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # benchmarkfidlresult
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### ErrorSyntaxResponse {#ErrorSyntaxResponse}
-*Defined in [benchmarkfidlresult/benchmarkfidlresult_result.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlresult_result.test.fidl;l=10)*
+### ErrorSyntaxResponse  {#ErrorSyntaxResponse data-text="ErrorSyntaxResponse"}
+*Defined in [benchmarkfidlresult/benchmarkfidlresult_result.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlresult_result.test.fidl;l=8)*
 
 
 
@@ -65,8 +67,8 @@
         </tr>
 </table>
 
-### ErrorSyntaxResultStruct {#ErrorSyntaxResultStruct}
-*Defined in [benchmarkfidlresult/benchmarkfidlresult_result.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlresult_result.test.fidl;l=26)*
+### ErrorSyntaxResultStruct  {#ErrorSyntaxResultStruct data-text="ErrorSyntaxResultStruct"}
+*Defined in [benchmarkfidlresult/benchmarkfidlresult_result.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlresult_result.test.fidl;l=24)*
 
 
 
@@ -89,8 +91,8 @@
 
 ## **UNIONS**
 
-### ErrorSyntaxResult {#ErrorSyntaxResult}
-*Defined in [benchmarkfidlresult/benchmarkfidlresult_result.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlresult_result.test.fidl;l=21)*
+### ErrorSyntaxResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ErrorSyntaxResult data-text="ErrorSyntaxResult"}
+*Defined in [benchmarkfidlresult/benchmarkfidlresult_result.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlresult_result.test.fidl;l=19)*
 
 
 <table>

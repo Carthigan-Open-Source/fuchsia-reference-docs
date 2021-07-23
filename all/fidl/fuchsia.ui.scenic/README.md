@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.scenic
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## Scenic {#Scenic}
-*Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=51)*
+*Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=49)*
 
 
 ### CreateSession {#Scenic.CreateSession}
 
 <p>Create a new Session, which is the primary way to interact with Scenic.</p>
 
-#### Request
+#### Request {#Scenic.CreateSession_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -38,7 +40,7 @@ The <code>view_focuser</code>'s client is coupled to the requested <code>session
 this coupling acts as a security boundary: the ViewRef used as the basis
 for authority by <code>view_focuser</code> must come from <code>session</code>.</p>
 
-#### Request
+#### Request {#Scenic.CreateSession2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -71,7 +73,7 @@ with existing (pre-compiled) clients.</p>
 <p>The response acknowledges the request to create a Session, but actual
 creation may happen later.</p>
 
-#### Request
+#### Request {#Scenic.CreateSessionT_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -82,7 +84,7 @@ creation may happen later.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Scenic.CreateSessionT_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -91,13 +93,13 @@ creation may happen later.</p>
 
 <p>Get information about the Scenic's primary display.</p>
 
-#### Request
+#### Request {#Scenic.GetDisplayInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Scenic.GetDisplayInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -112,13 +114,13 @@ creation may happen later.</p>
 <p>Gets an event signaled with displayOwnedSignal or displayNotOwnedSignal
 when display ownership changes.</p>
 
-#### Request
+#### Request {#Scenic.GetDisplayOwnershipEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Scenic.GetDisplayOwnershipEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -133,13 +135,13 @@ when display ownership changes.</p>
 <p>Take a screenshot and return the data in <code>img_data</code>. <code>img_data</code> will
 not contain BGRA data if <code>success</code> is false.</p>
 
-#### Request
+#### Request {#Scenic.TakeScreenshot_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Scenic.TakeScreenshot_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -155,7 +157,7 @@ not contain BGRA data if <code>success</code> is false.</p>
         </tr></table>
 
 ## Session {#Session}
-*Defined in [fuchsia.ui.scenic/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=55)*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=53)*
 
 <p>Client use Sessions to interact with a Scenic instance by enqueuing commands
 that create or modify resources.</p>
@@ -166,7 +168,7 @@ that create or modify resources.</p>
 to be garbage collected as soon as it is no longer referenced by any resources.</p>
 <p>Only <code>buffer_id</code> that have been previously registered and not yet deregistered are valid.</p>
 
-#### Request
+#### Request {#Session.DeregisterBufferCollection_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -181,7 +183,7 @@ to be garbage collected as soon as it is no longer referenced by any resources.<
 ### Enqueue {#Session.Enqueue}
 
 
-#### Request
+#### Request {#Session.Enqueue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -200,7 +202,7 @@ presented simultaenously, and are therefore no longer in flight.</p>
 
 
 
-#### Response
+#### Response {#Session.OnFramePresented_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -294,7 +296,7 @@ acquire-fence.</p>
 access to memory (and other external resources).  Any modification to
 resources made via the Session API are automatically synchronized.</p>
 
-#### Request
+#### Request {#Session.Present_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -315,7 +317,7 @@ resources made via the Session API are automatically synchronized.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Session.Present_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -345,7 +347,7 @@ closed.</p>
 <p>See <code>Present2Args</code> documentation above for more detailed information on
 what arguments are passed in and their role.</p>
 
-#### Request
+#### Request {#Session.Present2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -356,7 +358,7 @@ what arguments are passed in and their role.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Session.Present2_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -374,7 +376,7 @@ collection's VMOs is created, e.g. an Image2.</p>
 <p>A value of 0 for the <code>buffer_id</code> is invalid. All other values are valid as long as they
 are not currently in use.</p>
 
-#### Request
+#### Request {#Session.RegisterBufferCollection_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -402,7 +404,7 @@ displayed at a given <code>presentation_time</code>, they should aim to have all
 <code>requested_prediction_span</code>, up to a limit.</p>
 <p>A value of 0 is guaranteed to give at least one future presentation info.</p>
 
-#### Request
+#### Request {#Session.RequestPresentationTimes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -413,7 +415,7 @@ displayed at a given <code>presentation_time</code>, they should aim to have all
         </tr></table>
 
 
-#### Response
+#### Response {#Session.RequestPresentationTimes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -428,7 +430,7 @@ displayed at a given <code>presentation_time</code>, they should aim to have all
 <p>Set an optional debug name for the session. The debug name will be
 output in things such as logging and trace events.</p>
 
-#### Request
+#### Request {#Session.SetDebugName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -441,7 +443,7 @@ output in things such as logging and trace events.</p>
 
 
 ## SessionListener {#SessionListener}
-*Defined in [fuchsia.ui.scenic/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=232)*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=252)*
 
 <p>Listens for events which occur within the session.</p>
 
@@ -449,7 +451,7 @@ output in things such as logging and trace events.</p>
 
 <p>Called when an error has occurred and the session will be torn down.</p>
 
-#### Request
+#### Request {#SessionListener.OnScenicError_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -466,7 +468,7 @@ output in things such as logging and trace events.</p>
 <p>Called to deliver a batch of one or more events to the listener.
 Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 
-#### Request
+#### Request {#SessionListener.OnScenicEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -479,7 +481,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 
 
 ## Snapshot {#Snapshot}
-*Defined in [fuchsia.ui.scenic/snapshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/snapshot.fidl;l=10)*
+*Defined in [fuchsia.ui.scenic/snapshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/snapshot.fidl;l=8)*
 
 <p>Defines an interface to take view snapshots.</p>
 
@@ -487,8 +489,8 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 
 ## **STRUCTS**
 
-### ScreenshotData {#ScreenshotData}
-*Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=18)*
+### ScreenshotData [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ScreenshotData data-text="ScreenshotData"}
+*Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=16)*
 
 <p>Scenic.TakeScreenshot() returns a raw BGRA formatted image in
 sRGB color space and with a non-linear transfer function in this
@@ -519,10 +521,10 @@ struct.</p>
 
 ## **TABLES**
 
-### Present2Args {#Present2Args}
+### Present2Args [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Present2Args data-text="Present2Args"}
 
 
-*Defined in [fuchsia.ui.scenic/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=14)*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=12)*
 
 <p>Arguments passed into Present2(). Note that every argument is mandatory.</p>
 
@@ -585,10 +587,10 @@ least one future time.</p>
 </td>
         </tr></table>
 
-### SessionEndpoints {#SessionEndpoints}
+### SessionEndpoints [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SessionEndpoints data-text="SessionEndpoints"}
 
 
-*Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=24)*
+*Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=22)*
 
 <p>The protocol endpoints used in creating a Scenic Session.</p>
 
@@ -655,8 +657,8 @@ Optional.</p>
 
 ## **UNIONS**
 
-### Command {#Command}
-*Defined in [fuchsia.ui.scenic/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/commands.fidl;l=12)*
+### Command [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Command data-text="Command"}
+*Defined in [fuchsia.ui.scenic/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/commands.fidl;l=10)*
 
 
 <table>
@@ -686,8 +688,8 @@ Optional.</p>
             <td></td>
         </tr></table>
 
-### Event {#Event}
-*Defined in [fuchsia.ui.scenic/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/events.fidl;l=11)*
+### Event [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Event data-text="Event"}
+*Defined in [fuchsia.ui.scenic/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/events.fidl;l=9)*
 
 
 <table>
@@ -719,7 +721,7 @@ Optional.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="displayNotOwnedSignal">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=94">displayNotOwnedSignal</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=107">displayNotOwnedSignal</a></td>
             <td>
                     <code>16777216</code>
                 </td>
@@ -727,7 +729,7 @@ Optional.</p>
             <td></td>
         </tr>
     <tr id="displayOwnedSignal">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=93">displayOwnedSignal</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=106">displayOwnedSignal</a></td>
             <td>
                     <code>33554432</code>
                 </td>

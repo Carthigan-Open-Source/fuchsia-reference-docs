@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.bluetooth.rfcomm.test
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## RfcommTest {#RfcommTest}
-*Defined in [fuchsia.bluetooth.rfcomm.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.rfcomm.test/test.fidl;l=24)*
+*Defined in [fuchsia.bluetooth.rfcomm.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.rfcomm.test/test.fidl;l=22)*
 
 <p>Provides additional methods to initiate RFCOMM protocol behavior. These methods
 are strictly for testing.</p>
@@ -19,7 +21,7 @@ are strictly for testing.</p>
 <li>request <code>id</code> is the unique identifier associated with the connected RFCOMM peer.</li>
 </ul>
 
-#### Request
+#### Request {#RfcommTest.Disconnect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -41,7 +43,7 @@ are strictly for testing.</p>
 <li>request <code>status</code> is the status of the line.</li>
 </ul>
 
-#### Request
+#### Request {#RfcommTest.RemoteLineStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -71,10 +73,10 @@ are strictly for testing.</p>
 
 ## **ENUMS**
 
-### Status {#Status}
+### Status [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Status}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.rfcomm.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.rfcomm.test/test.fidl;l=14)*
+*Defined in [fuchsia.bluetooth.rfcomm.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.rfcomm.test/test.fidl;l=12)*
 
 <p>The status of the line.</p>
 <p>These are defined in GSM 07.10 Section 5.4.6.3.10.</p>

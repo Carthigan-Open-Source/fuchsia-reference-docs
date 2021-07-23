@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.dangerous.union.names.upper2
@@ -7,7 +9,7 @@
 
 ## **STRUCTS**
 
-### membertype {#membertype}
+### membertype  {#membertype data-text="membertype"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=6)*
 
 
@@ -24,7 +26,7 @@
 
 ## **UNIONS**
 
-### ALIGNAS {#ALIGNAS}
+### ALIGNAS [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ALIGNAS data-text="ALIGNAS"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=7)*
 
 
@@ -37,7 +39,7 @@
             <td></td>
         </tr></table>
 
-### AS {#AS}
+### AS [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AS data-text="AS"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=8)*
 
 
@@ -50,7 +52,7 @@
             <td></td>
         </tr></table>
 
-### ATOMIC_CANCEL {#ATOMIC_CANCEL}
+### ATOMIC_CANCEL [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ATOMIC_CANCEL data-text="ATOMIC_CANCEL"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=9)*
 
 
@@ -63,7 +65,7 @@
             <td></td>
         </tr></table>
 
-### AWAIT {#AWAIT}
+### AWAIT [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AWAIT data-text="AWAIT"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=10)*
 
 
@@ -76,7 +78,7 @@
             <td></td>
         </tr></table>
 
-### BOOL {#BOOL}
+### BOOL [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BOOL data-text="BOOL"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=11)*
 
 
@@ -89,7 +91,7 @@
             <td></td>
         </tr></table>
 
-### CASE {#CASE}
+### CASE [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#CASE data-text="CASE"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=12)*
 
 
@@ -102,7 +104,7 @@
             <td></td>
         </tr></table>
 
-### CHAR16_T {#CHAR16_T}
+### CHAR16_T [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#CHAR16_T data-text="CHAR16_T"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=13)*
 
 
@@ -115,7 +117,7 @@
             <td></td>
         </tr></table>
 
-### COMPL {#COMPL}
+### COMPL [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#COMPL data-text="COMPL"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=15)*
 
 
@@ -128,7 +130,7 @@
             <td></td>
         </tr></table>
 
-### CONSTEXPR {#CONSTEXPR}
+### CONSTEXPR [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#CONSTEXPR data-text="CONSTEXPR"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=16)*
 
 
@@ -141,7 +143,7 @@
             <td></td>
         </tr></table>
 
-### CO_AWAIT {#CO_AWAIT}
+### CO_AWAIT [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#CO_AWAIT data-text="CO_AWAIT"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=14)*
 
 
@@ -154,7 +156,7 @@
             <td></td>
         </tr></table>
 
-### CRATE {#CRATE}
+### CRATE [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#CRATE data-text="CRATE"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=17)*
 
 
@@ -167,7 +169,7 @@
             <td></td>
         </tr></table>
 
-### DEFAULT {#DEFAULT}
+### DEFAULT [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DEFAULT data-text="DEFAULT"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=18)*
 
 
@@ -180,7 +182,7 @@
             <td></td>
         </tr></table>
 
-### DO {#DO}
+### DO [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DO data-text="DO"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=19)*
 
 
@@ -193,7 +195,7 @@
             <td></td>
         </tr></table>
 
-### DangerousMembers {#DangerousMembers}
+### DangerousMembers [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DangerousMembers data-text="DangerousMembers"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=62)*
 
 
@@ -530,7 +532,7 @@
             <td></td>
         </tr></table>
 
-### ELSE {#ELSE}
+### ELSE [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ELSE data-text="ELSE"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=20)*
 
 
@@ -543,7 +545,7 @@
             <td></td>
         </tr></table>
 
-### ENUM {#ENUM}
+### ENUM [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ENUM data-text="ENUM"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=21)*
 
 
@@ -556,7 +558,7 @@
             <td></td>
         </tr></table>
 
-### EXPORT {#EXPORT}
+### EXPORT [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#EXPORT data-text="EXPORT"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=22)*
 
 
@@ -569,7 +571,7 @@
             <td></td>
         </tr></table>
 
-### FACTORY {#FACTORY}
+### FACTORY [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FACTORY data-text="FACTORY"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=23)*
 
 
@@ -582,7 +584,7 @@
             <td></td>
         </tr></table>
 
-### FINAL {#FINAL}
+### FINAL [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FINAL data-text="FINAL"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=24)*
 
 
@@ -595,7 +597,7 @@
             <td></td>
         </tr></table>
 
-### FOR {#FOR}
+### FOR [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FOR data-text="FOR"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=25)*
 
 
@@ -608,7 +610,7 @@
             <td></td>
         </tr></table>
 
-### FUTURE {#FUTURE}
+### FUTURE [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FUTURE data-text="FUTURE"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=26)*
 
 
@@ -621,7 +623,7 @@
             <td></td>
         </tr></table>
 
-### GOTO {#GOTO}
+### GOTO [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#GOTO data-text="GOTO"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=27)*
 
 
@@ -634,7 +636,7 @@
             <td></td>
         </tr></table>
 
-### IMPL {#IMPL}
+### IMPL [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#IMPL data-text="IMPL"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=28)*
 
 
@@ -647,7 +649,7 @@
             <td></td>
         </tr></table>
 
-### INDEX {#INDEX}
+### INDEX [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#INDEX data-text="INDEX"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=29)*
 
 
@@ -660,7 +662,7 @@
             <td></td>
         </tr></table>
 
-### INT32 {#INT32}
+### INT32 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#INT32 data-text="INT32"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=30)*
 
 
@@ -673,7 +675,7 @@
             <td></td>
         </tr></table>
 
-### INTERNAL_TAG {#INTERNAL_TAG}
+### INTERNAL_TAG [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#INTERNAL_TAG data-text="INTERNAL_TAG"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=31)*
 
 
@@ -686,7 +688,7 @@
             <td></td>
         </tr></table>
 
-### LIBRARY {#LIBRARY}
+### LIBRARY [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LIBRARY data-text="LIBRARY"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=32)*
 
 
@@ -699,7 +701,7 @@
             <td></td>
         </tr></table>
 
-### MACRO {#MACRO}
+### MACRO [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#MACRO data-text="MACRO"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=33)*
 
 
@@ -712,7 +714,7 @@
             <td></td>
         </tr></table>
 
-### MOD {#MOD}
+### MOD [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#MOD data-text="MOD"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=34)*
 
 
@@ -725,7 +727,7 @@
             <td></td>
         </tr></table>
 
-### MUTABLE {#MUTABLE}
+### MUTABLE [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#MUTABLE data-text="MUTABLE"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=35)*
 
 
@@ -738,7 +740,7 @@
             <td></td>
         </tr></table>
 
-### NOT_EQ {#NOT_EQ}
+### NOT_EQ [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#NOT_EQ data-text="NOT_EQ"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=37)*
 
 
@@ -751,7 +753,7 @@
             <td></td>
         </tr></table>
 
-### NO_SUCH_METHOD {#NO_SUCH_METHOD}
+### NO_SUCH_METHOD [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#NO_SUCH_METHOD data-text="NO_SUCH_METHOD"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=36)*
 
 
@@ -764,7 +766,7 @@
             <td></td>
         </tr></table>
 
-### OBJECT {#OBJECT}
+### OBJECT [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#OBJECT data-text="OBJECT"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=38)*
 
 
@@ -777,7 +779,7 @@
             <td></td>
         </tr></table>
 
-### ON_OPEN {#ON_OPEN}
+### ON_OPEN [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ON_OPEN data-text="ON_OPEN"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=39)*
 
 
@@ -790,7 +792,7 @@
             <td></td>
         </tr></table>
 
-### OR_EQ {#OR_EQ}
+### OR_EQ [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#OR_EQ data-text="OR_EQ"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=40)*
 
 
@@ -803,7 +805,7 @@
             <td></td>
         </tr></table>
 
-### PRIV {#PRIV}
+### PRIV [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PRIV data-text="PRIV"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=41)*
 
 
@@ -816,7 +818,7 @@
             <td></td>
         </tr></table>
 
-### PROXY {#PROXY}
+### PROXY [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PROXY data-text="PROXY"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=42)*
 
 
@@ -829,7 +831,7 @@
             <td></td>
         </tr></table>
 
-### RANGE {#RANGE}
+### RANGE [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RANGE data-text="RANGE"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=43)*
 
 
@@ -842,7 +844,7 @@
             <td></td>
         </tr></table>
 
-### REQUIRES {#REQUIRES}
+### REQUIRES [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#REQUIRES data-text="REQUIRES"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=44)*
 
 
@@ -855,7 +857,7 @@
             <td></td>
         </tr></table>
 
-### RHS {#RHS}
+### RHS [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RHS data-text="RHS"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=45)*
 
 
@@ -868,7 +870,7 @@
             <td></td>
         </tr></table>
 
-### SELF {#SELF}
+### SELF [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SELF data-text="SELF"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=46)*
 
 
@@ -881,7 +883,7 @@
             <td></td>
         </tr></table>
 
-### SHORT {#SHORT}
+### SHORT [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SHORT data-text="SHORT"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=47)*
 
 
@@ -894,7 +896,7 @@
             <td></td>
         </tr></table>
 
-### STATIC {#STATIC}
+### STATIC [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#STATIC data-text="STATIC"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=48)*
 
 
@@ -907,7 +909,7 @@
             <td></td>
         </tr></table>
 
-### STRING {#STRING}
+### STRING [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#STRING data-text="STRING"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=49)*
 
 
@@ -920,7 +922,7 @@
             <td></td>
         </tr></table>
 
-### SWITCH {#SWITCH}
+### SWITCH [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SWITCH data-text="SWITCH"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=50)*
 
 
@@ -933,7 +935,7 @@
             <td></td>
         </tr></table>
 
-### THREAD_LOCAL {#THREAD_LOCAL}
+### THREAD_LOCAL [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#THREAD_LOCAL data-text="THREAD_LOCAL"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=51)*
 
 
@@ -946,7 +948,7 @@
             <td></td>
         </tr></table>
 
-### TRY {#TRY}
+### TRY [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TRY data-text="TRY"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=52)*
 
 
@@ -959,7 +961,7 @@
             <td></td>
         </tr></table>
 
-### TYPENAME {#TYPENAME}
+### TYPENAME [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TYPENAME data-text="TYPENAME"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=53)*
 
 
@@ -972,7 +974,7 @@
             <td></td>
         </tr></table>
 
-### UINT64 {#UINT64}
+### UINT64 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UINT64 data-text="UINT64"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=54)*
 
 
@@ -985,7 +987,7 @@
             <td></td>
         </tr></table>
 
-### UNKNOWN_BYTES {#UNKNOWN_BYTES}
+### UNKNOWN_BYTES [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UNKNOWN_BYTES data-text="UNKNOWN_BYTES"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=55)*
 
 
@@ -998,7 +1000,7 @@
             <td></td>
         </tr></table>
 
-### UNSIZED {#UNSIZED}
+### UNSIZED [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UNSIZED data-text="UNSIZED"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=56)*
 
 
@@ -1011,7 +1013,7 @@
             <td></td>
         </tr></table>
 
-### VALUE_OF {#VALUE_OF}
+### VALUE_OF [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#VALUE_OF data-text="VALUE_OF"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=57)*
 
 
@@ -1024,7 +1026,7 @@
             <td></td>
         </tr></table>
 
-### VEC {#VEC}
+### VEC [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#VEC data-text="VEC"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=58)*
 
 
@@ -1037,7 +1039,7 @@
             <td></td>
         </tr></table>
 
-### WCHAR_T {#WCHAR_T}
+### WCHAR_T [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#WCHAR_T data-text="WCHAR_T"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=59)*
 
 
@@ -1050,7 +1052,7 @@
             <td></td>
         </tr></table>
 
-### WITH {#WITH}
+### WITH [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#WITH data-text="WITH"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=60)*
 
 
@@ -1063,7 +1065,7 @@
             <td></td>
         </tr></table>
 
-### YIELD {#YIELD}
+### YIELD [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#YIELD data-text="YIELD"}
 *Defined in [fidl.test.dangerous.union.names.upper2/fidl.test.dangerous.union.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.upper2.test.fidl;l=61)*
 
 

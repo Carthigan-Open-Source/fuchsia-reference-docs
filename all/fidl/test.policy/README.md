@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # test.policy
@@ -6,19 +8,19 @@
 ## **PROTOCOLS**
 
 ## Access {#Access}
-*Defined in [test.policy/policy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/security_policy/capability_allowlist/policy.test.fidl;l=21)*
+*Defined in [test.policy/policy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/security_policy/capability_allowlist/policy.test.fidl;l=23)*
 
 
 ### AccessRestrictedDirectory {#Access.AccessRestrictedDirectory}
 
 
-#### Request
+#### Request {#Access.AccessRestrictedDirectory_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Access.AccessRestrictedDirectory_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -31,13 +33,13 @@
 ### AccessRestrictedProtocol {#Access.AccessRestrictedProtocol}
 
 
-#### Request
+#### Request {#Access.AccessRestrictedProtocol_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Access.AccessRestrictedProtocol_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -50,13 +52,13 @@
 ### AccessUnrestrictedDirectory {#Access.AccessUnrestrictedDirectory}
 
 
-#### Request
+#### Request {#Access.AccessUnrestrictedDirectory_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Access.AccessUnrestrictedDirectory_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -69,13 +71,13 @@
 ### AccessUnrestrictedProtocol {#Access.AccessUnrestrictedProtocol}
 
 
-#### Request
+#### Request {#Access.AccessUnrestrictedProtocol_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Access.AccessUnrestrictedProtocol_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -86,13 +88,13 @@
         </tr></table>
 
 ## ExitController {#ExitController}
-*Defined in [test.policy/policy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/security_policy/main_process_critical/policy.test.fidl;l=9)*
+*Defined in [test.policy/policy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/security_policy/main_process_critical/policy.test.fidl;l=7)*
 
 
 ### Exit {#ExitController.Exit}
 
 
-#### Request
+#### Request {#ExitController.Exit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -105,13 +107,13 @@
 
 
 ## ProtectedOperations {#ProtectedOperations}
-*Defined in [test.policy/policy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/security_policy/ambient_mark_vmo_exec/policy.test.fidl;l=11)*
+*Defined in [test.policy/policy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/security_policy/ambient_mark_vmo_exec/policy.test.fidl;l=9)*
 
 
 ### AmbientReplaceAsExecutable {#ProtectedOperations.AmbientReplaceAsExecutable}
 
 
-#### Request
+#### Request {#ProtectedOperations.AmbientReplaceAsExecutable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -122,7 +124,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ProtectedOperations.AmbientReplaceAsExecutable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -133,19 +135,19 @@
         </tr></table>
 
 ## Restricted {#Restricted}
-*Defined in [test.policy/policy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/security_policy/capability_allowlist/policy.test.fidl;l=9)*
+*Defined in [test.policy/policy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/security_policy/capability_allowlist/policy.test.fidl;l=7)*
 
 
 ### GetRestricted {#Restricted.GetRestricted}
 
 
-#### Request
+#### Request {#Restricted.GetRestricted_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Restricted.GetRestricted_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -162,13 +164,13 @@
 ### GetUnrestricted {#Unrestricted.GetUnrestricted}
 
 
-#### Request
+#### Request {#Unrestricted.GetUnrestricted_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Unrestricted.GetUnrestricted_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -182,7 +184,7 @@
 
 ## **STRUCTS**
 
-### ProtectedOperations_AmbientReplaceAsExecutable_Response {#ProtectedOperations_AmbientReplaceAsExecutable_Response}
+### ProtectedOperations_AmbientReplaceAsExecutable_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProtectedOperations_AmbientReplaceAsExecutable_Response data-text="ProtectedOperations_AmbientReplaceAsExecutable_Response"}
 *Defined in [test.policy/policy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/security_policy/ambient_mark_vmo_exec/policy.test.fidl;l=14)*
 
 
@@ -206,7 +208,7 @@
 
 ## **UNIONS**
 
-### ProtectedOperations_AmbientReplaceAsExecutable_Result {#ProtectedOperations_AmbientReplaceAsExecutable_Result}
+### ProtectedOperations_AmbientReplaceAsExecutable_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProtectedOperations_AmbientReplaceAsExecutable_Result data-text="ProtectedOperations_AmbientReplaceAsExecutable_Result"}
 *Defined in [test.policy/policy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/security_policy/ambient_mark_vmo_exec/policy.test.fidl;l=14)*
 
 

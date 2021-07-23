@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.storage.metrics
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### CallStat {#CallStat}
-*Defined in [fuchsia.storage.metrics/storage-metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.metrics/storage-metrics.fidl;l=43)*
+### CallStat  {#CallStat data-text="CallStat"}
+*Defined in [fuchsia.storage.metrics/storage-metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.metrics/storage-metrics.fidl;l=41)*
 
 
 
@@ -35,8 +37,8 @@ numbers.</p>
         </tr>
 </table>
 
-### CallStatRaw {#CallStatRaw}
-*Defined in [fuchsia.storage.metrics/storage-metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.metrics/storage-metrics.fidl;l=12)*
+### CallStatRaw  {#CallStatRaw data-text="CallStatRaw"}
+*Defined in [fuchsia.storage.metrics/storage-metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.metrics/storage-metrics.fidl;l=10)*
 
 <p>Stats for calls. These stats track completed calls - they may or may not have
 succeeded. Unless specified otherwise , time units are in nanoseconds and
@@ -100,8 +102,8 @@ caller.</p>
         </tr>
 </table>
 
-### FsMetrics {#FsMetrics}
-*Defined in [fuchsia.storage.metrics/storage-metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.metrics/storage-metrics.fidl;l=54)*
+### FsMetrics  {#FsMetrics data-text="FsMetrics"}
+*Defined in [fuchsia.storage.metrics/storage-metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.metrics/storage-metrics.fidl;l=52)*
 
 
 

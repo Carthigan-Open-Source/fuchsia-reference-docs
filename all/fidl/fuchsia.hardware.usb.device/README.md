@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.usb.device
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.usb.device/usb-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl;l=20)*
+*Defined in [fuchsia.hardware.usb.device/usb-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl;l=18)*
 
 
 ### GetConfiguration {#Device.GetConfiguration}
 
 <p>Returns the device's current configuration.</p>
 
-#### Request
+#### Request {#Device.GetConfiguration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetConfiguration_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -33,7 +35,7 @@
 
 <p>Returns the device's USB configuration descriptor for the given configuration.</p>
 
-#### Request
+#### Request {#Device.GetConfigurationDescriptor_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -44,7 +46,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Device.GetConfigurationDescriptor_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -63,7 +65,7 @@
 
 <p>Returns the total size of the USB configuration descriptor for the given configuration.</p>
 
-#### Request
+#### Request {#Device.GetConfigurationDescriptorSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -74,7 +76,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Device.GetConfigurationDescriptorSize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -93,13 +95,13 @@
 
 <p>Returns the device's USB device descriptor.</p>
 
-#### Request
+#### Request {#Device.GetDeviceDescriptor_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetDeviceDescriptor_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -114,13 +116,13 @@
 <p>Returns an implementation specific device ID for a USB device.
 For informational purposes only.</p>
 
-#### Request
+#### Request {#Device.GetDeviceId_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetDeviceId_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -134,13 +136,13 @@ For informational purposes only.</p>
 
 <p>Returns the speed of the USB device as a usb_speed_t value.</p>
 
-#### Request
+#### Request {#Device.GetDeviceSpeed_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetDeviceSpeed_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -155,13 +157,13 @@ For informational purposes only.</p>
 <p>Returns the implementation specific device ID for the hub that a USB device is connected to.
 For informational purposes only.</p>
 
-#### Request
+#### Request {#Device.GetHubDeviceId_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetHubDeviceId_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -188,7 +190,7 @@ language ID table.</p>
 <p>The worst case size for a UTF-8 encoded string descriptor payload should be
 378 bytes (126 UTF-16 code units with a worst case expansion factor of 3)</p>
 
-#### Request
+#### Request {#Device.GetStringDescriptor_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -204,7 +206,7 @@ language ID table.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.GetStringDescriptor_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -228,7 +230,7 @@ language ID table.</p>
 
 <p>Sets the device's current configuration.</p>
 
-#### Request
+#### Request {#Device.SetConfiguration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -239,7 +241,7 @@ language ID table.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SetConfiguration_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -253,7 +255,7 @@ language ID table.</p>
 
 <p>Selects an alternate setting for an interface on a USB device.</p>
 
-#### Request
+#### Request {#Device.SetInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -269,7 +271,7 @@ language ID table.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SetInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -297,7 +299,7 @@ language ID table.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEVICE_DESC_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl;l=11">DEVICE_DESC_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl;l=9">DEVICE_DESC_SIZE</a></td>
             <td>
                     <code>18</code>
                 </td>
@@ -306,7 +308,7 @@ language ID table.</p>
 </td>
         </tr>
     <tr id="MAX_CONFIG_DESC_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl;l=14">MAX_CONFIG_DESC_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl;l=12">MAX_CONFIG_DESC_SIZE</a></td>
             <td>
                     <code>65536</code>
                 </td>
@@ -315,7 +317,7 @@ language ID table.</p>
 </td>
         </tr>
     <tr id="MAX_STRING_DESC_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl;l=17">MAX_STRING_DESC_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl;l=15">MAX_STRING_DESC_SIZE</a></td>
             <td>
                     <code>384</code>
                 </td>

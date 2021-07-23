@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # conformance
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### ArrayOfHandles {#ArrayOfHandles}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=18)*
+### ArrayOfHandles [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ArrayOfHandles data-text="ArrayOfHandles"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=16)*
 
 
 
@@ -23,8 +25,8 @@
         </tr>
 </table>
 
-### ArrayOfOptionalHandles {#ArrayOfOptionalHandles}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=22)*
+### ArrayOfOptionalHandles [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ArrayOfOptionalHandles data-text="ArrayOfOptionalHandles"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=20)*
 
 
 
@@ -39,8 +41,8 @@
         </tr>
 </table>
 
-### ArrayOfVectorOfEventInStructWithDefaultRights {#ArrayOfVectorOfEventInStructWithDefaultRights}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=123)*
+### ArrayOfVectorOfEventInStructWithDefaultRights [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ArrayOfVectorOfEventInStructWithDefaultRights data-text="ArrayOfVectorOfEventInStructWithDefaultRights"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=121)*
 
 
 
@@ -55,8 +57,8 @@
         </tr>
 </table>
 
-### ArrayOfVectorOfEventInStructWithReducedRights {#ArrayOfVectorOfEventInStructWithReducedRights}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=83)*
+### ArrayOfVectorOfEventInStructWithReducedRights [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ArrayOfVectorOfEventInStructWithReducedRights data-text="ArrayOfVectorOfEventInStructWithReducedRights"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=81)*
 
 
 
@@ -71,8 +73,8 @@
         </tr>
 </table>
 
-### ArrayOfVectorOfEventInTableWithDefaultRightsStruct {#ArrayOfVectorOfEventInTableWithDefaultRightsStruct}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=135)*
+### ArrayOfVectorOfEventInTableWithDefaultRightsStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ArrayOfVectorOfEventInTableWithDefaultRightsStruct data-text="ArrayOfVectorOfEventInTableWithDefaultRightsStruct"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=133)*
 
 
 
@@ -87,8 +89,8 @@
         </tr>
 </table>
 
-### ArrayOfVectorOfEventInTableWithReducedRightsStruct {#ArrayOfVectorOfEventInTableWithReducedRightsStruct}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=95)*
+### ArrayOfVectorOfEventInTableWithReducedRightsStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ArrayOfVectorOfEventInTableWithReducedRightsStruct data-text="ArrayOfVectorOfEventInTableWithReducedRightsStruct"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=93)*
 
 
 
@@ -103,8 +105,8 @@
         </tr>
 </table>
 
-### ArrayOfVectorOfEventInUnionWithDefaultRightsStruct {#ArrayOfVectorOfEventInUnionWithDefaultRightsStruct}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=143)*
+### ArrayOfVectorOfEventInUnionWithDefaultRightsStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ArrayOfVectorOfEventInUnionWithDefaultRightsStruct data-text="ArrayOfVectorOfEventInUnionWithDefaultRightsStruct"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=141)*
 
 
 
@@ -119,8 +121,8 @@
         </tr>
 </table>
 
-### ArrayOfVectorOfEventInUnionWithReducedRightsStruct {#ArrayOfVectorOfEventInUnionWithReducedRightsStruct}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=111)*
+### ArrayOfVectorOfEventInUnionWithReducedRightsStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ArrayOfVectorOfEventInUnionWithReducedRightsStruct data-text="ArrayOfVectorOfEventInUnionWithReducedRightsStruct"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=109)*
 
 
 
@@ -135,8 +137,8 @@
         </tr>
 </table>
 
-### ArrayStruct {#ArrayStruct}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=280)*
+### ArrayStruct  {#ArrayStruct data-text="ArrayStruct"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=277)*
 
 
 
@@ -158,8 +160,8 @@
         </tr>
 </table>
 
-### CompatTable {#CompatTable}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=599)*
+### CompatTable  {#CompatTable data-text="CompatTable"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=595)*
 
 
 
@@ -181,8 +183,8 @@
         </tr>
 </table>
 
-### CreateComponentRequest {#CreateComponentRequest}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=563)*
+### CreateComponentRequest  {#CreateComponentRequest data-text="CreateComponentRequest"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=559)*
 
 
 
@@ -204,8 +206,8 @@
         </tr>
 </table>
 
-### EmptyStruct {#EmptyStruct}
-*Defined in [conformance/structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/structs.test.fidl;l=8)*
+### EmptyStruct  {#EmptyStruct data-text="EmptyStruct"}
+*Defined in [conformance/structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/structs.test.fidl;l=6)*
 
 
 
@@ -213,8 +215,8 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### EmptyStructSandwich {#EmptyStructSandwich}
-*Defined in [conformance/structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/structs.test.fidl;l=10)*
+### EmptyStructSandwich  {#EmptyStructSandwich data-text="EmptyStructSandwich"}
+*Defined in [conformance/structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/structs.test.fidl;l=8)*
 
 
 
@@ -243,8 +245,8 @@
         </tr>
 </table>
 
-### EmptyStructUnionStruct {#EmptyStructUnionStruct}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=293)*
+### EmptyStructUnionStruct  {#EmptyStructUnionStruct data-text="EmptyStructUnionStruct"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=289)*
 
 
 
@@ -259,8 +261,24 @@
         </tr>
 </table>
 
-### EventWithDefaultRights {#EventWithDefaultRights}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=75)*
+### EnvelopeInliningTestUnionStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EnvelopeInliningTestUnionStruct data-text="EnvelopeInliningTestUnionStruct"}
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=60)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnvelopeInliningTestUnionStruct.u">
+            <td><code>u</code></td>
+            <td>
+                <code><a class='link' href='#EnvelopeInliningTestUnion'>EnvelopeInliningTestUnion</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### EventWithDefaultRights [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EventWithDefaultRights data-text="EventWithDefaultRights"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=73)*
 
 
 
@@ -275,8 +293,8 @@
         </tr>
 </table>
 
-### EventWithReducedRights {#EventWithReducedRights}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=79)*
+### EventWithReducedRights [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EventWithReducedRights data-text="EventWithReducedRights"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=77)*
 
 
 
@@ -291,8 +309,8 @@
         </tr>
 </table>
 
-### FidlvizDemo {#FidlvizDemo}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=108)*
+### FidlvizDemo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FidlvizDemo data-text="FidlvizDemo"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=132)*
 
 
 
@@ -517,8 +535,8 @@
         </tr>
 </table>
 
-### FidlvizStruct1 {#FidlvizStruct1}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=152)*
+### FidlvizStruct1  {#FidlvizStruct1 data-text="FidlvizStruct1"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=176)*
 
 
 
@@ -526,8 +544,8 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### FidlvizStruct2 {#FidlvizStruct2}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=155)*
+### FidlvizStruct2  {#FidlvizStruct2 data-text="FidlvizStruct2"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=178)*
 
 
 
@@ -542,8 +560,8 @@
         </tr>
 </table>
 
-### FileGetAttrResponse {#FileGetAttrResponse}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=47)*
+### FileGetAttrResponse  {#FileGetAttrResponse data-text="FileGetAttrResponse"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=45)*
 
 
 
@@ -565,8 +583,8 @@
         </tr>
 </table>
 
-### FiveByte {#FiveByte}
-*Defined in [conformance/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/alignment.test.fidl;l=14)*
+### FiveByte  {#FiveByte data-text="FiveByte"}
+*Defined in [conformance/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/alignment.test.fidl;l=12)*
 
 
 
@@ -588,8 +606,8 @@
         </tr>
 </table>
 
-### FiveByteInArray {#FiveByteInArray}
-*Defined in [conformance/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/alignment.test.fidl;l=43)*
+### FiveByteInArray  {#FiveByteInArray data-text="FiveByteInArray"}
+*Defined in [conformance/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/alignment.test.fidl;l=41)*
 
 
 
@@ -604,8 +622,8 @@
         </tr>
 </table>
 
-### FiveByteInStruct {#FiveByteInStruct}
-*Defined in [conformance/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/alignment.test.fidl;l=25)*
+### FiveByteInStruct  {#FiveByteInStruct data-text="FiveByteInStruct"}
+*Defined in [conformance/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/alignment.test.fidl;l=23)*
 
 
 
@@ -634,8 +652,8 @@
         </tr>
 </table>
 
-### FiveByteInVector {#FiveByteInVector}
-*Defined in [conformance/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/alignment.test.fidl;l=35)*
+### FiveByteInVector  {#FiveByteInVector data-text="FiveByteInVector"}
+*Defined in [conformance/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/alignment.test.fidl;l=33)*
 
 
 
@@ -650,8 +668,8 @@
         </tr>
 </table>
 
-### FlexibleBitsUint16Struct {#FlexibleBitsUint16Struct}
-*Defined in [conformance/bits_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_flexible.test.fidl;l=32)*
+### FlexibleBitsUint16Struct  {#FlexibleBitsUint16Struct data-text="FlexibleBitsUint16Struct"}
+*Defined in [conformance/bits_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_flexible.test.fidl;l=30)*
 
 
 
@@ -666,8 +684,8 @@
         </tr>
 </table>
 
-### FlexibleBitsUint32Struct {#FlexibleBitsUint32Struct}
-*Defined in [conformance/bits_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_flexible.test.fidl;l=36)*
+### FlexibleBitsUint32Struct  {#FlexibleBitsUint32Struct data-text="FlexibleBitsUint32Struct"}
+*Defined in [conformance/bits_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_flexible.test.fidl;l=34)*
 
 
 
@@ -682,8 +700,8 @@
         </tr>
 </table>
 
-### FlexibleBitsUint64Struct {#FlexibleBitsUint64Struct}
-*Defined in [conformance/bits_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_flexible.test.fidl;l=40)*
+### FlexibleBitsUint64Struct  {#FlexibleBitsUint64Struct data-text="FlexibleBitsUint64Struct"}
+*Defined in [conformance/bits_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_flexible.test.fidl;l=38)*
 
 
 
@@ -698,8 +716,8 @@
         </tr>
 </table>
 
-### FlexibleBitsUint8Struct {#FlexibleBitsUint8Struct}
-*Defined in [conformance/bits_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_flexible.test.fidl;l=28)*
+### FlexibleBitsUint8Struct  {#FlexibleBitsUint8Struct data-text="FlexibleBitsUint8Struct"}
+*Defined in [conformance/bits_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_flexible.test.fidl;l=26)*
 
 
 
@@ -714,8 +732,8 @@
         </tr>
 </table>
 
-### FlexibleEnumInt16Struct {#FlexibleEnumInt16Struct}
-*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=52)*
+### FlexibleEnumInt16Struct  {#FlexibleEnumInt16Struct data-text="FlexibleEnumInt16Struct"}
+*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=50)*
 
 
 
@@ -730,8 +748,8 @@
         </tr>
 </table>
 
-### FlexibleEnumInt32Struct {#FlexibleEnumInt32Struct}
-*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=56)*
+### FlexibleEnumInt32Struct  {#FlexibleEnumInt32Struct data-text="FlexibleEnumInt32Struct"}
+*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=54)*
 
 
 
@@ -746,8 +764,8 @@
         </tr>
 </table>
 
-### FlexibleEnumInt64Struct {#FlexibleEnumInt64Struct}
-*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=60)*
+### FlexibleEnumInt64Struct  {#FlexibleEnumInt64Struct data-text="FlexibleEnumInt64Struct"}
+*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=58)*
 
 
 
@@ -762,8 +780,8 @@
         </tr>
 </table>
 
-### FlexibleEnumInt8Struct {#FlexibleEnumInt8Struct}
-*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=48)*
+### FlexibleEnumInt8Struct  {#FlexibleEnumInt8Struct data-text="FlexibleEnumInt8Struct"}
+*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=46)*
 
 
 
@@ -778,8 +796,8 @@
         </tr>
 </table>
 
-### FlexibleEnumUint16Struct {#FlexibleEnumUint16Struct}
-*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=68)*
+### FlexibleEnumUint16Struct  {#FlexibleEnumUint16Struct data-text="FlexibleEnumUint16Struct"}
+*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=66)*
 
 
 
@@ -794,8 +812,8 @@
         </tr>
 </table>
 
-### FlexibleEnumUint32Struct {#FlexibleEnumUint32Struct}
-*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=72)*
+### FlexibleEnumUint32Struct  {#FlexibleEnumUint32Struct data-text="FlexibleEnumUint32Struct"}
+*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=70)*
 
 
 
@@ -810,8 +828,8 @@
         </tr>
 </table>
 
-### FlexibleEnumUint64Struct {#FlexibleEnumUint64Struct}
-*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=76)*
+### FlexibleEnumUint64Struct  {#FlexibleEnumUint64Struct data-text="FlexibleEnumUint64Struct"}
+*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=74)*
 
 
 
@@ -826,8 +844,8 @@
         </tr>
 </table>
 
-### FlexibleEnumUint8Struct {#FlexibleEnumUint8Struct}
-*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=64)*
+### FlexibleEnumUint8Struct  {#FlexibleEnumUint8Struct data-text="FlexibleEnumUint8Struct"}
+*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=62)*
 
 
 
@@ -842,8 +860,8 @@
         </tr>
 </table>
 
-### GoldenBitsStruct {#GoldenBitsStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=50)*
+### GoldenBitsStruct  {#GoldenBitsStruct data-text="GoldenBitsStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=48)*
 
 
 
@@ -858,8 +876,8 @@
         </tr>
 </table>
 
-### GoldenBoolStruct {#GoldenBoolStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=10)*
+### GoldenBoolStruct  {#GoldenBoolStruct data-text="GoldenBoolStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=8)*
 
 
 
@@ -874,8 +892,8 @@
         </tr>
 </table>
 
-### GoldenByteArrayStruct {#GoldenByteArrayStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=74)*
+### GoldenByteArrayStruct  {#GoldenByteArrayStruct data-text="GoldenByteArrayStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=72)*
 
 
 
@@ -890,8 +908,8 @@
         </tr>
 </table>
 
-### GoldenByteVectorStruct {#GoldenByteVectorStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=82)*
+### GoldenByteVectorStruct  {#GoldenByteVectorStruct data-text="GoldenByteVectorStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=80)*
 
 
 
@@ -906,8 +924,8 @@
         </tr>
 </table>
 
-### GoldenDoubleStruct {#GoldenDoubleStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=26)*
+### GoldenDoubleStruct  {#GoldenDoubleStruct data-text="GoldenDoubleStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=24)*
 
 
 
@@ -922,8 +940,8 @@
         </tr>
 </table>
 
-### GoldenEnumStruct {#GoldenEnumStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=42)*
+### GoldenEnumStruct  {#GoldenEnumStruct data-text="GoldenEnumStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=40)*
 
 
 
@@ -938,8 +956,8 @@
         </tr>
 </table>
 
-### GoldenFloatStruct {#GoldenFloatStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=22)*
+### GoldenFloatStruct  {#GoldenFloatStruct data-text="GoldenFloatStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=20)*
 
 
 
@@ -954,8 +972,8 @@
         </tr>
 </table>
 
-### GoldenHandleBasicRightsStruct {#GoldenHandleBasicRightsStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=98)*
+### GoldenHandleBasicRightsStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#GoldenHandleBasicRightsStruct data-text="GoldenHandleBasicRightsStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=96)*
 
 
 
@@ -970,8 +988,8 @@
         </tr>
 </table>
 
-### GoldenIntStruct {#GoldenIntStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=14)*
+### GoldenIntStruct  {#GoldenIntStruct data-text="GoldenIntStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=12)*
 
 
 
@@ -986,8 +1004,8 @@
         </tr>
 </table>
 
-### GoldenNullableByteVectorStruct {#GoldenNullableByteVectorStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=86)*
+### GoldenNullableByteVectorStruct  {#GoldenNullableByteVectorStruct data-text="GoldenNullableByteVectorStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=84)*
 
 
 
@@ -1002,8 +1020,8 @@
         </tr>
 </table>
 
-### GoldenNullableHandleStruct {#GoldenNullableHandleStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=102)*
+### GoldenNullableHandleStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#GoldenNullableHandleStruct data-text="GoldenNullableHandleStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=100)*
 
 
 
@@ -1018,8 +1036,8 @@
         </tr>
 </table>
 
-### GoldenNullableStringStruct {#GoldenNullableStringStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=34)*
+### GoldenNullableStringStruct  {#GoldenNullableStringStruct data-text="GoldenNullableStringStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=32)*
 
 
 
@@ -1034,8 +1052,8 @@
         </tr>
 </table>
 
-### GoldenNullableStruct {#GoldenNullableStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=94)*
+### GoldenNullableStruct  {#GoldenNullableStruct data-text="GoldenNullableStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=92)*
 
 
 
@@ -1050,8 +1068,8 @@
         </tr>
 </table>
 
-### GoldenNullableUnionStruct {#GoldenNullableUnionStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=70)*
+### GoldenNullableUnionStruct  {#GoldenNullableUnionStruct data-text="GoldenNullableUnionStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=68)*
 
 
 
@@ -1066,8 +1084,8 @@
         </tr>
 </table>
 
-### GoldenStringStruct {#GoldenStringStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=30)*
+### GoldenStringStruct  {#GoldenStringStruct data-text="GoldenStringStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=28)*
 
 
 
@@ -1082,8 +1100,8 @@
         </tr>
 </table>
 
-### GoldenStringWithMaxSize2 {#GoldenStringWithMaxSize2}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=106)*
+### GoldenStringWithMaxSize2  {#GoldenStringWithMaxSize2 data-text="GoldenStringWithMaxSize2"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=104)*
 
 
 
@@ -1098,8 +1116,8 @@
         </tr>
 </table>
 
-### GoldenStructArrayStruct {#GoldenStructArrayStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=78)*
+### GoldenStructArrayStruct  {#GoldenStructArrayStruct data-text="GoldenStructArrayStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=76)*
 
 
 
@@ -1114,8 +1132,8 @@
         </tr>
 </table>
 
-### GoldenStructVectorStruct {#GoldenStructVectorStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=90)*
+### GoldenStructVectorStruct  {#GoldenStructVectorStruct data-text="GoldenStructVectorStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=88)*
 
 
 
@@ -1130,8 +1148,8 @@
         </tr>
 </table>
 
-### GoldenTableStruct {#GoldenTableStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=58)*
+### GoldenTableStruct  {#GoldenTableStruct data-text="GoldenTableStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=56)*
 
 
 
@@ -1146,8 +1164,8 @@
         </tr>
 </table>
 
-### GoldenUintStruct {#GoldenUintStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=18)*
+### GoldenUintStruct  {#GoldenUintStruct data-text="GoldenUintStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=16)*
 
 
 
@@ -1162,8 +1180,8 @@
         </tr>
 </table>
 
-### GoldenUnionStruct {#GoldenUnionStruct}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=66)*
+### GoldenUnionStruct  {#GoldenUnionStruct data-text="GoldenUnionStruct"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=64)*
 
 
 
@@ -1178,8 +1196,8 @@
         </tr>
 </table>
 
-### Int64Struct {#Int64Struct}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=52)*
+### Int64Struct  {#Int64Struct data-text="Int64Struct"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=50)*
 
 
 
@@ -1194,8 +1212,8 @@
         </tr>
 </table>
 
-### InterfaceConfig {#InterfaceConfig}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=25)*
+### InterfaceConfig  {#InterfaceConfig data-text="InterfaceConfig"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=23)*
 
 
 
@@ -1217,8 +1235,8 @@
         </tr>
 </table>
 
-### LargeArrays {#LargeArrays}
-*Defined in [conformance/arrays_and_vectors.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/arrays_and_vectors.test.fidl;l=36)*
+### LargeArrays  {#LargeArrays data-text="LargeArrays"}
+*Defined in [conformance/arrays_and_vectors.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/arrays_and_vectors.test.fidl;l=34)*
 
 
 
@@ -1247,8 +1265,8 @@
         </tr>
 </table>
 
-### LaunchInfo {#LaunchInfo}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=552)*
+### LaunchInfo  {#LaunchInfo data-text="LaunchInfo"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=548)*
 
 
 
@@ -1305,8 +1323,8 @@
         </tr>
 </table>
 
-### Length2StringWrapper {#Length2StringWrapper}
-*Defined in [conformance/strings.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/strings.test.fidl;l=8)*
+### Length2StringWrapper  {#Length2StringWrapper data-text="Length2StringWrapper"}
+*Defined in [conformance/strings.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/strings.test.fidl;l=6)*
 
 
 
@@ -1321,8 +1339,8 @@
         </tr>
 </table>
 
-### MixedFieldsBody {#MixedFieldsBody}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=604)*
+### MixedFieldsBody  {#MixedFieldsBody data-text="MixedFieldsBody"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=600)*
 
 
 
@@ -1372,8 +1390,8 @@
         </tr>
 </table>
 
-### MixedFieldsMessage {#MixedFieldsMessage}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=613)*
+### MixedFieldsMessage  {#MixedFieldsMessage data-text="MixedFieldsMessage"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=609)*
 
 
 
@@ -1395,8 +1413,8 @@
         </tr>
 </table>
 
-### MultipleHandleSubtypes {#MultipleHandleSubtypes}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=61)*
+### MultipleHandleSubtypes [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MultipleHandleSubtypes data-text="MultipleHandleSubtypes"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=59)*
 
 
 
@@ -1425,8 +1443,8 @@
         </tr>
 </table>
 
-### MutualRecursionUnionStruct {#MutualRecursionUnionStruct}
-*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=52)*
+### MutualRecursionUnionStruct  {#MutualRecursionUnionStruct data-text="MutualRecursionUnionStruct"}
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=50)*
 
 
 
@@ -1441,8 +1459,8 @@
         </tr>
 </table>
 
-### MyBool {#MyBool}
-*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=8)*
+### MyBool  {#MyBool data-text="MyBool"}
+*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=6)*
 
 
 
@@ -1457,8 +1475,8 @@
         </tr>
 </table>
 
-### MyByte {#MyByte}
-*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=12)*
+### MyByte  {#MyByte data-text="MyByte"}
+*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=10)*
 
 
 
@@ -1473,8 +1491,8 @@
         </tr>
 </table>
 
-### MyFloat32 {#MyFloat32}
-*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=48)*
+### MyFloat32  {#MyFloat32 data-text="MyFloat32"}
+*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=46)*
 
 
 
@@ -1489,8 +1507,8 @@
         </tr>
 </table>
 
-### MyFloat64 {#MyFloat64}
-*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=52)*
+### MyFloat64  {#MyFloat64 data-text="MyFloat64"}
+*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=50)*
 
 
 
@@ -1505,8 +1523,8 @@
         </tr>
 </table>
 
-### MyInt16 {#MyInt16}
-*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=20)*
+### MyInt16  {#MyInt16 data-text="MyInt16"}
+*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=18)*
 
 
 
@@ -1521,8 +1539,8 @@
         </tr>
 </table>
 
-### MyInt32 {#MyInt32}
-*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=24)*
+### MyInt32  {#MyInt32 data-text="MyInt32"}
+*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=22)*
 
 
 
@@ -1537,8 +1555,8 @@
         </tr>
 </table>
 
-### MyInt64 {#MyInt64}
-*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=28)*
+### MyInt64  {#MyInt64 data-text="MyInt64"}
+*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=26)*
 
 
 
@@ -1553,8 +1571,8 @@
         </tr>
 </table>
 
-### MyInt8 {#MyInt8}
-*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=16)*
+### MyInt8  {#MyInt8 data-text="MyInt8"}
+*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=14)*
 
 
 
@@ -1569,8 +1587,8 @@
         </tr>
 </table>
 
-### MyUint16 {#MyUint16}
-*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=36)*
+### MyUint16  {#MyUint16 data-text="MyUint16"}
+*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=34)*
 
 
 
@@ -1585,8 +1603,8 @@
         </tr>
 </table>
 
-### MyUint32 {#MyUint32}
-*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=40)*
+### MyUint32  {#MyUint32 data-text="MyUint32"}
+*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=38)*
 
 
 
@@ -1601,8 +1619,8 @@
         </tr>
 </table>
 
-### MyUint64 {#MyUint64}
-*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=44)*
+### MyUint64  {#MyUint64 data-text="MyUint64"}
+*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=42)*
 
 
 
@@ -1617,8 +1635,8 @@
         </tr>
 </table>
 
-### MyUint8 {#MyUint8}
-*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=32)*
+### MyUint8  {#MyUint8 data-text="MyUint8"}
+*Defined in [conformance/primitives.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/primitives.test.fidl;l=30)*
 
 
 
@@ -1633,8 +1651,8 @@
         </tr>
 </table>
 
-### NoCodingTablesStressor {#NoCodingTablesStressor}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=301)*
+### NoCodingTablesStressor  {#NoCodingTablesStressor data-text="NoCodingTablesStressor"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=297)*
 
 
 
@@ -1740,8 +1758,8 @@
         </tr>
 </table>
 
-### NodeAttributes {#NodeAttributes}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=37)*
+### NodeAttributes  {#NodeAttributes data-text="NodeAttributes"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=35)*
 
 
 
@@ -1798,8 +1816,8 @@
         </tr>
 </table>
 
-### OutOfLinePaddingZeroed4 {#OutOfLinePaddingZeroed4}
-*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=63)*
+### OutOfLinePaddingZeroed4  {#OutOfLinePaddingZeroed4 data-text="OutOfLinePaddingZeroed4"}
+*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=61)*
 
 
 
@@ -1821,8 +1839,8 @@
         </tr>
 </table>
 
-### OutOfLinePaddingZeroed6 {#OutOfLinePaddingZeroed6}
-*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=58)*
+### OutOfLinePaddingZeroed6  {#OutOfLinePaddingZeroed6 data-text="OutOfLinePaddingZeroed6"}
+*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=56)*
 
 
 
@@ -1844,8 +1862,8 @@
         </tr>
 </table>
 
-### OutOfLinePaddingZeroed7 {#OutOfLinePaddingZeroed7}
-*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=53)*
+### OutOfLinePaddingZeroed7  {#OutOfLinePaddingZeroed7 data-text="OutOfLinePaddingZeroed7"}
+*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=51)*
 
 
 
@@ -1867,8 +1885,8 @@
         </tr>
 </table>
 
-### OutOfLineSandwich1 {#OutOfLineSandwich1}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=318)*
+### OutOfLineSandwich1  {#OutOfLineSandwich1 data-text="OutOfLineSandwich1"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=314)*
 
 
 
@@ -1897,8 +1915,8 @@
         </tr>
 </table>
 
-### OutOfLineSandwich1WithOptUnion {#OutOfLineSandwich1WithOptUnion}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=324)*
+### OutOfLineSandwich1WithOptUnion  {#OutOfLineSandwich1WithOptUnion data-text="OutOfLineSandwich1WithOptUnion"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=320)*
 
 
 
@@ -1927,8 +1945,8 @@
         </tr>
 </table>
 
-### PaddedTableStruct {#PaddedTableStruct}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=217)*
+### PaddedTableStruct  {#PaddedTableStruct data-text="PaddedTableStruct"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=215)*
 
 
 
@@ -1943,8 +1961,8 @@
         </tr>
 </table>
 
-### PaddedUnionStruct {#PaddedUnionStruct}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=207)*
+### PaddedUnionStruct  {#PaddedUnionStruct data-text="PaddedUnionStruct"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=205)*
 
 
 
@@ -1959,8 +1977,8 @@
         </tr>
 </table>
 
-### PaddingBetweenFieldsInt16Int32 {#PaddingBetweenFieldsInt16Int32}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=23)*
+### PaddingBetweenFieldsInt16Int32  {#PaddingBetweenFieldsInt16Int32 data-text="PaddingBetweenFieldsInt16Int32"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=21)*
 
 
 
@@ -1982,8 +2000,8 @@
         </tr>
 </table>
 
-### PaddingBetweenFieldsInt16Int64 {#PaddingBetweenFieldsInt16Int64}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=28)*
+### PaddingBetweenFieldsInt16Int64  {#PaddingBetweenFieldsInt16Int64 data-text="PaddingBetweenFieldsInt16Int64"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=26)*
 
 
 
@@ -2005,8 +2023,8 @@
         </tr>
 </table>
 
-### PaddingBetweenFieldsInt32Int64 {#PaddingBetweenFieldsInt32Int64}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=33)*
+### PaddingBetweenFieldsInt32Int64  {#PaddingBetweenFieldsInt32Int64 data-text="PaddingBetweenFieldsInt32Int64"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=31)*
 
 
 
@@ -2028,8 +2046,8 @@
         </tr>
 </table>
 
-### PaddingBetweenFieldsInt8Int16 {#PaddingBetweenFieldsInt8Int16}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=8)*
+### PaddingBetweenFieldsInt8Int16  {#PaddingBetweenFieldsInt8Int16 data-text="PaddingBetweenFieldsInt8Int16"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=6)*
 
 
 
@@ -2051,8 +2069,8 @@
         </tr>
 </table>
 
-### PaddingBetweenFieldsInt8Int32 {#PaddingBetweenFieldsInt8Int32}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=13)*
+### PaddingBetweenFieldsInt8Int32  {#PaddingBetweenFieldsInt8Int32 data-text="PaddingBetweenFieldsInt8Int32"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=11)*
 
 
 
@@ -2074,8 +2092,8 @@
         </tr>
 </table>
 
-### PaddingBetweenFieldsInt8Int64 {#PaddingBetweenFieldsInt8Int64}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=18)*
+### PaddingBetweenFieldsInt8Int64  {#PaddingBetweenFieldsInt8Int64 data-text="PaddingBetweenFieldsInt8Int64"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=16)*
 
 
 
@@ -2097,8 +2115,8 @@
         </tr>
 </table>
 
-### PaddingEndOfInlineObject1Byte {#PaddingEndOfInlineObject1Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=75)*
+### PaddingEndOfInlineObject1Byte  {#PaddingEndOfInlineObject1Byte data-text="PaddingEndOfInlineObject1Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=73)*
 
 
 
@@ -2113,8 +2131,8 @@
         </tr>
 </table>
 
-### PaddingEndOfInlineObject2Byte {#PaddingEndOfInlineObject2Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=79)*
+### PaddingEndOfInlineObject2Byte  {#PaddingEndOfInlineObject2Byte data-text="PaddingEndOfInlineObject2Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=77)*
 
 
 
@@ -2129,8 +2147,8 @@
         </tr>
 </table>
 
-### PaddingEndOfInlineObject3Byte {#PaddingEndOfInlineObject3Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=83)*
+### PaddingEndOfInlineObject3Byte  {#PaddingEndOfInlineObject3Byte data-text="PaddingEndOfInlineObject3Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=81)*
 
 
 
@@ -2145,8 +2163,8 @@
         </tr>
 </table>
 
-### PaddingEndOfInlineObject4Byte {#PaddingEndOfInlineObject4Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=87)*
+### PaddingEndOfInlineObject4Byte  {#PaddingEndOfInlineObject4Byte data-text="PaddingEndOfInlineObject4Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=85)*
 
 
 
@@ -2161,8 +2179,8 @@
         </tr>
 </table>
 
-### PaddingEndOfInlineObject5Byte {#PaddingEndOfInlineObject5Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=91)*
+### PaddingEndOfInlineObject5Byte  {#PaddingEndOfInlineObject5Byte data-text="PaddingEndOfInlineObject5Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=89)*
 
 
 
@@ -2177,8 +2195,8 @@
         </tr>
 </table>
 
-### PaddingEndOfInlineObject6Byte {#PaddingEndOfInlineObject6Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=95)*
+### PaddingEndOfInlineObject6Byte  {#PaddingEndOfInlineObject6Byte data-text="PaddingEndOfInlineObject6Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=93)*
 
 
 
@@ -2193,8 +2211,8 @@
         </tr>
 </table>
 
-### PaddingEndOfInlineObject7Byte {#PaddingEndOfInlineObject7Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=99)*
+### PaddingEndOfInlineObject7Byte  {#PaddingEndOfInlineObject7Byte data-text="PaddingEndOfInlineObject7Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=97)*
 
 
 
@@ -2209,8 +2227,8 @@
         </tr>
 </table>
 
-### PaddingEndOfInlineObjectBeforeNextObject1Byte {#PaddingEndOfInlineObjectBeforeNextObject1Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=103)*
+### PaddingEndOfInlineObjectBeforeNextObject1Byte  {#PaddingEndOfInlineObjectBeforeNextObject1Byte data-text="PaddingEndOfInlineObjectBeforeNextObject1Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=101)*
 
 
 
@@ -2232,8 +2250,8 @@
         </tr>
 </table>
 
-### PaddingEndOfInlineObjectBeforeNextObject2Byte {#PaddingEndOfInlineObjectBeforeNextObject2Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=108)*
+### PaddingEndOfInlineObjectBeforeNextObject2Byte  {#PaddingEndOfInlineObjectBeforeNextObject2Byte data-text="PaddingEndOfInlineObjectBeforeNextObject2Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=106)*
 
 
 
@@ -2255,8 +2273,8 @@
         </tr>
 </table>
 
-### PaddingEndOfInlineObjectBeforeNextObject3Byte {#PaddingEndOfInlineObjectBeforeNextObject3Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=113)*
+### PaddingEndOfInlineObjectBeforeNextObject3Byte  {#PaddingEndOfInlineObjectBeforeNextObject3Byte data-text="PaddingEndOfInlineObjectBeforeNextObject3Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=111)*
 
 
 
@@ -2278,8 +2296,8 @@
         </tr>
 </table>
 
-### PaddingEndOfInlineObjectBeforeNextObject4Byte {#PaddingEndOfInlineObjectBeforeNextObject4Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=118)*
+### PaddingEndOfInlineObjectBeforeNextObject4Byte  {#PaddingEndOfInlineObjectBeforeNextObject4Byte data-text="PaddingEndOfInlineObjectBeforeNextObject4Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=116)*
 
 
 
@@ -2301,8 +2319,8 @@
         </tr>
 </table>
 
-### PaddingEndOfInlineObjectBeforeNextObject5Byte {#PaddingEndOfInlineObjectBeforeNextObject5Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=123)*
+### PaddingEndOfInlineObjectBeforeNextObject5Byte  {#PaddingEndOfInlineObjectBeforeNextObject5Byte data-text="PaddingEndOfInlineObjectBeforeNextObject5Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=121)*
 
 
 
@@ -2324,8 +2342,8 @@
         </tr>
 </table>
 
-### PaddingEndOfInlineObjectBeforeNextObject6Byte {#PaddingEndOfInlineObjectBeforeNextObject6Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=128)*
+### PaddingEndOfInlineObjectBeforeNextObject6Byte  {#PaddingEndOfInlineObjectBeforeNextObject6Byte data-text="PaddingEndOfInlineObjectBeforeNextObject6Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=126)*
 
 
 
@@ -2347,8 +2365,8 @@
         </tr>
 </table>
 
-### PaddingEndOfInlineObjectBeforeNextObject7Byte {#PaddingEndOfInlineObjectBeforeNextObject7Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=133)*
+### PaddingEndOfInlineObjectBeforeNextObject7Byte  {#PaddingEndOfInlineObjectBeforeNextObject7Byte data-text="PaddingEndOfInlineObjectBeforeNextObject7Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=131)*
 
 
 
@@ -2370,8 +2388,8 @@
         </tr>
 </table>
 
-### PaddingEndOfOutOfLineObject1Byte {#PaddingEndOfOutOfLineObject1Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=138)*
+### PaddingEndOfOutOfLineObject1Byte  {#PaddingEndOfOutOfLineObject1Byte data-text="PaddingEndOfOutOfLineObject1Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=136)*
 
 
 
@@ -2386,8 +2404,8 @@
         </tr>
 </table>
 
-### PaddingEndOfOutOfLineObject2Byte {#PaddingEndOfOutOfLineObject2Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=142)*
+### PaddingEndOfOutOfLineObject2Byte  {#PaddingEndOfOutOfLineObject2Byte data-text="PaddingEndOfOutOfLineObject2Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=140)*
 
 
 
@@ -2402,8 +2420,8 @@
         </tr>
 </table>
 
-### PaddingEndOfOutOfLineObject3Byte {#PaddingEndOfOutOfLineObject3Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=146)*
+### PaddingEndOfOutOfLineObject3Byte  {#PaddingEndOfOutOfLineObject3Byte data-text="PaddingEndOfOutOfLineObject3Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=144)*
 
 
 
@@ -2418,8 +2436,8 @@
         </tr>
 </table>
 
-### PaddingEndOfOutOfLineObject4Byte {#PaddingEndOfOutOfLineObject4Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=150)*
+### PaddingEndOfOutOfLineObject4Byte  {#PaddingEndOfOutOfLineObject4Byte data-text="PaddingEndOfOutOfLineObject4Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=148)*
 
 
 
@@ -2434,8 +2452,8 @@
         </tr>
 </table>
 
-### PaddingEndOfOutOfLineObject5Byte {#PaddingEndOfOutOfLineObject5Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=154)*
+### PaddingEndOfOutOfLineObject5Byte  {#PaddingEndOfOutOfLineObject5Byte data-text="PaddingEndOfOutOfLineObject5Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=152)*
 
 
 
@@ -2450,8 +2468,8 @@
         </tr>
 </table>
 
-### PaddingEndOfOutOfLineObject6Byte {#PaddingEndOfOutOfLineObject6Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=158)*
+### PaddingEndOfOutOfLineObject6Byte  {#PaddingEndOfOutOfLineObject6Byte data-text="PaddingEndOfOutOfLineObject6Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=156)*
 
 
 
@@ -2466,8 +2484,8 @@
         </tr>
 </table>
 
-### PaddingEndOfOutOfLineObject7Byte {#PaddingEndOfOutOfLineObject7Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=162)*
+### PaddingEndOfOutOfLineObject7Byte  {#PaddingEndOfOutOfLineObject7Byte data-text="PaddingEndOfOutOfLineObject7Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=160)*
 
 
 
@@ -2482,8 +2500,8 @@
         </tr>
 </table>
 
-### PaddingInBetweenOutOfLineObjects1Byte {#PaddingInBetweenOutOfLineObjects1Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=166)*
+### PaddingInBetweenOutOfLineObjects1Byte  {#PaddingInBetweenOutOfLineObjects1Byte data-text="PaddingInBetweenOutOfLineObjects1Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=164)*
 
 
 
@@ -2505,8 +2523,8 @@
         </tr>
 </table>
 
-### PaddingInBetweenOutOfLineObjects2Byte {#PaddingInBetweenOutOfLineObjects2Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=171)*
+### PaddingInBetweenOutOfLineObjects2Byte  {#PaddingInBetweenOutOfLineObjects2Byte data-text="PaddingInBetweenOutOfLineObjects2Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=169)*
 
 
 
@@ -2528,8 +2546,8 @@
         </tr>
 </table>
 
-### PaddingInBetweenOutOfLineObjects3Byte {#PaddingInBetweenOutOfLineObjects3Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=176)*
+### PaddingInBetweenOutOfLineObjects3Byte  {#PaddingInBetweenOutOfLineObjects3Byte data-text="PaddingInBetweenOutOfLineObjects3Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=174)*
 
 
 
@@ -2551,8 +2569,8 @@
         </tr>
 </table>
 
-### PaddingInBetweenOutOfLineObjects4Byte {#PaddingInBetweenOutOfLineObjects4Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=181)*
+### PaddingInBetweenOutOfLineObjects4Byte  {#PaddingInBetweenOutOfLineObjects4Byte data-text="PaddingInBetweenOutOfLineObjects4Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=179)*
 
 
 
@@ -2574,8 +2592,8 @@
         </tr>
 </table>
 
-### PaddingInBetweenOutOfLineObjects5Byte {#PaddingInBetweenOutOfLineObjects5Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=186)*
+### PaddingInBetweenOutOfLineObjects5Byte  {#PaddingInBetweenOutOfLineObjects5Byte data-text="PaddingInBetweenOutOfLineObjects5Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=184)*
 
 
 
@@ -2597,8 +2615,8 @@
         </tr>
 </table>
 
-### PaddingInBetweenOutOfLineObjects6Byte {#PaddingInBetweenOutOfLineObjects6Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=191)*
+### PaddingInBetweenOutOfLineObjects6Byte  {#PaddingInBetweenOutOfLineObjects6Byte data-text="PaddingInBetweenOutOfLineObjects6Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=189)*
 
 
 
@@ -2620,8 +2638,8 @@
         </tr>
 </table>
 
-### PaddingInBetweenOutOfLineObjects7Byte {#PaddingInBetweenOutOfLineObjects7Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=196)*
+### PaddingInBetweenOutOfLineObjects7Byte  {#PaddingInBetweenOutOfLineObjects7Byte data-text="PaddingInBetweenOutOfLineObjects7Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=194)*
 
 
 
@@ -2643,8 +2661,8 @@
         </tr>
 </table>
 
-### Persistent1Message {#Persistent1Message}
-*Defined in [conformance/persistent.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/persistent.test.fidl;l=8)*
+### Persistent1Message  {#Persistent1Message data-text="Persistent1Message"}
+*Defined in [conformance/persistent.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/persistent.test.fidl;l=6)*
 
 
 
@@ -2666,8 +2684,8 @@
         </tr>
 </table>
 
-### PersistentHeader {#PersistentHeader}
-*Defined in [conformance/persistent.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/persistent.test.fidl;l=13)*
+### PersistentHeader  {#PersistentHeader data-text="PersistentHeader"}
+*Defined in [conformance/persistent.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/persistent.test.fidl;l=11)*
 
 
 
@@ -2689,8 +2707,8 @@
         </tr>
 </table>
 
-### RecursiveOptionalAndTableStruct {#RecursiveOptionalAndTableStruct}
-*Defined in [conformance/recursive_depth.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/recursive_depth.test.fidl;l=30)*
+### RecursiveOptionalAndTableStruct  {#RecursiveOptionalAndTableStruct data-text="RecursiveOptionalAndTableStruct"}
+*Defined in [conformance/recursive_depth.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/recursive_depth.test.fidl;l=28)*
 
 
 
@@ -2705,8 +2723,8 @@
         </tr>
 </table>
 
-### RecursiveOptionalAndUnionStruct {#RecursiveOptionalAndUnionStruct}
-*Defined in [conformance/recursive_depth.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/recursive_depth.test.fidl;l=22)*
+### RecursiveOptionalAndUnionStruct  {#RecursiveOptionalAndUnionStruct data-text="RecursiveOptionalAndUnionStruct"}
+*Defined in [conformance/recursive_depth.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/recursive_depth.test.fidl;l=20)*
 
 
 
@@ -2721,8 +2739,8 @@
         </tr>
 </table>
 
-### RecursiveOptionalAndVectorStruct {#RecursiveOptionalAndVectorStruct}
-*Defined in [conformance/recursive_depth.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/recursive_depth.test.fidl;l=34)*
+### RecursiveOptionalAndVectorStruct  {#RecursiveOptionalAndVectorStruct data-text="RecursiveOptionalAndVectorStruct"}
+*Defined in [conformance/recursive_depth.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/recursive_depth.test.fidl;l=32)*
 
 
 
@@ -2737,8 +2755,8 @@
         </tr>
 </table>
 
-### RecursiveOptionalStruct {#RecursiveOptionalStruct}
-*Defined in [conformance/recursive_depth.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/recursive_depth.test.fidl;l=8)*
+### RecursiveOptionalStruct  {#RecursiveOptionalStruct data-text="RecursiveOptionalStruct"}
+*Defined in [conformance/recursive_depth.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/recursive_depth.test.fidl;l=6)*
 
 
 
@@ -2753,8 +2771,8 @@
         </tr>
 </table>
 
-### RecursiveOptionalStructArrayWrapper {#RecursiveOptionalStructArrayWrapper}
-*Defined in [conformance/recursive_depth.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/recursive_depth.test.fidl;l=14)*
+### RecursiveOptionalStructArrayWrapper  {#RecursiveOptionalStructArrayWrapper data-text="RecursiveOptionalStructArrayWrapper"}
+*Defined in [conformance/recursive_depth.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/recursive_depth.test.fidl;l=12)*
 
 
 
@@ -2769,8 +2787,8 @@
         </tr>
 </table>
 
-### RecursiveOptionalStructWithString {#RecursiveOptionalStructWithString}
-*Defined in [conformance/recursive_depth.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/recursive_depth.test.fidl;l=38)*
+### RecursiveOptionalStructWithString  {#RecursiveOptionalStructWithString data-text="RecursiveOptionalStructWithString"}
+*Defined in [conformance/recursive_depth.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/recursive_depth.test.fidl;l=36)*
 
 
 
@@ -2792,8 +2810,8 @@
         </tr>
 </table>
 
-### RecursiveVectorUnionStruct {#RecursiveVectorUnionStruct}
-*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=42)*
+### RecursiveVectorUnionStruct  {#RecursiveVectorUnionStruct data-text="RecursiveVectorUnionStruct"}
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=40)*
 
 
 
@@ -2808,8 +2826,8 @@
         </tr>
 </table>
 
-### Regression1 {#Regression1}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=152)*
+### Regression1  {#Regression1 data-text="Regression1"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=150)*
 
 
 
@@ -2859,8 +2877,8 @@
         </tr>
 </table>
 
-### Regression10V1 {#Regression10V1}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=497)*
+### Regression10V1  {#Regression10V1 data-text="Regression10V1"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=493)*
 
 
 
@@ -2875,8 +2893,8 @@
         </tr>
 </table>
 
-### Regression10V2 {#Regression10V2}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=501)*
+### Regression10V2  {#Regression10V2 data-text="Regression10V2"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=497)*
 
 
 
@@ -2891,8 +2909,8 @@
         </tr>
 </table>
 
-### Regression10V3 {#Regression10V3}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=505)*
+### Regression10V3  {#Regression10V3 data-text="Regression10V3"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=501)*
 
 
 
@@ -2907,8 +2925,8 @@
         </tr>
 </table>
 
-### Regression11 {#Regression11}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=515)*
+### Regression11  {#Regression11 data-text="Regression11"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=511)*
 
 
 
@@ -2923,8 +2941,8 @@
         </tr>
 </table>
 
-### Regression2 {#Regression2}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=161)*
+### Regression2  {#Regression2 data-text="Regression2"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=159)*
 
 
 
@@ -2946,8 +2964,8 @@
         </tr>
 </table>
 
-### Regression3 {#Regression3}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=166)*
+### Regression3  {#Regression3 data-text="Regression3"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=164)*
 
 
 
@@ -2962,8 +2980,8 @@
         </tr>
 </table>
 
-### Regression4 {#Regression4}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=331)*
+### Regression4  {#Regression4 data-text="Regression4"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=327)*
 
 
 
@@ -3020,8 +3038,8 @@
         </tr>
 </table>
 
-### Regression5 {#Regression5}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=350)*
+### Regression5  {#Regression5 data-text="Regression5"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=346)*
 
 
 
@@ -3071,8 +3089,8 @@
         </tr>
 </table>
 
-### Regression6 {#Regression6}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=371)*
+### Regression6  {#Regression6 data-text="Regression6"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=367)*
 
 
 
@@ -3122,8 +3140,8 @@
         </tr>
 </table>
 
-### Regression7TableUnionXUnion {#Regression7TableUnionXUnion}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=411)*
+### Regression7TableUnionXUnion  {#Regression7TableUnionXUnion data-text="Regression7TableUnionXUnion"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=407)*
 
 
 
@@ -3138,8 +3156,8 @@
         </tr>
 </table>
 
-### Regression8OptUnionSize12Align4 {#Regression8OptUnionSize12Align4}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=415)*
+### Regression8OptUnionSize12Align4  {#Regression8OptUnionSize12Align4 data-text="Regression8OptUnionSize12Align4"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=411)*
 
 
 
@@ -3168,8 +3186,8 @@
         </tr>
 </table>
 
-### Regression8TableWithUnionSize12Align4 {#Regression8TableWithUnionSize12Align4}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=433)*
+### Regression8TableWithUnionSize12Align4  {#Regression8TableWithUnionSize12Align4 data-text="Regression8TableWithUnionSize12Align4"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=429)*
 
 
 
@@ -3184,8 +3202,8 @@
         </tr>
 </table>
 
-### Regression8VectorOfOptUnionSize12Align4 {#Regression8VectorOfOptUnionSize12Align4}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=421)*
+### Regression8VectorOfOptUnionSize12Align4  {#Regression8VectorOfOptUnionSize12Align4 data-text="Regression8VectorOfOptUnionSize12Align4"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=417)*
 
 
 
@@ -3200,8 +3218,8 @@
         </tr>
 </table>
 
-### Regression9Message {#Regression9Message}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=467)*
+### Regression9Message  {#Regression9Message data-text="Regression9Message"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=463)*
 
 
 
@@ -3223,8 +3241,8 @@
         </tr>
 </table>
 
-### Regression9Value {#Regression9Value}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=456)*
+### Regression9Value  {#Regression9Value data-text="Regression9Value"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=452)*
 
 
 
@@ -3246,8 +3264,8 @@
         </tr>
 </table>
 
-### ReservedFieldTableStruct {#ReservedFieldTableStruct}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=71)*
+### ReservedFieldTableStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ReservedFieldTableStruct data-text="ReservedFieldTableStruct"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=69)*
 
 
 
@@ -3262,8 +3280,8 @@
         </tr>
 </table>
 
-### ReverseOrdinalUnionStruct {#ReverseOrdinalUnionStruct}
-*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=32)*
+### ReverseOrdinalUnionStruct  {#ReverseOrdinalUnionStruct data-text="ReverseOrdinalUnionStruct"}
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=30)*
 
 
 
@@ -3278,8 +3296,8 @@
         </tr>
 </table>
 
-### Sandwich1 {#Sandwich1}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=40)*
+### Sandwich1  {#Sandwich1 data-text="Sandwich1"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=38)*
 
 
 
@@ -3308,8 +3326,8 @@
         </tr>
 </table>
 
-### Sandwich1Message {#Sandwich1Message}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=46)*
+### Sandwich1Message  {#Sandwich1Message data-text="Sandwich1Message"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=44)*
 
 
 
@@ -3331,8 +3349,8 @@
         </tr>
 </table>
 
-### Sandwich1WithOptUnion {#Sandwich1WithOptUnion}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=51)*
+### Sandwich1WithOptUnion  {#Sandwich1WithOptUnion data-text="Sandwich1WithOptUnion"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=49)*
 
 
 
@@ -3361,8 +3379,8 @@
         </tr>
 </table>
 
-### Sandwich2 {#Sandwich2}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=57)*
+### Sandwich2  {#Sandwich2 data-text="Sandwich2"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=55)*
 
 
 
@@ -3391,8 +3409,8 @@
         </tr>
 </table>
 
-### Sandwich3 {#Sandwich3}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=63)*
+### Sandwich3  {#Sandwich3 data-text="Sandwich3"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=61)*
 
 
 
@@ -3421,8 +3439,8 @@
         </tr>
 </table>
 
-### Sandwich4 {#Sandwich4}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=76)*
+### Sandwich4  {#Sandwich4 data-text="Sandwich4"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=74)*
 
 
 
@@ -3451,8 +3469,8 @@
         </tr>
 </table>
 
-### Sandwich4Align8 {#Sandwich4Align8}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=519)*
+### Sandwich4Align8  {#Sandwich4Align8 data-text="Sandwich4Align8"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=515)*
 
 
 
@@ -3474,8 +3492,8 @@
         </tr>
 </table>
 
-### Sandwich4Align8WithPointer {#Sandwich4Align8WithPointer}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=524)*
+### Sandwich4Align8WithPointer  {#Sandwich4Align8WithPointer data-text="Sandwich4Align8WithPointer"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=520)*
 
 
 
@@ -3497,8 +3515,8 @@
         </tr>
 </table>
 
-### Sandwich4Message {#Sandwich4Message}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=82)*
+### Sandwich4Message  {#Sandwich4Message data-text="Sandwich4Message"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=80)*
 
 
 
@@ -3520,8 +3538,8 @@
         </tr>
 </table>
 
-### Sandwich5 {#Sandwich5}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=95)*
+### Sandwich5  {#Sandwich5 data-text="Sandwich5"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=93)*
 
 
 
@@ -3550,8 +3568,8 @@
         </tr>
 </table>
 
-### Sandwich5Message {#Sandwich5Message}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=101)*
+### Sandwich5Message  {#Sandwich5Message data-text="Sandwich5Message"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=99)*
 
 
 
@@ -3573,8 +3591,8 @@
         </tr>
 </table>
 
-### Sandwich6 {#Sandwich6}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=128)*
+### Sandwich6  {#Sandwich6 data-text="Sandwich6"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=126)*
 
 
 
@@ -3603,8 +3621,8 @@
         </tr>
 </table>
 
-### Sandwich7 {#Sandwich7}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=134)*
+### Sandwich7  {#Sandwich7 data-text="Sandwich7"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=132)*
 
 
 
@@ -3633,8 +3651,8 @@
         </tr>
 </table>
 
-### Sandwich7Message {#Sandwich7Message}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=140)*
+### Sandwich7Message  {#Sandwich7Message data-text="Sandwich7Message"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=138)*
 
 
 
@@ -3656,8 +3674,8 @@
         </tr>
 </table>
 
-### Sandwich8 {#Sandwich8}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=146)*
+### Sandwich8  {#Sandwich8 data-text="Sandwich8"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=144)*
 
 
 
@@ -3686,8 +3704,8 @@
         </tr>
 </table>
 
-### Sandwich9 {#Sandwich9}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=534)*
+### Sandwich9  {#Sandwich9 data-text="Sandwich9"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=530)*
 
 
 
@@ -3716,8 +3734,8 @@
         </tr>
 </table>
 
-### SimpleTableArrayStruct {#SimpleTableArrayStruct}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=544)*
+### SimpleTableArrayStruct  {#SimpleTableArrayStruct data-text="SimpleTableArrayStruct"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=540)*
 
 
 
@@ -3732,8 +3750,8 @@
         </tr>
 </table>
 
-### SimpleTableThenUint64 {#SimpleTableThenUint64}
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=39)*
+### SimpleTableThenUint64  {#SimpleTableThenUint64 data-text="SimpleTableThenUint64"}
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=36)*
 
 
 
@@ -3755,8 +3773,8 @@
         </tr>
 </table>
 
-### SingleHandle {#SingleHandle}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=10)*
+### SingleHandle [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SingleHandle data-text="SingleHandle"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=8)*
 
 
 
@@ -3771,8 +3789,8 @@
         </tr>
 </table>
 
-### SingleOptionalHandle {#SingleOptionalHandle}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=14)*
+### SingleOptionalHandle [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SingleOptionalHandle data-text="SingleOptionalHandle"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=12)*
 
 
 
@@ -3787,8 +3805,8 @@
         </tr>
 </table>
 
-### SingleVariantUnionStruct {#SingleVariantUnionStruct}
-*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=20)*
+### SingleVariantUnionStruct  {#SingleVariantUnionStruct data-text="SingleVariantUnionStruct"}
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=18)*
 
 
 
@@ -3803,8 +3821,8 @@
         </tr>
 </table>
 
-### Size5Alignment1 {#Size5Alignment1}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=249)*
+### Size5Alignment1  {#Size5Alignment1 data-text="Size5Alignment1"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=246)*
 
 
 
@@ -3819,8 +3837,8 @@
         </tr>
 </table>
 
-### Size5Alignment1Array {#Size5Alignment1Array}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=266)*
+### Size5Alignment1Array  {#Size5Alignment1Array data-text="Size5Alignment1Array"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=263)*
 
 
 
@@ -3835,8 +3853,8 @@
         </tr>
 </table>
 
-### Size5Alignment1Vector {#Size5Alignment1Vector}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=258)*
+### Size5Alignment1Vector  {#Size5Alignment1Vector data-text="Size5Alignment1Vector"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=255)*
 
 
 
@@ -3851,8 +3869,8 @@
         </tr>
 </table>
 
-### Size5Alignment4 {#Size5Alignment4}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=253)*
+### Size5Alignment4  {#Size5Alignment4 data-text="Size5Alignment4"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=250)*
 
 
 
@@ -3874,8 +3892,8 @@
         </tr>
 </table>
 
-### Size5Alignment4Array {#Size5Alignment4Array}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=270)*
+### Size5Alignment4Array  {#Size5Alignment4Array data-text="Size5Alignment4Array"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=267)*
 
 
 
@@ -3890,8 +3908,8 @@
         </tr>
 </table>
 
-### Size5Alignment4Vector {#Size5Alignment4Vector}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=262)*
+### Size5Alignment4Vector  {#Size5Alignment4Vector data-text="Size5Alignment4Vector"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=259)*
 
 
 
@@ -3906,8 +3924,8 @@
         </tr>
 </table>
 
-### Size8Align8 {#Size8Align8}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=297)*
+### Size8Align8  {#Size8Align8 data-text="Size8Align8"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=293)*
 
 
 
@@ -3922,8 +3940,8 @@
         </tr>
 </table>
 
-### StrictBitsUint16Struct {#StrictBitsUint16Struct}
-*Defined in [conformance/bits_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_strict.test.fidl;l=32)*
+### StrictBitsUint16Struct  {#StrictBitsUint16Struct data-text="StrictBitsUint16Struct"}
+*Defined in [conformance/bits_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_strict.test.fidl;l=30)*
 
 
 
@@ -3938,8 +3956,8 @@
         </tr>
 </table>
 
-### StrictBitsUint32Struct {#StrictBitsUint32Struct}
-*Defined in [conformance/bits_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_strict.test.fidl;l=36)*
+### StrictBitsUint32Struct  {#StrictBitsUint32Struct data-text="StrictBitsUint32Struct"}
+*Defined in [conformance/bits_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_strict.test.fidl;l=34)*
 
 
 
@@ -3954,8 +3972,8 @@
         </tr>
 </table>
 
-### StrictBitsUint64Struct {#StrictBitsUint64Struct}
-*Defined in [conformance/bits_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_strict.test.fidl;l=40)*
+### StrictBitsUint64Struct  {#StrictBitsUint64Struct data-text="StrictBitsUint64Struct"}
+*Defined in [conformance/bits_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_strict.test.fidl;l=38)*
 
 
 
@@ -3970,8 +3988,8 @@
         </tr>
 </table>
 
-### StrictBitsUint8Struct {#StrictBitsUint8Struct}
-*Defined in [conformance/bits_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_strict.test.fidl;l=28)*
+### StrictBitsUint8Struct  {#StrictBitsUint8Struct data-text="StrictBitsUint8Struct"}
+*Defined in [conformance/bits_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_strict.test.fidl;l=26)*
 
 
 
@@ -3986,8 +4004,8 @@
         </tr>
 </table>
 
-### StrictEnumInt16Struct {#StrictEnumInt16Struct}
-*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=52)*
+### StrictEnumInt16Struct  {#StrictEnumInt16Struct data-text="StrictEnumInt16Struct"}
+*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=50)*
 
 
 
@@ -4002,8 +4020,8 @@
         </tr>
 </table>
 
-### StrictEnumInt32Struct {#StrictEnumInt32Struct}
-*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=56)*
+### StrictEnumInt32Struct  {#StrictEnumInt32Struct data-text="StrictEnumInt32Struct"}
+*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=54)*
 
 
 
@@ -4018,8 +4036,8 @@
         </tr>
 </table>
 
-### StrictEnumInt64Struct {#StrictEnumInt64Struct}
-*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=60)*
+### StrictEnumInt64Struct  {#StrictEnumInt64Struct data-text="StrictEnumInt64Struct"}
+*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=58)*
 
 
 
@@ -4034,8 +4052,8 @@
         </tr>
 </table>
 
-### StrictEnumInt8Struct {#StrictEnumInt8Struct}
-*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=48)*
+### StrictEnumInt8Struct  {#StrictEnumInt8Struct data-text="StrictEnumInt8Struct"}
+*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=46)*
 
 
 
@@ -4050,8 +4068,8 @@
         </tr>
 </table>
 
-### StrictEnumUint16Struct {#StrictEnumUint16Struct}
-*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=68)*
+### StrictEnumUint16Struct  {#StrictEnumUint16Struct data-text="StrictEnumUint16Struct"}
+*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=66)*
 
 
 
@@ -4066,8 +4084,8 @@
         </tr>
 </table>
 
-### StrictEnumUint32Struct {#StrictEnumUint32Struct}
-*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=72)*
+### StrictEnumUint32Struct  {#StrictEnumUint32Struct data-text="StrictEnumUint32Struct"}
+*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=70)*
 
 
 
@@ -4082,8 +4100,8 @@
         </tr>
 </table>
 
-### StrictEnumUint64Struct {#StrictEnumUint64Struct}
-*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=76)*
+### StrictEnumUint64Struct  {#StrictEnumUint64Struct data-text="StrictEnumUint64Struct"}
+*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=74)*
 
 
 
@@ -4098,8 +4116,8 @@
         </tr>
 </table>
 
-### StrictEnumUint8Struct {#StrictEnumUint8Struct}
-*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=64)*
+### StrictEnumUint8Struct  {#StrictEnumUint8Struct data-text="StrictEnumUint8Struct"}
+*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=62)*
 
 
 
@@ -4114,8 +4132,8 @@
         </tr>
 </table>
 
-### StringUnionStruct {#StringUnionStruct}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=442)*
+### StringUnionStruct  {#StringUnionStruct data-text="StringUnionStruct"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=438)*
 
 
 
@@ -4137,8 +4155,8 @@
         </tr>
 </table>
 
-### StringUnionStructWrapper {#StringUnionStructWrapper}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=447)*
+### StringUnionStructWrapper  {#StringUnionStructWrapper data-text="StringUnionStructWrapper"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=443)*
 
 
 
@@ -4153,8 +4171,8 @@
         </tr>
 </table>
 
-### StringUnionStructWrapperResponse {#StringUnionStructWrapperResponse}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=451)*
+### StringUnionStructWrapperResponse  {#StringUnionStructWrapperResponse data-text="StringUnionStructWrapperResponse"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=447)*
 
 
 
@@ -4176,8 +4194,8 @@
         </tr>
 </table>
 
-### StringUnionVector {#StringUnionVector}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=548)*
+### StringUnionVector  {#StringUnionVector data-text="StringUnionVector"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=544)*
 
 
 
@@ -4192,8 +4210,8 @@
         </tr>
 </table>
 
-### StringWrapper {#StringWrapper}
-*Defined in [conformance/strings.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/strings.test.fidl;l=12)*
+### StringWrapper  {#StringWrapper data-text="StringWrapper"}
+*Defined in [conformance/strings.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/strings.test.fidl;l=10)*
 
 
 
@@ -4208,8 +4226,8 @@
         </tr>
 </table>
 
-### Struct1Byte {#Struct1Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=38)*
+### Struct1Byte  {#Struct1Byte data-text="Struct1Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=36)*
 
 
 
@@ -4224,8 +4242,8 @@
         </tr>
 </table>
 
-### Struct2Byte {#Struct2Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=42)*
+### Struct2Byte  {#Struct2Byte data-text="Struct2Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=40)*
 
 
 
@@ -4240,8 +4258,8 @@
         </tr>
 </table>
 
-### Struct3Byte {#Struct3Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=46)*
+### Struct3Byte  {#Struct3Byte data-text="Struct3Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=44)*
 
 
 
@@ -4263,8 +4281,8 @@
         </tr>
 </table>
 
-### Struct4Byte {#Struct4Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=51)*
+### Struct4Byte  {#Struct4Byte data-text="Struct4Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=49)*
 
 
 
@@ -4279,8 +4297,8 @@
         </tr>
 </table>
 
-### Struct5Byte {#Struct5Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=55)*
+### Struct5Byte  {#Struct5Byte data-text="Struct5Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=53)*
 
 
 
@@ -4302,8 +4320,8 @@
         </tr>
 </table>
 
-### Struct6Byte {#Struct6Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=60)*
+### Struct6Byte  {#Struct6Byte data-text="Struct6Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=58)*
 
 
 
@@ -4325,8 +4343,8 @@
         </tr>
 </table>
 
-### Struct7Byte {#Struct7Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=65)*
+### Struct7Byte  {#Struct7Byte data-text="Struct7Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=63)*
 
 
 
@@ -4355,8 +4373,8 @@
         </tr>
 </table>
 
-### Struct8Byte {#Struct8Byte}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=71)*
+### Struct8Byte  {#Struct8Byte data-text="Struct8Byte"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=69)*
 
 
 
@@ -4371,8 +4389,8 @@
         </tr>
 </table>
 
-### StructOfEmptyTable {#StructOfEmptyTable}
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=11)*
+### StructOfEmptyTable  {#StructOfEmptyTable data-text="StructOfEmptyTable"}
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=8)*
 
 
 
@@ -4387,8 +4405,8 @@
         </tr>
 </table>
 
-### StructOfReverseOrdinalTable {#StructOfReverseOrdinalTable}
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=61)*
+### StructOfReverseOrdinalTable  {#StructOfReverseOrdinalTable data-text="StructOfReverseOrdinalTable"}
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=58)*
 
 
 
@@ -4403,8 +4421,8 @@
         </tr>
 </table>
 
-### StructOfSimpleResourceTable {#StructOfSimpleResourceTable}
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=35)*
+### StructOfSimpleResourceTable [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StructOfSimpleResourceTable data-text="StructOfSimpleResourceTable"}
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=32)*
 
 
 
@@ -4419,8 +4437,8 @@
         </tr>
 </table>
 
-### StructOfSimpleTable {#StructOfSimpleTable}
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=23)*
+### StructOfSimpleTable  {#StructOfSimpleTable data-text="StructOfSimpleTable"}
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=20)*
 
 
 
@@ -4435,8 +4453,8 @@
         </tr>
 </table>
 
-### StructOfTableWithGaps {#StructOfTableWithGaps}
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=72)*
+### StructOfTableWithGaps  {#StructOfTableWithGaps data-text="StructOfTableWithGaps"}
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=69)*
 
 
 
@@ -4451,8 +4469,8 @@
         </tr>
 </table>
 
-### StructOfTableWithStringAndVector {#StructOfTableWithStringAndVector}
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=50)*
+### StructOfTableWithStringAndVector  {#StructOfTableWithStringAndVector data-text="StructOfTableWithStringAndVector"}
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=47)*
 
 
 
@@ -4467,8 +4485,8 @@
         </tr>
 </table>
 
-### StructOfTableWithXUnion {#StructOfTableWithXUnion}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=622)*
+### StructOfTableWithXUnion  {#StructOfTableWithXUnion data-text="StructOfTableWithXUnion"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=618)*
 
 
 
@@ -4483,8 +4501,8 @@
         </tr>
 </table>
 
-### StructOfUnionOfTable {#StructOfUnionOfTable}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=583)*
+### StructOfUnionOfTable  {#StructOfUnionOfTable data-text="StructOfUnionOfTable"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=579)*
 
 
 
@@ -4499,8 +4517,8 @@
         </tr>
 </table>
 
-### StructSize16Align8 {#StructSize16Align8}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=28)*
+### StructSize16Align8  {#StructSize16Align8 data-text="StructSize16Align8"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=26)*
 
 
 
@@ -4522,8 +4540,8 @@
         </tr>
 </table>
 
-### StructSize3Align1 {#StructSize3Align1}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=106)*
+### StructSize3Align1  {#StructSize3Align1 data-text="StructSize3Align1"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=104)*
 
 
 
@@ -4538,8 +4556,8 @@
         </tr>
 </table>
 
-### StructSize3Align2 {#StructSize3Align2}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=110)*
+### StructSize3Align2  {#StructSize3Align2 data-text="StructSize3Align2"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=108)*
 
 
 
@@ -4561,8 +4579,8 @@
         </tr>
 </table>
 
-### StructWithArrays {#StructWithArrays}
-*Defined in [conformance/arrays_and_vectors.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/arrays_and_vectors.test.fidl;l=17)*
+### StructWithArrays  {#StructWithArrays data-text="StructWithArrays"}
+*Defined in [conformance/arrays_and_vectors.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/arrays_and_vectors.test.fidl;l=15)*
 
 
 
@@ -4612,8 +4630,8 @@
         </tr>
 </table>
 
-### StructWithInt {#StructWithInt}
-*Defined in [conformance/arrays_and_vectors.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/arrays_and_vectors.test.fidl;l=13)*
+### StructWithInt  {#StructWithInt data-text="StructWithInt"}
+*Defined in [conformance/arrays_and_vectors.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/arrays_and_vectors.test.fidl;l=11)*
 
 
 
@@ -4628,8 +4646,8 @@
         </tr>
 </table>
 
-### StructWithOptionals {#StructWithOptionals}
-*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=26)*
+### StructWithOptionals  {#StructWithOptionals data-text="StructWithOptionals"}
+*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=24)*
 
 
 
@@ -4686,8 +4704,8 @@
         </tr>
 </table>
 
-### StructWithVectors {#StructWithVectors}
-*Defined in [conformance/arrays_and_vectors.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/arrays_and_vectors.test.fidl;l=26)*
+### StructWithVectors  {#StructWithVectors data-text="StructWithVectors"}
+*Defined in [conformance/arrays_and_vectors.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/arrays_and_vectors.test.fidl;l=24)*
 
 
 
@@ -4744,8 +4762,8 @@
         </tr>
 </table>
 
-### Struct_Table_NoFields {#Struct_Table_NoFields}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=173)*
+### Struct_Table_NoFields  {#Struct_Table_NoFields data-text="Struct_Table_NoFields"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=170)*
 
 
 
@@ -4760,8 +4778,8 @@
         </tr>
 </table>
 
-### Struct_Table_TwoReservedFields {#Struct_Table_TwoReservedFields}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=182)*
+### Struct_Table_TwoReservedFields  {#Struct_Table_TwoReservedFields data-text="Struct_Table_TwoReservedFields"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=179)*
 
 
 
@@ -4776,8 +4794,72 @@
         </tr>
 </table>
 
-### Table_StructWithReservedSandwichStruct {#Table_StructWithReservedSandwichStruct}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=193)*
+### TableFieldInlinedHandleStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TableFieldInlinedHandleStruct data-text="TableFieldInlinedHandleStruct"}
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=85)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableFieldInlinedHandleStruct.t">
+            <td><code>t</code></td>
+            <td>
+                <code><a class='link' href='#TableFieldInlinedHandle'>TableFieldInlinedHandle</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TableFieldInlinedStruct  {#TableFieldInlinedStruct data-text="TableFieldInlinedStruct"}
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=77)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableFieldInlinedStruct.t">
+            <td><code>t</code></td>
+            <td>
+                <code><a class='link' href='#TableFieldInlined'>TableFieldInlined</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TableFieldOutOfLineStruct  {#TableFieldOutOfLineStruct data-text="TableFieldOutOfLineStruct"}
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=93)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableFieldOutOfLineStruct.t">
+            <td><code>t</code></td>
+            <td>
+                <code><a class='link' href='#TableFieldOutOfLine'>TableFieldOutOfLine</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TableFieldUnknownStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TableFieldUnknownStruct data-text="TableFieldUnknownStruct"}
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=99)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableFieldUnknownStruct.t">
+            <td><code>t</code></td>
+            <td>
+                <code><a class='link' href='#TableFieldUnknown'>TableFieldUnknown</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Table_StructWithReservedSandwichStruct  {#Table_StructWithReservedSandwichStruct data-text="Table_StructWithReservedSandwichStruct"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=190)*
 
 
 
@@ -4792,8 +4874,8 @@
         </tr>
 </table>
 
-### Table_StructWithUint32SandwichStruct {#Table_StructWithUint32SandwichStruct}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=204)*
+### Table_StructWithUint32SandwichStruct  {#Table_StructWithUint32SandwichStruct data-text="Table_StructWithUint32SandwichStruct"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=201)*
 
 
 
@@ -4808,8 +4890,8 @@
         </tr>
 </table>
 
-### Table_UnionWithVector_ReservedSandwichStruct {#Table_UnionWithVector_ReservedSandwichStruct}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=214)*
+### Table_UnionWithVector_ReservedSandwichStruct  {#Table_UnionWithVector_ReservedSandwichStruct data-text="Table_UnionWithVector_ReservedSandwichStruct"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=211)*
 
 
 
@@ -4824,8 +4906,8 @@
         </tr>
 </table>
 
-### Table_UnionWithVector_StructSandwichStruct {#Table_UnionWithVector_StructSandwichStruct}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=224)*
+### Table_UnionWithVector_StructSandwichStruct  {#Table_UnionWithVector_StructSandwichStruct data-text="Table_UnionWithVector_StructSandwichStruct"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=221)*
 
 
 
@@ -4840,8 +4922,8 @@
         </tr>
 </table>
 
-### TestAddEthernetDeviceRequest {#TestAddEthernetDeviceRequest}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=30)*
+### TestAddEthernetDeviceRequest  {#TestAddEthernetDeviceRequest data-text="TestAddEthernetDeviceRequest"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=28)*
 
 
 
@@ -4870,8 +4952,8 @@
         </tr>
 </table>
 
-### TestFlexibleResourceXUnionInStruct {#TestFlexibleResourceXUnionInStruct}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=101)*
+### TestFlexibleResourceXUnionInStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TestFlexibleResourceXUnionInStruct data-text="TestFlexibleResourceXUnionInStruct"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=109)*
 
 
 
@@ -4886,8 +4968,8 @@
         </tr>
 </table>
 
-### TestFlexibleXUnionInStruct {#TestFlexibleXUnionInStruct}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=97)*
+### TestFlexibleXUnionInStruct  {#TestFlexibleXUnionInStruct data-text="TestFlexibleXUnionInStruct"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=105)*
 
 
 
@@ -4902,8 +4984,8 @@
         </tr>
 </table>
 
-### TestInlineXUnionInStruct {#TestInlineXUnionInStruct}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=81)*
+### TestInlineXUnionInStruct  {#TestInlineXUnionInStruct data-text="TestInlineXUnionInStruct"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=85)*
 
 
 
@@ -4932,8 +5014,72 @@
         </tr>
 </table>
 
-### TestOptionalXUnionInStruct {#TestOptionalXUnionInStruct}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=87)*
+### TestOptionalFlexibleResourceXUnionInStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TestOptionalFlexibleResourceXUnionInStruct data-text="TestOptionalFlexibleResourceXUnionInStruct"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=125)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestOptionalFlexibleResourceXUnionInStruct.xu">
+            <td><code>xu</code></td>
+            <td>
+                <code><a class='link' href='#SampleResourceXUnion'>SampleResourceXUnion</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TestOptionalFlexibleXUnionInStruct  {#TestOptionalFlexibleXUnionInStruct data-text="TestOptionalFlexibleXUnionInStruct"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=121)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestOptionalFlexibleXUnionInStruct.xu">
+            <td><code>xu</code></td>
+            <td>
+                <code><a class='link' href='#SampleXUnion'>SampleXUnion</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TestOptionalStrictResourceXUnionInStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TestOptionalStrictResourceXUnionInStruct data-text="TestOptionalStrictResourceXUnionInStruct"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=117)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestOptionalStrictResourceXUnionInStruct.xu">
+            <td><code>xu</code></td>
+            <td>
+                <code><a class='link' href='#SampleStrictResourceXUnion'>SampleStrictResourceXUnion</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TestOptionalStrictXUnionInStruct  {#TestOptionalStrictXUnionInStruct data-text="TestOptionalStrictXUnionInStruct"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=113)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestOptionalStrictXUnionInStruct.xu">
+            <td><code>xu</code></td>
+            <td>
+                <code><a class='link' href='#SampleStrictXUnion'>SampleStrictXUnion</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TestOptionalXUnionInStruct  {#TestOptionalXUnionInStruct data-text="TestOptionalXUnionInStruct"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=91)*
 
 
 
@@ -4962,8 +5108,24 @@
         </tr>
 </table>
 
-### TestStrictXUnionInStruct {#TestStrictXUnionInStruct}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=93)*
+### TestStrictResourceXUnionInStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TestStrictResourceXUnionInStruct data-text="TestStrictResourceXUnionInStruct"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=101)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestStrictResourceXUnionInStruct.xu">
+            <td><code>xu</code></td>
+            <td>
+                <code><a class='link' href='#SampleStrictResourceXUnion'>SampleStrictResourceXUnion</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TestStrictXUnionInStruct  {#TestStrictXUnionInStruct data-text="TestStrictXUnionInStruct"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=97)*
 
 
 
@@ -4978,8 +5140,8 @@
         </tr>
 </table>
 
-### TestXUnionInTable {#TestXUnionInTable}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=16)*
+### TestXUnionInTable  {#TestXUnionInTable data-text="TestXUnionInTable"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=14)*
 
 
 
@@ -4994,8 +5156,8 @@
         </tr>
 </table>
 
-### ThreeByte {#ThreeByte}
-*Defined in [conformance/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/alignment.test.fidl;l=8)*
+### ThreeByte  {#ThreeByte data-text="ThreeByte"}
+*Defined in [conformance/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/alignment.test.fidl;l=6)*
 
 
 
@@ -5024,8 +5186,8 @@
         </tr>
 </table>
 
-### ThreeByteInArray {#ThreeByteInArray}
-*Defined in [conformance/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/alignment.test.fidl;l=39)*
+### ThreeByteInArray  {#ThreeByteInArray data-text="ThreeByteInArray"}
+*Defined in [conformance/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/alignment.test.fidl;l=37)*
 
 
 
@@ -5040,8 +5202,8 @@
         </tr>
 </table>
 
-### ThreeByteInStruct {#ThreeByteInStruct}
-*Defined in [conformance/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/alignment.test.fidl;l=19)*
+### ThreeByteInStruct  {#ThreeByteInStruct data-text="ThreeByteInStruct"}
+*Defined in [conformance/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/alignment.test.fidl;l=17)*
 
 
 
@@ -5070,8 +5232,8 @@
         </tr>
 </table>
 
-### ThreeByteInVector {#ThreeByteInVector}
-*Defined in [conformance/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/alignment.test.fidl;l=31)*
+### ThreeByteInVector  {#ThreeByteInVector data-text="ThreeByteInVector"}
+*Defined in [conformance/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/alignment.test.fidl;l=29)*
 
 
 
@@ -5086,8 +5248,8 @@
         </tr>
 </table>
 
-### TransactionHeader {#TransactionHeader}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=8)*
+### TransactionHeader  {#TransactionHeader data-text="TransactionHeader"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=6)*
 
 
 
@@ -5123,8 +5285,8 @@
         </tr>
 </table>
 
-### TransformerEmptyStruct {#TransformerEmptyStruct}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=285)*
+### TransformerEmptyStruct  {#TransformerEmptyStruct data-text="TransformerEmptyStruct"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=282)*
 
 
 
@@ -5132,8 +5294,8 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Uint16Struct {#Uint16Struct}
-*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=41)*
+### Uint16Struct  {#Uint16Struct data-text="Uint16Struct"}
+*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=39)*
 
 
 
@@ -5148,8 +5310,8 @@
         </tr>
 </table>
 
-### Uint32Struct {#Uint32Struct}
-*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=45)*
+### Uint32Struct  {#Uint32Struct data-text="Uint32Struct"}
+*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=43)*
 
 
 
@@ -5164,8 +5326,8 @@
         </tr>
 </table>
 
-### Uint64Struct {#Uint64Struct}
-*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=49)*
+### Uint64Struct  {#Uint64Struct data-text="Uint64Struct"}
+*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=47)*
 
 
 
@@ -5180,8 +5342,8 @@
         </tr>
 </table>
 
-### Uint64Uint32Uint16Uint8 {#Uint64Uint32Uint16Uint8}
-*Defined in [conformance/structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/structs.test.fidl;l=23)*
+### Uint64Uint32Uint16Uint8  {#Uint64Uint32Uint16Uint8 data-text="Uint64Uint32Uint16Uint8"}
+*Defined in [conformance/structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/structs.test.fidl;l=21)*
 
 
 
@@ -5217,8 +5379,8 @@
         </tr>
 </table>
 
-### Uint8Struct {#Uint8Struct}
-*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=37)*
+### Uint8Struct  {#Uint8Struct data-text="Uint8Struct"}
+*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=35)*
 
 
 
@@ -5233,8 +5395,8 @@
         </tr>
 </table>
 
-### Uint8Uint16Uint32Uint64 {#Uint8Uint16Uint32Uint64}
-*Defined in [conformance/structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/structs.test.fidl;l=16)*
+### Uint8Uint16Uint32Uint64  {#Uint8Uint16Uint32Uint64 data-text="Uint8Uint16Uint32Uint64"}
+*Defined in [conformance/structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/structs.test.fidl;l=14)*
 
 
 
@@ -5270,8 +5432,8 @@
         </tr>
 </table>
 
-### UnionWithBoundStringStruct {#UnionWithBoundStringStruct}
-*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=12)*
+### UnionWithBoundStringStruct  {#UnionWithBoundStringStruct data-text="UnionWithBoundStringStruct"}
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=10)*
 
 
 
@@ -5286,8 +5448,8 @@
         </tr>
 </table>
 
-### VectorOfArrayOfEventInStructWithDefaultRights {#VectorOfArrayOfEventInStructWithDefaultRights}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=127)*
+### VectorOfArrayOfEventInStructWithDefaultRights [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VectorOfArrayOfEventInStructWithDefaultRights data-text="VectorOfArrayOfEventInStructWithDefaultRights"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=125)*
 
 
 
@@ -5302,8 +5464,8 @@
         </tr>
 </table>
 
-### VectorOfArrayOfEventInStructWithReducedRights {#VectorOfArrayOfEventInStructWithReducedRights}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=87)*
+### VectorOfArrayOfEventInStructWithReducedRights [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VectorOfArrayOfEventInStructWithReducedRights data-text="VectorOfArrayOfEventInStructWithReducedRights"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=85)*
 
 
 
@@ -5318,8 +5480,8 @@
         </tr>
 </table>
 
-### VectorOfArrayOfEventInTableWithReducedRightsStruct {#VectorOfArrayOfEventInTableWithReducedRightsStruct}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=103)*
+### VectorOfArrayOfEventInTableWithReducedRightsStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VectorOfArrayOfEventInTableWithReducedRightsStruct data-text="VectorOfArrayOfEventInTableWithReducedRightsStruct"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=101)*
 
 
 
@@ -5334,8 +5496,8 @@
         </tr>
 </table>
 
-### VectorOfArrayOfEventInUnionWithReducedRightsStruct {#VectorOfArrayOfEventInUnionWithReducedRightsStruct}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=119)*
+### VectorOfArrayOfEventInUnionWithReducedRightsStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VectorOfArrayOfEventInUnionWithReducedRightsStruct data-text="VectorOfArrayOfEventInUnionWithReducedRightsStruct"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=117)*
 
 
 
@@ -5350,8 +5512,8 @@
         </tr>
 </table>
 
-### VectorOfEnumStruct {#VectorOfEnumStruct}
-*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=80)*
+### VectorOfEnumStruct  {#VectorOfEnumStruct data-text="VectorOfEnumStruct"}
+*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=78)*
 
 
 
@@ -5366,8 +5528,8 @@
         </tr>
 </table>
 
-### VectorOfHandles {#VectorOfHandles}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=26)*
+### VectorOfHandles [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VectorOfHandles data-text="VectorOfHandles"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=24)*
 
 
 
@@ -5382,8 +5544,8 @@
         </tr>
 </table>
 
-### VectorOfOptionalHandles {#VectorOfOptionalHandles}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=30)*
+### VectorOfOptionalHandles [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VectorOfOptionalHandles data-text="VectorOfOptionalHandles"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=28)*
 
 
 
@@ -5398,8 +5560,8 @@
         </tr>
 </table>
 
-### XUnionWithStructStruct {#XUnionWithStructStruct}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=232)*
+### XUnionWithStructStruct  {#XUnionWithStructStruct data-text="XUnionWithStructStruct"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=229)*
 
 
 
@@ -5414,8 +5576,8 @@
         </tr>
 </table>
 
-### XUnionWithXUnionStruct {#XUnionWithXUnionStruct}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=240)*
+### XUnionWithXUnionStruct  {#XUnionWithXUnionStruct data-text="XUnionWithXUnionStruct"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=237)*
 
 
 
@@ -5434,10 +5596,10 @@
 
 ## **ENUMS**
 
-### EnumUint32 {#EnumUint32}
+### EnumUint32 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EnumUint32}
 Type: <code>uint32</code>
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=341)*
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=337)*
 
 
 
@@ -5448,10 +5610,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### EnumUint8 {#EnumUint8}
+### EnumUint8 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EnumUint8}
 Type: <code>uint8</code>
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=345)*
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=341)*
 
 
 
@@ -5462,10 +5624,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### FidlvizEnum {#FidlvizEnum}
+### FidlvizEnum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FidlvizEnum}
 Type: <code>uint8</code>
 
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=148)*
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=172)*
 
 
 
@@ -5476,10 +5638,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### FlexibleEnumInt16 {#FlexibleEnumInt16}
+### FlexibleEnumInt16 [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleEnumInt16}
 Type: <code>int16</code>
 
-*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=13)*
+*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=11)*
 
 
 
@@ -5494,10 +5656,10 @@ Type: <code>int16</code>
             <td></td>
         </tr></table>
 
-### FlexibleEnumInt32 {#FlexibleEnumInt32}
+### FlexibleEnumInt32 [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleEnumInt32}
 Type: <code>int32</code>
 
-*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=18)*
+*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=16)*
 
 
 
@@ -5512,10 +5674,10 @@ Type: <code>int32</code>
             <td></td>
         </tr></table>
 
-### FlexibleEnumInt64 {#FlexibleEnumInt64}
+### FlexibleEnumInt64 [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleEnumInt64}
 Type: <code>int64</code>
 
-*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=23)*
+*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=21)*
 
 
 
@@ -5530,10 +5692,10 @@ Type: <code>int64</code>
             <td></td>
         </tr></table>
 
-### FlexibleEnumInt8 {#FlexibleEnumInt8}
+### FlexibleEnumInt8 [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleEnumInt8}
 Type: <code>int8</code>
 
-*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=8)*
+*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=6)*
 
 
 
@@ -5548,10 +5710,10 @@ Type: <code>int8</code>
             <td></td>
         </tr></table>
 
-### FlexibleEnumUint16 {#FlexibleEnumUint16}
+### FlexibleEnumUint16 [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleEnumUint16}
 Type: <code>uint16</code>
 
-*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=33)*
+*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=31)*
 
 
 
@@ -5566,10 +5728,10 @@ Type: <code>uint16</code>
             <td></td>
         </tr></table>
 
-### FlexibleEnumUint32 {#FlexibleEnumUint32}
+### FlexibleEnumUint32 [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleEnumUint32}
 Type: <code>uint32</code>
 
-*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=38)*
+*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=36)*
 
 
 
@@ -5584,10 +5746,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### FlexibleEnumUint64 {#FlexibleEnumUint64}
+### FlexibleEnumUint64 [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleEnumUint64}
 Type: <code>uint64</code>
 
-*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=43)*
+*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=41)*
 
 
 
@@ -5602,10 +5764,10 @@ Type: <code>uint64</code>
             <td></td>
         </tr></table>
 
-### FlexibleEnumUint8 {#FlexibleEnumUint8}
+### FlexibleEnumUint8 [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleEnumUint8}
 Type: <code>uint8</code>
 
-*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=28)*
+*Defined in [conformance/enums_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_flexible.test.fidl;l=26)*
 
 
 
@@ -5620,10 +5782,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### GoldenEnum {#GoldenEnum}
+### GoldenEnum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#GoldenEnum}
 Type: <code>uint16</code>
 
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=38)*
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=36)*
 
 
 
@@ -5634,10 +5796,10 @@ Type: <code>uint16</code>
             <td></td>
         </tr></table>
 
-### StrictEnumInt16 {#StrictEnumInt16}
+### StrictEnumInt16 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictEnumInt16}
 Type: <code>int16</code>
 
-*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=13)*
+*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=11)*
 
 
 
@@ -5652,10 +5814,10 @@ Type: <code>int16</code>
             <td></td>
         </tr></table>
 
-### StrictEnumInt32 {#StrictEnumInt32}
+### StrictEnumInt32 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictEnumInt32}
 Type: <code>int32</code>
 
-*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=18)*
+*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=16)*
 
 
 
@@ -5670,10 +5832,10 @@ Type: <code>int32</code>
             <td></td>
         </tr></table>
 
-### StrictEnumInt64 {#StrictEnumInt64}
+### StrictEnumInt64 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictEnumInt64}
 Type: <code>int64</code>
 
-*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=23)*
+*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=21)*
 
 
 
@@ -5688,10 +5850,10 @@ Type: <code>int64</code>
             <td></td>
         </tr></table>
 
-### StrictEnumInt8 {#StrictEnumInt8}
+### StrictEnumInt8 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictEnumInt8}
 Type: <code>int8</code>
 
-*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=8)*
+*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=6)*
 
 
 
@@ -5706,10 +5868,10 @@ Type: <code>int8</code>
             <td></td>
         </tr></table>
 
-### StrictEnumUint16 {#StrictEnumUint16}
+### StrictEnumUint16 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictEnumUint16}
 Type: <code>uint16</code>
 
-*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=33)*
+*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=31)*
 
 
 
@@ -5724,10 +5886,10 @@ Type: <code>uint16</code>
             <td></td>
         </tr></table>
 
-### StrictEnumUint32 {#StrictEnumUint32}
+### StrictEnumUint32 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictEnumUint32}
 Type: <code>uint32</code>
 
-*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=38)*
+*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=36)*
 
 
 
@@ -5742,10 +5904,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### StrictEnumUint64 {#StrictEnumUint64}
+### StrictEnumUint64 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictEnumUint64}
 Type: <code>uint64</code>
 
-*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=43)*
+*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=41)*
 
 
 
@@ -5760,10 +5922,10 @@ Type: <code>uint64</code>
             <td></td>
         </tr></table>
 
-### StrictEnumUint8 {#StrictEnumUint8}
+### StrictEnumUint8 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictEnumUint8}
 Type: <code>uint8</code>
 
-*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=28)*
+*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=26)*
 
 
 
@@ -5778,10 +5940,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### obj_type {#obj_type}
+### obj_type [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#obj_type}
 Type: <code>uint32</code>
 
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=37)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=35)*
 
 
 
@@ -5804,10 +5966,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### ArrayOfVectorOfEventInTableWithDefaultRights {#ArrayOfVectorOfEventInTableWithDefaultRights}
+### ArrayOfVectorOfEventInTableWithDefaultRights [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ArrayOfVectorOfEventInTableWithDefaultRights data-text="ArrayOfVectorOfEventInTableWithDefaultRights"}
 
 
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=131)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=129)*
 
 
 
@@ -5822,10 +5984,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ArrayOfVectorOfEventInTableWithReducedRights {#ArrayOfVectorOfEventInTableWithReducedRights}
+### ArrayOfVectorOfEventInTableWithReducedRights [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ArrayOfVectorOfEventInTableWithReducedRights data-text="ArrayOfVectorOfEventInTableWithReducedRights"}
 
 
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=91)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=89)*
 
 
 
@@ -5840,10 +6002,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### CompatTableString {#CompatTableString}
+### CompatTableString  {#CompatTableString data-text="CompatTableString"}
 
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=574)*
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=570)*
 
 
 
@@ -5858,10 +6020,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### CompatTableValue {#CompatTableValue}
+### CompatTableValue  {#CompatTableValue data-text="CompatTableValue"}
 
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=592)*
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=588)*
 
 
 
@@ -5897,10 +6059,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### EmptyTable {#EmptyTable}
+### EmptyTable  {#EmptyTable data-text="EmptyTable"}
 
 
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=8)*
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=6)*
 
 
 
@@ -5908,10 +6070,10 @@ Type: <code>uint32</code>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### FidlvizTable {#FidlvizTable}
+### FidlvizTable  {#FidlvizTable data-text="FidlvizTable"}
 
 
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=159)*
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=182)*
 
 
 
@@ -5940,10 +6102,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### GoldenTable {#GoldenTable}
+### GoldenTable  {#GoldenTable data-text="GoldenTable"}
 
 
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=54)*
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=52)*
 
 
 
@@ -5958,10 +6120,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### PaddedTable {#PaddedTable}
+### PaddedTable  {#PaddedTable data-text="PaddedTable"}
 
 
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=213)*
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=211)*
 
 
 
@@ -5976,10 +6138,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### RecursiveOptionalAndTable {#RecursiveOptionalAndTable}
+### RecursiveOptionalAndTable  {#RecursiveOptionalAndTable data-text="RecursiveOptionalAndTable"}
 
 
-*Defined in [conformance/recursive_depth.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/recursive_depth.test.fidl;l=26)*
+*Defined in [conformance/recursive_depth.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/recursive_depth.test.fidl;l=24)*
 
 
 
@@ -5994,10 +6156,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Regression10TableV1 {#Regression10TableV1}
+### Regression10TableV1  {#Regression10TableV1 data-text="Regression10TableV1"}
 
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=473)*
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=469)*
 
 
 
@@ -6012,10 +6174,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Regression10TableV2 {#Regression10TableV2}
+### Regression10TableV2  {#Regression10TableV2 data-text="Regression10TableV2"}
 
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=478)*
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=474)*
 
 
 
@@ -6058,10 +6220,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Regression10TableV3 {#Regression10TableV3}
+### Regression10TableV3  {#Regression10TableV3 data-text="Regression10TableV3"}
 
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=487)*
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=483)*
 
 
 
@@ -6118,10 +6280,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ReservedFieldTable {#ReservedFieldTable}
+### ReservedFieldTable [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ReservedFieldTable data-text="ReservedFieldTable"}
 
 
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=67)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=65)*
 
 
 
@@ -6136,10 +6298,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ReverseOrdinalTable {#ReverseOrdinalTable}
+### ReverseOrdinalTable  {#ReverseOrdinalTable data-text="ReverseOrdinalTable"}
 
 
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=54)*
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=51)*
 
 
 
@@ -6175,10 +6337,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SimpleResourceTable {#SimpleResourceTable}
+### SimpleResourceTable [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SimpleResourceTable data-text="SimpleResourceTable"}
 
 
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=27)*
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=24)*
 
 
 
@@ -6221,10 +6383,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SimpleTable {#SimpleTable}
+### SimpleTable  {#SimpleTable data-text="SimpleTable"}
 
 
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=15)*
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=12)*
 
 
 
@@ -6267,10 +6429,75 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### TableOfUnionThenXUnionThenTableThenXUnionThenUnion {#TableOfUnionThenXUnionThenTableThenXUnionThenUnion}
+### TableFieldInlined  {#TableFieldInlined data-text="TableFieldInlined"}
 
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=405)*
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=73)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="TableFieldInlined.f">
+            <td>1</td>
+            <td><code>f</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### TableFieldInlinedHandle [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TableFieldInlinedHandle data-text="TableFieldInlinedHandle"}
+
+
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=81)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="TableFieldInlinedHandle.f">
+            <td>1</td>
+            <td><code>f</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### TableFieldOutOfLine  {#TableFieldOutOfLine data-text="TableFieldOutOfLine"}
+
+
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=89)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="TableFieldOutOfLine.f">
+            <td>1</td>
+            <td><code>f</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### TableFieldUnknown [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TableFieldUnknown data-text="TableFieldUnknown"}
+
+
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=97)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### TableOfUnionThenXUnionThenTableThenXUnionThenUnion  {#TableOfUnionThenXUnionThenTableThenXUnionThenUnion data-text="TableOfUnionThenXUnionThenTableThenXUnionThenUnion"}
+
+
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=401)*
 
 
 
@@ -6299,10 +6526,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### TableOfXUnionThenUnion {#TableOfXUnionThenUnion}
+### TableOfXUnionThenUnion  {#TableOfXUnionThenUnion data-text="TableOfXUnionThenUnion"}
 
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=390)*
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=386)*
 
 
 
@@ -6324,10 +6551,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### TableWithEmptyStruct {#TableWithEmptyStruct}
+### TableWithEmptyStruct  {#TableWithEmptyStruct data-text="TableWithEmptyStruct"}
 
 
-*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=13)*
+*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=11)*
 
 
 
@@ -6342,10 +6569,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### TableWithGaps {#TableWithGaps}
+### TableWithGaps  {#TableWithGaps data-text="TableWithGaps"}
 
 
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=65)*
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=62)*
 
 
 
@@ -6381,10 +6608,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### TableWithStringAndVector {#TableWithStringAndVector}
+### TableWithStringAndVector  {#TableWithStringAndVector data-text="TableWithStringAndVector"}
 
 
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=44)*
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=41)*
 
 
 
@@ -6413,10 +6640,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### TableWithUnionSize12Align4 {#TableWithUnionSize12Align4}
+### TableWithUnionSize12Align4  {#TableWithUnionSize12Align4 data-text="TableWithUnionSize12Align4"}
 
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=425)*
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=421)*
 
 
 
@@ -6459,10 +6686,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### TableWithXUnion {#TableWithXUnion}
+### TableWithXUnion  {#TableWithXUnion data-text="TableWithXUnion"}
 
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=618)*
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=614)*
 
 
 
@@ -6477,10 +6704,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Table_NoFields {#Table_NoFields}
+### Table_NoFields  {#Table_NoFields data-text="Table_NoFields"}
 
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=170)*
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=168)*
 
 
 
@@ -6488,10 +6715,10 @@ Type: <code>uint32</code>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### Table_PersistentMessage {#Table_PersistentMessage}
+### Table_PersistentMessage  {#Table_PersistentMessage data-text="Table_PersistentMessage"}
 
 
-*Defined in [conformance/persistent.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/persistent.test.fidl;l=18)*
+*Defined in [conformance/persistent.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/persistent.test.fidl;l=16)*
 
 
 
@@ -6506,10 +6733,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Table_StructWithReservedSandwich {#Table_StructWithReservedSandwich}
+### Table_StructWithReservedSandwich  {#Table_StructWithReservedSandwich data-text="Table_StructWithReservedSandwich"}
 
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=186)*
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=183)*
 
 
 
@@ -6545,10 +6772,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Table_StructWithUint32Sandwich {#Table_StructWithUint32Sandwich}
+### Table_StructWithUint32Sandwich  {#Table_StructWithUint32Sandwich data-text="Table_StructWithUint32Sandwich"}
 
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=197)*
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=194)*
 
 
 
@@ -6584,10 +6811,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Table_TwoReservedFields {#Table_TwoReservedFields}
+### Table_TwoReservedFields  {#Table_TwoReservedFields data-text="Table_TwoReservedFields"}
 
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=177)*
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=174)*
 
 
 
@@ -6609,10 +6836,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Table_UnionWithVector_ReservedSandwich {#Table_UnionWithVector_ReservedSandwich}
+### Table_UnionWithVector_ReservedSandwich  {#Table_UnionWithVector_ReservedSandwich data-text="Table_UnionWithVector_ReservedSandwich"}
 
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=208)*
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=205)*
 
 
 
@@ -6641,10 +6868,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Table_UnionWithVector_StructSandwich {#Table_UnionWithVector_StructSandwich}
+### Table_UnionWithVector_StructSandwich  {#Table_UnionWithVector_StructSandwich data-text="Table_UnionWithVector_StructSandwich"}
 
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=218)*
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=215)*
 
 
 
@@ -6673,10 +6900,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### TransformerSimpleTable {#TransformerSimpleTable}
+### TransformerSimpleTable  {#TransformerSimpleTable data-text="TransformerSimpleTable"}
 
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=540)*
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=536)*
 
 
 
@@ -6691,10 +6918,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### VectorOfArrayOfEventInTableWithReducedRights {#VectorOfArrayOfEventInTableWithReducedRights}
+### VectorOfArrayOfEventInTableWithReducedRights [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VectorOfArrayOfEventInTableWithReducedRights data-text="VectorOfArrayOfEventInTableWithReducedRights"}
 
 
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=99)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=97)*
 
 
 
@@ -6709,10 +6936,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### XUnionInTable {#XUnionInTable}
+### XUnionInTable  {#XUnionInTable data-text="XUnionInTable"}
 
 
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=10)*
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=8)*
 
 
 
@@ -6745,8 +6972,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### ArrayOfVectorOfEventInUnionWithDefaultRights {#ArrayOfVectorOfEventInUnionWithDefaultRights}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=139)*
+### ArrayOfVectorOfEventInUnionWithDefaultRights [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ArrayOfVectorOfEventInUnionWithDefaultRights data-text="ArrayOfVectorOfEventInUnionWithDefaultRights"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=137)*
 
 
 <table>
@@ -6758,8 +6985,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ArrayOfVectorOfEventInUnionWithReducedRights {#ArrayOfVectorOfEventInUnionWithReducedRights}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=107)*
+### ArrayOfVectorOfEventInUnionWithReducedRights [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ArrayOfVectorOfEventInUnionWithReducedRights data-text="ArrayOfVectorOfEventInUnionWithReducedRights"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=105)*
 
 
 <table>
@@ -6771,8 +6998,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### CompatUnion {#CompatUnion}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=569)*
+### CompatUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#CompatUnion data-text="CompatUnion"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=565)*
 
 
 <table>
@@ -6790,8 +7017,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### CompatXUnion {#CompatXUnion}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=587)*
+### CompatXUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#CompatXUnion data-text="CompatXUnion"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=583)*
 
 
 <table>
@@ -6809,8 +7036,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### EmptyStructUnion {#EmptyStructUnion}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=288)*
+### EmptyStructUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#EmptyStructUnion data-text="EmptyStructUnion"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=284)*
 
 
 <table>
@@ -6828,8 +7055,33 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### FidlvizUnion {#FidlvizUnion}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=165)*
+### EnvelopeInliningTestUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EnvelopeInliningTestUnion data-text="EnvelopeInliningTestUnion"}
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=54)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EnvelopeInliningTestUnion.small">
+            <td><code>small</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="EnvelopeInliningTestUnion.large">
+            <td><code>large</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr id="EnvelopeInliningTestUnion.handle">
+            <td><code>handle</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### FidlvizUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FidlvizUnion data-text="FidlvizUnion"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=188)*
 
 
 <table>
@@ -6877,8 +7129,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### GoldenUnion {#GoldenUnion}
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=62)*
+### GoldenUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#GoldenUnion data-text="GoldenUnion"}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=60)*
 
 
 <table>
@@ -6890,8 +7142,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### IpAddressConfig {#IpAddressConfig}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=20)*
+### IpAddressConfig [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#IpAddressConfig data-text="IpAddressConfig"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=18)*
 
 
 <table>
@@ -6909,8 +7161,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### MutualRecursionUnion {#MutualRecursionUnion}
-*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=47)*
+### MutualRecursionUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#MutualRecursionUnion data-text="MutualRecursionUnion"}
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=45)*
 
 
 <table>
@@ -6922,8 +7174,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### PaddedUnion {#PaddedUnion}
-*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=203)*
+### PaddedUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PaddedUnion data-text="PaddedUnion"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=201)*
 
 
 <table>
@@ -6935,8 +7187,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### RecursiveOptionalAndUnion {#RecursiveOptionalAndUnion}
-*Defined in [conformance/recursive_depth.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/recursive_depth.test.fidl;l=18)*
+### RecursiveOptionalAndUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RecursiveOptionalAndUnion data-text="RecursiveOptionalAndUnion"}
+*Defined in [conformance/recursive_depth.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/recursive_depth.test.fidl;l=16)*
 
 
 <table>
@@ -6948,8 +7200,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### RecursiveVectorUnion {#RecursiveVectorUnion}
-*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=37)*
+### RecursiveVectorUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RecursiveVectorUnion data-text="RecursiveVectorUnion"}
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=35)*
 
 
 <table>
@@ -6961,8 +7213,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Regression9Result {#Regression9Result}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=462)*
+### Regression9Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Regression9Result data-text="Regression9Result"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=458)*
 
 
 <table>
@@ -6980,8 +7232,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ReverseOrdinalUnion {#ReverseOrdinalUnion}
-*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=25)*
+### ReverseOrdinalUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ReverseOrdinalUnion data-text="ReverseOrdinalUnion"}
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=23)*
 
 
 <table>
@@ -7011,8 +7263,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SampleResourceXUnion {#SampleResourceXUnion}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=69)*
+### SampleResourceXUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SampleResourceXUnion data-text="SampleResourceXUnion"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=67)*
 
 
 <table>
@@ -7036,8 +7288,33 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SampleStrictXUnion {#SampleStrictXUnion}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=75)*
+### SampleStrictResourceXUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SampleStrictResourceXUnion data-text="SampleStrictResourceXUnion"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=79)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SampleStrictResourceXUnion.u">
+            <td><code>u</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="SampleStrictResourceXUnion.su">
+            <td><code>su</code></td>
+            <td>
+                <code><a class='link' href='#SimpleUnion'>SimpleUnion</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="SampleStrictResourceXUnion.st">
+            <td><code>st</code></td>
+            <td>
+                <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### SampleStrictXUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SampleStrictXUnion data-text="SampleStrictXUnion"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=73)*
 
 
 <table>
@@ -7061,8 +7338,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SampleXUnion {#SampleXUnion}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=63)*
+### SampleXUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SampleXUnion data-text="SampleXUnion"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=61)*
 
 
 <table>
@@ -7086,8 +7363,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SimpleUnion {#SimpleUnion}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=56)*
+### SimpleUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SimpleUnion data-text="SimpleUnion"}
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=54)*
 
 
 <table>
@@ -7117,8 +7394,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SingleVariantUnion {#SingleVariantUnion}
-*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=16)*
+### SingleVariantUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SingleVariantUnion data-text="SingleVariantUnion"}
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=14)*
 
 
 <table>
@@ -7130,8 +7407,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### StringBoolUnion {#StringBoolUnion}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=437)*
+### StringBoolUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StringBoolUnion data-text="StringBoolUnion"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=433)*
 
 
 <table>
@@ -7149,8 +7426,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### StringUnion {#StringUnion}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=274)*
+### StringUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StringUnion data-text="StringUnion"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=271)*
 
 
 <table>
@@ -7174,8 +7451,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### UnionAtTheBottom {#UnionAtTheBottom}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=380)*
+### UnionAtTheBottom [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionAtTheBottom data-text="UnionAtTheBottom"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=376)*
 
 
 <table>
@@ -7199,8 +7476,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### UnionOfTable {#UnionOfTable}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=578)*
+### UnionOfTable [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionOfTable data-text="UnionOfTable"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=574)*
 
 
 <table>
@@ -7212,8 +7489,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### UnionOfUnion {#UnionOfUnion}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=87)*
+### UnionOfUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionOfUnion data-text="UnionOfUnion"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=85)*
 
 
 <table>
@@ -7249,8 +7526,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### UnionOfXUnionThenTableThenXUnionThenUnion {#UnionOfXUnionThenTableThenXUnionThenUnion}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=399)*
+### UnionOfXUnionThenTableThenXUnionThenUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionOfXUnionThenTableThenXUnionThenUnion data-text="UnionOfXUnionThenTableThenXUnionThenUnion"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=395)*
 
 
 <table>
@@ -7274,8 +7551,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### UnionSize12Align4 {#UnionSize12Align4}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=21)*
+### UnionSize12Align4 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionSize12Align4 data-text="UnionSize12Align4"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=19)*
 
 
 <table>
@@ -7305,8 +7582,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### UnionSize24Align8 {#UnionSize24Align8}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=33)*
+### UnionSize24Align8 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionSize24Align8 data-text="UnionSize24Align8"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=31)*
 
 
 <table>
@@ -7336,8 +7613,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### UnionSize36Align4 {#UnionSize36Align4}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=69)*
+### UnionSize36Align4 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionSize36Align4 data-text="UnionSize36Align4"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=67)*
 
 
 <table>
@@ -7367,8 +7644,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### UnionSize8Align4 {#UnionSize8Align4}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=15)*
+### UnionSize8Align4 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionSize8Align4 data-text="UnionSize8Align4"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=13)*
 
 
 <table>
@@ -7392,8 +7669,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### UnionWithBoundString {#UnionWithBoundString}
-*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=8)*
+### UnionWithBoundString [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionWithBoundString data-text="UnionWithBoundString"}
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=6)*
 
 
 <table>
@@ -7405,8 +7682,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### UnionWithEmptyStruct {#UnionWithEmptyStruct}
-*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=21)*
+### UnionWithEmptyStruct [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionWithEmptyStruct data-text="UnionWithEmptyStruct"}
+*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=19)*
 
 
 <table>
@@ -7424,8 +7701,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### UnionWithRegression10Table {#UnionWithRegression10Table}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=509)*
+### UnionWithRegression10Table [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionWithRegression10Table data-text="UnionWithRegression10Table"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=505)*
 
 
 <table>
@@ -7449,8 +7726,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### UnionWithVector {#UnionWithVector}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=115)*
+### UnionWithVector [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionWithVector data-text="UnionWithVector"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=113)*
 
 
 <table>
@@ -7510,8 +7787,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### UnionWithVectorOfVectors {#UnionWithVectorOfVectors}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=530)*
+### UnionWithVectorOfVectors [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionWithVectorOfVectors data-text="UnionWithVectorOfVectors"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=526)*
 
 
 <table>
@@ -7523,8 +7800,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### VectorOfArrayOfEventInUnionWithReducedRights {#VectorOfArrayOfEventInUnionWithReducedRights}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=115)*
+### VectorOfArrayOfEventInUnionWithReducedRights [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VectorOfArrayOfEventInUnionWithReducedRights data-text="VectorOfArrayOfEventInUnionWithReducedRights"}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=113)*
 
 
 <table>
@@ -7536,8 +7813,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### XUnionOfTableThenXUnionThenUnion {#XUnionOfTableThenXUnionThenUnion}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=395)*
+### XUnionOfTableThenXUnionThenUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#XUnionOfTableThenXUnionThenUnion data-text="XUnionOfTableThenXUnionThenUnion"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=391)*
 
 
 <table>
@@ -7549,8 +7826,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### XUnionOfUnion {#XUnionOfUnion}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=386)*
+### XUnionOfUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#XUnionOfUnion data-text="XUnionOfUnion"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=382)*
 
 
 <table>
@@ -7562,8 +7839,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### XUnionWithEmptyStruct {#XUnionWithEmptyStruct}
-*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=17)*
+### XUnionWithEmptyStruct [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#XUnionWithEmptyStruct data-text="XUnionWithEmptyStruct"}
+*Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=15)*
 
 
 <table>
@@ -7575,8 +7852,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### XUnionWithStruct {#XUnionWithStruct}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=228)*
+### XUnionWithStruct [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#XUnionWithStruct data-text="XUnionWithStruct"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=225)*
 
 
 <table>
@@ -7588,8 +7865,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### XUnionWithUnions {#XUnionWithUnions}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=244)*
+### XUnionWithUnions [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#XUnionWithUnions data-text="XUnionWithUnions"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=241)*
 
 
 <table>
@@ -7607,8 +7884,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### XUnionWithXUnion {#XUnionWithXUnion}
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=236)*
+### XUnionWithXUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#XUnionWithXUnion data-text="XUnionWithXUnion"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=233)*
 
 
 <table>
@@ -7624,10 +7901,10 @@ Type: <code>uint32</code>
 
 ## **BITS**
 
-### BitsUint32 {#BitsUint32}
+### BitsUint32 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BitsUint32}
 Type: <code>uint32</code>
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=359)*
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=355)*
 
 
 
@@ -7650,10 +7927,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### BitsUint8 {#BitsUint8}
+### BitsUint8 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BitsUint8}
 Type: <code>uint8</code>
 
-*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=366)*
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=362)*
 
 
 
@@ -7664,10 +7941,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### FidlvizBits {#FidlvizBits}
+### FidlvizBits [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FidlvizBits}
 Type: <code>uint8</code>
 
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=142)*
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=166)*
 
 
 
@@ -7686,10 +7963,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### FlexibleBitsUint16 {#FlexibleBitsUint16}
+### FlexibleBitsUint16 [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleBitsUint16}
 Type: <code>uint16</code>
 
-*Defined in [conformance/bits_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_flexible.test.fidl;l=13)*
+*Defined in [conformance/bits_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_flexible.test.fidl;l=11)*
 
 
 
@@ -7704,10 +7981,10 @@ Type: <code>uint16</code>
             <td></td>
         </tr></table>
 
-### FlexibleBitsUint32 {#FlexibleBitsUint32}
+### FlexibleBitsUint32 [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleBitsUint32}
 Type: <code>uint32</code>
 
-*Defined in [conformance/bits_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_flexible.test.fidl;l=18)*
+*Defined in [conformance/bits_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_flexible.test.fidl;l=16)*
 
 
 
@@ -7722,10 +7999,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### FlexibleBitsUint64 {#FlexibleBitsUint64}
+### FlexibleBitsUint64 [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleBitsUint64}
 Type: <code>uint64</code>
 
-*Defined in [conformance/bits_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_flexible.test.fidl;l=23)*
+*Defined in [conformance/bits_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_flexible.test.fidl;l=21)*
 
 
 
@@ -7740,10 +8017,10 @@ Type: <code>uint64</code>
             <td></td>
         </tr></table>
 
-### FlexibleBitsUint8 {#FlexibleBitsUint8}
+### FlexibleBitsUint8 [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleBitsUint8}
 Type: <code>uint8</code>
 
-*Defined in [conformance/bits_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_flexible.test.fidl;l=8)*
+*Defined in [conformance/bits_flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_flexible.test.fidl;l=6)*
 
 
 
@@ -7758,10 +8035,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### GoldenBits {#GoldenBits}
+### GoldenBits [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#GoldenBits}
 Type: <code>uint16</code>
 
-*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=46)*
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/golden.test.fidl;l=44)*
 
 
 
@@ -7772,10 +8049,10 @@ Type: <code>uint16</code>
             <td></td>
         </tr></table>
 
-### StrictBitsUint16 {#StrictBitsUint16}
+### StrictBitsUint16 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictBitsUint16}
 Type: <code>uint16</code>
 
-*Defined in [conformance/bits_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_strict.test.fidl;l=13)*
+*Defined in [conformance/bits_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_strict.test.fidl;l=11)*
 
 
 
@@ -7790,10 +8067,10 @@ Type: <code>uint16</code>
             <td></td>
         </tr></table>
 
-### StrictBitsUint32 {#StrictBitsUint32}
+### StrictBitsUint32 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictBitsUint32}
 Type: <code>uint32</code>
 
-*Defined in [conformance/bits_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_strict.test.fidl;l=18)*
+*Defined in [conformance/bits_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_strict.test.fidl;l=16)*
 
 
 
@@ -7808,10 +8085,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### StrictBitsUint64 {#StrictBitsUint64}
+### StrictBitsUint64 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictBitsUint64}
 Type: <code>uint64</code>
 
-*Defined in [conformance/bits_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_strict.test.fidl;l=23)*
+*Defined in [conformance/bits_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_strict.test.fidl;l=21)*
 
 
 
@@ -7826,10 +8103,10 @@ Type: <code>uint64</code>
             <td></td>
         </tr></table>
 
-### StrictBitsUint8 {#StrictBitsUint8}
+### StrictBitsUint8 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictBitsUint8}
 Type: <code>uint8</code>
 
-*Defined in [conformance/bits_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_strict.test.fidl;l=8)*
+*Defined in [conformance/bits_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/bits_strict.test.fidl;l=6)*
 
 
 
@@ -7844,10 +8121,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### rights {#rights}
+### rights [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#rights}
 Type: <code>uint32</code>
 
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=43)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=41)*
 
 
 
@@ -7880,12 +8157,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEFAULT_EVENT_RIGHTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=52">DEFAULT_EVENT_RIGHTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=50">DEFAULT_EVENT_RIGHTS</a></td>
             
             <td></td>
         </tr>
     <tr id="RIGHTS_BASIC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=51">RIGHTS_BASIC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/handles.test.fidl;l=49">RIGHTS_BASIC</a></td>
             
             <td></td>
         </tr>

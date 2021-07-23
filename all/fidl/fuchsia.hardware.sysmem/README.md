@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.sysmem
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Sysmem {#Sysmem}
-*Defined in [fuchsia.hardware.sysmem/sysmem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sysmem/sysmem.fidl;l=11)*
+*Defined in [fuchsia.hardware.sysmem/sysmem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sysmem/sysmem.fidl;l=10)*
 
 
 ### Connect {#Sysmem.Connect}
@@ -15,7 +17,7 @@
 fuchsia.sysmem.Allocator.  If the connection fails, the channel will
 close.</p>
 
-#### Request
+#### Request {#Sysmem.Connect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -26,7 +28,7 @@ close.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Sysmem.Connect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -41,7 +43,7 @@ close.</p>
 <p>Takes the client end of a FIDL connection that'll serve
 fuchsia.sysmem.Heap.</p>
 
-#### Request
+#### Request {#Sysmem.RegisterHeap_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -57,7 +59,7 @@ fuchsia.sysmem.Heap.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Sysmem.RegisterHeap_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -73,7 +75,7 @@ fuchsia.sysmem.Heap.</p>
 fuchsia.sysmem.SecureMem, which is a protocol that's specific to
 sysmem&lt;-&gt;securemem concerns.</p>
 
-#### Request
+#### Request {#Sysmem.RegisterSecureMem_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -84,7 +86,7 @@ sysmem&lt;-&gt;securemem concerns.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Sysmem.RegisterSecureMem_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -100,13 +102,13 @@ sysmem&lt;-&gt;securemem concerns.</p>
 will be closing soon, and that this channel closure should not be
 considered an error.</p>
 
-#### Request
+#### Request {#Sysmem.UnregisterSecureMem_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Sysmem.UnregisterSecureMem_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

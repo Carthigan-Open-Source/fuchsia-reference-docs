@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.bluetooth
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Emulator {#Emulator}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=13)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=11)*
 
 <p>Represents the bt-emulator device protocol. A bt-emulator device is used for configuring and
 publishing fake bt-hci devices.</p>
@@ -18,7 +20,7 @@ publishing fake bt-hci devices.</p>
 Only one channel to this protocol can be open on a given bt-hci-emulator
 device.</p>
 
-#### Request
+#### Request {#Emulator.Open_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -31,7 +33,7 @@ device.</p>
 
 
 ## Hci {#Hci}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=11)*
+*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=9)*
 
 
 ### OpenAclDataChannel {#Hci.OpenAclDataChannel}
@@ -40,7 +42,7 @@ device.</p>
 closed in the event of an error opening the hci channel or if the hci
 channel is already associated with a handle to another zircon channel.</p>
 
-#### Request
+#### Request {#Hci.OpenAclDataChannel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -58,7 +60,7 @@ channel is already associated with a handle to another zircon channel.</p>
 is closed in the event of an error opening the hci channel or if the hci
 channel is already associated with a handle to another zircon channel.</p>
 
-#### Request
+#### Request {#Hci.OpenCommandChannel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -76,7 +78,7 @@ channel is already associated with a handle to another zircon channel.</p>
 closed in the event of an error opening the hci channel or if the hci
 channel is already associated with a handle to another zircon channel.</p>
 
-#### Request
+#### Request {#Hci.OpenSnoopChannel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -89,7 +91,7 @@ channel is already associated with a handle to another zircon channel.</p>
 
 
 ## Host {#Host}
-*Defined in [fuchsia.hardware.bluetooth/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/host.fidl;l=11)*
+*Defined in [fuchsia.hardware.bluetooth/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/host.fidl;l=9)*
 
 
 ### Open {#Host.Open}
@@ -99,7 +101,7 @@ is closed in the event of an error connecting to the driver. This
 channel speaks the &quot;/src/connectivity/bluetooth/fidl/fuchsia.bluetooth.host.Host&quot;
 protocol.</p>
 
-#### Request
+#### Request {#Host.Open_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

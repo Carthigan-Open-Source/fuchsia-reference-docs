@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.net.filter
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Filter {#Filter}
-*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=21)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=19)*
 
 
 ### Enable {#Filter.Enable}
@@ -14,7 +16,7 @@
 <p>Enable enables the filter if true is passed.
 It disables the filter if false is passed.</p>
 
-#### Request
+#### Request {#Filter.Enable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -25,7 +27,7 @@ It disables the filter if false is passed.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Filter.Enable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -40,13 +42,13 @@ It disables the filter if false is passed.</p>
 <p>GetNatRules gets the current NAT rules.</p>
 <p>It also returns a generation number that can be passed to UpdateNatRules.</p>
 
-#### Request
+#### Request {#Filter.GetNatRules_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Filter.GetNatRules_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -71,13 +73,13 @@ It disables the filter if false is passed.</p>
 <p>GetRdrRules gets the current RDR rules.</p>
 <p>It also returns a generation number that can be passed to UpdateRdrRules.</p>
 
-#### Request
+#### Request {#Filter.GetRdrRules_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Filter.GetRdrRules_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -104,13 +106,13 @@ It disables the filter if false is passed.</p>
 <p>GetRules also returns a generation number associated with the current
 rules.</p>
 
-#### Request
+#### Request {#Filter.GetRules_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Filter.GetRules_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -134,13 +136,13 @@ rules.</p>
 
 <p>IsEnabled returns true if the filter is enabled.</p>
 
-#### Request
+#### Request {#Filter.IsEnabled_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Filter.IsEnabled_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -157,7 +159,7 @@ rules.</p>
 successfully update the current rules, the generation number passed to
 UpdateNatRules needs to be up-to-date.</p>
 
-#### Request
+#### Request {#Filter.UpdateNatRules_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -173,7 +175,7 @@ UpdateNatRules needs to be up-to-date.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Filter.UpdateNatRules_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -190,7 +192,7 @@ UpdateNatRules needs to be up-to-date.</p>
 successfully update the current rules, the generation number passed to
 UpdateRdrRules needs to be up-to-date.</p>
 
-#### Request
+#### Request {#Filter.UpdateRdrRules_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -206,7 +208,7 @@ UpdateRdrRules needs to be up-to-date.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Filter.UpdateRdrRules_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -226,7 +228,7 @@ passed to UpdateRules needs to be up-to-date.</p>
 <p>If somebody else has updated the rules since the previous GetRules, the
 generation number won't match and err_generation_mismatch will be returned.</p>
 
-#### Request
+#### Request {#Filter.UpdateRules_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -242,7 +244,7 @@ generation number won't match and err_generation_mismatch will be returned.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Filter.UpdateRules_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -256,8 +258,8 @@ generation number won't match and err_generation_mismatch will be returned.</p>
 
 ## **STRUCTS**
 
-### Nat {#Nat}
-*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=56)*
+### Nat  {#Nat data-text="Nat"}
+*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=54)*
 
 <p>NAT is a special rule for Network Address Translation, which rewrites
 the address of an outgoing packet.</p>
@@ -295,8 +297,8 @@ the address of an outgoing packet.</p>
         </tr>
 </table>
 
-### PortRange {#PortRange}
-*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=31)*
+### PortRange  {#PortRange data-text="PortRange"}
+*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=29)*
 
 <p>PortRange specifies an inclusive range of port numbers.</p>
 
@@ -319,8 +321,8 @@ the address of an outgoing packet.</p>
         </tr>
 </table>
 
-### Rdr {#Rdr}
-*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=65)*
+### Rdr  {#Rdr data-text="Rdr"}
+*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=63)*
 
 <p>RDR is a special rule for Redirector, which forwards an incoming packet
 to a machine inside the firewall.</p>
@@ -372,8 +374,8 @@ to a machine inside the firewall.</p>
         </tr>
 </table>
 
-### Rule {#Rule}
-*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=37)*
+### Rule  {#Rule data-text="Rule"}
+*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=35)*
 
 <p>Rule describes the conditions and the action of a rule.</p>
 
@@ -472,10 +474,10 @@ to a machine inside the firewall.</p>
 
 ## **ENUMS**
 
-### Action {#Action}
+### Action [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Action}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=16)*
+*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=14)*
 
 
 
@@ -494,10 +496,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Direction {#Direction}
+### Direction [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Direction}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=11)*
+*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=9)*
 
 <p>Direction is which way (Incoming or Outgoing) a packet is moving in the stack.</p>
 
@@ -513,10 +515,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SocketProtocol {#SocketProtocol}
+### SocketProtocol [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SocketProtocol}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=22)*
+*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=20)*
 
 
 
@@ -543,10 +545,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Status {#Status}
+### Status [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Status}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=9)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=7)*
 
 <p>Status codes for commands.</p>
 
@@ -586,7 +588,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_RULES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=18">MAX_RULES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=16">MAX_RULES</a></td>
             <td>
                     <code>128</code>
                 </td>

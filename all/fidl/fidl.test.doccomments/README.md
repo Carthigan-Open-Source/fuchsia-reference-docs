@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.doccomments
@@ -8,7 +10,7 @@
 ## **PROTOCOLS**
 
 ## Interface {#Interface}
-*Defined in [fidl.test.doccomments/doc_comments.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=113)*
+*Defined in [fidl.test.doccomments/doc_comments.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=112)*
 
 <p>interface comment #1</p>
 <p>interface comment #3</p>
@@ -18,7 +20,7 @@
 <p>method comment #1</p>
 <p>method comment #3</p>
 
-#### Request
+#### Request {#Interface.Method_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -32,7 +34,7 @@
 
 
 
-#### Response
+#### Response {#Interface.OnEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -41,8 +43,8 @@
 
 ## **STRUCTS**
 
-### Struct {#Struct}
-*Defined in [fidl.test.doccomments/doc_comments.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=73)*
+### Struct  {#Struct data-text="Struct"}
+*Defined in [fidl.test.doccomments/doc_comments.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=72)*
 
 <p>struct comment #1</p>
 <p>struct comment #3</p>
@@ -65,10 +67,10 @@
 
 ## **ENUMS**
 
-### MyFlexibleEnum {#MyFlexibleEnum}
+### MyFlexibleEnum [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MyFlexibleEnum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.doccomments/doc_comments.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=58)*
+*Defined in [fidl.test.doccomments/doc_comments.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=57)*
 
 <p>flexible enum comment #1.</p>
 <p>flexible enum comment #2.</p>
@@ -89,10 +91,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### MyStrictEnum {#MyStrictEnum}
+### MyStrictEnum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MyStrictEnum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.doccomments/doc_comments.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=43)*
+*Defined in [fidl.test.doccomments/doc_comments.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=42)*
 
 <p>strict enum comment #1.</p>
 <p>strict enum comment #2.</p>
@@ -117,10 +119,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### Table {#Table}
+### Table  {#Table data-text="Table"}
 
 
-*Defined in [fidl.test.doccomments/doc_comments.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=103)*
+*Defined in [fidl.test.doccomments/doc_comments.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=102)*
 
 <p>table comment #1</p>
 <p>table comment #3</p>
@@ -143,8 +145,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### FlexibleUnion {#FlexibleUnion}
-*Defined in [fidl.test.doccomments/doc_comments.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=93)*
+### FlexibleUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FlexibleUnion data-text="FlexibleUnion"}
+*Defined in [fidl.test.doccomments/doc_comments.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=92)*
 
 <p>flexible union comment #1</p>
 <p>flexible union comment #3</p>
@@ -160,8 +162,8 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### StrictUnion {#StrictUnion}
-*Defined in [fidl.test.doccomments/doc_comments.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=83)*
+### StrictUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StrictUnion data-text="StrictUnion"}
+*Defined in [fidl.test.doccomments/doc_comments.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=82)*
 
 <p>strict union comment #1</p>
 <p>strict union comment #3</p>
@@ -181,10 +183,10 @@ Type: <code>uint32</code>
 
 ## **BITS**
 
-### MyFlexibleBits {#MyFlexibleBits}
+### MyFlexibleBits [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MyFlexibleBits}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.doccomments/doc_comments.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=24)*
+*Defined in [fidl.test.doccomments/doc_comments.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=23)*
 
 <p>flexible bits comment #1</p>
 <p>flexible bits comment #2</p>
@@ -205,10 +207,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### MyStrictBits {#MyStrictBits}
+### MyStrictBits [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MyStrictBits}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.doccomments/doc_comments.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=10)*
+*Defined in [fidl.test.doccomments/doc_comments.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=9)*
 
 <p>strict bits comment #1</p>
 <p>strict bits comment #2</p>
@@ -235,7 +237,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="C">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=38">C</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/doc_comments.test.fidl;l=37">C</a></td>
             <td>
                     <code>4</code>
                 </td>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.sys.internal
@@ -19,7 +21,7 @@ synthesized.</p>
 <p>Notifies the client that the out/diagnostics directory of a component is ready
 and provides a handle to it.</p>
 
-#### Request
+#### Request {#ComponentEventListener.OnDiagnosticsDirReady_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -40,7 +42,7 @@ and provides a handle to it.</p>
 
 <p>Notifies the client that a component has started in the realm.</p>
 
-#### Request
+#### Request {#ComponentEventListener.OnStart_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -56,7 +58,7 @@ and provides a handle to it.</p>
 
 <p>Notifies the client that a component has stopped.</p>
 
-#### Request
+#### Request {#ComponentEventListener.OnStop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -69,7 +71,7 @@ and provides a handle to it.</p>
 
 
 ## ComponentEventProvider {#ComponentEventProvider}
-*Defined in [fuchsia.sys.internal/component_event_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/component_event_provider.fidl;l=13)*
+*Defined in [fuchsia.sys.internal/component_event_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/component_event_provider.fidl;l=11)*
 
 <p>Service exposed by appmgr that enables a component (such as archivist) to listen for
 lifecycle events of components in the realm tree.</p>
@@ -79,7 +81,7 @@ lifecycle events of components in the realm tree.</p>
 <p>Requests a hook to get lifecycle events for the realm from where this service
 was connected to.</p>
 
-#### Request
+#### Request {#ComponentEventProvider.SetListener_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -92,13 +94,13 @@ was connected to.</p>
 
 
 ## CrashIntrospect {#CrashIntrospect}
-*Defined in [fuchsia.sys.internal/crash_introspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/crash_introspect.fidl;l=12)*
+*Defined in [fuchsia.sys.internal/crash_introspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/crash_introspect.fidl;l=10)*
 
 
 ### FindComponentByThreadKoid {#CrashIntrospect.FindComponentByThreadKoid}
 
 
-#### Request
+#### Request {#CrashIntrospect.FindComponentByThreadKoid_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -109,7 +111,7 @@ was connected to.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#CrashIntrospect.FindComponentByThreadKoid_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -129,7 +131,7 @@ This protocol is meant to be used with a <code>LogConnector</code>.</p>
 
 <p>Adds a new connection.</p>
 
-#### Request
+#### Request {#LogConnectionListener.OnNewConnection_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -142,7 +144,7 @@ This protocol is meant to be used with a <code>LogConnector</code>.</p>
 
 
 ## LogConnector {#LogConnector}
-*Defined in [fuchsia.sys.internal/log_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/log_connector.fidl;l=30)*
+*Defined in [fuchsia.sys.internal/log_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/log_connector.fidl;l=28)*
 
 <p><code>LogConnector</code> is implemented once per-realm by appmgr. Clients of this protocol call <code>TakeLogConnectionListener</code> to
 receive logs within the client's realm.</p>
@@ -160,13 +162,13 @@ Clients should bind an implementation to the <code>LogConnectionListener</code> 
 <p>This method returns a <code>request&lt;LogConnectionListener&gt;</code> instead of accepting a <code>LogConnectionListener</code> directly
 in order to allow appmgr to construct and buffer <code>LogConnectionListener</code> with <code>LogConnection</code>s.</p>
 
-#### Request
+#### Request {#LogConnector.TakeLogConnectionListener_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#LogConnector.TakeLogConnectionListener_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -180,7 +182,7 @@ in order to allow appmgr to construct and buffer <code>LogConnectionListener</co
 
 ## **STRUCTS**
 
-### CrashIntrospect_FindComponentByThreadKoid_Response {#CrashIntrospect_FindComponentByThreadKoid_Response}
+### CrashIntrospect_FindComponentByThreadKoid_Response  {#CrashIntrospect_FindComponentByThreadKoid_Response data-text="CrashIntrospect_FindComponentByThreadKoid_Response"}
 *Defined in [fuchsia.sys.internal/crash_introspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/crash_introspect.fidl;l=19)*
 
 
@@ -196,8 +198,8 @@ in order to allow appmgr to construct and buffer <code>LogConnectionListener</co
         </tr>
 </table>
 
-### LogConnection {#LogConnection}
-*Defined in [fuchsia.sys.internal/log_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/log_connector.fidl;l=11)*
+### LogConnection [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#LogConnection data-text="LogConnection"}
+*Defined in [fuchsia.sys.internal/log_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/log_connector.fidl;l=9)*
 
 <p>An incoming connection for logging from a component, attributed by appmgr.</p>
 
@@ -228,10 +230,10 @@ in order to allow appmgr to construct and buffer <code>LogConnectionListener</co
 
 ## **TABLES**
 
-### SourceIdentity {#SourceIdentity}
+### SourceIdentity  {#SourceIdentity data-text="SourceIdentity"}
 
 
-*Defined in [fuchsia.sys.internal/source_identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/source_identity.fidl;l=14)*
+*Defined in [fuchsia.sys.internal/source_identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/source_identity.fidl;l=12)*
 
 <p>Identifies a component uniquely within the observing realm.
 Example: hub/r/sys/4566/c/http.cmx/19226
@@ -281,7 +283,7 @@ instance_id: 19226</p>
 
 ## **UNIONS**
 
-### CrashIntrospect_FindComponentByThreadKoid_Result {#CrashIntrospect_FindComponentByThreadKoid_Result}
+### CrashIntrospect_FindComponentByThreadKoid_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#CrashIntrospect_FindComponentByThreadKoid_Result data-text="CrashIntrospect_FindComponentByThreadKoid_Result"}
 *Defined in [fuchsia.sys.internal/crash_introspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/crash_introspect.fidl;l=19)*
 
 
@@ -308,7 +310,7 @@ instance_id: 19226</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="COMPONENT_NAME_MAX_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/types.fidl;l=11">COMPONENT_NAME_MAX_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/types.fidl;l=9">COMPONENT_NAME_MAX_LENGTH</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -316,7 +318,7 @@ instance_id: 19226</p>
             <td></td>
         </tr>
     <tr id="LABEL_MAX_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/types.fidl;l=14">LABEL_MAX_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/types.fidl;l=12">LABEL_MAX_LENGTH</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -325,7 +327,7 @@ instance_id: 19226</p>
 </td>
         </tr>
     <tr id="MAXIMUM_REALM_PATH_SEGMENTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/types.fidl;l=10">MAXIMUM_REALM_PATH_SEGMENTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/types.fidl;l=8">MAXIMUM_REALM_PATH_SEGMENTS</a></td>
             <td>
                     <code>50</code>
                 </td>
@@ -341,12 +343,12 @@ instance_id: 19226</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="component_url">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/types.fidl;l=16">component_url</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/types.fidl;l=14">component_url</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
         </tr><tr id="realm_segments">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/types.fidl;l=17">realm_segments</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/types.fidl;l=15">realm_segments</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAXIMUM_REALM_PATH_SEGMENTS'>MAXIMUM_REALM_PATH_SEGMENTS</a></code>]</td>
             <td></td>

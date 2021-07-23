@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.wayland
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ViewProducer {#ViewProducer}
-*Defined in [fuchsia.wayland/view_producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wayland/view_producer.fidl;l=10)*
+*Defined in [fuchsia.wayland/view_producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wayland/view_producer.fidl;l=9)*
 
 
 ### OnNewView {#ViewProducer.OnNewView}
@@ -14,7 +16,7 @@
 
 
 
-#### Response
+#### Response {#ViewProducer.OnNewView_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,7 +36,7 @@
 
 
 
-#### Response
+#### Response {#ViewProducer.OnShutdownView_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

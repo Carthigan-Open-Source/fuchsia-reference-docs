@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.telephony.snoop
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## Publisher {#Publisher}
-*Defined in [fuchsia.telephony.snoop/tel-snoop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.telephony.snoop/tel-snoop.fidl;l=28)*
+*Defined in [fuchsia.telephony.snoop/tel-snoop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.telephony.snoop/tel-snoop.fidl;l=26)*
 
 <p>Protocol for forwarding messages to Snooper.</p>
 
 ### SendMessage {#Publisher.SendMessage}
 
 
-#### Request
+#### Request {#Publisher.SendMessage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,13 +36,13 @@
 
 <p>Get number of devices that connect to Snooper.</p>
 
-#### Request
+#### Request {#Snooper.GetDeviceNum_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Snooper.GetDeviceNum_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -56,7 +58,7 @@
 
 
 
-#### Response
+#### Response {#Snooper.OnMessage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -70,8 +72,8 @@
 
 ## **STRUCTS**
 
-### QmiMessage {#QmiMessage}
-*Defined in [fuchsia.telephony.snoop/tel-snoop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.telephony.snoop/tel-snoop.fidl;l=15)*
+### QmiMessage  {#QmiMessage data-text="QmiMessage"}
+*Defined in [fuchsia.telephony.snoop/tel-snoop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.telephony.snoop/tel-snoop.fidl;l=13)*
 
 
 
@@ -111,10 +113,10 @@
 
 ## **ENUMS**
 
-### Direction {#Direction}
+### Direction [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Direction}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.telephony.snoop/tel-snoop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.telephony.snoop/tel-snoop.fidl;l=10)*
+*Defined in [fuchsia.telephony.snoop/tel-snoop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.telephony.snoop/tel-snoop.fidl;l=8)*
 
 
 
@@ -135,8 +137,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Message {#Message}
-*Defined in [fuchsia.telephony.snoop/tel-snoop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.telephony.snoop/tel-snoop.fidl;l=23)*
+### Message [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Message data-text="Message"}
+*Defined in [fuchsia.telephony.snoop/tel-snoop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.telephony.snoop/tel-snoop.fidl;l=21)*
 
 
 <table>

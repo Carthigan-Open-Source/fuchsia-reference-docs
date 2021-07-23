@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.padding
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### Padding1ByteEnd {#Padding1ByteEnd}
-*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=4)*
+### Padding1ByteEnd  {#Padding1ByteEnd data-text="Padding1ByteEnd"}
+*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=3)*
 
 
 
@@ -30,8 +32,8 @@
         </tr>
 </table>
 
-### Padding1ByteMiddle {#Padding1ByteMiddle}
-*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=47)*
+### Padding1ByteMiddle  {#Padding1ByteMiddle data-text="Padding1ByteMiddle"}
+*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=46)*
 
 
 
@@ -53,8 +55,8 @@
         </tr>
 </table>
 
-### Padding2ByteAlignmentLength6 {#Padding2ByteAlignmentLength6}
-*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=103)*
+### Padding2ByteAlignmentLength6  {#Padding2ByteAlignmentLength6 data-text="Padding2ByteAlignmentLength6"}
+*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=102)*
 
 
 
@@ -83,8 +85,8 @@
         </tr>
 </table>
 
-### Padding2ByteEnd {#Padding2ByteEnd}
-*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=10)*
+### Padding2ByteEnd  {#Padding2ByteEnd data-text="Padding2ByteEnd"}
+*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=9)*
 
 
 
@@ -106,8 +108,8 @@
         </tr>
 </table>
 
-### Padding2ByteMiddle {#Padding2ByteMiddle}
-*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=53)*
+### Padding2ByteMiddle  {#Padding2ByteMiddle data-text="Padding2ByteMiddle"}
+*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=52)*
 
 
 
@@ -129,8 +131,8 @@
         </tr>
 </table>
 
-### Padding3ByteEnd {#Padding3ByteEnd}
-*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=16)*
+### Padding3ByteEnd  {#Padding3ByteEnd data-text="Padding3ByteEnd"}
+*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=15)*
 
 
 
@@ -152,8 +154,8 @@
         </tr>
 </table>
 
-### Padding3ByteMiddle {#Padding3ByteMiddle}
-*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=59)*
+### Padding3ByteMiddle  {#Padding3ByteMiddle data-text="Padding3ByteMiddle"}
+*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=58)*
 
 
 
@@ -175,8 +177,8 @@
         </tr>
 </table>
 
-### Padding4ByteAlignmentLength12 {#Padding4ByteAlignmentLength12}
-*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=94)*
+### Padding4ByteAlignmentLength12  {#Padding4ByteAlignmentLength12 data-text="Padding4ByteAlignmentLength12"}
+*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=93)*
 
 
 
@@ -212,8 +214,8 @@
         </tr>
 </table>
 
-### Padding4ByteEnd {#Padding4ByteEnd}
-*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=22)*
+### Padding4ByteEnd  {#Padding4ByteEnd data-text="Padding4ByteEnd"}
+*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=21)*
 
 
 
@@ -235,8 +237,8 @@
         </tr>
 </table>
 
-### Padding4ByteMiddle {#Padding4ByteMiddle}
-*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=65)*
+### Padding4ByteMiddle  {#Padding4ByteMiddle data-text="Padding4ByteMiddle"}
+*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=64)*
 
 
 
@@ -258,8 +260,8 @@
         </tr>
 </table>
 
-### Padding5ByteEnd {#Padding5ByteEnd}
-*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=28)*
+### Padding5ByteEnd  {#Padding5ByteEnd data-text="Padding5ByteEnd"}
+*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=27)*
 
 
 
@@ -288,8 +290,8 @@
         </tr>
 </table>
 
-### Padding5ByteMiddle {#Padding5ByteMiddle}
-*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=71)*
+### Padding5ByteMiddle  {#Padding5ByteMiddle data-text="Padding5ByteMiddle"}
+*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=70)*
 
 
 
@@ -318,8 +320,8 @@
         </tr>
 </table>
 
-### Padding6ByteEnd {#Padding6ByteEnd}
-*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=35)*
+### Padding6ByteEnd  {#Padding6ByteEnd data-text="Padding6ByteEnd"}
+*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=34)*
 
 
 
@@ -341,8 +343,8 @@
         </tr>
 </table>
 
-### Padding6ByteMiddle {#Padding6ByteMiddle}
-*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=78)*
+### Padding6ByteMiddle  {#Padding6ByteMiddle data-text="Padding6ByteMiddle"}
+*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=77)*
 
 
 
@@ -364,8 +366,8 @@
         </tr>
 </table>
 
-### Padding7ByteEnd {#Padding7ByteEnd}
-*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=41)*
+### Padding7ByteEnd  {#Padding7ByteEnd data-text="Padding7ByteEnd"}
+*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=40)*
 
 
 
@@ -387,8 +389,8 @@
         </tr>
 </table>
 
-### Padding7ByteMiddle {#Padding7ByteMiddle}
-*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=84)*
+### Padding7ByteMiddle  {#Padding7ByteMiddle data-text="Padding7ByteMiddle"}
+*Defined in [fidl.test.padding/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/padding.test.fidl;l=83)*
 
 
 

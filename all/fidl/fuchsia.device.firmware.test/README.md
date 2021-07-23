@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.device.firmware.test
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## TestDevice {#TestDevice}
-*Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=10)*
+*Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=8)*
 
 
 ### LoadFirmware {#TestDevice.LoadFirmware}
 
 <p>Call load_firmware and make sure it worked.</p>
 
-#### Request
+#### Request {#TestDevice.LoadFirmware_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -24,7 +26,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#TestDevice.LoadFirmware_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -38,7 +40,7 @@
 
 <p>Call load_firmware_async and make sure it worked.</p>
 
-#### Request
+#### Request {#TestDevice.LoadFirmwareAsync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -49,7 +51,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#TestDevice.LoadFirmwareAsync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -63,8 +65,8 @@
 
 ## **STRUCTS**
 
-### TestDevice_LoadFirmwareAsync_Response {#TestDevice_LoadFirmwareAsync_Response}
-*Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=14)*
+### TestDevice_LoadFirmwareAsync_Response  {#TestDevice_LoadFirmwareAsync_Response data-text="TestDevice_LoadFirmwareAsync_Response"}
+*Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=16)*
 
 
 
@@ -72,7 +74,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### TestDevice_LoadFirmware_Response {#TestDevice_LoadFirmware_Response}
+### TestDevice_LoadFirmware_Response  {#TestDevice_LoadFirmware_Response data-text="TestDevice_LoadFirmware_Response"}
 *Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=12)*
 
 
@@ -89,8 +91,8 @@
 
 ## **UNIONS**
 
-### TestDevice_LoadFirmwareAsync_Result {#TestDevice_LoadFirmwareAsync_Result}
-*Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=14)*
+### TestDevice_LoadFirmwareAsync_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestDevice_LoadFirmwareAsync_Result data-text="TestDevice_LoadFirmwareAsync_Result"}
+*Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=16)*
 
 
 <table>
@@ -108,7 +110,7 @@
             <td></td>
         </tr></table>
 
-### TestDevice_LoadFirmware_Result {#TestDevice_LoadFirmware_Result}
+### TestDevice_LoadFirmware_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestDevice_LoadFirmware_Result data-text="TestDevice_LoadFirmware_Result"}
 *Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=12)*
 
 

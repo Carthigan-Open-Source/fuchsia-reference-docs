@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.example0
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### Bar {#Bar}
-*Defined in [banjo.examples.example0/example0.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example0.test.fidl;l=12)*
+### Bar  {#Bar data-text="Bar"}
+*Defined in [banjo.examples.example0/example0.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example0.test.fidl;l=10)*
 
 
 
@@ -23,8 +25,8 @@
         </tr>
 </table>
 
-### Foo {#Foo}
-*Defined in [banjo.examples.example0/example0.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example0.test.fidl;l=8)*
+### Foo  {#Foo data-text="Foo"}
+*Defined in [banjo.examples.example0/example0.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example0.test.fidl;l=6)*
 
 
 

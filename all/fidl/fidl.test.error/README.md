@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.error
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Example {#Example}
-*Defined in [fidl.test.error/error.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/error.test.fidl;l=4)*
+*Defined in [fidl.test.error/error.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/error.test.fidl;l=3)*
 
 
 ### foo {#Example.foo}
 
 
-#### Request
+#### Request {#Example.foo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Example.foo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -37,8 +39,8 @@
 
 ## **STRUCTS**
 
-### Example_foo_Response {#Example_foo_Response}
-*Defined in [fidl.test.error/error.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/error.test.fidl;l=5)*
+### Example_foo_Response  {#Example_foo_Response data-text="Example_foo_Response"}
+*Defined in [fidl.test.error/error.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/error.test.fidl;l=6)*
 
 
 
@@ -61,8 +63,8 @@
 
 ## **UNIONS**
 
-### Example_foo_Result {#Example_foo_Result}
-*Defined in [fidl.test.error/error.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/error.test.fidl;l=5)*
+### Example_foo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Example_foo_Result data-text="Example_foo_Result"}
+*Defined in [fidl.test.error/error.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/error.test.fidl;l=6)*
 
 
 <table>

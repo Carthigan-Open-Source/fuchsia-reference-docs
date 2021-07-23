@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.collision
@@ -6,23 +8,23 @@
 ## **PROTOCOLS**
 
 ## NameCollision {#NameCollision}
-*Defined in [fidl.test.collision/collision.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/collision.test.fidl;l=8)*
+*Defined in [fidl.test.collision/collision.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/collision.test.fidl;l=6)*
 
 
 ## ReturnsCollision {#ReturnsCollision}
-*Defined in [fidl.test.collision/collision.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/collision.test.fidl;l=19)*
+*Defined in [fidl.test.collision/collision.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/collision.test.fidl;l=16)*
 
 
 ### NameCollision {#ReturnsCollision.NameCollision}
 
 
-#### Request
+#### Request {#ReturnsCollision.NameCollision_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ReturnsCollision.NameCollision_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -35,7 +37,7 @@
 ### NullableUnionCollision {#ReturnsCollision.NullableUnionCollision}
 
 
-#### Request
+#### Request {#ReturnsCollision.NullableUnionCollision_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -46,7 +48,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ReturnsCollision.NullableUnionCollision_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -54,7 +56,7 @@
 ### UnionCollision {#ReturnsCollision.UnionCollision}
 
 
-#### Request
+#### Request {#ReturnsCollision.UnionCollision_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -65,7 +67,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ReturnsCollision.UnionCollision_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -82,8 +84,8 @@
 
 ## **UNIONS**
 
-### NullableUnionCollision {#NullableUnionCollision}
-*Defined in [fidl.test.collision/collision.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/collision.test.fidl;l=15)*
+### NullableUnionCollision [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#NullableUnionCollision data-text="NullableUnionCollision"}
+*Defined in [fidl.test.collision/collision.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/collision.test.fidl;l=12)*
 
 
 <table>
@@ -95,8 +97,8 @@
             <td></td>
         </tr></table>
 
-### UnionCollision {#UnionCollision}
-*Defined in [fidl.test.collision/collision.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/collision.test.fidl;l=11)*
+### UnionCollision [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionCollision data-text="UnionCollision"}
+*Defined in [fidl.test.collision/collision.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/collision.test.fidl;l=8)*
 
 
 <table>

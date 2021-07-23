@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # benchmarkfidlbytevector
@@ -12,7 +14,7 @@
 ### Echo {#ByteVectorEchoCall.Echo}
 
 
-#### Request
+#### Request {#ByteVectorEchoCall.Echo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ByteVectorEchoCall.Echo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,7 +36,7 @@
         </tr></table>
 
 ## ByteVectorEventProtocol {#ByteVectorEventProtocol}
-*Defined in [benchmarkfidlbytevector/benchmarkfidlbytevector_byte_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytevector_byte_vector.test.fidl;l=12)*
+*Defined in [benchmarkfidlbytevector/benchmarkfidlbytevector_byte_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytevector_byte_vector.test.fidl;l=10)*
 
 
 ### Send {#ByteVectorEventProtocol.Send}
@@ -42,7 +44,7 @@
 
 
 
-#### Response
+#### Response {#ByteVectorEventProtocol.Send_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -56,8 +58,8 @@
 
 ## **STRUCTS**
 
-### ByteVector {#ByteVector}
-*Defined in [benchmarkfidlbytevector/benchmarkfidlbytevector_byte_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytevector_byte_vector.test.fidl;l=8)*
+### ByteVector  {#ByteVector data-text="ByteVector"}
+*Defined in [benchmarkfidlbytevector/benchmarkfidlbytevector_byte_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytevector_byte_vector.test.fidl;l=6)*
 
 
 

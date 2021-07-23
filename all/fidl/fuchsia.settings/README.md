@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.settings
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Accessibility {#Accessibility}
-*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=15)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=13)*
 
 <p>Modify or watch accessibility settings that are persisted.</p>
 <p>Supported SettingsEpitaph enums:
@@ -17,7 +19,7 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 <p>Sets [AccessibilitySettings] settings. Any field not explicitly set in the table performs a
 no-op, and will not make any changes.</p>
 
-#### Request
+#### Request {#Accessibility.Set_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -28,7 +30,7 @@ no-op, and will not make any changes.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Accessibility.Set_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -52,13 +54,13 @@ values change.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-#### Request
+#### Request {#Accessibility.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Accessibility.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -69,7 +71,7 @@ will be closed.</p>
         </tr></table>
 
 ## Audio {#Audio}
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=15)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=13)*
 
 <p>Settings related to audio.</p>
 <p>Supported SettingsEpitaph enums:
@@ -80,7 +82,7 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 <p>Sets audio settings. Any field not explicitly set in the table performs a
 no-op, and will not make any changes.</p>
 
-#### Request
+#### Request {#Audio.Set_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -91,7 +93,7 @@ no-op, and will not make any changes.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Audio.Set_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -108,13 +110,13 @@ subsequent calls return when the value changes.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-#### Request
+#### Request {#Audio.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Audio.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -125,7 +127,7 @@ will be closed.</p>
         </tr></table>
 
 ## Device {#Device}
-*Defined in [fuchsia.settings/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/device.fidl;l=13)*
+*Defined in [fuchsia.settings/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/device.fidl;l=12)*
 
 <p>Settings related to device info.</p>
 <p>Supported SettingsEpitaph enums:
@@ -140,13 +142,13 @@ follows the hanging get pattern.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-#### Request
+#### Request {#Device.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -157,7 +159,7 @@ will be closed.</p>
         </tr></table>
 
 ## Display {#Display}
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=15)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=13)*
 
 <p>Settings related to display.</p>
 <p>Supported SettingsEpitaph enums:
@@ -168,7 +170,7 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 <p>Sets display settings. Any field not explicitly set in the table performs a
 no-op, and will not make any changes.</p>
 
-#### Request
+#### Request {#Display.Set_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -179,7 +181,7 @@ no-op, and will not make any changes.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Display.Set_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -196,13 +198,13 @@ subsequent calls return when the value changes.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-#### Request
+#### Request {#Display.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Display.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -220,7 +222,7 @@ by a certain amount measured in lux.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-#### Request
+#### Request {#Display.WatchLightSensor_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -231,7 +233,7 @@ will be closed.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Display.WatchLightSensor_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -249,7 +251,7 @@ by a certain amount measured in lux.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-#### Request
+#### Request {#Display.WatchLightSensor2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -260,7 +262,7 @@ will be closed.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Display.WatchLightSensor2_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -271,7 +273,7 @@ will be closed.</p>
         </tr></table>
 
 ## DoNotDisturb {#DoNotDisturb}
-*Defined in [fuchsia.settings/do_not_disturb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/do_not_disturb.fidl;l=17)*
+*Defined in [fuchsia.settings/do_not_disturb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/do_not_disturb.fidl;l=15)*
 
 <p>Modify or watch do-not-disturb (DND) mode. While DND is active, distractions
 created by the device are reduced or eliminated. E.g. bootup is silent,
@@ -286,7 +288,7 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 <p>Sets <a class='link' href='#DoNotDisturbSettings'>DoNotDisturbSettings</a> settings. Any field not explicitly set in
 the table performs a no-op, and will not make any changes.</p>
 
-#### Request
+#### Request {#DoNotDisturb.Set_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -297,7 +299,7 @@ the table performs a no-op, and will not make any changes.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DoNotDisturb.Set_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -314,13 +316,13 @@ call; subsequent calls return when the values change.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-#### Request
+#### Request {#DoNotDisturb.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DoNotDisturb.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -331,7 +333,7 @@ will be closed.</p>
         </tr></table>
 
 ## FactoryReset {#FactoryReset}
-*Defined in [fuchsia.settings/factory_reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/factory_reset.fidl;l=10)*
+*Defined in [fuchsia.settings/factory_reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/factory_reset.fidl;l=8)*
 
 <p>Settings related to factory reset.</p>
 
@@ -340,7 +342,7 @@ will be closed.</p>
 <p>Sets factory reset settings. Any field not explicitly set in the table
 performs a no-op, and will not make any changes.</p>
 
-#### Request
+#### Request {#FactoryReset.Set_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -351,7 +353,7 @@ performs a no-op, and will not make any changes.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#FactoryReset.Set_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -370,13 +372,13 @@ upon a value change. This follows the hanging get pattern.</p>
 <p>If this call fails, it is considered a fatal error and the channel will
 be closed.</p>
 
-#### Request
+#### Request {#FactoryReset.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#FactoryReset.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -387,7 +389,7 @@ be closed.</p>
         </tr></table>
 
 ## Input {#Input}
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=13)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=11)*
 
 <p>Settings related to input to the device.</p>
 <p>Supported SettingsEpitaph enums:
@@ -398,7 +400,7 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 <p>Sets |InputDeviceSettings|. Any field not explicitly set in the table
 performs a no-op, and will not make any changes.</p>
 
-#### Request
+#### Request {#Input.Set_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -409,7 +411,7 @@ performs a no-op, and will not make any changes.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Input.Set_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -428,7 +430,7 @@ device if a known device_name and device_type are passed. Otherwise
 it will add a new input device. Devices not included in the SetStates
 call will not be modified.</p>
 
-#### Request
+#### Request {#Input.SetStates_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -439,7 +441,7 @@ call will not be modified.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Input.SetStates_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -456,13 +458,13 @@ subsequent calls return when the value changes.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-#### Request
+#### Request {#Input.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Input.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -483,13 +485,13 @@ find the specific device.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-#### Request
+#### Request {#Input.Watch2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Input.Watch2_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -500,7 +502,7 @@ will be closed.</p>
         </tr></table>
 
 ## Intl {#Intl}
-*Defined in [fuchsia.settings/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/intl.fidl;l=17)*
+*Defined in [fuchsia.settings/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/intl.fidl;l=15)*
 
 <p>Settings related to internationalization such as locale, time zone, and
 temperature units.</p>
@@ -513,7 +515,7 @@ FILE_READ_ERROR</p>
 <p>Sets [IntlSettings] settings. Any field not explicitly set in the table performs a
 no-op, and will not make any changes.</p>
 
-#### Request
+#### Request {#Intl.Set_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -524,7 +526,7 @@ no-op, and will not make any changes.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Intl.Set_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -541,13 +543,13 @@ subsequent calls return when the value changes.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-#### Request
+#### Request {#Intl.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Intl.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -558,7 +560,7 @@ will be closed.</p>
         </tr></table>
 
 ## Light {#Light}
-*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=85)*
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=83)*
 
 
 ### SetLightGroupValues {#Light.SetLightGroupValues}
@@ -570,7 +572,7 @@ call will fail.</p>
 the light is forced to a certain state by the device's hardware. This
 call will still succeed, but the light's value may not change.</p>
 
-#### Request
+#### Request {#Light.SetLightGroupValues_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -586,7 +588,7 @@ call will still succeed, but the light's value may not change.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Light.SetLightGroupValues_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -604,7 +606,7 @@ when the value changes.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-#### Request
+#### Request {#Light.WatchLightGroup_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -615,7 +617,7 @@ will be closed.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Light.WatchLightGroup_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -633,13 +635,13 @@ value changes.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-#### Request
+#### Request {#Light.WatchLightGroups_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Light.WatchLightGroups_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -650,7 +652,7 @@ will be closed.</p>
         </tr></table>
 
 ## NightMode {#NightMode}
-*Defined in [fuchsia.settings/night_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/night_mode.fidl;l=19)*
+*Defined in [fuchsia.settings/night_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/night_mode.fidl;l=17)*
 
 <p>Modify or watch Night Mode setting. Night mode puts the device in a
 restricted mode which can be overrided if the user prefers. During night
@@ -669,7 +671,7 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 <p>Sets <a class='link' href='#NightModeSettings'>NightModeSettings</a> settings. Any field not explicitly set in
 the table performs a no-op, and will not make any changes.</p>
 
-#### Request
+#### Request {#NightMode.Set_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -680,7 +682,7 @@ the table performs a no-op, and will not make any changes.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#NightMode.Set_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -697,13 +699,13 @@ call; subsequent calls return when the values change.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-#### Request
+#### Request {#NightMode.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NightMode.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -714,7 +716,7 @@ will be closed.</p>
         </tr></table>
 
 ## Privacy {#Privacy}
-*Defined in [fuchsia.settings/privacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/privacy.fidl;l=13)*
+*Defined in [fuchsia.settings/privacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/privacy.fidl;l=11)*
 
 <p>Settings related to privacy.</p>
 <p>Supported SettingsEpitaph enums:
@@ -725,7 +727,7 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 <p>Sets the privacy settings.</p>
 <p>Any field not explicitly set in <code>settings</code> performs a no-op, and will not make any changes.</p>
 
-#### Request
+#### Request {#Privacy.Set_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -736,7 +738,7 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Privacy.Set_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -754,13 +756,13 @@ or if the <code>settings</code> value has changed since a previous call. Otherwi
 wait on a value change before returning the new value. This follows the hanging get pattern.</p>
 <p>If this call fails, it is considered a fatal error and the channel will be closed.</p>
 
-#### Request
+#### Request {#Privacy.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Privacy.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -771,7 +773,7 @@ wait on a value change before returning the new value. This follows the hanging 
         </tr></table>
 
 ## Setup {#Setup}
-*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=13)*
+*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=11)*
 
 <p>Settings that influence the device's setup behavior.</p>
 <p>Supported SettingsEpitaph enums:
@@ -784,7 +786,7 @@ the table will not perform any system operation. An error will be
 returned if the provided settings is an invalid change (for example, if
 it is empty).</p>
 
-#### Request
+#### Request {#Setup.Set_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -795,7 +797,7 @@ it is empty).</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Setup.Set_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -808,7 +810,7 @@ it is empty).</p>
 ### Set2 {#Setup.Set2}
 
 
-#### Request
+#### Request {#Setup.Set2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -824,7 +826,7 @@ it is empty).</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Setup.Set2_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -841,13 +843,13 @@ subsequent calls return when the value changes.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-#### Request
+#### Request {#Setup.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Setup.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -861,8 +863,8 @@ will be closed.</p>
 
 ## **STRUCTS**
 
-### Accessibility_Set_Response {#Accessibility_Set_Response}
-*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=29)*
+### Accessibility_Set_Response  {#Accessibility_Set_Response data-text="Accessibility_Set_Response"}
+*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=31)*
 
 
 
@@ -870,8 +872,8 @@ will be closed.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Audio_Set_Response {#Audio_Set_Response}
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=25)*
+### Audio_Set_Response  {#Audio_Set_Response data-text="Audio_Set_Response"}
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=27)*
 
 
 
@@ -879,8 +881,8 @@ will be closed.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Display_Set_Response {#Display_Set_Response}
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=43)*
+### Display_Set_Response  {#Display_Set_Response data-text="Display_Set_Response"}
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=53)*
 
 
 
@@ -888,8 +890,8 @@ will be closed.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### DoNotDisturb_Set_Response {#DoNotDisturb_Set_Response}
-*Defined in [fuchsia.settings/do_not_disturb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/do_not_disturb.fidl;l=27)*
+### DoNotDisturb_Set_Response  {#DoNotDisturb_Set_Response data-text="DoNotDisturb_Set_Response"}
+*Defined in [fuchsia.settings/do_not_disturb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/do_not_disturb.fidl;l=29)*
 
 
 
@@ -897,8 +899,8 @@ will be closed.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### FactoryReset_Set_Response {#FactoryReset_Set_Response}
-*Defined in [fuchsia.settings/factory_reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/factory_reset.fidl;l=23)*
+### FactoryReset_Set_Response  {#FactoryReset_Set_Response data-text="FactoryReset_Set_Response"}
+*Defined in [fuchsia.settings/factory_reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/factory_reset.fidl;l=25)*
 
 
 
@@ -906,8 +908,8 @@ will be closed.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Input_SetStates_Response {#Input_SetStates_Response}
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=46)*
+### Input_SetStates_Response  {#Input_SetStates_Response data-text="Input_SetStates_Response"}
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=52)*
 
 
 
@@ -915,8 +917,8 @@ will be closed.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Input_Set_Response {#Input_Set_Response}
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=25)*
+### Input_Set_Response  {#Input_Set_Response data-text="Input_Set_Response"}
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=27)*
 
 
 
@@ -924,8 +926,8 @@ will be closed.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Intl_Set_Response {#Intl_Set_Response}
-*Defined in [fuchsia.settings/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/intl.fidl;l=27)*
+### Intl_Set_Response  {#Intl_Set_Response data-text="Intl_Set_Response"}
+*Defined in [fuchsia.settings/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/intl.fidl;l=29)*
 
 
 
@@ -933,8 +935,8 @@ will be closed.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Light_SetLightGroupValues_Response {#Light_SetLightGroupValues_Response}
-*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=110)*
+### Light_SetLightGroupValues_Response  {#Light_SetLightGroupValues_Response data-text="Light_SetLightGroupValues_Response"}
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=117)*
 
 
 
@@ -942,8 +944,8 @@ will be closed.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### NightMode_Set_Response {#NightMode_Set_Response}
-*Defined in [fuchsia.settings/night_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/night_mode.fidl;l=29)*
+### NightMode_Set_Response  {#NightMode_Set_Response data-text="NightMode_Set_Response"}
+*Defined in [fuchsia.settings/night_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/night_mode.fidl;l=31)*
 
 
 
@@ -951,8 +953,8 @@ will be closed.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Privacy_Set_Response {#Privacy_Set_Response}
-*Defined in [fuchsia.settings/privacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/privacy.fidl;l=26)*
+### Privacy_Set_Response  {#Privacy_Set_Response data-text="Privacy_Set_Response"}
+*Defined in [fuchsia.settings/privacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/privacy.fidl;l=28)*
 
 
 
@@ -960,8 +962,8 @@ will be closed.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Setup_Set2_Response {#Setup_Set2_Response}
-*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=29)*
+### Setup_Set2_Response  {#Setup_Set2_Response data-text="Setup_Set2_Response"}
+*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=34)*
 
 
 
@@ -969,8 +971,8 @@ will be closed.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Setup_Set_Response {#Setup_Set_Response}
-*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=26)*
+### Setup_Set_Response  {#Setup_Set_Response data-text="Setup_Set_Response"}
+*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=28)*
 
 
 
@@ -982,10 +984,10 @@ will be closed.</p>
 
 ## **ENUMS**
 
-### AudioStreamSettingSource {#AudioStreamSettingSource}
+### AudioStreamSettingSource [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AudioStreamSettingSource}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=29)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=31)*
 
 <p>The source of the volume settings. The volume is set according to the source.</p>
 
@@ -1005,10 +1007,10 @@ calculates and changes the volume. The volume is not stored for this source.</p>
 </td>
         </tr></table>
 
-### CaptionFontFamily {#CaptionFontFamily}
+### CaptionFontFamily [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CaptionFontFamily}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=110)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=112)*
 
 <p>Font family groups for closed captions, specified by 47 CFR §79.102(k).</p>
 
@@ -1048,10 +1050,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ColorBlindnessType {#ColorBlindnessType}
+### ColorBlindnessType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ColorBlindnessType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=54)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=56)*
 
 
 
@@ -1079,10 +1081,10 @@ light.</p>
 </td>
         </tr></table>
 
-### DeviceStateSource {#DeviceStateSource}
+### DeviceStateSource [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DeviceStateSource}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=68)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=74)*
 
 
 
@@ -1097,10 +1099,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### DeviceType {#DeviceType}
+### DeviceType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DeviceType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=63)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=69)*
 
 
 
@@ -1115,10 +1117,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### EdgeStyle {#EdgeStyle}
+### EdgeStyle [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EdgeStyle}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=122)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=124)*
 
 <p>Edge style for fonts as specified in 47 CFR §79.103(c)(7)</p>
 
@@ -1151,10 +1153,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Error {#Error}
+### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/settings.fidl;l=9)*
+*Defined in [fuchsia.settings/settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/settings.fidl;l=7)*
 
 <p>Common error code used across different settings.</p>
 
@@ -1170,10 +1172,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### HourCycle {#HourCycle}
+### HourCycle [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#HourCycle}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/intl.fidl;l=32)*
+*Defined in [fuchsia.settings/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/intl.fidl;l=34)*
 
 <p>Whether if the time format should be using 12 hour or 24 hour clock. H indicates the
 maximum number that the hour indicator will ever show.</p>
@@ -1206,10 +1208,10 @@ maximum number that the hour indicator will ever show.</p>
 </td>
         </tr></table>
 
-### LightError {#LightError}
+### LightError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LightError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=69)*
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=67)*
 
 
 
@@ -1237,10 +1239,10 @@ LightType or did not match the requirements for the value type.</p>
 </td>
         </tr></table>
 
-### LightType {#LightType}
+### LightType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LightType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=13)*
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=11)*
 
 <p>Enum describing the possible types of values for controlling a light.</p>
 
@@ -1263,10 +1265,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### LowLightMode {#LowLightMode}
+### LowLightMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LowLightMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=89)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=99)*
 
 
 
@@ -1289,10 +1291,10 @@ out of it immediately.</p>
 </td>
         </tr></table>
 
-### SettingsEpitaph {#SettingsEpitaph}
+### SettingsEpitaph [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SettingsEpitaph}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/settings.fidl;l=15)*
+*Defined in [fuchsia.settings/settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/settings.fidl;l=13)*
 
 <p>Common epitaph messages used across different settings.</p>
 
@@ -1316,10 +1318,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ThemeType {#ThemeType}
+### ThemeType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ThemeType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=102)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=112)*
 
 
 
@@ -1327,7 +1329,10 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ThemeType.DEFAULT">
             <td><code>DEFAULT</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td><p>When <code>ThemeType</code> is set to <code>DEFAULT</code> it is up to the specific product to
+determine what that actually means. It is not directly related to either
+<code>LIGHT</code> or <code>DARK</code>.</p>
+</td>
         </tr><tr id="ThemeType.LIGHT">
             <td><code>LIGHT</code></td>
             <td><code>1</code></td>
@@ -1347,10 +1352,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### AccessibilitySettings {#AccessibilitySettings}
+### AccessibilitySettings  {#AccessibilitySettings data-text="AccessibilitySettings"}
 
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=33)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=35)*
 
 <p>Supported accessibility settings.</p>
 
@@ -1408,10 +1413,10 @@ that explains what is happening visually while there is no dialogue.</p>
 </td>
         </tr></table>
 
-### AudioInput {#AudioInput}
+### AudioInput  {#AudioInput data-text="AudioInput"}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=72)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=74)*
 
 
 
@@ -1427,10 +1432,10 @@ that explains what is happening visually while there is no dialogue.</p>
 </td>
         </tr></table>
 
-### AudioSettings {#AudioSettings}
+### AudioSettings  {#AudioSettings data-text="AudioSettings"}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=63)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=65)*
 
 
 
@@ -1455,10 +1460,10 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 </td>
         </tr></table>
 
-### AudioStreamSettings {#AudioStreamSettings}
+### AudioStreamSettings  {#AudioStreamSettings data-text="AudioStreamSettings"}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=51)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=53)*
 
 
 
@@ -1491,10 +1496,10 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 </td>
         </tr></table>
 
-### CaptionFontStyle {#CaptionFontStyle}
+### CaptionFontStyle  {#CaptionFontStyle data-text="CaptionFontStyle"}
 
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=94)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=96)*
 
 <p>Font, size, and color of closed captions text.</p>
 
@@ -1538,10 +1543,10 @@ establishes). Size should be a finite number.</p>
             <td></td>
         </tr></table>
 
-### CaptionsSettings {#CaptionsSettings}
+### CaptionsSettings  {#CaptionsSettings data-text="CaptionsSettings"}
 
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=70)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=72)*
 
 <p>What kind of sources get closed captions, and how they look.</p>
 
@@ -1594,10 +1599,10 @@ SetAccessibilityInfo to fail with INVALID_VALUE.</p>
 </td>
         </tr></table>
 
-### DeviceSettings {#DeviceSettings}
+### DeviceSettings  {#DeviceSettings data-text="DeviceSettings"}
 
 
-*Defined in [fuchsia.settings/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/device.fidl;l=27)*
+*Defined in [fuchsia.settings/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/device.fidl;l=28)*
 
 <p>Information about the device.</p>
 
@@ -1615,10 +1620,10 @@ is currently running. Read-only field, cannot be set by client.</p>
 </td>
         </tr></table>
 
-### DeviceState {#DeviceState}
+### DeviceState  {#DeviceState data-text="DeviceState"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=101)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=107)*
 
 <p>Holds the state for an |InputDevice|.</p>
 
@@ -1635,10 +1640,10 @@ is currently running. Read-only field, cannot be set by client.</p>
 </td>
         </tr></table>
 
-### DisplaySettings {#DisplaySettings}
+### DisplaySettings  {#DisplaySettings data-text="DisplaySettings"}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=56)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=66)*
 
 <p>DisplaySettings are used to determine the output state of the display.
 The display can be toggled between two modes, auto-brightness on and
@@ -1710,10 +1715,10 @@ negative infinity will cause SetDisplayInfo to fail with INVALID_VALUE.</p>
 </td>
         </tr></table>
 
-### DoNotDisturbSettings {#DoNotDisturbSettings}
+### DoNotDisturbSettings  {#DoNotDisturbSettings data-text="DoNotDisturbSettings"}
 
 
-*Defined in [fuchsia.settings/do_not_disturb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/do_not_disturb.fidl;l=31)*
+*Defined in [fuchsia.settings/do_not_disturb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/do_not_disturb.fidl;l=33)*
 
 <p>Settings related to do-not-disturb (DND) mode.</p>
 
@@ -1751,10 +1756,10 @@ fields.</p>
 </td>
         </tr></table>
 
-### FactoryResetSettings {#FactoryResetSettings}
+### FactoryResetSettings  {#FactoryResetSettings data-text="FactoryResetSettings"}
 
 
-*Defined in [fuchsia.settings/factory_reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/factory_reset.fidl;l=27)*
+*Defined in [fuchsia.settings/factory_reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/factory_reset.fidl;l=29)*
 
 <p>Information about the factory reset settings.</p>
 
@@ -1772,10 +1777,10 @@ When false, that functionality is disabled.</p>
 </td>
         </tr></table>
 
-### InputDevice {#InputDevice}
+### InputDevice  {#InputDevice data-text="InputDevice"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=86)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=92)*
 
 <p>Contains the information for an input device. The device is uniquely identified
 by the combination of device_name and device_type.</p>
@@ -1826,10 +1831,10 @@ of the source states.</p>
 </td>
         </tr></table>
 
-### InputDeviceSettings {#InputDeviceSettings}
+### InputDeviceSettings  {#InputDeviceSettings data-text="InputDeviceSettings"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=125)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=131)*
 
 <p>Settings related to audio input. Replacement for fuchsia.settings.AudioSettings.input.</p>
 
@@ -1845,10 +1850,10 @@ of the source states.</p>
             <td></td>
         </tr></table>
 
-### InputSettings {#InputSettings}
+### InputSettings  {#InputSettings data-text="InputSettings"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=80)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=86)*
 
 <p>Settings related to device input. New format for InputDeviceSettings.</p>
 <p>InputSettings contains a list of input devices, e.g. Microphone and Camera
@@ -1869,10 +1874,10 @@ DeviceType::Microphone -&gt; &quot;microphone&quot;.</p>
             <td></td>
         </tr></table>
 
-### InputState {#InputState}
+### InputState  {#InputState data-text="InputState"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=114)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=120)*
 
 <p>A subset of |DeviceState|'s properties that clients may pass to change the
 software state of an InputDevice.</p>
@@ -1903,10 +1908,10 @@ software state of an InputDevice.</p>
             <td></td>
         </tr></table>
 
-### IntlSettings {#IntlSettings}
+### IntlSettings  {#IntlSettings data-text="IntlSettings"}
 
 
-*Defined in [fuchsia.settings/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/intl.fidl;l=49)*
+*Defined in [fuchsia.settings/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/intl.fidl;l=51)*
 
 <p>Collection of internationalization-related settings.</p>
 
@@ -1947,10 +1952,10 @@ software state of an InputDevice.</p>
 </td>
         </tr></table>
 
-### LightGroup {#LightGroup}
+### LightGroup  {#LightGroup data-text="LightGroup"}
 
 
-*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=51)*
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=49)*
 
 <p>Information about a controllable light group. A group may have one or more
 lights.</p>
@@ -1996,10 +2001,10 @@ visible until the light group is back on.</p>
 </td>
         </tr></table>
 
-### LightSensorData {#LightSensorData}
+### LightSensorData  {#LightSensorData data-text="LightSensorData"}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=73)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=83)*
 
 
 
@@ -2023,10 +2028,10 @@ visible until the light group is back on.</p>
 </td>
         </tr></table>
 
-### LightState {#LightState}
+### LightState  {#LightState data-text="LightState"}
 
 
-*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=25)*
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=23)*
 
 <p>State of a given light.</p>
 
@@ -2042,10 +2047,10 @@ visible until the light group is back on.</p>
             <td></td>
         </tr></table>
 
-### Microphone {#Microphone}
+### Microphone  {#Microphone data-text="Microphone"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=130)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=136)*
 
 <p>Settings related to the microphone.</p>
 
@@ -2067,10 +2072,10 @@ turns the microphone off.</p>
 </td>
         </tr></table>
 
-### NightModeSettings {#NightModeSettings}
+### NightModeSettings  {#NightModeSettings data-text="NightModeSettings"}
 
 
-*Defined in [fuchsia.settings/night_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/night_mode.fidl;l=33)*
+*Defined in [fuchsia.settings/night_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/night_mode.fidl;l=35)*
 
 <p>Settings related to Night mode.</p>
 
@@ -2087,10 +2092,10 @@ turns the microphone off.</p>
 </td>
         </tr></table>
 
-### PrivacySettings {#PrivacySettings}
+### PrivacySettings  {#PrivacySettings data-text="PrivacySettings"}
 
 
-*Defined in [fuchsia.settings/privacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/privacy.fidl;l=29)*
+*Defined in [fuchsia.settings/privacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/privacy.fidl;l=31)*
 
 
 
@@ -2107,10 +2112,10 @@ metrics collection and crash reporting.</p>
 </td>
         </tr></table>
 
-### SetupSettings {#SetupSettings}
+### SetupSettings  {#SetupSettings data-text="SetupSettings"}
 
 
-*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=32)*
+*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=37)*
 
 
 
@@ -2127,10 +2132,10 @@ over during setup.</p>
 </td>
         </tr></table>
 
-### SourceState {#SourceState}
+### SourceState  {#SourceState data-text="SourceState"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=107)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=113)*
 
 <p>Describes what the |source|'s |state| is.</p>
 
@@ -2153,10 +2158,10 @@ over during setup.</p>
             <td></td>
         </tr></table>
 
-### Theme {#Theme}
+### Theme  {#Theme data-text="Theme"}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=81)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=91)*
 
 
 
@@ -2178,10 +2183,10 @@ over during setup.</p>
             <td></td>
         </tr></table>
 
-### Volume {#Volume}
+### Volume  {#Volume data-text="Volume"}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=40)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=42)*
 
 
 
@@ -2212,8 +2217,8 @@ regardless of <code>level</code>.</p>
 
 ## **UNIONS**
 
-### Accessibility_Set_Result {#Accessibility_Set_Result}
-*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=29)*
+### Accessibility_Set_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Accessibility_Set_Result data-text="Accessibility_Set_Result"}
+*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=31)*
 
 
 <table>
@@ -2231,8 +2236,8 @@ regardless of <code>level</code>.</p>
             <td></td>
         </tr></table>
 
-### Audio_Set_Result {#Audio_Set_Result}
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=25)*
+### Audio_Set_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Audio_Set_Result data-text="Audio_Set_Result"}
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=27)*
 
 
 <table>
@@ -2250,8 +2255,8 @@ regardless of <code>level</code>.</p>
             <td></td>
         </tr></table>
 
-### Display_Set_Result {#Display_Set_Result}
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=43)*
+### Display_Set_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Display_Set_Result data-text="Display_Set_Result"}
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=53)*
 
 
 <table>
@@ -2269,8 +2274,8 @@ regardless of <code>level</code>.</p>
             <td></td>
         </tr></table>
 
-### DoNotDisturb_Set_Result {#DoNotDisturb_Set_Result}
-*Defined in [fuchsia.settings/do_not_disturb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/do_not_disturb.fidl;l=27)*
+### DoNotDisturb_Set_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DoNotDisturb_Set_Result data-text="DoNotDisturb_Set_Result"}
+*Defined in [fuchsia.settings/do_not_disturb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/do_not_disturb.fidl;l=29)*
 
 
 <table>
@@ -2288,8 +2293,8 @@ regardless of <code>level</code>.</p>
             <td></td>
         </tr></table>
 
-### FactoryReset_Set_Result {#FactoryReset_Set_Result}
-*Defined in [fuchsia.settings/factory_reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/factory_reset.fidl;l=23)*
+### FactoryReset_Set_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FactoryReset_Set_Result data-text="FactoryReset_Set_Result"}
+*Defined in [fuchsia.settings/factory_reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/factory_reset.fidl;l=25)*
 
 
 <table>
@@ -2307,8 +2312,8 @@ regardless of <code>level</code>.</p>
             <td></td>
         </tr></table>
 
-### Input_SetStates_Result {#Input_SetStates_Result}
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=46)*
+### Input_SetStates_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Input_SetStates_Result data-text="Input_SetStates_Result"}
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=52)*
 
 
 <table>
@@ -2326,8 +2331,8 @@ regardless of <code>level</code>.</p>
             <td></td>
         </tr></table>
 
-### Input_Set_Result {#Input_Set_Result}
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=25)*
+### Input_Set_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Input_Set_Result data-text="Input_Set_Result"}
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=27)*
 
 
 <table>
@@ -2345,8 +2350,8 @@ regardless of <code>level</code>.</p>
             <td></td>
         </tr></table>
 
-### Intl_Set_Result {#Intl_Set_Result}
-*Defined in [fuchsia.settings/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/intl.fidl;l=27)*
+### Intl_Set_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Intl_Set_Result data-text="Intl_Set_Result"}
+*Defined in [fuchsia.settings/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/intl.fidl;l=29)*
 
 
 <table>
@@ -2364,8 +2369,8 @@ regardless of <code>level</code>.</p>
             <td></td>
         </tr></table>
 
-### LightValue {#LightValue}
-*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=31)*
+### LightValue [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LightValue data-text="LightValue"}
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=29)*
 
 <p>Value of a light. Only one of the three values in the union will be present,
 depending on the light's LightType.</p>
@@ -2400,8 +2405,8 @@ INVALID_VALUE.</p>
 </td>
         </tr></table>
 
-### Light_SetLightGroupValues_Result {#Light_SetLightGroupValues_Result}
-*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=110)*
+### Light_SetLightGroupValues_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_SetLightGroupValues_Result data-text="Light_SetLightGroupValues_Result"}
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=117)*
 
 
 <table>
@@ -2419,8 +2424,8 @@ INVALID_VALUE.</p>
             <td></td>
         </tr></table>
 
-### NightMode_Set_Result {#NightMode_Set_Result}
-*Defined in [fuchsia.settings/night_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/night_mode.fidl;l=29)*
+### NightMode_Set_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#NightMode_Set_Result data-text="NightMode_Set_Result"}
+*Defined in [fuchsia.settings/night_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/night_mode.fidl;l=31)*
 
 
 <table>
@@ -2438,8 +2443,8 @@ INVALID_VALUE.</p>
             <td></td>
         </tr></table>
 
-### Privacy_Set_Result {#Privacy_Set_Result}
-*Defined in [fuchsia.settings/privacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/privacy.fidl;l=26)*
+### Privacy_Set_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Privacy_Set_Result data-text="Privacy_Set_Result"}
+*Defined in [fuchsia.settings/privacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/privacy.fidl;l=28)*
 
 
 <table>
@@ -2457,8 +2462,8 @@ INVALID_VALUE.</p>
             <td></td>
         </tr></table>
 
-### Setup_Set2_Result {#Setup_Set2_Result}
-*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=29)*
+### Setup_Set2_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Setup_Set2_Result data-text="Setup_Set2_Result"}
+*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=34)*
 
 
 <table>
@@ -2476,8 +2481,8 @@ INVALID_VALUE.</p>
             <td></td>
         </tr></table>
 
-### Setup_Set_Result {#Setup_Set_Result}
-*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=26)*
+### Setup_Set_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Setup_Set_Result data-text="Setup_Set_Result"}
+*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=28)*
 
 
 <table>
@@ -2499,10 +2504,10 @@ INVALID_VALUE.</p>
 
 ## **BITS**
 
-### ConfigurationInterfaces {#ConfigurationInterfaces}
+### ConfigurationInterfaces [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ConfigurationInterfaces}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=38)*
+*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=43)*
 
 
 
@@ -2517,10 +2522,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ThemeMode {#ThemeMode}
+### ThemeMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ThemeMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=119)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=130)*
 
 
 
@@ -2532,10 +2537,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### ToggleStateFlags {#ToggleStateFlags}
+### ToggleStateFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ToggleStateFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=50)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=56)*
 
 <p>A series of flags determining the state of an input device mute toggle.</p>
 
@@ -2574,7 +2579,7 @@ Type: <code>uint64</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_LIGHT_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=10">MAX_LIGHT_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=8">MAX_LIGHT_NAME_LENGTH</a></td>
             <td>
                     <code>32</code>
                 </td>

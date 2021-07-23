@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.update.channel
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.update.channel/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.channel/channel.fidl;l=10)*
+*Defined in [fuchsia.update.channel/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.channel/channel.fidl;l=8)*
 
 <p>Information about the state of the update system.</p>
 
@@ -17,13 +19,13 @@
 <li>response <code>channel</code> the currently active update channel.</li>
 </ul>
 
-#### Request
+#### Request {#Provider.GetCurrent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Provider.GetCurrent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

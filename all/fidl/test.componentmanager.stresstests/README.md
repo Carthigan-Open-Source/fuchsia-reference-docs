@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # test.componentmanager.stresstests
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ChildRealm {#ChildRealm}
-*Defined in [test.componentmanager.stresstests/stress.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/stress_tests/stress.test.fidl;l=10)*
+*Defined in [test.componentmanager.stresstests/stress.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/stress_tests/stress.test.fidl;l=8)*
 
 <p>The way for parent to conrtol lifecycle of its child in a stress test.</p>
 
@@ -17,7 +19,7 @@
 <code>tree_height</code> - Height of the realm tree to create.
 Returns once all children are running.</p>
 
-#### Request
+#### Request {#ChildRealm.CreateChildren_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -33,7 +35,7 @@ Returns once all children are running.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ChildRealm.CreateChildren_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -44,7 +46,7 @@ Returns once all children are running.</p>
 
 
 
-#### Response
+#### Response {#ChildRealm.OnConnected_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -53,7 +55,7 @@ Returns once all children are running.</p>
 
 <p>Component will gracefully exit.</p>
 
-#### Request
+#### Request {#ChildRealm.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -63,13 +65,13 @@ Returns once all children are running.</p>
 ### StopChildren {#ChildRealm.StopChildren}
 
 
-#### Request
+#### Request {#ChildRealm.StopChildren_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ChildRealm.StopChildren_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>

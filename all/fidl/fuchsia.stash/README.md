@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.stash
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## GetIterator {#GetIterator}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=62)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=63)*
 
 <p>The iterator returned when a series of keys are being read. Returns an
 empty vector when there are no more remaining KeyValues.</p>
@@ -14,13 +16,13 @@ empty vector when there are no more remaining KeyValues.</p>
 ### GetNext {#GetIterator.GetNext}
 
 
-#### Request
+#### Request {#GetIterator.GetNext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#GetIterator.GetNext_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -31,7 +33,7 @@ empty vector when there are no more remaining KeyValues.</p>
         </tr></table>
 
 ## ListIterator {#ListIterator}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=56)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=55)*
 
 <p>The iterator returned when a series of keys are being listed. Returns an
 empty vector when there are no more remaining ListItems.</p>
@@ -39,13 +41,13 @@ empty vector when there are no more remaining ListItems.</p>
 ### GetNext {#ListIterator.GetNext}
 
 
-#### Request
+#### Request {#ListIterator.GetNext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ListIterator.GetNext_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -56,7 +58,7 @@ empty vector when there are no more remaining ListItems.</p>
         </tr></table>
 
 ## SecureStore {#SecureStore}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=124)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=149)*
 
 <p>Interface used to interact with a given client's key/value store. The bytes
 type is disabled in this store.</p>
@@ -66,7 +68,7 @@ type is disabled in this store.</p>
 <p>Creates a accessor for interacting with the store. The resulting
 interface can be used to inspect and modify the state of the store.</p>
 
-#### Request
+#### Request {#SecureStore.CreateAccessor_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -90,7 +92,7 @@ which client service's store is to be accessed. In the future this will
 be deprecated in favor of component monikers, and each client will only
 be able to access its own store.</p>
 
-#### Request
+#### Request {#SecureStore.Identify_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -103,7 +105,7 @@ be able to access its own store.</p>
 
 
 ## Store {#Store}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=102)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=122)*
 
 <p>Interface used to interact with a given client's key/value store</p>
 
@@ -112,7 +114,7 @@ be able to access its own store.</p>
 <p>Creates a accessor for interacting with the store. The resulting
 interface can be used to inspect and modify the state of the store.</p>
 
-#### Request
+#### Request {#Store.CreateAccessor_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -136,7 +138,7 @@ which client service's store is to be accessed. In the future this will
 be deprecated in favor of component monikers, and each client will only
 be able to access its own store.</p>
 
-#### Request
+#### Request {#Store.Identify_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -149,7 +151,7 @@ be able to access its own store.</p>
 
 
 ## Store2 {#Store2}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=117)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=142)*
 
 <p>A copy of |Store| in all but name. Behaves identically to |Store|.
 See: fxbug.dev/48802</p>
@@ -159,7 +161,7 @@ See: fxbug.dev/48802</p>
 <p>Creates a accessor for interacting with the store. The resulting
 interface can be used to inspect and modify the state of the store.</p>
 
-#### Request
+#### Request {#Store2.CreateAccessor_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -183,7 +185,7 @@ which client service's store is to be accessed. In the future this will
 be deprecated in favor of component monikers, and each client will only
 be able to access its own store.</p>
 
-#### Request
+#### Request {#Store2.Identify_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -196,7 +198,7 @@ be able to access its own store.</p>
 
 
 ## StoreAccessor {#StoreAccessor}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=67)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=70)*
 
 <p>The interface returned when a new accessor is created.</p>
 
@@ -205,7 +207,7 @@ be able to access its own store.</p>
 <p>Atomically causes all of the state modifications that happened in this
 accessor to take place.</p>
 
-#### Request
+#### Request {#StoreAccessor.Commit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -216,7 +218,7 @@ accessor to take place.</p>
 
 <p>Deletes the all keys under a given prefix.</p>
 
-#### Request
+#### Request {#StoreAccessor.DeletePrefix_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -233,7 +235,7 @@ accessor to take place.</p>
 <p>Deletes a single value in the store. Does nothing if the value doesn't
 exist. Commit() must be called for this change to take effect.</p>
 
-#### Request
+#### Request {#StoreAccessor.DeleteValue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -253,13 +255,13 @@ modifications were written to disk.
 This operation is equivalent to Commit.
 Returns a FlushError if this operations could not be committed.</p>
 
-#### Request
+#### Request {#StoreAccessor.Flush_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StoreAccessor.Flush_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -273,7 +275,7 @@ Returns a FlushError if this operations could not be committed.</p>
 
 <p>Reads the values of all keys under a given prefix.</p>
 
-#### Request
+#### Request {#StoreAccessor.GetPrefix_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -294,7 +296,7 @@ Returns a FlushError if this operations could not be committed.</p>
 
 <p>Gets a single value from the store.</p>
 
-#### Request
+#### Request {#StoreAccessor.GetValue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -305,7 +307,7 @@ Returns a FlushError if this operations could not be committed.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#StoreAccessor.GetValue_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -319,7 +321,7 @@ Returns a FlushError if this operations could not be committed.</p>
 
 <p>Lists all keys under a given prefix.</p>
 
-#### Request
+#### Request {#StoreAccessor.ListPrefix_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -341,7 +343,7 @@ Returns a FlushError if this operations could not be committed.</p>
 <p>Sets a single value in the store. Overwrites existing values. Commit()
 must be called for this change to take effect.</p>
 
-#### Request
+#### Request {#StoreAccessor.SetValue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -362,8 +364,8 @@ must be called for this change to take effect.</p>
 
 ## **STRUCTS**
 
-### KeyValue {#KeyValue}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=30)*
+### KeyValue [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#KeyValue data-text="KeyValue"}
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=29)*
 
 <p>KeyValue is used when a series of keys are being read, or the default state
 for the store is being set.</p>
@@ -387,8 +389,8 @@ for the store is being set.</p>
         </tr>
 </table>
 
-### ListItem {#ListItem}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=23)*
+### ListItem  {#ListItem data-text="ListItem"}
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=22)*
 
 <p>ListItem is returned when a series of keys are being listed.</p>
 
@@ -411,8 +413,8 @@ for the store is being set.</p>
         </tr>
 </table>
 
-### StoreAccessor_Flush_Response {#StoreAccessor_Flush_Response}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=97)*
+### StoreAccessor_Flush_Response  {#StoreAccessor_Flush_Response data-text="StoreAccessor_Flush_Response"}
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=117)*
 
 
 
@@ -424,10 +426,10 @@ for the store is being set.</p>
 
 ## **ENUMS**
 
-### FlushError {#FlushError}
+### FlushError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlushError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=46)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=45)*
 
 
 
@@ -442,10 +444,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ValueType {#ValueType}
+### ValueType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ValueType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=14)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=13)*
 
 <p>ValueType encodes a type for a field in the store</p>
 
@@ -479,8 +481,8 @@ Type: <code>uint8</code>
 
 ## **UNIONS**
 
-### StoreAccessor_Flush_Result {#StoreAccessor_Flush_Result}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=97)*
+### StoreAccessor_Flush_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StoreAccessor_Flush_Result data-text="StoreAccessor_Flush_Result"}
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=117)*
 
 
 <table>
@@ -498,8 +500,8 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### Value {#Value}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=36)*
+### Value [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Value data-text="Value"}
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=35)*
 
 <p>Value holds a value for a given key.</p>
 
@@ -544,7 +546,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_KEY_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=11">MAX_KEY_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=10">MAX_KEY_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -552,7 +554,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="MAX_STRING_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=10">MAX_STRING_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=9">MAX_STRING_SIZE</a></td>
             <td>
                     <code>12000</code>
                 </td>

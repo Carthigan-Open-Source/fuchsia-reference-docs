@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.lowpan.spinel
@@ -28,13 +30,13 @@ will do nothing.</p>
 See logs for more details.</li>
 </ul>
 
-#### Request
+#### Request {#Device.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.Close_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -52,13 +54,13 @@ value is an implementation-specific constant.</p>
 <p>@return The size of the largest frame that this implementation
 supports being passed into <code>SendFrame()</code>.</p>
 
-#### Request
+#### Request {#Device.GetMaxFrameSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetMaxFrameSize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -76,7 +78,7 @@ this is indicated via the <code>did_close</code> argument.</p>
 
 
 
-#### Response
+#### Response {#Device.OnError_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -112,7 +114,7 @@ a value of 2 after every second received outbound frame.</p>
 
 
 
-#### Response
+#### Response {#Device.OnReadyForSendFrames_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -130,7 +132,7 @@ host stack.</p>
 
 
 
-#### Response
+#### Response {#Device.OnReceiveFrame_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -157,13 +159,13 @@ reset.</p>
 See logs for more details.</li>
 </ul>
 
-#### Request
+#### Request {#Device.Open_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.Open_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -195,7 +197,7 @@ with a value of 4, calling it again with a value of 2 after
 every second received inbound frame.</p>
 <p>Outbound flow control is similarly accomplished via <code>-&gt;OnReadyForSendFrames()</code>.</p>
 
-#### Request
+#### Request {#Device.ReadyToReceiveFrames_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -214,7 +216,7 @@ every second received inbound frame.</p>
 the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLOSED</code>.</p>
 <p>See <code>-&gt;OnReadyForSendFrames()</code> for flow-control considerations.</p>
 
-#### Request
+#### Request {#Device.SendFrame_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -227,13 +229,13 @@ the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLO
 
 
 ## DeviceSetup {#DeviceSetup}
-*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=77)*
+*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=75)*
 
 
 ### SetChannel {#DeviceSetup.SetChannel}
 
 
-#### Request
+#### Request {#DeviceSetup.SetChannel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -244,7 +246,7 @@ the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLO
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceSetup.SetChannel_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -258,7 +260,7 @@ the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLO
 
 ## **STRUCTS**
 
-### DeviceSetup_SetChannel_Response {#DeviceSetup_SetChannel_Response}
+### DeviceSetup_SetChannel_Response  {#DeviceSetup_SetChannel_Response data-text="DeviceSetup_SetChannel_Response"}
 *Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=78)*
 
 
@@ -267,7 +269,7 @@ the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLO
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Device_Close_Response {#Device_Close_Response}
+### Device_Close_Response  {#Device_Close_Response data-text="Device_Close_Response"}
 *Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=120)*
 
 
@@ -276,7 +278,7 @@ the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLO
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Device_Open_Response {#Device_Open_Response}
+### Device_Open_Response  {#Device_Open_Response data-text="Device_Open_Response"}
 *Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=99)*
 
 
@@ -289,10 +291,10 @@ the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLO
 
 ## **ENUMS**
 
-### Error {#Error}
+### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=11)*
+*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=9)*
 
 
 
@@ -365,7 +367,7 @@ presenting a UI message indicating a malfunction) and stop.</p>
 
 ## **UNIONS**
 
-### DeviceSetup_SetChannel_Result {#DeviceSetup_SetChannel_Result}
+### DeviceSetup_SetChannel_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DeviceSetup_SetChannel_Result data-text="DeviceSetup_SetChannel_Result"}
 *Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=78)*
 
 
@@ -384,7 +386,7 @@ presenting a UI message indicating a malfunction) and stop.</p>
             <td></td>
         </tr></table>
 
-### Device_Close_Result {#Device_Close_Result}
+### Device_Close_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_Close_Result data-text="Device_Close_Result"}
 *Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=120)*
 
 
@@ -403,7 +405,7 @@ presenting a UI message indicating a malfunction) and stop.</p>
             <td></td>
         </tr></table>
 
-### Device_Open_Result {#Device_Open_Result}
+### Device_Open_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_Open_Result data-text="Device_Open_Result"}
 *Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=99)*
 
 
@@ -430,7 +432,7 @@ presenting a UI message indicating a malfunction) and stop.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_FRAME_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=9">MAX_FRAME_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=7">MAX_FRAME_SIZE</a></td>
             <td>
                     <code>4096</code>
                 </td>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.gpu.mali
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ArmMali {#ArmMali}
-*Defined in [fuchsia.hardware.gpu.mali/mali.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpu.mali/mali.fidl;l=21)*
+*Defined in [fuchsia.hardware.gpu.mali/mali.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpu.mali/mali.fidl;l=20)*
 
 <p>Low-level protocol between ARM Mali GPU driver and low-level SoC driver.</p>
 
@@ -15,13 +17,13 @@
 <p>Cause the GPU to enter protected mode. All buses must be idle and the L2
 cache cleared before executing this command.</p>
 
-#### Request
+#### Request {#ArmMali.EnterProtectedMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ArmMali.EnterProtectedMode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -37,13 +39,13 @@ cache cleared before executing this command.</p>
 StartExitProtectedMode. The RESET_COMPLETED bit in the GPU_IRQ_RAWSTAT
 register must be set while this is called.</p>
 
-#### Request
+#### Request {#ArmMali.FinishExitProtectedMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ArmMali.FinishExitProtectedMode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -56,13 +58,13 @@ register must be set while this is called.</p>
 ### GetProperties {#ArmMali.GetProperties}
 
 
-#### Request
+#### Request {#ArmMali.GetProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ArmMali.GetProperties_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -80,13 +82,13 @@ able to access any memory after this command is complete and will be
 reset. The driver must wait for the reset to complete then call
 FinishExitProtectedMode().</p>
 
-#### Request
+#### Request {#ArmMali.StartExitProtectedMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ArmMali.StartExitProtectedMode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -100,8 +102,8 @@ FinishExitProtectedMode().</p>
 
 ## **STRUCTS**
 
-### MaliProperties {#MaliProperties}
-*Defined in [fuchsia.hardware.gpu.mali/mali.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpu.mali/mali.fidl;l=10)*
+### MaliProperties  {#MaliProperties data-text="MaliProperties"}
+*Defined in [fuchsia.hardware.gpu.mali/mali.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpu.mali/mali.fidl;l=8)*
 
 
 

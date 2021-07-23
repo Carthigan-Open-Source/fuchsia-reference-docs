@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.input
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## ImeService {#ImeService}
-*Defined in [fuchsia.ui.input/ime_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/ime_service.fidl;l=10)*
+*Defined in [fuchsia.ui.input/ime_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/ime_service.fidl;l=8)*
 
 <p>The service provided by an IME</p>
 
 ### GetInputMethodEditor {#ImeService.GetInputMethodEditor}
 
 
-#### Request
+#### Request {#ImeService.GetInputMethodEditor_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -48,7 +50,7 @@
 ### HideKeyboard {#ImeService.HideKeyboard}
 
 
-#### Request
+#### Request {#ImeService.HideKeyboard_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -58,7 +60,7 @@
 ### ShowKeyboard {#ImeService.ShowKeyboard}
 
 
-#### Request
+#### Request {#ImeService.ShowKeyboard_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -76,7 +78,7 @@ should be shown or hidden.</p>
 
 
 
-#### Response
+#### Response {#ImeVisibilityService.OnKeyboardVisibilityChanged_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -87,14 +89,14 @@ should be shown or hidden.</p>
         </tr></table>
 
 ## InputDevice {#InputDevice}
-*Defined in [fuchsia.ui.input/input_device_registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_device_registry.fidl;l=18)*
+*Defined in [fuchsia.ui.input/input_device_registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_device_registry.fidl;l=19)*
 
 
 ### DispatchReport {#InputDevice.DispatchReport}
 
 <p>Dispatch an <code>InputReport</code> from the device <code>token</code></p>
 
-#### Request
+#### Request {#InputDevice.DispatchReport_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -107,7 +109,7 @@ should be shown or hidden.</p>
 
 
 ## InputDeviceRegistry {#InputDeviceRegistry}
-*Defined in [fuchsia.ui.input/input_device_registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_device_registry.fidl;l=13)*
+*Defined in [fuchsia.ui.input/input_device_registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_device_registry.fidl;l=11)*
 
 <p>Service to receive input events.</p>
 <p>Input devices can describe their capabilities using <code>DeviceDescriptor</code>
@@ -117,7 +119,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 <p>Register a device with the capabilities described by <code>DeviceDescriptor</code></p>
 
-#### Request
+#### Request {#InputDeviceRegistry.RegisterDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -135,14 +137,14 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 ## InputMethodEditor {#InputMethodEditor}
-*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=43)*
+*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=41)*
 
 <p>A interface for interacting with a text input control.</p>
 
 ### DispatchKey3 {#InputMethodEditor.DispatchKey3}
 
 
-#### Request
+#### Request {#InputMethodEditor.DispatchKey3_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -153,7 +155,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#InputMethodEditor.DispatchKey3_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -166,7 +168,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 ### Hide {#InputMethodEditor.Hide}
 
 
-#### Request
+#### Request {#InputMethodEditor.Hide_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -176,7 +178,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 ### InjectInput {#InputMethodEditor.InjectInput}
 
 
-#### Request
+#### Request {#InputMethodEditor.InjectInput_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -191,7 +193,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 ### SetKeyboardType {#InputMethodEditor.SetKeyboardType}
 
 
-#### Request
+#### Request {#InputMethodEditor.SetKeyboardType_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -206,7 +208,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 ### SetState {#InputMethodEditor.SetState}
 
 
-#### Request
+#### Request {#InputMethodEditor.SetState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -221,7 +223,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 ### Show {#InputMethodEditor.Show}
 
 
-#### Request
+#### Request {#InputMethodEditor.Show_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -229,14 +231,14 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 ## InputMethodEditorClient {#InputMethodEditorClient}
-*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=63)*
+*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=71)*
 
 <p>An interface to receive information from <code>TextInputService</code>.</p>
 
 ### DidUpdateState {#InputMethodEditorClient.DidUpdateState}
 
 
-#### Request
+#### Request {#InputMethodEditorClient.DidUpdateState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -256,7 +258,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 ### OnAction {#InputMethodEditorClient.OnAction}
 
 
-#### Request
+#### Request {#InputMethodEditorClient.OnAction_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -269,7 +271,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 ## PointerCaptureListener {#PointerCaptureListener}
-*Defined in [fuchsia.ui.input/pointer_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/pointer_capture.fidl;l=12)*
+*Defined in [fuchsia.ui.input/pointer_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/pointer_capture.fidl;l=10)*
 
 <p>A method of obtaining global pointer events, regardless of view focus.
 DEPRECATED: Do not add new uses of this protocol.</p>
@@ -277,7 +279,7 @@ DEPRECATED: Do not add new uses of this protocol.</p>
 ### OnPointerEvent {#PointerCaptureListener.OnPointerEvent}
 
 
-#### Request
+#### Request {#PointerCaptureListener.OnPointerEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -288,7 +290,7 @@ DEPRECATED: Do not add new uses of this protocol.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#PointerCaptureListener.OnPointerEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -304,7 +306,7 @@ DEPRECATED: Do not add new uses of this protocol.</p>
 
 <p>This protocol will be subsumed by gesture disambiguation.</p>
 
-#### Request
+#### Request {#PointerCaptureListenerRegistry.RegisterListener_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -320,7 +322,7 @@ DEPRECATED: Do not add new uses of this protocol.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#PointerCaptureListenerRegistry.RegisterListener_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -334,8 +336,8 @@ DEPRECATED: Do not add new uses of this protocol.</p>
 
 ## **STRUCTS**
 
-### Axis {#Axis}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=36)*
+### Axis  {#Axis data-text="Axis"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=34)*
 
 
 
@@ -364,8 +366,8 @@ DEPRECATED: Do not add new uses of this protocol.</p>
         </tr>
 </table>
 
-### AxisF {#AxisF}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=42)*
+### AxisF  {#AxisF data-text="AxisF"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=40)*
 
 
 
@@ -394,8 +396,8 @@ DEPRECATED: Do not add new uses of this protocol.</p>
         </tr>
 </table>
 
-### DeviceDescriptor {#DeviceDescriptor}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=245)*
+### DeviceDescriptor  {#DeviceDescriptor data-text="DeviceDescriptor"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=243)*
 
 
 
@@ -452,8 +454,8 @@ DEPRECATED: Do not add new uses of this protocol.</p>
         </tr>
 </table>
 
-### DeviceInfo {#DeviceInfo}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=237)*
+### DeviceInfo  {#DeviceInfo data-text="DeviceInfo"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=235)*
 
 
 
@@ -489,8 +491,8 @@ DEPRECATED: Do not add new uses of this protocol.</p>
         </tr>
 </table>
 
-### FocusEvent {#FocusEvent}
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=148)*
+### FocusEvent  {#FocusEvent data-text="FocusEvent"}
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=146)*
 
 
 
@@ -515,8 +517,8 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
         </tr>
 </table>
 
-### InputReport {#InputReport}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=256)*
+### InputReport  {#InputReport data-text="InputReport"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=254)*
 
 
 
@@ -580,8 +582,8 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
         </tr>
 </table>
 
-### KeyboardDescriptor {#KeyboardDescriptor}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=58)*
+### KeyboardDescriptor  {#KeyboardDescriptor data-text="KeyboardDescriptor"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=56)*
 
 
 
@@ -596,8 +598,8 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
         </tr>
 </table>
 
-### KeyboardEvent {#KeyboardEvent}
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=33)*
+### KeyboardEvent  {#KeyboardEvent data-text="KeyboardEvent"}
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=31)*
 
 <p><code>KeyboardEvent</code> represents event generated by a user's interaction with a
 keyboard.</p>
@@ -666,8 +668,8 @@ Dead keys are represented as Unicode combining characters.</p>
         </tr>
 </table>
 
-### KeyboardReport {#KeyboardReport}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=64)*
+### KeyboardReport  {#KeyboardReport data-text="KeyboardReport"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=62)*
 
 
 
@@ -682,8 +684,8 @@ Dead keys are represented as Unicode combining characters.</p>
         </tr>
 </table>
 
-### MediaButtonsDescriptor {#MediaButtonsDescriptor}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=49)*
+### MediaButtonsDescriptor  {#MediaButtonsDescriptor data-text="MediaButtonsDescriptor"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=47)*
 
 
 
@@ -698,8 +700,8 @@ Dead keys are represented as Unicode combining characters.</p>
         </tr>
 </table>
 
-### MediaButtonsReport {#MediaButtonsReport}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=226)*
+### MediaButtonsReport  {#MediaButtonsReport data-text="MediaButtonsReport"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=224)*
 
 <p><code>MediaButtonsReport</code> describes the media buttons event delivered from the event stream.
 Each bool in the report represents a single button where true means the button
@@ -752,8 +754,8 @@ is being pressed. A single report should be sent on every state change.</p>
         </tr>
 </table>
 
-### MouseDescriptor {#MouseDescriptor}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=73)*
+### MouseDescriptor  {#MouseDescriptor data-text="MouseDescriptor"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=71)*
 
 
 
@@ -796,8 +798,8 @@ is being pressed. A single report should be sent on every state change.</p>
         </tr>
 </table>
 
-### MouseReport {#MouseReport}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=90)*
+### MouseReport  {#MouseReport data-text="MouseReport"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=88)*
 
 
 
@@ -840,8 +842,8 @@ is being pressed. A single report should be sent on every state change.</p>
         </tr>
 </table>
 
-### PointerEvent {#PointerEvent}
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=116)*
+### PointerEvent  {#PointerEvent data-text="PointerEvent"}
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=114)*
 
 <p>Pointers represent raw data about the user's interaction with the screen.</p>
 <p>The state transitions should be as follows:
@@ -928,8 +930,8 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
         </tr>
 </table>
 
-### Range {#Range}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=20)*
+### Range  {#Range data-text="Range"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=18)*
 
 
 
@@ -951,8 +953,8 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
         </tr>
 </table>
 
-### RangeF {#RangeF}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=25)*
+### RangeF  {#RangeF data-text="RangeF"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=23)*
 
 
 
@@ -974,8 +976,8 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
         </tr>
 </table>
 
-### SendKeyboardInputCmd {#SendKeyboardInputCmd}
-*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=21)*
+### SendKeyboardInputCmd  {#SendKeyboardInputCmd data-text="SendKeyboardInputCmd"}
+*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=19)*
 
 
 
@@ -997,8 +999,8 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
         </tr>
 </table>
 
-### SendPointerInputCmd {#SendPointerInputCmd}
-*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=26)*
+### SendPointerInputCmd  {#SendPointerInputCmd data-text="SendPointerInputCmd"}
+*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=24)*
 
 
 
@@ -1020,8 +1022,8 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
         </tr>
 </table>
 
-### SensorDescriptor {#SensorDescriptor}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=198)*
+### SensorDescriptor  {#SensorDescriptor data-text="SensorDescriptor"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=196)*
 
 
 
@@ -1078,8 +1080,8 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
         </tr>
 </table>
 
-### SetHardKeyboardDeliveryCmd {#SetHardKeyboardDeliveryCmd}
-*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=37)*
+### SetHardKeyboardDeliveryCmd  {#SetHardKeyboardDeliveryCmd data-text="SetHardKeyboardDeliveryCmd"}
+*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=35)*
 
 <p>Typically, clients should receive text inputs from an IME.</p>
 <p>For cases where no IME mediation is desired (such as a game application),
@@ -1098,8 +1100,8 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
         </tr>
 </table>
 
-### SetParallelDispatchCmd {#SetParallelDispatchCmd}
-*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=42)*
+### SetParallelDispatchCmd  {#SetParallelDispatchCmd data-text="SetParallelDispatchCmd"}
+*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=40)*
 
 <p>Obsolete. This command is a no-op.</p>
 
@@ -1115,8 +1117,8 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
         </tr>
 </table>
 
-### StylusDescriptor {#StylusDescriptor}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=106)*
+### StylusDescriptor  {#StylusDescriptor data-text="StylusDescriptor"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=104)*
 
 
 
@@ -1159,8 +1161,8 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
         </tr>
 </table>
 
-### StylusReport {#StylusReport}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=121)*
+### StylusReport  {#StylusReport data-text="StylusReport"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=119)*
 
 
 
@@ -1217,8 +1219,8 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
         </tr>
 </table>
 
-### TextInputState {#TextInputState}
-*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=28)*
+### TextInputState  {#TextInputState data-text="TextInputState"}
+*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=26)*
 
 <p>The current text, selection, and composing state for editing a run of text.</p>
 
@@ -1259,8 +1261,8 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
         </tr>
 </table>
 
-### TextRange {#TextRange}
-*Defined in [fuchsia.ui.input/text_editing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_editing.fidl;l=33)*
+### TextRange  {#TextRange data-text="TextRange"}
+*Defined in [fuchsia.ui.input/text_editing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_editing.fidl;l=31)*
 
 <p>A range of characters in a string of text. Although strings in FIDL's wire
 format are UTF-8 encoded, these indices are measured in UTF-16 code units
@@ -1290,8 +1292,8 @@ fuchsia.ui.text, which uses code points instead.</p>
         </tr>
 </table>
 
-### TextSelection {#TextSelection}
-*Defined in [fuchsia.ui.input/text_editing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_editing.fidl;l=52)*
+### TextSelection  {#TextSelection data-text="TextSelection"}
+*Defined in [fuchsia.ui.input/text_editing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_editing.fidl;l=50)*
 
 <p>A range of text that represents a selection. Although strings in FIDL's wire
 format are UTF-8 encoded, these indices are measured in UTF-16 code units
@@ -1336,8 +1338,8 @@ painting the caret.</p>
         </tr>
 </table>
 
-### Touch {#Touch}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=156)*
+### Touch  {#Touch data-text="Touch"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=154)*
 
 
 
@@ -1380,8 +1382,8 @@ painting the caret.</p>
         </tr>
 </table>
 
-### TouchscreenDescriptor {#TouchscreenDescriptor}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=147)*
+### TouchscreenDescriptor  {#TouchscreenDescriptor data-text="TouchscreenDescriptor"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=145)*
 
 
 
@@ -1410,8 +1412,8 @@ painting the caret.</p>
         </tr>
 </table>
 
-### TouchscreenReport {#TouchscreenReport}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=173)*
+### TouchscreenReport  {#TouchscreenReport data-text="TouchscreenReport"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=171)*
 
 
 
@@ -1430,10 +1432,10 @@ painting the caret.</p>
 
 ## **ENUMS**
 
-### AxisScale {#AxisScale}
+### AxisScale [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AxisScale}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=30)*
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=28)*
 
 
 
@@ -1448,10 +1450,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### InputMethodAction {#InputMethodAction}
+### InputMethodAction [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#InputMethodAction}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=16)*
+*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=14)*
 
 
 
@@ -1490,10 +1492,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### KeyboardEventPhase {#KeyboardEventPhase}
+### KeyboardEventPhase [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#KeyboardEventPhase}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=8)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=6)*
 
 
 
@@ -1520,10 +1522,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### KeyboardType {#KeyboardType}
+### KeyboardType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#KeyboardType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=9)*
+*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=7)*
 
 
 
@@ -1546,10 +1548,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### PointerEventPhase {#PointerEventPhase}
+### PointerEventPhase [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PointerEventPhase}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=71)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=69)*
 
 
 
@@ -1601,10 +1603,10 @@ detection range or might have been disconnected from the system entirely.</p>
 </td>
         </tr></table>
 
-### PointerEventType {#PointerEventType}
+### PointerEventType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PointerEventType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=57)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=55)*
 
 
 
@@ -1631,10 +1633,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### SensorLocation {#SensorLocation}
+### SensorLocation [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SensorLocation}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=189)*
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=187)*
 
 
 
@@ -1653,10 +1655,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SensorType {#SensorType}
+### SensorType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SensorType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=182)*
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=180)*
 
 
 
@@ -1679,10 +1681,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### TextAffinity {#TextAffinity}
+### TextAffinity [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TextAffinity}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input/text_editing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_editing.fidl;l=15)*
+*Defined in [fuchsia.ui.input/text_editing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_editing.fidl;l=13)*
 
 <p>Whether a TextPosition is visually upstream or downstream of its offset.</p>
 <p>For example, when a text position exists at a line break, a single offset has
@@ -1713,10 +1715,10 @@ position represents the start of the second line.</p>
 
 ## **TABLES**
 
-### MediaButtonsEvent {#MediaButtonsEvent}
+### MediaButtonsEvent  {#MediaButtonsEvent data-text="MediaButtonsEvent"}
 
 
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=157)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=155)*
 
 
 
@@ -1756,8 +1758,8 @@ position represents the start of the second line.</p>
 
 ## **UNIONS**
 
-### Command {#Command}
-*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=8)*
+### Command [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Command data-text="Command"}
+*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=6)*
 
 
 <table>
@@ -1791,8 +1793,8 @@ Structs defined in input_events.fidl.</p>
 </td>
         </tr></table>
 
-### InputEvent {#InputEvent}
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=165)*
+### InputEvent [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#InputEvent data-text="InputEvent"}
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=163)*
 
 <p>This union does not include MediaButtonsEvent because it's processed differently.</p>
 
@@ -1817,8 +1819,8 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr></table>
 
-### SensorReport {#SensorReport}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=218)*
+### SensorReport [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SensorReport data-text="SensorReport"}
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=216)*
 
 
 <table>
@@ -1844,7 +1846,7 @@ Structs defined in input_events.fidl.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="kCameraDisable">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=22">kCameraDisable</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=20">kCameraDisable</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1852,7 +1854,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kMicMute">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=19">kMicMute</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=17">kMicMute</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -1860,7 +1862,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kModifierAlt">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=19">kModifierAlt</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=17">kModifierAlt</a></td>
             <td>
                     <code>96</code>
                 </td>
@@ -1868,7 +1870,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kModifierCapsLock">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=10">kModifierCapsLock</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=8">kModifierCapsLock</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1876,7 +1878,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kModifierControl">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=16">kModifierControl</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=14">kModifierControl</a></td>
             <td>
                     <code>24</code>
                 </td>
@@ -1884,7 +1886,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kModifierLeftAlt">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=17">kModifierLeftAlt</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=15">kModifierLeftAlt</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1892,7 +1894,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kModifierLeftControl">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=14">kModifierLeftControl</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=12">kModifierLeftControl</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -1900,7 +1902,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kModifierLeftShift">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=11">kModifierLeftShift</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=9">kModifierLeftShift</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -1908,7 +1910,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kModifierLeftSuper">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=20">kModifierLeftSuper</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=18">kModifierLeftSuper</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -1916,7 +1918,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kModifierNone">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=9">kModifierNone</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=7">kModifierNone</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -1925,7 +1927,7 @@ Structs defined in input_events.fidl.</p>
 </td>
         </tr>
     <tr id="kModifierRightAlt">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=18">kModifierRightAlt</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=16">kModifierRightAlt</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1933,7 +1935,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kModifierRightControl">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=15">kModifierRightControl</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=13">kModifierRightControl</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -1941,7 +1943,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kModifierRightShift">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=12">kModifierRightShift</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=10">kModifierRightShift</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -1949,7 +1951,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kModifierRightSuper">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=21">kModifierRightSuper</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=19">kModifierRightSuper</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -1957,7 +1959,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kModifierShift">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=13">kModifierShift</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=11">kModifierShift</a></td>
             <td>
                     <code>6</code>
                 </td>
@@ -1965,7 +1967,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kModifierSuper">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=22">kModifierSuper</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=20">kModifierSuper</a></td>
             <td>
                     <code>384</code>
                 </td>
@@ -1973,7 +1975,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kMouseButtonPrimary">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=9">kMouseButtonPrimary</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=7">kMouseButtonPrimary</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1982,7 +1984,7 @@ Structs defined in input_events.fidl.</p>
 </td>
         </tr>
     <tr id="kMouseButtonSecondary">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=10">kMouseButtonSecondary</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=8">kMouseButtonSecondary</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -1990,7 +1992,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kMouseButtonTertiary">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=11">kMouseButtonTertiary</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=9">kMouseButtonTertiary</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -1998,7 +2000,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kMousePrimaryButton">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=25">kMousePrimaryButton</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=23">kMousePrimaryButton</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -2007,7 +2009,7 @@ Structs defined in input_events.fidl.</p>
 </td>
         </tr>
     <tr id="kMouseSecondaryButton">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=26">kMouseSecondaryButton</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=24">kMouseSecondaryButton</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -2015,7 +2017,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kMouseTertiaryButton">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=27">kMouseTertiaryButton</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=25">kMouseTertiaryButton</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -2023,7 +2025,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kPause">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=21">kPause</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=19">kPause</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -2031,7 +2033,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kReset">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=20">kReset</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=18">kReset</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -2039,7 +2041,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kStylusBarrel">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=14">kStylusBarrel</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=12">kStylusBarrel</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -2048,7 +2050,7 @@ Structs defined in input_events.fidl.</p>
 </td>
         </tr>
     <tr id="kStylusPrimaryButton">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=30">kStylusPrimaryButton</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=28">kStylusPrimaryButton</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -2057,7 +2059,7 @@ Structs defined in input_events.fidl.</p>
 </td>
         </tr>
     <tr id="kStylusSecondaryButton">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=31">kStylusSecondaryButton</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=29">kStylusSecondaryButton</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -2065,7 +2067,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kVolumeDown">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=18">kVolumeDown</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=16">kVolumeDown</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -2073,7 +2075,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
     <tr id="kVolumeUp">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=17">kVolumeUp</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=15">kVolumeUp</a></td>
             <td>
                     <code>1</code>
                 </td>

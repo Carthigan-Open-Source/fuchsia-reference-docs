@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.order6
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### Bar {#Bar}
-*Defined in [banjo.examples.order6/order6.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order6.test.fidl;l=17)*
+### Bar  {#Bar data-text="Bar"}
+*Defined in [banjo.examples.order6/order6.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order6.test.fidl;l=15)*
 
 
 
@@ -34,10 +36,10 @@
 
 ## **ENUMS**
 
-### Random {#Random}
+### Random [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Random}
 Type: <code>int8</code>
 
-*Defined in [banjo.examples.order6/order6.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order6.test.fidl;l=22)*
+*Defined in [banjo.examples.order6/order6.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order6.test.fidl;l=20)*
 
 
 
@@ -62,8 +64,8 @@ Type: <code>int8</code>
 
 ## **UNIONS**
 
-### Foo {#Foo}
-*Defined in [banjo.examples.order6/order6.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order6.test.fidl;l=12)*
+### Foo [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Foo data-text="Foo"}
+*Defined in [banjo.examples.order6/order6.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order6.test.fidl;l=10)*
 
 
 <table>

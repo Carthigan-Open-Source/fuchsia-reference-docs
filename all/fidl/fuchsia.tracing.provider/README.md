@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.tracing.provider
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=24)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=22)*
 
 <p>The provider interface which applications must implement and register
 with the <code>TraceRegistry</code> to participate in tracing.</p>
@@ -21,7 +23,7 @@ Tracing hasn't started yet, a <code>Start()</code> call is still required.</p>
 <p>At most one trace can be active at a time. Subsequent <code>Initialize()</code>
 requests received prior to a <code>Terminate()</code> call must be ignored.</p>
 
-#### Request
+#### Request {#Provider.Initialize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -40,7 +42,7 @@ requests received prior to a <code>Terminate()</code> call must be ignored.</p>
 <p>There is no result. The provider must send a <code>TRACE_PROVIDER_STARTED</code>
 packet on <code>fifo</code> to indicate success/failure of starting.</p>
 
-#### Request
+#### Request {#Provider.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -61,7 +63,7 @@ buffer, it must send a <code>TRACE_PROVIDER_STOPPED</code> packet on <code>fifo<
 Note that multiple <code>Start,Stop</code> requests can be received between
 <code>Initialize,Terminate</code>.</p>
 
-#### Request
+#### Request {#Provider.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -76,7 +78,7 @@ After tracing has fully terminated the provider must close both
 <code>buffer</code> and <code>fifo</code> to indicate to the trace manager that tracing is
 finished.</p>
 
-#### Request
+#### Request {#Provider.Terminate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -84,7 +86,7 @@ finished.</p>
 
 
 ## Registry {#Registry}
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=66)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=69)*
 
 <p>The service which trace providers use to register themselves with
 the tracing system.
@@ -100,7 +102,7 @@ To unregister, simply close the Provider pipe.
 <code>pid</code> is the process id of the provider, <code>name</code> is the name of the
 provider. Both of these are used in logging and diagnostic messages.</p>
 
-#### Request
+#### Request {#Registry.RegisterProvider_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -134,7 +136,7 @@ To unregister, simply close the Provider pipe.
 <code>pid</code> is the process id of the provider, <code>name</code> is the name of the
 provider. Both of these are used in logging and diagnostic messages.</p>
 
-#### Request
+#### Request {#Registry.RegisterProviderSynchronously_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -155,7 +157,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Registry.RegisterProviderSynchronously_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -174,8 +176,8 @@ provider. Both of these are used in logging and diagnostic messages.</p>
 
 ## **STRUCTS**
 
-### ProviderConfig {#ProviderConfig}
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=114)*
+### ProviderConfig [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProviderConfig data-text="ProviderConfig"}
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=128)*
 
 <p>Trace provider configuration.</p>
 
@@ -219,8 +221,8 @@ any in-flight trace data.</p>
         </tr>
 </table>
 
-### StartOptions {#StartOptions}
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=165)*
+### StartOptions  {#StartOptions data-text="StartOptions"}
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=179)*
 
 <p>Additional options to control tracing at start.</p>
 
@@ -252,10 +254,10 @@ collected in the same buffer.</p>
 
 ## **ENUMS**
 
-### BufferDisposition {#BufferDisposition}
+### BufferDisposition [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BufferDisposition}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=139)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=153)*
 
 <p>Choices for clearing/retaining trace buffer contents at Start.
 A brief summary of buffer contents:
@@ -296,10 +298,10 @@ preceding Stop and the current contents are to be retained.</p>
 </td>
         </tr></table>
 
-### BufferingMode {#BufferingMode}
+### BufferingMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BufferingMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=88)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=102)*
 
 <p>The trace buffering mode.</p>
 
@@ -344,7 +346,7 @@ until space becomes available.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_CATEGORY_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=17">MAX_CATEGORY_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=15">MAX_CATEGORY_NAME_LENGTH</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -353,7 +355,7 @@ until space becomes available.</p>
 </td>
         </tr>
     <tr id="MAX_NUM_CATEGORIES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=14">MAX_NUM_CATEGORIES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=12">MAX_NUM_CATEGORIES</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -362,7 +364,7 @@ until space becomes available.</p>
 </td>
         </tr>
     <tr id="MAX_PROVIDER_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=11">MAX_PROVIDER_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=9">MAX_PROVIDER_NAME_LENGTH</a></td>
             <td>
                     <code>100</code>
                 </td>

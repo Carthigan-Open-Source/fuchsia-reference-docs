@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.net.http
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=123)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=121)*
 
 <p>An HTTP loader.</p>
 <p>The loader can service many HTTP requests concurrently. The loader tracks
@@ -22,7 +24,7 @@ and return the final response as a reply to this message. To cancel the
 request, either close the loader interface or close the peer to the
 <code>event</code> included in the <code>request</code>.</p>
 
-#### Request
+#### Request {#Loader.Fetch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -33,7 +35,7 @@ request, either close the loader interface or close the peer to the
         </tr></table>
 
 
-#### Response
+#### Response {#Loader.Fetch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -51,7 +53,7 @@ the given client.</p>
 Instead, each individual response along the redirect chain is delivered
 to the <code>LoaderClient</code>.</p>
 
-#### Request
+#### Request {#Loader.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -69,7 +71,7 @@ to the <code>LoaderClient</code>.</p>
 
 
 ## LoaderClient {#LoaderClient}
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=145)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=150)*
 
 <p>A client interface used with <code>Loader.Start</code>.</p>
 <p>Closing the underlying channel will cancel the associated HTTP transaction.</p>
@@ -82,7 +84,7 @@ table will describe the target the server requested. To follow the
 redirect, reply to this message. To not follow the redirect, close the
 underlying channel.</p>
 
-#### Request
+#### Request {#LoaderClient.OnResponse_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -93,7 +95,7 @@ underlying channel.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoaderClient.OnResponse_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -102,8 +104,8 @@ underlying channel.</p>
 
 ## **STRUCTS**
 
-### Header {#Header}
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=34)*
+### Header  {#Header data-text="Header"}
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=32)*
 
 <p>An HTTP header field.</p>
 
@@ -132,10 +134,10 @@ underlying channel.</p>
 
 ## **ENUMS**
 
-### Error {#Error}
+### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=15)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=13)*
 
 <p>An error occurred during the HTTP transaction.</p>
 
@@ -173,10 +175,10 @@ more specific statuses. Retry is optional.</p>
 
 ## **TABLES**
 
-### RedirectTarget {#RedirectTarget}
+### RedirectTarget  {#RedirectTarget data-text="RedirectTarget"}
 
 
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=81)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=79)*
 
 <p>A description of the redirect the server requested.</p>
 <p>The semantics of an HTTP redirect vary according to the status code use to
@@ -212,10 +214,10 @@ agree on the interpretation of the redirect response from the server.</p>
 </td>
         </tr></table>
 
-### Request {#Request}
+### Request [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Request data-text="Request"}
 
 
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=52)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=50)*
 
 <p>An HTTP request.</p>
 
@@ -269,10 +271,10 @@ provided, the implementation will provide a reasonable default.</p>
 </td>
         </tr></table>
 
-### Response {#Response}
+### Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Response data-text="Response"}
 
 
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=93)*
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=91)*
 
 <p>A response to an HTTP request.</p>
 
@@ -342,8 +344,8 @@ set.</p>
 
 ## **UNIONS**
 
-### Body {#Body}
-*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=43)*
+### Body [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Body data-text="Body"}
+*Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=41)*
 
 <p>The body of an HTTP request.</p>
 
@@ -374,7 +376,7 @@ set.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Method">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=12">Method</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=10">Method</a></td>
             <td>
                 <code>string</code>[<code>1024</code>]</td>
             <td></td>

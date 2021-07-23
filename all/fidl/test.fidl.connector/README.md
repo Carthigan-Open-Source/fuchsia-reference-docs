@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # test.fidl.connector
@@ -6,19 +8,19 @@
 ## **PROTOCOLS**
 
 ## Test {#Test}
-*Defined in [test.fidl.connector/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/lib/fidl-connector/test.fidl;l=10)*
+*Defined in [test.fidl.connector/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/lib/fidl-connector/test.fidl;l=8)*
 
 
 ### Disconnect {#Test.Disconnect}
 
 
-#### Request
+#### Request {#Test.Disconnect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Test.Disconnect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -26,13 +28,13 @@
 ### Ping {#Test.Ping}
 
 
-#### Request
+#### Request {#Test.Ping_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Test.Ping_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

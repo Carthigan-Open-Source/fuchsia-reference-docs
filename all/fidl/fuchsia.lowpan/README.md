@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.lowpan
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### BeaconInfo {#BeaconInfo}
-*Defined in [fuchsia.lowpan/beacon_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/beacon_info.fidl;l=10)*
+### BeaconInfo  {#BeaconInfo data-text="BeaconInfo"}
+*Defined in [fuchsia.lowpan/beacon_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/beacon_info.fidl;l=8)*
 
 
 
@@ -73,8 +75,8 @@ flags associated with this beacon, like
         </tr>
 </table>
 
-### Ipv6Subnet {#Ipv6Subnet}
-*Defined in [fuchsia.lowpan/misc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=28)*
+### Ipv6Subnet  {#Ipv6Subnet data-text="Ipv6Subnet"}
+*Defined in [fuchsia.lowpan/misc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=26)*
 
 
 
@@ -99,8 +101,8 @@ Must be between 0 and 128, inclusive.</p>
         </tr>
 </table>
 
-### ProvisioningParams {#ProvisioningParams}
-*Defined in [fuchsia.lowpan/provisioning_params.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/provisioning_params.fidl;l=8)*
+### ProvisioningParams  {#ProvisioningParams data-text="ProvisioningParams"}
+*Defined in [fuchsia.lowpan/provisioning_params.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/provisioning_params.fidl;l=6)*
 
 
 
@@ -129,10 +131,10 @@ the network.</p>
 
 ## **ENUMS**
 
-### ConnectivityState {#ConnectivityState}
+### ConnectivityState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ConnectivityState}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.lowpan/state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/state.fidl;l=12)*
+*Defined in [fuchsia.lowpan/state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/state.fidl;l=10)*
 
 <p>LoWPAN Connectivity State</p>
 <p>This enum describes the level of connectivity being provided
@@ -238,10 +240,10 @@ except that the device remains unprovisioned.</p>
 </td>
         </tr></table>
 
-### Role {#Role}
+### Role [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Role}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.lowpan/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/role.fidl;l=11)*
+*Defined in [fuchsia.lowpan/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/role.fidl;l=9)*
 
 <p>LoWPAN Role Type.</p>
 <p>This type describes the role a device can assume on a network.</p>
@@ -316,10 +318,10 @@ considered as a synonym to Role::ROUTER.</p>
 
 ## **TABLES**
 
-### ChannelInfo {#ChannelInfo}
+### ChannelInfo  {#ChannelInfo data-text="ChannelInfo"}
 
 
-*Defined in [fuchsia.lowpan/channel_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/channel_info.fidl;l=8)*
+*Defined in [fuchsia.lowpan/channel_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/channel_info.fidl;l=6)*
 
 
 
@@ -415,10 +417,10 @@ to be used.</p>
 </td>
         </tr></table>
 
-### Identity {#Identity}
+### Identity  {#Identity data-text="Identity"}
 
 
-*Defined in [fuchsia.lowpan/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/identity.fidl;l=8)*
+*Defined in [fuchsia.lowpan/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/identity.fidl;l=6)*
 
 
 
@@ -494,12 +496,74 @@ must be ignored when read and zero when set.</p>
 </td>
         </tr></table>
 
+### JoinerCommissioningParams  {#JoinerCommissioningParams data-text="JoinerCommissioningParams"}
+
+
+*Defined in [fuchsia.lowpan/joiner_commissioning_params.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/joiner_commissioning_params.fidl;l=17)*
+
+<p>Parameters for joiner commissioning.</p>
+<p>More information:
+https://www.threadgroup.org/Portals/0/documents/support/CommissioningWhitePaper_658_2.pdf</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="JoinerCommissioningParams.pskd">
+            <td>1</td>
+            <td><code>pskd</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+            <td><p>Commissioning PSKd. Required.</p>
+</td>
+        </tr><tr id="JoinerCommissioningParams.provisioning_url">
+            <td>2</td>
+            <td><code>provisioning_url</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+            <td><p>Provisioning URL. Optional.</p>
+</td>
+        </tr><tr id="JoinerCommissioningParams.vendor_name">
+            <td>3</td>
+            <td><code>vendor_name</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+            <td><p>Vendor name. Optional.</p>
+</td>
+        </tr><tr id="JoinerCommissioningParams.vendor_model">
+            <td>4</td>
+            <td><code>vendor_model</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+            <td><p>Vendor model. Optional.</p>
+</td>
+        </tr><tr id="JoinerCommissioningParams.vendor_sw_version">
+            <td>5</td>
+            <td><code>vendor_sw_version</code></td>
+            <td>
+                <code>string[16]</code>
+            </td>
+            <td><p>Vendor Software Version. Optional.</p>
+</td>
+        </tr><tr id="JoinerCommissioningParams.vendor_data_string">
+            <td>6</td>
+            <td><code>vendor_data_string</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+            <td><p>Vendor data string. Optional.</p>
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
 
-### Credential {#Credential}
-*Defined in [fuchsia.lowpan/credential.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/credential.fidl;l=15)*
+### Credential [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Credential data-text="Credential"}
+*Defined in [fuchsia.lowpan/credential.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/credential.fidl;l=13)*
 
 <p>Describes a LoWPAN credential.</p>
 <p>Currently only supports a symmetric master key,
@@ -522,6 +586,32 @@ is a 16-byte value.</p>
 </td>
         </tr></table>
 
+### JoinParams [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#JoinParams data-text="JoinParams"}
+*Defined in [fuchsia.lowpan/join_params.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/join_params.fidl;l=7)*
+
+<p>Parameters for DeviceExtra::JoinNetwork command.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="JoinParams.provisioning_parameter">
+            <td><code>provisioning_parameter</code></td>
+            <td>
+                <code><a class='link' href='#ProvisioningParams'>ProvisioningParams</a></code>
+            </td>
+            <td><p>Attempts to find and join a known pre-existing network.</p>
+</td>
+        </tr><tr id="JoinParams.joiner_parameter">
+            <td><code>joiner_parameter</code></td>
+            <td>
+                <code><a class='link' href='#JoinerCommissioningParams'>JoinerCommissioningParams</a></code>
+            </td>
+            <td><p>Attempts to find and join an unknown pre-existing network
+that is configured to accept and provision devices with
+the given shared secret, or PSKd. This allows new devices to
+join existing networks without knowing the credentials for
+the specific network.</p>
+</td>
+        </tr></table>
+
 
 
 
@@ -530,7 +620,7 @@ is a 16-byte value.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="BEACON_INFO_FLAG_CAN_ASSIST">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/beacon_info.fidl;l=8">BEACON_INFO_FLAG_CAN_ASSIST</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/beacon_info.fidl;l=6">BEACON_INFO_FLAG_CAN_ASSIST</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -538,7 +628,7 @@ is a 16-byte value.</p>
             <td></td>
         </tr>
     <tr id="CHANNEL_UNSPECIFIED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=12">CHANNEL_UNSPECIFIED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=10">CHANNEL_UNSPECIFIED</a></td>
             <td>
                     <code>65535</code>
                 </td>
@@ -546,7 +636,7 @@ is a 16-byte value.</p>
             <td></td>
         </tr>
     <tr id="LQI_UNSPECIFIED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=10">LQI_UNSPECIFIED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=8">LQI_UNSPECIFIED</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -554,7 +644,7 @@ is a 16-byte value.</p>
             <td></td>
         </tr>
     <tr id="MAX_CHANNELS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=14">MAX_CHANNELS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=12">MAX_CHANNELS</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -562,39 +652,87 @@ is a 16-byte value.</p>
             <td></td>
         </tr>
     <tr id="MAX_NET_TYPE_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=15">MAX_NET_TYPE_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=13">MAX_NET_TYPE_LEN</a></td>
             <td>
                     <code>64</code>
                 </td>
                 <td><code>uint16</code></td>
             <td></td>
         </tr>
+    <tr id="MAX_PROVISION_URL_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/joiner_commissioning_params.fidl;l=6">MAX_PROVISION_URL_LEN</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_VENDOR_DATA_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/joiner_commissioning_params.fidl;l=10">MAX_VENDOR_DATA_LEN</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_VENDOR_MODEL_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/joiner_commissioning_params.fidl;l=8">MAX_VENDOR_MODEL_LEN</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_VENDOR_NAME_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/joiner_commissioning_params.fidl;l=7">MAX_VENDOR_NAME_LEN</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_VENDOR_SW_VER_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/joiner_commissioning_params.fidl;l=9">MAX_VENDOR_SW_VER_LEN</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td></td>
+        </tr>
     <tr id="NET_TYPE_RAW_6LOWPAN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=20">NET_TYPE_RAW_6LOWPAN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=18">NET_TYPE_RAW_6LOWPAN</a></td>
             <td><code>fuchsia.lowpan.net_type.6lowpan</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="NET_TYPE_THREAD_1_X">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=17">NET_TYPE_THREAD_1_X</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=15">NET_TYPE_THREAD_1_X</a></td>
             <td><code>org.threadgroup.std.thread.1</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="NET_TYPE_UNKNOWN_802_15_4_PID">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=19">NET_TYPE_UNKNOWN_802_15_4_PID</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=17">NET_TYPE_UNKNOWN_802_15_4_PID</a></td>
             <td><code>fuchsia.lowpan.net_type.802.15.4.pid</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="NET_TYPE_ZIGBEE_IP_1_X">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=18">NET_TYPE_ZIGBEE_IP_1_X</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=16">NET_TYPE_ZIGBEE_IP_1_X</a></td>
             <td><code>org.zigbee.std.zigbee-ip.1</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
+    <tr id="PSKD_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/joiner_commissioning_params.fidl;l=11">PSKD_LEN</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td></td>
+        </tr>
     <tr id="RSSI_UNSPECIFIED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=11">RSSI_UNSPECIFIED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=9">RSSI_UNSPECIFIED</a></td>
             <td>
                     <code>-128</code>
                 </td>
@@ -610,17 +748,17 @@ is a 16-byte value.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ChannelIndex">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=24">ChannelIndex</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=22">ChannelIndex</a></td>
             <td>
                 <code>uint16</code></td>
             <td></td>
         </tr><tr id="Ipv6Prefix">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=26">Ipv6Prefix</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=24">Ipv6Prefix</a></td>
             <td>
                 <code>fuchsia.net/Ipv6Address</code></td>
             <td></td>
         </tr><tr id="NetworkType">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=22">NetworkType</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=20">NetworkType</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_NET_TYPE_LEN'>MAX_NET_TYPE_LEN</a></code>]</td>
             <td></td>

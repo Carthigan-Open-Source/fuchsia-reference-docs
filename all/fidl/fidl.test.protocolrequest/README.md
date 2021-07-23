@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.protocolrequest
@@ -6,23 +8,23 @@
 ## **PROTOCOLS**
 
 ## Child {#Child}
-*Defined in [fidl.test.protocolrequest/protocol_request.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocol_request.test.fidl;l=4)*
+*Defined in [fidl.test.protocolrequest/protocol_request.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocol_request.test.fidl;l=3)*
 
 
 ## Parent {#Parent}
-*Defined in [fidl.test.protocolrequest/protocol_request.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocol_request.test.fidl;l=7)*
+*Defined in [fidl.test.protocolrequest/protocol_request.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocol_request.test.fidl;l=5)*
 
 
 ### GetChild {#Parent.GetChild}
 
 
-#### Request
+#### Request {#Parent.GetChild_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Parent.GetChild_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -35,13 +37,13 @@
 ### GetChildRequest {#Parent.GetChildRequest}
 
 
-#### Request
+#### Request {#Parent.GetChildRequest_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Parent.GetChildRequest_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -54,7 +56,7 @@
 ### TakeChild {#Parent.TakeChild}
 
 
-#### Request
+#### Request {#Parent.TakeChild_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -69,7 +71,7 @@
 ### TakeChildRequest {#Parent.TakeChildRequest}
 
 
-#### Request
+#### Request {#Parent.TakeChildRequest_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

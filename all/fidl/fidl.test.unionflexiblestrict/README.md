@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.unionflexiblestrict
@@ -13,8 +15,8 @@
 
 ## **UNIONS**
 
-### JsonValue {#JsonValue}
-*Defined in [fidl.test.unionflexiblestrict/step_00_before.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/union-flexible-strict/fidl/step_00_before.test.fidl;l=8)*
+### JsonValue [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#JsonValue data-text="JsonValue"}
+*Defined in [fidl.test.unionflexiblestrict/step_00_before.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/union-flexible-strict/fidl/step_00_before.test.fidl;l=7)*
 
 
 <table>
@@ -32,8 +34,8 @@
             <td></td>
         </tr></table>
 
-### JsonValue {#JsonValue}
-*Defined in [fidl.test.unionflexiblestrict/step_02_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/union-flexible-strict/fidl/step_02_after.test.fidl;l=8)*
+### JsonValue [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#JsonValue data-text="JsonValue"}
+*Defined in [fidl.test.unionflexiblestrict/step_02_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/union-flexible-strict/fidl/step_02_after.test.fidl;l=7)*
 
 
 <table>

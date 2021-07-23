@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.midi
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=20)*
+*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=18)*
 
 
 ### GetInfo {#Device.GetInfo}
 
 <p>Get information about the type of MIDI device</p>
 
-#### Request
+#### Request {#Device.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,13 +36,13 @@
 <p>Reads data from the midi device. Only applicable if GetInfo returns
 is_source.</p>
 
-#### Request
+#### Request {#Device.Read_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.Read_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -55,7 +57,7 @@ is_source.</p>
 <p>Writes data to the midi device. Only applicable if GetInfo returns
 is_sink.</p>
 
-#### Request
+#### Request {#Device.Write_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -66,7 +68,7 @@ is_sink.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.Write_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -80,7 +82,7 @@ is_sink.</p>
 
 ## **STRUCTS**
 
-### Device_Read_Response {#Device_Read_Response}
+### Device_Read_Response  {#Device_Read_Response data-text="Device_Read_Response"}
 *Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=26)*
 
 
@@ -96,8 +98,8 @@ is_sink.</p>
         </tr>
 </table>
 
-### Device_Write_Response {#Device_Write_Response}
-*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=30)*
+### Device_Write_Response  {#Device_Write_Response data-text="Device_Write_Response"}
+*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=34)*
 
 
 
@@ -105,8 +107,8 @@ is_sink.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Info {#Info}
-*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=11)*
+### Info  {#Info data-text="Info"}
+*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=9)*
 
 <p>Describes what type of MIDI device an implementation of Device represents</p>
 
@@ -139,7 +141,7 @@ is_sink.</p>
 
 ## **UNIONS**
 
-### Device_Read_Result {#Device_Read_Result}
+### Device_Read_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_Read_Result data-text="Device_Read_Result"}
 *Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=26)*
 
 
@@ -158,8 +160,8 @@ is_sink.</p>
             <td></td>
         </tr></table>
 
-### Device_Write_Result {#Device_Write_Result}
-*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=30)*
+### Device_Write_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_Write_Result data-text="Device_Write_Result"}
+*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=34)*
 
 
 <table>
@@ -185,7 +187,7 @@ is_sink.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="READ_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=18">READ_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=16">READ_SIZE</a></td>
             <td>
                     <code>3</code>
                 </td>

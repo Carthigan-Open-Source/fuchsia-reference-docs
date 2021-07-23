@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.nullable
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## SimpleProtocol {#SimpleProtocol}
-*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=18)*
+*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=17)*
 
 
 ### Add {#SimpleProtocol.Add}
 
 
-#### Request
+#### Request {#SimpleProtocol.Add_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -28,7 +30,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SimpleProtocol.Add_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -42,8 +44,8 @@
 
 ## **STRUCTS**
 
-### Int32Wrapper {#Int32Wrapper}
-*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=30)*
+### Int32Wrapper  {#Int32Wrapper data-text="Int32Wrapper"}
+*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=34)*
 
 
 
@@ -58,8 +60,8 @@
         </tr>
 </table>
 
-### StructWithNullableHandle {#StructWithNullableHandle}
-*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=14)*
+### StructWithNullableHandle [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StructWithNullableHandle data-text="StructWithNullableHandle"}
+*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=13)*
 
 
 
@@ -74,8 +76,8 @@
         </tr>
 </table>
 
-### StructWithNullableProtocol {#StructWithNullableProtocol}
-*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=22)*
+### StructWithNullableProtocol [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StructWithNullableProtocol data-text="StructWithNullableProtocol"}
+*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=26)*
 
 
 
@@ -90,8 +92,8 @@
         </tr>
 </table>
 
-### StructWithNullableRequest {#StructWithNullableRequest}
-*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=26)*
+### StructWithNullableRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StructWithNullableRequest data-text="StructWithNullableRequest"}
+*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=30)*
 
 
 
@@ -106,8 +108,8 @@
         </tr>
 </table>
 
-### StructWithNullableString {#StructWithNullableString}
-*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=6)*
+### StructWithNullableString  {#StructWithNullableString data-text="StructWithNullableString"}
+*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=5)*
 
 
 
@@ -122,8 +124,8 @@
         </tr>
 </table>
 
-### StructWithNullableStruct {#StructWithNullableStruct}
-*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=34)*
+### StructWithNullableStruct  {#StructWithNullableStruct data-text="StructWithNullableStruct"}
+*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=38)*
 
 
 
@@ -138,8 +140,8 @@
         </tr>
 </table>
 
-### StructWithNullableUnion {#StructWithNullableUnion}
-*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=43)*
+### StructWithNullableUnion  {#StructWithNullableUnion data-text="StructWithNullableUnion"}
+*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=47)*
 
 
 
@@ -154,8 +156,8 @@
         </tr>
 </table>
 
-### StructWithNullableVector {#StructWithNullableVector}
-*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=10)*
+### StructWithNullableVector  {#StructWithNullableVector data-text="StructWithNullableVector"}
+*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=9)*
 
 
 
@@ -178,8 +180,8 @@
 
 ## **UNIONS**
 
-### SimpleUnion {#SimpleUnion}
-*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=38)*
+### SimpleUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SimpleUnion data-text="SimpleUnion"}
+*Defined in [fidl.test.nullable/nullable.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/nullable.test.fidl;l=42)*
 
 
 <table>

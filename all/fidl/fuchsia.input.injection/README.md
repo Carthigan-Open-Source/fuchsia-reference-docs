@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.input.injection
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## InputDeviceRegistry {#InputDeviceRegistry}
-*Defined in [fuchsia.input.injection/input_device_registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.injection/input_device_registry.fidl;l=12)*
+*Defined in [fuchsia.input.injection/input_device_registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.injection/input_device_registry.fidl;l=10)*
 
 <p>A protocol used to to inject input devices for testing.</p>
 
@@ -16,7 +18,7 @@
 On registration, the InputDeviceRegistry starts listening for input reports on the
 InputReportsReader returned by device.GetInputReportsReader().</p>
 
-#### Request
+#### Request {#InputDeviceRegistry.Register_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

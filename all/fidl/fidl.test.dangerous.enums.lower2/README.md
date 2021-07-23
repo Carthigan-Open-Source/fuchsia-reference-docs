@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.dangerous.enums.lower2
@@ -9,7 +11,7 @@
 
 ## **ENUMS**
 
-### DangerousMembers {#DangerousMembers}
+### DangerousMembers [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DangerousMembers}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=61)*
@@ -239,7 +241,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### alignas {#alignas}
+### alignas [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#alignas}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=6)*
@@ -253,7 +255,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### as {#as}
+### as [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#as}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=7)*
@@ -267,7 +269,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### atomic_cancel {#atomic_cancel}
+### atomic_cancel [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#atomic_cancel}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=8)*
@@ -281,7 +283,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### await {#await}
+### await [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#await}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=9)*
@@ -295,7 +297,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### bool {#bool}
+### bool [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#bool}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=10)*
@@ -309,7 +311,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### case {#case}
+### case [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#case}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=11)*
@@ -323,7 +325,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### char16_t {#char16_t}
+### char16_t [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#char16_t}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=12)*
@@ -337,7 +339,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### co_await {#co_await}
+### co_await [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#co_await}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=13)*
@@ -351,7 +353,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### compl {#compl}
+### compl [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#compl}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=14)*
@@ -365,7 +367,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### constexpr {#constexpr}
+### constexpr [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#constexpr}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=15)*
@@ -379,7 +381,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### crate {#crate}
+### crate [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#crate}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=16)*
@@ -393,7 +395,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### default {#default}
+### default [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#default}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=17)*
@@ -407,7 +409,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### do {#do}
+### do [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#do}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=18)*
@@ -421,7 +423,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### else {#else}
+### else [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#else}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=19)*
@@ -435,7 +437,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### enum {#enum}
+### enum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#enum}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=20)*
@@ -449,7 +451,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### export {#export}
+### export [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#export}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=21)*
@@ -463,7 +465,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### factory {#factory}
+### factory [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#factory}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=22)*
@@ -477,7 +479,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### final {#final}
+### final [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#final}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=23)*
@@ -491,7 +493,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### for {#for}
+### for [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#for}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=24)*
@@ -505,7 +507,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### future {#future}
+### future [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#future}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=25)*
@@ -519,7 +521,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### goto {#goto}
+### goto [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#goto}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=26)*
@@ -533,7 +535,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### impl {#impl}
+### impl [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#impl}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=27)*
@@ -547,7 +549,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### index {#index}
+### index [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#index}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=28)*
@@ -561,7 +563,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### int32 {#int32}
+### int32 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#int32}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=29)*
@@ -575,7 +577,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### internal_tag {#internal_tag}
+### internal_tag [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#internal_tag}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=30)*
@@ -589,7 +591,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### library {#library}
+### library [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#library}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=31)*
@@ -603,7 +605,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### macro {#macro}
+### macro [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#macro}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=32)*
@@ -617,7 +619,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### mod {#mod}
+### mod [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#mod}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=33)*
@@ -631,7 +633,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### mutable {#mutable}
+### mutable [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#mutable}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=34)*
@@ -645,7 +647,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### no_such_method {#no_such_method}
+### no_such_method [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#no_such_method}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=35)*
@@ -659,7 +661,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### not_eq {#not_eq}
+### not_eq [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#not_eq}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=36)*
@@ -673,7 +675,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### object {#object}
+### object [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#object}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=37)*
@@ -687,7 +689,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### on_open {#on_open}
+### on_open [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#on_open}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=38)*
@@ -701,7 +703,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### or_eq {#or_eq}
+### or_eq [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#or_eq}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=39)*
@@ -715,7 +717,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### priv {#priv}
+### priv [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#priv}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=40)*
@@ -729,7 +731,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### proxy {#proxy}
+### proxy [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#proxy}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=41)*
@@ -743,7 +745,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### range {#range}
+### range [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#range}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=42)*
@@ -757,7 +759,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### requires {#requires}
+### requires [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#requires}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=43)*
@@ -771,7 +773,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### rhs {#rhs}
+### rhs [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#rhs}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=44)*
@@ -785,7 +787,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### self {#self}
+### self [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#self}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=45)*
@@ -799,7 +801,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### short {#short}
+### short [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#short}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=46)*
@@ -813,7 +815,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### static {#static}
+### static [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#static}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=47)*
@@ -827,7 +829,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### string {#string}
+### string [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#string}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=48)*
@@ -841,7 +843,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### switch {#switch}
+### switch [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#switch}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=49)*
@@ -855,7 +857,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### thread_local {#thread_local}
+### thread_local [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#thread_local}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=50)*
@@ -869,7 +871,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### try {#try}
+### try [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#try}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=51)*
@@ -883,7 +885,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### typename {#typename}
+### typename [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#typename}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=52)*
@@ -897,7 +899,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### uint64 {#uint64}
+### uint64 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#uint64}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=53)*
@@ -911,7 +913,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### unknown_bytes {#unknown_bytes}
+### unknown_bytes [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#unknown_bytes}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=54)*
@@ -925,7 +927,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### unsized {#unsized}
+### unsized [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#unsized}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=55)*
@@ -939,7 +941,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### value_of {#value_of}
+### value_of [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#value_of}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=56)*
@@ -953,7 +955,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### vec {#vec}
+### vec [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#vec}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=57)*
@@ -967,7 +969,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### wchar_t {#wchar_t}
+### wchar_t [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#wchar_t}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=58)*
@@ -981,7 +983,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### with {#with}
+### with [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#with}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=59)*
@@ -995,7 +997,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### yield {#yield}
+### yield [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#yield}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.lower2/fidl.test.dangerous.enums.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.lower2.test.fidl;l=60)*

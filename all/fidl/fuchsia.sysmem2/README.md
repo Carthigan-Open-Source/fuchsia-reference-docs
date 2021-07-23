@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.sysmem2
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Heap {#Heap}
-*Defined in [fuchsia.sysmem2/heap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/heap.fidl;l=36)*
+*Defined in [fuchsia.sysmem2/heap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/heap.fidl;l=34)*
 
 <p>Manages resources on a specific sysmem heap.</p>
 
@@ -25,7 +27,7 @@ DestroyResource() or heap channel closure will occur.</p>
 <p>The caller guarantees that CreateResource() will be called prior
 to the returned VMO or any associated child VMO being used.</p>
 
-#### Request
+#### Request {#Heap.AllocateVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -36,7 +38,7 @@ to the returned VMO or any associated child VMO being used.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Heap.AllocateVmo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -72,7 +74,7 @@ VMO, or any VMAR mapping to VMO, as any of those would keep VMO
 alive beyond all sysmem participant usages of the vmo; instead
 the heap can get the vmo's koid for the heap's mapping.</p>
 
-#### Request
+#### Request {#Heap.CreateResource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -88,7 +90,7 @@ the heap can get the vmo's koid for the heap's mapping.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Heap.CreateResource_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -107,7 +109,7 @@ the heap can get the vmo's koid for the heap's mapping.</p>
 
 <p>Destroy previously created resources.</p>
 
-#### Request
+#### Request {#Heap.DestroyResource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -118,7 +120,7 @@ the heap can get the vmo's koid for the heap's mapping.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Heap.DestroyResource_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -133,7 +135,7 @@ triggered only once per Heap instance.</p>
 
 
 
-#### Response
+#### Response {#Heap.OnRegister_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -151,10 +153,10 @@ triggered only once per Heap instance.</p>
 
 ## **ENUMS**
 
-### CoherencyDomain {#CoherencyDomain}
+### CoherencyDomain [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CoherencyDomain}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=212)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=211)*
 
 <p>Inaccessible is only for cases where there is no CPU-based access to the
 buffers.  A secure_required buffer can still have CoherencyDomain Cpu or
@@ -180,10 +182,10 @@ data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
             <td></td>
         </tr></table>
 
-### ColorSpaceType {#ColorSpaceType}
+### ColorSpaceType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ColorSpaceType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem2/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=158)*
+*Defined in [fuchsia.sysmem2/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=156)*
 
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
@@ -257,10 +259,10 @@ insufficiently-defined combos).</p>
 </td>
         </tr></table>
 
-### HeapType {#HeapType}
+### HeapType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#HeapType}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=161)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=160)*
 
 <p>Known heap types.
 Device specific types should have bit 60 set. Top order bit is reserved
@@ -294,10 +296,10 @@ and should not be set.</p>
 </td>
         </tr></table>
 
-### PixelFormatType {#PixelFormatType}
+### PixelFormatType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PixelFormatType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem2/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=42)*
+*Defined in [fuchsia.sysmem2/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=40)*
 
 <p>The ordering of the channels in the format name reflects the actual layout
 of the channel.</p>
@@ -427,10 +429,10 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
 
 ## **TABLES**
 
-### BufferCollectionConstraints {#BufferCollectionConstraints}
+### BufferCollectionConstraints  {#BufferCollectionConstraints data-text="BufferCollectionConstraints"}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=28)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=26)*
 
 <p>Constraints on BufferCollection parameters.  These constraints can be
 specified per-participant.  The sysmem service implements aggregation of
@@ -599,10 +601,10 @@ need_clear_aux_buffers_for_secure true.</p>
 </td>
         </tr></table>
 
-### BufferCollectionInfo {#BufferCollectionInfo}
+### BufferCollectionInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionInfo data-text="BufferCollectionInfo"}
 
 
-*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=52)*
+*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=50)*
 
 <p>Information about a buffer collection and its buffers.</p>
 
@@ -642,10 +644,10 @@ use to the participant.</p>
 </td>
         </tr></table>
 
-### BufferMemoryConstraints {#BufferMemoryConstraints}
+### BufferMemoryConstraints  {#BufferMemoryConstraints data-text="BufferMemoryConstraints"}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=177)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=176)*
 
 
 
@@ -721,10 +723,10 @@ memory is allocated on should leave this field un-set.</p>
 </td>
         </tr></table>
 
-### BufferMemorySettings {#BufferMemorySettings}
+### BufferMemorySettings  {#BufferMemorySettings data-text="BufferMemorySettings"}
 
 
-*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=95)*
+*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=93)*
 
 <p>These are memory-related settings for all buffers of a buffer collection.</p>
 
@@ -770,10 +772,10 @@ See above in this file for heap identifier values.</p>
 </td>
         </tr></table>
 
-### BufferUsage {#BufferUsage}
+### BufferUsage  {#BufferUsage data-text="BufferUsage"}
 
 
-*Defined in [fuchsia.sysmem2/usages.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=12)*
+*Defined in [fuchsia.sysmem2/usages.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=10)*
 
 
 
@@ -816,10 +818,10 @@ See above in this file for heap identifier values.</p>
             <td></td>
         </tr></table>
 
-### CoherencyDomainSupport {#CoherencyDomainSupport}
+### CoherencyDomainSupport  {#CoherencyDomainSupport data-text="CoherencyDomainSupport"}
 
 
-*Defined in [fuchsia.sysmem2/heap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/heap.fidl;l=16)*
+*Defined in [fuchsia.sysmem2/heap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/heap.fidl;l=14)*
 
 <p>Sysmem Heaps can have different support for different coherency
 domains. This table contains the support status for each coherency
@@ -853,10 +855,10 @@ in the CoherencyDomain enum.</p>
             <td></td>
         </tr></table>
 
-### ColorSpace {#ColorSpace}
+### ColorSpace  {#ColorSpace data-text="ColorSpace"}
 
 
-*Defined in [fuchsia.sysmem2/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=128)*
+*Defined in [fuchsia.sysmem2/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=126)*
 
 <p>Describes how the pixels within an image are meant to be presented.
 Simple color spaces need only a type.
@@ -874,10 +876,10 @@ Parametric color spaces may require additional properties.</p>
             <td></td>
         </tr></table>
 
-### HeapProperties {#HeapProperties}
+### HeapProperties  {#HeapProperties data-text="HeapProperties"}
 
 
-*Defined in [fuchsia.sysmem2/heap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/heap.fidl;l=25)*
+*Defined in [fuchsia.sysmem2/heap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/heap.fidl;l=23)*
 
 <p>Memory properties for a sysmem Heap.
 Heaps send its properties to sysmem device at registration time based
@@ -913,10 +915,10 @@ zeroes to RAM yet.  Flush is also performed if need_clear is true.</p>
 </td>
         </tr></table>
 
-### ImageFormat {#ImageFormat}
+### ImageFormat  {#ImageFormat data-text="ImageFormat"}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=343)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=342)*
 
 <p>Describes how an image is represented.</p>
 
@@ -1009,10 +1011,10 @@ means.</p>
             <td></td>
         </tr></table>
 
-### ImageFormatConstraints {#ImageFormatConstraints}
+### ImageFormatConstraints  {#ImageFormatConstraints data-text="ImageFormatConstraints"}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=220)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=219)*
 
 <p>Describes constraints on layout of image data in buffers.</p>
 
@@ -1243,10 +1245,10 @@ un-set is treated as 0xFFFFFFFF.</p>
             <td></td>
         </tr></table>
 
-### PixelFormat {#PixelFormat}
+### PixelFormat  {#PixelFormat data-text="PixelFormat"}
 
 
-*Defined in [fuchsia.sysmem2/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=16)*
+*Defined in [fuchsia.sysmem2/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=14)*
 
 <p>Describes how the pixels within an image are represented.
 Simple formats need only a type.
@@ -1278,10 +1280,10 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
 </td>
         </tr></table>
 
-### SingleBufferSettings {#SingleBufferSettings}
+### SingleBufferSettings  {#SingleBufferSettings data-text="SingleBufferSettings"}
 
 
-*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=80)*
+*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=78)*
 
 <p>These settings and constraints apply to all the buffers in the collection.</p>
 
@@ -1310,10 +1312,10 @@ buffers.</p>
 </td>
         </tr></table>
 
-### VmoBuffer {#VmoBuffer}
+### VmoBuffer [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VmoBuffer data-text="VmoBuffer"}
 
 
-*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=22)*
+*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=20)*
 
 
 
@@ -1367,7 +1369,7 @@ cases that |vmo| can be un-set.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CPU_USAGE_READ">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=28">CPU_USAGE_READ</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=26">CPU_USAGE_READ</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1375,7 +1377,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="CPU_USAGE_READ_OFTEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=29">CPU_USAGE_READ_OFTEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=27">CPU_USAGE_READ_OFTEN</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -1383,7 +1385,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="CPU_USAGE_WRITE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=30">CPU_USAGE_WRITE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=28">CPU_USAGE_WRITE</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -1391,7 +1393,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="CPU_USAGE_WRITE_OFTEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=31">CPU_USAGE_WRITE_OFTEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=29">CPU_USAGE_WRITE_OFTEN</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -1399,7 +1401,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="DISPLAY_USAGE_CURSOR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=68">DISPLAY_USAGE_CURSOR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=66">DISPLAY_USAGE_CURSOR</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -1407,7 +1409,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="DISPLAY_USAGE_LAYER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=67">DISPLAY_USAGE_LAYER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=65">DISPLAY_USAGE_LAYER</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1415,7 +1417,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=70">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=68">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
             <td>
                     <code>576460752303423489</code>
                 </td>
@@ -1423,7 +1425,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=79">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=77">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
             <td>
                     <code>576460752303423601</code>
                 </td>
@@ -1431,7 +1433,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=80">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=78">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
             <td>
                     <code>576460752303427697</code>
                 </td>
@@ -1439,7 +1441,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=83">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=82">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER</a></td>
             <td>
                     <code>576460752303435889</code>
                 </td>
@@ -1447,7 +1449,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=82">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=80">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER</a></td>
             <td>
                     <code>576460752303431793</code>
                 </td>
@@ -1455,7 +1457,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_TE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=74">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=72">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
             <td>
                     <code>576460752303427585</code>
                 </td>
@@ -1463,7 +1465,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=77">FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=75">FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER</a></td>
             <td>
                     <code>576460752303431697</code>
                 </td>
@@ -1471,7 +1473,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=71">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=69">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
             <td>
                     <code>576460752303423490</code>
                 </td>
@@ -1479,7 +1481,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8_TE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=75">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=73">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
             <td>
                     <code>576460752303427586</code>
                 </td>
@@ -1487,7 +1489,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_BCH_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=62">FORMAT_MODIFIER_ARM_BCH_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=60">FORMAT_MODIFIER_ARM_BCH_BIT</a></td>
             <td>
                     <code>2048</code>
                 </td>
@@ -1495,7 +1497,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_LINEAR_TE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=73">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=71">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
             <td>
                     <code>576460752303427584</code>
                 </td>
@@ -1503,7 +1505,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_SPARSE_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=60">FORMAT_MODIFIER_ARM_SPARSE_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=58">FORMAT_MODIFIER_ARM_SPARSE_BIT</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1511,7 +1513,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=58">FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=56">FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1519,7 +1521,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_TE_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=64">FORMAT_MODIFIER_ARM_TE_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=62">FORMAT_MODIFIER_ARM_TE_BIT</a></td>
             <td>
                     <code>4096</code>
                 </td>
@@ -1527,7 +1529,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_TILED_HEADER_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=66">FORMAT_MODIFIER_ARM_TILED_HEADER_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=64">FORMAT_MODIFIER_ARM_TILED_HEADER_BIT</a></td>
             <td>
                     <code>8192</code>
                 </td>
@@ -1535,7 +1537,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_YUV_BIT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=56">FORMAT_MODIFIER_ARM_YUV_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=54">FORMAT_MODIFIER_ARM_YUV_BIT</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -1551,7 +1553,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_INTEL_I915_X_TILED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=38">FORMAT_MODIFIER_INTEL_I915_X_TILED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=36">FORMAT_MODIFIER_INTEL_I915_X_TILED</a></td>
             <td>
                     <code>72057594037927937</code>
                 </td>
@@ -1559,7 +1561,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_INTEL_I915_YF_TILED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=40">FORMAT_MODIFIER_INTEL_I915_YF_TILED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=38">FORMAT_MODIFIER_INTEL_I915_YF_TILED</a></td>
             <td>
                     <code>72057594037927939</code>
                 </td>
@@ -1567,7 +1569,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_INTEL_I915_Y_TILED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=39">FORMAT_MODIFIER_INTEL_I915_Y_TILED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=37">FORMAT_MODIFIER_INTEL_I915_Y_TILED</a></td>
             <td>
                     <code>72057594037927938</code>
                 </td>
@@ -1575,7 +1577,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_INVALID">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=29">FORMAT_MODIFIER_INVALID</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=27">FORMAT_MODIFIER_INVALID</a></td>
             <td>
                     <code><a class='link' href='#FORMAT_MODIFIER_VALUE_RESERVED'>FORMAT_MODIFIER_VALUE_RESERVED</a></code>
                 </td>
@@ -1583,7 +1585,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_LINEAR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=31">FORMAT_MODIFIER_LINEAR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=29">FORMAT_MODIFIER_LINEAR</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -1591,7 +1593,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_NONE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=14">FORMAT_MODIFIER_NONE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=12">FORMAT_MODIFIER_NONE</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -1603,7 +1605,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
 </td>
         </tr>
     <tr id="FORMAT_MODIFIER_VALUE_RESERVED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=27">FORMAT_MODIFIER_VALUE_RESERVED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=25">FORMAT_MODIFIER_VALUE_RESERVED</a></td>
             <td>
                     <code>72057594037927935</code>
                 </td>
@@ -1611,7 +1613,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_AMD">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=18">FORMAT_MODIFIER_VENDOR_AMD</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=16">FORMAT_MODIFIER_VENDOR_AMD</a></td>
             <td>
                     <code>144115188075855872</code>
                 </td>
@@ -1619,7 +1621,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_ARM">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=24">FORMAT_MODIFIER_VENDOR_ARM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=22">FORMAT_MODIFIER_VENDOR_ARM</a></td>
             <td>
                     <code>576460752303423488</code>
                 </td>
@@ -1627,7 +1629,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_BROADCOM">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=23">FORMAT_MODIFIER_VENDOR_BROADCOM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=21">FORMAT_MODIFIER_VENDOR_BROADCOM</a></td>
             <td>
                     <code>504403158265495552</code>
                 </td>
@@ -1635,7 +1637,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_GOOGLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=25">FORMAT_MODIFIER_VENDOR_GOOGLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=23">FORMAT_MODIFIER_VENDOR_GOOGLE</a></td>
             <td>
                     <code>648518346341351424</code>
                 </td>
@@ -1643,7 +1645,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_INTEL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=17">FORMAT_MODIFIER_VENDOR_INTEL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=15">FORMAT_MODIFIER_VENDOR_INTEL</a></td>
             <td>
                     <code>72057594037927936</code>
                 </td>
@@ -1651,7 +1653,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_NONE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=16">FORMAT_MODIFIER_VENDOR_NONE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=14">FORMAT_MODIFIER_VENDOR_NONE</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -1659,7 +1661,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_NVIDIA">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=19">FORMAT_MODIFIER_VENDOR_NVIDIA</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=17">FORMAT_MODIFIER_VENDOR_NVIDIA</a></td>
             <td>
                     <code>216172782113783808</code>
                 </td>
@@ -1667,7 +1669,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_QCOM">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=21">FORMAT_MODIFIER_VENDOR_QCOM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=19">FORMAT_MODIFIER_VENDOR_QCOM</a></td>
             <td>
                     <code>360287970189639680</code>
                 </td>
@@ -1675,7 +1677,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_SAMSUNG">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=20">FORMAT_MODIFIER_VENDOR_SAMSUNG</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=18">FORMAT_MODIFIER_VENDOR_SAMSUNG</a></td>
             <td>
                     <code>288230376151711744</code>
                 </td>
@@ -1683,7 +1685,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_VIVANTE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=22">FORMAT_MODIFIER_VENDOR_VIVANTE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/format_modifier.fidl;l=20">FORMAT_MODIFIER_VENDOR_VIVANTE</a></td>
             <td>
                     <code>432345564227567616</code>
                 </td>
@@ -1691,7 +1693,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=8">MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=6">MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1699,7 +1701,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=47">MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/results.fidl;l=45">MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -1707,7 +1709,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=9">MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=7">MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1715,7 +1717,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=10">MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=8">MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1723,7 +1725,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="NONE_USAGE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=24">NONE_USAGE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=22">NONE_USAGE</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1731,7 +1733,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VIDEO_USAGE_CAPTURE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=77">VIDEO_USAGE_CAPTURE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=75">VIDEO_USAGE_CAPTURE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -1739,7 +1741,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VIDEO_USAGE_DECRYPTOR_OUTPUT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=90">VIDEO_USAGE_DECRYPTOR_OUTPUT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=88">VIDEO_USAGE_DECRYPTOR_OUTPUT</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -1747,7 +1749,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VIDEO_USAGE_HW_DECODER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=72">VIDEO_USAGE_HW_DECODER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=70">VIDEO_USAGE_HW_DECODER</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1755,7 +1757,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VIDEO_USAGE_HW_DECODER_INTERNAL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=94">VIDEO_USAGE_HW_DECODER_INTERNAL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=92">VIDEO_USAGE_HW_DECODER_INTERNAL</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1763,7 +1765,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VIDEO_USAGE_HW_ENCODER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=73">VIDEO_USAGE_HW_ENCODER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=71">VIDEO_USAGE_HW_ENCODER</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -1771,7 +1773,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VIDEO_USAGE_HW_PROTECTED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=76">VIDEO_USAGE_HW_PROTECTED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=74">VIDEO_USAGE_HW_PROTECTED</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -1779,7 +1781,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_INDEX_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=62">VULKAN_BUFFER_USAGE_INDEX_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=60">VULKAN_BUFFER_USAGE_INDEX_BUFFER</a></td>
             <td>
                     <code>4194304</code>
                 </td>
@@ -1787,7 +1789,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_INDIRECT_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=64">VULKAN_BUFFER_USAGE_INDIRECT_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=62">VULKAN_BUFFER_USAGE_INDIRECT_BUFFER</a></td>
             <td>
                     <code>16777216</code>
                 </td>
@@ -1795,7 +1797,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_STORAGE_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=61">VULKAN_BUFFER_USAGE_STORAGE_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=59">VULKAN_BUFFER_USAGE_STORAGE_BUFFER</a></td>
             <td>
                     <code>2097152</code>
                 </td>
@@ -1803,7 +1805,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=59">VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=57">VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER</a></td>
             <td>
                     <code>524288</code>
                 </td>
@@ -1811,7 +1813,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_TRANSFER_DST">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=57">VULKAN_BUFFER_USAGE_TRANSFER_DST</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=55">VULKAN_BUFFER_USAGE_TRANSFER_DST</a></td>
             <td>
                     <code>131072</code>
                 </td>
@@ -1819,7 +1821,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_TRANSFER_SRC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=56">VULKAN_BUFFER_USAGE_TRANSFER_SRC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=54">VULKAN_BUFFER_USAGE_TRANSFER_SRC</a></td>
             <td>
                     <code>65536</code>
                 </td>
@@ -1827,7 +1829,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_UNIFORM_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=60">VULKAN_BUFFER_USAGE_UNIFORM_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=58">VULKAN_BUFFER_USAGE_UNIFORM_BUFFER</a></td>
             <td>
                     <code>1048576</code>
                 </td>
@@ -1835,7 +1837,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=58">VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=56">VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER</a></td>
             <td>
                     <code>262144</code>
                 </td>
@@ -1843,7 +1845,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_VERTEX_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=63">VULKAN_BUFFER_USAGE_VERTEX_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=61">VULKAN_BUFFER_USAGE_VERTEX_BUFFER</a></td>
             <td>
                     <code>8388608</code>
                 </td>
@@ -1851,7 +1853,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=39">VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=37">VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -1859,7 +1861,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=42">VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=40">VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -1867,7 +1869,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_SAMPLED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=37">VULKAN_IMAGE_USAGE_SAMPLED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=35">VULKAN_IMAGE_USAGE_SAMPLED</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -1875,7 +1877,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=40">VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=38">VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1883,7 +1885,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_STORAGE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=38">VULKAN_IMAGE_USAGE_STORAGE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=36">VULKAN_IMAGE_USAGE_STORAGE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -1891,7 +1893,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_TRANSFER_DST">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=36">VULKAN_IMAGE_USAGE_TRANSFER_DST</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=34">VULKAN_IMAGE_USAGE_TRANSFER_DST</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -1899,7 +1901,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_TRANSFER_SRC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=35">VULKAN_IMAGE_USAGE_TRANSFER_SRC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=33">VULKAN_IMAGE_USAGE_TRANSFER_SRC</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1907,7 +1909,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=41">VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=39">VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1915,7 +1917,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_USAGE_COLOR_ATTACHMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=49">VULKAN_USAGE_COLOR_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=47">VULKAN_USAGE_COLOR_ATTACHMENT</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -1923,7 +1925,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_USAGE_INPUT_ATTACHMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=52">VULKAN_USAGE_INPUT_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=50">VULKAN_USAGE_INPUT_ATTACHMENT</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -1931,7 +1933,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_USAGE_SAMPLED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=47">VULKAN_USAGE_SAMPLED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=45">VULKAN_USAGE_SAMPLED</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -1939,7 +1941,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_USAGE_STENCIL_ATTACHMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=50">VULKAN_USAGE_STENCIL_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=48">VULKAN_USAGE_STENCIL_ATTACHMENT</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1947,7 +1949,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_USAGE_STORAGE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=48">VULKAN_USAGE_STORAGE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=46">VULKAN_USAGE_STORAGE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -1955,7 +1957,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_USAGE_TRANSFER_DST">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=46">VULKAN_USAGE_TRANSFER_DST</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=44">VULKAN_USAGE_TRANSFER_DST</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -1963,7 +1965,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_USAGE_TRANSFER_SRC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=45">VULKAN_USAGE_TRANSFER_SRC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=43">VULKAN_USAGE_TRANSFER_SRC</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1971,7 +1973,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_USAGE_TRANSIENT_ATTACHMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=51">VULKAN_USAGE_TRANSIENT_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=49">VULKAN_USAGE_TRANSIENT_ATTACHMENT</a></td>
             <td>
                     <code>64</code>
                 </td>

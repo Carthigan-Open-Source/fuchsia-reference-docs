@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.samplertestcontroller
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## SamplerTestController {#SamplerTestController}
-*Defined in [fuchsia.samplertestcontroller/sampler_test_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/sampler/tests/fidl/sampler_test_controller.test.fidl;l=13)*
+*Defined in [fuchsia.samplertestcontroller/sampler_test_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/sampler/tests/fidl/sampler_test_controller.test.fidl;l=11)*
 
 
 ### IncrementInt {#SamplerTestController.IncrementInt}
 
 
-#### Request
+#### Request {#SamplerTestController.IncrementInt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -27,13 +29,13 @@
 ### WaitForSample {#SamplerTestController.WaitForSample}
 
 
-#### Request
+#### Request {#SamplerTestController.WaitForSample_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#SamplerTestController.WaitForSample_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -47,7 +49,7 @@
 
 ## **STRUCTS**
 
-### SamplerTestController_WaitForSample_Response {#SamplerTestController_WaitForSample_Response}
+### SamplerTestController_WaitForSample_Response  {#SamplerTestController_WaitForSample_Response data-text="SamplerTestController_WaitForSample_Response"}
 *Defined in [fuchsia.samplertestcontroller/sampler_test_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/sampler/tests/fidl/sampler_test_controller.test.fidl;l=15)*
 
 
@@ -60,10 +62,10 @@
 
 ## **ENUMS**
 
-### SamplingError {#SamplingError}
+### SamplingError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SamplingError}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.samplertestcontroller/sampler_test_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/sampler/tests/fidl/sampler_test_controller.test.fidl;l=8)*
+*Defined in [fuchsia.samplertestcontroller/sampler_test_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/sampler/tests/fidl/sampler_test_controller.test.fidl;l=6)*
 
 
 
@@ -80,7 +82,7 @@ Type: <code>int32</code>
 
 ## **UNIONS**
 
-### SamplerTestController_WaitForSample_Result {#SamplerTestController_WaitForSample_Result}
+### SamplerTestController_WaitForSample_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SamplerTestController_WaitForSample_Result data-text="SamplerTestController_WaitForSample_Result"}
 *Defined in [fuchsia.samplertestcontroller/sampler_test_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/sampler/tests/fidl/sampler_test_controller.test.fidl;l=15)*
 
 

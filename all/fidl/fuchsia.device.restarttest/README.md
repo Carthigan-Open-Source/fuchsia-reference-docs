@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.device.restarttest
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## TestDevice {#TestDevice}
-*Defined in [fuchsia.device.restarttest/driver.host.restart.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/bin/driver_host/driver.host.restart.fidl;l=11)*
+*Defined in [fuchsia.device.restarttest/driver.host.restart.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/bin/driver_host/driver.host.restart.fidl;l=9)*
 
 <p>Interface for communication between tests and the test device.</p>
 
@@ -14,13 +16,13 @@
 
 <p>Get the pid of the driver.</p>
 
-#### Request
+#### Request {#TestDevice.GetPid_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TestDevice.GetPid_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,8 +36,8 @@
 
 ## **STRUCTS**
 
-### TestDevice_GetPid_Response {#TestDevice_GetPid_Response}
-*Defined in [fuchsia.device.restarttest/driver.host.restart.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/bin/driver_host/driver.host.restart.fidl;l=13)*
+### TestDevice_GetPid_Response  {#TestDevice_GetPid_Response data-text="TestDevice_GetPid_Response"}
+*Defined in [fuchsia.device.restarttest/driver.host.restart.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/bin/driver_host/driver.host.restart.fidl;l=11)*
 
 
 
@@ -58,8 +60,8 @@
 
 ## **UNIONS**
 
-### TestDevice_GetPid_Result {#TestDevice_GetPid_Result}
-*Defined in [fuchsia.device.restarttest/driver.host.restart.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/bin/driver_host/driver.host.restart.fidl;l=13)*
+### TestDevice_GetPid_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestDevice_GetPid_Result data-text="TestDevice_GetPid_Result"}
+*Defined in [fuchsia.device.restarttest/driver.host.restart.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/bin/driver_host/driver.host.restart.fidl;l=11)*
 
 
 <table>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.wlan.tap
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## WlantapCtl {#WlantapCtl}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=28)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=27)*
 
 <p>Instruct the wlantap-ctl device to creates a fake wlantap-phy device based on the
 <code>WlantapPhyConfig</code> passed in. The newly created wlantap-phy device will use the channel to
@@ -15,7 +17,7 @@ allow a <code>WlantapPhy</code> client to observe and control its behavior.</p>
 ### CreatePhy {#WlantapCtl.CreatePhy}
 
 
-#### Request
+#### Request {#WlantapCtl.CreatePhy_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -31,7 +33,7 @@ allow a <code>WlantapPhy</code> client to observe and control its behavior.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#WlantapCtl.CreatePhy_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -42,7 +44,7 @@ allow a <code>WlantapPhy</code> client to observe and control its behavior.</p>
         </tr></table>
 
 ## WlantapPhy {#WlantapPhy}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=118)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=113)*
 
 <p>Allow the test program to observe and control the behavior of the wlantap-phy device.
 A wlantap-phy device is a special vendor device and its driver (Fuchsia being the vendor)
@@ -59,7 +61,7 @@ Client: The device is to be configured with this BSS as it peer.</p>
 
 
 
-#### Response
+#### Response {#WlantapPhy.ConfigureBss_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -74,7 +76,7 @@ Client: The device is to be configured with this BSS as it peer.</p>
 <p>For rate selection (Minstrel), the device's last frame transmission is a success/failure,
 with a certain number of retries.</p>
 
-#### Request
+#### Request {#WlantapPhy.ReportTxStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -95,7 +97,7 @@ with a certain number of retries.</p>
 
 <p>The device &quot;receives&quot; a frame &quot;over the air&quot; and pass it up to driver.</p>
 
-#### Request
+#### Request {#WlantapPhy.Rx_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -123,7 +125,7 @@ with a certain number of retries.</p>
 
 
 
-#### Response
+#### Response {#WlantapPhy.SetChannel_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -140,7 +142,7 @@ specified country.</p>
 
 
 
-#### Response
+#### Response {#WlantapPhy.SetCountry_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -156,7 +158,7 @@ specified country.</p>
 
 
 
-#### Response
+#### Response {#WlantapPhy.SetKey_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -172,13 +174,13 @@ specified country.</p>
 Once shutdown, there is no way to restart the device.
 It can only be called at the end of a test.</p>
 
-#### Request
+#### Request {#WlantapPhy.Shutdown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#WlantapPhy.Shutdown_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -187,7 +189,7 @@ It can only be called at the end of a test.</p>
 
 <p>The device report its status to the driver. (Not used).</p>
 
-#### Request
+#### Request {#WlantapPhy.Status_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -210,7 +212,7 @@ It can only be called at the end of a test.</p>
 
 
 
-#### Response
+#### Response {#WlantapPhy.Tx_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -228,7 +230,7 @@ The device is to enter the &quot;running&quot; state.</p>
 
 
 
-#### Response
+#### Response {#WlantapPhy.WlanmacStart_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -242,8 +244,8 @@ The device is to enter the &quot;running&quot; state.</p>
 
 ## **STRUCTS**
 
-### ConfigureBssArgs {#ConfigureBssArgs}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=173)*
+### ConfigureBssArgs  {#ConfigureBssArgs data-text="ConfigureBssArgs"}
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=190)*
 
 
 
@@ -258,15 +260,15 @@ The device is to enter the &quot;running&quot; state.</p>
         </tr><tr id="ConfigureBssArgs.config">
             <td><code>config</code></td>
             <td>
-                <code><a class='link' href='#WlanBssConfig'>WlanBssConfig</a></code>
+                <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#BssConfig'>BssConfig</a></code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
 </table>
 
-### SetChannelArgs {#SetChannelArgs}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=168)*
+### SetChannelArgs  {#SetChannelArgs data-text="SetChannelArgs"}
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=185)*
 
 
 
@@ -278,18 +280,18 @@ The device is to enter the &quot;running&quot; state.</p>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="SetChannelArgs.chan">
-            <td><code>chan</code></td>
+        </tr><tr id="SetChannelArgs.channel">
+            <td><code>channel</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanChan'>WlanChan</a></code>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanChannel'>WlanChannel</a></code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
 </table>
 
-### SetCountryArgs {#SetCountryArgs}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=107)*
+### SetCountryArgs  {#SetCountryArgs data-text="SetCountryArgs"}
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=102)*
 
 <p>Country code the device is to switch to.
 These values are populated by the wlantap driver and should not be specified manually.
@@ -307,8 +309,8 @@ See also phy.fidl CountryCode.</p>
         </tr>
 </table>
 
-### SetKeyArgs {#SetKeyArgs}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=178)*
+### SetKeyArgs  {#SetKeyArgs data-text="SetKeyArgs"}
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=195)*
 
 
 
@@ -330,8 +332,8 @@ See also phy.fidl CountryCode.</p>
         </tr>
 </table>
 
-### TxArgs {#TxArgs}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=163)*
+### TxArgs  {#TxArgs data-text="TxArgs"}
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=180)*
 
 
 
@@ -353,41 +355,8 @@ See also phy.fidl CountryCode.</p>
         </tr>
 </table>
 
-### WlanBssConfig {#WlanBssConfig}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=68)*
-
-<p>BSS that is to be configured, or &quot;remembered&quot;, by the wlantap device.
-These values are populated by the wlantap driver and should not be specified manually.
-See wlan_bss_config_t for details about each field.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanBssConfig.bssid">
-            <td><code>bssid</code></td>
-            <td>
-                <code>uint8[6]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="WlanBssConfig.bss_type">
-            <td><code>bss_type</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="WlanBssConfig.remote">
-            <td><code>remote</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### WlanKeyConfig {#WlanKeyConfig}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=77)*
+### WlanKeyConfig  {#WlanKeyConfig data-text="WlanKeyConfig"}
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=72)*
 
 <p>Configuration pertaining to security keys, often used by RSN and other secure authentication.
 These values are populated by the wlantap driver and should not be specified manually.
@@ -447,8 +416,8 @@ See wlan_key_config_t for details about each field.</p>
         </tr>
 </table>
 
-### WlanRxInfo {#WlanRxInfo}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=35)*
+### WlanRxInfo  {#WlanRxInfo data-text="WlanRxInfo"}
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=39)*
 
 <p>Information pertaining to incoming packets. One WlanRxInfo is associated with each packet.
 You are encouraged to use the default value in //src/connectivity/wlan/testing/hw-sim/src/lib.rs
@@ -484,10 +453,10 @@ See wlan_rx_info_t for details about each field.</p>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="WlanRxInfo.chan">
-            <td><code>chan</code></td>
+        </tr><tr id="WlanRxInfo.channel">
+            <td><code>channel</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanChan'>WlanChan</a></code>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanChannel'>WlanChannel</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -515,8 +484,8 @@ See wlan_rx_info_t for details about each field.</p>
         </tr>
 </table>
 
-### WlanTxInfo {#WlanTxInfo}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=49)*
+### WlanTxInfo  {#WlanTxInfo data-text="WlanTxInfo"}
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=53)*
 
 <p>Instruction from generic WLAN driver on how to send a packet. One WlanTxInfo per packet.
 These values are populated by the wlantap driver and should not be specified manually.
@@ -569,8 +538,8 @@ See wlan_tx_info_t for details about each field.</p>
         </tr>
 </table>
 
-### WlanTxPacket {#WlanTxPacket}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=60)*
+### WlanTxPacket  {#WlanTxPacket data-text="WlanTxPacket"}
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=64)*
 
 <p>An outgoing packet that is to be &quot;sent&quot; by the wlantap device. <code>data</code> contains the packet
 in its wire format.</p>
@@ -594,8 +563,8 @@ in its wire format.</p>
         </tr>
 </table>
 
-### WlanTxStatus {#WlanTxStatus}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=98)*
+### WlanTxStatus  {#WlanTxStatus data-text="WlanTxStatus"}
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=93)*
 
 <p>TX status report used by Minstrel rate selection algorithm. One report per packet.
 You are encouraged to use the default value in //src/connectivity/wlan/testing/hw-sim/src/lib.rs
@@ -627,8 +596,8 @@ See wlan_tx_status_t for details about each field.</p>
         </tr>
 </table>
 
-### WlanTxStatusEntry {#WlanTxStatusEntry}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=90)*
+### WlanTxStatusEntry  {#WlanTxStatusEntry data-text="WlanTxStatusEntry"}
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=85)*
 
 <p>One entry in a WlanTxStatus report, 1 report can contain up to 8 entries (see below).
 These values are populated by the wlantap driver and should not be specified manually.
@@ -653,8 +622,8 @@ See wlan_tx_status_entry_t for details about each field.</p>
         </tr>
 </table>
 
-### WlanmacStartArgs {#WlanmacStartArgs}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=183)*
+### WlanmacStartArgs  {#WlanmacStartArgs data-text="WlanmacStartArgs"}
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=200)*
 
 
 
@@ -669,8 +638,8 @@ See wlan_tx_status_entry_t for details about each field.</p>
         </tr>
 </table>
 
-### WlantapPhyConfig {#WlantapPhyConfig}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=13)*
+### WlantapPhyConfig  {#WlantapPhyConfig data-text="WlantapPhyConfig"}
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.tap/wlantap.fidl;l=12)*
 
 <p>Describes the capabilities of the fake wlantap-phy device to be created.</p>
 

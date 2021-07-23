@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.input.virtualkeyboard
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=114)*
+*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=113)*
 
 <p>Provides the ability to control a virtual keyboard.</p>
 <h1>Abstract model</h1>
@@ -62,7 +64,7 @@ that request.</li>
 <li>Calls to this method are idempotent.</li>
 </ul>
 
-#### Request
+#### Request {#Controller.RequestHide_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -82,7 +84,7 @@ such a pending request.</li>
 <li>Calls to this method are idempotent.</li>
 </ul>
 
-#### Request
+#### Request {#Controller.RequestShow_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -102,7 +104,7 @@ focus.</li>
 focus, the  callee will apply the value from the most recent call.</li>
 </ul>
 
-#### Request
+#### Request {#Controller.SetTextType_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -144,13 +146,13 @@ does not guarantee that the keyboard is visible on screen)</li>
 </li>
 </ul>
 
-#### Request
+#### Request {#Controller.WatchVisibility_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.WatchVisibility_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -161,7 +163,7 @@ does not guarantee that the keyboard is visible on screen)</li>
         </tr></table>
 
 ## ControllerCreator {#ControllerCreator}
-*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=56)*
+*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=54)*
 
 <p>Provides the ability to acquire a <code>Controller</code>.</p>
 <p>This protocol exists to bind <code>Controller</code>s to <code>View</code>s (via <code>ViewRef</code>s).
@@ -195,7 +197,7 @@ methods for further details.</p>
 <p>Consumers of <code>ControllerCreator</code> may freely drop their Creator
 connection, without affecting their Controller(s).</p>
 
-#### Request
+#### Request {#ControllerCreator.Create_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -218,7 +220,7 @@ connection, without affecting their Controller(s).</p>
 
 
 ## Manager {#Manager}
-*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=178)*
+*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=181)*
 
 <p>Enables the virtual keyboard UI to synchronize state with the platform.</p>
 <h1>Roles</h1>
@@ -236,7 +238,7 @@ changed, and what triggered the change.</p>
 <p>The caller <em>should</em> wait for a result before invoking invoking this
 method again, to avoid overloading the callee.</p>
 
-#### Request
+#### Request {#Manager.Notify_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -252,7 +254,7 @@ method again, to avoid overloading the callee.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Manager.Notify_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -269,13 +271,13 @@ to inform the platform of the change.</p>
 implement a fallback that provides as many of the necessary keys
 as possible.</p>
 
-#### Request
+#### Request {#Manager.WatchTypeAndVisibility_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Manager.WatchTypeAndVisibility_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -298,10 +300,10 @@ as possible.</p>
 
 ## **ENUMS**
 
-### TextType {#TextType}
+### TextType [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TextType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=11)*
+*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=9)*
 
 <p>Describes the type of text expected to be input by a virtual keyboard.</p>
 
@@ -328,10 +330,10 @@ and punctuation used with phone numbers (e.g. '*', '#'}).</p>
 </td>
         </tr></table>
 
-### VisibilityChangeReason {#VisibilityChangeReason}
+### VisibilityChangeReason [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#VisibilityChangeReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=28)*
+*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=26)*
 
 <p>Describes reasons that the virtual keyboard might be added to, or
 removed from, the interface rendered to the user.</p>

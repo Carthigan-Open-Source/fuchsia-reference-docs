@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.castsysteminfo
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=33)*
+*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=31)*
 
 <p>Exposes Cast system info, as modeled in the SystemInfo table.</p>
 
@@ -15,13 +17,13 @@
 <p>Retrieves the SystemInfo fields that are generated at first boot and are
 available at startup.</p>
 
-#### Request
+#### Request {#Provider.GetSystemInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Provider.GetSystemInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -35,8 +37,8 @@ available at startup.</p>
 
 ## **STRUCTS**
 
-### Provider_GetSystemInfo_Response {#Provider_GetSystemInfo_Response}
-*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=36)*
+### Provider_GetSystemInfo_Response  {#Provider_GetSystemInfo_Response data-text="Provider_GetSystemInfo_Response"}
+*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=34)*
 
 
 
@@ -55,10 +57,10 @@ available at startup.</p>
 
 ## **ENUMS**
 
-### ErrorCode {#ErrorCode}
+### ErrorCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ErrorCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=9)*
+*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=7)*
 
 <p>Error codes for the GetSystemInfo operation.</p>
 
@@ -80,10 +82,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### SystemInfo {#SystemInfo}
+### SystemInfo  {#SystemInfo data-text="SystemInfo"}
 
 
-*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=21)*
+*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=19)*
 
 <p>Cast-related device settings</p>
 <p>This table may be extended to include additional cast-specific information.
@@ -118,8 +120,8 @@ the command is accepted and consumed by the device.</p>
 
 ## **UNIONS**
 
-### Provider_GetSystemInfo_Result {#Provider_GetSystemInfo_Result}
-*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=36)*
+### Provider_GetSystemInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Provider_GetSystemInfo_Result data-text="Provider_GetSystemInfo_Result"}
+*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=34)*
 
 
 <table>

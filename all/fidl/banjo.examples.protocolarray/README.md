@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.protocolarray
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Array {#Array}
-*Defined in [banjo.examples.protocolarray/protocolarray.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolarray.test.fidl;l=14)*
+*Defined in [banjo.examples.protocolarray/protocolarray.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolarray.test.fidl;l=13)*
 
 
 ### Bool {#Array.Bool}
 
 
-#### Request
+#### Request {#Array.Bool_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array.Bool_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -36,7 +38,7 @@
 ### Float32 {#Array.Float32}
 
 
-#### Request
+#### Request {#Array.Float32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -47,7 +49,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array.Float32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -60,7 +62,7 @@
 ### Float64 {#Array.Float64}
 
 
-#### Request
+#### Request {#Array.Float64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -71,7 +73,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array.Float64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -84,7 +86,7 @@
 ### Handle {#Array.Handle}
 
 
-#### Request
+#### Request {#Array.Handle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -95,7 +97,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array.Handle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -108,7 +110,7 @@
 ### Int16 {#Array.Int16}
 
 
-#### Request
+#### Request {#Array.Int16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -119,7 +121,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array.Int16_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -132,7 +134,7 @@
 ### Int32 {#Array.Int32}
 
 
-#### Request
+#### Request {#Array.Int32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -143,7 +145,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array.Int32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -156,7 +158,7 @@
 ### Int64 {#Array.Int64}
 
 
-#### Request
+#### Request {#Array.Int64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -167,7 +169,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array.Int64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -180,7 +182,7 @@
 ### Int8 {#Array.Int8}
 
 
-#### Request
+#### Request {#Array.Int8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -191,7 +193,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array.Int8_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -204,7 +206,7 @@
 ### Uint16 {#Array.Uint16}
 
 
-#### Request
+#### Request {#Array.Uint16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -215,7 +217,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array.Uint16_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -228,7 +230,7 @@
 ### Uint32 {#Array.Uint32}
 
 
-#### Request
+#### Request {#Array.Uint32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -239,7 +241,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array.Uint32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -252,7 +254,7 @@
 ### Uint64 {#Array.Uint64}
 
 
-#### Request
+#### Request {#Array.Uint64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -263,7 +265,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array.Uint64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -276,7 +278,7 @@
 ### Uint8 {#Array.Uint8}
 
 
-#### Request
+#### Request {#Array.Uint8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -287,7 +289,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array.Uint8_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -298,13 +300,13 @@
         </tr></table>
 
 ## Array2 {#Array2}
-*Defined in [banjo.examples.protocolarray/protocolarray.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolarray.test.fidl;l=32)*
+*Defined in [banjo.examples.protocolarray/protocolarray.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolarray.test.fidl;l=80)*
 
 
 ### Bool {#Array2.Bool}
 
 
-#### Request
+#### Request {#Array2.Bool_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -315,7 +317,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array2.Bool_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -328,7 +330,7 @@
 ### Float32 {#Array2.Float32}
 
 
-#### Request
+#### Request {#Array2.Float32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -339,7 +341,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array2.Float32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -352,7 +354,7 @@
 ### Float64 {#Array2.Float64}
 
 
-#### Request
+#### Request {#Array2.Float64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -363,7 +365,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array2.Float64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -376,7 +378,7 @@
 ### Handle {#Array2.Handle}
 
 
-#### Request
+#### Request {#Array2.Handle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -387,7 +389,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array2.Handle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -400,7 +402,7 @@
 ### Int16 {#Array2.Int16}
 
 
-#### Request
+#### Request {#Array2.Int16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -411,7 +413,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array2.Int16_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -424,7 +426,7 @@
 ### Int32 {#Array2.Int32}
 
 
-#### Request
+#### Request {#Array2.Int32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -435,7 +437,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array2.Int32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -448,7 +450,7 @@
 ### Int64 {#Array2.Int64}
 
 
-#### Request
+#### Request {#Array2.Int64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -459,7 +461,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array2.Int64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -472,7 +474,7 @@
 ### Int8 {#Array2.Int8}
 
 
-#### Request
+#### Request {#Array2.Int8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -483,7 +485,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array2.Int8_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -496,7 +498,7 @@
 ### Uint16 {#Array2.Uint16}
 
 
-#### Request
+#### Request {#Array2.Uint16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -507,7 +509,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array2.Uint16_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -520,7 +522,7 @@
 ### Uint32 {#Array2.Uint32}
 
 
-#### Request
+#### Request {#Array2.Uint32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -531,7 +533,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array2.Uint32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -544,7 +546,7 @@
 ### Uint64 {#Array2.Uint64}
 
 
-#### Request
+#### Request {#Array2.Uint64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -555,7 +557,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array2.Uint64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -568,7 +570,7 @@
 ### Uint8 {#Array2.Uint8}
 
 
-#### Request
+#### Request {#Array2.Uint8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -579,7 +581,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Array2.Uint8_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -590,13 +592,13 @@
         </tr></table>
 
 ## ArrayofArrays {#ArrayofArrays}
-*Defined in [banjo.examples.protocolarray/protocolarray.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolarray.test.fidl;l=48)*
+*Defined in [banjo.examples.protocolarray/protocolarray.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolarray.test.fidl;l=145)*
 
 
 ### Bool {#ArrayofArrays.Bool}
 
 
-#### Request
+#### Request {#ArrayofArrays.Bool_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -607,7 +609,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ArrayofArrays.Bool_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -620,7 +622,7 @@
 ### Float32 {#ArrayofArrays.Float32}
 
 
-#### Request
+#### Request {#ArrayofArrays.Float32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -631,7 +633,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ArrayofArrays.Float32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -644,7 +646,7 @@
 ### Float64 {#ArrayofArrays.Float64}
 
 
-#### Request
+#### Request {#ArrayofArrays.Float64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -655,7 +657,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ArrayofArrays.Float64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -668,7 +670,7 @@
 ### Handle {#ArrayofArrays.Handle}
 
 
-#### Request
+#### Request {#ArrayofArrays.Handle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -679,7 +681,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ArrayofArrays.Handle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -692,7 +694,7 @@
 ### Int16 {#ArrayofArrays.Int16}
 
 
-#### Request
+#### Request {#ArrayofArrays.Int16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -703,7 +705,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ArrayofArrays.Int16_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -716,7 +718,7 @@
 ### Int32 {#ArrayofArrays.Int32}
 
 
-#### Request
+#### Request {#ArrayofArrays.Int32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -727,7 +729,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ArrayofArrays.Int32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -740,7 +742,7 @@
 ### Int64 {#ArrayofArrays.Int64}
 
 
-#### Request
+#### Request {#ArrayofArrays.Int64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -751,7 +753,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ArrayofArrays.Int64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -764,7 +766,7 @@
 ### Int8 {#ArrayofArrays.Int8}
 
 
-#### Request
+#### Request {#ArrayofArrays.Int8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -775,7 +777,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ArrayofArrays.Int8_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -788,7 +790,7 @@
 ### Uint16 {#ArrayofArrays.Uint16}
 
 
-#### Request
+#### Request {#ArrayofArrays.Uint16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -799,7 +801,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ArrayofArrays.Uint16_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -812,7 +814,7 @@
 ### Uint32 {#ArrayofArrays.Uint32}
 
 
-#### Request
+#### Request {#ArrayofArrays.Uint32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -823,7 +825,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ArrayofArrays.Uint32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -836,7 +838,7 @@
 ### Uint64 {#ArrayofArrays.Uint64}
 
 
-#### Request
+#### Request {#ArrayofArrays.Uint64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -847,7 +849,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ArrayofArrays.Uint64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -860,7 +862,7 @@
 ### Uint8 {#ArrayofArrays.Uint8}
 
 
-#### Request
+#### Request {#ArrayofArrays.Uint8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -871,7 +873,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ArrayofArrays.Uint8_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -899,7 +901,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="array_size">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolarray.test.fidl;l=29">array_size</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolarray.test.fidl;l=76">array_size</a></td>
             <td>
                     <code>32</code>
                 </td>

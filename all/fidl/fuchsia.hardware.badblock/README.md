@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.badblock
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## BadBlock {#BadBlock}
-*Defined in [fuchsia.hardware.badblock/bad-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.badblock/bad-block.fidl;l=11)*
+*Defined in [fuchsia.hardware.badblock/bad-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.badblock/bad-block.fidl;l=10)*
 
 
 ### GetBadBlockList {#BadBlock.GetBadBlockList}
@@ -17,13 +19,13 @@
 blocks. It is recommended to first make call with |bad_blocks_count|
 equal to 0 in order to determine how large the |bad_blocks| is.</p>
 
-#### Request
+#### Request {#BadBlock.GetBadBlockList_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BadBlock.GetBadBlockList_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -42,7 +44,7 @@ equal to 0 in order to determine how large the |bad_blocks| is.</p>
 
 <p>Sets |block| as bad. If block is already marked bad, it has no effect.</p>
 
-#### Request
+#### Request {#BadBlock.MarkBlockBad_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -53,7 +55,7 @@ equal to 0 in order to determine how large the |bad_blocks| is.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#BadBlock.MarkBlockBad_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

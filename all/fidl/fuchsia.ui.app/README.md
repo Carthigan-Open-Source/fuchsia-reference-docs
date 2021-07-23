@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.app
@@ -5,8 +7,37 @@
 
 ## **PROTOCOLS**
 
+## TemporaryFlatlandViewProvider {#TemporaryFlatlandViewProvider}
+*Defined in [fuchsia.ui.app/view_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_provider.fidl;l=73)*
+
+
+### CreateView {#TemporaryFlatlandViewProvider.CreateView}
+
+
+#### Request {#TemporaryFlatlandViewProvider.CreateView_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>graph_link_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#GraphLinkToken'>GraphLinkToken</a></code>
+            </td>
+        </tr><tr>
+            <td><code>view_ref_control</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRefControl'>ViewRefControl</a></code>
+            </td>
+        </tr><tr>
+            <td><code>view_ref</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
+            </td>
+        </tr></table>
+
+
+
 ## View {#View}
-*Defined in [fuchsia.ui.app/view.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view.fidl;l=48)*
+*Defined in [fuchsia.ui.app/view.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view.fidl;l=46)*
 
 <p>A View is an interface that a component implements to offer a Scenic
 view to its clients.  A Scenic view is container of Scenic graph nodes,
@@ -50,7 +81,7 @@ and <code>fuchsia.ui.SessionListener</code>.</li>
 <p>The View's implementation should pass the <code>view_token</code> to Scenic
 using a <code>fuchsia.ui.view.CreateViewCmd</code>.</p>
 
-#### Request
+#### Request {#View.Attach_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -70,7 +101,7 @@ View's client should set the configuration prior to calling
 <code>AttachView()</code> unless the default is adequate.</p>
 <p>May be called again at any time to modify the view's configuration.</p>
 
-#### Request
+#### Request {#View.SetConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -83,7 +114,7 @@ View's client should set the configuration prior to calling
 
 
 ## ViewProvider {#ViewProvider}
-*Defined in [fuchsia.ui.app/view_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_provider.fidl;l=22)*
+*Defined in [fuchsia.ui.app/view_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_provider.fidl;l=21)*
 
 <p>ViewProvider is the standard mechanism for two modules to each obtain half
 of a shared eventpair token.  The shared token is a capability allowing the
@@ -112,7 +143,7 @@ cannot be a child of anything.</p>
 <p>Modules can use these mechanisms to establish a distributed,
 inter-process scene graph.</p>
 
-#### Request
+#### Request {#ViewProvider.CreateView_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -147,7 +178,7 @@ which will allow clients to track the view (e.g., in a focus chain update).</p>
 <p><code>view_ref_control</code> must not have the ZX_RIGHT_DUPLICATE set, or view creation
 will fail.</p>
 
-#### Request
+#### Request {#ViewProvider.CreateViewWithViewRef_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -173,8 +204,8 @@ will fail.</p>
 
 ## **STRUCTS**
 
-### ViewConfig {#ViewConfig}
-*Defined in [fuchsia.ui.app/view_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_config.fidl;l=13)*
+### ViewConfig  {#ViewConfig data-text="ViewConfig"}
+*Defined in [fuchsia.ui.app/view_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_config.fidl;l=11)*
 
 <p>Collection of properties that provide affect the rendering of a view's
 contents. This might include internationalization settings, font scaling,

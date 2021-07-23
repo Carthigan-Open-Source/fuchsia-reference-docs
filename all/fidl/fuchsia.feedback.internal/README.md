@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.feedback.internal
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## CrashReportsDirectoryMigrator {#CrashReportsDirectoryMigrator}
-*Defined in [fuchsia.feedback.internal/directory_migrator.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/feedback/fidl/directory_migrator.internal.fidl;l=37)*
+*Defined in [fuchsia.feedback.internal/directory_migrator.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/feedback/fidl/directory_migrator.internal.fidl;l=38)*
 
 <p>Protocol for getting handles to &quot;/data&quot; and &quot;/cache&quot; of crash_reports.cmx.</p>
 
 ### GetDirectories {#CrashReportsDirectoryMigrator.GetDirectories}
 
 
-#### Request
+#### Request {#CrashReportsDirectoryMigrator.GetDirectories_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#CrashReportsDirectoryMigrator.GetDirectories_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -35,7 +37,7 @@
         </tr></table>
 
 ## DirectoryMigrator {#DirectoryMigrator}
-*Defined in [fuchsia.feedback.internal/directory_migrator.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/feedback/fidl/directory_migrator.internal.fidl;l=25)*
+*Defined in [fuchsia.feedback.internal/directory_migrator.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/feedback/fidl/directory_migrator.internal.fidl;l=23)*
 
 <p>Protocol a Feedback protocol can compose so the serving component can expose handles to its
 &quot;/data&quot; and &quot;/cache&quot; for the explicit purpose of migrating data. The returned handles will have
@@ -52,13 +54,13 @@ and will be deleted after the merge has completed.</p>
 ### GetDirectories {#DirectoryMigrator.GetDirectories}
 
 
-#### Request
+#### Request {#DirectoryMigrator.GetDirectories_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DirectoryMigrator.GetDirectories_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -74,20 +76,20 @@ and will be deleted after the merge has completed.</p>
         </tr></table>
 
 ## FeedbackDataDirectoryMigrator {#FeedbackDataDirectoryMigrator}
-*Defined in [fuchsia.feedback.internal/directory_migrator.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/feedback/fidl/directory_migrator.internal.fidl;l=31)*
+*Defined in [fuchsia.feedback.internal/directory_migrator.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/feedback/fidl/directory_migrator.internal.fidl;l=32)*
 
 <p>Protocol for getting handles to &quot;/data&quot; and &quot;/cache&quot; of feedback_data.cmx.</p>
 
 ### GetDirectories {#FeedbackDataDirectoryMigrator.GetDirectories}
 
 
-#### Request
+#### Request {#FeedbackDataDirectoryMigrator.GetDirectories_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#FeedbackDataDirectoryMigrator.GetDirectories_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -103,20 +105,20 @@ and will be deleted after the merge has completed.</p>
         </tr></table>
 
 ## LastRebootDirectoryMigrator {#LastRebootDirectoryMigrator}
-*Defined in [fuchsia.feedback.internal/directory_migrator.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/feedback/fidl/directory_migrator.internal.fidl;l=43)*
+*Defined in [fuchsia.feedback.internal/directory_migrator.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/feedback/fidl/directory_migrator.internal.fidl;l=44)*
 
 <p>Protocol for getting handles to &quot;/data&quot; and &quot;/cache&quot; of last_reboot.cm.</p>
 
 ### GetDirectories {#LastRebootDirectoryMigrator.GetDirectories}
 
 
-#### Request
+#### Request {#LastRebootDirectoryMigrator.GetDirectories_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#LastRebootDirectoryMigrator.GetDirectories_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

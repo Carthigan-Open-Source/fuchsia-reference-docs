@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # llcpptest.flexible.test
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ReceiveFlexibleEnvelope {#ReceiveFlexibleEnvelope}
-*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=24)*
+*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=22)*
 
 <p>The server will be implemented manually to purposefully return xunion/tables
 with an unknown ordinal.</p>
@@ -16,13 +18,13 @@ with an unknown ordinal.</p>
 <p>Receive a table with an unknown ordinal (suppose coming from a newer
 server) which contains more bytes than the current max message size.</p>
 
-#### Request
+#### Request {#ReceiveFlexibleEnvelope.GetUnknownTableMoreBytes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ReceiveFlexibleEnvelope.GetUnknownTableMoreBytes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -38,13 +40,13 @@ server) which contains more bytes than the current max message size.</p>
 server) which contains more handles than the current max message handle
 count.</p>
 
-#### Request
+#### Request {#ReceiveFlexibleEnvelope.GetUnknownTableMoreHandles_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ReceiveFlexibleEnvelope.GetUnknownTableMoreHandles_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -59,13 +61,13 @@ count.</p>
 <p>Receive a xunion with an unknown ordinal (suppose coming from a newer
 server) which contains more bytes than the current max message size.</p>
 
-#### Request
+#### Request {#ReceiveFlexibleEnvelope.GetUnknownXUnionMoreBytes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ReceiveFlexibleEnvelope.GetUnknownXUnionMoreBytes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -81,13 +83,13 @@ server) which contains more bytes than the current max message size.</p>
 server) which contains more handles than the current max message handle
 count.</p>
 
-#### Request
+#### Request {#ReceiveFlexibleEnvelope.GetUnknownXUnionMoreHandles_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ReceiveFlexibleEnvelope.GetUnknownXUnionMoreHandles_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -98,7 +100,7 @@ count.</p>
         </tr></table>
 
 ## ReceiveStrictEnvelope {#ReceiveStrictEnvelope}
-*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=57)*
+*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=63)*
 
 <p>Test that the response to GetBoundedXUnion could be allocated on the stack,
 while that to GetUnboundedXUnion is allocated on the heap, through
@@ -107,13 +109,13 @@ compile-time assertions.</p>
 ### GetBoundedXUnion {#ReceiveStrictEnvelope.GetBoundedXUnion}
 
 
-#### Request
+#### Request {#ReceiveStrictEnvelope.GetBoundedXUnion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ReceiveStrictEnvelope.GetBoundedXUnion_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -126,13 +128,13 @@ compile-time assertions.</p>
 ### GetUnboundedXUnion {#ReceiveStrictEnvelope.GetUnboundedXUnion}
 
 
-#### Request
+#### Request {#ReceiveStrictEnvelope.GetUnboundedXUnion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ReceiveStrictEnvelope.GetUnboundedXUnion_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -152,10 +154,10 @@ compile-time assertions.</p>
 
 ## **TABLES**
 
-### FlexibleTable {#FlexibleTable}
+### FlexibleTable [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FlexibleTable data-text="FlexibleTable"}
 
 
-*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=17)*
+*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=15)*
 
 <p>Only one of the fields will be set by the server. This allows
 the transaction to infer which field is present. See flexible_test.cc.</p>
@@ -183,8 +185,8 @@ the transaction to infer which field is present. See flexible_test.cc.</p>
 
 ## **UNIONS**
 
-### FlexibleXUnion {#FlexibleXUnion}
-*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=10)*
+### FlexibleXUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FlexibleXUnion data-text="FlexibleXUnion"}
+*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=8)*
 
 
 <table>
@@ -202,8 +204,8 @@ the transaction to infer which field is present. See flexible_test.cc.</p>
             <td></td>
         </tr></table>
 
-### StrictBoundedXUnion {#StrictBoundedXUnion}
-*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=44)*
+### StrictBoundedXUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StrictBoundedXUnion data-text="StrictBoundedXUnion"}
+*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=50)*
 
 
 <table>
@@ -215,8 +217,8 @@ the transaction to infer which field is present. See flexible_test.cc.</p>
             <td></td>
         </tr></table>
 
-### StrictUnboundedXUnion {#StrictUnboundedXUnion}
-*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=48)*
+### StrictUnboundedXUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StrictUnboundedXUnion data-text="StrictUnboundedXUnion"}
+*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=54)*
 
 
 <table>

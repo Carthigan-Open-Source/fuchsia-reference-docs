@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.pointer.augment
@@ -42,7 +44,7 @@ would be reasonable to mint a new augmentation.</li>
 ## **PROTOCOLS**
 
 ## GlobalMouse {#GlobalMouse}
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=64)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=62)*
 
 <p>A method for a client to receive view-global visibility for mouse behavior.</p>
 <ul>
@@ -57,7 +59,7 @@ consumed, and <code>augmented</code> is returned for the client's use. Otherwise
 the <code>error</code> carries back <code>original</code> for the client's use, and
 <code>augmented</code> is null.</p>
 
-#### Request
+#### Request {#GlobalMouse.Upgrade_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -68,7 +70,7 @@ the <code>error</code> carries back <code>original</code> for the client's use, 
         </tr></table>
 
 
-#### Response
+#### Response {#GlobalMouse.Upgrade_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -84,7 +86,7 @@ the <code>error</code> carries back <code>original</code> for the client's use, 
         </tr></table>
 
 ## LocalHit {#LocalHit}
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=113)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=118)*
 
 <p>A method for a client to upgrade its touch event protocol to additionally
 receive local-hit data for touch events.</p>
@@ -97,7 +99,7 @@ consumed, and <code>augmented</code> is returned for the client's use. Otherwise
 the <code>error</code> carries back <code>original</code> for the client's use, and
 <code>augmented</code> is null.</p>
 
-#### Request
+#### Request {#LocalHit.Upgrade_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -108,7 +110,7 @@ the <code>error</code> carries back <code>original</code> for the client's use, 
         </tr></table>
 
 
-#### Response
+#### Response {#LocalHit.Upgrade_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -124,7 +126,7 @@ the <code>error</code> carries back <code>original</code> for the client's use, 
         </tr></table>
 
 ## MouseSourceWithGlobalMouse {#MouseSourceWithGlobalMouse}
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=77)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=80)*
 
 <p>Like <a class='link' href='#fuchsia.ui.pointer.MouseSource'>fuchsia.ui.pointer.MouseSource</a>, but with additional information
 about the global position of mouse events, and otherwise identical in
@@ -136,13 +138,13 @@ information.</p>
 <p>Identical usage to <a class='link' href='#fuchsia.ui.pointer.MouseSource.Watch'>fuchsia.ui.pointer.MouseSource.Watch</a>, but with
 augmented data.</p>
 
-#### Request
+#### Request {#MouseSourceWithGlobalMouse.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#MouseSourceWithGlobalMouse.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -153,7 +155,7 @@ augmented data.</p>
         </tr></table>
 
 ## TouchSourceWithLocalHit {#TouchSourceWithLocalHit}
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=126)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=136)*
 
 <p>Like <a class='link' href='#fuchsia.ui.pointer.TouchSource'>fuchsia.ui.pointer.TouchSource</a>, but with additional information
 about the local-hit position of touch events, and otherwise identical in
@@ -164,7 +166,7 @@ information.</p>
 
 <p>Identical usage to <a class='link' href='#fuchsia.ui.pointer.TouchSource.UpdateResponse'>fuchsia.ui.pointer.TouchSource.UpdateResponse</a>.</p>
 
-#### Request
+#### Request {#TouchSourceWithLocalHit.UpdateResponse_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -180,7 +182,7 @@ information.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TouchSourceWithLocalHit.UpdateResponse_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -190,7 +192,7 @@ information.</p>
 <p>Identical usage to <a class='link' href='#fuchsia.ui.pointer.TouchSource.Watch'>fuchsia.ui.pointer.TouchSource.Watch</a>, but with
 augmented data.</p>
 
-#### Request
+#### Request {#TouchSourceWithLocalHit.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -201,7 +203,7 @@ augmented data.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TouchSourceWithLocalHit.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -215,8 +217,8 @@ augmented data.</p>
 
 ## **STRUCTS**
 
-### ErrorForGlobalMouse {#ErrorForGlobalMouse}
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=54)*
+### ErrorForGlobalMouse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ErrorForGlobalMouse data-text="ErrorForGlobalMouse"}
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=52)*
 
 <p>Abnormal return for global mouse.</p>
 
@@ -241,8 +243,8 @@ augmented data.</p>
         </tr>
 </table>
 
-### ErrorForLocalHit {#ErrorForLocalHit}
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=103)*
+### ErrorForLocalHit [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ErrorForLocalHit data-text="ErrorForLocalHit"}
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=108)*
 
 
 
@@ -266,8 +268,8 @@ augmented data.</p>
         </tr>
 </table>
 
-### TouchEventWithLocalHit {#TouchEventWithLocalHit}
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=145)*
+### TouchEventWithLocalHit  {#TouchEventWithLocalHit data-text="TouchEventWithLocalHit"}
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=162)*
 
 <p>An augmentation of <a class='link' href='#fuchsia.ui.pointer.TouchEvent'>fuchsia.ui.pointer.TouchEvent</a> to provide local-hit
 data for a touch event.</p>
@@ -310,10 +312,10 @@ the coordinate space for <code>local_viewref_koid</code>.</p>
 
 ## **ENUMS**
 
-### ErrorReason {#ErrorReason}
+### ErrorReason [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ErrorReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=46)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=44)*
 
 <p>Abnormal conditions for augmentation protocols.</p>
 
@@ -330,10 +332,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### MouseEventWithGlobalMouse {#MouseEventWithGlobalMouse}
+### MouseEventWithGlobalMouse  {#MouseEventWithGlobalMouse data-text="MouseEventWithGlobalMouse"}
 
 
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=86)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=91)*
 
 <p>An augmentation of <a class='link' href='#fuchsia.ui.pointer.MouseEvent'>fuchsia.ui.pointer.MouseEvent</a> to provide view-global
 visibility for mouse behavior.</p>
@@ -385,7 +387,7 @@ the client's view.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Point2">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=136">Point2</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=153">Point2</a></td>
             <td>
                 <code>array</code>[<code>2</code>]</td>
             <td><p>A floating point two-dimensional point.</p>

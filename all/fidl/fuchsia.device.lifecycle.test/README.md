@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.device.lifecycle.test
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Lifecycle {#Lifecycle}
-*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=34)*
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=47)*
 
 
 ### OnChildPreRelease {#Lifecycle.OnChildPreRelease}
@@ -15,7 +17,7 @@
 
 
 
-#### Response
+#### Response {#Lifecycle.OnChildPreRelease_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -26,7 +28,7 @@
         </tr></table>
 
 ## TestDevice {#TestDevice}
-*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=10)*
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=8)*
 
 
 ### AddChild {#TestDevice.AddChild}
@@ -35,7 +37,7 @@
 |complete_init| specifies whether the init hook should be replied to immediately,
 or completed later by the caller with |CompleteChildInit|.</p>
 
-#### Request
+#### Request {#TestDevice.AddChild_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -51,7 +53,7 @@ or completed later by the caller with |CompleteChildInit|.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TestDevice.AddChild_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -66,7 +68,7 @@ or completed later by the caller with |CompleteChildInit|.</p>
 <p>Asynchronously removes a child device.
 The remove must be completed with CompleteUnbind.</p>
 
-#### Request
+#### Request {#TestDevice.AsyncRemoveChild_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -77,7 +79,7 @@ The remove must be completed with CompleteUnbind.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TestDevice.AsyncRemoveChild_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -92,7 +94,7 @@ The remove must be completed with CompleteUnbind.</p>
 <p>Replies to the child init hook.
 Returns an error if the child has no pending init.</p>
 
-#### Request
+#### Request {#TestDevice.CompleteChildInit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -103,7 +105,7 @@ Returns an error if the child has no pending init.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TestDevice.CompleteChildInit_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -117,7 +119,7 @@ Returns an error if the child has no pending init.</p>
 
 <p>Finishes an unbind started by AsyncRemoveChild.</p>
 
-#### Request
+#### Request {#TestDevice.CompleteUnbind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -128,7 +130,7 @@ Returns an error if the child has no pending init.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TestDevice.CompleteUnbind_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -142,7 +144,7 @@ Returns an error if the child has no pending init.</p>
 
 <p>Removes the child device of the given |id|.</p>
 
-#### Request
+#### Request {#TestDevice.RemoveChild_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -153,7 +155,7 @@ Returns an error if the child has no pending init.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TestDevice.RemoveChild_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -167,7 +169,7 @@ Returns an error if the child has no pending init.</p>
 
 <p>Registers the client for device lifecycle events.</p>
 
-#### Request
+#### Request {#TestDevice.SubscribeToLifecycle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -178,7 +180,7 @@ Returns an error if the child has no pending init.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TestDevice.SubscribeToLifecycle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -192,8 +194,8 @@ Returns an error if the child has no pending init.</p>
 
 ## **STRUCTS**
 
-### TestDevice_AddChild_Response {#TestDevice_AddChild_Response}
-*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=14)*
+### TestDevice_AddChild_Response  {#TestDevice_AddChild_Response data-text="TestDevice_AddChild_Response"}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=15)*
 
 
 
@@ -208,44 +210,44 @@ Returns an error if the child has no pending init.</p>
         </tr>
 </table>
 
-### TestDevice_AsyncRemoveChild_Response {#TestDevice_AsyncRemoveChild_Response}
-*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=21)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### TestDevice_CompleteChildInit_Response {#TestDevice_CompleteChildInit_Response}
-*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=25)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### TestDevice_CompleteUnbind_Response {#TestDevice_CompleteUnbind_Response}
-*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=31)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### TestDevice_RemoveChild_Response {#TestDevice_RemoveChild_Response}
-*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=17)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### TestDevice_SubscribeToLifecycle_Response {#TestDevice_SubscribeToLifecycle_Response}
+### TestDevice_AsyncRemoveChild_Response  {#TestDevice_AsyncRemoveChild_Response data-text="TestDevice_AsyncRemoveChild_Response"}
 *Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=28)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### TestDevice_CompleteChildInit_Response  {#TestDevice_CompleteChildInit_Response data-text="TestDevice_CompleteChildInit_Response"}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=34)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### TestDevice_CompleteUnbind_Response  {#TestDevice_CompleteUnbind_Response data-text="TestDevice_CompleteUnbind_Response"}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=44)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### TestDevice_RemoveChild_Response  {#TestDevice_RemoveChild_Response data-text="TestDevice_RemoveChild_Response"}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=22)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### TestDevice_SubscribeToLifecycle_Response  {#TestDevice_SubscribeToLifecycle_Response data-text="TestDevice_SubscribeToLifecycle_Response"}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=39)*
 
 
 
@@ -261,8 +263,8 @@ Returns an error if the child has no pending init.</p>
 
 ## **UNIONS**
 
-### TestDevice_AddChild_Result {#TestDevice_AddChild_Result}
-*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=14)*
+### TestDevice_AddChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestDevice_AddChild_Result data-text="TestDevice_AddChild_Result"}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=15)*
 
 
 <table>
@@ -280,8 +282,8 @@ Returns an error if the child has no pending init.</p>
             <td></td>
         </tr></table>
 
-### TestDevice_AsyncRemoveChild_Result {#TestDevice_AsyncRemoveChild_Result}
-*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=21)*
+### TestDevice_AsyncRemoveChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestDevice_AsyncRemoveChild_Result data-text="TestDevice_AsyncRemoveChild_Result"}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=28)*
 
 
 <table>
@@ -299,8 +301,8 @@ Returns an error if the child has no pending init.</p>
             <td></td>
         </tr></table>
 
-### TestDevice_CompleteChildInit_Result {#TestDevice_CompleteChildInit_Result}
-*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=25)*
+### TestDevice_CompleteChildInit_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestDevice_CompleteChildInit_Result data-text="TestDevice_CompleteChildInit_Result"}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=34)*
 
 
 <table>
@@ -318,8 +320,8 @@ Returns an error if the child has no pending init.</p>
             <td></td>
         </tr></table>
 
-### TestDevice_CompleteUnbind_Result {#TestDevice_CompleteUnbind_Result}
-*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=31)*
+### TestDevice_CompleteUnbind_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestDevice_CompleteUnbind_Result data-text="TestDevice_CompleteUnbind_Result"}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=44)*
 
 
 <table>
@@ -337,8 +339,8 @@ Returns an error if the child has no pending init.</p>
             <td></td>
         </tr></table>
 
-### TestDevice_RemoveChild_Result {#TestDevice_RemoveChild_Result}
-*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=17)*
+### TestDevice_RemoveChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestDevice_RemoveChild_Result data-text="TestDevice_RemoveChild_Result"}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=22)*
 
 
 <table>
@@ -356,8 +358,8 @@ Returns an error if the child has no pending init.</p>
             <td></td>
         </tr></table>
 
-### TestDevice_SubscribeToLifecycle_Result {#TestDevice_SubscribeToLifecycle_Result}
-*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=28)*
+### TestDevice_SubscribeToLifecycle_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestDevice_SubscribeToLifecycle_Result data-text="TestDevice_SubscribeToLifecycle_Result"}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=39)*
 
 
 <table>

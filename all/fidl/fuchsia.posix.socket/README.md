@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.posix.socket
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## BaseSocket {#BaseSocket}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=39)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=31)*
 
 <p>A network socket.</p>
 <p>Once a socket has been retrieved from a <code>Provider</code>, this interface is then used to further
@@ -21,7 +23,7 @@ and clients that couple directly to this protocol will make those changes more d
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_ADD_MEMBERSHIP</code></p>
 
-#### Request
+#### Request {#BaseSocket.AddIpMembership_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -32,7 +34,7 @@ and clients that couple directly to this protocol will make those changes more d
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.AddIpMembership_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -46,7 +48,7 @@ and clients that couple directly to this protocol will make those changes more d
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_ADD_MEMBERSHIP</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.AddIpv6Membership_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -57,7 +59,7 @@ and clients that couple directly to this protocol will make those changes more d
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.AddIpv6Membership_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -71,7 +73,7 @@ and clients that couple directly to this protocol will make those changes more d
 
 <p>Sets the local address used for the socket.</p>
 
-#### Request
+#### Request {#BaseSocket.Bind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -82,7 +84,7 @@ and clients that couple directly to this protocol will make those changes more d
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.Bind_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -112,7 +114,7 @@ Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.Clone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -134,13 +136,13 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#BaseSocket.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.Close_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -154,7 +156,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 <p>Initiates a connection to a remote address.</p>
 
-#### Request
+#### Request {#BaseSocket.Connect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -165,7 +167,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.Connect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -181,13 +183,13 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#BaseSocket.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.Describe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -201,13 +203,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Clears connection information from this socket.</p>
 
-#### Request
+#### Request {#BaseSocket.Disconnect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.Disconnect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -221,7 +223,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_DROP_MEMBERSHIP</code></p>
 
-#### Request
+#### Request {#BaseSocket.DropIpMembership_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -232,7 +234,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.DropIpMembership_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -246,7 +248,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_DROP_MEMBERSHIP</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.DropIpv6Membership_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -257,7 +259,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.DropIpv6Membership_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -271,13 +273,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_ACCEPTCONN</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetAcceptConn_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetAcceptConn_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -292,13 +294,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#BaseSocket.GetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetAttr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -317,13 +319,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_BINDTODEVICE</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetBindToDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetBindToDevice_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -337,13 +339,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_BROADCAST</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetBroadcast_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetBroadcast_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -358,13 +360,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_ERROR</code>.
 Returns the last error if there is an error set on the socket.</p>
 
-#### Request
+#### Request {#BaseSocket.GetError_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetError_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -378,13 +380,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_IF</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetIpMulticastInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetIpMulticastInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -398,13 +400,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_LOOP</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetIpMulticastLoopback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetIpMulticastLoopback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -418,13 +420,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_TTL</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetIpMulticastTtl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetIpMulticastTtl_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -438,13 +440,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_PKTINFO</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetIpPacketInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetIpPacketInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -458,13 +460,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_RECVTOS</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetIpReceiveTypeOfService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetIpReceiveTypeOfService_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -478,13 +480,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_TTL</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetIpTtl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetIpTtl_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -498,13 +500,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_TOS</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetIpTypeOfService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetIpTypeOfService_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -518,13 +520,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_HOPS</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetIpv6MulticastHops_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetIpv6MulticastHops_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -538,13 +540,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_IF</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetIpv6MulticastInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetIpv6MulticastInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -558,13 +560,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_LOOP</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetIpv6MulticastLoopback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetIpv6MulticastLoopback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -578,13 +580,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_V6ONLY</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetIpv6Only_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetIpv6Only_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -598,13 +600,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_RECVTCLASS</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetIpv6ReceiveTrafficClass_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetIpv6ReceiveTrafficClass_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -618,13 +620,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_TCLASS</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetIpv6TrafficClass_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetIpv6TrafficClass_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -638,13 +640,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_KEEPALIVE</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetKeepAlive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetKeepAlive_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -658,13 +660,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_LINGER</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetLinger_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetLinger_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -678,13 +680,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_NO_CHECK</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetNoCheck_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetNoCheck_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -698,13 +700,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_OOBINLINE</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetOutOfBandInline_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetOutOfBandInline_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -718,13 +720,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Retrieves the remote socket address.</p>
 
-#### Request
+#### Request {#BaseSocket.GetPeerName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetPeerName_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -738,13 +740,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_RCVBUF</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetReceiveBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetReceiveBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -758,13 +760,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEADDR</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetReuseAddress_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetReuseAddress_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -778,13 +780,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetReusePort_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetReusePort_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -798,13 +800,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_SNDBUF</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetSendBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetSendBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -818,13 +820,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Retrieves the local socket address.</p>
 
-#### Request
+#### Request {#BaseSocket.GetSockName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetSockName_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -838,13 +840,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_TIMESTAMP</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.GetTimestamp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.GetTimestamp_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -861,13 +863,13 @@ Returns the last error if there is an error set on the socket.</p>
 This method has the same functionality as GetFlags for File and is
 meant as an in-progress replacement.</p>
 
-#### Request
+#### Request {#BaseSocket.NodeGetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.NodeGetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -893,7 +895,7 @@ Supported flags which can be turned on / off:</p>
 This method has the same functionality as SetFlags for File and is
 meant as an in-progress replacement.</p>
 
-#### Request
+#### Request {#BaseSocket.NodeSetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -904,7 +906,7 @@ meant as an in-progress replacement.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.NodeSetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -923,7 +925,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-#### Response
+#### Response {#BaseSocket.OnOpen_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -945,7 +947,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -961,7 +963,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetAttr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -975,18 +977,18 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_BINDTODEVICE</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetBindToDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>value</code></td>
             <td>
-                <code><a class='link' href='#interface_name'>interface_name</a></code>
+                <code><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#name'>name</a></code>
             </td>
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetBindToDevice_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1000,7 +1002,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_BROADCAST</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetBroadcast_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1011,7 +1013,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetBroadcast_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1025,7 +1027,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_IF</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetIpMulticastInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1041,7 +1043,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetIpMulticastInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1055,7 +1057,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_LOOP</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetIpMulticastLoopback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1066,7 +1068,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetIpMulticastLoopback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1080,7 +1082,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_TTL</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetIpMulticastTtl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1091,7 +1093,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetIpMulticastTtl_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1105,7 +1107,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_PKTINFO</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetIpPacketInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1116,7 +1118,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetIpPacketInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1130,7 +1132,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_RECVTOS</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetIpReceiveTypeOfService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1141,7 +1143,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetIpReceiveTypeOfService_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1155,7 +1157,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_TTL</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetIpTtl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1166,7 +1168,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetIpTtl_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1180,7 +1182,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_TOS</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetIpTypeOfService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1191,7 +1193,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetIpTypeOfService_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1205,7 +1207,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_HOPS</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetIpv6MulticastHops_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1216,7 +1218,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetIpv6MulticastHops_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1230,7 +1232,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_IF</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetIpv6MulticastInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1241,7 +1243,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetIpv6MulticastInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1255,7 +1257,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_LOOP</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetIpv6MulticastLoopback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1266,7 +1268,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetIpv6MulticastLoopback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1280,7 +1282,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_V6ONLY</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetIpv6Only_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1291,7 +1293,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetIpv6Only_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1305,7 +1307,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_RECVTCLASS</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetIpv6ReceiveTrafficClass_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1316,7 +1318,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetIpv6ReceiveTrafficClass_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1330,7 +1332,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_TCLASS</code></p>
 
-#### Request
+#### Request {#BaseSocket.SetIpv6TrafficClass_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1341,7 +1343,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetIpv6TrafficClass_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1355,7 +1357,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_KEEPALIVE</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetKeepAlive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1366,7 +1368,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetKeepAlive_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1380,7 +1382,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_LINGER</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetLinger_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1396,7 +1398,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetLinger_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1410,7 +1412,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_NO_CHECK</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetNoCheck_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1421,7 +1423,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetNoCheck_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1435,7 +1437,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_OOBINLINE</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetOutOfBandInline_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1446,7 +1448,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetOutOfBandInline_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1460,7 +1462,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_RCVBUF</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetReceiveBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1471,7 +1473,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetReceiveBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1485,7 +1487,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEADDR</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetReuseAddress_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1496,7 +1498,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetReuseAddress_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1510,7 +1512,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetReusePort_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1521,7 +1523,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetReusePort_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1535,7 +1537,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_SNDBUF</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetSendBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1546,7 +1548,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetSendBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1560,7 +1562,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_TIMESTAMP</code>.</p>
 
-#### Request
+#### Request {#BaseSocket.SetTimestamp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1571,7 +1573,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.SetTimestamp_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1585,7 +1587,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Shuts down part of the socket.</p>
 
-#### Request
+#### Request {#BaseSocket.Shutdown2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1596,7 +1598,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#BaseSocket.Shutdown2_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1611,13 +1613,13 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#BaseSocket.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BaseSocket.Sync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1628,7 +1630,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ## DatagramSocket {#DatagramSocket}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=277)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=385)*
 
 <p>A datagram socket.</p>
 <p>This type's <a class='link' href='../fuchsia.io.Node/'>fuchsia.io.Node</a>/<a class='link' href='../fuchsia.io.Node/#Describe'>Describe</a> method returns an eventpair which is used to signal
@@ -1639,7 +1641,7 @@ additional information about the state of the socket such as readiness or shutdo
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_ADD_MEMBERSHIP</code></p>
 
-#### Request
+#### Request {#DatagramSocket.AddIpMembership_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1650,7 +1652,7 @@ additional information about the state of the socket such as readiness or shutdo
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.AddIpMembership_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1664,7 +1666,7 @@ additional information about the state of the socket such as readiness or shutdo
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_ADD_MEMBERSHIP</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.AddIpv6Membership_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1675,7 +1677,7 @@ additional information about the state of the socket such as readiness or shutdo
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.AddIpv6Membership_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1689,7 +1691,7 @@ additional information about the state of the socket such as readiness or shutdo
 
 <p>Sets the local address used for the socket.</p>
 
-#### Request
+#### Request {#DatagramSocket.Bind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1700,7 +1702,7 @@ additional information about the state of the socket such as readiness or shutdo
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.Bind_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1730,7 +1732,7 @@ Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.Clone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1752,13 +1754,13 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#DatagramSocket.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.Close_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1772,7 +1774,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 <p>Initiates a connection to a remote address.</p>
 
-#### Request
+#### Request {#DatagramSocket.Connect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1783,7 +1785,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.Connect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1799,13 +1801,13 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#DatagramSocket.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.Describe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1819,13 +1821,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Clears connection information from this socket.</p>
 
-#### Request
+#### Request {#DatagramSocket.Disconnect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.Disconnect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1839,7 +1841,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_DROP_MEMBERSHIP</code></p>
 
-#### Request
+#### Request {#DatagramSocket.DropIpMembership_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1850,7 +1852,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.DropIpMembership_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1864,7 +1866,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_DROP_MEMBERSHIP</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.DropIpv6Membership_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1875,7 +1877,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.DropIpv6Membership_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1889,13 +1891,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_ACCEPTCONN</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetAcceptConn_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetAcceptConn_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1910,13 +1912,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetAttr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1935,13 +1937,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_BINDTODEVICE</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetBindToDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetBindToDevice_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1955,13 +1957,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_BROADCAST</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetBroadcast_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetBroadcast_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1976,13 +1978,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_ERROR</code>.
 Returns the last error if there is an error set on the socket.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetError_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetError_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1996,13 +1998,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Retrieves creation information from the socket.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2016,13 +2018,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_IF</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetIpMulticastInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetIpMulticastInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2036,13 +2038,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_LOOP</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetIpMulticastLoopback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetIpMulticastLoopback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2056,13 +2058,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_TTL</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetIpMulticastTtl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetIpMulticastTtl_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2076,13 +2078,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_PKTINFO</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetIpPacketInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetIpPacketInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2096,13 +2098,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_RECVTOS</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetIpReceiveTypeOfService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetIpReceiveTypeOfService_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2116,13 +2118,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_TTL</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetIpTtl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetIpTtl_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2136,13 +2138,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_TOS</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetIpTypeOfService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetIpTypeOfService_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2156,13 +2158,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_HOPS</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetIpv6MulticastHops_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetIpv6MulticastHops_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2176,13 +2178,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_IF</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetIpv6MulticastInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetIpv6MulticastInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2196,13 +2198,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_LOOP</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetIpv6MulticastLoopback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetIpv6MulticastLoopback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2216,13 +2218,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_V6ONLY</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetIpv6Only_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetIpv6Only_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2236,13 +2238,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_RECVTCLASS</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetIpv6ReceiveTrafficClass_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetIpv6ReceiveTrafficClass_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2256,13 +2258,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_TCLASS</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetIpv6TrafficClass_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetIpv6TrafficClass_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2276,13 +2278,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_KEEPALIVE</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetKeepAlive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetKeepAlive_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2296,13 +2298,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_LINGER</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetLinger_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetLinger_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2316,13 +2318,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_NO_CHECK</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetNoCheck_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetNoCheck_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2336,13 +2338,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_OOBINLINE</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetOutOfBandInline_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetOutOfBandInline_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2356,13 +2358,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Retrieves the remote socket address.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetPeerName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetPeerName_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2376,13 +2378,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_RCVBUF</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetReceiveBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetReceiveBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2396,13 +2398,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEADDR</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetReuseAddress_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetReuseAddress_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2416,13 +2418,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetReusePort_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetReusePort_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2436,13 +2438,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_SNDBUF</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetSendBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetSendBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2456,13 +2458,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Retrieves the local socket address.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetSockName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetSockName_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2476,13 +2478,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_TIMESTAMP</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.GetTimestamp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.GetTimestamp_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2499,13 +2501,13 @@ Returns the last error if there is an error set on the socket.</p>
 This method has the same functionality as GetFlags for File and is
 meant as an in-progress replacement.</p>
 
-#### Request
+#### Request {#DatagramSocket.NodeGetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.NodeGetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2531,7 +2533,7 @@ Supported flags which can be turned on / off:</p>
 This method has the same functionality as SetFlags for File and is
 meant as an in-progress replacement.</p>
 
-#### Request
+#### Request {#DatagramSocket.NodeSetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2542,7 +2544,7 @@ meant as an in-progress replacement.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.NodeSetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2561,7 +2563,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-#### Response
+#### Response {#DatagramSocket.OnOpen_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2580,7 +2582,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Receives a message from the socket.</p>
 
-#### Request
+#### Request {#DatagramSocket.RecvMsg_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2606,7 +2608,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.RecvMsg_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2620,7 +2622,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Sends a message on the socket.</p>
 
-#### Request
+#### Request {#DatagramSocket.SendMsg_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2646,7 +2648,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SendMsg_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2663,7 +2665,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2679,7 +2681,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetAttr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2693,18 +2695,18 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_BINDTODEVICE</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetBindToDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>value</code></td>
             <td>
-                <code><a class='link' href='#interface_name'>interface_name</a></code>
+                <code><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#name'>name</a></code>
             </td>
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetBindToDevice_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2718,7 +2720,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_BROADCAST</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetBroadcast_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2729,7 +2731,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetBroadcast_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2743,7 +2745,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_IF</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetIpMulticastInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2759,7 +2761,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetIpMulticastInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2773,7 +2775,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_LOOP</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetIpMulticastLoopback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2784,7 +2786,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetIpMulticastLoopback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2798,7 +2800,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_TTL</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetIpMulticastTtl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2809,7 +2811,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetIpMulticastTtl_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2823,7 +2825,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_PKTINFO</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetIpPacketInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2834,7 +2836,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetIpPacketInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2848,7 +2850,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_RECVTOS</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetIpReceiveTypeOfService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2859,7 +2861,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetIpReceiveTypeOfService_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2873,7 +2875,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_TTL</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetIpTtl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2884,7 +2886,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetIpTtl_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2898,7 +2900,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_TOS</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetIpTypeOfService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2909,7 +2911,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetIpTypeOfService_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2923,7 +2925,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_HOPS</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetIpv6MulticastHops_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2934,7 +2936,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetIpv6MulticastHops_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2948,7 +2950,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_IF</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetIpv6MulticastInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2959,7 +2961,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetIpv6MulticastInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2973,7 +2975,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_LOOP</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetIpv6MulticastLoopback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2984,7 +2986,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetIpv6MulticastLoopback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2998,7 +3000,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_V6ONLY</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetIpv6Only_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3009,7 +3011,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetIpv6Only_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3023,7 +3025,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_RECVTCLASS</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetIpv6ReceiveTrafficClass_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3034,7 +3036,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetIpv6ReceiveTrafficClass_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3048,7 +3050,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_TCLASS</code></p>
 
-#### Request
+#### Request {#DatagramSocket.SetIpv6TrafficClass_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3059,7 +3061,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetIpv6TrafficClass_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3073,7 +3075,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_KEEPALIVE</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetKeepAlive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3084,7 +3086,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetKeepAlive_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3098,7 +3100,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_LINGER</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetLinger_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3114,7 +3116,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetLinger_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3128,7 +3130,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_NO_CHECK</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetNoCheck_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3139,7 +3141,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetNoCheck_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3153,7 +3155,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_OOBINLINE</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetOutOfBandInline_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3164,7 +3166,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetOutOfBandInline_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3178,7 +3180,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_RCVBUF</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetReceiveBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3189,7 +3191,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetReceiveBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3203,7 +3205,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEADDR</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetReuseAddress_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3214,7 +3216,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetReuseAddress_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3228,7 +3230,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetReusePort_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3239,7 +3241,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetReusePort_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3253,7 +3255,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_SNDBUF</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetSendBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3264,7 +3266,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetSendBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3278,7 +3280,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_TIMESTAMP</code>.</p>
 
-#### Request
+#### Request {#DatagramSocket.SetTimestamp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3289,7 +3291,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.SetTimestamp_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3303,7 +3305,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Shuts down part of the socket.</p>
 
-#### Request
+#### Request {#DatagramSocket.Shutdown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3314,7 +3316,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.Shutdown_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3328,7 +3330,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Shuts down part of the socket.</p>
 
-#### Request
+#### Request {#DatagramSocket.Shutdown2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3339,7 +3341,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#DatagramSocket.Shutdown2_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3354,13 +3356,13 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#DatagramSocket.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DatagramSocket.Sync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3371,7 +3373,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ## Provider {#Provider}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=564)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=758)*
 
 <p>Provider implements the POSIX sockets API.</p>
 
@@ -3379,7 +3381,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Requests a datagram socket with the specified parameters.</p>
 
-#### Request
+#### Request {#Provider.DatagramSocket_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3395,7 +3397,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#Provider.DatagramSocket_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3410,13 +3412,13 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 <p>Requests a list of <a class='link' href='#fuchsia.posix.socket.InterfaceAddresses'>fuchsia.posix.socket.InterfaceAddresses</a>
 describing the network interfaces on the system.</p>
 
-#### Request
+#### Request {#Provider.GetInterfaceAddresses_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Provider.GetInterfaceAddresses_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3431,7 +3433,7 @@ describing the network interfaces on the system.</p>
 <p>Looks up an interface by its index and returns its name. Returns <code>ZX_ERR_NOT_FOUND</code> if the
 specified index doesn't exist.</p>
 
-#### Request
+#### Request {#Provider.InterfaceIndexToName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3442,7 +3444,7 @@ specified index doesn't exist.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Provider.InterfaceIndexToName_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3457,18 +3459,18 @@ specified index doesn't exist.</p>
 <p>Looks up an interface by its name and returns its flags. Returns <code>ZX_ERR_NOT_FOUND</code> if the
 specified name doesn't exist.</p>
 
-#### Request
+#### Request {#Provider.InterfaceNameToFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='#interface_name'>interface_name</a></code>
+                <code><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#name'>name</a></code>
             </td>
         </tr></table>
 
 
-#### Response
+#### Response {#Provider.InterfaceNameToFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3483,18 +3485,18 @@ specified name doesn't exist.</p>
 <p>Looks up an interface by its name and returns its index. Returns <code>ZX_ERR_NOT_FOUND</code> if the
 specified name doesn't exist.</p>
 
-#### Request
+#### Request {#Provider.InterfaceNameToIndex_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='#interface_name'>interface_name</a></code>
+                <code><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#name'>name</a></code>
             </td>
         </tr></table>
 
 
-#### Response
+#### Response {#Provider.InterfaceNameToIndex_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3508,7 +3510,7 @@ specified name doesn't exist.</p>
 
 <p>Requests a stream socket with the specified parameters.</p>
 
-#### Request
+#### Request {#Provider.StreamSocket_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3524,7 +3526,7 @@ specified name doesn't exist.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Provider.StreamSocket_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3535,7 +3537,7 @@ specified name doesn't exist.</p>
         </tr></table>
 
 ## StreamSocket {#StreamSocket}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=302)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=432)*
 
 <p>A stream socket.</p>
 <p>This type's <a class='link' href='../fuchsia.io.Node/'>fuchsia.io.Node</a>/<a class='link' href='../fuchsia.io.Node/#Describe'>Describe</a> method returns a socket which is used to transfer data
@@ -3548,7 +3550,7 @@ listening socket.</p>
 
 <p>Accepts a buffered incoming connection.</p>
 
-#### Request
+#### Request {#StreamSocket.Accept_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3559,7 +3561,7 @@ listening socket.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.Accept_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3573,7 +3575,7 @@ listening socket.</p>
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_ADD_MEMBERSHIP</code></p>
 
-#### Request
+#### Request {#StreamSocket.AddIpMembership_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3584,7 +3586,7 @@ listening socket.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.AddIpMembership_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3598,7 +3600,7 @@ listening socket.</p>
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_ADD_MEMBERSHIP</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.AddIpv6Membership_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3609,7 +3611,7 @@ listening socket.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.AddIpv6Membership_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3623,7 +3625,7 @@ listening socket.</p>
 
 <p>Sets the local address used for the socket.</p>
 
-#### Request
+#### Request {#StreamSocket.Bind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3634,7 +3636,7 @@ listening socket.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.Bind_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3664,7 +3666,7 @@ Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.Clone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3686,13 +3688,13 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#StreamSocket.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.Close_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3706,7 +3708,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 <p>Initiates a connection to a remote address.</p>
 
-#### Request
+#### Request {#StreamSocket.Connect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3717,7 +3719,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.Connect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3733,13 +3735,13 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#StreamSocket.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.Describe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3753,13 +3755,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Clears connection information from this socket.</p>
 
-#### Request
+#### Request {#StreamSocket.Disconnect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.Disconnect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3773,7 +3775,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_DROP_MEMBERSHIP</code></p>
 
-#### Request
+#### Request {#StreamSocket.DropIpMembership_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3784,7 +3786,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.DropIpMembership_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3798,7 +3800,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_DROP_MEMBERSHIP</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.DropIpv6Membership_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3809,7 +3811,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.DropIpv6Membership_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3823,13 +3825,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_ACCEPTCONN</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetAcceptConn_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetAcceptConn_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3844,13 +3846,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#StreamSocket.GetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetAttr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3869,13 +3871,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_BINDTODEVICE</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetBindToDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetBindToDevice_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3889,13 +3891,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_BROADCAST</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetBroadcast_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetBroadcast_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3910,13 +3912,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_ERROR</code>.
 Returns the last error if there is an error set on the socket.</p>
 
-#### Request
+#### Request {#StreamSocket.GetError_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetError_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3930,13 +3932,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Retrieves creation information from the socket.</p>
 
-#### Request
+#### Request {#StreamSocket.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3950,13 +3952,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_IF</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetIpMulticastInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetIpMulticastInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3970,13 +3972,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_LOOP</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetIpMulticastLoopback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetIpMulticastLoopback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -3990,13 +3992,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_TTL</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetIpMulticastTtl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetIpMulticastTtl_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4010,13 +4012,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_PKTINFO</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetIpPacketInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetIpPacketInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4030,13 +4032,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_RECVTOS</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetIpReceiveTypeOfService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetIpReceiveTypeOfService_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4050,13 +4052,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_TTL</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetIpTtl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetIpTtl_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4070,13 +4072,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_TOS</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetIpTypeOfService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetIpTypeOfService_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4090,13 +4092,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_HOPS</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetIpv6MulticastHops_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetIpv6MulticastHops_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4110,13 +4112,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_IF</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetIpv6MulticastInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetIpv6MulticastInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4130,13 +4132,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_LOOP</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetIpv6MulticastLoopback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetIpv6MulticastLoopback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4150,13 +4152,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_V6ONLY</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetIpv6Only_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetIpv6Only_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4170,13 +4172,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_RECVTCLASS</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetIpv6ReceiveTrafficClass_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetIpv6ReceiveTrafficClass_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4190,13 +4192,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_TCLASS</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetIpv6TrafficClass_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetIpv6TrafficClass_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4210,13 +4212,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_KEEPALIVE</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetKeepAlive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetKeepAlive_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4230,13 +4232,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_LINGER</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetLinger_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetLinger_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4250,13 +4252,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_NO_CHECK</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetNoCheck_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetNoCheck_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4270,13 +4272,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_OOBINLINE</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetOutOfBandInline_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetOutOfBandInline_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4290,13 +4292,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Retrieves the remote socket address.</p>
 
-#### Request
+#### Request {#StreamSocket.GetPeerName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetPeerName_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4310,13 +4312,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_RCVBUF</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetReceiveBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetReceiveBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4330,13 +4332,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEADDR</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetReuseAddress_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetReuseAddress_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4350,13 +4352,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetReusePort_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetReusePort_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4370,13 +4372,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_SNDBUF</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetSendBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetSendBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4390,13 +4392,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Retrieves the local socket address.</p>
 
-#### Request
+#### Request {#StreamSocket.GetSockName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetSockName_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4410,13 +4412,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_CONGESTION</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetTcpCongestion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetTcpCongestion_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4430,13 +4432,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_CORK</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetTcpCork_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetTcpCork_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4450,13 +4452,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_DEFER_ACCEPT</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetTcpDeferAccept_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetTcpDeferAccept_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4470,13 +4472,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_INFO</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetTcpInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetTcpInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4490,13 +4492,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_KEEPCNT</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetTcpKeepAliveCount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetTcpKeepAliveCount_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4510,13 +4512,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_KEEPIDLE</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetTcpKeepAliveIdle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetTcpKeepAliveIdle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4530,13 +4532,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_KEEPINTVL</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetTcpKeepAliveInterval_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetTcpKeepAliveInterval_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4550,13 +4552,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_LINGER2</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetTcpLinger_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetTcpLinger_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4570,13 +4572,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_MAXSEG</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetTcpMaxSegment_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetTcpMaxSegment_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4590,13 +4592,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_NODELAY</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetTcpNoDelay_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetTcpNoDelay_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4610,13 +4612,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_QUICKACK</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetTcpQuickAck_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetTcpQuickAck_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4630,13 +4632,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_SYNCNT</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetTcpSynCount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetTcpSynCount_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4650,13 +4652,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_USER_TIMEOUT</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetTcpUserTimeout_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetTcpUserTimeout_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4670,13 +4672,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_WINDOW_CLAMP</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetTcpWindowClamp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetTcpWindowClamp_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4690,13 +4692,13 @@ Returns the last error if there is an error set on the socket.</p>
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_TIMESTAMP</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.GetTimestamp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.GetTimestamp_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4711,7 +4713,7 @@ Returns the last error if there is an error set on the socket.</p>
 <p>Begins listening for new incoming connections. At most <code>backlog</code> connections will be
 buffered.</p>
 
-#### Request
+#### Request {#StreamSocket.Listen_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4722,7 +4724,7 @@ buffered.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.Listen_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4739,13 +4741,13 @@ buffered.</p>
 This method has the same functionality as GetFlags for File and is
 meant as an in-progress replacement.</p>
 
-#### Request
+#### Request {#StreamSocket.NodeGetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.NodeGetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4771,7 +4773,7 @@ Supported flags which can be turned on / off:</p>
 This method has the same functionality as SetFlags for File and is
 meant as an in-progress replacement.</p>
 
-#### Request
+#### Request {#StreamSocket.NodeSetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4782,7 +4784,7 @@ meant as an in-progress replacement.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.NodeSetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4801,7 +4803,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-#### Response
+#### Response {#StreamSocket.OnOpen_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4823,7 +4825,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4839,7 +4841,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetAttr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4853,18 +4855,18 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_BINDTODEVICE</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetBindToDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>value</code></td>
             <td>
-                <code><a class='link' href='#interface_name'>interface_name</a></code>
+                <code><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#name'>name</a></code>
             </td>
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetBindToDevice_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4878,7 +4880,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_BROADCAST</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetBroadcast_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4889,7 +4891,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetBroadcast_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4903,7 +4905,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_IF</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetIpMulticastInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4919,7 +4921,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetIpMulticastInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4933,7 +4935,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_LOOP</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetIpMulticastLoopback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4944,7 +4946,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetIpMulticastLoopback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4958,7 +4960,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_TTL</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetIpMulticastTtl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4969,7 +4971,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetIpMulticastTtl_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4983,7 +4985,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_PKTINFO</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetIpPacketInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4994,7 +4996,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetIpPacketInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5008,7 +5010,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_RECVTOS</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetIpReceiveTypeOfService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5019,7 +5021,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetIpReceiveTypeOfService_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5033,7 +5035,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_TTL</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetIpTtl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5044,7 +5046,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetIpTtl_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5058,7 +5060,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_TOS</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetIpTypeOfService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5069,7 +5071,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetIpTypeOfService_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5083,7 +5085,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_HOPS</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetIpv6MulticastHops_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5094,7 +5096,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetIpv6MulticastHops_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5108,7 +5110,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_IF</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetIpv6MulticastInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5119,7 +5121,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetIpv6MulticastInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5133,7 +5135,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_LOOP</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetIpv6MulticastLoopback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5144,7 +5146,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetIpv6MulticastLoopback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5158,7 +5160,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_V6ONLY</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetIpv6Only_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5169,7 +5171,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetIpv6Only_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5183,7 +5185,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_RECVTCLASS</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetIpv6ReceiveTrafficClass_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5194,7 +5196,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetIpv6ReceiveTrafficClass_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5208,7 +5210,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_TCLASS</code></p>
 
-#### Request
+#### Request {#StreamSocket.SetIpv6TrafficClass_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5219,7 +5221,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetIpv6TrafficClass_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5233,7 +5235,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_KEEPALIVE</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetKeepAlive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5244,7 +5246,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetKeepAlive_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5258,7 +5260,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_LINGER</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetLinger_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5274,7 +5276,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetLinger_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5288,7 +5290,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_NO_CHECK</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetNoCheck_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5299,7 +5301,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetNoCheck_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5313,7 +5315,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_OOBINLINE</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetOutOfBandInline_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5324,7 +5326,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetOutOfBandInline_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5338,7 +5340,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_RCVBUF</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetReceiveBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5349,7 +5351,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetReceiveBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5363,7 +5365,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEADDR</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetReuseAddress_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5374,7 +5376,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetReuseAddress_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5388,7 +5390,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetReusePort_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5399,7 +5401,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetReusePort_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5413,7 +5415,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_SNDBUF</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetSendBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5424,7 +5426,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetSendBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5438,7 +5440,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_CONGESTION</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetTcpCongestion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5449,7 +5451,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetTcpCongestion_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5463,7 +5465,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_CORK</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetTcpCork_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5474,7 +5476,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetTcpCork_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5488,7 +5490,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_DEFER_ACCEPT</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetTcpDeferAccept_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5499,7 +5501,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetTcpDeferAccept_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5513,7 +5515,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_KEEPCNT</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetTcpKeepAliveCount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5524,7 +5526,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetTcpKeepAliveCount_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5538,7 +5540,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_KEEPIDLE</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetTcpKeepAliveIdle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5549,7 +5551,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetTcpKeepAliveIdle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5563,7 +5565,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_KEEPINTVL</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetTcpKeepAliveInterval_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5574,7 +5576,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetTcpKeepAliveInterval_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5588,7 +5590,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_LINGER2</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetTcpLinger_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5599,7 +5601,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetTcpLinger_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5613,7 +5615,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_MAXSEG</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetTcpMaxSegment_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5624,7 +5626,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetTcpMaxSegment_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5638,7 +5640,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_NODELAY</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetTcpNoDelay_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5649,7 +5651,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetTcpNoDelay_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5663,7 +5665,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_QUICKACK</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetTcpQuickAck_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5674,7 +5676,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetTcpQuickAck_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5688,7 +5690,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_SYNCNT</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetTcpSynCount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5699,7 +5701,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetTcpSynCount_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5713,7 +5715,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_USER_TIMEOUT</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetTcpUserTimeout_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5724,7 +5726,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetTcpUserTimeout_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5738,7 +5740,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_WINDOW_CLAMP</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetTcpWindowClamp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5749,7 +5751,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetTcpWindowClamp_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5763,7 +5765,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_TIMESTAMP</code>.</p>
 
-#### Request
+#### Request {#StreamSocket.SetTimestamp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5774,7 +5776,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.SetTimestamp_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5788,7 +5790,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Shuts down part of the socket.</p>
 
-#### Request
+#### Request {#StreamSocket.Shutdown2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5799,7 +5801,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#StreamSocket.Shutdown2_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5814,13 +5816,13 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#StreamSocket.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StreamSocket.Sync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5834,8 +5836,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 ## **STRUCTS**
 
-### BaseSocket_AddIpMembership_Response {#BaseSocket_AddIpMembership_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=166)*
+### BaseSocket_AddIpMembership_Response  {#BaseSocket_AddIpMembership_Response data-text="BaseSocket_AddIpMembership_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=247)*
 
 
 
@@ -5843,8 +5845,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_AddIpv6Membership_Response {#BaseSocket_AddIpv6Membership_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=171)*
+### BaseSocket_AddIpv6Membership_Response  {#BaseSocket_AddIpv6Membership_Response data-text="BaseSocket_AddIpv6Membership_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=256)*
 
 
 
@@ -5852,7 +5854,25 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_Bind_Response {#BaseSocket_Bind_Response}
+### BaseSocket_Bind_Response  {#BaseSocket_Bind_Response data-text="BaseSocket_Bind_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=37)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### BaseSocket_Connect_Response  {#BaseSocket_Connect_Response data-text="BaseSocket_Connect_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=41)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### BaseSocket_Disconnect_Response  {#BaseSocket_Disconnect_Response data-text="BaseSocket_Disconnect_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=43)*
 
 
@@ -5861,8 +5881,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_Connect_Response {#BaseSocket_Connect_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=45)*
+### BaseSocket_DropIpMembership_Response  {#BaseSocket_DropIpMembership_Response data-text="BaseSocket_DropIpMembership_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=251)*
 
 
 
@@ -5870,8 +5890,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_Disconnect_Response {#BaseSocket_Disconnect_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=47)*
+### BaseSocket_DropIpv6Membership_Response  {#BaseSocket_DropIpv6Membership_Response data-text="BaseSocket_DropIpv6Membership_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=260)*
 
 
 
@@ -5879,26 +5899,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_DropIpMembership_Response {#BaseSocket_DropIpMembership_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=168)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### BaseSocket_DropIpv6Membership_Response {#BaseSocket_DropIpv6Membership_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=173)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### BaseSocket_GetAcceptConn_Response {#BaseSocket_GetAcceptConn_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=114)*
+### BaseSocket_GetAcceptConn_Response  {#BaseSocket_GetAcceptConn_Response data-text="BaseSocket_GetAcceptConn_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=154)*
 
 
 
@@ -5913,8 +5915,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetBindToDevice_Response {#BaseSocket_GetBindToDevice_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=119)*
+### BaseSocket_GetBindToDevice_Response  {#BaseSocket_GetBindToDevice_Response data-text="BaseSocket_GetBindToDevice_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=163)*
 
 
 
@@ -5922,15 +5924,15 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetBindToDevice_Response.value">
             <td><code>value</code></td>
             <td>
-                <code><a class='link' href='#interface_name'>interface_name</a></code>
+                <code><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#name'>name</a></code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
 </table>
 
-### BaseSocket_GetBroadcast_Response {#BaseSocket_GetBroadcast_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=71)*
+### BaseSocket_GetBroadcast_Response  {#BaseSocket_GetBroadcast_Response data-text="BaseSocket_GetBroadcast_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=79)*
 
 
 
@@ -5945,8 +5947,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetError_Response {#BaseSocket_GetError_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=66)*
+### BaseSocket_GetError_Response  {#BaseSocket_GetError_Response data-text="BaseSocket_GetError_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=72)*
 
 
 
@@ -5954,8 +5956,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_GetIpMulticastInterface_Response {#BaseSocket_GetIpMulticastInterface_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=151)*
+### BaseSocket_GetIpMulticastInterface_Response  {#BaseSocket_GetIpMulticastInterface_Response data-text="BaseSocket_GetIpMulticastInterface_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=220)*
 
 
 
@@ -5970,8 +5972,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetIpMulticastLoopback_Response {#BaseSocket_GetIpMulticastLoopback_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=163)*
+### BaseSocket_GetIpMulticastLoopback_Response  {#BaseSocket_GetIpMulticastLoopback_Response data-text="BaseSocket_GetIpMulticastLoopback_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=240)*
 
 
 
@@ -5986,8 +5988,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetIpMulticastTtl_Response {#BaseSocket_GetIpMulticastTtl_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=158)*
+### BaseSocket_GetIpMulticastTtl_Response  {#BaseSocket_GetIpMulticastTtl_Response data-text="BaseSocket_GetIpMulticastTtl_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=231)*
 
 
 
@@ -6002,8 +6004,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetIpPacketInfo_Response {#BaseSocket_GetIpPacketInfo_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=141)*
+### BaseSocket_GetIpPacketInfo_Response  {#BaseSocket_GetIpPacketInfo_Response data-text="BaseSocket_GetIpPacketInfo_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=201)*
 
 
 
@@ -6018,8 +6020,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetIpReceiveTypeOfService_Response {#BaseSocket_GetIpReceiveTypeOfService_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=146)*
+### BaseSocket_GetIpReceiveTypeOfService_Response  {#BaseSocket_GetIpReceiveTypeOfService_Response data-text="BaseSocket_GetIpReceiveTypeOfService_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=210)*
 
 
 
@@ -6034,8 +6036,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetIpTtl_Response {#BaseSocket_GetIpTtl_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=136)*
+### BaseSocket_GetIpTtl_Response  {#BaseSocket_GetIpTtl_Response data-text="BaseSocket_GetIpTtl_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=192)*
 
 
 
@@ -6050,8 +6052,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetIpTypeOfService_Response {#BaseSocket_GetIpTypeOfService_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=129)*
+### BaseSocket_GetIpTypeOfService_Response  {#BaseSocket_GetIpTypeOfService_Response data-text="BaseSocket_GetIpTypeOfService_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=181)*
 
 
 
@@ -6066,8 +6068,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetIpv6MulticastHops_Response {#BaseSocket_GetIpv6MulticastHops_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=185)*
+### BaseSocket_GetIpv6MulticastHops_Response  {#BaseSocket_GetIpv6MulticastHops_Response data-text="BaseSocket_GetIpv6MulticastHops_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=278)*
 
 
 
@@ -6082,8 +6084,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetIpv6MulticastInterface_Response {#BaseSocket_GetIpv6MulticastInterface_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=178)*
+### BaseSocket_GetIpv6MulticastInterface_Response  {#BaseSocket_GetIpv6MulticastInterface_Response data-text="BaseSocket_GetIpv6MulticastInterface_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=267)*
 
 
 
@@ -6098,8 +6100,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetIpv6MulticastLoopback_Response {#BaseSocket_GetIpv6MulticastLoopback_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=190)*
+### BaseSocket_GetIpv6MulticastLoopback_Response  {#BaseSocket_GetIpv6MulticastLoopback_Response data-text="BaseSocket_GetIpv6MulticastLoopback_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=287)*
 
 
 
@@ -6114,8 +6116,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetIpv6Only_Response {#BaseSocket_GetIpv6Only_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=195)*
+### BaseSocket_GetIpv6Only_Response  {#BaseSocket_GetIpv6Only_Response data-text="BaseSocket_GetIpv6Only_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=296)*
 
 
 
@@ -6130,8 +6132,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetIpv6ReceiveTrafficClass_Response {#BaseSocket_GetIpv6ReceiveTrafficClass_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=202)*
+### BaseSocket_GetIpv6ReceiveTrafficClass_Response  {#BaseSocket_GetIpv6ReceiveTrafficClass_Response data-text="BaseSocket_GetIpv6ReceiveTrafficClass_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=307)*
 
 
 
@@ -6146,8 +6148,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetIpv6TrafficClass_Response {#BaseSocket_GetIpv6TrafficClass_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=211)*
+### BaseSocket_GetIpv6TrafficClass_Response  {#BaseSocket_GetIpv6TrafficClass_Response data-text="BaseSocket_GetIpv6TrafficClass_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=320)*
 
 
 
@@ -6162,8 +6164,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetKeepAlive_Response {#BaseSocket_GetKeepAlive_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=86)*
+### BaseSocket_GetKeepAlive_Response  {#BaseSocket_GetKeepAlive_Response data-text="BaseSocket_GetKeepAlive_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=106)*
 
 
 
@@ -6178,8 +6180,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetLinger_Response {#BaseSocket_GetLinger_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=101)*
+### BaseSocket_GetLinger_Response  {#BaseSocket_GetLinger_Response data-text="BaseSocket_GetLinger_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=134)*
 
 
 
@@ -6201,8 +6203,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetNoCheck_Response {#BaseSocket_GetNoCheck_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=96)*
+### BaseSocket_GetNoCheck_Response  {#BaseSocket_GetNoCheck_Response data-text="BaseSocket_GetNoCheck_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=124)*
 
 
 
@@ -6217,8 +6219,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetOutOfBandInline_Response {#BaseSocket_GetOutOfBandInline_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=91)*
+### BaseSocket_GetOutOfBandInline_Response  {#BaseSocket_GetOutOfBandInline_Response data-text="BaseSocket_GetOutOfBandInline_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=115)*
 
 
 
@@ -6233,8 +6235,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetPeerName_Response {#BaseSocket_GetPeerName_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=51)*
+### BaseSocket_GetPeerName_Response  {#BaseSocket_GetPeerName_Response data-text="BaseSocket_GetPeerName_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=49)*
 
 
 
@@ -6249,8 +6251,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetReceiveBuffer_Response {#BaseSocket_GetReceiveBuffer_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=81)*
+### BaseSocket_GetReceiveBuffer_Response  {#BaseSocket_GetReceiveBuffer_Response data-text="BaseSocket_GetReceiveBuffer_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=97)*
 
 
 
@@ -6265,8 +6267,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetReuseAddress_Response {#BaseSocket_GetReuseAddress_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=60)*
+### BaseSocket_GetReuseAddress_Response  {#BaseSocket_GetReuseAddress_Response data-text="BaseSocket_GetReuseAddress_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=64)*
 
 
 
@@ -6281,8 +6283,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetReusePort_Response {#BaseSocket_GetReusePort_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=106)*
+### BaseSocket_GetReusePort_Response  {#BaseSocket_GetReusePort_Response data-text="BaseSocket_GetReusePort_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=144)*
 
 
 
@@ -6297,8 +6299,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetSendBuffer_Response {#BaseSocket_GetSendBuffer_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=76)*
+### BaseSocket_GetSendBuffer_Response  {#BaseSocket_GetSendBuffer_Response data-text="BaseSocket_GetSendBuffer_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=88)*
 
 
 
@@ -6313,8 +6315,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetSockName_Response {#BaseSocket_GetSockName_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=49)*
+### BaseSocket_GetSockName_Response  {#BaseSocket_GetSockName_Response data-text="BaseSocket_GetSockName_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=45)*
 
 
 
@@ -6329,8 +6331,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_GetTimestamp_Response {#BaseSocket_GetTimestamp_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=124)*
+### BaseSocket_GetTimestamp_Response  {#BaseSocket_GetTimestamp_Response data-text="BaseSocket_GetTimestamp_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=172)*
 
 
 
@@ -6345,34 +6347,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### BaseSocket_SetBindToDevice_Response {#BaseSocket_SetBindToDevice_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=117)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### BaseSocket_SetBroadcast_Response {#BaseSocket_SetBroadcast_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=69)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### BaseSocket_SetIpMulticastInterface_Response {#BaseSocket_SetIpMulticastInterface_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=149)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### BaseSocket_SetIpMulticastLoopback_Response {#BaseSocket_SetIpMulticastLoopback_Response}
+### BaseSocket_SetBindToDevice_Response  {#BaseSocket_SetBindToDevice_Response data-text="BaseSocket_SetBindToDevice_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=161)*
 
 
@@ -6381,8 +6356,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_SetIpMulticastTtl_Response {#BaseSocket_SetIpMulticastTtl_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=156)*
+### BaseSocket_SetBroadcast_Response  {#BaseSocket_SetBroadcast_Response data-text="BaseSocket_SetBroadcast_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=77)*
 
 
 
@@ -6390,8 +6365,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_SetIpPacketInfo_Response {#BaseSocket_SetIpPacketInfo_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=139)*
+### BaseSocket_SetIpMulticastInterface_Response  {#BaseSocket_SetIpMulticastInterface_Response data-text="BaseSocket_SetIpMulticastInterface_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=218)*
 
 
 
@@ -6399,8 +6374,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_SetIpReceiveTypeOfService_Response {#BaseSocket_SetIpReceiveTypeOfService_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=144)*
+### BaseSocket_SetIpMulticastLoopback_Response  {#BaseSocket_SetIpMulticastLoopback_Response data-text="BaseSocket_SetIpMulticastLoopback_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=238)*
 
 
 
@@ -6408,8 +6383,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_SetIpTtl_Response {#BaseSocket_SetIpTtl_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=134)*
+### BaseSocket_SetIpMulticastTtl_Response  {#BaseSocket_SetIpMulticastTtl_Response data-text="BaseSocket_SetIpMulticastTtl_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=229)*
 
 
 
@@ -6417,8 +6392,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_SetIpTypeOfService_Response {#BaseSocket_SetIpTypeOfService_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=127)*
+### BaseSocket_SetIpPacketInfo_Response  {#BaseSocket_SetIpPacketInfo_Response data-text="BaseSocket_SetIpPacketInfo_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=199)*
 
 
 
@@ -6426,8 +6401,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_SetIpv6MulticastHops_Response {#BaseSocket_SetIpv6MulticastHops_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=183)*
+### BaseSocket_SetIpReceiveTypeOfService_Response  {#BaseSocket_SetIpReceiveTypeOfService_Response data-text="BaseSocket_SetIpReceiveTypeOfService_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=208)*
 
 
 
@@ -6435,8 +6410,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_SetIpv6MulticastInterface_Response {#BaseSocket_SetIpv6MulticastInterface_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=176)*
+### BaseSocket_SetIpTtl_Response  {#BaseSocket_SetIpTtl_Response data-text="BaseSocket_SetIpTtl_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=190)*
 
 
 
@@ -6444,8 +6419,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_SetIpv6MulticastLoopback_Response {#BaseSocket_SetIpv6MulticastLoopback_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=188)*
+### BaseSocket_SetIpTypeOfService_Response  {#BaseSocket_SetIpTypeOfService_Response data-text="BaseSocket_SetIpTypeOfService_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=179)*
 
 
 
@@ -6453,8 +6428,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_SetIpv6Only_Response {#BaseSocket_SetIpv6Only_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=193)*
+### BaseSocket_SetIpv6MulticastHops_Response  {#BaseSocket_SetIpv6MulticastHops_Response data-text="BaseSocket_SetIpv6MulticastHops_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=276)*
 
 
 
@@ -6462,8 +6437,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_SetIpv6ReceiveTrafficClass_Response {#BaseSocket_SetIpv6ReceiveTrafficClass_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=200)*
+### BaseSocket_SetIpv6MulticastInterface_Response  {#BaseSocket_SetIpv6MulticastInterface_Response data-text="BaseSocket_SetIpv6MulticastInterface_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=265)*
 
 
 
@@ -6471,8 +6446,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_SetIpv6TrafficClass_Response {#BaseSocket_SetIpv6TrafficClass_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=209)*
+### BaseSocket_SetIpv6MulticastLoopback_Response  {#BaseSocket_SetIpv6MulticastLoopback_Response data-text="BaseSocket_SetIpv6MulticastLoopback_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=285)*
 
 
 
@@ -6480,8 +6455,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_SetKeepAlive_Response {#BaseSocket_SetKeepAlive_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=84)*
+### BaseSocket_SetIpv6Only_Response  {#BaseSocket_SetIpv6Only_Response data-text="BaseSocket_SetIpv6Only_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=294)*
 
 
 
@@ -6489,8 +6464,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_SetLinger_Response {#BaseSocket_SetLinger_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=99)*
+### BaseSocket_SetIpv6ReceiveTrafficClass_Response  {#BaseSocket_SetIpv6ReceiveTrafficClass_Response data-text="BaseSocket_SetIpv6ReceiveTrafficClass_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=305)*
 
 
 
@@ -6498,8 +6473,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_SetNoCheck_Response {#BaseSocket_SetNoCheck_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=94)*
+### BaseSocket_SetIpv6TrafficClass_Response  {#BaseSocket_SetIpv6TrafficClass_Response data-text="BaseSocket_SetIpv6TrafficClass_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=318)*
 
 
 
@@ -6507,34 +6482,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_SetOutOfBandInline_Response {#BaseSocket_SetOutOfBandInline_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=89)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### BaseSocket_SetReceiveBuffer_Response {#BaseSocket_SetReceiveBuffer_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=79)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### BaseSocket_SetReuseAddress_Response {#BaseSocket_SetReuseAddress_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=58)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### BaseSocket_SetReusePort_Response {#BaseSocket_SetReusePort_Response}
+### BaseSocket_SetKeepAlive_Response  {#BaseSocket_SetKeepAlive_Response data-text="BaseSocket_SetKeepAlive_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=104)*
 
 
@@ -6543,8 +6491,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_SetSendBuffer_Response {#BaseSocket_SetSendBuffer_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=74)*
+### BaseSocket_SetLinger_Response  {#BaseSocket_SetLinger_Response data-text="BaseSocket_SetLinger_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=132)*
 
 
 
@@ -6552,7 +6500,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_SetTimestamp_Response {#BaseSocket_SetTimestamp_Response}
+### BaseSocket_SetNoCheck_Response  {#BaseSocket_SetNoCheck_Response data-text="BaseSocket_SetNoCheck_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=122)*
 
 
@@ -6561,8 +6509,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_Shutdown2_Response {#BaseSocket_Shutdown2_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=55)*
+### BaseSocket_SetOutOfBandInline_Response  {#BaseSocket_SetOutOfBandInline_Response data-text="BaseSocket_SetOutOfBandInline_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=113)*
 
 
 
@@ -6570,8 +6518,62 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### DatagramSocket_GetInfo_Response {#DatagramSocket_GetInfo_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=291)*
+### BaseSocket_SetReceiveBuffer_Response  {#BaseSocket_SetReceiveBuffer_Response data-text="BaseSocket_SetReceiveBuffer_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=95)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### BaseSocket_SetReuseAddress_Response  {#BaseSocket_SetReuseAddress_Response data-text="BaseSocket_SetReuseAddress_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=62)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### BaseSocket_SetReusePort_Response  {#BaseSocket_SetReusePort_Response data-text="BaseSocket_SetReusePort_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=142)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### BaseSocket_SetSendBuffer_Response  {#BaseSocket_SetSendBuffer_Response data-text="BaseSocket_SetSendBuffer_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=86)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### BaseSocket_SetTimestamp_Response  {#BaseSocket_SetTimestamp_Response data-text="BaseSocket_SetTimestamp_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=170)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### BaseSocket_Shutdown2_Response  {#BaseSocket_Shutdown2_Response data-text="BaseSocket_Shutdown2_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=57)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### DatagramSocket_GetInfo_Response  {#DatagramSocket_GetInfo_Response data-text="DatagramSocket_GetInfo_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=418)*
 
 
 
@@ -6593,8 +6595,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### DatagramSocket_RecvMsg_Response {#DatagramSocket_RecvMsg_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=286)*
+### DatagramSocket_RecvMsg_Response  {#DatagramSocket_RecvMsg_Response data-text="DatagramSocket_RecvMsg_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=401)*
 
 
 
@@ -6630,8 +6632,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### DatagramSocket_SendMsg_Response {#DatagramSocket_SendMsg_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=288)*
+### DatagramSocket_SendMsg_Response  {#DatagramSocket_SendMsg_Response data-text="DatagramSocket_SendMsg_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=413)*
 
 
 
@@ -6646,8 +6648,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### DatagramSocket_Shutdown_Response {#DatagramSocket_Shutdown_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=283)*
+### DatagramSocket_Shutdown_Response  {#DatagramSocket_Shutdown_Response data-text="DatagramSocket_Shutdown_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=393)*
 
 
 
@@ -6655,8 +6657,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Empty {#Empty}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=246)*
+### Empty  {#Empty data-text="Empty"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=357)*
 
 
 
@@ -6664,8 +6666,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### IpMulticastMembership {#IpMulticastMembership}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=215)*
+### IpMulticastMembership  {#IpMulticastMembership data-text="IpMulticastMembership"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=326)*
 
 <p>IPv4 multicast membership options.</p>
 
@@ -6698,8 +6700,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### Ipv6MulticastMembership {#Ipv6MulticastMembership}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=225)*
+### Ipv6MulticastMembership  {#Ipv6MulticastMembership data-text="Ipv6MulticastMembership"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=336)*
 
 <p>IPv6 multicast membership options.</p>
 
@@ -6724,8 +6726,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### Provider_DatagramSocket_Response {#Provider_DatagramSocket_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=568)*
+### Provider_DatagramSocket_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_DatagramSocket_Response data-text="Provider_DatagramSocket_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=770)*
 
 
 
@@ -6740,8 +6742,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### Provider_InterfaceIndexToName_Response {#Provider_InterfaceIndexToName_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=572)*
+### Provider_InterfaceIndexToName_Response  {#Provider_InterfaceIndexToName_Response data-text="Provider_InterfaceIndexToName_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=778)*
 
 
 
@@ -6749,15 +6751,15 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_InterfaceIndexToName_Response.name">
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='#interface_name'>interface_name</a></code>
+                <code><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#name'>name</a></code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
 </table>
 
-### Provider_InterfaceNameToFlags_Response {#Provider_InterfaceNameToFlags_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=578)*
+### Provider_InterfaceNameToFlags_Response  {#Provider_InterfaceNameToFlags_Response data-text="Provider_InterfaceNameToFlags_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=792)*
 
 
 
@@ -6772,8 +6774,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### Provider_InterfaceNameToIndex_Response {#Provider_InterfaceNameToIndex_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=575)*
+### Provider_InterfaceNameToIndex_Response  {#Provider_InterfaceNameToIndex_Response data-text="Provider_InterfaceNameToIndex_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=785)*
 
 
 
@@ -6788,8 +6790,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### Provider_StreamSocket_Response {#Provider_StreamSocket_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=566)*
+### Provider_StreamSocket_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_StreamSocket_Response data-text="Provider_StreamSocket_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=763)*
 
 
 
@@ -6804,8 +6806,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### StreamSocket_Accept_Response {#StreamSocket_Accept_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=309)*
+### StreamSocket_Accept_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StreamSocket_Accept_Response data-text="StreamSocket_Accept_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=443)*
 
 
 
@@ -6827,8 +6829,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### StreamSocket_GetInfo_Response {#StreamSocket_GetInfo_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=312)*
+### StreamSocket_GetInfo_Response  {#StreamSocket_GetInfo_Response data-text="StreamSocket_GetInfo_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=449)*
 
 
 
@@ -6850,8 +6852,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### StreamSocket_GetTcpCongestion_Response {#StreamSocket_GetTcpCongestion_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=375)*
+### StreamSocket_GetTcpCongestion_Response  {#StreamSocket_GetTcpCongestion_Response data-text="StreamSocket_GetTcpCongestion_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=563)*
 
 
 
@@ -6866,8 +6868,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### StreamSocket_GetTcpCork_Response {#StreamSocket_GetTcpCork_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=327)*
+### StreamSocket_GetTcpCork_Response  {#StreamSocket_GetTcpCork_Response data-text="StreamSocket_GetTcpCork_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=477)*
 
 
 
@@ -6882,8 +6884,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### StreamSocket_GetTcpDeferAccept_Response {#StreamSocket_GetTcpDeferAccept_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=357)*
+### StreamSocket_GetTcpDeferAccept_Response  {#StreamSocket_GetTcpDeferAccept_Response data-text="StreamSocket_GetTcpDeferAccept_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=531)*
 
 
 
@@ -6898,8 +6900,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### StreamSocket_GetTcpInfo_Response {#StreamSocket_GetTcpInfo_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=365)*
+### StreamSocket_GetTcpInfo_Response  {#StreamSocket_GetTcpInfo_Response data-text="StreamSocket_GetTcpInfo_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=545)*
 
 
 
@@ -6914,8 +6916,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### StreamSocket_GetTcpKeepAliveCount_Response {#StreamSocket_GetTcpKeepAliveCount_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=342)*
+### StreamSocket_GetTcpKeepAliveCount_Response  {#StreamSocket_GetTcpKeepAliveCount_Response data-text="StreamSocket_GetTcpKeepAliveCount_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=504)*
 
 
 
@@ -6930,8 +6932,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### StreamSocket_GetTcpKeepAliveIdle_Response {#StreamSocket_GetTcpKeepAliveIdle_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=332)*
+### StreamSocket_GetTcpKeepAliveIdle_Response  {#StreamSocket_GetTcpKeepAliveIdle_Response data-text="StreamSocket_GetTcpKeepAliveIdle_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=486)*
 
 
 
@@ -6946,8 +6948,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### StreamSocket_GetTcpKeepAliveInterval_Response {#StreamSocket_GetTcpKeepAliveInterval_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=337)*
+### StreamSocket_GetTcpKeepAliveInterval_Response  {#StreamSocket_GetTcpKeepAliveInterval_Response data-text="StreamSocket_GetTcpKeepAliveInterval_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=495)*
 
 
 
@@ -6962,8 +6964,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### StreamSocket_GetTcpLinger_Response {#StreamSocket_GetTcpLinger_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=352)*
+### StreamSocket_GetTcpLinger_Response  {#StreamSocket_GetTcpLinger_Response data-text="StreamSocket_GetTcpLinger_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=522)*
 
 
 
@@ -6978,8 +6980,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### StreamSocket_GetTcpMaxSegment_Response {#StreamSocket_GetTcpMaxSegment_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=322)*
+### StreamSocket_GetTcpMaxSegment_Response  {#StreamSocket_GetTcpMaxSegment_Response data-text="StreamSocket_GetTcpMaxSegment_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=468)*
 
 
 
@@ -6994,8 +6996,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### StreamSocket_GetTcpNoDelay_Response {#StreamSocket_GetTcpNoDelay_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=317)*
+### StreamSocket_GetTcpNoDelay_Response  {#StreamSocket_GetTcpNoDelay_Response data-text="StreamSocket_GetTcpNoDelay_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=459)*
 
 
 
@@ -7010,8 +7012,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### StreamSocket_GetTcpQuickAck_Response {#StreamSocket_GetTcpQuickAck_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=370)*
+### StreamSocket_GetTcpQuickAck_Response  {#StreamSocket_GetTcpQuickAck_Response data-text="StreamSocket_GetTcpQuickAck_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=554)*
 
 
 
@@ -7026,8 +7028,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### StreamSocket_GetTcpSynCount_Response {#StreamSocket_GetTcpSynCount_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=347)*
+### StreamSocket_GetTcpSynCount_Response  {#StreamSocket_GetTcpSynCount_Response data-text="StreamSocket_GetTcpSynCount_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=513)*
 
 
 
@@ -7042,8 +7044,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### StreamSocket_GetTcpUserTimeout_Response {#StreamSocket_GetTcpUserTimeout_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=380)*
+### StreamSocket_GetTcpUserTimeout_Response  {#StreamSocket_GetTcpUserTimeout_Response data-text="StreamSocket_GetTcpUserTimeout_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=572)*
 
 
 
@@ -7058,8 +7060,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### StreamSocket_GetTcpWindowClamp_Response {#StreamSocket_GetTcpWindowClamp_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=362)*
+### StreamSocket_GetTcpWindowClamp_Response  {#StreamSocket_GetTcpWindowClamp_Response data-text="StreamSocket_GetTcpWindowClamp_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=540)*
 
 
 
@@ -7074,8 +7076,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### StreamSocket_Listen_Response {#StreamSocket_Listen_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=307)*
+### StreamSocket_Listen_Response  {#StreamSocket_Listen_Response data-text="StreamSocket_Listen_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=439)*
 
 
 
@@ -7083,8 +7085,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### StreamSocket_SetTcpCongestion_Response {#StreamSocket_SetTcpCongestion_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=373)*
+### StreamSocket_SetTcpCongestion_Response  {#StreamSocket_SetTcpCongestion_Response data-text="StreamSocket_SetTcpCongestion_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=561)*
 
 
 
@@ -7092,8 +7094,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### StreamSocket_SetTcpCork_Response {#StreamSocket_SetTcpCork_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=325)*
+### StreamSocket_SetTcpCork_Response  {#StreamSocket_SetTcpCork_Response data-text="StreamSocket_SetTcpCork_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=475)*
 
 
 
@@ -7101,8 +7103,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### StreamSocket_SetTcpDeferAccept_Response {#StreamSocket_SetTcpDeferAccept_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=355)*
+### StreamSocket_SetTcpDeferAccept_Response  {#StreamSocket_SetTcpDeferAccept_Response data-text="StreamSocket_SetTcpDeferAccept_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=529)*
 
 
 
@@ -7110,8 +7112,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### StreamSocket_SetTcpKeepAliveCount_Response {#StreamSocket_SetTcpKeepAliveCount_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=340)*
+### StreamSocket_SetTcpKeepAliveCount_Response  {#StreamSocket_SetTcpKeepAliveCount_Response data-text="StreamSocket_SetTcpKeepAliveCount_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=502)*
 
 
 
@@ -7119,8 +7121,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### StreamSocket_SetTcpKeepAliveIdle_Response {#StreamSocket_SetTcpKeepAliveIdle_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=330)*
+### StreamSocket_SetTcpKeepAliveIdle_Response  {#StreamSocket_SetTcpKeepAliveIdle_Response data-text="StreamSocket_SetTcpKeepAliveIdle_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=484)*
 
 
 
@@ -7128,8 +7130,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### StreamSocket_SetTcpKeepAliveInterval_Response {#StreamSocket_SetTcpKeepAliveInterval_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=335)*
+### StreamSocket_SetTcpKeepAliveInterval_Response  {#StreamSocket_SetTcpKeepAliveInterval_Response data-text="StreamSocket_SetTcpKeepAliveInterval_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=493)*
 
 
 
@@ -7137,8 +7139,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### StreamSocket_SetTcpLinger_Response {#StreamSocket_SetTcpLinger_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=350)*
+### StreamSocket_SetTcpLinger_Response  {#StreamSocket_SetTcpLinger_Response data-text="StreamSocket_SetTcpLinger_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=520)*
 
 
 
@@ -7146,8 +7148,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### StreamSocket_SetTcpMaxSegment_Response {#StreamSocket_SetTcpMaxSegment_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=320)*
+### StreamSocket_SetTcpMaxSegment_Response  {#StreamSocket_SetTcpMaxSegment_Response data-text="StreamSocket_SetTcpMaxSegment_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=466)*
 
 
 
@@ -7155,8 +7157,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### StreamSocket_SetTcpNoDelay_Response {#StreamSocket_SetTcpNoDelay_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=315)*
+### StreamSocket_SetTcpNoDelay_Response  {#StreamSocket_SetTcpNoDelay_Response data-text="StreamSocket_SetTcpNoDelay_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=457)*
 
 
 
@@ -7164,8 +7166,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### StreamSocket_SetTcpQuickAck_Response {#StreamSocket_SetTcpQuickAck_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=368)*
+### StreamSocket_SetTcpQuickAck_Response  {#StreamSocket_SetTcpQuickAck_Response data-text="StreamSocket_SetTcpQuickAck_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=552)*
 
 
 
@@ -7173,8 +7175,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### StreamSocket_SetTcpSynCount_Response {#StreamSocket_SetTcpSynCount_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=345)*
+### StreamSocket_SetTcpSynCount_Response  {#StreamSocket_SetTcpSynCount_Response data-text="StreamSocket_SetTcpSynCount_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=511)*
 
 
 
@@ -7182,8 +7184,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### StreamSocket_SetTcpUserTimeout_Response {#StreamSocket_SetTcpUserTimeout_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=378)*
+### StreamSocket_SetTcpUserTimeout_Response  {#StreamSocket_SetTcpUserTimeout_Response data-text="StreamSocket_SetTcpUserTimeout_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=570)*
 
 
 
@@ -7191,8 +7193,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### StreamSocket_SetTcpWindowClamp_Response {#StreamSocket_SetTcpWindowClamp_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=360)*
+### StreamSocket_SetTcpWindowClamp_Response  {#StreamSocket_SetTcpWindowClamp_Response data-text="StreamSocket_SetTcpWindowClamp_Response"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=538)*
 
 
 
@@ -7204,10 +7206,10 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 ## **ENUMS**
 
-### DatagramSocketProtocol {#DatagramSocketProtocol}
+### DatagramSocketProtocol [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DatagramSocketProtocol}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=513)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=707)*
 
 <p>Protocols supported by <a class='link' href='#DatagramSocket'>DatagramSocket</a>.</p>
 <p><code>DatagramSocketProtocol</code> enumerates the protocols supported by the network stack over datagram
@@ -7232,10 +7234,10 @@ sockets.</p>
 </td>
         </tr></table>
 
-### Domain {#Domain}
+### Domain [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Domain}
 Type: <code>int16</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=499)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=693)*
 
 <p>A socket's domain.</p>
 <p>Determines the addressing domain for a socket.</p>
@@ -7254,10 +7256,10 @@ Type: <code>int16</code>
 </td>
         </tr></table>
 
-### StreamSocketProtocol {#StreamSocketProtocol}
+### StreamSocketProtocol [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StreamSocketProtocol}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=532)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=726)*
 
 <p>Protocols supported by <a class='link' href='#StreamSocket'>StreamSocket</a>.</p>
 <p><code>StreamSocketProtocol</code> enumerates the protocols supported by the network stack over stream
@@ -7274,10 +7276,10 @@ sockets.</p>
 </td>
         </tr></table>
 
-### TcpCongestionControl {#TcpCongestionControl}
+### TcpCongestionControl [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TcpCongestionControl}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=388)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=582)*
 
 <p>TCP congestion control modes.</p>
 
@@ -7293,10 +7295,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### TcpCongestionControlState {#TcpCongestionControlState}
+### TcpCongestionControlState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TcpCongestionControlState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=409)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=603)*
 
 <p>TCP congestion control state machine state.</p>
 
@@ -7324,10 +7326,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### TcpState {#TcpState}
+### TcpState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TcpState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=394)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=588)*
 
 <p>TCP state machine state.</p>
 
@@ -7383,10 +7385,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### InterfaceAddresses {#InterfaceAddresses}
+### InterfaceAddresses  {#InterfaceAddresses data-text="InterfaceAddresses"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=478)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=672)*
 
 <p>Holds information about an interface and its addresses.</p>
 
@@ -7405,7 +7407,7 @@ Type: <code>uint32</code>
             <td>2</td>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='#interface_name'>interface_name</a></code>
+                <code><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#name'>name</a></code>
             </td>
             <td><p>Name of the interface.</p>
 </td>
@@ -7439,10 +7441,10 @@ operation.</p>
 </td>
         </tr></table>
 
-### RecvControlData {#RecvControlData}
+### RecvControlData  {#RecvControlData data-text="RecvControlData"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=254)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=363)*
 
 <p>Ancillary data for received datagram sockets.</p>
 
@@ -7451,10 +7453,10 @@ operation.</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### SendControlData {#SendControlData}
+### SendControlData  {#SendControlData data-text="SendControlData"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=250)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=360)*
 
 <p>Ancillary data for sending datagram sockets.</p>
 
@@ -7463,10 +7465,10 @@ operation.</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### TcpInfo {#TcpInfo}
+### TcpInfo  {#TcpInfo data-text="TcpInfo"}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=418)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=612)*
 
 <p>TCP protocol state.</p>
 
@@ -7871,8 +7873,8 @@ operation.</p>
 
 ## **UNIONS**
 
-### BaseSocket_AddIpMembership_Result {#BaseSocket_AddIpMembership_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=166)*
+### BaseSocket_AddIpMembership_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_AddIpMembership_Result data-text="BaseSocket_AddIpMembership_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=247)*
 
 
 <table>
@@ -7890,8 +7892,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_AddIpv6Membership_Result {#BaseSocket_AddIpv6Membership_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=171)*
+### BaseSocket_AddIpv6Membership_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_AddIpv6Membership_Result data-text="BaseSocket_AddIpv6Membership_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=256)*
 
 
 <table>
@@ -7909,8 +7911,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_Bind_Result {#BaseSocket_Bind_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=43)*
+### BaseSocket_Bind_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_Bind_Result data-text="BaseSocket_Bind_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=37)*
 
 
 <table>
@@ -7928,8 +7930,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_Connect_Result {#BaseSocket_Connect_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=45)*
+### BaseSocket_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_Connect_Result data-text="BaseSocket_Connect_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=41)*
 
 
 <table>
@@ -7947,8 +7949,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_Disconnect_Result {#BaseSocket_Disconnect_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=47)*
+### BaseSocket_Disconnect_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_Disconnect_Result data-text="BaseSocket_Disconnect_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=43)*
 
 
 <table>
@@ -7966,8 +7968,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_DropIpMembership_Result {#BaseSocket_DropIpMembership_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=168)*
+### BaseSocket_DropIpMembership_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_DropIpMembership_Result data-text="BaseSocket_DropIpMembership_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=251)*
 
 
 <table>
@@ -7985,8 +7987,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_DropIpv6Membership_Result {#BaseSocket_DropIpv6Membership_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=173)*
+### BaseSocket_DropIpv6Membership_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_DropIpv6Membership_Result data-text="BaseSocket_DropIpv6Membership_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=260)*
 
 
 <table>
@@ -8004,8 +8006,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetAcceptConn_Result {#BaseSocket_GetAcceptConn_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=114)*
+### BaseSocket_GetAcceptConn_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetAcceptConn_Result data-text="BaseSocket_GetAcceptConn_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=154)*
 
 
 <table>
@@ -8023,8 +8025,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetBindToDevice_Result {#BaseSocket_GetBindToDevice_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=119)*
+### BaseSocket_GetBindToDevice_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetBindToDevice_Result data-text="BaseSocket_GetBindToDevice_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=163)*
 
 
 <table>
@@ -8042,8 +8044,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetBroadcast_Result {#BaseSocket_GetBroadcast_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=71)*
+### BaseSocket_GetBroadcast_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetBroadcast_Result data-text="BaseSocket_GetBroadcast_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=79)*
 
 
 <table>
@@ -8061,8 +8063,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetError_Result {#BaseSocket_GetError_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=66)*
+### BaseSocket_GetError_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetError_Result data-text="BaseSocket_GetError_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=72)*
 
 
 <table>
@@ -8080,8 +8082,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetIpMulticastInterface_Result {#BaseSocket_GetIpMulticastInterface_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=151)*
+### BaseSocket_GetIpMulticastInterface_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetIpMulticastInterface_Result data-text="BaseSocket_GetIpMulticastInterface_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=220)*
 
 
 <table>
@@ -8099,8 +8101,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetIpMulticastLoopback_Result {#BaseSocket_GetIpMulticastLoopback_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=163)*
+### BaseSocket_GetIpMulticastLoopback_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetIpMulticastLoopback_Result data-text="BaseSocket_GetIpMulticastLoopback_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=240)*
 
 
 <table>
@@ -8118,8 +8120,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetIpMulticastTtl_Result {#BaseSocket_GetIpMulticastTtl_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=158)*
+### BaseSocket_GetIpMulticastTtl_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetIpMulticastTtl_Result data-text="BaseSocket_GetIpMulticastTtl_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=231)*
 
 
 <table>
@@ -8137,8 +8139,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetIpPacketInfo_Result {#BaseSocket_GetIpPacketInfo_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=141)*
+### BaseSocket_GetIpPacketInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetIpPacketInfo_Result data-text="BaseSocket_GetIpPacketInfo_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=201)*
 
 
 <table>
@@ -8156,8 +8158,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetIpReceiveTypeOfService_Result {#BaseSocket_GetIpReceiveTypeOfService_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=146)*
+### BaseSocket_GetIpReceiveTypeOfService_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetIpReceiveTypeOfService_Result data-text="BaseSocket_GetIpReceiveTypeOfService_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=210)*
 
 
 <table>
@@ -8175,8 +8177,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetIpTtl_Result {#BaseSocket_GetIpTtl_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=136)*
+### BaseSocket_GetIpTtl_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetIpTtl_Result data-text="BaseSocket_GetIpTtl_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=192)*
 
 
 <table>
@@ -8194,8 +8196,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetIpTypeOfService_Result {#BaseSocket_GetIpTypeOfService_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=129)*
+### BaseSocket_GetIpTypeOfService_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetIpTypeOfService_Result data-text="BaseSocket_GetIpTypeOfService_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=181)*
 
 
 <table>
@@ -8213,8 +8215,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetIpv6MulticastHops_Result {#BaseSocket_GetIpv6MulticastHops_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=185)*
+### BaseSocket_GetIpv6MulticastHops_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetIpv6MulticastHops_Result data-text="BaseSocket_GetIpv6MulticastHops_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=278)*
 
 
 <table>
@@ -8232,8 +8234,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetIpv6MulticastInterface_Result {#BaseSocket_GetIpv6MulticastInterface_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=178)*
+### BaseSocket_GetIpv6MulticastInterface_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetIpv6MulticastInterface_Result data-text="BaseSocket_GetIpv6MulticastInterface_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=267)*
 
 
 <table>
@@ -8251,8 +8253,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetIpv6MulticastLoopback_Result {#BaseSocket_GetIpv6MulticastLoopback_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=190)*
+### BaseSocket_GetIpv6MulticastLoopback_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetIpv6MulticastLoopback_Result data-text="BaseSocket_GetIpv6MulticastLoopback_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=287)*
 
 
 <table>
@@ -8270,8 +8272,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetIpv6Only_Result {#BaseSocket_GetIpv6Only_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=195)*
+### BaseSocket_GetIpv6Only_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetIpv6Only_Result data-text="BaseSocket_GetIpv6Only_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=296)*
 
 
 <table>
@@ -8289,8 +8291,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetIpv6ReceiveTrafficClass_Result {#BaseSocket_GetIpv6ReceiveTrafficClass_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=202)*
+### BaseSocket_GetIpv6ReceiveTrafficClass_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetIpv6ReceiveTrafficClass_Result data-text="BaseSocket_GetIpv6ReceiveTrafficClass_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=307)*
 
 
 <table>
@@ -8308,8 +8310,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetIpv6TrafficClass_Result {#BaseSocket_GetIpv6TrafficClass_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=211)*
+### BaseSocket_GetIpv6TrafficClass_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetIpv6TrafficClass_Result data-text="BaseSocket_GetIpv6TrafficClass_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=320)*
 
 
 <table>
@@ -8327,8 +8329,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetKeepAlive_Result {#BaseSocket_GetKeepAlive_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=86)*
+### BaseSocket_GetKeepAlive_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetKeepAlive_Result data-text="BaseSocket_GetKeepAlive_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=106)*
 
 
 <table>
@@ -8346,8 +8348,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetLinger_Result {#BaseSocket_GetLinger_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=101)*
+### BaseSocket_GetLinger_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetLinger_Result data-text="BaseSocket_GetLinger_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=134)*
 
 
 <table>
@@ -8365,8 +8367,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetNoCheck_Result {#BaseSocket_GetNoCheck_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=96)*
+### BaseSocket_GetNoCheck_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetNoCheck_Result data-text="BaseSocket_GetNoCheck_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=124)*
 
 
 <table>
@@ -8384,8 +8386,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetOutOfBandInline_Result {#BaseSocket_GetOutOfBandInline_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=91)*
+### BaseSocket_GetOutOfBandInline_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetOutOfBandInline_Result data-text="BaseSocket_GetOutOfBandInline_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=115)*
 
 
 <table>
@@ -8403,8 +8405,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetPeerName_Result {#BaseSocket_GetPeerName_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=51)*
+### BaseSocket_GetPeerName_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetPeerName_Result data-text="BaseSocket_GetPeerName_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=49)*
 
 
 <table>
@@ -8422,8 +8424,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetReceiveBuffer_Result {#BaseSocket_GetReceiveBuffer_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=81)*
+### BaseSocket_GetReceiveBuffer_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetReceiveBuffer_Result data-text="BaseSocket_GetReceiveBuffer_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=97)*
 
 
 <table>
@@ -8441,8 +8443,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetReuseAddress_Result {#BaseSocket_GetReuseAddress_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=60)*
+### BaseSocket_GetReuseAddress_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetReuseAddress_Result data-text="BaseSocket_GetReuseAddress_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=64)*
 
 
 <table>
@@ -8460,8 +8462,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetReusePort_Result {#BaseSocket_GetReusePort_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=106)*
+### BaseSocket_GetReusePort_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetReusePort_Result data-text="BaseSocket_GetReusePort_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=144)*
 
 
 <table>
@@ -8479,8 +8481,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetSendBuffer_Result {#BaseSocket_GetSendBuffer_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=76)*
+### BaseSocket_GetSendBuffer_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetSendBuffer_Result data-text="BaseSocket_GetSendBuffer_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=88)*
 
 
 <table>
@@ -8498,8 +8500,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetSockName_Result {#BaseSocket_GetSockName_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=49)*
+### BaseSocket_GetSockName_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetSockName_Result data-text="BaseSocket_GetSockName_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=45)*
 
 
 <table>
@@ -8517,8 +8519,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetTimestamp_Result {#BaseSocket_GetTimestamp_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=124)*
+### BaseSocket_GetTimestamp_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_GetTimestamp_Result data-text="BaseSocket_GetTimestamp_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=172)*
 
 
 <table>
@@ -8536,8 +8538,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetBindToDevice_Result {#BaseSocket_SetBindToDevice_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=117)*
+### BaseSocket_SetBindToDevice_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetBindToDevice_Result data-text="BaseSocket_SetBindToDevice_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=161)*
 
 
 <table>
@@ -8555,8 +8557,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetBroadcast_Result {#BaseSocket_SetBroadcast_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=69)*
+### BaseSocket_SetBroadcast_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetBroadcast_Result data-text="BaseSocket_SetBroadcast_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=77)*
 
 
 <table>
@@ -8574,8 +8576,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetIpMulticastInterface_Result {#BaseSocket_SetIpMulticastInterface_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=149)*
+### BaseSocket_SetIpMulticastInterface_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetIpMulticastInterface_Result data-text="BaseSocket_SetIpMulticastInterface_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=218)*
 
 
 <table>
@@ -8593,8 +8595,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetIpMulticastLoopback_Result {#BaseSocket_SetIpMulticastLoopback_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=161)*
+### BaseSocket_SetIpMulticastLoopback_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetIpMulticastLoopback_Result data-text="BaseSocket_SetIpMulticastLoopback_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=238)*
 
 
 <table>
@@ -8612,8 +8614,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetIpMulticastTtl_Result {#BaseSocket_SetIpMulticastTtl_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=156)*
+### BaseSocket_SetIpMulticastTtl_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetIpMulticastTtl_Result data-text="BaseSocket_SetIpMulticastTtl_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=229)*
 
 
 <table>
@@ -8631,8 +8633,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetIpPacketInfo_Result {#BaseSocket_SetIpPacketInfo_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=139)*
+### BaseSocket_SetIpPacketInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetIpPacketInfo_Result data-text="BaseSocket_SetIpPacketInfo_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=199)*
 
 
 <table>
@@ -8650,8 +8652,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetIpReceiveTypeOfService_Result {#BaseSocket_SetIpReceiveTypeOfService_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=144)*
+### BaseSocket_SetIpReceiveTypeOfService_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetIpReceiveTypeOfService_Result data-text="BaseSocket_SetIpReceiveTypeOfService_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=208)*
 
 
 <table>
@@ -8669,8 +8671,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetIpTtl_Result {#BaseSocket_SetIpTtl_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=134)*
+### BaseSocket_SetIpTtl_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetIpTtl_Result data-text="BaseSocket_SetIpTtl_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=190)*
 
 
 <table>
@@ -8688,8 +8690,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetIpTypeOfService_Result {#BaseSocket_SetIpTypeOfService_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=127)*
+### BaseSocket_SetIpTypeOfService_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetIpTypeOfService_Result data-text="BaseSocket_SetIpTypeOfService_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=179)*
 
 
 <table>
@@ -8707,8 +8709,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetIpv6MulticastHops_Result {#BaseSocket_SetIpv6MulticastHops_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=183)*
+### BaseSocket_SetIpv6MulticastHops_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetIpv6MulticastHops_Result data-text="BaseSocket_SetIpv6MulticastHops_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=276)*
 
 
 <table>
@@ -8726,8 +8728,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetIpv6MulticastInterface_Result {#BaseSocket_SetIpv6MulticastInterface_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=176)*
+### BaseSocket_SetIpv6MulticastInterface_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetIpv6MulticastInterface_Result data-text="BaseSocket_SetIpv6MulticastInterface_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=265)*
 
 
 <table>
@@ -8745,8 +8747,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetIpv6MulticastLoopback_Result {#BaseSocket_SetIpv6MulticastLoopback_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=188)*
+### BaseSocket_SetIpv6MulticastLoopback_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetIpv6MulticastLoopback_Result data-text="BaseSocket_SetIpv6MulticastLoopback_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=285)*
 
 
 <table>
@@ -8764,8 +8766,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetIpv6Only_Result {#BaseSocket_SetIpv6Only_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=193)*
+### BaseSocket_SetIpv6Only_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetIpv6Only_Result data-text="BaseSocket_SetIpv6Only_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=294)*
 
 
 <table>
@@ -8783,8 +8785,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetIpv6ReceiveTrafficClass_Result {#BaseSocket_SetIpv6ReceiveTrafficClass_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=200)*
+### BaseSocket_SetIpv6ReceiveTrafficClass_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetIpv6ReceiveTrafficClass_Result data-text="BaseSocket_SetIpv6ReceiveTrafficClass_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=305)*
 
 
 <table>
@@ -8802,8 +8804,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetIpv6TrafficClass_Result {#BaseSocket_SetIpv6TrafficClass_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=209)*
+### BaseSocket_SetIpv6TrafficClass_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetIpv6TrafficClass_Result data-text="BaseSocket_SetIpv6TrafficClass_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=318)*
 
 
 <table>
@@ -8821,8 +8823,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetKeepAlive_Result {#BaseSocket_SetKeepAlive_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=84)*
+### BaseSocket_SetKeepAlive_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetKeepAlive_Result data-text="BaseSocket_SetKeepAlive_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=104)*
 
 
 <table>
@@ -8840,8 +8842,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetLinger_Result {#BaseSocket_SetLinger_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=99)*
+### BaseSocket_SetLinger_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetLinger_Result data-text="BaseSocket_SetLinger_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=132)*
 
 
 <table>
@@ -8859,8 +8861,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetNoCheck_Result {#BaseSocket_SetNoCheck_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=94)*
+### BaseSocket_SetNoCheck_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetNoCheck_Result data-text="BaseSocket_SetNoCheck_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=122)*
 
 
 <table>
@@ -8878,8 +8880,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetOutOfBandInline_Result {#BaseSocket_SetOutOfBandInline_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=89)*
+### BaseSocket_SetOutOfBandInline_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetOutOfBandInline_Result data-text="BaseSocket_SetOutOfBandInline_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=113)*
 
 
 <table>
@@ -8897,8 +8899,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetReceiveBuffer_Result {#BaseSocket_SetReceiveBuffer_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=79)*
+### BaseSocket_SetReceiveBuffer_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetReceiveBuffer_Result data-text="BaseSocket_SetReceiveBuffer_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=95)*
 
 
 <table>
@@ -8916,8 +8918,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetReuseAddress_Result {#BaseSocket_SetReuseAddress_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=58)*
+### BaseSocket_SetReuseAddress_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetReuseAddress_Result data-text="BaseSocket_SetReuseAddress_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=62)*
 
 
 <table>
@@ -8935,8 +8937,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetReusePort_Result {#BaseSocket_SetReusePort_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=104)*
+### BaseSocket_SetReusePort_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetReusePort_Result data-text="BaseSocket_SetReusePort_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=142)*
 
 
 <table>
@@ -8954,8 +8956,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetSendBuffer_Result {#BaseSocket_SetSendBuffer_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=74)*
+### BaseSocket_SetSendBuffer_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetSendBuffer_Result data-text="BaseSocket_SetSendBuffer_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=86)*
 
 
 <table>
@@ -8973,8 +8975,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetTimestamp_Result {#BaseSocket_SetTimestamp_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=122)*
+### BaseSocket_SetTimestamp_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_SetTimestamp_Result data-text="BaseSocket_SetTimestamp_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=170)*
 
 
 <table>
@@ -8992,8 +8994,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_Shutdown2_Result {#BaseSocket_Shutdown2_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=55)*
+### BaseSocket_Shutdown2_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BaseSocket_Shutdown2_Result data-text="BaseSocket_Shutdown2_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=57)*
 
 
 <table>
@@ -9011,8 +9013,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### DatagramSocket_GetInfo_Result {#DatagramSocket_GetInfo_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=291)*
+### DatagramSocket_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DatagramSocket_GetInfo_Result data-text="DatagramSocket_GetInfo_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=418)*
 
 
 <table>
@@ -9030,8 +9032,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### DatagramSocket_RecvMsg_Result {#DatagramSocket_RecvMsg_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=286)*
+### DatagramSocket_RecvMsg_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DatagramSocket_RecvMsg_Result data-text="DatagramSocket_RecvMsg_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=401)*
 
 
 <table>
@@ -9049,8 +9051,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### DatagramSocket_SendMsg_Result {#DatagramSocket_SendMsg_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=288)*
+### DatagramSocket_SendMsg_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DatagramSocket_SendMsg_Result data-text="DatagramSocket_SendMsg_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=413)*
 
 
 <table>
@@ -9068,8 +9070,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### DatagramSocket_Shutdown_Result {#DatagramSocket_Shutdown_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=283)*
+### DatagramSocket_Shutdown_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DatagramSocket_Shutdown_Result data-text="DatagramSocket_Shutdown_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=393)*
 
 
 <table>
@@ -9087,8 +9089,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### OptionalUint32 {#OptionalUint32}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=241)*
+### OptionalUint32 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#OptionalUint32 data-text="OptionalUint32"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=352)*
 
 <p>An optional uint32 value.</p>
 
@@ -9107,8 +9109,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### OptionalUint8 {#OptionalUint8}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=234)*
+### OptionalUint8 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#OptionalUint8 data-text="OptionalUint8"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=345)*
 
 <p>An optional byte value.</p>
 
@@ -9127,8 +9129,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### Provider_DatagramSocket_Result {#Provider_DatagramSocket_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=568)*
+### Provider_DatagramSocket_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_DatagramSocket_Result data-text="Provider_DatagramSocket_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=770)*
 
 
 <table>
@@ -9146,8 +9148,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### Provider_InterfaceIndexToName_Result {#Provider_InterfaceIndexToName_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=572)*
+### Provider_InterfaceIndexToName_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Provider_InterfaceIndexToName_Result data-text="Provider_InterfaceIndexToName_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=778)*
 
 
 <table>
@@ -9165,8 +9167,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### Provider_InterfaceNameToFlags_Result {#Provider_InterfaceNameToFlags_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=578)*
+### Provider_InterfaceNameToFlags_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Provider_InterfaceNameToFlags_Result data-text="Provider_InterfaceNameToFlags_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=792)*
 
 
 <table>
@@ -9184,8 +9186,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### Provider_InterfaceNameToIndex_Result {#Provider_InterfaceNameToIndex_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=575)*
+### Provider_InterfaceNameToIndex_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Provider_InterfaceNameToIndex_Result data-text="Provider_InterfaceNameToIndex_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=785)*
 
 
 <table>
@@ -9203,8 +9205,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### Provider_StreamSocket_Result {#Provider_StreamSocket_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=566)*
+### Provider_StreamSocket_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_StreamSocket_Result data-text="Provider_StreamSocket_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=763)*
 
 
 <table>
@@ -9222,8 +9224,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_Accept_Result {#StreamSocket_Accept_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=309)*
+### StreamSocket_Accept_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StreamSocket_Accept_Result data-text="StreamSocket_Accept_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=443)*
 
 
 <table>
@@ -9241,8 +9243,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_GetInfo_Result {#StreamSocket_GetInfo_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=312)*
+### StreamSocket_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetInfo_Result data-text="StreamSocket_GetInfo_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=449)*
 
 
 <table>
@@ -9260,8 +9262,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_GetTcpCongestion_Result {#StreamSocket_GetTcpCongestion_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=375)*
+### StreamSocket_GetTcpCongestion_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpCongestion_Result data-text="StreamSocket_GetTcpCongestion_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=563)*
 
 
 <table>
@@ -9279,8 +9281,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_GetTcpCork_Result {#StreamSocket_GetTcpCork_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=327)*
+### StreamSocket_GetTcpCork_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpCork_Result data-text="StreamSocket_GetTcpCork_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=477)*
 
 
 <table>
@@ -9298,8 +9300,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_GetTcpDeferAccept_Result {#StreamSocket_GetTcpDeferAccept_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=357)*
+### StreamSocket_GetTcpDeferAccept_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpDeferAccept_Result data-text="StreamSocket_GetTcpDeferAccept_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=531)*
 
 
 <table>
@@ -9317,8 +9319,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_GetTcpInfo_Result {#StreamSocket_GetTcpInfo_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=365)*
+### StreamSocket_GetTcpInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpInfo_Result data-text="StreamSocket_GetTcpInfo_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=545)*
 
 
 <table>
@@ -9336,8 +9338,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_GetTcpKeepAliveCount_Result {#StreamSocket_GetTcpKeepAliveCount_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=342)*
+### StreamSocket_GetTcpKeepAliveCount_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpKeepAliveCount_Result data-text="StreamSocket_GetTcpKeepAliveCount_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=504)*
 
 
 <table>
@@ -9355,8 +9357,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_GetTcpKeepAliveIdle_Result {#StreamSocket_GetTcpKeepAliveIdle_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=332)*
+### StreamSocket_GetTcpKeepAliveIdle_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpKeepAliveIdle_Result data-text="StreamSocket_GetTcpKeepAliveIdle_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=486)*
 
 
 <table>
@@ -9374,8 +9376,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_GetTcpKeepAliveInterval_Result {#StreamSocket_GetTcpKeepAliveInterval_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=337)*
+### StreamSocket_GetTcpKeepAliveInterval_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpKeepAliveInterval_Result data-text="StreamSocket_GetTcpKeepAliveInterval_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=495)*
 
 
 <table>
@@ -9393,8 +9395,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_GetTcpLinger_Result {#StreamSocket_GetTcpLinger_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=352)*
+### StreamSocket_GetTcpLinger_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpLinger_Result data-text="StreamSocket_GetTcpLinger_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=522)*
 
 
 <table>
@@ -9412,8 +9414,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_GetTcpMaxSegment_Result {#StreamSocket_GetTcpMaxSegment_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=322)*
+### StreamSocket_GetTcpMaxSegment_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpMaxSegment_Result data-text="StreamSocket_GetTcpMaxSegment_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=468)*
 
 
 <table>
@@ -9431,8 +9433,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_GetTcpNoDelay_Result {#StreamSocket_GetTcpNoDelay_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=317)*
+### StreamSocket_GetTcpNoDelay_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpNoDelay_Result data-text="StreamSocket_GetTcpNoDelay_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=459)*
 
 
 <table>
@@ -9450,8 +9452,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_GetTcpQuickAck_Result {#StreamSocket_GetTcpQuickAck_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=370)*
+### StreamSocket_GetTcpQuickAck_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpQuickAck_Result data-text="StreamSocket_GetTcpQuickAck_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=554)*
 
 
 <table>
@@ -9469,8 +9471,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_GetTcpSynCount_Result {#StreamSocket_GetTcpSynCount_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=347)*
+### StreamSocket_GetTcpSynCount_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpSynCount_Result data-text="StreamSocket_GetTcpSynCount_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=513)*
 
 
 <table>
@@ -9488,8 +9490,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_GetTcpUserTimeout_Result {#StreamSocket_GetTcpUserTimeout_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=380)*
+### StreamSocket_GetTcpUserTimeout_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpUserTimeout_Result data-text="StreamSocket_GetTcpUserTimeout_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=572)*
 
 
 <table>
@@ -9507,8 +9509,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_GetTcpWindowClamp_Result {#StreamSocket_GetTcpWindowClamp_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=362)*
+### StreamSocket_GetTcpWindowClamp_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_GetTcpWindowClamp_Result data-text="StreamSocket_GetTcpWindowClamp_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=540)*
 
 
 <table>
@@ -9526,8 +9528,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_Listen_Result {#StreamSocket_Listen_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=307)*
+### StreamSocket_Listen_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_Listen_Result data-text="StreamSocket_Listen_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=439)*
 
 
 <table>
@@ -9545,8 +9547,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_SetTcpCongestion_Result {#StreamSocket_SetTcpCongestion_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=373)*
+### StreamSocket_SetTcpCongestion_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpCongestion_Result data-text="StreamSocket_SetTcpCongestion_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=561)*
 
 
 <table>
@@ -9564,8 +9566,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_SetTcpCork_Result {#StreamSocket_SetTcpCork_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=325)*
+### StreamSocket_SetTcpCork_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpCork_Result data-text="StreamSocket_SetTcpCork_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=475)*
 
 
 <table>
@@ -9583,8 +9585,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_SetTcpDeferAccept_Result {#StreamSocket_SetTcpDeferAccept_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=355)*
+### StreamSocket_SetTcpDeferAccept_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpDeferAccept_Result data-text="StreamSocket_SetTcpDeferAccept_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=529)*
 
 
 <table>
@@ -9602,8 +9604,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_SetTcpKeepAliveCount_Result {#StreamSocket_SetTcpKeepAliveCount_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=340)*
+### StreamSocket_SetTcpKeepAliveCount_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpKeepAliveCount_Result data-text="StreamSocket_SetTcpKeepAliveCount_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=502)*
 
 
 <table>
@@ -9621,8 +9623,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_SetTcpKeepAliveIdle_Result {#StreamSocket_SetTcpKeepAliveIdle_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=330)*
+### StreamSocket_SetTcpKeepAliveIdle_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpKeepAliveIdle_Result data-text="StreamSocket_SetTcpKeepAliveIdle_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=484)*
 
 
 <table>
@@ -9640,8 +9642,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_SetTcpKeepAliveInterval_Result {#StreamSocket_SetTcpKeepAliveInterval_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=335)*
+### StreamSocket_SetTcpKeepAliveInterval_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpKeepAliveInterval_Result data-text="StreamSocket_SetTcpKeepAliveInterval_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=493)*
 
 
 <table>
@@ -9659,8 +9661,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_SetTcpLinger_Result {#StreamSocket_SetTcpLinger_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=350)*
+### StreamSocket_SetTcpLinger_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpLinger_Result data-text="StreamSocket_SetTcpLinger_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=520)*
 
 
 <table>
@@ -9678,8 +9680,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_SetTcpMaxSegment_Result {#StreamSocket_SetTcpMaxSegment_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=320)*
+### StreamSocket_SetTcpMaxSegment_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpMaxSegment_Result data-text="StreamSocket_SetTcpMaxSegment_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=466)*
 
 
 <table>
@@ -9697,8 +9699,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_SetTcpNoDelay_Result {#StreamSocket_SetTcpNoDelay_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=315)*
+### StreamSocket_SetTcpNoDelay_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpNoDelay_Result data-text="StreamSocket_SetTcpNoDelay_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=457)*
 
 
 <table>
@@ -9716,8 +9718,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_SetTcpQuickAck_Result {#StreamSocket_SetTcpQuickAck_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=368)*
+### StreamSocket_SetTcpQuickAck_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpQuickAck_Result data-text="StreamSocket_SetTcpQuickAck_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=552)*
 
 
 <table>
@@ -9735,8 +9737,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_SetTcpSynCount_Result {#StreamSocket_SetTcpSynCount_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=345)*
+### StreamSocket_SetTcpSynCount_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpSynCount_Result data-text="StreamSocket_SetTcpSynCount_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=511)*
 
 
 <table>
@@ -9754,8 +9756,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_SetTcpUserTimeout_Result {#StreamSocket_SetTcpUserTimeout_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=378)*
+### StreamSocket_SetTcpUserTimeout_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpUserTimeout_Result data-text="StreamSocket_SetTcpUserTimeout_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=570)*
 
 
 <table>
@@ -9773,8 +9775,8 @@ operation.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_SetTcpWindowClamp_Result {#StreamSocket_SetTcpWindowClamp_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=360)*
+### StreamSocket_SetTcpWindowClamp_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StreamSocket_SetTcpWindowClamp_Result data-text="StreamSocket_SetTcpWindowClamp_Result"}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=538)*
 
 
 <table>
@@ -9796,10 +9798,10 @@ operation.</p>
 
 ## **BITS**
 
-### InterfaceFlags {#InterfaceFlags}
+### InterfaceFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#InterfaceFlags}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=543)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=737)*
 
 <p>Bits representing the interface flags as returned by the SIOCGIFFLAGS ioctl
 operation. These bitmasks are intended to track the C API definition. For
@@ -9873,10 +9875,10 @@ example, <code>InterfaceFlags.UP</code> corresponds to <code>IFF_UP</code>, etc.
             <td></td>
         </tr></table>
 
-### RecvMsgFlags {#RecvMsgFlags}
+### RecvMsgFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RecvMsgFlags}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=258)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=366)*
 
 <p>Flags controlling RecvMsg behavior.</p>
 
@@ -9890,10 +9892,10 @@ Type: <code>uint16</code>
 </td>
         </tr></table>
 
-### SendMsgFlags {#SendMsgFlags}
+### SendMsgFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SendMsgFlags}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=266)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=374)*
 
 
 
@@ -9904,10 +9906,10 @@ Type: <code>uint16</code>
             <td></td>
         </tr></table>
 
-### ShutdownMode {#ShutdownMode}
+### ShutdownMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ShutdownMode}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=21)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=13)*
 
 <p>Socket shutdown mode.</p>
 
@@ -9927,31 +9929,5 @@ Type: <code>uint16</code>
 
 
 
-## **CONSTANTS**
 
-<table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="INTERFACE_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=15">INTERFACE_NAME_LENGTH</a></td>
-            <td>
-                    <code>15</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td><p>The maximum length of an interface name.</p>
-</td>
-        </tr>
-    
-</table>
-
-
-
-## **TYPE ALIASES**
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="interface_name">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=18">interface_name</a></td>
-            <td>
-                <code>string</code>[<code><a class='link' href='#INTERFACE_NAME_LENGTH'>INTERFACE_NAME_LENGTH</a></code>]</td>
-            <td><p>An interface name as a sequence of bytes.</p>
-</td>
-        </tr></table>
 

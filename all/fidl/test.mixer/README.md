@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # test.mixer
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### ExampleHandleStruct {#ExampleHandleStruct}
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=39)*
+### ExampleHandleStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ExampleHandleStruct data-text="ExampleHandleStruct"}
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=38)*
 
 
 
@@ -23,8 +25,8 @@
         </tr>
 </table>
 
-### ExampleStruct {#ExampleStruct}
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=22)*
+### ExampleStruct  {#ExampleStruct data-text="ExampleStruct"}
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=21)*
 
 
 
@@ -43,10 +45,10 @@
 
 ## **ENUMS**
 
-### ExampleFlexibleEnum {#ExampleFlexibleEnum}
+### ExampleFlexibleEnum [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ExampleFlexibleEnum}
 Type: <code>uint8</code>
 
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=14)*
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=13)*
 
 
 
@@ -57,10 +59,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### ExampleStrictEnum {#ExampleStrictEnum}
+### ExampleStrictEnum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ExampleStrictEnum}
 Type: <code>uint8</code>
 
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=18)*
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=17)*
 
 
 
@@ -75,10 +77,10 @@ Type: <code>uint8</code>
 
 ## **TABLES**
 
-### ExampleTable {#ExampleTable}
+### ExampleTable  {#ExampleTable data-text="ExampleTable"}
 
 
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=26)*
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=25)*
 
 
 
@@ -104,8 +106,8 @@ Type: <code>uint8</code>
 
 ## **UNIONS**
 
-### ExampleFlexibleUnion {#ExampleFlexibleUnion}
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=35)*
+### ExampleFlexibleUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ExampleFlexibleUnion data-text="ExampleFlexibleUnion"}
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=34)*
 
 
 <table>
@@ -117,8 +119,8 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### ExampleStrictUnion {#ExampleStrictUnion}
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=31)*
+### ExampleStrictUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ExampleStrictUnion data-text="ExampleStrictUnion"}
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=30)*
 
 
 <table>
@@ -134,10 +136,10 @@ Type: <code>uint8</code>
 
 ## **BITS**
 
-### ExampleFlexibleBits {#ExampleFlexibleBits}
+### ExampleFlexibleBits [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ExampleFlexibleBits}
 Type: <code>uint8</code>
 
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=6)*
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=5)*
 
 
 
@@ -148,10 +150,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### ExampleStrictBits {#ExampleStrictBits}
+### ExampleStrictBits [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ExampleStrictBits}
 Type: <code>uint8</code>
 
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=10)*
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=9)*
 
 
 

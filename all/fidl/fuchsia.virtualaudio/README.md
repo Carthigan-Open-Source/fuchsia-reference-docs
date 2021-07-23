@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.virtualaudio
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Configuration {#Configuration}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=210)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=256)*
 
 <p>This protocol is conceptually a base protocol to Device. It exposes the
 methods used to specify the properties of a virtual audio device (its
@@ -25,7 +27,7 @@ activated, format ranges are returned by the driver in response to an
 audio_sample_format_t, and rate_family_flags is a bit field of possible
 constants beginning with <code>ASF_RANGE_FLAG_FPS_</code>. See audio.h for details.</p>
 
-#### Request
+#### Request {#Configuration.AddFormatRange_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -68,7 +70,7 @@ constants beginning with <code>ASF_RANGE_FLAG_FPS_</code>. See audio.h for detai
 configurations. As with <code>AddFormatRange()</code>, this method must be called
 before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
-#### Request
+#### Request {#Configuration.ClearFormatRanges_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -81,7 +83,7 @@ before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 on active devices. In other words, it must be called before calling
 <code>Add()</code>, or after <code>Remove()</code>.</p>
 
-#### Request
+#### Request {#Configuration.ResetConfiguration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -91,7 +93,7 @@ on active devices. In other words, it must be called before calling
 ### SetClockDomain {#Configuration.SetClockDomain}
 
 
-#### Request
+#### Request {#Configuration.SetClockDomain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -122,7 +124,7 @@ notifications. Neither clock domain nor position notifications are
 directly exposed to clients by public APIs, but these are both used in
 AudioCore's device (or more accurately, domain) clock recovery.</p>
 
-#### Request
+#### Request {#Configuration.SetClockProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -145,7 +147,7 @@ AudioCore's device (or more accurately, domain) clock recovery.</p>
 associated with the device node for this virtual device. This must be
 called before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
-#### Request
+#### Request {#Configuration.SetDeviceName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -164,7 +166,7 @@ be called before calling <code>Add()</code>, or after <code>Remove()</code>. Onc
 is activated, this value is returned by the driver in response to an
 <code>AUDIO_STREAM_CMD_SET_FORMAT</code> command.</p>
 
-#### Request
+#### Request {#Configuration.SetExternalDelay_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -183,7 +185,7 @@ before calling <code>Add()</code>, or after <code>Remove()</code>. Once the devi
 activated, the depth of its FIFO is returned by the driver in response
 to an <code>AUDIO_RB_CMD_GET_FIFO_DEPTH</code> command on the ring buffer channel.</p>
 
-#### Request
+#### Request {#Configuration.SetFifoDepth_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -206,7 +208,7 @@ clients by the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol: return
 in an <code>AudioGainInfo</code> struct by <code>GetDeviceGain()</code> and the
 <code>-&gt;OnDeviceGainChanged()</code> event.</p>
 
-#### Request
+#### Request {#Configuration.SetGainProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -262,7 +264,7 @@ this value in response to an <code>AUDIO_STREAM_CMD_GET_STRING</code> command of
 <code>fuchsia.media.AudioDeviceEnumerator</code> protocol, in an <code>AudioDeviceInfo</code>
 struct returned from <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
-#### Request
+#### Request {#Configuration.SetManufacturer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -285,7 +287,7 @@ to clients by the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol: in
 <code>GetDevices()</code>, <code>GetDefaultInputDevice()</code>/<code>GetDefaultOutputDevice()</code> and
 the <code>-&gt;OnDefaultDeviceChanged()</code> event.</p>
 
-#### Request
+#### Request {#Configuration.SetPlugProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -321,7 +323,7 @@ this value in response to an <code>AUDIO_STREAM_CMD_GET_STRING</code> command of
 <code>fuchsia.media.AudioDeviceEnumerator</code> protocol, in an <code>AudioDeviceInfo</code>
 struct returned from <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
-#### Request
+#### Request {#Configuration.SetProduct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -341,7 +343,7 @@ ring buffer and its size are returned by the driver in response to an
 <code>AUDIO_RB_CMD_GET_BUFFER</code> command on the ring buffer channel.
 Note: both min_frames and max_frames must be multiples of modulo_frames.</p>
 
-#### Request
+#### Request {#Configuration.SetRingBufferRestrictions_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -373,7 +375,7 @@ to clients by the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol:
 returned in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> or
 <code>-&gt;OnDeviceAdded()</code>.</p>
 
-#### Request
+#### Request {#Configuration.SetUniqueId_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -386,7 +388,7 @@ returned in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> 
 
 
 ## Control {#Control}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=35)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=39)*
 
 <p>This protocol provides the caller a high-level ON/OFF switch for overall
 virtual audio functionality at the system level. When virtualaudio is
@@ -400,13 +402,13 @@ be converted into devices by calling <code>Add()</code>.</p>
 This method's callback can be used as a mechanism to synchronize with
 other asynchronous in-flight virtualaudio FIDL operations.</p>
 
-#### Request
+#### Request {#Control.Disable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Control.Disable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -419,13 +421,13 @@ existing Configs. By default, virtualaudio is enabled on system startup.
 This method's callback can be used as a mechanism to synchronize with
 other asynchronous in-flight virtualaudio FIDL operations.</p>
 
-#### Request
+#### Request {#Control.Enable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Control.Enable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -436,13 +438,13 @@ other asynchronous in-flight virtualaudio FIDL operations.</p>
 This method's callback can be used as a mechanism to synchronize with
 other asynchronous in-flight virtualaudio FIDL operations.</p>
 
-#### Request
+#### Request {#Control.GetNumDevices_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Control.GetNumDevices_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -458,7 +460,7 @@ other asynchronous in-flight virtualaudio FIDL operations.</p>
         </tr></table>
 
 ## Device {#Device}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=99)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=105)*
 
 <p>This protocol represents the base functionality of active Input and Output
 audio devices -- methods that are common to both protocols. This protocol,
@@ -475,7 +477,7 @@ arrivals are exposed to clients by the
 <code>fuchsia.media.AudioDeviceEnumerator</code> protocol, in <code>GetDevices()</code> and
 the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
-#### Request
+#### Request {#Device.Add_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -491,7 +493,7 @@ activated, format ranges are returned by the driver in response to an
 audio_sample_format_t, and rate_family_flags is a bit field of possible
 constants beginning with <code>ASF_RANGE_FLAG_FPS_</code>. See audio.h for details.</p>
 
-#### Request
+#### Request {#Device.AddFormatRange_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -535,7 +537,7 @@ timing and content of position notifications the driver emits.
 'ppm_monotonic' cannot exceed [-1000,+1000]. Each rate change in rate is
 standalone; i.e. successive rate changes are not cumulative.</p>
 
-#### Request
+#### Request {#Device.AdjustClockRate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -560,7 +562,7 @@ default. This, in turn, is exposed to clients by the
 <code>GetDefaultInputDevice()</code>/<code>GetDefaultOutputDevice()</code> and the
 <code>-&gt;OnDefaultDeviceChanged()</code> event.</p>
 
-#### Request
+#### Request {#Device.ChangePlugState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -583,7 +585,7 @@ default. This, in turn, is exposed to clients by the
 configurations. As with <code>AddFormatRange()</code>, this method must be called
 before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
-#### Request
+#### Request {#Device.ClearFormatRanges_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -596,13 +598,13 @@ before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 to a client <code>AUDIO_RB_CMD_GET_BUFFER</code> command. This will only occur
 after the client sets the format and retrieves other driver information.</p>
 
-#### Request
+#### Request {#Device.GetBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -630,13 +632,13 @@ device has been added, and is only allowed to occur before the device's
 ring buffer has been returned (i.e., before an
 <code>AUDIO_RB_CMD_GET_BUFFER</code> command).</p>
 
-#### Request
+#### Request {#Device.GetFormat_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetFormat_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -667,13 +669,13 @@ ring buffer has been returned (i.e., before an
 added, a client can call this at any time -- even before the ring buffer
 has been established, or before the format has been set.</p>
 
-#### Request
+#### Request {#Device.GetGain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetGain_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -700,13 +702,13 @@ with the time (per MONOTONIC clock) that corresponds with that position.
 This can only be called after the ring buffer is established. If the
 device has not yet Started streaming, then zero will always be returned.</p>
 
-#### Request
+#### Request {#Device.GetPosition_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetPosition_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -727,7 +729,7 @@ device has not yet Started streaming, then zero will always be returned.</p>
 
 
 
-#### Response
+#### Response {#Device.OnBufferCreated_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -761,7 +763,7 @@ that corresponds with that ring buffer position.</p>
 
 
 
-#### Response
+#### Response {#Device.OnPositionNotify_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -782,7 +784,7 @@ that corresponds with that ring buffer position.</p>
 
 
 
-#### Response
+#### Response {#Device.OnSetFormat_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -813,7 +815,7 @@ that corresponds with that ring buffer position.</p>
 
 
 
-#### Response
+#### Response {#Device.OnSetGain_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -841,7 +843,7 @@ streaming. This can only occur after a device is fully configured
 
 
 
-#### Response
+#### Response {#Device.OnStart_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -861,7 +863,7 @@ position will re-begin at 0, if the device is again Started.</p>
 
 
 
-#### Response
+#### Response {#Device.OnStop_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -884,7 +886,7 @@ will be unloaded, and the device node closed. Device removals are
 exposed to clients by <code>fuchsia.media.AudioDeviceEnumerator</code>, in
 <code>GetDevices()</code> and <code>-&gt;OnDeviceRemoved()</code>.</p>
 
-#### Request
+#### Request {#Device.Remove_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -897,7 +899,7 @@ exposed to clients by <code>fuchsia.media.AudioDeviceEnumerator</code>, in
 on active devices. In other words, it must be called before calling
 <code>Add()</code>, or after <code>Remove()</code>.</p>
 
-#### Request
+#### Request {#Device.ResetConfiguration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -907,7 +909,7 @@ on active devices. In other words, it must be called before calling
 ### SetClockDomain {#Device.SetClockDomain}
 
 
-#### Request
+#### Request {#Device.SetClockDomain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -938,7 +940,7 @@ notifications. Neither clock domain nor position notifications are
 directly exposed to clients by public APIs, but these are both used in
 AudioCore's device (or more accurately, domain) clock recovery.</p>
 
-#### Request
+#### Request {#Device.SetClockProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -961,7 +963,7 @@ AudioCore's device (or more accurately, domain) clock recovery.</p>
 associated with the device node for this virtual device. This must be
 called before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
-#### Request
+#### Request {#Device.SetDeviceName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -980,7 +982,7 @@ be called before calling <code>Add()</code>, or after <code>Remove()</code>. Onc
 is activated, this value is returned by the driver in response to an
 <code>AUDIO_STREAM_CMD_SET_FORMAT</code> command.</p>
 
-#### Request
+#### Request {#Device.SetExternalDelay_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -999,7 +1001,7 @@ before calling <code>Add()</code>, or after <code>Remove()</code>. Once the devi
 activated, the depth of its FIFO is returned by the driver in response
 to an <code>AUDIO_RB_CMD_GET_FIFO_DEPTH</code> command on the ring buffer channel.</p>
 
-#### Request
+#### Request {#Device.SetFifoDepth_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1022,7 +1024,7 @@ clients by the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol: return
 in an <code>AudioGainInfo</code> struct by <code>GetDeviceGain()</code> and the
 <code>-&gt;OnDeviceGainChanged()</code> event.</p>
 
-#### Request
+#### Request {#Device.SetGainProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1078,7 +1080,7 @@ this value in response to an <code>AUDIO_STREAM_CMD_GET_STRING</code> command of
 <code>fuchsia.media.AudioDeviceEnumerator</code> protocol, in an <code>AudioDeviceInfo</code>
 struct returned from <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
-#### Request
+#### Request {#Device.SetManufacturer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1099,7 +1101,7 @@ started), logically it makes most sense to call this immediately after
 receiving details about the just-created ring buffer, via <code>GetBuffer</code> or
 the <code>-&gt;OnBufferCreated</code> event.</p>
 
-#### Request
+#### Request {#Device.SetNotificationFrequency_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1122,7 +1124,7 @@ to clients by the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol: in
 <code>GetDevices()</code>, <code>GetDefaultInputDevice()</code>/<code>GetDefaultOutputDevice()</code> and
 the <code>-&gt;OnDefaultDeviceChanged()</code> event.</p>
 
-#### Request
+#### Request {#Device.SetPlugProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1158,7 +1160,7 @@ this value in response to an <code>AUDIO_STREAM_CMD_GET_STRING</code> command of
 <code>fuchsia.media.AudioDeviceEnumerator</code> protocol, in an <code>AudioDeviceInfo</code>
 struct returned from <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
-#### Request
+#### Request {#Device.SetProduct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1178,7 +1180,7 @@ ring buffer and its size are returned by the driver in response to an
 <code>AUDIO_RB_CMD_GET_BUFFER</code> command on the ring buffer channel.
 Note: both min_frames and max_frames must be multiples of modulo_frames.</p>
 
-#### Request
+#### Request {#Device.SetRingBufferRestrictions_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1210,7 +1212,7 @@ to clients by the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol:
 returned in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> or
 <code>-&gt;OnDeviceAdded()</code>.</p>
 
-#### Request
+#### Request {#Device.SetUniqueId_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1223,7 +1225,7 @@ returned in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> 
 
 
 ## Forwarder {#Forwarder}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=20)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=18)*
 
 <p>Using this Simple Layout (C-bound) protocol, an intermediary (such as the
 virtual audio service) forwards FIDL protocol requests to the virtual audio
@@ -1233,7 +1235,7 @@ with this driver -- specifically the Control, Input and Output protocols.</p>
 ### SendControl {#Forwarder.SendControl}
 
 
-#### Request
+#### Request {#Forwarder.SendControl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1248,7 +1250,7 @@ with this driver -- specifically the Control, Input and Output protocols.</p>
 ### SendInput {#Forwarder.SendInput}
 
 
-#### Request
+#### Request {#Forwarder.SendInput_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1263,7 +1265,7 @@ with this driver -- specifically the Control, Input and Output protocols.</p>
 ### SendOutput {#Forwarder.SendOutput}
 
 
-#### Request
+#### Request {#Forwarder.SendOutput_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1276,7 +1278,7 @@ with this driver -- specifically the Control, Input and Output protocols.</p>
 
 
 ## Input {#Input}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=69)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=75)*
 
 <p>This protocol represents an active virtual audio input device. It inherits
 the parent protocols Device and Configuration. This protocol, as well as the
@@ -1293,7 +1295,7 @@ arrivals are exposed to clients by the
 <code>fuchsia.media.AudioDeviceEnumerator</code> protocol, in <code>GetDevices()</code> and
 the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
-#### Request
+#### Request {#Input.Add_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -1309,7 +1311,7 @@ activated, format ranges are returned by the driver in response to an
 audio_sample_format_t, and rate_family_flags is a bit field of possible
 constants beginning with <code>ASF_RANGE_FLAG_FPS_</code>. See audio.h for details.</p>
 
-#### Request
+#### Request {#Input.AddFormatRange_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1353,7 +1355,7 @@ timing and content of position notifications the driver emits.
 'ppm_monotonic' cannot exceed [-1000,+1000]. Each rate change in rate is
 standalone; i.e. successive rate changes are not cumulative.</p>
 
-#### Request
+#### Request {#Input.AdjustClockRate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1378,7 +1380,7 @@ default. This, in turn, is exposed to clients by the
 <code>GetDefaultInputDevice()</code>/<code>GetDefaultOutputDevice()</code> and the
 <code>-&gt;OnDefaultDeviceChanged()</code> event.</p>
 
-#### Request
+#### Request {#Input.ChangePlugState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1401,7 +1403,7 @@ default. This, in turn, is exposed to clients by the
 configurations. As with <code>AddFormatRange()</code>, this method must be called
 before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
-#### Request
+#### Request {#Input.ClearFormatRanges_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -1414,13 +1416,13 @@ before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 to a client <code>AUDIO_RB_CMD_GET_BUFFER</code> command. This will only occur
 after the client sets the format and retrieves other driver information.</p>
 
-#### Request
+#### Request {#Input.GetBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Input.GetBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1448,13 +1450,13 @@ device has been added, and is only allowed to occur before the device's
 ring buffer has been returned (i.e., before an
 <code>AUDIO_RB_CMD_GET_BUFFER</code> command).</p>
 
-#### Request
+#### Request {#Input.GetFormat_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Input.GetFormat_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1485,13 +1487,13 @@ ring buffer has been returned (i.e., before an
 added, a client can call this at any time -- even before the ring buffer
 has been established, or before the format has been set.</p>
 
-#### Request
+#### Request {#Input.GetGain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Input.GetGain_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1518,13 +1520,13 @@ with the time (per MONOTONIC clock) that corresponds with that position.
 This can only be called after the ring buffer is established. If the
 device has not yet Started streaming, then zero will always be returned.</p>
 
-#### Request
+#### Request {#Input.GetPosition_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Input.GetPosition_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1545,7 +1547,7 @@ device has not yet Started streaming, then zero will always be returned.</p>
 
 
 
-#### Response
+#### Response {#Input.OnBufferCreated_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1579,7 +1581,7 @@ that corresponds with that ring buffer position.</p>
 
 
 
-#### Response
+#### Response {#Input.OnPositionNotify_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1600,7 +1602,7 @@ that corresponds with that ring buffer position.</p>
 
 
 
-#### Response
+#### Response {#Input.OnSetFormat_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1631,7 +1633,7 @@ that corresponds with that ring buffer position.</p>
 
 
 
-#### Response
+#### Response {#Input.OnSetGain_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1659,7 +1661,7 @@ streaming. This can only occur after a device is fully configured
 
 
 
-#### Response
+#### Response {#Input.OnStart_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1679,7 +1681,7 @@ position will re-begin at 0, if the device is again Started.</p>
 
 
 
-#### Response
+#### Response {#Input.OnStop_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1702,7 +1704,7 @@ will be unloaded, and the device node closed. Device removals are
 exposed to clients by <code>fuchsia.media.AudioDeviceEnumerator</code>, in
 <code>GetDevices()</code> and <code>-&gt;OnDeviceRemoved()</code>.</p>
 
-#### Request
+#### Request {#Input.Remove_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -1715,7 +1717,7 @@ exposed to clients by <code>fuchsia.media.AudioDeviceEnumerator</code>, in
 on active devices. In other words, it must be called before calling
 <code>Add()</code>, or after <code>Remove()</code>.</p>
 
-#### Request
+#### Request {#Input.ResetConfiguration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -1725,7 +1727,7 @@ on active devices. In other words, it must be called before calling
 ### SetClockDomain {#Input.SetClockDomain}
 
 
-#### Request
+#### Request {#Input.SetClockDomain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1756,7 +1758,7 @@ notifications. Neither clock domain nor position notifications are
 directly exposed to clients by public APIs, but these are both used in
 AudioCore's device (or more accurately, domain) clock recovery.</p>
 
-#### Request
+#### Request {#Input.SetClockProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1779,7 +1781,7 @@ AudioCore's device (or more accurately, domain) clock recovery.</p>
 associated with the device node for this virtual device. This must be
 called before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
-#### Request
+#### Request {#Input.SetDeviceName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1798,7 +1800,7 @@ be called before calling <code>Add()</code>, or after <code>Remove()</code>. Onc
 is activated, this value is returned by the driver in response to an
 <code>AUDIO_STREAM_CMD_SET_FORMAT</code> command.</p>
 
-#### Request
+#### Request {#Input.SetExternalDelay_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1817,7 +1819,7 @@ before calling <code>Add()</code>, or after <code>Remove()</code>. Once the devi
 activated, the depth of its FIFO is returned by the driver in response
 to an <code>AUDIO_RB_CMD_GET_FIFO_DEPTH</code> command on the ring buffer channel.</p>
 
-#### Request
+#### Request {#Input.SetFifoDepth_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1840,7 +1842,7 @@ clients by the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol: return
 in an <code>AudioGainInfo</code> struct by <code>GetDeviceGain()</code> and the
 <code>-&gt;OnDeviceGainChanged()</code> event.</p>
 
-#### Request
+#### Request {#Input.SetGainProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1896,7 +1898,7 @@ this value in response to an <code>AUDIO_STREAM_CMD_GET_STRING</code> command of
 <code>fuchsia.media.AudioDeviceEnumerator</code> protocol, in an <code>AudioDeviceInfo</code>
 struct returned from <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
-#### Request
+#### Request {#Input.SetManufacturer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1917,7 +1919,7 @@ started), logically it makes most sense to call this immediately after
 receiving details about the just-created ring buffer, via <code>GetBuffer</code> or
 the <code>-&gt;OnBufferCreated</code> event.</p>
 
-#### Request
+#### Request {#Input.SetNotificationFrequency_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1940,7 +1942,7 @@ to clients by the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol: in
 <code>GetDevices()</code>, <code>GetDefaultInputDevice()</code>/<code>GetDefaultOutputDevice()</code> and
 the <code>-&gt;OnDefaultDeviceChanged()</code> event.</p>
 
-#### Request
+#### Request {#Input.SetPlugProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1976,7 +1978,7 @@ this value in response to an <code>AUDIO_STREAM_CMD_GET_STRING</code> command of
 <code>fuchsia.media.AudioDeviceEnumerator</code> protocol, in an <code>AudioDeviceInfo</code>
 struct returned from <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
-#### Request
+#### Request {#Input.SetProduct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1996,7 +1998,7 @@ ring buffer and its size are returned by the driver in response to an
 <code>AUDIO_RB_CMD_GET_BUFFER</code> command on the ring buffer channel.
 Note: both min_frames and max_frames must be multiples of modulo_frames.</p>
 
-#### Request
+#### Request {#Input.SetRingBufferRestrictions_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2028,7 +2030,7 @@ to clients by the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol:
 returned in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> or
 <code>-&gt;OnDeviceAdded()</code>.</p>
 
-#### Request
+#### Request {#Input.SetUniqueId_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2041,7 +2043,7 @@ returned in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> 
 
 
 ## Output {#Output}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=88)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=94)*
 
 <p>This protocol represents an active virtual audio output device. It inherits
 the parent protocols Device and Configuration. This protocol, as well as the
@@ -2058,7 +2060,7 @@ arrivals are exposed to clients by the
 <code>fuchsia.media.AudioDeviceEnumerator</code> protocol, in <code>GetDevices()</code> and
 the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
-#### Request
+#### Request {#Output.Add_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -2074,7 +2076,7 @@ activated, format ranges are returned by the driver in response to an
 audio_sample_format_t, and rate_family_flags is a bit field of possible
 constants beginning with <code>ASF_RANGE_FLAG_FPS_</code>. See audio.h for details.</p>
 
-#### Request
+#### Request {#Output.AddFormatRange_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2118,7 +2120,7 @@ timing and content of position notifications the driver emits.
 'ppm_monotonic' cannot exceed [-1000,+1000]. Each rate change in rate is
 standalone; i.e. successive rate changes are not cumulative.</p>
 
-#### Request
+#### Request {#Output.AdjustClockRate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2143,7 +2145,7 @@ default. This, in turn, is exposed to clients by the
 <code>GetDefaultInputDevice()</code>/<code>GetDefaultOutputDevice()</code> and the
 <code>-&gt;OnDefaultDeviceChanged()</code> event.</p>
 
-#### Request
+#### Request {#Output.ChangePlugState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2166,7 +2168,7 @@ default. This, in turn, is exposed to clients by the
 configurations. As with <code>AddFormatRange()</code>, this method must be called
 before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
-#### Request
+#### Request {#Output.ClearFormatRanges_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -2179,13 +2181,13 @@ before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 to a client <code>AUDIO_RB_CMD_GET_BUFFER</code> command. This will only occur
 after the client sets the format and retrieves other driver information.</p>
 
-#### Request
+#### Request {#Output.GetBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Output.GetBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2213,13 +2215,13 @@ device has been added, and is only allowed to occur before the device's
 ring buffer has been returned (i.e., before an
 <code>AUDIO_RB_CMD_GET_BUFFER</code> command).</p>
 
-#### Request
+#### Request {#Output.GetFormat_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Output.GetFormat_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2250,13 +2252,13 @@ ring buffer has been returned (i.e., before an
 added, a client can call this at any time -- even before the ring buffer
 has been established, or before the format has been set.</p>
 
-#### Request
+#### Request {#Output.GetGain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Output.GetGain_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2283,13 +2285,13 @@ with the time (per MONOTONIC clock) that corresponds with that position.
 This can only be called after the ring buffer is established. If the
 device has not yet Started streaming, then zero will always be returned.</p>
 
-#### Request
+#### Request {#Output.GetPosition_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Output.GetPosition_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2310,7 +2312,7 @@ device has not yet Started streaming, then zero will always be returned.</p>
 
 
 
-#### Response
+#### Response {#Output.OnBufferCreated_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2344,7 +2346,7 @@ that corresponds with that ring buffer position.</p>
 
 
 
-#### Response
+#### Response {#Output.OnPositionNotify_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2365,7 +2367,7 @@ that corresponds with that ring buffer position.</p>
 
 
 
-#### Response
+#### Response {#Output.OnSetFormat_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2396,7 +2398,7 @@ that corresponds with that ring buffer position.</p>
 
 
 
-#### Response
+#### Response {#Output.OnSetGain_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2424,7 +2426,7 @@ streaming. This can only occur after a device is fully configured
 
 
 
-#### Response
+#### Response {#Output.OnStart_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2444,7 +2446,7 @@ position will re-begin at 0, if the device is again Started.</p>
 
 
 
-#### Response
+#### Response {#Output.OnStop_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2467,7 +2469,7 @@ will be unloaded, and the device node closed. Device removals are
 exposed to clients by <code>fuchsia.media.AudioDeviceEnumerator</code>, in
 <code>GetDevices()</code> and <code>-&gt;OnDeviceRemoved()</code>.</p>
 
-#### Request
+#### Request {#Output.Remove_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -2480,7 +2482,7 @@ exposed to clients by <code>fuchsia.media.AudioDeviceEnumerator</code>, in
 on active devices. In other words, it must be called before calling
 <code>Add()</code>, or after <code>Remove()</code>.</p>
 
-#### Request
+#### Request {#Output.ResetConfiguration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -2490,7 +2492,7 @@ on active devices. In other words, it must be called before calling
 ### SetClockDomain {#Output.SetClockDomain}
 
 
-#### Request
+#### Request {#Output.SetClockDomain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2521,7 +2523,7 @@ notifications. Neither clock domain nor position notifications are
 directly exposed to clients by public APIs, but these are both used in
 AudioCore's device (or more accurately, domain) clock recovery.</p>
 
-#### Request
+#### Request {#Output.SetClockProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2544,7 +2546,7 @@ AudioCore's device (or more accurately, domain) clock recovery.</p>
 associated with the device node for this virtual device. This must be
 called before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
-#### Request
+#### Request {#Output.SetDeviceName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2563,7 +2565,7 @@ be called before calling <code>Add()</code>, or after <code>Remove()</code>. Onc
 is activated, this value is returned by the driver in response to an
 <code>AUDIO_STREAM_CMD_SET_FORMAT</code> command.</p>
 
-#### Request
+#### Request {#Output.SetExternalDelay_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2582,7 +2584,7 @@ before calling <code>Add()</code>, or after <code>Remove()</code>. Once the devi
 activated, the depth of its FIFO is returned by the driver in response
 to an <code>AUDIO_RB_CMD_GET_FIFO_DEPTH</code> command on the ring buffer channel.</p>
 
-#### Request
+#### Request {#Output.SetFifoDepth_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2605,7 +2607,7 @@ clients by the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol: return
 in an <code>AudioGainInfo</code> struct by <code>GetDeviceGain()</code> and the
 <code>-&gt;OnDeviceGainChanged()</code> event.</p>
 
-#### Request
+#### Request {#Output.SetGainProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2661,7 +2663,7 @@ this value in response to an <code>AUDIO_STREAM_CMD_GET_STRING</code> command of
 <code>fuchsia.media.AudioDeviceEnumerator</code> protocol, in an <code>AudioDeviceInfo</code>
 struct returned from <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
-#### Request
+#### Request {#Output.SetManufacturer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2682,7 +2684,7 @@ started), logically it makes most sense to call this immediately after
 receiving details about the just-created ring buffer, via <code>GetBuffer</code> or
 the <code>-&gt;OnBufferCreated</code> event.</p>
 
-#### Request
+#### Request {#Output.SetNotificationFrequency_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2705,7 +2707,7 @@ to clients by the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol: in
 <code>GetDevices()</code>, <code>GetDefaultInputDevice()</code>/<code>GetDefaultOutputDevice()</code> and
 the <code>-&gt;OnDefaultDeviceChanged()</code> event.</p>
 
-#### Request
+#### Request {#Output.SetPlugProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2741,7 +2743,7 @@ this value in response to an <code>AUDIO_STREAM_CMD_GET_STRING</code> command of
 <code>fuchsia.media.AudioDeviceEnumerator</code> protocol, in an <code>AudioDeviceInfo</code>
 struct returned from <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
-#### Request
+#### Request {#Output.SetProduct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2761,7 +2763,7 @@ ring buffer and its size are returned by the driver in response to an
 <code>AUDIO_RB_CMD_GET_BUFFER</code> command on the ring buffer channel.
 Note: both min_frames and max_frames must be multiples of modulo_frames.</p>
 
-#### Request
+#### Request {#Output.SetRingBufferRestrictions_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2793,7 +2795,7 @@ to clients by the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol:
 returned in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> or
 <code>-&gt;OnDeviceAdded()</code>.</p>
 
-#### Request
+#### Request {#Output.SetUniqueId_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2823,7 +2825,7 @@ returned in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_UI_STRING_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=10">MAX_UI_STRING_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=8">MAX_UI_STRING_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>

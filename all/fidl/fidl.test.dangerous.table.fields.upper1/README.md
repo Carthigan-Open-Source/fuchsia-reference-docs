@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.dangerous.table.fields.upper1
@@ -11,7 +13,7 @@
 
 ## **TABLES**
 
-### DangerousMembers {#DangerousMembers}
+### DangerousMembers  {#DangerousMembers data-text="DangerousMembers"}
 
 
 *Defined in [fidl.test.dangerous.table.fields.upper1/fidl.test.dangerous.table.fields.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.fields.upper1.test.fidl;l=6)*

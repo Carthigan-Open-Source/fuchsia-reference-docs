@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # benchmarkfidlfloatarray
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### FloatArray256 {#FloatArray256}
-*Defined in [benchmarkfidlfloatarray/benchmarkfidlfloatarray_float_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlfloatarray_float_array.gen.test.fidl;l=10)*
+### FloatArray256  {#FloatArray256 data-text="FloatArray256"}
+*Defined in [benchmarkfidlfloatarray/benchmarkfidlfloatarray_float_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlfloatarray_float_array.gen.test.fidl;l=8)*
 
 
 

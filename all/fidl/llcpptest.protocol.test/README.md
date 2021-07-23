@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # llcpptest.protocol.test
@@ -6,23 +8,23 @@
 ## **PROTOCOLS**
 
 ## Empty {#Empty}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=57)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=83)*
 
 
 ## EnumMethods {#EnumMethods}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=52)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=74)*
 
 
 ### GetEnum {#EnumMethods.GetEnum}
 
 
-#### Request
+#### Request {#EnumMethods.GetEnum_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#EnumMethods.GetEnum_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -35,7 +37,7 @@
 ### SendEnum {#EnumMethods.SendEnum}
 
 
-#### Request
+#### Request {#EnumMethods.SendEnum_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -48,7 +50,7 @@
 
 
 ## ErrorMethods {#ErrorMethods}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=35)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=33)*
 
 <p>Protocol for testing methods with error types.
 In the implementation, each method is hardcoded to return either the
@@ -58,7 +60,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 ### ManyArgsCustomError {#ErrorMethods.ManyArgsCustomError}
 
 
-#### Request
+#### Request {#ErrorMethods.ManyArgsCustomError_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -69,7 +71,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ErrorMethods.ManyArgsCustomError_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -82,7 +84,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 ### NoArgsPrimitiveError {#ErrorMethods.NoArgsPrimitiveError}
 
 
-#### Request
+#### Request {#ErrorMethods.NoArgsPrimitiveError_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -93,7 +95,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ErrorMethods.NoArgsPrimitiveError_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -104,13 +106,13 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
         </tr></table>
 
 ## Frobinator {#Frobinator}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=40)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=46)*
 
 
 ### Frob {#Frobinator.Frob}
 
 
-#### Request
+#### Request {#Frobinator.Frob_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -125,7 +127,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 ### Grob {#Frobinator.Grob}
 
 
-#### Request
+#### Request {#Frobinator.Grob_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -136,7 +138,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Frobinator.Grob_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -151,7 +153,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 
 
 
-#### Response
+#### Response {#Frobinator.Hrob_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -162,19 +164,19 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
         </tr></table>
 
 ## HandleProvider {#HandleProvider}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=46)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=60)*
 
 
 ### GetHandle {#HandleProvider.GetHandle}
 
 
-#### Request
+#### Request {#HandleProvider.GetHandle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleProvider.GetHandle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -187,13 +189,13 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 ### GetHandleUnion {#HandleProvider.GetHandleUnion}
 
 
-#### Request
+#### Request {#HandleProvider.GetHandleUnion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HandleProvider.GetHandleUnion_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -206,7 +208,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 ### GetHandleVector {#HandleProvider.GetHandleVector}
 
 
-#### Request
+#### Request {#HandleProvider.GetHandleVector_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -217,7 +219,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#HandleProvider.GetHandleVector_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -231,8 +233,8 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 
 ## **STRUCTS**
 
-### ErrorMethods_ManyArgsCustomError_Response {#ErrorMethods_ManyArgsCustomError_Response}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=37)*
+### ErrorMethods_ManyArgsCustomError_Response  {#ErrorMethods_ManyArgsCustomError_Response data-text="ErrorMethods_ManyArgsCustomError_Response"}
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=39)*
 
 
 
@@ -261,7 +263,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
         </tr>
 </table>
 
-### ErrorMethods_NoArgsPrimitiveError_Response {#ErrorMethods_NoArgsPrimitiveError_Response}
+### ErrorMethods_NoArgsPrimitiveError_Response  {#ErrorMethods_NoArgsPrimitiveError_Response data-text="ErrorMethods_NoArgsPrimitiveError_Response"}
 *Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=36)*
 
 
@@ -270,8 +272,8 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### HandleStruct {#HandleStruct}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=15)*
+### HandleStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HandleStruct data-text="HandleStruct"}
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=13)*
 
 
 
@@ -286,8 +288,8 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
         </tr>
 </table>
 
-### HandleUnionStruct {#HandleUnionStruct}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=27)*
+### HandleUnionStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HandleUnionStruct data-text="HandleUnionStruct"}
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=25)*
 
 
 
@@ -302,8 +304,8 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
         </tr>
 </table>
 
-### VectorStruct {#VectorStruct}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=19)*
+### VectorStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VectorStruct data-text="VectorStruct"}
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=17)*
 
 
 
@@ -322,10 +324,10 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 
 ## **ENUMS**
 
-### MyError {#MyError}
+### MyError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MyError}
 Type: <code>int32</code>
 
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=10)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=8)*
 
 
 
@@ -346,8 +348,8 @@ Type: <code>int32</code>
 
 ## **UNIONS**
 
-### ErrorMethods_ManyArgsCustomError_Result {#ErrorMethods_ManyArgsCustomError_Result}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=37)*
+### ErrorMethods_ManyArgsCustomError_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ErrorMethods_ManyArgsCustomError_Result data-text="ErrorMethods_ManyArgsCustomError_Result"}
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=39)*
 
 
 <table>
@@ -365,7 +367,7 @@ Type: <code>int32</code>
             <td></td>
         </tr></table>
 
-### ErrorMethods_NoArgsPrimitiveError_Result {#ErrorMethods_NoArgsPrimitiveError_Result}
+### ErrorMethods_NoArgsPrimitiveError_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ErrorMethods_NoArgsPrimitiveError_Result data-text="ErrorMethods_NoArgsPrimitiveError_Result"}
 *Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=36)*
 
 
@@ -384,8 +386,8 @@ Type: <code>int32</code>
             <td></td>
         </tr></table>
 
-### HandleUnion {#HandleUnion}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=23)*
+### HandleUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HandleUnion data-text="HandleUnion"}
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=21)*
 
 
 <table>

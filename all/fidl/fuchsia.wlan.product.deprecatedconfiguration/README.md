@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.wlan.product.deprecatedconfiguration
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## DeprecatedConfigurator {#DeprecatedConfigurator}
-*Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl;l=20)*
+*Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl;l=18)*
 
 <p>Allows for the configuration of WLAN devices to support legacy applications.</p>
 
@@ -15,7 +17,7 @@
 <p>Suggests a MAC address for <a class='link' href='../fuchsia.wlan.policy/'>fuchsia.wlan.policy</a>/<a class='link' href='../fuchsia.wlan.policy/#AccessPointProvider'>AccessPointProvider</a> to use when creating
 new soft access point interfaces and notifies when the request is complete.</p>
 
-#### Request
+#### Request {#DeprecatedConfigurator.SuggestAccessPointMacAddress_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -26,7 +28,7 @@ new soft access point interfaces and notifies when the request is complete.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DeprecatedConfigurator.SuggestAccessPointMacAddress_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -40,7 +42,7 @@ new soft access point interfaces and notifies when the request is complete.</p>
 
 ## **STRUCTS**
 
-### DeprecatedConfigurator_SuggestAccessPointMacAddress_Response {#DeprecatedConfigurator_SuggestAccessPointMacAddress_Response}
+### DeprecatedConfigurator_SuggestAccessPointMacAddress_Response  {#DeprecatedConfigurator_SuggestAccessPointMacAddress_Response data-text="DeprecatedConfigurator_SuggestAccessPointMacAddress_Response"}
 *Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl;l=23)*
 
 
@@ -53,10 +55,10 @@ new soft access point interfaces and notifies when the request is complete.</p>
 
 ## **ENUMS**
 
-### SuggestMacAddressError {#SuggestMacAddressError}
+### SuggestMacAddressError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SuggestMacAddressError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl;l=12)*
+*Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl;l=10)*
 
 <p>Represents error statuses returned by
 <a class='link' href='#DeprecatedConfigurator.SuggestAccessPointMacAddress'>DeprecatedConfigurator.SuggestAccessPointMacAddress</a></p>
@@ -79,7 +81,7 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### DeprecatedConfigurator_SuggestAccessPointMacAddress_Result {#DeprecatedConfigurator_SuggestAccessPointMacAddress_Result}
+### DeprecatedConfigurator_SuggestAccessPointMacAddress_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DeprecatedConfigurator_SuggestAccessPointMacAddress_Result data-text="DeprecatedConfigurator_SuggestAccessPointMacAddress_Result"}
 *Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl;l=23)*
 
 

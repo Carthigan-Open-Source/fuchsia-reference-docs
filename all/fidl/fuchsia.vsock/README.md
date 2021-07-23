@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.vsock
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Acceptor {#Acceptor}
-*Defined in [fuchsia.vsock/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vsock/connector.fidl;l=34)*
+*Defined in [fuchsia.vsock/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vsock/connector.fidl;l=38)*
 
 <p>Interface presented by a listener to accept or reject connections</p>
 
@@ -15,7 +17,7 @@
 <p>The response is either a <code>ConnectionTransport</code> to indicate that the connection
 is accepted, or none to indicate that it should be rejected.</p>
 
-#### Request
+#### Request {#Acceptor.Accept_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -26,7 +28,7 @@ is accepted, or none to indicate that it should be rejected.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Acceptor.Accept_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -37,7 +39,7 @@ is accepted, or none to indicate that it should be rejected.</p>
         </tr></table>
 
 ## Connection {#Connection}
-*Defined in [fuchsia.vsock/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vsock/connector.fidl;l=23)*
+*Defined in [fuchsia.vsock/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vsock/connector.fidl;l=21)*
 
 <p>Interface for manipulating the state of an active connection.</p>
 
@@ -46,7 +48,7 @@ is accepted, or none to indicate that it should be rejected.</p>
 <p>Send a VMO. The reply indicates that the VMO send has finished and that
 data may be queued on the socket again without causing races.</p>
 
-#### Request
+#### Request {#Connection.SendVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -67,7 +69,7 @@ data may be queued on the socket again without causing races.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Connection.SendVmo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -83,7 +85,7 @@ data may be queued on the socket again without causing races.</p>
 once shutdown is complete. Shutdown has an implicit barrier as any already
 queued sends will complete, but any additional sends will generate errors</p>
 
-#### Request
+#### Request {#Connection.Shutdown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -91,7 +93,7 @@ queued sends will complete, but any additional sends will generate errors</p>
 
 
 ## Connector {#Connector}
-*Defined in [fuchsia.vsock/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vsock/connector.fidl;l=44)*
+*Defined in [fuchsia.vsock/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vsock/connector.fidl;l=52)*
 
 <p>Exposed by a service that can act as a bridge to the underlying vsock driver and
 provides the ability for listeners to be multiplexed by port and manages dynamic
@@ -102,7 +104,7 @@ port allocation for outbound connections.</p>
 <p>Attempt to establish a connection to the specified remote cid/port pair.
 No local port is specified as an ephemeral one will automatically be allocated.</p>
 
-#### Request
+#### Request {#Connector.Connect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -123,7 +125,7 @@ No local port is specified as an ephemeral one will automatically be allocated.<
         </tr></table>
 
 
-#### Response
+#### Response {#Connector.Connect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -143,7 +145,7 @@ No local port is specified as an ephemeral one will automatically be allocated.<
 <p>Registers a listener for a local port. There can only be one listener for
 a single port at a time.</p>
 
-#### Request
+#### Request {#Connector.Listen_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -159,7 +161,7 @@ a single port at a time.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Connector.Listen_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -173,8 +175,8 @@ a single port at a time.</p>
 
 ## **STRUCTS**
 
-### ConnectionTransport {#ConnectionTransport}
-*Defined in [fuchsia.vsock/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vsock/connector.fidl;l=12)*
+### ConnectionTransport [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ConnectionTransport data-text="ConnectionTransport"}
+*Defined in [fuchsia.vsock/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vsock/connector.fidl;l=10)*
 
 <p>Collection of objects that represent an open connection.</p>
 

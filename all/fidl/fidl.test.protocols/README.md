@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.protocols
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ChannelProtocol {#ChannelProtocol}
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=48)*
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=65)*
 
 
 ### EventA {#ChannelProtocol.EventA}
@@ -14,7 +16,7 @@
 
 
 
-#### Response
+#### Response {#ChannelProtocol.EventA_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -32,7 +34,7 @@
 ### MethodA {#ChannelProtocol.MethodA}
 
 
-#### Request
+#### Request {#ChannelProtocol.MethodA_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -52,7 +54,7 @@
 ### MethodB {#ChannelProtocol.MethodB}
 
 
-#### Request
+#### Request {#ChannelProtocol.MethodB_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -68,7 +70,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ChannelProtocol.MethodB_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -81,7 +83,7 @@
 ### MutateSocket {#ChannelProtocol.MutateSocket}
 
 
-#### Request
+#### Request {#ChannelProtocol.MutateSocket_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -92,7 +94,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ChannelProtocol.MutateSocket_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -105,7 +107,7 @@
 ### TakeHandle {#ChannelProtocol.TakeHandle}
 
 
-#### Request
+#### Request {#ChannelProtocol.TakeHandle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -116,19 +118,19 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ChannelProtocol.TakeHandle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## DiscoverableProtocol {#DiscoverableProtocol}
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=73)*
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=118)*
 
 
 ### Method {#DiscoverableProtocol.Method}
 
 
-#### Request
+#### Request {#DiscoverableProtocol.Method_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -136,7 +138,7 @@
 
 
 ## HandleRightsProtocol {#HandleRightsProtocol}
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=77)*
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=122)*
 
 
 ### AnEvent {#HandleRightsProtocol.AnEvent}
@@ -144,7 +146,7 @@
 
 
 
-#### Response
+#### Response {#HandleRightsProtocol.AnEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -157,7 +159,7 @@
 ### NoResponseMethod {#HandleRightsProtocol.NoResponseMethod}
 
 
-#### Request
+#### Request {#HandleRightsProtocol.NoResponseMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -172,7 +174,7 @@
 ### ResponseMethod {#HandleRightsProtocol.ResponseMethod}
 
 
-#### Request
+#### Request {#HandleRightsProtocol.ResponseMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -183,7 +185,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#HandleRightsProtocol.ResponseMethod_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -192,15 +194,104 @@
                 <code>handle&lt;socket&gt;</code>
             </td>
         </tr></table>
+
+## ManyParameters {#ManyParameters}
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=161)*
+
+
+### Fifteen {#ManyParameters.Fifteen}
+
+
+#### Request {#ManyParameters.Fifteen_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>p1</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>p2</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>p3</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>p4</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>p5</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>p6</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>p7</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>p8</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>p9</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>p10</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>p11</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>p12</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>p13</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>p14</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>p15</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
 
 ## SyscallProtocol {#SyscallProtocol}
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=57)*
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=91)*
 
 
 ### MethodC {#SyscallProtocol.MethodC}
 
 
-#### Request
+#### Request {#SyscallProtocol.MethodC_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -218,7 +309,7 @@
 
 
 ## Transitional {#Transitional}
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=61)*
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=98)*
 
 
 ### Event {#Transitional.Event}
@@ -226,7 +317,7 @@
 
 
 
-#### Response
+#### Response {#Transitional.Event_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -239,7 +330,7 @@
 ### OneWay {#Transitional.OneWay}
 
 
-#### Request
+#### Request {#Transitional.OneWay_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -254,7 +345,7 @@
 ### Request {#Transitional.Request}
 
 
-#### Request
+#### Request {#Transitional.Request_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -265,7 +356,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Transitional.Request_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -276,19 +367,19 @@
         </tr></table>
 
 ## WithAndWithoutRequestResponse {#WithAndWithoutRequestResponse}
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=24)*
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=23)*
 
 
 ### NoRequestEmptyResponse {#WithAndWithoutRequestResponse.NoRequestEmptyResponse}
 
 
-#### Request
+#### Request {#WithAndWithoutRequestResponse.NoRequestEmptyResponse_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#WithAndWithoutRequestResponse.NoRequestEmptyResponse_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -296,7 +387,7 @@
 ### NoRequestNoResponse {#WithAndWithoutRequestResponse.NoRequestNoResponse}
 
 
-#### Request
+#### Request {#WithAndWithoutRequestResponse.NoRequestNoResponse_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -306,13 +397,13 @@
 ### NoRequestWithResponse {#WithAndWithoutRequestResponse.NoRequestWithResponse}
 
 
-#### Request
+#### Request {#WithAndWithoutRequestResponse.NoRequestWithResponse_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#WithAndWithoutRequestResponse.NoRequestWithResponse_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -327,7 +418,7 @@
 
 
 
-#### Response
+#### Response {#WithAndWithoutRequestResponse.OnEmptyResponse_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -337,7 +428,7 @@
 
 
 
-#### Response
+#### Response {#WithAndWithoutRequestResponse.OnWithResponse_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -350,7 +441,7 @@
 ### WithRequestEmptyResponse {#WithAndWithoutRequestResponse.WithRequestEmptyResponse}
 
 
-#### Request
+#### Request {#WithAndWithoutRequestResponse.WithRequestEmptyResponse_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -361,7 +452,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#WithAndWithoutRequestResponse.WithRequestEmptyResponse_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -369,7 +460,7 @@
 ### WithRequestNoResponse {#WithAndWithoutRequestResponse.WithRequestNoResponse}
 
 
-#### Request
+#### Request {#WithAndWithoutRequestResponse.WithRequestNoResponse_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -384,7 +475,7 @@
 ### WithRequestWithResponse {#WithAndWithoutRequestResponse.WithRequestWithResponse}
 
 
-#### Request
+#### Request {#WithAndWithoutRequestResponse.WithRequestWithResponse_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -395,7 +486,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#WithAndWithoutRequestResponse.WithRequestWithResponse_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -406,19 +497,19 @@
         </tr></table>
 
 ## WithErrorSyntax {#WithErrorSyntax}
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=40)*
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=51)*
 
 
 ### ErrorAsEnum {#WithErrorSyntax.ErrorAsEnum}
 
 
-#### Request
+#### Request {#WithErrorSyntax.ErrorAsEnum_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#WithErrorSyntax.ErrorAsEnum_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -431,13 +522,13 @@
 ### ErrorAsPrimitive {#WithErrorSyntax.ErrorAsPrimitive}
 
 
-#### Request
+#### Request {#WithErrorSyntax.ErrorAsPrimitive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#WithErrorSyntax.ErrorAsPrimitive_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -450,13 +541,13 @@
 ### HandleInResult {#WithErrorSyntax.HandleInResult}
 
 
-#### Request
+#### Request {#WithErrorSyntax.HandleInResult_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#WithErrorSyntax.HandleInResult_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -469,13 +560,13 @@
 ### ResponseAsStruct {#WithErrorSyntax.ResponseAsStruct}
 
 
-#### Request
+#### Request {#WithErrorSyntax.ResponseAsStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#WithErrorSyntax.ResponseAsStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -486,13 +577,13 @@
         </tr></table>
 
 ## WithProtocolEnds {#WithProtocolEnds}
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=90)*
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=143)*
 
 
 ### ClientEnds {#WithProtocolEnds.ClientEnds}
 
 
-#### Request
+#### Request {#WithProtocolEnds.ClientEnds_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -503,7 +594,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#WithProtocolEnds.ClientEnds_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -516,7 +607,7 @@
 ### ServerEnds {#WithProtocolEnds.ServerEnds}
 
 
-#### Request
+#### Request {#WithProtocolEnds.ServerEnds_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -527,7 +618,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#WithProtocolEnds.ServerEnds_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -540,7 +631,7 @@
 ### StructContainingEnds {#WithProtocolEnds.StructContainingEnds}
 
 
-#### Request
+#### Request {#WithProtocolEnds.StructContainingEnds_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -551,7 +642,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#WithProtocolEnds.StructContainingEnds_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -565,8 +656,8 @@
 
 ## **STRUCTS**
 
-### ProtocolEnds {#ProtocolEnds}
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=83)*
+### ProtocolEnds [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProtocolEnds data-text="ProtocolEnds"}
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=136)*
 
 
 
@@ -602,8 +693,8 @@
         </tr>
 </table>
 
-### WithErrorSyntax_ErrorAsEnum_Response {#WithErrorSyntax_ErrorAsEnum_Response}
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=43)*
+### WithErrorSyntax_ErrorAsEnum_Response  {#WithErrorSyntax_ErrorAsEnum_Response data-text="WithErrorSyntax_ErrorAsEnum_Response"}
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=58)*
 
 
 
@@ -611,8 +702,8 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### WithErrorSyntax_ErrorAsPrimitive_Response {#WithErrorSyntax_ErrorAsPrimitive_Response}
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=42)*
+### WithErrorSyntax_ErrorAsPrimitive_Response  {#WithErrorSyntax_ErrorAsPrimitive_Response data-text="WithErrorSyntax_ErrorAsPrimitive_Response"}
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=57)*
 
 
 
@@ -620,8 +711,8 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### WithErrorSyntax_HandleInResult_Response {#WithErrorSyntax_HandleInResult_Response}
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=44)*
+### WithErrorSyntax_HandleInResult_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WithErrorSyntax_HandleInResult_Response data-text="WithErrorSyntax_HandleInResult_Response"}
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=59)*
 
 
 
@@ -636,8 +727,8 @@
         </tr>
 </table>
 
-### WithErrorSyntax_ResponseAsStruct_Response {#WithErrorSyntax_ResponseAsStruct_Response}
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=41)*
+### WithErrorSyntax_ResponseAsStruct_Response  {#WithErrorSyntax_ResponseAsStruct_Response data-text="WithErrorSyntax_ResponseAsStruct_Response"}
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=52)*
 
 
 
@@ -670,10 +761,10 @@
 
 ## **ENUMS**
 
-### ErrorEnum {#ErrorEnum}
+### ErrorEnum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ErrorEnum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=35)*
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=46)*
 
 
 
@@ -688,10 +779,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### obj_type {#obj_type}
+### obj_type [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#obj_type}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=7)*
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=6)*
 
 
 
@@ -712,8 +803,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### WithErrorSyntax_ErrorAsEnum_Result {#WithErrorSyntax_ErrorAsEnum_Result}
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=43)*
+### WithErrorSyntax_ErrorAsEnum_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#WithErrorSyntax_ErrorAsEnum_Result data-text="WithErrorSyntax_ErrorAsEnum_Result"}
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=58)*
 
 
 <table>
@@ -731,8 +822,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### WithErrorSyntax_ErrorAsPrimitive_Result {#WithErrorSyntax_ErrorAsPrimitive_Result}
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=42)*
+### WithErrorSyntax_ErrorAsPrimitive_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#WithErrorSyntax_ErrorAsPrimitive_Result data-text="WithErrorSyntax_ErrorAsPrimitive_Result"}
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=57)*
 
 
 <table>
@@ -750,8 +841,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### WithErrorSyntax_HandleInResult_Result {#WithErrorSyntax_HandleInResult_Result}
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=44)*
+### WithErrorSyntax_HandleInResult_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WithErrorSyntax_HandleInResult_Result data-text="WithErrorSyntax_HandleInResult_Result"}
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=59)*
 
 
 <table>
@@ -769,8 +860,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### WithErrorSyntax_ResponseAsStruct_Result {#WithErrorSyntax_ResponseAsStruct_Result}
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=41)*
+### WithErrorSyntax_ResponseAsStruct_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#WithErrorSyntax_ResponseAsStruct_Result data-text="WithErrorSyntax_ResponseAsStruct_Result"}
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=52)*
 
 
 <table>
@@ -792,10 +883,10 @@ Type: <code>uint32</code>
 
 ## **BITS**
 
-### rights {#rights}
+### rights [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#rights}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=12)*
+*Defined in [fidl.test.protocols/protocols.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/protocols.test.fidl;l=11)*
 
 
 

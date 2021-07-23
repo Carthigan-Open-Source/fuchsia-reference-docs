@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.lowpan.device
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## BeaconInfoStream {#BeaconInfoStream}
-*Defined in [fuchsia.lowpan.device/network_scanner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/network_scanner.fidl;l=14)*
+*Defined in [fuchsia.lowpan.device/network_scanner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/network_scanner.fidl;l=12)*
 
 <p>Protocol for returning the results of a network scan operation.</p>
 <p>Closing the client end of an instance of this protocol will effectively
@@ -18,13 +20,13 @@ cancel the scan operation.</p>
 <p>The last set will have zero items. Once all received
 beacons have been returned, this channel will close.</p>
 
-#### Request
+#### Request {#BeaconInfoStream.Next_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BeaconInfoStream.Next_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -35,20 +37,20 @@ beacons have been returned, this channel will close.</p>
         </tr></table>
 
 ## Counters {#Counters}
-*Defined in [fuchsia.lowpan.device/device_counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_counters.fidl;l=8)*
+*Defined in [fuchsia.lowpan.device/device_counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_counters.fidl;l=6)*
 
 
 ### Get {#Counters.Get}
 
 <p>Returns a snapshot of the counters without resetting the counters.</p>
 
-#### Request
+#### Request {#Counters.Get_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Counters.Get_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -63,13 +65,13 @@ beacons have been returned, this channel will close.</p>
 <p>Resets all of the counters to zero returning the counter values
 immediately prior.</p>
 
-#### Request
+#### Request {#Counters.Reset_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Counters.Reset_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -80,7 +82,7 @@ immediately prior.</p>
         </tr></table>
 
 ## Device {#Device}
-*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=39)*
+*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=37)*
 
 <p>LoWPAN Device Protocol.</p>
 <p>This protocol provides clients with a way to control and
@@ -93,13 +95,13 @@ be monitored and controlled via the <code>DeviceExtra</code> protocol.</p>
 <p>Returns a vector of information about the
 channels supported by this interface.</p>
 
-#### Request
+#### Request {#Device.GetSupportedChannels_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetSupportedChannels_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -116,13 +118,13 @@ channels supported by this interface.</p>
 but some devices may support more than one. Up to <code>MAX_NETWORK_TYPES</code>
 network types may be returned.</p>
 
-#### Request
+#### Request {#Device.GetSupportedNetworkTypes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetSupportedNetworkTypes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -150,13 +152,13 @@ assuming it wasn't already empty.</li>
 <p>If the interface was not previously provisioned,
 calling this method does nothing.</p>
 
-#### Request
+#### Request {#Device.LeaveNetwork_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.LeaveNetwork_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -187,7 +189,7 @@ The resulting change in state can be monitored via <code>WatchDeviceState()</cod
 Any error that prevents the operation from completing successfully
 will result in the protocol being closed.</p>
 
-#### Request
+#### Request {#Device.ProvisionNetwork_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -198,7 +200,7 @@ will result in the protocol being closed.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.ProvisionNetwork_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -216,7 +218,7 @@ The resulting change in state can be monitored via <code>WatchDeviceState()</cod
 Any error that prevents the operation from completing successfully
 will result in the protocol being closed.</p>
 
-#### Request
+#### Request {#Device.SetActive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -227,7 +229,7 @@ will result in the protocol being closed.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SetActive_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -242,13 +244,13 @@ and returns the delta against the device's internal state.</p>
 the latest and most accurate state values, even if several changes
 had happened in-between calls.</p>
 
-#### Request
+#### Request {#Device.WatchDeviceState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.WatchDeviceState_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -259,44 +261,12 @@ had happened in-between calls.</p>
         </tr></table>
 
 ## DeviceExtra {#DeviceExtra}
-*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=131)*
+*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=137)*
 
 <p>LoWPAN Device &quot;Extra&quot; Protocol.</p>
 <p>This protocol provides clients with a way to control and
 monitor aspects of the LoWPAN device that can, either
 directly or indirectly, leak PII or cryptographic keys.</p>
-
-### CommissionNetwork {#DeviceExtra.CommissionNetwork}
-
-<p>Attempts to find and join a pre-existing nearby network
-that is configured to accept and provision devices with
-the given shared secret. This allows new devices to join
-existing networks without knowing the credentials for the
-specific network.</p>
-<p>Upon success, the device will be active and provisioned
-for the newly created network.</p>
-<p>The progress of the operation can be monitored via
-the <code>ProvisioningMonitor</code> protocol instance. The operation
-may be cancelled by closing the <code>ProvisioningMonitor</code>.</p>
-<p>Calling this method will cause any current form, join, or
-commission operation to be canceled.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>secret</code></td>
-            <td>
-                <code><a class='link' href='#JoinerSecret'>JoinerSecret</a></code>
-            </td>
-        </tr><tr>
-            <td><code>progress</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ProvisioningMonitor'>ProvisioningMonitor</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
 
 ### FormNetwork {#DeviceExtra.FormNetwork}
 
@@ -317,7 +287,7 @@ may be cancelled by closing the <code>ProvisioningMonitor</code>.</p>
 <p>Calling this method will cause any current form, join, or
 commission operation to be canceled.</p>
 
-#### Request
+#### Request {#DeviceExtra.FormNetwork_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -342,13 +312,13 @@ to <code>ProvisionNetwork</code>, <code>JoinNetwork</code>, or <code>FormNetwork
 device is not provisioned (for example, by calling <code>LeaveNetwork()</code>)
 then this method returns nothing.</p>
 
-#### Request
+#### Request {#DeviceExtra.GetCredential_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceExtra.GetCredential_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -361,7 +331,8 @@ then this method returns nothing.</p>
 ### JoinNetwork {#DeviceExtra.JoinNetwork}
 
 <p>Attempts to join a pre-existing nearby network
-with the given provisioning parameters.</p>
+with the given provisioning parameters or joiner parameters.</p>
+<p>In-band commissioning is supported.</p>
 <p>Upon success, the device will be active and provisioned
 for the newly created network.</p>
 <p>The progress of the operation can be monitored via
@@ -370,13 +341,13 @@ may be cancelled by closing the <code>ProvisioningMonitor</code>.</p>
 <p>Calling this method will cause any current form, join, or
 commission operation to be canceled.</p>
 
-#### Request
+#### Request {#DeviceExtra.JoinNetwork_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>params</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.lowpan/'>fuchsia.lowpan</a>/<a class='link' href='../fuchsia.lowpan/#ProvisioningParams'>ProvisioningParams</a></code>
+                <code><a class='link' href='../fuchsia.lowpan/'>fuchsia.lowpan</a>/<a class='link' href='../fuchsia.lowpan/#JoinParams'>JoinParams</a></code>
             </td>
         </tr><tr>
             <td><code>progress</code></td>
@@ -405,7 +376,7 @@ in progress.</p>
 energy for a location and thus be used to determine or refine coarse
 location information.</p>
 
-#### Request
+#### Request {#DeviceExtra.StartEnergyScan_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -439,7 +410,7 @@ in progress.</p>
 <p>A <code>NetworkScanner</code> instance could be used to expose coarse
 location information.</p>
 
-#### Request
+#### Request {#DeviceExtra.StartNetworkScan_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -478,13 +449,13 @@ following calls:</p>
 <li><code>DeviceExtra.FormNetwork()</code></li>
 </ul>
 
-#### Request
+#### Request {#DeviceExtra.WatchIdentity_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceExtra.WatchIdentity_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -495,7 +466,7 @@ following calls:</p>
         </tr></table>
 
 ## DeviceRoute {#DeviceRoute}
-*Defined in [fuchsia.lowpan.device/device_route.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_route.fidl;l=103)*
+*Defined in [fuchsia.lowpan.device/device_route.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_route.fidl;l=101)*
 
 <p>LoWPAN protocol for IPv6 route and prefix management methods that
 do not expose PII.</p>
@@ -518,7 +489,7 @@ closed with the epitaph <code>ZX_ERR_INVALID_ARGUMENT</code>.</p>
 external routes has already been registered, this channel will
 be closed with the epitaph <code>ZX_ERR_NO_RESOURCES</code>.</p>
 
-#### Request
+#### Request {#DeviceRoute.RegisterExternalRoute_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -529,7 +500,7 @@ be closed with the epitaph <code>ZX_ERR_NO_RESOURCES</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceRoute.RegisterExternalRoute_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -550,7 +521,7 @@ closed with the epitaph <code>ZX_ERR_INVALID_ARGS</code>.</p>
 on-mesh prefixes has already been registered, this channel will
 be closed with the epitaph <code>ZX_ERR_NO_RESOURCES</code>.</p>
 
-#### Request
+#### Request {#DeviceRoute.RegisterOnMeshPrefix_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -561,7 +532,7 @@ be closed with the epitaph <code>ZX_ERR_NO_RESOURCES</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceRoute.RegisterOnMeshPrefix_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -574,7 +545,7 @@ been removed locally.</p>
 <p>If the given external route was not previously registered,
 no action is taken.</p>
 
-#### Request
+#### Request {#DeviceRoute.UnregisterExternalRoute_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -585,7 +556,7 @@ no action is taken.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceRoute.UnregisterExternalRoute_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -598,7 +569,7 @@ been removed locally.</p>
 <p>If the given mesh prefix was not previously registered,
 no action is taken.</p>
 
-#### Request
+#### Request {#DeviceRoute.UnregisterOnMeshPrefix_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -609,13 +580,13 @@ no action is taken.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceRoute.UnregisterOnMeshPrefix_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## DeviceRouteExtra {#DeviceRouteExtra}
-*Defined in [fuchsia.lowpan.device/device_route.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_route.fidl;l=164)*
+*Defined in [fuchsia.lowpan.device/device_route.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_route.fidl;l=170)*
 
 <p>LoWPAN protocol for IPv6 route and prefix management methods that
 expose PII.</p>
@@ -626,13 +597,13 @@ expose PII.</p>
 
 <p>Returns a vector containing all of the locally added external routes.</p>
 
-#### Request
+#### Request {#DeviceRouteExtra.GetLocalExternalRoutes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceRouteExtra.GetLocalExternalRoutes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -646,13 +617,13 @@ expose PII.</p>
 
 <p>Returns a vector containing all of the locally added on-mesh prefixes.</p>
 
-#### Request
+#### Request {#DeviceRouteExtra.GetLocalOnMeshPrefixes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceRouteExtra.GetLocalOnMeshPrefixes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -663,7 +634,7 @@ expose PII.</p>
         </tr></table>
 
 ## Driver {#Driver}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=64)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=62)*
 
 <p>Protocol representing a LoWPAN driver instance.</p>
 
@@ -672,7 +643,7 @@ expose PII.</p>
 <p>Request protocols to control this device.
 Unsupported protocols are closed.</p>
 
-#### Request
+#### Request {#Driver.GetProtocols_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -685,7 +656,7 @@ Unsupported protocols are closed.</p>
 
 
 ## EnergyScanResultStream {#EnergyScanResultStream}
-*Defined in [fuchsia.lowpan.device/energy_scanner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/energy_scanner.fidl;l=52)*
+*Defined in [fuchsia.lowpan.device/energy_scanner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/energy_scanner.fidl;l=50)*
 
 <p>Protocol for returning the results of an energy scan operation.</p>
 <p>Closing the protocol will cancel the associated scan operation.</p>
@@ -695,13 +666,13 @@ Unsupported protocols are closed.</p>
 <p>Called to fetch the next set of energy scan results.</p>
 <p>The last set will have zero items and the protocol will be closed.</p>
 
-#### Request
+#### Request {#EnergyScanResultStream.Next_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#EnergyScanResultStream.Next_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -721,13 +692,13 @@ associated control protocol instances.</p>
 
 <p>Returns the list of all registered LoWPAN device interface names.</p>
 
-#### Request
+#### Request {#Lookup.GetDevices_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Lookup.GetDevices_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -742,7 +713,7 @@ associated control protocol instances.</p>
 <p>Looks up the LoWPAN <code>Device</code> for the given interface name.</p>
 <p>The name of the interface can be learned by calling <code>GetDevices()</code>.</p>
 
-#### Request
+#### Request {#Lookup.LookupDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -758,7 +729,7 @@ associated control protocol instances.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Lookup.LookupDevice_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -789,13 +760,13 @@ removed and a new device instance started in its place. However, while
 the client should be able to handle this condition, it should not depend
 on the server will always have this behavior.</p>
 
-#### Request
+#### Request {#Lookup.WatchDevices_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Lookup.WatchDevices_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -806,7 +777,7 @@ on the server will always have this behavior.</p>
         </tr></table>
 
 ## ProvisioningMonitor {#ProvisioningMonitor}
-*Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl;l=48)*
+*Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl;l=46)*
 
 <p>Reports the progress of a provisioning operation like Join or Form.</p>
 <p>If there was a problem with the arguments passed to the originating
@@ -823,13 +794,13 @@ the documentation for <code>ProvisionError</code> details on error handling.</p>
 <p>Once the method has either returned an identity or indicated a <code>ProvisionError</code>,
 the ProvisioningMonitor will close with <code>ZX_OK</code>.</p>
 
-#### Request
+#### Request {#ProvisioningMonitor.WatchProgress_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ProvisioningMonitor.WatchProgress_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -840,7 +811,7 @@ the ProvisioningMonitor will close with <code>ZX_OK</code>.</p>
         </tr></table>
 
 ## Register {#Register}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=110)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=117)*
 
 <p>Protocol for registering LoWPAN interfaces and their
 associated control protocols with the LoWPAN service.</p>
@@ -850,7 +821,7 @@ associated control protocols with the LoWPAN service.</p>
 <p>Registers the given LoWPAN device with the LoWPAN Service
 using the given interface name.</p>
 
-#### Request
+#### Request {#Register.RegisterDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -866,7 +837,7 @@ using the given interface name.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Register.RegisterDevice_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -880,8 +851,8 @@ using the given interface name.</p>
 
 ## **STRUCTS**
 
-### DeviceChanges {#DeviceChanges}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=57)*
+### DeviceChanges  {#DeviceChanges data-text="DeviceChanges"}
+*Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=55)*
 
 <p>Struct describing changes to the devices being managed
 by the LoWPAN service.</p>
@@ -905,8 +876,8 @@ by the LoWPAN service.</p>
         </tr>
 </table>
 
-### Lookup_LookupDevice_Response {#Lookup_LookupDevice_Response}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=77)*
+### Lookup_LookupDevice_Response  {#Lookup_LookupDevice_Response data-text="Lookup_LookupDevice_Response"}
+*Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=80)*
 
 
 
@@ -914,8 +885,8 @@ by the LoWPAN service.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### ProvisioningMonitor_WatchProgress_Response {#ProvisioningMonitor_WatchProgress_Response}
-*Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl;l=60)*
+### ProvisioningMonitor_WatchProgress_Response  {#ProvisioningMonitor_WatchProgress_Response data-text="ProvisioningMonitor_WatchProgress_Response"}
+*Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl;l=58)*
 
 
 
@@ -930,8 +901,8 @@ by the LoWPAN service.</p>
         </tr>
 </table>
 
-### Register_RegisterDevice_Response {#Register_RegisterDevice_Response}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=113)*
+### Register_RegisterDevice_Response  {#Register_RegisterDevice_Response data-text="Register_RegisterDevice_Response"}
+*Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=123)*
 
 
 
@@ -943,10 +914,10 @@ by the LoWPAN service.</p>
 
 ## **ENUMS**
 
-### ProvisionError {#ProvisionError}
+### ProvisionError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ProvisionError}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl;l=13)*
+*Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl;l=11)*
 
 <p>LoWPAN Provisioning Error</p>
 <p>Returned by <code>ProvisioningMonitor.WatchProgress()</code>.</p>
@@ -980,10 +951,10 @@ being started before this one was finished.</p>
 </td>
         </tr></table>
 
-### RoutePreference {#RoutePreference}
+### RoutePreference [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RoutePreference}
 Type: <code>int8</code>
 
-*Defined in [fuchsia.lowpan.device/device_route.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_route.fidl;l=14)*
+*Defined in [fuchsia.lowpan.device/device_route.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_route.fidl;l=12)*
 
 <p>Route preference, as described in RFC4191.</p>
 
@@ -1006,10 +977,10 @@ Type: <code>int8</code>
 </td>
         </tr></table>
 
-### ServiceError {#ServiceError}
+### ServiceError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ServiceError}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=21)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=19)*
 
 
 
@@ -1048,10 +1019,10 @@ error codes would be a better description.</p>
 
 ## **TABLES**
 
-### AllCounters {#AllCounters}
+### AllCounters  {#AllCounters data-text="AllCounters"}
 
 
-*Defined in [fuchsia.lowpan.device/device_counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_counters.fidl;l=20)*
+*Defined in [fuchsia.lowpan.device/device_counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_counters.fidl;l=22)*
 
 <p>Table describing all counters.</p>
 <p>May be empty if no counters are supported.</p>
@@ -1077,10 +1048,10 @@ error codes would be a better description.</p>
 </td>
         </tr></table>
 
-### DeviceState {#DeviceState}
+### DeviceState  {#DeviceState data-text="DeviceState"}
 
 
-*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=18)*
+*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=16)*
 
 <p>Combined State for LoWPAN Devices</p>
 <p>Contains the various properties of a LoWPAN device
@@ -1114,10 +1085,10 @@ on the current network.</p>
 </td>
         </tr></table>
 
-### EnergyScanParameters {#EnergyScanParameters}
+### EnergyScanParameters  {#EnergyScanParameters data-text="EnergyScanParameters"}
 
 
-*Defined in [fuchsia.lowpan.device/energy_scanner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/energy_scanner.fidl;l=22)*
+*Defined in [fuchsia.lowpan.device/energy_scanner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/energy_scanner.fidl;l=20)*
 
 <p>Describes the parameters of an energy scan.</p>
 
@@ -1156,10 +1127,10 @@ device is capable of.</p>
 </td>
         </tr></table>
 
-### EnergyScanResult {#EnergyScanResult}
+### EnergyScanResult  {#EnergyScanResult data-text="EnergyScanResult"}
 
 
-*Defined in [fuchsia.lowpan.device/energy_scanner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/energy_scanner.fidl;l=11)*
+*Defined in [fuchsia.lowpan.device/energy_scanner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/energy_scanner.fidl;l=9)*
 
 <p>Describes the result from one channel of an energy scan.</p>
 
@@ -1191,10 +1162,10 @@ device is capable of.</p>
 </td>
         </tr></table>
 
-### ExternalRoute {#ExternalRoute}
+### ExternalRoute  {#ExternalRoute data-text="ExternalRoute"}
 
 
-*Defined in [fuchsia.lowpan.device/device_route.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_route.fidl;l=75)*
+*Defined in [fuchsia.lowpan.device/device_route.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_route.fidl;l=73)*
 
 <p>LoWPAN External Route.</p>
 <p>Informed by the Thread 1.1.1 Specification, section 5.13.3.</p>
@@ -1237,10 +1208,10 @@ Specification.</p>
 </td>
         </tr></table>
 
-### MacCounters {#MacCounters}
+### MacCounters  {#MacCounters data-text="MacCounters"}
 
 
-*Defined in [fuchsia.lowpan.device/device_counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_counters.fidl;l=31)*
+*Defined in [fuchsia.lowpan.device/device_counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_counters.fidl;l=33)*
 
 <p>Counters associated with the MAC layer.</p>
 <p>Some counters are only valid for RX or TX.</p>
@@ -1472,7 +1443,7 @@ TX only.</p>
 </td>
         </tr></table>
 
-### NetworkScanParameters {#NetworkScanParameters}
+### NetworkScanParameters  {#NetworkScanParameters data-text="NetworkScanParameters"}
 
 
 *Defined in [fuchsia.lowpan.device/network_scanner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/network_scanner.fidl;l=23)*
@@ -1509,10 +1480,10 @@ by the hardware, then that will be used instead.</p>
 </td>
         </tr></table>
 
-### OnMeshPrefix {#OnMeshPrefix}
+### OnMeshPrefix  {#OnMeshPrefix data-text="OnMeshPrefix"}
 
 
-*Defined in [fuchsia.lowpan.device/device_route.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_route.fidl;l=28)*
+*Defined in [fuchsia.lowpan.device/device_route.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_route.fidl;l=26)*
 
 <p>LoWPAN On-Mesh Prefix.</p>
 <p>Informed by the Thread 1.1.1 Specification, section 5.13.2.</p>
@@ -1582,10 +1553,10 @@ Thread 1.1.1 Specification.</p>
 </td>
         </tr></table>
 
-### Protocols {#Protocols}
+### Protocols [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Protocols data-text="Protocols"}
 
 
-*Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=45)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=43)*
 
 <p>Table of protocol requests that is passed into <code>Lookup.Lookup()</code>
 and <code>Driver.GetProtocols()</code>.</p>
@@ -1648,8 +1619,8 @@ and <code>Driver.GetProtocols()</code>.</p>
 
 ## **UNIONS**
 
-### Lookup_LookupDevice_Result {#Lookup_LookupDevice_Result}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=77)*
+### Lookup_LookupDevice_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Lookup_LookupDevice_Result data-text="Lookup_LookupDevice_Result"}
+*Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=80)*
 
 
 <table>
@@ -1667,8 +1638,8 @@ and <code>Driver.GetProtocols()</code>.</p>
             <td></td>
         </tr></table>
 
-### ProvisioningMonitor_WatchProgress_Result {#ProvisioningMonitor_WatchProgress_Result}
-*Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl;l=60)*
+### ProvisioningMonitor_WatchProgress_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ProvisioningMonitor_WatchProgress_Result data-text="ProvisioningMonitor_WatchProgress_Result"}
+*Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl;l=58)*
 
 
 <table>
@@ -1686,8 +1657,8 @@ and <code>Driver.GetProtocols()</code>.</p>
             <td></td>
         </tr></table>
 
-### ProvisioningProgress {#ProvisioningProgress}
-*Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl;l=36)*
+### ProvisioningProgress [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ProvisioningProgress data-text="ProvisioningProgress"}
+*Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl;l=34)*
 
 <p>Indicates the current status of the form/join operation.</p>
 <p>Returned by <code>ProvisioningMonitor.WatchProgress()</code>.</p>
@@ -1709,8 +1680,8 @@ and <code>Driver.GetProtocols()</code>.</p>
 </td>
         </tr></table>
 
-### Register_RegisterDevice_Result {#Register_RegisterDevice_Result}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=113)*
+### Register_RegisterDevice_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Register_RegisterDevice_Result data-text="Register_RegisterDevice_Result"}
+*Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=123)*
 
 
 <table>
@@ -1736,7 +1707,7 @@ and <code>Driver.GetProtocols()</code>.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_EXTERNAL_ROUTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_route.fidl;l=11">MAX_EXTERNAL_ROUTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_route.fidl;l=9">MAX_EXTERNAL_ROUTES</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1744,7 +1715,7 @@ and <code>Driver.GetProtocols()</code>.</p>
             <td></td>
         </tr>
     <tr id="MAX_LOWPAN_DEVICES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=11">MAX_LOWPAN_DEVICES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=9">MAX_LOWPAN_DEVICES</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -1752,7 +1723,7 @@ and <code>Driver.GetProtocols()</code>.</p>
             <td></td>
         </tr>
     <tr id="MAX_NETWORK_TYPES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/misc.fidl;l=21">MAX_NETWORK_TYPES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/misc.fidl;l=19">MAX_NETWORK_TYPES</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -1766,7 +1737,7 @@ cause system stability issues.</p>
 </td>
         </tr>
     <tr id="MAX_ON_MESH_PREFIXES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_route.fidl;l=10">MAX_ON_MESH_PREFIXES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_route.fidl;l=8">MAX_ON_MESH_PREFIXES</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1774,7 +1745,7 @@ cause system stability issues.</p>
             <td></td>
         </tr>
     <tr id="MAX_STREAM_SET_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/misc.fidl;l=12">MAX_STREAM_SET_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/misc.fidl;l=10">MAX_STREAM_SET_SIZE</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1792,13 +1763,13 @@ time by a scan stream.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ChannelIndex">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/misc.fidl;l=24">ChannelIndex</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/misc.fidl;l=22">ChannelIndex</a></td>
             <td>
                 <code>uint16</code></td>
             <td><p>Type for describing a channel index.</p>
 </td>
         </tr><tr id="InterfaceName">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=19">InterfaceName</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=17">InterfaceName</a></td>
             <td>
                 <code>string</code>[<code>32</code>]</td>
             <td><p>Type describing the name of the network interface.</p>
@@ -1807,7 +1778,7 @@ time by a scan stream.</p>
 </code></pre>
 </td>
         </tr><tr id="JoinerSecret">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/misc.fidl;l=27">JoinerSecret</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/misc.fidl;l=25">JoinerSecret</a></td>
             <td>
                 <code>vector</code>[<code>32</code>]</td>
             <td><p>Used with <code>DeviceExtra.CommissionNetwork()</code>.</p>

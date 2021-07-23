@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.device.manager.test
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Metadata {#Metadata}
-*Defined in [fuchsia.device.manager.test/metadata.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/isolateddevmgr/metadata.test.fidl;l=14)*
+*Defined in [fuchsia.device.manager.test/metadata.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/isolateddevmgr/metadata.test.fidl;l=12)*
 
 <p>Protocol to query a driver's metadata. This is only used to test that the
 isolateddevmgr sends test metadata correctly to drivers.</p>
@@ -15,7 +17,7 @@ isolateddevmgr sends test metadata correctly to drivers.</p>
 
 <p>Recieves the metadata that the driver has been given.</p>
 
-#### Request
+#### Request {#Metadata.GetMetadata_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -26,7 +28,7 @@ isolateddevmgr sends test metadata correctly to drivers.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Metadata.GetMetadata_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -54,7 +56,7 @@ isolateddevmgr sends test metadata correctly to drivers.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="METADATA_MAX_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/isolateddevmgr/metadata.test.fidl;l=9">METADATA_MAX_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/isolateddevmgr/metadata.test.fidl;l=7">METADATA_MAX_SIZE</a></td>
             <td>
                     <code>4096</code>
                 </td>

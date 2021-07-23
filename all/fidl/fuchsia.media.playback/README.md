@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.media.playback
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ElementarySource {#ElementarySource}
-*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=54)*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=69)*
 
 <p><code>Source</code> variant for providing elementary streams directly to the player.</p>
 
@@ -17,7 +19,7 @@ the client can obtain an additional channel through which to communicate
 to this <code>ElementarySource</code> even after a channel is consumed by a call to
 <code>SourceManager.SetSource</code>.</p>
 
-#### Request
+#### Request {#ElementarySource.AddBinding_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -40,7 +42,7 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
 48k audio, <code>ticks_per_second_numerator</code> should be 48000 and
 <code>ticks_per_second_denominator</code> should be 1.</p>
 
-#### Request
+#### Request {#ElementarySource.AddStream_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -72,7 +74,7 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
 
 
 
-#### Response
+#### Response {#ElementarySource.OnStatusChanged_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -83,7 +85,7 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
         </tr></table>
 
 ## Player {#Player}
-*Defined in [fuchsia.media.playback/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/player.fidl;l=16)*
+*Defined in [fuchsia.media.playback/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/player.fidl;l=14)*
 
 <p>Plays media.</p>
 
@@ -91,7 +93,7 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
 
 <p>Adds a new binding to this player.</p>
 
-#### Request
+#### Request {#Player.AddBinding_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -107,7 +109,7 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
 
 <p>Binds to the gain control for this player.</p>
 
-#### Request
+#### Request {#Player.BindGainControl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -124,7 +126,7 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
 <p>Cancels a pending transition, returning the source. If no transition is
 pending, the request channel is closed.</p>
 
-#### Request
+#### Request {#Player.CancelSourceTransition_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -144,7 +146,7 @@ all included in the SourceStatus and, when the <code>ElementarySource</code> is 
 the player, in the <code>PlayerStatus</code> as well. <code>can_pause</code> and <code>can_seek</code>, when
 false, constrain the capabilities of the player.</p>
 
-#### Request
+#### Request {#Player.CreateElementarySource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -180,7 +182,7 @@ false, constrain the capabilities of the player.</p>
 
 <p>Creates a source that reads from a file.</p>
 
-#### Request
+#### Request {#Player.CreateFileSource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -201,7 +203,7 @@ false, constrain the capabilities of the player.</p>
 
 <p>Creates a source that reads from a <code>SeekingReader</code>.</p>
 
-#### Request
+#### Request {#Player.CreateReaderSource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -222,7 +224,7 @@ false, constrain the capabilities of the player.</p>
 
 <p>Creates a video view.</p>
 
-#### Request
+#### Request {#Player.CreateView_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -241,7 +243,7 @@ changes thereafter.</p>
 
 
 
-#### Response
+#### Response {#Player.OnStatusChanged_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -255,7 +257,7 @@ changes thereafter.</p>
 
 <p>Pauses playback.</p>
 
-#### Request
+#### Request {#Player.Pause_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -266,7 +268,7 @@ changes thereafter.</p>
 
 <p>Starts playback.</p>
 
-#### Request
+#### Request {#Player.Play_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -277,7 +279,7 @@ changes thereafter.</p>
 
 <p>Seeks to the specified position, specified in nanoseconds.</p>
 
-#### Request
+#### Request {#Player.Seek_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -293,7 +295,7 @@ changes thereafter.</p>
 
 <p>Sets a file channel to read from.</p>
 
-#### Request
+#### Request {#Player.SetFileSource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -311,7 +313,7 @@ changes thereafter.</p>
 <code>timeline_function</code> field of <code>PlayerStatus</code> indicates the actual rate when the player
 is playing.</p>
 
-#### Request
+#### Request {#Player.SetPlaybackRate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -328,7 +330,7 @@ is playing.</p>
 <p>Sets the source for this player to use. If source is null, the player
 becomes idle.</p>
 
-#### Request
+#### Request {#Player.SetSource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -347,7 +349,7 @@ reaches transition_pts. The new source starts playback at start_pts. If
 a transition is already pending, it will be discarded in favor of the new
 transition.</p>
 
-#### Request
+#### Request {#Player.TransitionToSource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -370,19 +372,19 @@ transition.</p>
 
 
 ## SeekingReader {#SeekingReader}
-*Defined in [fuchsia.media.playback/seeking_reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/seeking_reader.fidl;l=12)*
+*Defined in [fuchsia.media.playback/seeking_reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/seeking_reader.fidl;l=10)*
 
 
 ### Describe {#SeekingReader.Describe}
 
 
-#### Request
+#### Request {#SeekingReader.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#SeekingReader.Describe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -405,7 +407,7 @@ transition.</p>
 ### ReadAt {#SeekingReader.ReadAt}
 
 
-#### Request
+#### Request {#SeekingReader.ReadAt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -416,7 +418,7 @@ transition.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SeekingReader.ReadAt_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -432,7 +434,7 @@ transition.</p>
         </tr></table>
 
 ## Source {#Source}
-*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=47)*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=60)*
 
 <p>A source of content that may be used by a player.</p>
 
@@ -441,7 +443,7 @@ transition.</p>
 
 
 
-#### Response
+#### Response {#Source.OnStatusChanged_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -452,7 +454,7 @@ transition.</p>
         </tr></table>
 
 ## SourceManager {#SourceManager}
-*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=12)*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=10)*
 
 <p>Manages sources on behalf of a Player.</p>
 
@@ -461,7 +463,7 @@ transition.</p>
 <p>Cancels a pending transition, returning the source. If no transition is
 pending, the request channel is closed.</p>
 
-#### Request
+#### Request {#SourceManager.CancelSourceTransition_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -481,7 +483,7 @@ all included in the SourceStatus and, when the <code>ElementarySource</code> is 
 the player, in the <code>PlayerStatus</code> as well. <code>can_pause</code> and <code>can_seek</code>, when
 false, constrain the capabilities of the player.</p>
 
-#### Request
+#### Request {#SourceManager.CreateElementarySource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -517,7 +519,7 @@ false, constrain the capabilities of the player.</p>
 
 <p>Creates a source that reads from a file.</p>
 
-#### Request
+#### Request {#SourceManager.CreateFileSource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -538,7 +540,7 @@ false, constrain the capabilities of the player.</p>
 
 <p>Creates a source that reads from a <code>SeekingReader</code>.</p>
 
-#### Request
+#### Request {#SourceManager.CreateReaderSource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -560,7 +562,7 @@ false, constrain the capabilities of the player.</p>
 <p>Sets the source for this player to use. If source is null, the player
 becomes idle.</p>
 
-#### Request
+#### Request {#SourceManager.SetSource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -579,7 +581,7 @@ reaches transition_pts. The new source starts playback at start_pts. If
 a transition is already pending, it will be discarded in favor of the new
 transition.</p>
 
-#### Request
+#### Request {#SourceManager.TransitionToSource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -605,8 +607,8 @@ transition.</p>
 
 ## **STRUCTS**
 
-### PlayerStatus {#PlayerStatus}
-*Defined in [fuchsia.media.playback/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/player.fidl;l=52)*
+### PlayerStatus  {#PlayerStatus data-text="PlayerStatus"}
+*Defined in [fuchsia.media.playback/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/player.fidl;l=63)*
 
 <p>Player status information.</p>
 
@@ -736,8 +738,8 @@ null if the timeline function is currently undefined.</p>
         </tr>
 </table>
 
-### Problem {#Problem}
-*Defined in [fuchsia.media.playback/problem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=18)*
+### Problem  {#Problem data-text="Problem"}
+*Defined in [fuchsia.media.playback/problem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=16)*
 
 <p>Models a problem preventing intended operation.</p>
 <p>A <code>Problem</code> is generally surfaced as part of a component's status, probably
@@ -770,8 +772,8 @@ general means of dismissing a problem.</p>
         </tr>
 </table>
 
-### SourceStatus {#SourceStatus}
-*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=90)*
+### SourceStatus  {#SourceStatus data-text="SourceStatus"}
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=108)*
 
 <p>Source status information.</p>
 
@@ -860,43 +862,43 @@ indicates that the source is functioning as intended.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="PROBLEM_ASSET_NOT_FOUND">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=28">PROBLEM_ASSET_NOT_FOUND</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=25">PROBLEM_ASSET_NOT_FOUND</a></td>
             <td><code>fuchsia.media.playback.AssetNotFound</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="PROBLEM_AUDIO_ENCODING_NOT_SUPPORTED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=32">PROBLEM_AUDIO_ENCODING_NOT_SUPPORTED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=27">PROBLEM_AUDIO_ENCODING_NOT_SUPPORTED</a></td>
             <td><code>fuchsia.media.playback.AudioEncodingNotSupported</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="PROBLEM_CONNECTION_FAILED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=36">PROBLEM_CONNECTION_FAILED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=31">PROBLEM_CONNECTION_FAILED</a></td>
             <td><code>fuchsia.media.playback.ConnectionFailed</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="PROBLEM_CONTAINER_NOT_SUPPORTED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=30">PROBLEM_CONTAINER_NOT_SUPPORTED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=26">PROBLEM_CONTAINER_NOT_SUPPORTED</a></td>
             <td><code>fuchsia.media.playback.ContainerNotSupported</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="PROBLEM_INTERNAL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=26">PROBLEM_INTERNAL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=24">PROBLEM_INTERNAL</a></td>
             <td><code>fuchsia.media.playback.Internal</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="PROBLEM_VIDEO_ENCODING_NOT_SUPPORTED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=34">PROBLEM_VIDEO_ENCODING_NOT_SUPPORTED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=29">PROBLEM_VIDEO_ENCODING_NOT_SUPPORTED</a></td>
             <td><code>fuchsia.media.playback.VideoEncodingNotSupported</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="UNKNOWN_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/seeking_reader.fidl;l=26">UNKNOWN_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/seeking_reader.fidl;l=33">UNKNOWN_SIZE</a></td>
             <td>
                     <code>18446744073709551615</code>
                 </td>

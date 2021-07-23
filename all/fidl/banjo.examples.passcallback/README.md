@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.passcallback
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## ActionNotify {#ActionNotify}
-*Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=28)*
+*Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=27)*
 
 
 ### Callback {#ActionNotify.Callback}
 
 
-#### Request
+#### Request {#ActionNotify.Callback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -28,19 +30,19 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ActionNotify.Callback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## ActionProtocol {#ActionProtocol}
-*Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=33)*
+*Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=36)*
 
 
 ### GetCallback {#ActionProtocol.GetCallback}
 
 
-#### Request
+#### Request {#ActionProtocol.GetCallback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -51,7 +53,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ActionProtocol.GetCallback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -69,7 +71,7 @@
 ### RegisterCallback {#ActionProtocol.RegisterCallback}
 
 
-#### Request
+#### Request {#ActionProtocol.RegisterCallback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -85,7 +87,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ActionProtocol.RegisterCallback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -99,8 +101,8 @@
 
 ## **STRUCTS**
 
-### Point {#Point}
-*Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=10)*
+### Point  {#Point data-text="Point"}
+*Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=8)*
 
 
 
@@ -126,10 +128,10 @@
 
 ## **ENUMS**
 
-### Action {#Action}
+### Action [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Action}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=22)*
+*Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=20)*
 
 
 
@@ -144,10 +146,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Direction {#Direction}
+### Direction [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Direction}
 Type: <code>uint8</code>
 
-*Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=15)*
+*Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=13)*
 
 
 

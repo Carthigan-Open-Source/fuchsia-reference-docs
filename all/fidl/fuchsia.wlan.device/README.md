@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.wlan.device
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## Connector {#Connector}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=113)*
+*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=129)*
 
 <p>This protocol is used to connect to the real Phy protocol underlying this device.</p>
 
 ### Connect {#Connector.Connect}
 
 
-#### Request
+#### Request {#Connector.Connect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -26,19 +28,19 @@
 
 
 ## Phy {#Phy}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=100)*
+*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=98)*
 
 
 ### ClearCountry {#Phy.ClearCountry}
 
 
-#### Request
+#### Request {#Phy.ClearCountry_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Phy.ClearCountry_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -51,7 +53,7 @@
 ### CreateIface {#Phy.CreateIface}
 
 
-#### Request
+#### Request {#Phy.CreateIface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -62,7 +64,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Phy.CreateIface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -75,7 +77,7 @@
 ### DestroyIface {#Phy.DestroyIface}
 
 
-#### Request
+#### Request {#Phy.DestroyIface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -86,7 +88,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Phy.DestroyIface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -99,13 +101,13 @@
 ### GetCountry {#Phy.GetCountry}
 
 
-#### Request
+#### Request {#Phy.GetCountry_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Phy.GetCountry_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -118,13 +120,13 @@
 ### Query {#Phy.Query}
 
 
-#### Request
+#### Request {#Phy.Query_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Phy.Query_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -137,7 +139,7 @@
 ### SetCountry {#Phy.SetCountry}
 
 
-#### Request
+#### Request {#Phy.SetCountry_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -148,7 +150,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Phy.SetCountry_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -162,8 +164,8 @@
 
 ## **STRUCTS**
 
-### BandInfo {#BandInfo}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=50)*
+### BandInfo  {#BandInfo data-text="BandInfo"}
+*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=48)*
 
 
 
@@ -206,8 +208,8 @@
         </tr>
 </table>
 
-### ChannelList {#ChannelList}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=40)*
+### ChannelList  {#ChannelList data-text="ChannelList"}
+*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=38)*
 
 
 
@@ -229,8 +231,8 @@
         </tr>
 </table>
 
-### CountryCode {#CountryCode}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=96)*
+### CountryCode  {#CountryCode data-text="CountryCode"}
+*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=94)*
 
 <p>The country code for a target WLAN PHY device.
 alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>
@@ -247,8 +249,8 @@ alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>
         </tr>
 </table>
 
-### CreateIfaceRequest {#CreateIfaceRequest}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=74)*
+### CreateIfaceRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateIfaceRequest data-text="CreateIfaceRequest"}
+*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=72)*
 
 
 
@@ -277,8 +279,8 @@ alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>
         </tr>
 </table>
 
-### CreateIfaceResponse {#CreateIfaceResponse}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=81)*
+### CreateIfaceResponse  {#CreateIfaceResponse data-text="CreateIfaceResponse"}
+*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=79)*
 
 
 
@@ -300,8 +302,8 @@ alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>
         </tr>
 </table>
 
-### DestroyIfaceRequest {#DestroyIfaceRequest}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=86)*
+### DestroyIfaceRequest  {#DestroyIfaceRequest data-text="DestroyIfaceRequest"}
+*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=84)*
 
 
 
@@ -316,8 +318,8 @@ alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>
         </tr>
 </table>
 
-### DestroyIfaceResponse {#DestroyIfaceResponse}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=90)*
+### DestroyIfaceResponse  {#DestroyIfaceResponse data-text="DestroyIfaceResponse"}
+*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=88)*
 
 
 
@@ -332,8 +334,8 @@ alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>
         </tr>
 </table>
 
-### PhyInfo {#PhyInfo}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=58)*
+### PhyInfo  {#PhyInfo data-text="PhyInfo"}
+*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=56)*
 
 
 
@@ -362,8 +364,8 @@ alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>
         </tr>
 </table>
 
-### Phy_GetCountry_Response {#Phy_GetCountry_Response}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=105)*
+### Phy_GetCountry_Response  {#Phy_GetCountry_Response data-text="Phy_GetCountry_Response"}
+*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=117)*
 
 
 
@@ -378,8 +380,8 @@ alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>
         </tr>
 </table>
 
-### QueryResponse {#QueryResponse}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=69)*
+### QueryResponse  {#QueryResponse data-text="QueryResponse"}
+*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=67)*
 
 
 
@@ -405,10 +407,10 @@ alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>
 
 ## **ENUMS**
 
-### Capability {#Capability}
+### Capability [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Capability}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=27)*
+*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=25)*
 
 <p>IEEE Std 802.11-206 Section 9.4.1.4 Capability Information Field</p>
 
@@ -440,10 +442,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### MacRole {#MacRole}
+### MacRole [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MacRole}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=20)*
+*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=18)*
 
 
 
@@ -462,10 +464,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SupportedPhy {#SupportedPhy}
+### SupportedPhy [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SupportedPhy}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=12)*
+*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=10)*
 
 
 
@@ -498,8 +500,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Phy_GetCountry_Result {#Phy_GetCountry_Result}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=105)*
+### Phy_GetCountry_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Phy_GetCountry_Result data-text="Phy_GetCountry_Result"}
+*Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=117)*
 
 
 <table>
@@ -525,7 +527,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NUM_RATES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=46">MAX_NUM_RATES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=44">MAX_NUM_RATES</a></td>
             <td>
                     <code>12</code>
                 </td>

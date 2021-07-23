@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.systemmonitor
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## Harvester {#Harvester}
-*Defined in [fuchsia.systemmonitor/harvester.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.systemmonitor/harvester.fidl;l=11)*
+*Defined in [fuchsia.systemmonitor/harvester.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.systemmonitor/harvester.fidl;l=9)*
 
 
 ### ConnectGrpc {#Harvester.ConnectGrpc}
 
 <p>Connect a socket over which the legacy gRPC protocol can be used.</p>
 
-#### Request
+#### Request {#Harvester.ConnectGrpc_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -24,7 +26,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Harvester.ConnectGrpc_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -38,7 +40,7 @@
 
 ## **STRUCTS**
 
-### Harvester_ConnectGrpc_Response {#Harvester_ConnectGrpc_Response}
+### Harvester_ConnectGrpc_Response  {#Harvester_ConnectGrpc_Response data-text="Harvester_ConnectGrpc_Response"}
 *Defined in [fuchsia.systemmonitor/harvester.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.systemmonitor/harvester.fidl;l=13)*
 
 
@@ -55,7 +57,7 @@
 
 ## **UNIONS**
 
-### Harvester_ConnectGrpc_Result {#Harvester_ConnectGrpc_Result}
+### Harvester_ConnectGrpc_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Harvester_ConnectGrpc_Result data-text="Harvester_ConnectGrpc_Result"}
 *Defined in [fuchsia.systemmonitor/harvester.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.systemmonitor/harvester.fidl;l=13)*
 
 

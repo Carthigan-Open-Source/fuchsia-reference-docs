@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.cobalt.test
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## LoggerQuerier {#LoggerQuerier}
-*Defined in [fuchsia.cobalt.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=33)*
+*Defined in [fuchsia.cobalt.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=31)*
 
 <p>LoggerQuerier provides a way to query mock cobalt services to check that
 clients of cobalt are logging events as expected.</p>
@@ -19,7 +21,7 @@ given <code>project_id</code>.</p>
 Notably, it does <em>not</em> create a new logger with <code>project_id</code> if one
 does not already exist.</p>
 
-#### Request
+#### Request {#LoggerQuerier.ResetLogger_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -48,7 +50,7 @@ created through a request to the LoggerFactory protocol.</p>
 events are logged with that method, enabling tests to synchronize
 without sleeps or timeouts.</p>
 
-#### Request
+#### Request {#LoggerQuerier.WatchLogs_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -64,7 +66,7 @@ without sleeps or timeouts.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerQuerier.WatchLogs_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -86,7 +88,7 @@ after the first N events.</p>
 events are logged with that method, enabling tests to synchronize
 without sleeps or timeouts.</p>
 
-#### Request
+#### Request {#LoggerQuerier.WatchLogs2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -102,7 +104,7 @@ without sleeps or timeouts.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerQuerier.WatchLogs2_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -121,8 +123,8 @@ without sleeps or timeouts.</p>
 
 ## **STRUCTS**
 
-### LoggerQuerier_WatchLogs_Response {#LoggerQuerier_WatchLogs_Response}
-*Defined in [fuchsia.cobalt.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=60)*
+### LoggerQuerier_WatchLogs_Response  {#LoggerQuerier_WatchLogs_Response data-text="LoggerQuerier_WatchLogs_Response"}
+*Defined in [fuchsia.cobalt.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=67)*
 
 
 
@@ -148,10 +150,10 @@ without sleeps or timeouts.</p>
 
 ## **ENUMS**
 
-### LogMethod {#LogMethod}
+### LogMethod [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LogMethod}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.cobalt.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=14)*
+*Defined in [fuchsia.cobalt.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=12)*
 
 <p>This is currently not exhaustive.</p>
 
@@ -191,10 +193,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### QueryError {#QueryError}
+### QueryError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#QueryError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.cobalt.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=25)*
+*Defined in [fuchsia.cobalt.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=23)*
 
 
 
@@ -212,8 +214,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### LoggerQuerier_WatchLogs_Result {#LoggerQuerier_WatchLogs_Result}
-*Defined in [fuchsia.cobalt.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=60)*
+### LoggerQuerier_WatchLogs_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LoggerQuerier_WatchLogs_Result data-text="LoggerQuerier_WatchLogs_Result"}
+*Defined in [fuchsia.cobalt.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=67)*
 
 
 <table>
@@ -239,7 +241,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_QUERY_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=11">MAX_QUERY_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=9">MAX_QUERY_LENGTH</a></td>
             <td>
                     <code>64</code>
                 </td>

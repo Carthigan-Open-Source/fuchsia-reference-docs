@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.example.fostr2
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### MyStruct2 {#MyStruct2}
-*Defined in [fuchsia.example.fostr2/fostr.test2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/public/lib/fostr/test/fuchsia.example.fostr2/fostr.test2.fidl;l=9)*
+### MyStruct2  {#MyStruct2 data-text="MyStruct2"}
+*Defined in [fuchsia.example.fostr2/fostr.test2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/public/lib/fostr/test/fuchsia.example.fostr2/fostr.test2.fidl;l=8)*
 
 
 

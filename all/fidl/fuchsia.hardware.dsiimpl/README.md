@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.dsiimpl
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## DsiImpl {#DsiImpl}
-*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=83)*
+*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=85)*
 
 
 ### Config {#DsiImpl.Config}
@@ -14,7 +16,7 @@
 <p>This function is used to configure all the DSI parameters needed to operated in both
 Command and Video Mode</p>
 
-#### Request
+#### Request {#DsiImpl.Config_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -25,7 +27,7 @@ Command and Video Mode</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DsiImpl.Config_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -39,7 +41,7 @@ Command and Video Mode</p>
 
 <p>This function enable BIST pattern generation. This is useful during development stages</p>
 
-#### Request
+#### Request {#DsiImpl.EnableBist_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -50,7 +52,7 @@ Command and Video Mode</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DsiImpl.EnableBist_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -64,13 +66,13 @@ Command and Video Mode</p>
 
 <p>This function return true if the DSI block is powered on and not in reset</p>
 
-#### Request
+#### Request {#DsiImpl.IsPoweredUp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DsiImpl.IsPoweredUp_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -84,7 +86,7 @@ Command and Video Mode</p>
 
 <p>This function configures the PHY IP (inf within the DSI block)</p>
 
-#### Request
+#### Request {#DsiImpl.PhyConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -95,7 +97,7 @@ Command and Video Mode</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DsiImpl.PhyConfig_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -109,13 +111,13 @@ Command and Video Mode</p>
 
 <p>This function is used to power up the MIPI D-PHY block</p>
 
-#### Request
+#### Request {#DsiImpl.PhyPowerDown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DsiImpl.PhyPowerDown_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -124,13 +126,13 @@ Command and Video Mode</p>
 
 <p>This function is used to power up the MIPI D-PHY block</p>
 
-#### Request
+#### Request {#DsiImpl.PhyPowerUp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DsiImpl.PhyPowerUp_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -139,7 +141,7 @@ Command and Video Mode</p>
 
 <p>This function is used to communicate the MIPI D-PHY</p>
 
-#### Request
+#### Request {#DsiImpl.PhySendCode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -155,7 +157,7 @@ Command and Video Mode</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DsiImpl.PhySendCode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -166,13 +168,13 @@ Command and Video Mode</p>
 ready or not. LOCK Bit and StopStateClk bit. According to spec, once these
 are set, PHY has completed initialization</p>
 
-#### Request
+#### Request {#DsiImpl.PhyWaitForReady_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DsiImpl.PhyWaitForReady_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -186,13 +188,13 @@ are set, PHY has completed initialization</p>
 
 <p>This function is called to power down the DSI interface</p>
 
-#### Request
+#### Request {#DsiImpl.PowerDown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DsiImpl.PowerDown_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -201,13 +203,13 @@ are set, PHY has completed initialization</p>
 
 <p>This function is called to power up the DSI interface</p>
 
-#### Request
+#### Request {#DsiImpl.PowerUp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DsiImpl.PowerUp_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -216,13 +218,13 @@ are set, PHY has completed initialization</p>
 
 <p>This function prints the value of all DSI registers</p>
 
-#### Request
+#### Request {#DsiImpl.PrintDsiRegisters_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DsiImpl.PrintDsiRegisters_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -231,7 +233,7 @@ are set, PHY has completed initialization</p>
 
 <p>This function returns the value of any register within the DSI IP block</p>
 
-#### Request
+#### Request {#DsiImpl.ReadReg_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -242,7 +244,7 @@ are set, PHY has completed initialization</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DsiImpl.ReadReg_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -261,13 +263,13 @@ are set, PHY has completed initialization</p>
 
 <p>This function resets the DSI IP block</p>
 
-#### Request
+#### Request {#DsiImpl.Reset_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DsiImpl.Reset_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -276,7 +278,7 @@ are set, PHY has completed initialization</p>
 
 <p>This function is used to send a MIPI-DSI command through the DSI block</p>
 
-#### Request
+#### Request {#DsiImpl.SendCmd_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -287,7 +289,7 @@ are set, PHY has completed initialization</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DsiImpl.SendCmd_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -301,7 +303,7 @@ are set, PHY has completed initialization</p>
 
 <p>This function is used to change modes between Video and Command.</p>
 
-#### Request
+#### Request {#DsiImpl.SetMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -312,7 +314,7 @@ are set, PHY has completed initialization</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DsiImpl.SetMode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -323,7 +325,7 @@ are set, PHY has completed initialization</p>
 for debug purposes during development stages without needing to modify the DSI IMPL
 protocol or to write to registers that don't really belong in the DSI IP block.</p>
 
-#### Request
+#### Request {#DsiImpl.WriteReg_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -339,7 +341,7 @@ protocol or to write to registers that don't really belong in the DSI IP block.<
         </tr></table>
 
 
-#### Response
+#### Response {#DsiImpl.WriteReg_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -353,8 +355,8 @@ protocol or to write to registers that don't really belong in the DSI IP block.<
 
 ## **STRUCTS**
 
-### DesignwareConfig {#DesignwareConfig}
-*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=50)*
+### DesignwareConfig  {#DesignwareConfig data-text="DesignwareConfig"}
+*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=48)*
 
 <p>This structure contains designware specific data</p>
 
@@ -412,8 +414,8 @@ protocol or to write to registers that don't really belong in the DSI IP block.<
         </tr>
 </table>
 
-### DisplaySetting {#DisplaySetting}
-*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=32)*
+### DisplaySetting  {#DisplaySetting data-text="DisplaySetting"}
+*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=30)*
 
 <p>This structure is populated based on hardware/lcd type. Its values come from vendor.
 This table is the top level structure used to populated all DSI configuration registers</p>
@@ -521,8 +523,8 @@ This table is the top level structure used to populated all DSI configuration re
         </tr>
 </table>
 
-### DsiConfig {#DsiConfig}
-*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=61)*
+### DsiConfig  {#DsiConfig data-text="DsiConfig"}
+*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=59)*
 
 <p>This structure contains information that the DSI block needs from the MIPI D-PHY</p>
 
@@ -559,7 +561,7 @@ This table is the top level structure used to populated all DSI configuration re
         </tr>
 </table>
 
-### MipiDsiCmd {#MipiDsiCmd}
+### MipiDsiCmd  {#MipiDsiCmd data-text="MipiDsiCmd"}
 *Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=69)*
 
 <p>This is the generic MIPI-DSI command structure</p>
@@ -608,10 +610,10 @@ This table is the top level structure used to populated all DSI configuration re
 
 ## **ENUMS**
 
-### ColorCode {#ColorCode}
+### ColorCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ColorCode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=23)*
+*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=21)*
 
 
 
@@ -634,10 +636,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### DsiMode {#DsiMode}
+### DsiMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DsiMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=10)*
+*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=8)*
 
 <p>This enum is used to configure DSI interface in either Video or Command mode</p>
 
@@ -653,10 +655,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### VideoMode {#VideoMode}
+### VideoMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#VideoMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=16)*
+*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=14)*
 
 
 

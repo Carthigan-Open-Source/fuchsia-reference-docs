@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.gpioimpl
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## GpioImpl {#GpioImpl}
-*Defined in [fuchsia.hardware.gpioimpl/gpio-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpioimpl/gpio-impl.fidl;l=12)*
+*Defined in [fuchsia.hardware.gpioimpl/gpio-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpioimpl/gpio-impl.fidl;l=11)*
 
 
 ### ConfigIn {#GpioImpl.ConfigIn}
 
 <p>Configures a GPIO for input.</p>
 
-#### Request
+#### Request {#GpioImpl.ConfigIn_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -29,7 +31,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#GpioImpl.ConfigIn_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,7 +45,7 @@
 
 <p>Configures a GPIO for output.</p>
 
-#### Request
+#### Request {#GpioImpl.ConfigOut_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -59,7 +61,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#GpioImpl.ConfigOut_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -73,7 +75,7 @@
 
 <p>Gets an interrupt object pertaining to a particular GPIO pin.</p>
 
-#### Request
+#### Request {#GpioImpl.GetInterrupt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -89,7 +91,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#GpioImpl.GetInterrupt_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -108,7 +110,7 @@
 
 <p>Reads the current value of a GPIO (0 or 1).</p>
 
-#### Request
+#### Request {#GpioImpl.Read_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -119,7 +121,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#GpioImpl.Read_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -138,7 +140,7 @@
 
 <p>Release the interrupt.</p>
 
-#### Request
+#### Request {#GpioImpl.ReleaseInterrupt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -149,7 +151,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#GpioImpl.ReleaseInterrupt_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -164,7 +166,7 @@
 <p>Configures the GPIO pin for an alternate function (I2C, SPI, etc)
 the interpretation of &quot;function&quot; is platform dependent.</p>
 
-#### Request
+#### Request {#GpioImpl.SetAltFunction_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -180,7 +182,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#GpioImpl.SetAltFunction_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -194,7 +196,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
 
 <p>Configures the GPIO pin drive strength.</p>
 
-#### Request
+#### Request {#GpioImpl.SetDriveStrength_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -210,7 +212,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#GpioImpl.SetDriveStrength_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -229,7 +231,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
 
 <p>Set GPIO polarity.</p>
 
-#### Request
+#### Request {#GpioImpl.SetPolarity_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -245,7 +247,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#GpioImpl.SetPolarity_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -259,7 +261,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
 
 <p>Sets the current value of the GPIO (any non-zero value maps to 1).</p>
 
-#### Request
+#### Request {#GpioImpl.Write_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -275,7 +277,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#GpioImpl.Write_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

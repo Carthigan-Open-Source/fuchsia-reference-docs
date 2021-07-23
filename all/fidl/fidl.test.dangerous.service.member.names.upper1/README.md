@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.dangerous.service.member.names.upper1
@@ -12,7 +14,7 @@
 ### Method {#SampleProtocol.Method}
 
 
-#### Request
+#### Request {#SampleProtocol.Method_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>

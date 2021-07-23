@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.device.mock
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## MockDevice {#MockDevice}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=97)*
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=95)*
 
 <p>Interface for controlling a mock device.  The test suite will implement this interface.
 Any method that returns a list of actions is interpreted as requesting the corresponding hook
@@ -16,7 +18,7 @@ to perform that list of actions in order.</p>
 
 <p>Notification that the requested action was done</p>
 
-#### Request
+#### Request {#MockDevice.AddDeviceDone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -32,7 +34,7 @@ to perform that list of actions in order.</p>
 
 <p><code>record.device_id</code> corresponds to the parent here.</p>
 
-#### Request
+#### Request {#MockDevice.Bind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,7 +45,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Bind_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -56,7 +58,7 @@ to perform that list of actions in order.</p>
 ### Close {#MockDevice.Close}
 
 
-#### Request
+#### Request {#MockDevice.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -72,7 +74,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Close_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -85,7 +87,7 @@ to perform that list of actions in order.</p>
 ### GetProtocol {#MockDevice.GetProtocol}
 
 
-#### Request
+#### Request {#MockDevice.GetProtocol_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -101,7 +103,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.GetProtocol_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -114,7 +116,7 @@ to perform that list of actions in order.</p>
 ### GetSize {#MockDevice.GetSize}
 
 
-#### Request
+#### Request {#MockDevice.GetSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -125,7 +127,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.GetSize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -138,7 +140,7 @@ to perform that list of actions in order.</p>
 ### Message {#MockDevice.Message}
 
 
-#### Request
+#### Request {#MockDevice.Message_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -149,7 +151,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Message_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -162,7 +164,7 @@ to perform that list of actions in order.</p>
 ### Open {#MockDevice.Open}
 
 
-#### Request
+#### Request {#MockDevice.Open_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -178,7 +180,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Open_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -191,7 +193,7 @@ to perform that list of actions in order.</p>
 ### Read {#MockDevice.Read}
 
 
-#### Request
+#### Request {#MockDevice.Read_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -212,7 +214,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Read_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -225,7 +227,7 @@ to perform that list of actions in order.</p>
 ### Release {#MockDevice.Release}
 
 
-#### Request
+#### Request {#MockDevice.Release_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -240,7 +242,7 @@ to perform that list of actions in order.</p>
 ### Resume {#MockDevice.Resume}
 
 
-#### Request
+#### Request {#MockDevice.Resume_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -256,7 +258,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Resume_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -269,7 +271,7 @@ to perform that list of actions in order.</p>
 ### ResumeReplyDone {#MockDevice.ResumeReplyDone}
 
 
-#### Request
+#### Request {#MockDevice.ResumeReplyDone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -284,7 +286,7 @@ to perform that list of actions in order.</p>
 ### Rxrpc {#MockDevice.Rxrpc}
 
 
-#### Request
+#### Request {#MockDevice.Rxrpc_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -295,7 +297,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Rxrpc_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -308,7 +310,7 @@ to perform that list of actions in order.</p>
 ### Suspend {#MockDevice.Suspend}
 
 
-#### Request
+#### Request {#MockDevice.Suspend_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -334,7 +336,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Suspend_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -347,7 +349,7 @@ to perform that list of actions in order.</p>
 ### SuspendReplyDone {#MockDevice.SuspendReplyDone}
 
 
-#### Request
+#### Request {#MockDevice.SuspendReplyDone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -362,7 +364,7 @@ to perform that list of actions in order.</p>
 ### Unbind {#MockDevice.Unbind}
 
 
-#### Request
+#### Request {#MockDevice.Unbind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -373,7 +375,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Unbind_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -386,7 +388,7 @@ to perform that list of actions in order.</p>
 ### UnbindReplyDone {#MockDevice.UnbindReplyDone}
 
 
-#### Request
+#### Request {#MockDevice.UnbindReplyDone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -401,7 +403,7 @@ to perform that list of actions in order.</p>
 ### Write {#MockDevice.Write}
 
 
-#### Request
+#### Request {#MockDevice.Write_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -422,7 +424,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Write_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -433,7 +435,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 ## MockDevice {#MockDevice}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=97)*
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=95)*
 
 <p>Interface for controlling a mock device.  The test suite will implement this interface.
 Any method that returns a list of actions is interpreted as requesting the corresponding hook
@@ -443,7 +445,7 @@ to perform that list of actions in order.</p>
 
 <p>Notification that the requested action was done</p>
 
-#### Request
+#### Request {#MockDevice.AddDeviceDone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -459,7 +461,7 @@ to perform that list of actions in order.</p>
 
 <p><code>record.device_id</code> corresponds to the parent here.</p>
 
-#### Request
+#### Request {#MockDevice.Bind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -470,7 +472,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Bind_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -483,7 +485,7 @@ to perform that list of actions in order.</p>
 ### Close {#MockDevice.Close}
 
 
-#### Request
+#### Request {#MockDevice.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -499,7 +501,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Close_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -512,7 +514,7 @@ to perform that list of actions in order.</p>
 ### GetProtocol {#MockDevice.GetProtocol}
 
 
-#### Request
+#### Request {#MockDevice.GetProtocol_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -528,7 +530,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.GetProtocol_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -541,7 +543,7 @@ to perform that list of actions in order.</p>
 ### GetSize {#MockDevice.GetSize}
 
 
-#### Request
+#### Request {#MockDevice.GetSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -552,7 +554,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.GetSize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -565,7 +567,7 @@ to perform that list of actions in order.</p>
 ### Message {#MockDevice.Message}
 
 
-#### Request
+#### Request {#MockDevice.Message_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -576,7 +578,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Message_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -589,7 +591,7 @@ to perform that list of actions in order.</p>
 ### Open {#MockDevice.Open}
 
 
-#### Request
+#### Request {#MockDevice.Open_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -605,7 +607,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Open_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -618,7 +620,7 @@ to perform that list of actions in order.</p>
 ### Read {#MockDevice.Read}
 
 
-#### Request
+#### Request {#MockDevice.Read_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -639,7 +641,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Read_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -652,7 +654,7 @@ to perform that list of actions in order.</p>
 ### Release {#MockDevice.Release}
 
 
-#### Request
+#### Request {#MockDevice.Release_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -667,7 +669,7 @@ to perform that list of actions in order.</p>
 ### Resume {#MockDevice.Resume}
 
 
-#### Request
+#### Request {#MockDevice.Resume_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -683,7 +685,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Resume_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -696,7 +698,7 @@ to perform that list of actions in order.</p>
 ### ResumeReplyDone {#MockDevice.ResumeReplyDone}
 
 
-#### Request
+#### Request {#MockDevice.ResumeReplyDone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -711,7 +713,7 @@ to perform that list of actions in order.</p>
 ### Rxrpc {#MockDevice.Rxrpc}
 
 
-#### Request
+#### Request {#MockDevice.Rxrpc_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -722,7 +724,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Rxrpc_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -735,7 +737,7 @@ to perform that list of actions in order.</p>
 ### Suspend {#MockDevice.Suspend}
 
 
-#### Request
+#### Request {#MockDevice.Suspend_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -761,7 +763,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Suspend_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -774,7 +776,7 @@ to perform that list of actions in order.</p>
 ### SuspendReplyDone {#MockDevice.SuspendReplyDone}
 
 
-#### Request
+#### Request {#MockDevice.SuspendReplyDone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -789,7 +791,7 @@ to perform that list of actions in order.</p>
 ### Unbind {#MockDevice.Unbind}
 
 
-#### Request
+#### Request {#MockDevice.Unbind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -800,7 +802,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Unbind_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -813,7 +815,7 @@ to perform that list of actions in order.</p>
 ### UnbindReplyDone {#MockDevice.UnbindReplyDone}
 
 
-#### Request
+#### Request {#MockDevice.UnbindReplyDone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -828,7 +830,7 @@ to perform that list of actions in order.</p>
 ### Write {#MockDevice.Write}
 
 
-#### Request
+#### Request {#MockDevice.Write_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -849,7 +851,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MockDevice.Write_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -860,7 +862,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 ## MockDeviceThread {#MockDeviceThread}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=124)*
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=191)*
 
 <p>Interface for requesting a mock device thread do something.  The mock device implements
 this interface.  Closing the interface causes the thread to exit.</p>
@@ -871,7 +873,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 
 
-#### Response
+#### Response {#MockDeviceThread.AddDeviceDone_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -885,7 +887,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 <p>Perform the actions in the given list.  Threads may not create other threads.</p>
 
-#### Request
+#### Request {#MockDeviceThread.PerformActions_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -902,7 +904,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 
 
-#### Response
+#### Response {#MockDeviceThread.ResumeReplyDone_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -917,7 +919,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 
 
-#### Response
+#### Response {#MockDeviceThread.SuspendReplyDone_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -932,7 +934,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 
 
-#### Response
+#### Response {#MockDeviceThread.UnbindReplyDone_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -943,7 +945,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
         </tr></table>
 
 ## MockDeviceThread {#MockDeviceThread}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=124)*
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=191)*
 
 <p>Interface for requesting a mock device thread do something.  The mock device implements
 this interface.  Closing the interface causes the thread to exit.</p>
@@ -954,7 +956,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 
 
-#### Response
+#### Response {#MockDeviceThread.AddDeviceDone_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -968,7 +970,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 <p>Perform the actions in the given list.  Threads may not create other threads.</p>
 
-#### Request
+#### Request {#MockDeviceThread.PerformActions_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -985,7 +987,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 
 
-#### Response
+#### Response {#MockDeviceThread.ResumeReplyDone_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1000,7 +1002,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 
 
-#### Response
+#### Response {#MockDeviceThread.SuspendReplyDone_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1015,7 +1017,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 
 
-#### Response
+#### Response {#MockDeviceThread.UnbindReplyDone_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1029,8 +1031,8 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 ## **STRUCTS**
 
-### AddDeviceAction {#AddDeviceAction}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=42)*
+### AddDeviceAction [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AddDeviceAction data-text="AddDeviceAction"}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=40)*
 
 <p>Request to add a new child device</p>
 
@@ -1089,8 +1091,8 @@ debug messages.</p>
         </tr>
 </table>
 
-### AddDeviceAction {#AddDeviceAction}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=42)*
+### AddDeviceAction [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AddDeviceAction data-text="AddDeviceAction"}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=40)*
 
 <p>Request to add a new child device</p>
 
@@ -1149,8 +1151,8 @@ debug messages.</p>
         </tr>
 </table>
 
-### HookInvocation {#HookInvocation}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=11)*
+### HookInvocation  {#HookInvocation data-text="HookInvocation"}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=9)*
 
 <p>A record of the invocation of a hook</p>
 
@@ -1183,8 +1185,8 @@ debug messages.</p>
         </tr>
 </table>
 
-### HookInvocation {#HookInvocation}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=11)*
+### HookInvocation  {#HookInvocation data-text="HookInvocation"}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=9)*
 
 <p>A record of the invocation of a hook</p>
 
@@ -1217,8 +1219,8 @@ debug messages.</p>
         </tr>
 </table>
 
-### ResumeReplyAction {#ResumeReplyAction}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=33)*
+### ResumeReplyAction  {#ResumeReplyAction data-text="ResumeReplyAction"}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=31)*
 
 <p>Marker struct for resume reply action</p>
 
@@ -1235,8 +1237,8 @@ debug messages.</p>
         </tr>
 </table>
 
-### ResumeReplyAction {#ResumeReplyAction}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=33)*
+### ResumeReplyAction  {#ResumeReplyAction data-text="ResumeReplyAction"}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=31)*
 
 <p>Marker struct for resume reply action</p>
 
@@ -1253,8 +1255,8 @@ debug messages.</p>
         </tr>
 </table>
 
-### SuspendReplyAction {#SuspendReplyAction}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=27)*
+### SuspendReplyAction  {#SuspendReplyAction data-text="SuspendReplyAction"}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=25)*
 
 <p>Marker struct for suspend reply action</p>
 
@@ -1271,8 +1273,8 @@ debug messages.</p>
         </tr>
 </table>
 
-### SuspendReplyAction {#SuspendReplyAction}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=27)*
+### SuspendReplyAction  {#SuspendReplyAction data-text="SuspendReplyAction"}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=25)*
 
 <p>Marker struct for suspend reply action</p>
 
@@ -1289,8 +1291,8 @@ debug messages.</p>
         </tr>
 </table>
 
-### UnbindReplyAction {#UnbindReplyAction}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=21)*
+### UnbindReplyAction  {#UnbindReplyAction data-text="UnbindReplyAction"}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=19)*
 
 <p>Marker struct for unbind reply action</p>
 
@@ -1307,8 +1309,8 @@ debug messages.</p>
         </tr>
 </table>
 
-### UnbindReplyAction {#UnbindReplyAction}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=21)*
+### UnbindReplyAction  {#UnbindReplyAction data-text="UnbindReplyAction"}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=19)*
 
 <p>Marker struct for unbind reply action</p>
 
@@ -1333,8 +1335,8 @@ debug messages.</p>
 
 ## **UNIONS**
 
-### Action {#Action}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=65)*
+### Action [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Action data-text="Action"}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=63)*
 
 <p>What a hook should do.</p>
 
@@ -1396,8 +1398,8 @@ debug messages.</p>
             <td></td>
         </tr></table>
 
-### Action {#Action}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=65)*
+### Action [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Action data-text="Action"}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=63)*
 
 <p>What a hook should do.</p>
 
@@ -1467,7 +1469,7 @@ debug messages.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ACTIONS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=91">MAX_ACTIONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=89">MAX_ACTIONS</a></td>
             <td>
                     <code>10</code>
                 </td>
@@ -1475,7 +1477,7 @@ debug messages.</p>
             <td></td>
         </tr>
     <tr id="MAX_ACTIONS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=91">MAX_ACTIONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=89">MAX_ACTIONS</a></td>
             <td>
                     <code>10</code>
                 </td>
@@ -1483,7 +1485,7 @@ debug messages.</p>
             <td></td>
         </tr>
     <tr id="MAX_NAME_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=39">MAX_NAME_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=37">MAX_NAME_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1491,7 +1493,7 @@ debug messages.</p>
             <td></td>
         </tr>
     <tr id="MAX_NAME_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=39">MAX_NAME_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=37">MAX_NAME_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1499,7 +1501,7 @@ debug messages.</p>
             <td></td>
         </tr>
     <tr id="MAX_PROPERTIES_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=38">MAX_PROPERTIES_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=36">MAX_PROPERTIES_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1507,7 +1509,7 @@ debug messages.</p>
             <td></td>
         </tr>
     <tr id="MAX_PROPERTIES_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=38">MAX_PROPERTIES_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=36">MAX_PROPERTIES_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1515,7 +1517,7 @@ debug messages.</p>
             <td></td>
         </tr>
     <tr id="MAX_WRITE_BYTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=92">MAX_WRITE_BYTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=90">MAX_WRITE_BYTES</a></td>
             <td>
                     <code>16384</code>
                 </td>
@@ -1523,7 +1525,7 @@ debug messages.</p>
             <td></td>
         </tr>
     <tr id="MAX_WRITE_BYTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=92">MAX_WRITE_BYTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=90">MAX_WRITE_BYTES</a></td>
             <td>
                     <code>16384</code>
                 </td>

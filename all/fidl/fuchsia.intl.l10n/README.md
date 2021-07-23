@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.intl.l10n
@@ -9,7 +11,7 @@
 
 ## **ENUMS**
 
-### MessageIds {#MessageIds}
+### MessageIds [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MessageIds}
 Type: <code>uint64</code>
 
 *Defined in [fuchsia.intl.l10n/strings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/ui/a11y/lib/screen_reader/i18n/strings.fidl;l=5)*

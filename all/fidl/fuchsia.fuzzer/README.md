@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.fuzzer
@@ -33,7 +35,7 @@ https://github.com/llvm/llvm-project/blob/main/compiler-rt/lib/fuzzer/FuzzerRemo
 ## **PROTOCOLS**
 
 ## DataProvider {#DataProvider}
-*Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=142)*
+*Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=152)*
 
 <p>Splits the engine process's fuzzer test input between multiple remote processes.</p>
 <p>For traditional single-process fuzzers, the fuzzing engine generates a sequence of bytes known
@@ -58,7 +60,7 @@ a data consumer connects. The provided eventpair should be used to signal when t
 data is available.</p>
 <p>The channel is closed on error. Clients should not attempt to reconnect.</p>
 
-#### Request
+#### Request {#DataProvider.Register_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -79,13 +81,13 @@ data is available.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DataProvider.Register_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## Proxy {#Proxy}
-*Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=66)*
+*Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=64)*
 
 <p>Underlying transport for libFuzzer's FuzzerProxy interface on Fuchsia.</p>
 <p>This protocol provides methods that remote processes can use to register themselves, their
@@ -105,7 +107,7 @@ setting up the shared coverage.</p>
 https://clang.llvm.org/docs/SanitizerCoverage.html#inline-8bit-counters
 https://clang.llvm.org/docs/SanitizerCoverage.html#pc-table</p>
 
-#### Request
+#### Request {#Proxy.AddCoverage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -121,7 +123,7 @@ https://clang.llvm.org/docs/SanitizerCoverage.html#pc-table</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Proxy.AddCoverage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -135,7 +137,7 @@ processes can signal each other. The engine returns the subset of the fuzzing op
 are needed by the remote process.</p>
 <p>The channel is closed on error. Clients should not attempt to reconnect.</p>
 
-#### Request
+#### Request {#Proxy.Connect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -151,7 +153,7 @@ are needed by the remote process.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Proxy.Connect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -174,7 +176,7 @@ process.</p>
 <p>See also:
 https://github.com/llvm/llvm-project/blob/main/compiler-rt/lib/fuzzer/FuzzerMonitor.h</p>
 
-#### Request
+#### Request {#Proxy.HandleError_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -197,7 +199,7 @@ https://github.com/llvm/llvm-project/blob/main/compiler-rt/lib/fuzzer/FuzzerMoni
 
 
 ## RemoteDiagnostics {#RemoteDiagnostics}
-*Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=114)*
+*Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=124)*
 
 <p>Tear-off protocol for requesting diagnostics from a remote process.</p>
 <p>When handling errors, libFuzzer will request that the remote process print certain types of
@@ -211,13 +213,13 @@ instantiates the service, as requests should be satisfied from the same context.
 <p>Prints the memory statistics from the thread that invoked Proxy.HandleError to the remote
 process's standard output, which is either the engine process's stdout or logfile.</p>
 
-#### Request
+#### Request {#RemoteDiagnostics.PrintMemoryProfile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#RemoteDiagnostics.PrintMemoryProfile_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -227,13 +229,13 @@ process's standard output, which is either the engine process's stdout or logfil
 <p>Prints the call stack from the thread that invoked Proxy.HandleError to the remote process's
 standard output, which is either the engine process's stdout or logfile.</p>
 
-#### Request
+#### Request {#RemoteDiagnostics.PrintStackTrace_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#RemoteDiagnostics.PrintStackTrace_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -246,10 +248,10 @@ standard output, which is either the engine process's stdout or logfile.</p>
 
 ## **ENUMS**
 
-### FuzzerError {#FuzzerError}
+### FuzzerError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FuzzerError}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=49)*
+*Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=47)*
 
 
 
@@ -292,7 +294,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_LABEL_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=125">MAX_LABEL_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=135">MAX_LABEL_SIZE</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -300,7 +302,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="MAX_OPTIONS_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=44">MAX_OPTIONS_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=42">MAX_OPTIONS_SIZE</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -320,7 +322,7 @@ https://github.com/llvm/llvm-project/blob/main/compiler-rt/lib/fuzzer/FuzzerRemo
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FuzzerProxiedOptions">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=45">FuzzerProxiedOptions</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=43">FuzzerProxiedOptions</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_OPTIONS_SIZE'>MAX_OPTIONS_SIZE</a></code>]</td>
             <td></td>

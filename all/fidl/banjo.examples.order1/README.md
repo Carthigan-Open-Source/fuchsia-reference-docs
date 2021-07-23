@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.order1
@@ -9,10 +11,10 @@
 
 ## **ENUMS**
 
-### EchoMe {#EchoMe}
+### EchoMe [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EchoMe}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.order1/order1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order1.test.fidl;l=8)*
+*Defined in [banjo.examples.order1/order1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order1.test.fidl;l=6)*
 
 
 
@@ -39,7 +41,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="favorite_echo">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order1.test.fidl;l=13">favorite_echo</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order1.test.fidl;l=11">favorite_echo</a></td>
             
             <td></td>
         </tr>

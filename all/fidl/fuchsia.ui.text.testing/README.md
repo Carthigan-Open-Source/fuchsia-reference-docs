@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.text.testing
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## TextFieldTestSuite {#TextFieldTestSuite}
-*Defined in [fuchsia.ui.text.testing/testing_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text.testing/testing_legacy.fidl;l=14)*
+*Defined in [fuchsia.ui.text.testing/testing_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text.testing/testing_legacy.fidl;l=12)*
 
 <p>This interface runs the standard suite of tests on an implementation of TextField.
 If you maintain a TextField implementation, you should ensure to spin up the
@@ -16,13 +18,13 @@ RunTest should contain a fresh TextField handle that points to an empty text fie
 ### ListTests {#TextFieldTestSuite.ListTests}
 
 
-#### Request
+#### Request {#TextFieldTestSuite.ListTests_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TextFieldTestSuite.ListTests_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -35,7 +37,7 @@ RunTest should contain a fresh TextField handle that points to an empty text fie
 ### RunTest {#TextFieldTestSuite.RunTest}
 
 
-#### Request
+#### Request {#TextFieldTestSuite.RunTest_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -51,7 +53,7 @@ RunTest should contain a fresh TextField handle that points to an empty text fie
         </tr></table>
 
 
-#### Response
+#### Response {#TextFieldTestSuite.RunTest_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -70,8 +72,8 @@ RunTest should contain a fresh TextField handle that points to an empty text fie
 
 ## **STRUCTS**
 
-### TestInfo {#TestInfo}
-*Defined in [fuchsia.ui.text.testing/testing_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text.testing/testing_legacy.fidl;l=21)*
+### TestInfo  {#TestInfo data-text="TestInfo"}
+*Defined in [fuchsia.ui.text.testing/testing_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text.testing/testing_legacy.fidl;l=27)*
 
 <p>Indicates if the tests passed, and a human-readable message indicating test failures
 if not.</p>

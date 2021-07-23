@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.gfx
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## PoseBufferProvider {#PoseBufferProvider}
-*Defined in [fuchsia.ui.gfx/pose_buffer_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/pose_buffer_provider.fidl;l=12)*
+*Defined in [fuchsia.ui.gfx/pose_buffer_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/pose_buffer_provider.fidl;l=10)*
 
 <p>A minimal fidl interface to allow sourcing the contents of a PoseBuffer from another service.</p>
 
@@ -16,7 +18,7 @@
 Setting this when it is already set will replace the previously set parameters with the new
 parameters, which will release the provider's reference to the buffer.</p>
 
-#### Request
+#### Request {#PoseBufferProvider.SetPoseBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -44,13 +46,13 @@ parameters, which will release the provider's reference to the buffer.</p>
 
 
 ## SnapshotCallbackDEPRECATED {#SnapshotCallbackDEPRECATED}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=408)*
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=406)*
 
 
 ### OnData {#SnapshotCallbackDEPRECATED.OnData}
 
 
-#### Request
+#### Request {#SnapshotCallbackDEPRECATED.OnData_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -66,8 +68,8 @@ parameters, which will release the provider's reference to the buffer.</p>
 
 ## **STRUCTS**
 
-### AddChildCmd {#AddChildCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=285)*
+### AddChildCmd  {#AddChildCmd data-text="AddChildCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=283)*
 
 <p>Add a node as a child to another node.</p>
 <p>Constraints:</p>
@@ -98,7 +100,7 @@ was applied first.</p>
         </tr>
 </table>
 
-### AddLayerCmd {#AddLayerCmd}
+### AddLayerCmd  {#AddLayerCmd data-text="AddLayerCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=677)*
 
 <p>Add a layer to a layer stack.
@@ -129,7 +131,7 @@ detached.</li>
         </tr>
 </table>
 
-### AddLightCmd {#AddLightCmd}
+### AddLightCmd  {#AddLightCmd data-text="AddLightCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=580)*
 
 <p>DEPRECATED
@@ -155,8 +157,8 @@ identified by <code>scene_id</code>.</p>
         </tr>
 </table>
 
-### AddPartCmd {#AddPartCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=305)*
+### AddPartCmd  {#AddPartCmd data-text="AddPartCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=303)*
 
 <p>Add a node as a part of another node.  The implications of being a part
 rather than a child differ based on the type of the part.  However, one
@@ -193,8 +195,8 @@ was applied first.</p>
         </tr>
 </table>
 
-### AmbientLightArgs {#AmbientLightArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=302)*
+### AmbientLightArgs  {#AmbientLightArgs data-text="AmbientLightArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=301)*
 
 <p>An AmbientLight is a Light that is is assumed to be everywhere in the scene,
 in all directions.</p>
@@ -215,7 +217,7 @@ in all directions.</p>
         </tr>
 </table>
 
-### BindMeshBuffersCmd {#BindMeshBuffersCmd}
+### BindMeshBuffersCmd  {#BindMeshBuffersCmd data-text="BindMeshBuffersCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=658)*
 
 
@@ -294,8 +296,8 @@ in all directions.</p>
         </tr>
 </table>
 
-### BoundingBox {#BoundingBox}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=215)*
+### BoundingBox  {#BoundingBox data-text="BoundingBox"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=213)*
 
 <p>Represents an axis-aligned bounding box.</p>
 <p>If any of the dimensions has a negative extent (e.g. max.x &lt; min.x) then the
@@ -324,8 +326,8 @@ Note that a zero-volume, zero-area bounding box (e.g., a point like
         </tr>
 </table>
 
-### BufferArgs {#BufferArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=138)*
+### BufferArgs  {#BufferArgs data-text="BufferArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=137)*
 
 <p>A buffer mapped to a range of <code>Memory</code>.</p>
 
@@ -355,8 +357,8 @@ Note that a zero-volume, zero-area bounding box (e.g., a point like
         </tr>
 </table>
 
-### CameraArgs {#CameraArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=271)*
+### CameraArgs  {#CameraArgs data-text="CameraArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=270)*
 
 <p>A Camera is used to render a Scene from a particular viewpoint.  This is
 achieved by setting a Renderer to use the camera.</p>
@@ -379,8 +381,8 @@ achieved by setting a Renderer to use the camera.</p>
         </tr>
 </table>
 
-### CircleArgs {#CircleArgs}
-*Defined in [fuchsia.ui.gfx/shapes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/shapes.fidl;l=33)*
+### CircleArgs  {#CircleArgs data-text="CircleArgs"}
+*Defined in [fuchsia.ui.gfx/shapes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/shapes.fidl;l=31)*
 
 
 
@@ -395,8 +397,8 @@ achieved by setting a Renderer to use the camera.</p>
         </tr>
 </table>
 
-### ClipNodeArgs {#ClipNodeArgs}
-*Defined in [fuchsia.ui.gfx/nodes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/nodes.fidl;l=42)*
+### ClipNodeArgs  {#ClipNodeArgs data-text="ClipNodeArgs"}
+*Defined in [fuchsia.ui.gfx/nodes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/nodes.fidl;l=40)*
 
 <p>Characteristics:</p>
 <ul>
@@ -417,8 +419,8 @@ achieved by setting a Renderer to use the camera.</p>
         </tr>
 </table>
 
-### ColorRgb {#ColorRgb}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=40)*
+### ColorRgb  {#ColorRgb data-text="ColorRgb"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=38)*
 
 
 
@@ -447,8 +449,8 @@ achieved by setting a Renderer to use the camera.</p>
         </tr>
 </table>
 
-### ColorRgbValue {#ColorRgbValue}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=134)*
+### ColorRgbValue  {#ColorRgbValue data-text="ColorRgbValue"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=132)*
 
 <p>A value that is specified explicitly by <code>value</code> if <code>variable_id</code> is zero,
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
@@ -474,8 +476,8 @@ resource must be a ColorRgb, and <code>value</code> is ignored.</p>
         </tr>
 </table>
 
-### ColorRgba {#ColorRgba}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=33)*
+### ColorRgba  {#ColorRgba data-text="ColorRgba"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=31)*
 
 <p>sRGB color space and nonlinear transfer function.</p>
 
@@ -512,8 +514,8 @@ resource must be a ColorRgb, and <code>value</code> is ignored.</p>
         </tr>
 </table>
 
-### ColorRgbaValue {#ColorRgbaValue}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=143)*
+### ColorRgbaValue  {#ColorRgbaValue data-text="ColorRgbaValue"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=141)*
 
 <p>A value that is specified explicitly by <code>value</code> if <code>variable_id</code> is zero,
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
@@ -539,8 +541,8 @@ resource must be a ColorRgba, and <code>value</code> is ignored.</p>
         </tr>
 </table>
 
-### CompositorArgs {#CompositorArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=204)*
+### CompositorArgs  {#CompositorArgs data-text="CompositorArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=203)*
 
 <p>A Compositor draws its <code>LayerStack</code> into a framebuffer provided by its
 attached <code>Display</code>, if any.  If no display is attached, nothing is rendered.</p>
@@ -557,8 +559,8 @@ attached <code>Display</code>, if any.  If no display is attached, nothing is re
         </tr>
 </table>
 
-### CreateResourceCmd {#CreateResourceCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=109)*
+### CreateResourceCmd [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateResourceCmd data-text="CreateResourceCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=107)*
 
 <p>Instructs the compositor to create the specified <code>Resource</code>, and to register
 it in a table so that it can be referenced by subsequent commands.</p>
@@ -583,8 +585,8 @@ it in a table so that it can be referenced by subsequent commands.</p>
         </tr>
 </table>
 
-### DetachChildrenCmd {#DetachChildrenCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=311)*
+### DetachChildrenCmd  {#DetachChildrenCmd data-text="DetachChildrenCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=309)*
 
 <p>Detaches all of a node's children (but not its parts).</p>
 
@@ -600,8 +602,8 @@ it in a table so that it can be referenced by subsequent commands.</p>
         </tr>
 </table>
 
-### DetachCmd {#DetachCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=197)*
+### DetachCmd  {#DetachCmd data-text="DetachCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=195)*
 
 <p>Detaches a parentable object from its parent (e.g. a node from a parent node,
 or a layer from a layer stack).  It is illegal to apply this command to a
@@ -626,7 +628,7 @@ whether it is a part or a child of its parent.</p>
         </tr>
 </table>
 
-### DetachLightCmd {#DetachLightCmd}
+### DetachLightCmd  {#DetachLightCmd data-text="DetachLightCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=587)*
 
 <p>Detach the light specified by <code>light_id</code> from the scene that it is attached
@@ -644,7 +646,7 @@ to, if any.</p>
         </tr>
 </table>
 
-### DetachLightsCmd {#DetachLightsCmd}
+### DetachLightsCmd  {#DetachLightsCmd data-text="DetachLightsCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=592)*
 
 <p>Detach all lights from the scene specified by <code>scene_id</code>.</p>
@@ -661,8 +663,8 @@ to, if any.</p>
         </tr>
 </table>
 
-### DirectionalLightArgs {#DirectionalLightArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=317)*
+### DirectionalLightArgs  {#DirectionalLightArgs data-text="DirectionalLightArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=316)*
 
 <p>A DirectionalLight is a Light that is emitted from a point at infinity.</p>
 <p>Although the light is directional, the light has some amount of angular
@@ -687,8 +689,8 @@ primary direction.</p>
         </tr>
 </table>
 
-### DisplayCompositorArgs {#DisplayCompositorArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=211)*
+### DisplayCompositorArgs  {#DisplayCompositorArgs data-text="DisplayCompositorArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=210)*
 
 <p>A DisplayCompositor draws its attached <code>LayerStack</code> into an image that is
 presented on a display.</p>
@@ -705,8 +707,8 @@ presented on a display.</p>
         </tr>
 </table>
 
-### DisplayInfo {#DisplayInfo}
-*Defined in [fuchsia.ui.gfx/display_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/display_info.fidl;l=9)*
+### DisplayInfo  {#DisplayInfo data-text="DisplayInfo"}
+*Defined in [fuchsia.ui.gfx/display_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/display_info.fidl;l=7)*
 
 <p>Provides information about a display.</p>
 
@@ -730,8 +732,8 @@ presented on a display.</p>
         </tr>
 </table>
 
-### EntityNodeArgs {#EntityNodeArgs}
-*Defined in [fuchsia.ui.gfx/nodes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/nodes.fidl;l=63)*
+### EntityNodeArgs  {#EntityNodeArgs data-text="EntityNodeArgs"}
+*Defined in [fuchsia.ui.gfx/nodes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/nodes.fidl;l=61)*
 
 <p>Characteristics:</p>
 <ul>
@@ -754,8 +756,8 @@ presented on a display.</p>
         </tr>
 </table>
 
-### ExportResourceCmdDeprecated {#ExportResourceCmdDeprecated}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=135)*
+### ExportResourceCmdDeprecated [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ExportResourceCmdDeprecated data-text="ExportResourceCmdDeprecated"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=133)*
 
 <p>Create an external reference to the specified resource, which can then be
 imported into another Session by passing a handle to <code>token</code>'s peer to
@@ -784,8 +786,8 @@ so.</p>
         </tr>
 </table>
 
-### ExportToken {#ExportToken}
-*Defined in [fuchsia.ui.gfx/tokens.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/tokens.fidl;l=37)*
+### ExportToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ExportToken data-text="ExportToken"}
+*Defined in [fuchsia.ui.gfx/tokens.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/tokens.fidl;l=35)*
 
 <p>Token that uniquely identifies a root point for a subgraph in the global
 scene graph. Each <code>ExportToken</code> has exactly one corresponding <code>ImportToken</code>.</p>
@@ -810,8 +812,8 @@ embedded in another clients <code>ViewHolder</code>.</p>
         </tr>
 </table>
 
-### FactoredTransform {#FactoredTransform}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=60)*
+### FactoredTransform  {#FactoredTransform data-text="FactoredTransform"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=58)*
 
 
 
@@ -848,8 +850,8 @@ embedded in another clients <code>ViewHolder</code>.</p>
         </tr>
 </table>
 
-### FloatValue {#FloatValue}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=89)*
+### FloatValue  {#FloatValue data-text="FloatValue"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=87)*
 
 <p>A value that is specified explicitly by <code>value</code> if <code>variable_id</code> is zero,
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
@@ -875,8 +877,8 @@ resource must be a float32, and <code>value</code> is ignored.</p>
         </tr>
 </table>
 
-### ImageArgs {#ImageArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=98)*
+### ImageArgs  {#ImageArgs data-text="ImageArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=97)*
 
 <p>An image mapped to a range of a <code>Memory</code> resource.</p>
 
@@ -906,8 +908,8 @@ resource must be a float32, and <code>value</code> is ignored.</p>
         </tr>
 </table>
 
-### ImageArgs2 {#ImageArgs2}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=107)*
+### ImageArgs2  {#ImageArgs2 data-text="ImageArgs2"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=106)*
 
 <p>An image mapped to a range of a <code>Memory</code> resource.</p>
 
@@ -951,8 +953,8 @@ the image resource.</p>
         </tr>
 </table>
 
-### ImageArgs3 {#ImageArgs3}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=123)*
+### ImageArgs3 [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ImageArgs3 data-text="ImageArgs3"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=122)*
 
 <p>An image that is backed by a <code>BufferCollection</code> registered with <code>Allocator</code>.</p>
 
@@ -994,8 +996,8 @@ their constraints and buffers should be allocated before calling.</p>
         </tr>
 </table>
 
-### ImagePipe2Args {#ImagePipe2Args}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=76)*
+### ImagePipe2Args [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ImagePipe2Args data-text="ImagePipe2Args"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=75)*
 
 <p><code>ImagePipe2</code> is a <code>Resource</code> that can be used as a <code>Texture</code> for a <code>Material</code>.</p>
 
@@ -1011,8 +1013,8 @@ their constraints and buffers should be allocated before calling.</p>
         </tr>
 </table>
 
-### ImagePipeArgs {#ImagePipeArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=71)*
+### ImagePipeArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ImagePipeArgs data-text="ImagePipeArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=70)*
 
 
 
@@ -1027,8 +1029,8 @@ their constraints and buffers should be allocated before calling.</p>
         </tr>
 </table>
 
-### ImagePipeCompositorArgs {#ImagePipeCompositorArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=218)*
+### ImagePipeCompositorArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ImagePipeCompositorArgs data-text="ImagePipeCompositorArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=217)*
 
 <p>An ImagePipeCompositor draws its attached <code>LayerStack</code> into an image that is
 presented on an image-pipe.</p>
@@ -1045,8 +1047,8 @@ presented on an image-pipe.</p>
         </tr>
 </table>
 
-### ImportResourceCmdDeprecated {#ImportResourceCmdDeprecated}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=162)*
+### ImportResourceCmdDeprecated [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ImportResourceCmdDeprecated data-text="ImportResourceCmdDeprecated"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=160)*
 
 <p>Import a resource that was exported via ExportResourceCmd().  <code>token</code> is
 a handle to the eventpair peer that was used to export the resource, and
@@ -1091,8 +1093,8 @@ peer of the import token is destroyed).</p>
         </tr>
 </table>
 
-### ImportToken {#ImportToken}
-*Defined in [fuchsia.ui.gfx/tokens.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/tokens.fidl;l=21)*
+### ImportToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ImportToken data-text="ImportToken"}
+*Defined in [fuchsia.ui.gfx/tokens.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/tokens.fidl;l=19)*
 
 <p>Token that uniquely identifies an attachment point for a subgraph in the
 global scene graph.  Each <code>ImportToken</code> has exactly one corresponding
@@ -1116,8 +1118,8 @@ resource from this token allows a client to embed another client's <code>View</c
         </tr>
 </table>
 
-### ImportUnboundEvent {#ImportUnboundEvent}
-*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=67)*
+### ImportUnboundEvent  {#ImportUnboundEvent data-text="ImportUnboundEvent"}
+*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=65)*
 
 <p>Delivered when the imported resource with the given ID is no longer bound to
 its host resource, or if the imported resource can not be bound because
@@ -1135,8 +1137,8 @@ the host resource is not available.</p>
         </tr>
 </table>
 
-### LayerArgs {#LayerArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=248)*
+### LayerArgs  {#LayerArgs data-text="LayerArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=247)*
 
 <p>A Layer is a 2-dimensional image that is drawn by a Compositor.  The
 contents of each Layer in a Layerstack are independent of each other.
@@ -1166,8 +1168,8 @@ A layer is not drawn unless it has a camera, texture, or color.</p>
         </tr>
 </table>
 
-### LayerStackArgs {#LayerStackArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=229)*
+### LayerStackArgs  {#LayerStackArgs data-text="LayerStackArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=228)*
 
 <p>A LayerStack is a stack of layers that are attached to a Compositor, which
 draws them in order of increasing Z-order (or rather, presents the illusion
@@ -1190,8 +1192,8 @@ affect the output).</p>
         </tr>
 </table>
 
-### MaterialArgs {#MaterialArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=342)*
+### MaterialArgs  {#MaterialArgs data-text="MaterialArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=341)*
 
 <p>Simple texture-mapped material.</p>
 <p>Supported commands:</p>
@@ -1213,8 +1215,8 @@ The texture can be an Image or ImagePipe.</li>
         </tr>
 </table>
 
-### Matrix4Value {#Matrix4Value}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=125)*
+### Matrix4Value  {#Matrix4Value data-text="Matrix4Value"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=123)*
 
 <p>A value that is specified explicitly by <code>value</code> if <code>variable_id</code> is zero,
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
@@ -1240,8 +1242,8 @@ resource must be a vec4, and <code>value</code> is ignored.</p>
         </tr>
 </table>
 
-### MemoryArgs {#MemoryArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=83)*
+### MemoryArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MemoryArgs data-text="MemoryArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=82)*
 
 <p><code>Memory</code> is a <code>Resource</code> that wraps a client-provided Zircon vmo to register
 it with Scenic.</p>
@@ -1272,8 +1274,8 @@ it with Scenic.</p>
         </tr>
 </table>
 
-### MeshArgs {#MeshArgs}
-*Defined in [fuchsia.ui.gfx/shapes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/shapes.fidl;l=39)*
+### MeshArgs  {#MeshArgs data-text="MeshArgs"}
+*Defined in [fuchsia.ui.gfx/shapes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/shapes.fidl;l=37)*
 
 <p>A Mesh cannot be rendered until it has been bound to vertex/index buffers;
 see BindMeshBuffersCmd.</p>
@@ -1283,7 +1285,7 @@ see BindMeshBuffersCmd.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### MeshVertexFormat {#MeshVertexFormat}
+### MeshVertexFormat  {#MeshVertexFormat data-text="MeshVertexFormat"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=649)*
 
 
@@ -1316,8 +1318,8 @@ see BindMeshBuffersCmd.</p>
         </tr>
 </table>
 
-### Metrics {#Metrics}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=181)*
+### Metrics  {#Metrics data-text="Metrics"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=179)*
 
 <p>Rendering target metrics associated with a node.
 See also <code>MetricsEvent</code>.</p>
@@ -1364,8 +1366,8 @@ area of physical pixels (half the size in each dimension) will be rendered.</p>
         </tr>
 </table>
 
-### MetricsEvent {#MetricsEvent}
-*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=43)*
+### MetricsEvent  {#MetricsEvent data-text="MetricsEvent"}
+*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=41)*
 
 <p>Provides rendering target metrics information about the specified node.</p>
 <p>This event is delivered when the following conditions are true:</p>
@@ -1397,8 +1399,8 @@ should apply when generating textures for your nodes.</p>
         </tr>
 </table>
 
-### OpacityNodeArgsHACK {#OpacityNodeArgsHACK}
-*Defined in [fuchsia.ui.gfx/nodes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/nodes.fidl;l=53)*
+### OpacityNodeArgsHACK  {#OpacityNodeArgsHACK data-text="OpacityNodeArgsHACK"}
+*Defined in [fuchsia.ui.gfx/nodes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/nodes.fidl;l=51)*
 
 <p>Characteristics:</p>
 <ul>
@@ -1421,8 +1423,8 @@ should apply when generating textures for your nodes.</p>
         </tr>
 </table>
 
-### Plane3 {#Plane3}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=55)*
+### Plane3  {#Plane3 data-text="Plane3"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=53)*
 
 <p>Oriented plane described by a normal vector and a distance
 from the origin along that vector.</p>
@@ -1446,8 +1448,8 @@ from the origin along that vector.</p>
         </tr>
 </table>
 
-### PointLightArgs {#PointLightArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=331)*
+### PointLightArgs  {#PointLightArgs data-text="PointLightArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=330)*
 
 <p>A PointLight is a Light that emits light in all directions.  By default, the
 intensity of the light falls off according to the physically based
@@ -1472,8 +1474,8 @@ values for artistic effect.</p>
         </tr>
 </table>
 
-### Quaternion {#Quaternion}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=46)*
+### Quaternion  {#Quaternion data-text="Quaternion"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=44)*
 
 
 
@@ -1509,8 +1511,8 @@ values for artistic effect.</p>
         </tr>
 </table>
 
-### QuaternionValue {#QuaternionValue}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=152)*
+### QuaternionValue  {#QuaternionValue data-text="QuaternionValue"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=150)*
 
 <p>A value that is specified explicitly by <code>value</code> if <code>variable_id</code> is zero,
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
@@ -1536,8 +1538,8 @@ resource must be a Quaternion, and <code>value</code> is ignored.</p>
         </tr>
 </table>
 
-### RectangleArgs {#RectangleArgs}
-*Defined in [fuchsia.ui.gfx/shapes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/shapes.fidl;l=12)*
+### RectangleArgs  {#RectangleArgs data-text="RectangleArgs"}
+*Defined in [fuchsia.ui.gfx/shapes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/shapes.fidl;l=10)*
 
 <p>Rectangle centered at (0,0).</p>
 
@@ -1560,8 +1562,8 @@ resource must be a Quaternion, and <code>value</code> is ignored.</p>
         </tr>
 </table>
 
-### ReleaseResourceCmd {#ReleaseResourceCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=122)*
+### ReleaseResourceCmd  {#ReleaseResourceCmd data-text="ReleaseResourceCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=120)*
 
 <p>Releases the client's reference to the resource; it is then illegal to use
 the ID in subsequent Commands.  Other references to the resource may exist,
@@ -1584,7 +1586,7 @@ unregistered, and may be reused to create a new resource.</p>
         </tr>
 </table>
 
-### RemoveAllLayersCmd {#RemoveAllLayersCmd}
+### RemoveAllLayersCmd  {#RemoveAllLayersCmd data-text="RemoveAllLayersCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=695)*
 
 <p>Remove all layers from a layer stack.
@@ -1605,7 +1607,7 @@ Constraints</p>
         </tr>
 </table>
 
-### RemoveLayerCmd {#RemoveLayerCmd}
+### RemoveLayerCmd  {#RemoveLayerCmd data-text="RemoveLayerCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=687)*
 
 <p>Remove a layer from a layer stack.
@@ -1635,8 +1637,8 @@ Constraints:</p>
         </tr>
 </table>
 
-### RendererArgs {#RendererArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=292)*
+### RendererArgs  {#RendererArgs data-text="RendererArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=291)*
 
 <p>A Renderer renders a Scene via a Camera.</p>
 <p>Supported commands:</p>
@@ -1657,8 +1659,8 @@ Constraints:</p>
         </tr>
 </table>
 
-### RoundedRectangleArgs {#RoundedRectangleArgs}
-*Defined in [fuchsia.ui.gfx/shapes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/shapes.fidl;l=24)*
+### RoundedRectangleArgs  {#RoundedRectangleArgs data-text="RoundedRectangleArgs"}
+*Defined in [fuchsia.ui.gfx/shapes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/shapes.fidl;l=22)*
 
 <p>RoundedRectangle centered at (0,0).  Legal parameter values must satisfy the
 constraint that the flat sides of the rectangle have non-negative length.
@@ -1717,8 +1719,8 @@ In other words, the following constraints must hold:</p>
         </tr>
 </table>
 
-### SceneAddAmbientLightCmd {#SceneAddAmbientLightCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=808)*
+### SceneAddAmbientLightCmd  {#SceneAddAmbientLightCmd data-text="SceneAddAmbientLightCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=807)*
 
 <p>Adds the light specified by <code>light_id</code> specified by <code>light_id</code> to the scene
 identified by <code>scene_id</code>.</p>
@@ -1742,8 +1744,8 @@ identified by <code>scene_id</code>.</p>
         </tr>
 </table>
 
-### SceneAddDirectionalLightCmd {#SceneAddDirectionalLightCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=815)*
+### SceneAddDirectionalLightCmd  {#SceneAddDirectionalLightCmd data-text="SceneAddDirectionalLightCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=814)*
 
 <p>Adds the light specified by <code>light_id</code> specified by <code>light_id</code> to the scene
 identified by <code>scene_id</code>.</p>
@@ -1767,8 +1769,8 @@ identified by <code>scene_id</code>.</p>
         </tr>
 </table>
 
-### SceneAddPointLightCmd {#SceneAddPointLightCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=822)*
+### SceneAddPointLightCmd  {#SceneAddPointLightCmd data-text="SceneAddPointLightCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=821)*
 
 <p>Adds the light specified by <code>light_id</code> specified by <code>light_id</code> to the scene
 identified by <code>scene_id</code>.</p>
@@ -1792,8 +1794,8 @@ identified by <code>scene_id</code>.</p>
         </tr>
 </table>
 
-### SceneArgs {#SceneArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=259)*
+### SceneArgs  {#SceneArgs data-text="SceneArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=258)*
 
 <p>A Scene is the root of a scene-graph, and defines the rendering environment
 (lighting, etc.) for the tree of nodes beneath it.</p>
@@ -1815,8 +1817,8 @@ identified by <code>scene_id</code>.</p>
         </tr>
 </table>
 
-### SendSizeChangeHintCmdHACK {#SendSizeChangeHintCmdHACK}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=270)*
+### SendSizeChangeHintCmdHACK  {#SendSizeChangeHintCmdHACK data-text="SendSizeChangeHintCmdHACK"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=268)*
 
 <p>Sends a hint about a pending size change to the given node and all nodes
 below. This is generally sent before an animation.</p>
@@ -1850,8 +1852,8 @@ both changes in scale, as well as changes to layout width and height.</p>
         </tr>
 </table>
 
-### SetAnchorCmd {#SetAnchorCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=238)*
+### SetAnchorCmd  {#SetAnchorCmd data-text="SetAnchorCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=236)*
 
 <p>Sets a Resource's (typically a Node's) anchor point.</p>
 <p>Constraints:</p>
@@ -1878,7 +1880,7 @@ both changes in scale, as well as changes to layout width and height.</p>
         </tr>
 </table>
 
-### SetCameraClipSpaceTransformCmd {#SetCameraClipSpaceTransformCmd}
+### SetCameraClipSpaceTransformCmd  {#SetCameraClipSpaceTransformCmd data-text="SetCameraClipSpaceTransformCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=479)*
 
 <p>Sets a camera's 2D clip-space transform.</p>
@@ -1915,7 +1917,7 @@ both changes in scale, as well as changes to layout width and height.</p>
         </tr>
 </table>
 
-### SetCameraCmd {#SetCameraCmd}
+### SetCameraCmd  {#SetCameraCmd data-text="SetCameraCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=423)*
 
 <p>Sets a renderer's camera.</p>
@@ -1945,7 +1947,7 @@ both changes in scale, as well as changes to layout width and height.</p>
         </tr>
 </table>
 
-### SetCameraPoseBufferCmd {#SetCameraPoseBufferCmd}
+### SetCameraPoseBufferCmd  {#SetCameraPoseBufferCmd data-text="SetCameraPoseBufferCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=557)*
 
 <p>Sets the &quot;pose buffer&quot; for the camera identified by <code>camera_id</code>.
@@ -2052,7 +2054,7 @@ low-latency motion-tracked rendering.</p>
         </tr>
 </table>
 
-### SetCameraProjectionCmd {#SetCameraProjectionCmd}
+### SetCameraProjectionCmd  {#SetCameraProjectionCmd data-text="SetCameraProjectionCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=452)*
 
 <p>Sets a camera's projection matrix.
@@ -2084,7 +2086,7 @@ zero.  In this case, the camera transform is ignored.</p>
         </tr>
 </table>
 
-### SetCameraTransformCmd {#SetCameraTransformCmd}
+### SetCameraTransformCmd  {#SetCameraTransformCmd data-text="SetCameraTransformCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=436)*
 
 <p>Sets a camera's view matrix.
@@ -2130,8 +2132,8 @@ This operation can be applied to both Cameras and StereoCameras.</p>
         </tr>
 </table>
 
-### SetClipCmd {#SetClipCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=373)*
+### SetClipCmd  {#SetClipCmd data-text="SetClipCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=371)*
 
 <p>Sets/clears a node's clip.  DEPRECATED: use SetClipPlanesCmd.</p>
 <p>Constraints:</p>
@@ -2176,8 +2178,8 @@ the node.</p>
         </tr>
 </table>
 
-### SetClipPlanesCmd {#SetClipPlanesCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=781)*
+### SetClipPlanesCmd  {#SetClipPlanesCmd data-text="SetClipPlanesCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=780)*
 
 <p>Sets the list of clip planes that apply to a Node and all of its children.  Replaces
 the list set by any previous SetClipPlanesCmd.</p>
@@ -2205,7 +2207,7 @@ the list set by any previous SetClipPlanesCmd.</p>
         </tr>
 </table>
 
-### SetColorCmd {#SetColorCmd}
+### SetColorCmd  {#SetColorCmd data-text="SetColorCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=617)*
 
 <p>Sets a material's color.</p>
@@ -2235,7 +2237,7 @@ is multiplied by the color.</p>
         </tr>
 </table>
 
-### SetDisableClippingCmd {#SetDisableClippingCmd}
+### SetDisableClippingCmd  {#SetDisableClippingCmd data-text="SetDisableClippingCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=767)*
 
 <p>Set whether clipping should be disabled for the specified renderer.  For a
@@ -2265,8 +2267,8 @@ purposes of hit-testing.</p>
         </tr>
 </table>
 
-### SetDisplayColorConversionCmdHACK {#SetDisplayColorConversionCmdHACK}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=841)*
+### SetDisplayColorConversionCmdHACK  {#SetDisplayColorConversionCmdHACK data-text="SetDisplayColorConversionCmdHACK"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=840)*
 
 <p>Set the color conversion applied to the compositor's display.
 The conversion is applied to to each pixel according to the formula:</p>
@@ -2313,8 +2315,8 @@ postoffsets = [0 0 0]</p>
         </tr>
 </table>
 
-### SetDisplayMinimumRgbCmdHACK {#SetDisplayMinimumRgbCmdHACK}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=881)*
+### SetDisplayMinimumRgbCmdHACK  {#SetDisplayMinimumRgbCmdHACK data-text="SetDisplayMinimumRgbCmdHACK"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=880)*
 
 
 
@@ -2329,8 +2331,8 @@ postoffsets = [0 0 0]</p>
         </tr>
 </table>
 
-### SetDisplayRotationCmdHACK {#SetDisplayRotationCmdHACK}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=859)*
+### SetDisplayRotationCmdHACK  {#SetDisplayRotationCmdHACK data-text="SetDisplayRotationCmdHACK"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=858)*
 
 <p>Depending on the device, the display might be rotated
 with respect to what the lower level device controller
@@ -2363,8 +2365,8 @@ applied counterclockwise.</p>
         </tr>
 </table>
 
-### SetEnableDebugViewBoundsCmd {#SetEnableDebugViewBoundsCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=867)*
+### SetEnableDebugViewBoundsCmd  {#SetEnableDebugViewBoundsCmd data-text="SetEnableDebugViewBoundsCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=866)*
 
 
 
@@ -2386,7 +2388,7 @@ applied counterclockwise.</p>
         </tr>
 </table>
 
-### SetEventMaskCmd {#SetEventMaskCmd}
+### SetEventMaskCmd  {#SetEventMaskCmd data-text="SetEventMaskCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=735)*
 
 <p>Sets which events a resource should deliver to the session listener.
@@ -2418,8 +2420,8 @@ reported.</p>
         </tr>
 </table>
 
-### SetHitTestBehaviorCmd {#SetHitTestBehaviorCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=384)*
+### SetHitTestBehaviorCmd  {#SetHitTestBehaviorCmd data-text="SetHitTestBehaviorCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=382)*
 
 <p>Sets a node's hit test behavior.</p>
 <p>Discussion:
@@ -2445,7 +2447,7 @@ and its children.</p>
         </tr>
 </table>
 
-### SetImportFocusCmdDEPRECATED {#SetImportFocusCmdDEPRECATED}
+### SetImportFocusCmdDEPRECATED  {#SetImportFocusCmdDEPRECATED data-text="SetImportFocusCmdDEPRECATED"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=773)*
 
 
@@ -2454,7 +2456,7 @@ and its children.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SetLabelCmd {#SetLabelCmd}
+### SetLabelCmd  {#SetLabelCmd data-text="SetLabelCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=753)*
 
 <p>Sets/clears a label to help developers identify the purpose of the resource
@@ -2487,7 +2489,7 @@ or discard labels at will.</p>
         </tr>
 </table>
 
-### SetLayerStackCmd {#SetLayerStackCmd}
+### SetLayerStackCmd  {#SetLayerStackCmd data-text="SetLayerStackCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=703)*
 
 <p>Set a compositor's layer stack, replacing the current stack (if any).
@@ -2516,7 +2518,7 @@ Constraints:</p>
         </tr>
 </table>
 
-### SetLightColorCmd {#SetLightColorCmd}
+### SetLightColorCmd  {#SetLightColorCmd data-text="SetLightColorCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=566)*
 
 <p>Sets the color of the Light identified by <code>light_id</code>.</p>
@@ -2540,7 +2542,7 @@ Constraints:</p>
         </tr>
 </table>
 
-### SetLightDirectionCmd {#SetLightDirectionCmd}
+### SetLightDirectionCmd  {#SetLightDirectionCmd data-text="SetLightDirectionCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=572)*
 
 <p>Sets the direction of the DirectionalLight identified by <code>light_id</code>.</p>
@@ -2564,8 +2566,8 @@ Constraints:</p>
         </tr>
 </table>
 
-### SetMaterialCmd {#SetMaterialCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=348)*
+### SetMaterialCmd  {#SetMaterialCmd data-text="SetMaterialCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=346)*
 
 <p>Sets/clears a node's material.</p>
 <p>Constraints:</p>
@@ -2600,8 +2602,8 @@ Without a shape, a node cannot do any of the above.</p>
         </tr>
 </table>
 
-### SetOpacityCmd {#SetOpacityCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=259)*
+### SetOpacityCmd  {#SetOpacityCmd data-text="SetOpacityCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=257)*
 
 <p>Sets a node's opacity.</p>
 <p>Constraints:</p>
@@ -2629,8 +2631,8 @@ Without a shape, a node cannot do any of the above.</p>
         </tr>
 </table>
 
-### SetPointLightFalloffCmd {#SetPointLightFalloffCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=801)*
+### SetPointLightFalloffCmd  {#SetPointLightFalloffCmd data-text="SetPointLightFalloffCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=800)*
 
 <p>Sets the falloff factor of the PointLight identified by <code>light_id</code>.
 A value of 1.0 corresponds to the physically-based &quot;inverse-square law&quot;
@@ -2657,8 +2659,8 @@ its distance from the light.</p>
         </tr>
 </table>
 
-### SetPointLightPositionCmd {#SetPointLightPositionCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=787)*
+### SetPointLightPositionCmd  {#SetPointLightPositionCmd data-text="SetPointLightPositionCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=786)*
 
 <p>Sets the position of the PointLight identified by <code>light_id</code>.</p>
 
@@ -2681,7 +2683,7 @@ its distance from the light.</p>
         </tr>
 </table>
 
-### SetRendererCmd {#SetRendererCmd}
+### SetRendererCmd  {#SetRendererCmd data-text="SetRendererCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=712)*
 
 <p>Set a layer's renderer, replacing the current renderer (if any).
@@ -2710,7 +2712,7 @@ Constraints:</p>
         </tr>
 </table>
 
-### SetRendererParamCmd {#SetRendererParamCmd}
+### SetRendererParamCmd  {#SetRendererParamCmd data-text="SetRendererParamCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=721)*
 
 <p>Sets a parameter that affects how a renderer renders a scene.</p>
@@ -2736,8 +2738,8 @@ Constraints:</p>
         </tr>
 </table>
 
-### SetRotationCmd {#SetRotationCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=229)*
+### SetRotationCmd  {#SetRotationCmd data-text="SetRotationCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=227)*
 
 <p>Sets a Resource's (typically a Node's) rotation.</p>
 <p>Constraints:</p>
@@ -2769,8 +2771,8 @@ conforms to the semantics of glm::quat.</p>
         </tr>
 </table>
 
-### SetScaleCmd {#SetScaleCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=214)*
+### SetScaleCmd  {#SetScaleCmd data-text="SetScaleCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=212)*
 
 <p>Sets a Resource's (typically a Node's) scale.</p>
 <p>Constraints:</p>
@@ -2797,8 +2799,8 @@ conforms to the semantics of glm::quat.</p>
         </tr>
 </table>
 
-### SetSemanticVisibilityCmd {#SetSemanticVisibilityCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=394)*
+### SetSemanticVisibilityCmd  {#SetSemanticVisibilityCmd data-text="SetSemanticVisibilityCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=392)*
 
 <p>Sets a node's semantic visibility.</p>
 <p>Discussion:
@@ -2824,8 +2826,8 @@ are ignored by hit tests performed for accessibility.</p>
         </tr>
 </table>
 
-### SetShapeCmd {#SetShapeCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=329)*
+### SetShapeCmd  {#SetShapeCmd data-text="SetShapeCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=327)*
 
 <p>Sets/clears a node's shape.</p>
 <p>Constraints:</p>
@@ -2860,8 +2862,8 @@ Without a shape, a node cannot do any of the above.</p>
         </tr>
 </table>
 
-### SetSizeCmd {#SetSizeCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=249)*
+### SetSizeCmd  {#SetSizeCmd data-text="SetSizeCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=247)*
 
 <p>Sets an object's size.</p>
 <p>Constraints:</p>
@@ -2890,7 +2892,7 @@ Without a shape, a node cannot do any of the above.</p>
         </tr>
 </table>
 
-### SetStereoCameraProjectionCmd {#SetStereoCameraProjectionCmd}
+### SetStereoCameraProjectionCmd  {#SetStereoCameraProjectionCmd data-text="SetStereoCameraProjectionCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=467)*
 
 <p>Sets a StereoCamera's projection matrices.
@@ -2930,8 +2932,8 @@ their eye if needed.</p>
         </tr>
 </table>
 
-### SetTagCmd {#SetTagCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=182)*
+### SetTagCmd  {#SetTagCmd data-text="SetTagCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=180)*
 
 <p>Sets/clears a node's tag value.</p>
 <p>A session can apply a tag value to any node to which it has access, including
@@ -2966,7 +2968,7 @@ associate nodes with their functional purpose when picked.</p>
         </tr>
 </table>
 
-### SetTextureCmd {#SetTextureCmd}
+### SetTextureCmd  {#SetTextureCmd data-text="SetTextureCmd"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=605)*
 
 <p>Sets/clears a material's texture.</p>
@@ -2998,8 +3000,8 @@ multiplied by the color.</p>
         </tr>
 </table>
 
-### SetTranslationCmd {#SetTranslationCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=205)*
+### SetTranslationCmd  {#SetTranslationCmd data-text="SetTranslationCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=203)*
 
 <p>Sets a Resource's (typically a Node's) translation.</p>
 <p>Constraints:</p>
@@ -3026,8 +3028,8 @@ multiplied by the color.</p>
         </tr>
 </table>
 
-### SetViewHolderBoundsColorCmd {#SetViewHolderBoundsColorCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=874)*
+### SetViewHolderBoundsColorCmd  {#SetViewHolderBoundsColorCmd data-text="SetViewHolderBoundsColorCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=873)*
 
 
 
@@ -3049,8 +3051,8 @@ multiplied by the color.</p>
         </tr>
 </table>
 
-### SetViewPropertiesCmd {#SetViewPropertiesCmd}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=403)*
+### SetViewPropertiesCmd  {#SetViewPropertiesCmd data-text="SetViewPropertiesCmd"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=401)*
 
 <p>Sets the properties for a ViewHolder's attached View.</p>
 <p>Constraints:</p>
@@ -3077,8 +3079,8 @@ multiplied by the color.</p>
         </tr>
 </table>
 
-### ShapeNodeArgs {#ShapeNodeArgs}
-*Defined in [fuchsia.ui.gfx/nodes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/nodes.fidl;l=33)*
+### ShapeNodeArgs  {#ShapeNodeArgs data-text="ShapeNodeArgs"}
+*Defined in [fuchsia.ui.gfx/nodes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/nodes.fidl;l=31)*
 
 <p>Characteristics:</p>
 <ul>
@@ -3099,8 +3101,8 @@ multiplied by the color.</p>
         </tr>
 </table>
 
-### SizeChangeHintEvent {#SizeChangeHintEvent}
-*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=58)*
+### SizeChangeHintEvent  {#SizeChangeHintEvent data-text="SizeChangeHintEvent"}
+*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=56)*
 
 <p>Delivered in response to a size change hint from a parent node
 (SendSizeChangeHintCmd).</p>
@@ -3139,8 +3141,8 @@ pre-allocate memory to avoid repeated re-allocations.</p>
         </tr>
 </table>
 
-### StereoCameraArgs {#StereoCameraArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=282)*
+### StereoCameraArgs  {#StereoCameraArgs data-text="StereoCameraArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=281)*
 
 <p>A StereoCamera is a Camera that renders the scene in side-by-side stereo.</p>
 <p>Any command which can be applied to a Camera can also be applied to a
@@ -3162,7 +3164,7 @@ Additional supported commands:</p>
         </tr>
 </table>
 
-### TakeSnapshotCmdDEPRECATED {#TakeSnapshotCmdDEPRECATED}
+### TakeSnapshotCmdDEPRECATED [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TakeSnapshotCmdDEPRECATED data-text="TakeSnapshotCmdDEPRECATED"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=412)*
 
 
@@ -3185,8 +3187,8 @@ Additional supported commands:</p>
         </tr>
 </table>
 
-### VariableArgs {#VariableArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=348)*
+### VariableArgs  {#VariableArgs data-text="VariableArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=347)*
 
 <p>Describes a typed, client-modifiable value.</p>
 
@@ -3209,8 +3211,8 @@ Additional supported commands:</p>
         </tr>
 </table>
 
-### Vector2Value {#Vector2Value}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=98)*
+### Vector2Value  {#Vector2Value data-text="Vector2Value"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=96)*
 
 <p>A value that is specified explicitly by <code>value</code> if <code>variable_id</code> is zero,
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
@@ -3236,8 +3238,8 @@ resource must be a vec2, and <code>value</code> is ignored.</p>
         </tr>
 </table>
 
-### Vector3Value {#Vector3Value}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=107)*
+### Vector3Value  {#Vector3Value data-text="Vector3Value"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=105)*
 
 <p>A value that is specified explicitly by <code>value</code> if <code>variable_id</code> is zero,
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
@@ -3263,8 +3265,8 @@ resource must be a vec3, and <code>value</code> is ignored.</p>
         </tr>
 </table>
 
-### Vector4Value {#Vector4Value}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=116)*
+### Vector4Value  {#Vector4Value data-text="Vector4Value"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=114)*
 
 <p>A value that is specified explicitly by <code>value</code> if <code>variable_id</code> is zero,
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
@@ -3290,8 +3292,8 @@ resource must be a vec4, and <code>value</code> is ignored.</p>
         </tr>
 </table>
 
-### ViewArgs {#ViewArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=155)*
+### ViewArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ViewArgs data-text="ViewArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=154)*
 
 <p>Represents the root of a subgraph within a larger scene graph.  Nodes can be
 attached to the <code>View</code> as children, and these Nodes will have the <code>View</code>s'
@@ -3322,8 +3324,8 @@ using content contributed from many different processes.</p>
         </tr>
 </table>
 
-### ViewArgs3 {#ViewArgs3}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=177)*
+### ViewArgs3 [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ViewArgs3 data-text="ViewArgs3"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=176)*
 
 <p>Represents the root of a subgraph within a larger scene graph.  Nodes can be
 attached to the <code>View</code> as children, and these Nodes will have the <code>View</code>s'
@@ -3376,8 +3378,8 @@ signaling), minus ZX_RIGHT_DUPLICATE.</p>
         </tr>
 </table>
 
-### ViewAttachedToSceneEvent {#ViewAttachedToSceneEvent}
-*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=108)*
+### ViewAttachedToSceneEvent  {#ViewAttachedToSceneEvent data-text="ViewAttachedToSceneEvent"}
+*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=106)*
 
 <p>Delivered to a View's Session when the parent ViewHolder for the given View
 becomes a part of a Scene.</p>
@@ -3404,8 +3406,8 @@ ViewHolder node.</p>
         </tr>
 </table>
 
-### ViewConnectedEvent {#ViewConnectedEvent}
-*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=72)*
+### ViewConnectedEvent  {#ViewConnectedEvent data-text="ViewConnectedEvent"}
+*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=70)*
 
 <p>Delivered to a ViewHolder's Session when its peer View is connected.</p>
 
@@ -3421,8 +3423,8 @@ ViewHolder node.</p>
         </tr>
 </table>
 
-### ViewDetachedFromSceneEvent {#ViewDetachedFromSceneEvent}
-*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=122)*
+### ViewDetachedFromSceneEvent  {#ViewDetachedFromSceneEvent data-text="ViewDetachedFromSceneEvent"}
+*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=120)*
 
 <p>Delivered to a View's Session when the parent ViewHolder for the given View
 is no longer part of a scene.</p>
@@ -3444,8 +3446,8 @@ ViewHolder node.</p>
         </tr>
 </table>
 
-### ViewDisconnectedEvent {#ViewDisconnectedEvent}
-*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=81)*
+### ViewDisconnectedEvent  {#ViewDisconnectedEvent data-text="ViewDisconnectedEvent"}
+*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=79)*
 
 <p>Delivered to a ViewHolder's Session when its peer View is disconnected or
 destroyed.</p>
@@ -3464,8 +3466,8 @@ event will be delivered immediately when the ViewHolder attempts to connect.</p>
         </tr>
 </table>
 
-### ViewHolderArgs {#ViewHolderArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=196)*
+### ViewHolderArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ViewHolderArgs data-text="ViewHolderArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=195)*
 
 <p>Represents an attachment point for a subgraph within a larger scene graph.
 The <code>ViewHolder</code> can be attached to a Node as a child, and the contents of
@@ -3494,8 +3496,8 @@ using content contributed from many different processes.</p>
         </tr>
 </table>
 
-### ViewHolderConnectedEvent {#ViewHolderConnectedEvent}
-*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=98)*
+### ViewHolderConnectedEvent  {#ViewHolderConnectedEvent data-text="ViewHolderConnectedEvent"}
+*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=96)*
 
 <p>Delivered to a View's Session when its peer ViewHolder is connected.</p>
 <p>If the ViewHolder is destroyed before the connection is established, then
@@ -3513,8 +3515,8 @@ this event will not be delivered.</p>
         </tr>
 </table>
 
-### ViewHolderDisconnectedEvent {#ViewHolderDisconnectedEvent}
-*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=90)*
+### ViewHolderDisconnectedEvent  {#ViewHolderDisconnectedEvent data-text="ViewHolderDisconnectedEvent"}
+*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=88)*
 
 <p>Delivered to a View's Session when its peer ViewHolder is disconnected or
 destroyed.</p>
@@ -3533,8 +3535,8 @@ this event will be delivered immediately when the View attempts to connect.</p>
         </tr>
 </table>
 
-### ViewProperties {#ViewProperties}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=221)*
+### ViewProperties  {#ViewProperties data-text="ViewProperties"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=219)*
 
 <p>Represents the properties for a View.</p>
 
@@ -3595,8 +3597,8 @@ underlying Views.</p>
         </tr>
 </table>
 
-### ViewPropertiesChangedEvent {#ViewPropertiesChangedEvent}
-*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=128)*
+### ViewPropertiesChangedEvent  {#ViewPropertiesChangedEvent data-text="ViewPropertiesChangedEvent"}
+*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=126)*
 
 <p>Delivered when the parent ViewHolder for the given View makes a change to
 the View's properties.</p>
@@ -3620,8 +3622,8 @@ the View's properties.</p>
         </tr>
 </table>
 
-### ViewState {#ViewState}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=256)*
+### ViewState  {#ViewState data-text="ViewState"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=254)*
 
 <p>Represents the state of a View in Scenic.</p>
 
@@ -3639,8 +3641,8 @@ corresponding ViewHolder after the View's first frame render request.</p>
         </tr>
 </table>
 
-### ViewStateChangedEvent {#ViewStateChangedEvent}
-*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=134)*
+### ViewStateChangedEvent  {#ViewStateChangedEvent data-text="ViewStateChangedEvent"}
+*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=132)*
 
 <p>Delivered to a ViewHolder's Session when its peer View's state has changed.</p>
 
@@ -3663,8 +3665,8 @@ corresponding ViewHolder after the View's first frame render request.</p>
         </tr>
 </table>
 
-### mat4 {#mat4}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=26)*
+### mat4  {#mat4 data-text="mat4"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=24)*
 
 
 
@@ -3680,8 +3682,8 @@ corresponding ViewHolder after the View's first frame render request.</p>
         </tr>
 </table>
 
-### vec2 {#vec2}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=8)*
+### vec2  {#vec2 data-text="vec2"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=6)*
 
 
 
@@ -3703,8 +3705,8 @@ corresponding ViewHolder after the View's first frame render request.</p>
         </tr>
 </table>
 
-### vec3 {#vec3}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=13)*
+### vec3  {#vec3 data-text="vec3"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=11)*
 
 
 
@@ -3733,8 +3735,8 @@ corresponding ViewHolder after the View's first frame render request.</p>
         </tr>
 </table>
 
-### vec4 {#vec4}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=19)*
+### vec4  {#vec4 data-text="vec4"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=17)*
 
 
 
@@ -3774,10 +3776,10 @@ corresponding ViewHolder after the View's first frame render request.</p>
 
 ## **ENUMS**
 
-### HitTestBehavior {#HitTestBehavior}
+### HitTestBehavior [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#HitTestBehavior}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=171)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=169)*
 
 <p>Describes how nodes interact with hit testings.</p>
 
@@ -3795,10 +3797,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### ImportSpec {#ImportSpec}
+### ImportSpec [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ImportSpec}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=358)*
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=357)*
 
 <p>Describes an exported resource that is to be imported by an
 ImportResourceCmd.</p>
@@ -3813,7 +3815,7 @@ expanded to express concepts like &quot;meshes with a particular vertex format&q
             <td></td>
         </tr></table>
 
-### MeshIndexFormat {#MeshIndexFormat}
+### MeshIndexFormat [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MeshIndexFormat}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=643)*
@@ -3852,10 +3854,10 @@ kVector3, kNone and kVector2, then:</p>
             <td></td>
         </tr></table>
 
-### RenderFrequency {#RenderFrequency}
+### RenderFrequency [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RenderFrequency}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.gfx/renderer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/renderer.fidl;l=35)*
+*Defined in [fuchsia.ui.gfx/renderer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/renderer.fidl;l=32)*
 
 
 
@@ -3870,10 +3872,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ShadowTechnique {#ShadowTechnique}
+### ShadowTechnique [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ShadowTechnique}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.gfx/renderer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/renderer.fidl;l=21)*
+*Defined in [fuchsia.ui.gfx/renderer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/renderer.fidl;l=18)*
 
 <p>Represents the shadow algorithm that the <code>Renderer</code> should use when lighting
 the scene.</p>
@@ -3907,10 +3909,10 @@ the scene.</p>
 </td>
         </tr></table>
 
-### ValueType {#ValueType}
+### ValueType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ValueType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=157)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=155)*
 
 
 
@@ -3963,8 +3965,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Command {#Command}
-*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=12)*
+### Command [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Command data-text="Command"}
+*Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=10)*
 
 <p>Commands that are used to modify the state of a <code>Session</code>.</p>
 
@@ -4330,8 +4332,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Event {#Event}
-*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=15)*
+### Event [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Event data-text="Event"}
+*Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=13)*
 
 <p>These are all of the types of events which can be reported by a <code>Session</code>.
 Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
@@ -4407,8 +4409,8 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td></td>
         </tr></table>
 
-### RendererParam {#RendererParam}
-*Defined in [fuchsia.ui.gfx/renderer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/renderer.fidl;l=10)*
+### RendererParam [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RendererParam data-text="RendererParam"}
+*Defined in [fuchsia.ui.gfx/renderer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/renderer.fidl;l=8)*
 
 <p>These are all of the types of parameters that can be set to configure a
 <code>Renderer</code>.</p>
@@ -4434,8 +4436,8 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td></td>
         </tr></table>
 
-### ResourceArgs {#ResourceArgs}
-*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=14)*
+### ResourceArgs [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ResourceArgs data-text="ResourceArgs"}
+*Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=13)*
 
 <p>These are all of the types of resources that can be created within a
 <code>Session</code>. Add new fields only to the bottom of the list.</p>
@@ -4647,8 +4649,8 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td></td>
         </tr></table>
 
-### Value {#Value}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=68)*
+### Value [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=66)*
 
 
 <table>
@@ -4740,7 +4742,7 @@ The type of this value matches the type produced by the named resource.</p>
 </td>
         </tr>
     <tr id="kMetricsEventMask">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=10">kMetricsEventMask</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=8">kMetricsEventMask</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -4750,7 +4752,7 @@ This event type is only reported for node resources.</p>
 </td>
         </tr>
     <tr id="kSizeChangeHintEventMask">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=11">kSizeChangeHintEventMask</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=9">kSizeChangeHintEventMask</a></td>
             <td>
                     <code>2</code>
                 </td>

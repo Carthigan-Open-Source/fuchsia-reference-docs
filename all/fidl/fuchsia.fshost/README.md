@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.fshost
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Admin {#Admin}
-*Defined in [fuchsia.fshost/fshost.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fshost/fshost.fidl;l=26)*
+*Defined in [fuchsia.fshost/fshost.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fshost/fshost.fidl;l=28)*
 
 <p>Manages fshost lifecycle</p>
 
@@ -16,19 +18,19 @@
 successfully unmounted all filesystems when this function returns, and
 exits immediately after writing the response to this function.</p>
 
-#### Request
+#### Request {#Admin.Shutdown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Admin.Shutdown_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## BlockWatcher {#BlockWatcher}
-*Defined in [fuchsia.fshost/fshost.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fshost/fshost.fidl;l=12)*
+*Defined in [fuchsia.fshost/fshost.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fshost/fshost.fidl;l=10)*
 
 <p>Manages the block watcher.</p>
 
@@ -38,13 +40,13 @@ exits immediately after writing the response to this function.</p>
 new block device events.
 Returns ZX_ERR_UNAVAILABLE if the watcher has been paused too many times.</p>
 
-#### Request
+#### Request {#BlockWatcher.Pause_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BlockWatcher.Pause_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -60,13 +62,13 @@ Returns ZX_ERR_UNAVAILABLE if the watcher has been paused too many times.</p>
 Pause() call has had a corresponding Resume().
 Returns ZX_ERR_BAD_STATE if the watcher isn't paused.</p>
 
-#### Request
+#### Request {#BlockWatcher.Resume_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BlockWatcher.Resume_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

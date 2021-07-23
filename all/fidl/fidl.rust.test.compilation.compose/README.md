@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.rust.test.compilation.compose
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## TestComposeInterface {#TestComposeInterface}
-*Defined in [fidl.rust.test.compilation.compose/compilation_compose.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/compilation_tests/compilation_compose.test.fidl;l=10)*
+*Defined in [fidl.rust.test.compilation.compose/compilation_compose.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/compilation_tests/compilation_compose.test.fidl;l=8)*
 
 
 ### TestErrorMethod {#TestComposeInterface.TestErrorMethod}
 
 
-#### Request
+#### Request {#TestComposeInterface.TestErrorMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#TestComposeInterface.TestErrorMethod_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -36,7 +38,7 @@
 ### TestMethod {#TestComposeInterface.TestMethod}
 
 
-#### Request
+#### Request {#TestComposeInterface.TestMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -47,7 +49,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#TestComposeInterface.TestMethod_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -62,7 +64,7 @@
 
 
 
-#### Response
+#### Response {#TestComposeInterface.TestNameClashesEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -85,7 +87,7 @@
 ### TestNameClashesOneWay {#TestComposeInterface.TestNameClashesOneWay}
 
 
-#### Request
+#### Request {#TestComposeInterface.TestNameClashesOneWay_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -110,7 +112,7 @@
 ### TestNameClashesTwoWay {#TestComposeInterface.TestNameClashesTwoWay}
 
 
-#### Request
+#### Request {#TestComposeInterface.TestNameClashesTwoWay_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -131,7 +133,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#TestComposeInterface.TestNameClashesTwoWay_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -154,7 +156,7 @@
 ### TestNewMethod {#TestComposeInterface.TestNewMethod}
 
 
-#### Request
+#### Request {#TestComposeInterface.TestNewMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -165,7 +167,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#TestComposeInterface.TestNewMethod_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -178,7 +180,7 @@
 ### TestNullableXUnion {#TestComposeInterface.TestNullableXUnion}
 
 
-#### Request
+#### Request {#TestComposeInterface.TestNullableXUnion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -189,7 +191,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#TestComposeInterface.TestNullableXUnion_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -203,8 +205,8 @@
 
 ## **STRUCTS**
 
-### Result {#Result}
-*Defined in [fidl.rust.test.compilation.compose/compilation_compose.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/compilation_tests/compilation_compose.test.fidl;l=18)*
+### Result  {#Result data-text="Result"}
+*Defined in [fidl.rust.test.compilation.compose/compilation_compose.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/compilation_tests/compilation_compose.test.fidl;l=19)*
 
 <p>Same type name as the one we have a dep on.</p>
 

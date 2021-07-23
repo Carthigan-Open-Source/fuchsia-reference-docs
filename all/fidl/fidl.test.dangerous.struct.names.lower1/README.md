@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.dangerous.struct.names.lower1
@@ -7,7 +9,7 @@
 
 ## **STRUCTS**
 
-### DangerousMembers {#DangerousMembers}
+### DangerousMembers  {#DangerousMembers data-text="DangerousMembers"}
 *Defined in [fidl.test.dangerous.struct.names.lower1/fidl.test.dangerous.struct.names.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.names.lower1.test.fidl;l=6)*
 
 

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.castconfig
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=20)*
+*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=18)*
 
 <p>Interface that provides cast config data.</p>
 
@@ -17,7 +19,7 @@
 <code>retry</code>: If <code>processed</code> is <code>false</code> config provider determines if a retry
 is appropriate.</p>
 
-#### Request
+#### Request {#Provider.Notify_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -28,7 +30,7 @@ is appropriate.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Provider.Notify_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -42,16 +44,16 @@ is appropriate.</p>
 
 <p>Requests a buffer containing cast config data.
 This call implements the Hanging Get protocol as detailed in
-https://fuchsia.dev/fuchsia-src/development/api/fidl.md#delay-responses-using-hanging-gets</p>
+https://fuchsia.dev/fuchsia-src/concepts/api/fidl#hanging-get</p>
 <p>All error cases are terminal, clients should not retry on error.</p>
 
-#### Request
+#### Request {#Provider.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Provider.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -65,8 +67,8 @@ https://fuchsia.dev/fuchsia-src/development/api/fidl.md#delay-responses-using-ha
 
 ## **STRUCTS**
 
-### Provider_Watch_Response {#Provider_Watch_Response}
-*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=26)*
+### Provider_Watch_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_Watch_Response data-text="Provider_Watch_Response"}
+*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=24)*
 
 
 
@@ -85,10 +87,10 @@ https://fuchsia.dev/fuchsia-src/development/api/fidl.md#delay-responses-using-ha
 
 ## **ENUMS**
 
-### ErrorCode {#ErrorCode}
+### ErrorCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ErrorCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=11)*
+*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=9)*
 
 <p>Error codes for the Watch operation.</p>
 
@@ -112,8 +114,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Provider_Watch_Result {#Provider_Watch_Result}
-*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=26)*
+### Provider_Watch_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_Watch_Result data-text="Provider_Watch_Result"}
+*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=24)*
 
 
 <table>

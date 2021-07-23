@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.order7
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### One {#One}
-*Defined in [banjo.examples.order7/order7.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order7.test.fidl;l=8)*
+### One  {#One data-text="One"}
+*Defined in [banjo.examples.order7/order7.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order7.test.fidl;l=6)*
 
 
 
@@ -23,8 +25,8 @@
         </tr>
 </table>
 
-### Two {#Two}
-*Defined in [banjo.examples.order7/order7.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order7.test.fidl;l=12)*
+### Two  {#Two data-text="Two"}
+*Defined in [banjo.examples.order7/order7.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order7.test.fidl;l=10)*
 
 
 

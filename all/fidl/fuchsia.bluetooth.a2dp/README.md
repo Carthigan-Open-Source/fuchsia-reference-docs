@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.bluetooth.a2dp
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## AudioMode {#AudioMode}
-*Defined in [fuchsia.bluetooth.a2dp/audio_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.a2dp/audio_mode.fidl;l=19)*
+*Defined in [fuchsia.bluetooth.a2dp/audio_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.a2dp/audio_mode.fidl;l=17)*
 
 <p>A protocol for specifying which A2DP role this device should operate.</p>
 
@@ -24,7 +26,7 @@ the previous profile have initiated or completed the process of closing.</li>
 <p>If the role cannot be set due to an internal error, the server will close
 the channel.</p>
 
-#### Request
+#### Request {#AudioMode.SetRole_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -35,7 +37,7 @@ the channel.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#AudioMode.SetRole_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -48,10 +50,10 @@ the channel.</p>
 
 ## **ENUMS**
 
-### Role {#Role}
+### Role [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Role}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.a2dp/audio_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.a2dp/audio_mode.fidl;l=10)*
+*Defined in [fuchsia.bluetooth.a2dp/audio_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.a2dp/audio_mode.fidl;l=8)*
 
 <p>Enum corresponding to the A2DP SRC/SNK roles as defined in the
 A2DP v1.3.2 profile specification, section 2.2.</p>

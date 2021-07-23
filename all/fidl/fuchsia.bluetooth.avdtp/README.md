@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.bluetooth.avdtp
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## PeerController {#PeerController}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=35)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=40)*
 
 <p>PeerController is an indirect control protocol used for driving the AVDTP library.
 This protocol provides the client with an interface for initiating AVDTP commands
@@ -25,13 +27,13 @@ client to specify and receive the results of the procedures.</li>
 <p>Initiate an abort procedure on the current stream.
 If the streaming channel doesn't exist, no action will be taken.</p>
 
-#### Request
+#### Request {#PeerController.AbortStream_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#PeerController.AbortStream_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -45,13 +47,13 @@ If the streaming channel doesn't exist, no action will be taken.</p>
 
 <p>Initiate stream establishment with the peer.</p>
 
-#### Request
+#### Request {#PeerController.EstablishStream_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#PeerController.EstablishStream_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -66,13 +68,13 @@ If the streaming channel doesn't exist, no action will be taken.</p>
 <p>Initiate a procedure to get the capabilities of the peer.
 The result is discarded because PeerController only initiates the procedure.</p>
 
-#### Request
+#### Request {#PeerController.GetAllCapabilities_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#PeerController.GetAllCapabilities_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -87,13 +89,13 @@ The result is discarded because PeerController only initiates the procedure.</p>
 <p>Initiate a procedure to get the capabilities of the peer.
 The result is discarded because PeerController only initiates the procedure.</p>
 
-#### Request
+#### Request {#PeerController.GetCapabilities_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#PeerController.GetCapabilities_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -108,13 +110,13 @@ The result is discarded because PeerController only initiates the procedure.</p>
 <p>Initiate a procedure to get the configuration information of the peer stream.
 The result is discarded because PeerController only initiates the procedure.</p>
 
-#### Request
+#### Request {#PeerController.GetConfiguration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#PeerController.GetConfiguration_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -130,13 +132,13 @@ The result is discarded because PeerController only initiates the procedure.</p>
 No configuration information is specified because a generic set of config
 information will be used to initiate the procedure.</p>
 
-#### Request
+#### Request {#PeerController.ReconfigureStream_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#PeerController.ReconfigureStream_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -151,13 +153,13 @@ information will be used to initiate the procedure.</p>
 <p>Release the current stream that is owned by the peer.
 If the streaming channel doesn't exist, no action will be taken.</p>
 
-#### Request
+#### Request {#PeerController.ReleaseStream_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#PeerController.ReleaseStream_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -173,13 +175,13 @@ If the streaming channel doesn't exist, no action will be taken.</p>
 No configuration information is specified because generic config information will
 be used to initiate the procedure.</p>
 
-#### Request
+#### Request {#PeerController.SetConfiguration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#PeerController.SetConfiguration_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -194,13 +196,13 @@ be used to initiate the procedure.</p>
 <p>Start streaming media on the current stream that is owned by the peer.
 If the streaming channel doesn't exist, no action will be taken.</p>
 
-#### Request
+#### Request {#PeerController.StartStream_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#PeerController.StartStream_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -216,13 +218,13 @@ If the streaming channel doesn't exist, no action will be taken.</p>
 SuspendStream() followed by ReconfigureStream().
 Reconfigure() configures the stream that is currently open.</p>
 
-#### Request
+#### Request {#PeerController.SuspendAndReconfigure_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#PeerController.SuspendAndReconfigure_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -237,13 +239,13 @@ Reconfigure() configures the stream that is currently open.</p>
 <p>Initiate a suspend request to the stream.
 This command will not resume nor reconfigure the stream.</p>
 
-#### Request
+#### Request {#PeerController.SuspendStream_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#PeerController.SuspendStream_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -254,7 +256,7 @@ This command will not resume nor reconfigure the stream.</p>
         </tr></table>
 
 ## PeerManager {#PeerManager}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=12)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=10)*
 
 <p>Control service for an AVDTP Peer.</p>
 
@@ -262,13 +264,13 @@ This command will not resume nor reconfigure the stream.</p>
 
 <p>Returns the <code>bt.PeerId</code> of each currently connected peer.</p>
 
-#### Request
+#### Request {#PeerManager.ConnectedPeers_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#PeerManager.ConnectedPeers_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -284,7 +286,7 @@ This command will not resume nor reconfigure the stream.</p>
 On success, <code>handle</code> will be used for initiating PeerController procedures.
 On peer disconnect, the handle will be dropped and closed on the server side.</p>
 
-#### Request
+#### Request {#PeerManager.GetPeer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -308,7 +310,7 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
 
 
 
-#### Response
+#### Response {#PeerManager.OnPeerConnected_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -322,8 +324,8 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
 
 ## **STRUCTS**
 
-### PeerController_AbortStream_Response {#PeerController_AbortStream_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=63)*
+### PeerController_AbortStream_Response  {#PeerController_AbortStream_Response data-text="PeerController_AbortStream_Response"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=68)*
 
 
 
@@ -331,8 +333,8 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### PeerController_EstablishStream_Response {#PeerController_EstablishStream_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=55)*
+### PeerController_EstablishStream_Response  {#PeerController_EstablishStream_Response data-text="PeerController_EstablishStream_Response"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=60)*
 
 
 
@@ -340,8 +342,8 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### PeerController_GetAllCapabilities_Response {#PeerController_GetAllCapabilities_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=80)*
+### PeerController_GetAllCapabilities_Response  {#PeerController_GetAllCapabilities_Response data-text="PeerController_GetAllCapabilities_Response"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=85)*
 
 
 
@@ -349,8 +351,8 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### PeerController_GetCapabilities_Response {#PeerController_GetCapabilities_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=76)*
+### PeerController_GetCapabilities_Response  {#PeerController_GetCapabilities_Response data-text="PeerController_GetCapabilities_Response"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=81)*
 
 
 
@@ -358,8 +360,8 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### PeerController_GetConfiguration_Response {#PeerController_GetConfiguration_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=43)*
+### PeerController_GetConfiguration_Response  {#PeerController_GetConfiguration_Response data-text="PeerController_GetConfiguration_Response"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=48)*
 
 
 
@@ -367,7 +369,34 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### PeerController_ReconfigureStream_Response {#PeerController_ReconfigureStream_Response}
+### PeerController_ReconfigureStream_Response  {#PeerController_ReconfigureStream_Response data-text="PeerController_ReconfigureStream_Response"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=77)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### PeerController_ReleaseStream_Response  {#PeerController_ReleaseStream_Response data-text="PeerController_ReleaseStream_Response"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=64)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### PeerController_SetConfiguration_Response  {#PeerController_SetConfiguration_Response data-text="PeerController_SetConfiguration_Response"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=44)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### PeerController_StartStream_Response  {#PeerController_StartStream_Response data-text="PeerController_StartStream_Response"}
 *Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=72)*
 
 
@@ -376,8 +405,8 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### PeerController_ReleaseStream_Response {#PeerController_ReleaseStream_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=59)*
+### PeerController_SuspendAndReconfigure_Response  {#PeerController_SuspendAndReconfigure_Response data-text="PeerController_SuspendAndReconfigure_Response"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=57)*
 
 
 
@@ -385,35 +414,8 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### PeerController_SetConfiguration_Response {#PeerController_SetConfiguration_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=39)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### PeerController_StartStream_Response {#PeerController_StartStream_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=67)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### PeerController_SuspendAndReconfigure_Response {#PeerController_SuspendAndReconfigure_Response}
+### PeerController_SuspendStream_Response  {#PeerController_SuspendStream_Response data-text="PeerController_SuspendStream_Response"}
 *Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=52)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### PeerController_SuspendStream_Response {#PeerController_SuspendStream_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=47)*
 
 
 
@@ -425,10 +427,10 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
 
 ## **ENUMS**
 
-### PeerError {#PeerError}
+### PeerError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PeerError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.avdtp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/types.fidl;l=13)*
+*Defined in [fuchsia.bluetooth.avdtp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/types.fidl;l=11)*
 
 <p>Represents the return status of a <a class='link' href='#fuchsia.bluetooth.avdtp.Peer'>fuchsia.bluetooth.avdtp.Peer</a> method</p>
 
@@ -452,8 +454,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### PeerController_AbortStream_Result {#PeerController_AbortStream_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=63)*
+### PeerController_AbortStream_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PeerController_AbortStream_Result data-text="PeerController_AbortStream_Result"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=68)*
 
 
 <table>
@@ -471,8 +473,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### PeerController_EstablishStream_Result {#PeerController_EstablishStream_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=55)*
+### PeerController_EstablishStream_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PeerController_EstablishStream_Result data-text="PeerController_EstablishStream_Result"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=60)*
 
 
 <table>
@@ -490,8 +492,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### PeerController_GetAllCapabilities_Result {#PeerController_GetAllCapabilities_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=80)*
+### PeerController_GetAllCapabilities_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PeerController_GetAllCapabilities_Result data-text="PeerController_GetAllCapabilities_Result"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=85)*
 
 
 <table>
@@ -509,8 +511,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### PeerController_GetCapabilities_Result {#PeerController_GetCapabilities_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=76)*
+### PeerController_GetCapabilities_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PeerController_GetCapabilities_Result data-text="PeerController_GetCapabilities_Result"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=81)*
 
 
 <table>
@@ -528,8 +530,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### PeerController_GetConfiguration_Result {#PeerController_GetConfiguration_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=43)*
+### PeerController_GetConfiguration_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PeerController_GetConfiguration_Result data-text="PeerController_GetConfiguration_Result"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=48)*
 
 
 <table>
@@ -547,8 +549,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### PeerController_ReconfigureStream_Result {#PeerController_ReconfigureStream_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=72)*
+### PeerController_ReconfigureStream_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PeerController_ReconfigureStream_Result data-text="PeerController_ReconfigureStream_Result"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=77)*
 
 
 <table>
@@ -566,8 +568,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### PeerController_ReleaseStream_Result {#PeerController_ReleaseStream_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=59)*
+### PeerController_ReleaseStream_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PeerController_ReleaseStream_Result data-text="PeerController_ReleaseStream_Result"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=64)*
 
 
 <table>
@@ -585,8 +587,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### PeerController_SetConfiguration_Result {#PeerController_SetConfiguration_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=39)*
+### PeerController_SetConfiguration_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PeerController_SetConfiguration_Result data-text="PeerController_SetConfiguration_Result"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=44)*
 
 
 <table>
@@ -604,8 +606,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### PeerController_StartStream_Result {#PeerController_StartStream_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=67)*
+### PeerController_StartStream_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PeerController_StartStream_Result data-text="PeerController_StartStream_Result"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=72)*
 
 
 <table>
@@ -623,8 +625,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### PeerController_SuspendAndReconfigure_Result {#PeerController_SuspendAndReconfigure_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=52)*
+### PeerController_SuspendAndReconfigure_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PeerController_SuspendAndReconfigure_Result data-text="PeerController_SuspendAndReconfigure_Result"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=57)*
 
 
 <table>
@@ -642,8 +644,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### PeerController_SuspendStream_Result {#PeerController_SuspendStream_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=47)*
+### PeerController_SuspendStream_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PeerController_SuspendStream_Result data-text="PeerController_SuspendStream_Result"}
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=52)*
 
 
 <table>
@@ -669,7 +671,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_PICONET_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/types.fidl;l=10">MAX_PICONET_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/types.fidl;l=8">MAX_PICONET_SIZE</a></td>
             <td>
                     <code>8</code>
                 </td>

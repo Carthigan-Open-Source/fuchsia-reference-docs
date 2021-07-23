@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.camera.test
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## DeviceWatcherTester {#DeviceWatcherTester}
-*Defined in [fuchsia.camera.test/device_watcher_tester.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/device_watcher/device_watcher_tester.test.fidl;l=13)*
+*Defined in [fuchsia.camera.test/device_watcher_tester.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/device_watcher/device_watcher_tester.test.fidl;l=11)*
 
 <p>This interface provides manipulation methods for a standard DeviceWatcher. This is intended for
 test purposes only.</p>
@@ -15,7 +17,7 @@ test purposes only.</p>
 
 <p>Inserts the given controller implementation as a new device.</p>
 
-#### Request
+#### Request {#DeviceWatcherTester.InjectDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # test.component.mockrunner
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## MockComponent {#MockComponent}
-*Defined in [test.component.mockrunner/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/fidl/runner.fidl;l=17)*
+*Defined in [test.component.mockrunner/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/fidl/runner.fidl;l=15)*
 
 
 ### ConnectToService {#MockComponent.ConnectToService}
 
 
-#### Request
+#### Request {#MockComponent.ConnectToService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -32,13 +34,13 @@
 ### GetProgramMetadata {#MockComponent.GetProgramMetadata}
 
 
-#### Request
+#### Request {#MockComponent.GetProgramMetadata_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#MockComponent.GetProgramMetadata_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -51,7 +53,7 @@
 ### Kill {#MockComponent.Kill}
 
 
-#### Request
+#### Request {#MockComponent.Kill_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -66,7 +68,7 @@
 ### PublishService {#MockComponent.PublishService}
 
 
-#### Request
+#### Request {#MockComponent.PublishService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -77,7 +79,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#MockComponent.PublishService_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -85,7 +87,7 @@
 ### SetServiceDirectory {#MockComponent.SetServiceDirectory}
 
 
-#### Request
+#### Request {#MockComponent.SetServiceDirectory_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -98,13 +100,13 @@
 
 
 ## MockRunner {#MockRunner}
-*Defined in [test.component.mockrunner/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/fidl/runner.fidl;l=33)*
+*Defined in [test.component.mockrunner/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/fidl/runner.fidl;l=42)*
 
 
 ### ConnectToComponent {#MockRunner.ConnectToComponent}
 
 
-#### Request
+#### Request {#MockRunner.ConnectToComponent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -124,7 +126,7 @@
 ### Crash {#MockRunner.Crash}
 
 
-#### Request
+#### Request {#MockRunner.Crash_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -136,7 +138,7 @@
 
 
 
-#### Response
+#### Response {#MockRunner.OnComponentCreated_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -151,7 +153,7 @@
 
 
 
-#### Response
+#### Response {#MockRunner.OnComponentKilled_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -162,13 +164,13 @@
         </tr></table>
 
 ## MockRunnerRegistry {#MockRunnerRegistry}
-*Defined in [test.component.mockrunner/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/fidl/runner.fidl;l=46)*
+*Defined in [test.component.mockrunner/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/fidl/runner.fidl;l=62)*
 
 
 ### Register {#MockRunnerRegistry.Register}
 
 
-#### Request
+#### Request {#MockRunnerRegistry.Register_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -184,8 +186,8 @@
 
 ## **STRUCTS**
 
-### ComponentInfo {#ComponentInfo}
-*Defined in [test.component.mockrunner/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/fidl/runner.fidl;l=11)*
+### ComponentInfo  {#ComponentInfo data-text="ComponentInfo"}
+*Defined in [test.component.mockrunner/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/fidl/runner.fidl;l=9)*
 
 
 

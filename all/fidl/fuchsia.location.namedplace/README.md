@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.location.namedplace
@@ -9,7 +11,7 @@ related to latitude and longitude.</p>
 ## **PROTOCOLS**
 
 ## RegulatoryRegionConfigurator {#RegulatoryRegionConfigurator}
-*Defined in [fuchsia.location.namedplace/namedplace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.namedplace/namedplace.fidl;l=21)*
+*Defined in [fuchsia.location.namedplace/namedplace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.namedplace/namedplace.fidl;l=19)*
 
 <p>The RegulatoryRegionConfigurator protocol provides mechanisms to
 inform Location Services of the inputs that should be used to
@@ -42,7 +44,7 @@ service2.SetRegion(&quot;BB&quot;);
 <li>request <code>region</code> the current regulatory region.</li>
 </ul>
 
-#### Request
+#### Request {#RegulatoryRegionConfigurator.SetRegion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -88,13 +90,13 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
 <li>response <code>new_region</code> the current regulatory region.</li>
 </ul>
 
-#### Request
+#### Request {#RegulatoryRegionWatcher.GetRegionUpdate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#RegulatoryRegionWatcher.GetRegionUpdate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -132,13 +134,13 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
 <li>response <code>new_region</code> the current regulatory region.</li>
 </ul>
 
-#### Request
+#### Request {#RegulatoryRegionWatcher.GetUpdate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#RegulatoryRegionWatcher.GetUpdate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -168,7 +170,7 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RegionCode">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.namedplace/namedplace.fidl;l=14">RegionCode</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.namedplace/namedplace.fidl;l=12">RegionCode</a></td>
             <td>
                 <code>string</code>[<code>2</code>]</td>
             <td><p>Represents a regulatory region. These values should generally be chosen

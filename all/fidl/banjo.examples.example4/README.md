@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.example4
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Interface {#Interface}
-*Defined in [banjo.examples.example4/example4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example4.test.fidl;l=17)*
+*Defined in [banjo.examples.example4/example4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example4.test.fidl;l=16)*
 
 
 ### func {#Interface.func}
 
 
-#### Request
+#### Request {#Interface.func_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Interface.func_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -32,8 +34,8 @@
 
 ## **STRUCTS**
 
-### Point {#Point}
-*Defined in [banjo.examples.example4/example4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example4.test.fidl;l=8)*
+### Point  {#Point data-text="Point"}
+*Defined in [banjo.examples.example4/example4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example4.test.fidl;l=6)*
 
 
 
@@ -52,10 +54,10 @@
 
 ## **ENUMS**
 
-### Enum {#Enum}
+### Enum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Enum}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.example4/example4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example4.test.fidl;l=12)*
+*Defined in [banjo.examples.example4/example4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example4.test.fidl;l=10)*
 
 
 

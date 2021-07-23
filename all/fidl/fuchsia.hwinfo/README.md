@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hwinfo
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## Board {#Board}
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=66)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=68)*
 
 <p>Board provides an interface to retrieve hardware-specific information.</p>
 
 ### GetInfo {#Board.GetInfo}
 
 
-#### Request
+#### Request {#Board.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Board.GetInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -30,20 +32,20 @@
         </tr></table>
 
 ## Device {#Device}
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=54)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=52)*
 
 <p>Device provides an interface to retrieve device-specific properties.</p>
 
 ### GetInfo {#Device.GetInfo}
 
 
-#### Request
+#### Request {#Device.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -61,13 +63,13 @@
 ### GetInfo {#Product.GetInfo}
 
 
-#### Request
+#### Request {#Product.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Product.GetInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -85,10 +87,10 @@
 
 ## **ENUMS**
 
-### Architecture {#Architecture}
+### Architecture [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Architecture}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=11)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=9)*
 
 
 
@@ -107,10 +109,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### BoardInfo {#BoardInfo}
+### BoardInfo  {#BoardInfo data-text="BoardInfo"}
 
 
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=46)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=44)*
 
 <p>Collection of properties that are common among a set of devices based on
 hardware type</p>
@@ -141,10 +143,10 @@ hardware type</p>
             <td></td>
         </tr></table>
 
-### DeviceInfo {#DeviceInfo}
+### DeviceInfo  {#DeviceInfo data-text="DeviceInfo"}
 
 
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=17)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=15)*
 
 <p>Collection of properties that is unique per device.</p>
 
@@ -174,10 +176,10 @@ hardware type</p>
             <td></td>
         </tr></table>
 
-### ProductInfo {#ProductInfo}
+### ProductInfo  {#ProductInfo data-text="ProductInfo"}
 
 
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=25)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=23)*
 
 <p>Collection of properties that is shared with other devices within the same
 product line.</p>
@@ -309,7 +311,7 @@ product line.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_VALUE_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=9">MAX_VALUE_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=7">MAX_VALUE_SIZE</a></td>
             <td>
                     <code>255</code>
                 </td>

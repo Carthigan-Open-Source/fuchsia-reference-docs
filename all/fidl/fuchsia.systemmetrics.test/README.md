@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.systemmetrics.test
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## SystemMetricsLogger {#SystemMetricsLogger}
-*Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=18)*
+*Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=16)*
 
 <p>A protocol for managing on-demand system metrics logging.</p>
 
@@ -25,7 +27,7 @@ than <code>interval_ms</code>. After this duration, polling and logging will cea
 request failed.</li>
 </ul>
 
-#### Request
+#### Request {#SystemMetricsLogger.StartLogging_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -41,7 +43,7 @@ request failed.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#SystemMetricsLogger.StartLogging_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -62,7 +64,7 @@ terminates even if the test crashes.</p>
 request failed.</li>
 </ul>
 
-#### Request
+#### Request {#SystemMetricsLogger.StartLoggingForever_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -73,7 +75,7 @@ request failed.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#SystemMetricsLogger.StartLoggingForever_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -87,13 +89,13 @@ request failed.</li>
 
 <p>Terminates logging if active. It is valid to call this method when logging is inactive.</p>
 
-#### Request
+#### Request {#SystemMetricsLogger.StopLogging_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#SystemMetricsLogger.StopLogging_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -102,8 +104,8 @@ request failed.</li>
 
 ## **STRUCTS**
 
-### SystemMetricsLogger_StartLoggingForever_Response {#SystemMetricsLogger_StartLoggingForever_Response}
-*Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=41)*
+### SystemMetricsLogger_StartLoggingForever_Response  {#SystemMetricsLogger_StartLoggingForever_Response data-text="SystemMetricsLogger_StartLoggingForever_Response"}
+*Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=44)*
 
 
 
@@ -111,8 +113,8 @@ request failed.</li>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SystemMetricsLogger_StartLogging_Response {#SystemMetricsLogger_StartLogging_Response}
-*Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=31)*
+### SystemMetricsLogger_StartLogging_Response  {#SystemMetricsLogger_StartLogging_Response data-text="SystemMetricsLogger_StartLogging_Response"}
+*Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=32)*
 
 
 
@@ -124,10 +126,10 @@ request failed.</li>
 
 ## **ENUMS**
 
-### SystemMetricsLoggerError {#SystemMetricsLoggerError}
+### SystemMetricsLoggerError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SystemMetricsLoggerError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=9)*
+*Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=7)*
 
 <p>Errors associated with SystemMetricsLogger methods.</p>
 
@@ -151,8 +153,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### SystemMetricsLogger_StartLoggingForever_Result {#SystemMetricsLogger_StartLoggingForever_Result}
-*Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=41)*
+### SystemMetricsLogger_StartLoggingForever_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SystemMetricsLogger_StartLoggingForever_Result data-text="SystemMetricsLogger_StartLoggingForever_Result"}
+*Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=44)*
 
 
 <table>
@@ -170,8 +172,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SystemMetricsLogger_StartLogging_Result {#SystemMetricsLogger_StartLogging_Result}
-*Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=31)*
+### SystemMetricsLogger_StartLogging_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SystemMetricsLogger_StartLogging_Result data-text="SystemMetricsLogger_StartLogging_Result"}
+*Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=32)*
 
 
 <table>

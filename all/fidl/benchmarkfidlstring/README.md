@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # benchmarkfidlstring
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### StringStruct {#StringStruct}
-*Defined in [benchmarkfidlstring/benchmarkfidlstring_string.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstring_string.test.fidl;l=8)*
+### StringStruct  {#StringStruct data-text="StringStruct"}
+*Defined in [benchmarkfidlstring/benchmarkfidlstring_string.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstring_string.test.fidl;l=6)*
 
 
 

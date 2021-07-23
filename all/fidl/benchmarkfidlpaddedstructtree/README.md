@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # benchmarkfidlpaddedstructtree
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### PaddedStructTree1 {#PaddedStructTree1}
-*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl;l=10)*
+### PaddedStructTree1  {#PaddedStructTree1 data-text="PaddedStructTree1"}
+*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl;l=8)*
 
 
 
@@ -30,8 +32,8 @@
         </tr>
 </table>
 
-### PaddedStructTree2 {#PaddedStructTree2}
-*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl;l=16)*
+### PaddedStructTree2  {#PaddedStructTree2 data-text="PaddedStructTree2"}
+*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl;l=14)*
 
 
 
@@ -53,8 +55,8 @@
         </tr>
 </table>
 
-### PaddedStructTree3 {#PaddedStructTree3}
-*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl;l=21)*
+### PaddedStructTree3  {#PaddedStructTree3 data-text="PaddedStructTree3"}
+*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl;l=19)*
 
 
 
@@ -76,8 +78,8 @@
         </tr>
 </table>
 
-### PaddedStructTree4 {#PaddedStructTree4}
-*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl;l=26)*
+### PaddedStructTree4  {#PaddedStructTree4 data-text="PaddedStructTree4"}
+*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl;l=24)*
 
 
 
@@ -99,8 +101,8 @@
         </tr>
 </table>
 
-### PaddedStructTree5 {#PaddedStructTree5}
-*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl;l=31)*
+### PaddedStructTree5  {#PaddedStructTree5 data-text="PaddedStructTree5"}
+*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl;l=29)*
 
 
 
@@ -122,8 +124,8 @@
         </tr>
 </table>
 
-### PaddedStructTree6 {#PaddedStructTree6}
-*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl;l=36)*
+### PaddedStructTree6  {#PaddedStructTree6 data-text="PaddedStructTree6"}
+*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl;l=34)*
 
 
 
@@ -145,8 +147,8 @@
         </tr>
 </table>
 
-### PaddedStructTree7 {#PaddedStructTree7}
-*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl;l=41)*
+### PaddedStructTree7  {#PaddedStructTree7 data-text="PaddedStructTree7"}
+*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl;l=39)*
 
 
 
@@ -168,8 +170,8 @@
         </tr>
 </table>
 
-### PaddedStructTree8 {#PaddedStructTree8}
-*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl;l=46)*
+### PaddedStructTree8  {#PaddedStructTree8 data-text="PaddedStructTree8"}
+*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl;l=44)*
 
 
 

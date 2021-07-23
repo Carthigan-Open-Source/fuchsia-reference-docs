@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.minfs
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## Minfs {#Minfs}
-*Defined in [fuchsia.minfs/minfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.minfs/minfs.fidl;l=65)*
+*Defined in [fuchsia.minfs/minfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.minfs/minfs.fidl;l=63)*
 
 
 ### GetAllocatedRegions {#Minfs.GetAllocatedRegions}
 
 <p>Retrieve information about allocated regions on the filesystem.</p>
 
-#### Request
+#### Request {#Minfs.GetAllocatedRegions_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Minfs.GetAllocatedRegions_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,13 +45,13 @@
 
 <p>Acquires metrics about the currently running filesystem.</p>
 
-#### Request
+#### Request {#Minfs.GetMetrics_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Minfs.GetMetrics_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -68,13 +70,13 @@
 
 <p>Get mount state.</p>
 
-#### Request
+#### Request {#Minfs.GetMountState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Minfs.GetMountState_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -93,7 +95,7 @@
 
 <p>Toggle the metrics collection system on or off.</p>
 
-#### Request
+#### Request {#Minfs.ToggleMetrics_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -104,7 +106,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Minfs.ToggleMetrics_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -118,8 +120,8 @@
 
 ## **STRUCTS**
 
-### BlockRegion {#BlockRegion}
-*Defined in [fuchsia.minfs/minfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.minfs/minfs.fidl;l=59)*
+### BlockRegion  {#BlockRegion data-text="BlockRegion"}
+*Defined in [fuchsia.minfs/minfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.minfs/minfs.fidl;l=57)*
 
 <p>Describes a contiguous run of allocated blocks.</p>
 
@@ -142,8 +144,8 @@
         </tr>
 </table>
 
-### Metrics {#Metrics}
-*Defined in [fuchsia.minfs/minfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.minfs/minfs.fidl;l=13)*
+### Metrics  {#Metrics data-text="Metrics"}
+*Defined in [fuchsia.minfs/minfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.minfs/minfs.fidl;l=11)*
 
 <p>Describes metrics about the running Minfs instance.</p>
 
@@ -223,8 +225,8 @@ The number is filesystem block aligned.</p>
         </tr>
 </table>
 
-### MountState {#MountState}
-*Defined in [fuchsia.minfs/minfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.minfs/minfs.fidl;l=36)*
+### MountState  {#MountState data-text="MountState"}
+*Defined in [fuchsia.minfs/minfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.minfs/minfs.fidl;l=34)*
 
 
 

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.netemul.guest
@@ -16,7 +18,7 @@ or not the subprocess was successfully started.</p>
 
 
 
-#### Response
+#### Response {#CommandListener.OnStarted_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -32,7 +34,7 @@ or not the subprocess was successfully started.</p>
 
 
 
-#### Response
+#### Response {#CommandListener.OnTerminated_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -48,7 +50,7 @@ or not the subprocess was successfully started.</p>
         </tr></table>
 
 ## GuestDiscovery {#GuestDiscovery}
-*Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=16)*
+*Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=14)*
 
 <p>Enables discovery of guest VM's for control in tests.</p>
 
@@ -58,7 +60,7 @@ or not the subprocess was successfully started.</p>
 file transfers and execution of commands.  If <code>realm_name</code> is null, <code>DEFAULT_REALM</code> is
 used instead.</p>
 
-#### Request
+#### Request {#GuestDiscovery.GetGuest_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -81,7 +83,7 @@ used instead.</p>
 
 
 ## GuestInteraction {#GuestInteraction}
-*Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=40)*
+*Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=45)*
 
 
 ### ExecuteCommand {#GuestInteraction.ExecuteCommand}
@@ -89,7 +91,7 @@ used instead.</p>
 <p>Execute command on the guest under test and return the resulting output,
 error, and return code.</p>
 
-#### Request
+#### Request {#GuestInteraction.ExecuteCommand_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -131,7 +133,7 @@ error, and return code.</p>
 <p>Pull a file from the guest under test and copy it to the specified
 location on the Fuchsia host.</p>
 
-#### Request
+#### Request {#GuestInteraction.GetFile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -147,7 +149,7 @@ location on the Fuchsia host.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#GuestInteraction.GetFile_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -162,7 +164,7 @@ location on the Fuchsia host.</p>
 <p>Take a local file from the Fuchsia host and transfer it to a destination
 location on the guest under test.</p>
 
-#### Request
+#### Request {#GuestInteraction.PutFile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -178,7 +180,7 @@ location on the guest under test.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#GuestInteraction.PutFile_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -192,7 +194,7 @@ location on the guest under test.</p>
 
 ## **STRUCTS**
 
-### EnvironmentVariable {#EnvironmentVariable}
+### EnvironmentVariable  {#EnvironmentVariable data-text="EnvironmentVariable"}
 *Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=26)*
 
 <p>Represents a key/value pair to be injected into an environment where a command is executed.</p>
@@ -230,13 +232,13 @@ location on the guest under test.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEFAULT_REALM">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=12">DEFAULT_REALM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=10">DEFAULT_REALM</a></td>
             <td><code>gis_default</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="GUEST_INTERACTION_MAX_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=11">GUEST_INTERACTION_MAX_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=9">GUEST_INTERACTION_MAX_LENGTH</a></td>
             <td>
                     <code>1024</code>
                 </td>

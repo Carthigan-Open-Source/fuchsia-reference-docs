@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.camera3
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.camera3/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device.fidl;l=15)*
+*Defined in [fuchsia.camera3/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device.fidl;l=13)*
 
 <p>A Device represents a unique physical camera present in the system. Only one client may connect
 to an unbound physical camera, however the &quot;Rebind&quot; method can be used to create multiple
@@ -17,7 +19,7 @@ connections to it to be used by a coordinated set of clients.</p>
 <p>Connects to the Stream at the provided index. If any clients already exist for this stream,
 the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
 
-#### Request
+#### Request {#Device.ConnectToStream_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -40,13 +42,13 @@ the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
 one configuration. The values returned are immutable - they will not change for the
 lifetime of the client's connection to the Camera.</p>
 
-#### Request
+#### Request {#Device.GetConfigurations_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetConfigurations_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -62,13 +64,13 @@ lifetime of the client's connection to the Camera.</p>
 one configuration. The values returned are immutable - they will not change for the
 lifetime of the client's connection to the Camera.</p>
 
-#### Request
+#### Request {#Device.GetConfigurations2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetConfigurations2_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -84,13 +86,13 @@ lifetime of the client's connection to the Camera.</p>
 will have the same identifier. Clients may use this to determine if additional semantics
 known a priori for a given device apply to the current camera.</p>
 
-#### Request
+#### Request {#Device.GetIdentifier_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetIdentifier_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -105,7 +107,7 @@ known a priori for a given device apply to the current camera.</p>
 <p>Request another connection to this Device. This allows a client to delegate different
 operations to different coordinated clients.</p>
 
-#### Request
+#### Request {#Device.Rebind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -123,7 +125,7 @@ operations to different coordinated clients.</p>
 existing Stream clients associated with this camera. An epitaph of ZX_OK
 will be sent for any connected Stream clients on closing.</p>
 
-#### Request
+#### Request {#Device.SetCurrentConfiguration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -141,7 +143,7 @@ will be sent for any connected Stream clients on closing.</p>
 method returns when the camera has successfully ceased sending new frames to stream
 clients. When transitioning to the unmuted state, this method returns immediately.</p>
 
-#### Request
+#### Request {#Device.SetSoftwareMuteState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -152,7 +154,7 @@ clients. When transitioning to the unmuted state, this method returns immediatel
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SetSoftwareMuteState_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -162,13 +164,13 @@ clients. When transitioning to the unmuted state, this method returns immediatel
 <p>Returns the index of the current configuration when it has changed from a previously
 returned configuration, or is called by a client for the first time.</p>
 
-#### Request
+#### Request {#Device.WatchCurrentConfiguration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.WatchCurrentConfiguration_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -185,13 +187,13 @@ state, or is called by a client for the first time. A camera may be muted using
 SetSoftwareMuteState or by a physical switch. If either muted mode is active, stream
 clients associated with this physical camera will stop receiving new frames.</p>
 
-#### Request
+#### Request {#Device.WatchMuteState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.WatchMuteState_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -207,7 +209,7 @@ clients associated with this physical camera will stop receiving new frames.</p>
         </tr></table>
 
 ## DeviceWatcher {#DeviceWatcher}
-*Defined in [fuchsia.camera3/device_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device_watcher.fidl;l=18)*
+*Defined in [fuchsia.camera3/device_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device_watcher.fidl;l=16)*
 
 <p>The DeviceWatcher provides clients a mechanism to discover camera devices present on the
 system. This is a temporary mechanism intended to be replaced by go/drivers-as-components,
@@ -220,7 +222,7 @@ connections.</p>
 <p>Acquires a camera interface for the given ID. If any clients already exist for this camera,
 the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
 
-#### Request
+#### Request {#DeviceWatcher.ConnectToDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -252,13 +254,13 @@ is temporary on such a platform.</p>
 <p>Camera applications should tolerate an empty list returned, and attempt to retry the
 <code>WatchDevices()</code> call.</p>
 
-#### Request
+#### Request {#DeviceWatcher.WatchDevices_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceWatcher.WatchDevices_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -269,7 +271,7 @@ is temporary on such a platform.</p>
         </tr></table>
 
 ## Stream {#Stream}
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=16)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=14)*
 
 <p>A Stream represents timing, sequencing, and other camera-specific properties applied to a buffer
 collection.</p>
@@ -278,13 +280,13 @@ collection.</p>
 
 <p>See GetNextFrame2.</p>
 
-#### Request
+#### Request {#Stream.GetNextFrame_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Stream.GetNextFrame_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -303,13 +305,13 @@ the number of unreleased buffers is less than the count provided via the most re
 negotiated buffer collection token. If a buffer renegotiation is in progress, this call will
 return only after the negotiation is complete and a new collection is available.</p>
 
-#### Request
+#### Request {#Stream.GetNextFrame2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Stream.GetNextFrame2_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -324,13 +326,13 @@ return only after the negotiation is complete and a new collection is available.
 <p>Gets the properties associated with this stream. The value returned is identical to the one
 corresponding to this stream as returned by |Device.GetConfigurations|.</p>
 
-#### Request
+#### Request {#Stream.GetProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Stream.GetProperties_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -345,13 +347,13 @@ corresponding to this stream as returned by |Device.GetConfigurations|.</p>
 <p>Gets the properties associated with this stream. The value returned is identical to the one
 corresponding to this stream as returned by |Device.GetConfigurations|.</p>
 
-#### Request
+#### Request {#Stream.GetProperties2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Stream.GetProperties2_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -367,7 +369,7 @@ corresponding to this stream as returned by |Device.GetConfigurations|.</p>
 operations to different coordinated clients, or have multiple clients concurrently observe
 frames produced by the stream.</p>
 
-#### Request
+#### Request {#Stream.Rebind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -388,7 +390,7 @@ non-participant. After registering as a participant, clients must always have an
 call to WatchBufferCollection to receive tokens from the server so that they are able to
 respond to current and future renegotiation requests.</p>
 
-#### Request
+#### Request {#Stream.SetBufferCollection_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -411,7 +413,7 @@ to specifying a region covering the entire image. Upon initial connection, the r
 unset. If the stream does not support crop region, the connection is closed with the
 ZX_ERR_NOT_SUPPORTED epitaph.</p>
 
-#### Request
+#### Request {#Stream.SetCropRegion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -429,7 +431,7 @@ ZX_ERR_NOT_SUPPORTED epitaph.</p>
 precisely support the provided value, it will be expanded to the minimum resolution that
 exceeds the provided resolution.</p>
 
-#### Request
+#### Request {#Stream.SetResolution_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -450,13 +452,13 @@ callbacks received after receiving this callback apply to the newly negotiated c
 reading from a |fuchsia.sysmem.CoherencyDomain| of RAM, and set |ram_domain_supported| in
 their |fuchsia.sysmem.BufferMemoryConstraints|.</p>
 
-#### Request
+#### Request {#Stream.WatchBufferCollection_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Stream.WatchBufferCollection_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -472,13 +474,13 @@ their |fuchsia.sysmem.BufferMemoryConstraints|.</p>
 a client for the first time. Frame callbacks received after receiving this callback reflect
 the use of the new region. See SetCropRegion for a description of the region parameter.</p>
 
-#### Request
+#### Request {#Stream.WatchCropRegion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Stream.WatchCropRegion_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -494,13 +496,13 @@ the use of the new region. See SetCropRegion for a description of the region par
 a client for the first time. Frame callbacks received after receiving this callback reflect
 the new orientation.</p>
 
-#### Request
+#### Request {#Stream.WatchOrientation_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Stream.WatchOrientation_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -516,13 +518,13 @@ the new orientation.</p>
 a client for the first time. Frame callbacks received after receiving this callback reflect
 the new resolution.</p>
 
-#### Request
+#### Request {#Stream.WatchResolution_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Stream.WatchResolution_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -536,8 +538,8 @@ the new resolution.</p>
 
 ## **STRUCTS**
 
-### Configuration {#Configuration}
-*Defined in [fuchsia.camera3/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device.fidl;l=65)*
+### Configuration  {#Configuration data-text="Configuration"}
+*Defined in [fuchsia.camera3/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device.fidl;l=84)*
 
 <p>Describes a distinct configuration for the camera.</p>
 
@@ -554,8 +556,8 @@ the new resolution.</p>
         </tr>
 </table>
 
-### FrameInfo {#FrameInfo}
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=94)*
+### FrameInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FrameInfo data-text="FrameInfo"}
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=118)*
 
 <p>Metadata concerning a given frame.</p>
 
@@ -600,8 +602,8 @@ populating the buffer.</p>
         </tr>
 </table>
 
-### FrameRate {#FrameRate}
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=137)*
+### FrameRate  {#FrameRate data-text="FrameRate"}
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=161)*
 
 <p>The frequency at which a Stream produces frames. The value is <code>numerator</code> / <code>denominator</code>, with
 units of frames-per-second (Hz). The representation is not necessarily an irreducible fraction.</p>
@@ -627,8 +629,8 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
         </tr>
 </table>
 
-### StreamProperties {#StreamProperties}
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=146)*
+### StreamProperties  {#StreamProperties data-text="StreamProperties"}
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=170)*
 
 <p>Describes the properties of a given stream.</p>
 
@@ -665,10 +667,10 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 
 ## **ENUMS**
 
-### Orientation {#Orientation}
+### Orientation [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Orientation}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=178)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=202)*
 
 <p>Describes the intended orientation of a given stream relative to its encoded data. For clarity,
 the documentation for each enum value is accompanied by an orientation of the chiral '⮬' symbol
@@ -722,10 +724,10 @@ illustrating the orientation of the stream's encoded data.</p>
 
 ## **TABLES**
 
-### Configuration2 {#Configuration2}
+### Configuration2  {#Configuration2 data-text="Configuration2"}
 
 
-*Defined in [fuchsia.camera3/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device.fidl;l=71)*
+*Defined in [fuchsia.camera3/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device.fidl;l=90)*
 
 <p>Describes a distinct configuration for the camera.</p>
 
@@ -742,10 +744,10 @@ illustrating the orientation of the stream's encoded data.</p>
 </td>
         </tr></table>
 
-### FrameInfo2 {#FrameInfo2}
+### FrameInfo2 [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FrameInfo2 data-text="FrameInfo2"}
 
 
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=113)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=137)*
 
 <p>Metadata concerning a given frame.</p>
 
@@ -799,10 +801,10 @@ populating the original buffer used to derive the contents of this buffer.</p>
 </td>
         </tr></table>
 
-### StreamProperties2 {#StreamProperties2}
+### StreamProperties2  {#StreamProperties2 data-text="StreamProperties2"}
 
 
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=158)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=182)*
 
 <p>Describes the properties of a given stream.</p>
 
@@ -850,8 +852,8 @@ reflecting the native resolution specified by |image_format|.</p>
 
 ## **UNIONS**
 
-### WatchDevicesEvent {#WatchDevicesEvent}
-*Defined in [fuchsia.camera3/device_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device_watcher.fidl;l=40)*
+### WatchDevicesEvent [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#WatchDevicesEvent data-text="WatchDevicesEvent"}
+*Defined in [fuchsia.camera3/device_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device_watcher.fidl;l=43)*
 
 
 <table>
@@ -886,7 +888,7 @@ reflecting the native resolution specified by |image_format|.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_CONFIGURATIONS_PER_CAMERA">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device.fidl;l=9">MAX_CONFIGURATIONS_PER_CAMERA</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device.fidl;l=7">MAX_CONFIGURATIONS_PER_CAMERA</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -894,7 +896,7 @@ reflecting the native resolution specified by |image_format|.</p>
             <td></td>
         </tr>
     <tr id="MAX_IDENTIFIER_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device.fidl;l=8">MAX_IDENTIFIER_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device.fidl;l=6">MAX_IDENTIFIER_LENGTH</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -902,7 +904,7 @@ reflecting the native resolution specified by |image_format|.</p>
             <td></td>
         </tr>
     <tr id="MAX_RESOLUTIONS_PER_STREAM">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=12">MAX_RESOLUTIONS_PER_STREAM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=10">MAX_RESOLUTIONS_PER_STREAM</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -910,7 +912,7 @@ reflecting the native resolution specified by |image_format|.</p>
             <td></td>
         </tr>
     <tr id="MAX_STREAMS_PER_CONFIGURATION">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device.fidl;l=10">MAX_STREAMS_PER_CONFIGURATION</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device.fidl;l=8">MAX_STREAMS_PER_CONFIGURATION</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -918,7 +920,7 @@ reflecting the native resolution specified by |image_format|.</p>
             <td></td>
         </tr>
     <tr id="MAX_WATCH_DEVICES_EVENTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device_watcher.fidl;l=8">MAX_WATCH_DEVICES_EVENTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device_watcher.fidl;l=6">MAX_WATCH_DEVICES_EVENTS</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -934,7 +936,7 @@ reflecting the native resolution specified by |image_format|.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device_watcher.fidl;l=10">DeviceId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device_watcher.fidl;l=8">DeviceId</a></td>
             <td>
                 <code>uint64</code></td>
             <td></td>

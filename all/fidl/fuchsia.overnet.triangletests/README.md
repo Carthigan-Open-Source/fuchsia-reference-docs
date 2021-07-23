@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.overnet.triangletests
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Conscript {#Conscript}
-*Defined in [fuchsia.overnet.triangletests/triangle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/overnet/tests/integration/src/triangle.test.fidl;l=11)*
+*Defined in [fuchsia.overnet.triangletests/triangle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/overnet/tests/integration/src/triangle.test.fidl;l=9)*
 
 
 ### Issue {#Conscript.Issue}
 
 
-#### Request
+#### Request {#Conscript.Issue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -28,7 +30,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Conscript.Issue_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -41,7 +43,7 @@
 ### Serve {#Conscript.Serve}
 
 
-#### Request
+#### Request {#Conscript.Serve_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

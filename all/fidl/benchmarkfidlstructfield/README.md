@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # benchmarkfidlstructfield
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### StructField16 {#StructField16}
-*Defined in [benchmarkfidlstructfield/benchmarkfidlstructfield_struct_field.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructfield_struct_field.gen.test.fidl;l=10)*
+### StructField16  {#StructField16 data-text="StructField16"}
+*Defined in [benchmarkfidlstructfield/benchmarkfidlstructfield_struct_field.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructfield_struct_field.gen.test.fidl;l=8)*
 
 
 
@@ -128,8 +130,8 @@
         </tr>
 </table>
 
-### StructField256 {#StructField256}
-*Defined in [benchmarkfidlstructfield/benchmarkfidlstructfield_struct_field.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructfield_struct_field.gen.test.fidl;l=30)*
+### StructField256  {#StructField256 data-text="StructField256"}
+*Defined in [benchmarkfidlstructfield/benchmarkfidlstructfield_struct_field.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructfield_struct_field.gen.test.fidl;l=28)*
 
 
 

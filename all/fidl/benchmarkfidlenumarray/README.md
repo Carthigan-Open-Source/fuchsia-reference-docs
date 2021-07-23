@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # benchmarkfidlenumarray
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### EnumArray256 {#EnumArray256}
-*Defined in [benchmarkfidlenumarray/benchmarkfidlenumarray_enum_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlenumarray_enum_array.gen.test.fidl;l=15)*
+### EnumArray256  {#EnumArray256 data-text="EnumArray256"}
+*Defined in [benchmarkfidlenumarray/benchmarkfidlenumarray_enum_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlenumarray_enum_array.gen.test.fidl;l=13)*
 
 
 
@@ -27,10 +29,10 @@
 
 ## **ENUMS**
 
-### EnumArrayElement {#EnumArrayElement}
+### EnumArrayElement [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EnumArrayElement}
 Type: <code>uint32</code>
 
-*Defined in [benchmarkfidlenumarray/benchmarkfidlenumarray_enum_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlenumarray_enum_array.gen.test.fidl;l=10)*
+*Defined in [benchmarkfidlenumarray/benchmarkfidlenumarray_enum_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlenumarray_enum_array.gen.test.fidl;l=8)*
 
 
 

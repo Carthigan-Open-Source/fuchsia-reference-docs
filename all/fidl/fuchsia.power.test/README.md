@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.power.test
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## BatterySimulator {#BatterySimulator}
-*Defined in [fuchsia.power.test/simulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/simulator.fidl;l=55)*
+*Defined in [fuchsia.power.test/simulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/simulator.fidl;l=69)*
 
 <p>Simulator interface for battery simulation</p>
 
@@ -14,7 +16,7 @@
 
 <p>Disconnect the real battery connection</p>
 
-#### Request
+#### Request {#BatterySimulator.DisconnectRealBattery_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -26,13 +28,13 @@
 <p>Gets battery info. This should be called after
 DisconnectRealBattery</p>
 
-#### Request
+#### Request {#BatterySimulator.GetBatteryInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BatterySimulator.GetBatteryInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -46,13 +48,13 @@ DisconnectRealBattery</p>
 
 <p>Gets Simulation State</p>
 
-#### Request
+#### Request {#BatterySimulator.IsSimulating_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BatterySimulator.IsSimulating_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -67,7 +69,7 @@ DisconnectRealBattery</p>
 <p>Reconnect to the real battery
 This should be called after DisconnectRealBattery</p>
 
-#### Request
+#### Request {#BatterySimulator.ReconnectRealBattery_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -79,7 +81,7 @@ This should be called after DisconnectRealBattery</p>
 <p>Sets Battery Percentage. This should be called after
 DisconnectRealBattery</p>
 
-#### Request
+#### Request {#BatterySimulator.SetBatteryPercentage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -96,7 +98,7 @@ DisconnectRealBattery</p>
 <p>Sets Battery Status. This should be called after
 DisconnectRealBattery</p>
 
-#### Request
+#### Request {#BatterySimulator.SetBatteryStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -113,7 +115,7 @@ DisconnectRealBattery</p>
 <p>Sets Charge Source. This should be called after
 DisconnectRealBattery</p>
 
-#### Request
+#### Request {#BatterySimulator.SetChargeSource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -130,7 +132,7 @@ DisconnectRealBattery</p>
 <p>Sets Charge Status. This should be called after
 DisconnectRealBattery</p>
 
-#### Request
+#### Request {#BatterySimulator.SetChargeStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -147,7 +149,7 @@ DisconnectRealBattery</p>
 <p>Sets Level Status. This should be called after
 DisconnectRealBattery</p>
 
-#### Request
+#### Request {#BatterySimulator.SetLevelStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -164,7 +166,7 @@ DisconnectRealBattery</p>
 <p>Sets Time Remaining to full charge / depletion
 This should be called after DisconnectRealBattery</p>
 
-#### Request
+#### Request {#BatterySimulator.SetTimeRemaining_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -177,7 +179,7 @@ This should be called after DisconnectRealBattery</p>
 
 
 ## BatterySimulatorController {#BatterySimulatorController}
-*Defined in [fuchsia.power.test/simulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/simulator.fidl;l=12)*
+*Defined in [fuchsia.power.test/simulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/simulator.fidl;l=10)*
 
 <p>Controller interface to allow modification of battery state.</p>
 
@@ -185,7 +187,7 @@ This should be called after DisconnectRealBattery</p>
 
 <p>Disconnect the real battery connection</p>
 
-#### Request
+#### Request {#BatterySimulatorController.DisconnectRealBattery_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -197,13 +199,13 @@ This should be called after DisconnectRealBattery</p>
 <p>Gets battery info. This should be called after
 DisconnectRealBattery</p>
 
-#### Request
+#### Request {#BatterySimulatorController.GetBatteryInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BatterySimulatorController.GetBatteryInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -217,13 +219,13 @@ DisconnectRealBattery</p>
 
 <p>Gets Simulation State</p>
 
-#### Request
+#### Request {#BatterySimulatorController.IsSimulating_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BatterySimulatorController.IsSimulating_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -238,7 +240,7 @@ DisconnectRealBattery</p>
 <p>Reconnect to the real battery
 This should be called after DisconnectRealBattery</p>
 
-#### Request
+#### Request {#BatterySimulatorController.ReconnectRealBattery_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -250,7 +252,7 @@ This should be called after DisconnectRealBattery</p>
 <p>Sets Battery Percentage. This should be called after
 DisconnectRealBattery</p>
 
-#### Request
+#### Request {#BatterySimulatorController.SetBatteryPercentage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -267,7 +269,7 @@ DisconnectRealBattery</p>
 <p>Sets Battery Status. This should be called after
 DisconnectRealBattery</p>
 
-#### Request
+#### Request {#BatterySimulatorController.SetBatteryStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -284,7 +286,7 @@ DisconnectRealBattery</p>
 <p>Sets Charge Source. This should be called after
 DisconnectRealBattery</p>
 
-#### Request
+#### Request {#BatterySimulatorController.SetChargeSource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -301,7 +303,7 @@ DisconnectRealBattery</p>
 <p>Sets Charge Status. This should be called after
 DisconnectRealBattery</p>
 
-#### Request
+#### Request {#BatterySimulatorController.SetChargeStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -318,7 +320,7 @@ DisconnectRealBattery</p>
 <p>Sets Level Status. This should be called after
 DisconnectRealBattery</p>
 
-#### Request
+#### Request {#BatterySimulatorController.SetLevelStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -335,7 +337,7 @@ DisconnectRealBattery</p>
 <p>Sets Time Remaining to full charge / depletion
 This should be called after DisconnectRealBattery</p>
 
-#### Request
+#### Request {#BatterySimulatorController.SetTimeRemaining_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

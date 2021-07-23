@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.usb.virtual.bus
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## Bus {#Bus}
-*Defined in [fuchsia.hardware.usb.virtual.bus/usb-virtual-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.virtual.bus/usb-virtual-bus.fidl;l=11)*
+*Defined in [fuchsia.hardware.usb.virtual.bus/usb-virtual-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.virtual.bus/usb-virtual-bus.fidl;l=9)*
 
 
 ### Connect {#Bus.Connect}
 
 <p>Simulates a USB connected event.</p>
 
-#### Request
+#### Request {#Bus.Connect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Bus.Connect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -33,13 +35,13 @@
 
 <p>Disables the virtual bus.</p>
 
-#### Request
+#### Request {#Bus.Disable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Bus.Disable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -53,13 +55,13 @@
 
 <p>Simulates a USB connected event.</p>
 
-#### Request
+#### Request {#Bus.Disconnect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Bus.Disconnect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -73,13 +75,13 @@
 
 <p>Enables the virtual bus.</p>
 
-#### Request
+#### Request {#Bus.Enable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Bus.Enable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

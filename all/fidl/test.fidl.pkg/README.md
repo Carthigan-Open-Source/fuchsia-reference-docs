@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # test.fidl.pkg
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Harness {#Harness}
-*Defined in [test.fidl.pkg/test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/tests/pkgdir/pkg-harness/test.test.fidl;l=27)*
+*Defined in [test.fidl.pkg/test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/tests/pkgdir/pkg-harness/test.test.fidl;l=25)*
 
 <p>This protocol can be used to connect to a package.</p>
 
@@ -25,7 +27,7 @@ not writable. For more context, see the package
 <li>error a <code>ConnectError</code> value indicating failure reason.</li>
 </ul>
 
-#### Request
+#### Request {#Harness.ConnectPackage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -41,7 +43,7 @@ not writable. For more context, see the package
         </tr></table>
 
 
-#### Response
+#### Response {#Harness.ConnectPackage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -55,8 +57,8 @@ not writable. For more context, see the package
 
 ## **STRUCTS**
 
-### Harness_ConnectPackage_Response {#Harness_ConnectPackage_Response}
-*Defined in [test.fidl.pkg/test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/tests/pkgdir/pkg-harness/test.test.fidl;l=37)*
+### Harness_ConnectPackage_Response  {#Harness_ConnectPackage_Response data-text="Harness_ConnectPackage_Response"}
+*Defined in [test.fidl.pkg/test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/tests/pkgdir/pkg-harness/test.test.fidl;l=38)*
 
 
 
@@ -68,10 +70,10 @@ not writable. For more context, see the package
 
 ## **ENUMS**
 
-### Backing {#Backing}
+### Backing [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Backing}
 Type: <code>uint32</code>
 
-*Defined in [test.fidl.pkg/test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/tests/pkgdir/pkg-harness/test.test.fidl;l=11)*
+*Defined in [test.fidl.pkg/test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/tests/pkgdir/pkg-harness/test.test.fidl;l=9)*
 
 <p>Packages can either be backed by pkgfs (SWD v1) or pkgdir (SWD v2).</p>
 
@@ -87,10 +89,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ConnectError {#ConnectError}
+### ConnectError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ConnectError}
 Type: <code>uint32</code>
 
-*Defined in [test.fidl.pkg/test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/tests/pkgdir/pkg-harness/test.test.fidl;l=17)*
+*Defined in [test.fidl.pkg/test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/tests/pkgdir/pkg-harness/test.test.fidl;l=15)*
 
 <p>Error codes for <code>ConnectPackage</code>.</p>
 
@@ -114,8 +116,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Harness_ConnectPackage_Result {#Harness_ConnectPackage_Result}
-*Defined in [test.fidl.pkg/test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/tests/pkgdir/pkg-harness/test.test.fidl;l=37)*
+### Harness_ConnectPackage_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Harness_ConnectPackage_Result data-text="Harness_ConnectPackage_Result"}
+*Defined in [test.fidl.pkg/test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/tests/pkgdir/pkg-harness/test.test.fidl;l=38)*
 
 
 <table>

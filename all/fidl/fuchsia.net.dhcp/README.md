@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.net.dhcp
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Client {#Client}
-*Defined in [fuchsia.net.dhcp/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/client.fidl;l=11)*
+*Defined in [fuchsia.net.dhcp/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/client.fidl;l=9)*
 
 <p>Client provides control operations on a DHCP client.</p>
 
@@ -19,13 +21,13 @@ the server end of this protocol's channel will be closed.</p>
 <p>Start returns no other errors currently, but callers should check the error
 value in case new errors are returned in the future.</p>
 
-#### Request
+#### Request {#Client.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Client.Start_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -44,13 +46,13 @@ the server end of this protocol's channel will be closed.</p>
 <p>Stop returns no other errors currently, but callers should check the error
 value in case new errors are returned in the future.</p>
 
-#### Request
+#### Request {#Client.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Client.Stop_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -61,7 +63,7 @@ value in case new errors are returned in the future.</p>
         </tr></table>
 
 ## Server {#Server}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=101)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=100)*
 
 <p>Provides methods for DHCP Server configuration.</p>
 
@@ -75,13 +77,13 @@ which a Server can notify a client that its lease has been cleared.</p>
 <li>error a zx.status indicating the cause of failure.</li>
 </ul>
 
-#### Request
+#### Request {#Server.ClearLeases_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Server.ClearLeases_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -104,7 +106,7 @@ which a Server can notify a client that its lease has been cleared.</p>
 <li>error a zx.status indicating why the value could not be retrieved.</li>
 </ul>
 
-#### Request
+#### Request {#Server.GetOption_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -115,7 +117,7 @@ which a Server can notify a client that its lease has been cleared.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Server.GetOption_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -138,7 +140,7 @@ which a Server can notify a client that its lease has been cleared.</p>
 <li>error a zx.status indicating why the value could not be retrieved.</li>
 </ul>
 
-#### Request
+#### Request {#Server.GetParameter_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -149,7 +151,7 @@ which a Server can notify a client that its lease has been cleared.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Server.GetParameter_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -163,13 +165,13 @@ which a Server can notify a client that its lease has been cleared.</p>
 
 <p>Returns whether or not the server is serving DHCP leases.</p>
 
-#### Request
+#### Request {#Server.IsServing_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Server.IsServing_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -194,13 +196,13 @@ octet code and 256 is the maximum number of such codes.</li>
 <li>error a zx.status indicating the cause of failure.</li>
 </ul>
 
-#### Request
+#### Request {#Server.ListOptions_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Server.ListOptions_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -225,13 +227,13 @@ ListOptions.</li>
 <li>error a zx.status indicating the cause of failure.</li>
 </ul>
 
-#### Request
+#### Request {#Server.ListParameters_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Server.ListParameters_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -249,13 +251,13 @@ take effect immediately.</p>
 <li>error a zx.status indicating the cause of failure.</li>
 </ul>
 
-#### Request
+#### Request {#Server.ResetOptions_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Server.ResetOptions_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -277,13 +279,13 @@ parameter values take effect.</p>
 <li>error a zx.status indicating the cause of failure.</li>
 </ul>
 
-#### Request
+#### Request {#Server.ResetParameters_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Server.ResetParameters_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -305,7 +307,7 @@ argument.</li>
 <li>error a zx.status indicating the cause of failure.</li>
 </ul>
 
-#### Request
+#### Request {#Server.SetOption_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -316,7 +318,7 @@ argument.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Server.SetOption_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -342,7 +344,7 @@ this argument.</li>
 <li>error a zx.status indicating the cause of failure.</li>
 </ul>
 
-#### Request
+#### Request {#Server.SetParameter_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -353,7 +355,7 @@ this argument.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Server.SetParameter_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -371,13 +373,13 @@ this argument.</li>
 already serving, <code>StartServing</code> is a no-op.</p>
 <p>*error a zx.status indicating why the server could not be started.</p>
 
-#### Request
+#### Request {#Server.StartServing_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Server.StartServing_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -395,13 +397,13 @@ already serving, <code>StartServing</code> is a no-op.</p>
 server is stopped.</p>
 <p>If the server is not currently serving, <code>StopServing</code> is a no-op.</p>
 
-#### Request
+#### Request {#Server.StopServing_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Server.StopServing_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -410,8 +412,8 @@ server is stopped.</p>
 
 ## **STRUCTS**
 
-### Client_Start_Response {#Client_Start_Response}
-*Defined in [fuchsia.net.dhcp/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/client.fidl;l=21)*
+### Client_Start_Response  {#Client_Start_Response data-text="Client_Start_Response"}
+*Defined in [fuchsia.net.dhcp/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/client.fidl;l=19)*
 
 
 
@@ -419,8 +421,8 @@ server is stopped.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Client_Stop_Response {#Client_Stop_Response}
-*Defined in [fuchsia.net.dhcp/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/client.fidl;l=32)*
+### Client_Stop_Response  {#Client_Stop_Response data-text="Client_Stop_Response"}
+*Defined in [fuchsia.net.dhcp/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/client.fidl;l=30)*
 
 
 
@@ -428,8 +430,8 @@ server is stopped.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Server_ClearLeases_Response {#Server_ClearLeases_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=205)*
+### Server_ClearLeases_Response  {#Server_ClearLeases_Response data-text="Server_ClearLeases_Response"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=222)*
 
 
 
@@ -437,8 +439,8 @@ server is stopped.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Server_GetOption_Response {#Server_GetOption_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=130)*
+### Server_GetOption_Response  {#Server_GetOption_Response data-text="Server_GetOption_Response"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=133)*
 
 
 
@@ -453,8 +455,8 @@ server is stopped.</p>
         </tr>
 </table>
 
-### Server_GetParameter_Response {#Server_GetParameter_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=137)*
+### Server_GetParameter_Response  {#Server_GetParameter_Response data-text="Server_GetParameter_Response"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=144)*
 
 
 
@@ -469,8 +471,8 @@ server is stopped.</p>
         </tr>
 </table>
 
-### Server_ListOptions_Response {#Server_ListOptions_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=169)*
+### Server_ListOptions_Response  {#Server_ListOptions_Response data-text="Server_ListOptions_Response"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=182)*
 
 
 
@@ -485,8 +487,8 @@ server is stopped.</p>
         </tr>
 </table>
 
-### Server_ListParameters_Response {#Server_ListParameters_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=180)*
+### Server_ListParameters_Response  {#Server_ListParameters_Response data-text="Server_ListParameters_Response"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=195)*
 
 
 
@@ -501,8 +503,8 @@ server is stopped.</p>
         </tr>
 </table>
 
-### Server_ResetOptions_Response {#Server_ResetOptions_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=186)*
+### Server_ResetOptions_Response  {#Server_ResetOptions_Response data-text="Server_ResetOptions_Response"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=203)*
 
 
 
@@ -510,8 +512,8 @@ server is stopped.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Server_ResetParameters_Response {#Server_ResetParameters_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=197)*
+### Server_ResetParameters_Response  {#Server_ResetParameters_Response data-text="Server_ResetParameters_Response"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=214)*
 
 
 
@@ -519,8 +521,8 @@ server is stopped.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Server_SetOption_Response {#Server_SetOption_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=145)*
+### Server_SetOption_Response  {#Server_SetOption_Response data-text="Server_SetOption_Response"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=156)*
 
 
 
@@ -528,8 +530,8 @@ server is stopped.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Server_SetParameter_Response {#Server_SetParameter_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=158)*
+### Server_SetParameter_Response  {#Server_SetParameter_Response data-text="Server_SetParameter_Response"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=171)*
 
 
 
@@ -537,8 +539,8 @@ server is stopped.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Server_StartServing_Response {#Server_StartServing_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=110)*
+### Server_StartServing_Response  {#Server_StartServing_Response data-text="Server_StartServing_Response"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=109)*
 
 
 
@@ -550,10 +552,10 @@ server is stopped.</p>
 
 ## **ENUMS**
 
-### MessageType {#MessageType}
+### MessageType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MessageType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=53)*
+*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=52)*
 
 <p>The type of DHCP message. The DHCP protocol requires that all messages identify
 their type by including the MessageType option. These values are specified
@@ -603,10 +605,10 @@ in https://tools.ietf.org/html/rfc2132#section-9.6.</p>
 </td>
         </tr></table>
 
-### OptionCode {#OptionCode}
+### OptionCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OptionCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=335)*
+*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=334)*
 
 <p>The code of a DHCP option to be retrieved by Server.GetOption(). The code
 values are from https://tools.ietf.org/html/rfc2132 and the enum variants
@@ -880,10 +882,10 @@ have been listed in the order they are presented in the RFC.</p>
             <td></td>
         </tr></table>
 
-### OptionOverloadValue {#OptionOverloadValue}
+### OptionOverloadValue [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OptionOverloadValue}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=28)*
+*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=27)*
 
 <p>A indication of which DHCP message field should be used to store additional options.</p>
 
@@ -906,10 +908,10 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
-### ParameterName {#ParameterName}
+### ParameterName [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ParameterName}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=89)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=88)*
 
 <p>The name of the Parameter to be retrieved by Server.GetParameter().</p>
 
@@ -949,10 +951,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### AddressPool {#AddressPool}
+### AddressPool  {#AddressPool data-text="AddressPool"}
 
 
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=23)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=22)*
 
 <p>The pool of addresses managed by a DHCP server and from which leases are supplied.</p>
 <p>The pool is valid iff all of the following are true:</p>
@@ -999,10 +1001,10 @@ lease to clients.</p>
 </td>
         </tr></table>
 
-### LeaseLength {#LeaseLength}
+### LeaseLength  {#LeaseLength data-text="LeaseLength"}
 
 
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=35)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=34)*
 
 <p>The duration of leases offered by the server.</p>
 
@@ -1029,10 +1031,10 @@ equivalent to the default lease length.</p>
 </td>
         </tr></table>
 
-### StaticAssignment {#StaticAssignment}
+### StaticAssignment  {#StaticAssignment data-text="StaticAssignment"}
 
 
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=45)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=44)*
 
 <p>A static IP address assignment for a host or device on the network managed by Server.</p>
 
@@ -1061,8 +1063,8 @@ equivalent to the default lease length.</p>
 
 ## **UNIONS**
 
-### Client_Start_Result {#Client_Start_Result}
-*Defined in [fuchsia.net.dhcp/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/client.fidl;l=21)*
+### Client_Start_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Client_Start_Result data-text="Client_Start_Result"}
+*Defined in [fuchsia.net.dhcp/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/client.fidl;l=19)*
 
 
 <table>
@@ -1080,8 +1082,8 @@ equivalent to the default lease length.</p>
             <td></td>
         </tr></table>
 
-### Client_Stop_Result {#Client_Stop_Result}
-*Defined in [fuchsia.net.dhcp/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/client.fidl;l=32)*
+### Client_Stop_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Client_Stop_Result data-text="Client_Stop_Result"}
+*Defined in [fuchsia.net.dhcp/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/client.fidl;l=30)*
 
 
 <table>
@@ -1099,8 +1101,8 @@ equivalent to the default lease length.</p>
             <td></td>
         </tr></table>
 
-### Option {#Option}
-*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=88)*
+### Option [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Option data-text="Option"}
+*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=87)*
 
 <p>A generic representation of client configuration parameters and DHCP settings. Options are the
 mechanism by which the DHCP protocol communicates configuration parameters from a repository on
@@ -1630,8 +1632,8 @@ to the Rebinding state.</p>
 </td>
         </tr></table>
 
-### Parameter {#Parameter}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=53)*
+### Parameter [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Parameter data-text="Parameter"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=52)*
 
 <p>The configurable server parameters.</p>
 
@@ -1705,8 +1707,8 @@ selected as generous upper limits.</p>
 </td>
         </tr></table>
 
-### Server_ClearLeases_Result {#Server_ClearLeases_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=205)*
+### Server_ClearLeases_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_ClearLeases_Result data-text="Server_ClearLeases_Result"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=222)*
 
 
 <table>
@@ -1724,8 +1726,8 @@ selected as generous upper limits.</p>
             <td></td>
         </tr></table>
 
-### Server_GetOption_Result {#Server_GetOption_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=130)*
+### Server_GetOption_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_GetOption_Result data-text="Server_GetOption_Result"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=133)*
 
 
 <table>
@@ -1743,8 +1745,8 @@ selected as generous upper limits.</p>
             <td></td>
         </tr></table>
 
-### Server_GetParameter_Result {#Server_GetParameter_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=137)*
+### Server_GetParameter_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_GetParameter_Result data-text="Server_GetParameter_Result"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=144)*
 
 
 <table>
@@ -1762,8 +1764,8 @@ selected as generous upper limits.</p>
             <td></td>
         </tr></table>
 
-### Server_ListOptions_Result {#Server_ListOptions_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=169)*
+### Server_ListOptions_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_ListOptions_Result data-text="Server_ListOptions_Result"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=182)*
 
 
 <table>
@@ -1781,8 +1783,8 @@ selected as generous upper limits.</p>
             <td></td>
         </tr></table>
 
-### Server_ListParameters_Result {#Server_ListParameters_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=180)*
+### Server_ListParameters_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_ListParameters_Result data-text="Server_ListParameters_Result"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=195)*
 
 
 <table>
@@ -1800,8 +1802,8 @@ selected as generous upper limits.</p>
             <td></td>
         </tr></table>
 
-### Server_ResetOptions_Result {#Server_ResetOptions_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=186)*
+### Server_ResetOptions_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_ResetOptions_Result data-text="Server_ResetOptions_Result"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=203)*
 
 
 <table>
@@ -1819,8 +1821,8 @@ selected as generous upper limits.</p>
             <td></td>
         </tr></table>
 
-### Server_ResetParameters_Result {#Server_ResetParameters_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=197)*
+### Server_ResetParameters_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_ResetParameters_Result data-text="Server_ResetParameters_Result"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=214)*
 
 
 <table>
@@ -1838,8 +1840,8 @@ selected as generous upper limits.</p>
             <td></td>
         </tr></table>
 
-### Server_SetOption_Result {#Server_SetOption_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=145)*
+### Server_SetOption_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_SetOption_Result data-text="Server_SetOption_Result"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=156)*
 
 
 <table>
@@ -1857,8 +1859,8 @@ selected as generous upper limits.</p>
             <td></td>
         </tr></table>
 
-### Server_SetParameter_Result {#Server_SetParameter_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=158)*
+### Server_SetParameter_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_SetParameter_Result data-text="Server_SetParameter_Result"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=171)*
 
 
 <table>
@@ -1876,8 +1878,8 @@ selected as generous upper limits.</p>
             <td></td>
         </tr></table>
 
-### Server_StartServing_Result {#Server_StartServing_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=110)*
+### Server_StartServing_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_StartServing_Result data-text="Server_StartServing_Result"}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=109)*
 
 
 <table>
@@ -1899,10 +1901,10 @@ selected as generous upper limits.</p>
 
 ## **BITS**
 
-### NodeTypes {#NodeTypes}
+### NodeTypes [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#NodeTypes}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=39)*
+*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=38)*
 
 <p>A NetBIOS over TCP/IP node type as defined in RFC 1001/1002. This bitflag is for use with the
 NetBiosOverTcpipNodeType option.</p>
@@ -1939,7 +1941,7 @@ NetBiosOverTcpipNodeType option.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Addresses">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=17">Addresses</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=16">Addresses</a></td>
             <td>
                 <code>vector</code>[<code>63</code>]</td>
             <td><p>A list of IP addresses. The vector bounds of this list are MAX_OPTION_LEN /
@@ -1948,7 +1950,7 @@ for a DHCP option as defined in https://tools.ietf.org/html/rfc2132#section-2:
 &quot;All other options are variable-length with a length octet following the tag octet.&quot;</p>
 </td>
         </tr><tr id="AsciiString">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=25">AsciiString</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=24">AsciiString</a></td>
             <td>
                 <code>string</code>[<code>255</code>]</td>
             <td><p>An ASCII string with a length limit of 255. All DHCP Option values must have
@@ -1959,7 +1961,7 @@ characters be sent in a <code>AsciiString</code> to Server, Server will close th
 the client.</p>
 </td>
         </tr><tr id="Duration">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=12">Duration</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=11">Duration</a></td>
             <td>
                 <code>uint32</code></td>
             <td><p>A DHCP duration value, in seconds. As specified in

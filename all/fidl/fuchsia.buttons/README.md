@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.buttons
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Buttons {#Buttons}
-*Defined in [fuchsia.buttons/buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/buttons.fidl;l=25)*
+*Defined in [fuchsia.buttons/buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/buttons.fidl;l=23)*
 
 <p>Protocol for other devices to get the state of buttons and register for
 notifications of state change.</p>
@@ -17,7 +19,7 @@ notifications of state change.</p>
 <code>type</code> : Button type.
 @Returns: <code>pressed</code> : True if button is pressed.</p>
 
-#### Request
+#### Request {#Buttons.GetState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -28,7 +30,7 @@ notifications of state change.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Buttons.GetState_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -46,7 +48,7 @@ notifications of state change.</p>
 
 
 
-#### Response
+#### Response {#Buttons.OnNotify_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -71,7 +73,7 @@ the state of the VOLUME_UP button changes. Types not listed
 in subsequent calls are removed.
 @Returns: <code>status</code> : ZX_OK if succeeds.</p>
 
-#### Request
+#### Request {#Buttons.RegisterNotify_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -82,7 +84,7 @@ in subsequent calls are removed.
         </tr></table>
 
 
-#### Response
+#### Response {#Buttons.RegisterNotify_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -96,8 +98,8 @@ in subsequent calls are removed.
 
 ## **STRUCTS**
 
-### Buttons_RegisterNotify_Response {#Buttons_RegisterNotify_Response}
-*Defined in [fuchsia.buttons/buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/buttons.fidl;l=38)*
+### Buttons_RegisterNotify_Response  {#Buttons_RegisterNotify_Response data-text="Buttons_RegisterNotify_Response"}
+*Defined in [fuchsia.buttons/buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/buttons.fidl;l=42)*
 
 
 
@@ -109,10 +111,10 @@ in subsequent calls are removed.
 
 ## **ENUMS**
 
-### ButtonType {#ButtonType}
+### ButtonType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ButtonType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.buttons/buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/buttons.fidl;l=10)*
+*Defined in [fuchsia.buttons/buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/buttons.fidl;l=8)*
 
 <p>ButtonType should the same as BUTTONS_ID_... in metadata/buttons.h</p>
 
@@ -162,8 +164,8 @@ Type: <code>uint8</code>
 
 ## **UNIONS**
 
-### Buttons_RegisterNotify_Result {#Buttons_RegisterNotify_Result}
-*Defined in [fuchsia.buttons/buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/buttons.fidl;l=38)*
+### Buttons_RegisterNotify_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Buttons_RegisterNotify_Result data-text="Buttons_RegisterNotify_Result"}
+*Defined in [fuchsia.buttons/buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/buttons.fidl;l=42)*
 
 
 <table>

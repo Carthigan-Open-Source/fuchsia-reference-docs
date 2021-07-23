@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # test.focus
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ResponseListener {#ResponseListener}
-*Defined in [test.focus/response_listener.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/tests/integration_input_tests/focus/response_listener.test.fidl;l=21)*
+*Defined in [test.focus/response_listener.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/tests/integration_input_tests/focus/response_listener.test.fidl;l=19)*
 
 <p>A test-specific scheme to gather signal from  the client-under-test.</p>
 
@@ -14,7 +16,7 @@
 
 <p>Notify the test that client-under-test has received expected input.</p>
 
-#### Request
+#### Request {#ResponseListener.Respond_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -36,10 +38,10 @@
 
 ## **TABLES**
 
-### Data {#Data}
+### Data  {#Data data-text="Data"}
 
 
-*Defined in [test.focus/response_listener.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/tests/integration_input_tests/focus/response_listener.test.fidl;l=11)*
+*Defined in [test.focus/response_listener.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/tests/integration_input_tests/focus/response_listener.test.fidl;l=9)*
 
 <p>A set of focus-related data that is returned to the test for verification.</p>
 

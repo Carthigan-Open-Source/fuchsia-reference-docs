@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.location.position
@@ -7,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## EmergencyProvider {#EmergencyProvider}
-*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.position/position.fidl;l=43)*
+*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.position/position.fidl;l=41)*
 
 <p>Provides access to position data for emergency purposes. Implementations
 of this service are expected to be subject to different power and privacy
@@ -17,13 +19,13 @@ controls than more general location services.</p>
 
 <p>Returns the current position, if available.</p>
 
-#### Request
+#### Request {#EmergencyProvider.GetCurrent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#EmergencyProvider.GetCurrent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -37,8 +39,8 @@ controls than more general location services.</p>
 
 ## **STRUCTS**
 
-### EmergencyProvider_GetCurrent_Response {#EmergencyProvider_GetCurrent_Response}
-*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.position/position.fidl;l=45)*
+### EmergencyProvider_GetCurrent_Response  {#EmergencyProvider_GetCurrent_Response data-text="EmergencyProvider_GetCurrent_Response"}
+*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.position/position.fidl;l=43)*
 
 
 
@@ -53,8 +55,8 @@ controls than more general location services.</p>
         </tr>
 </table>
 
-### Position {#Position}
-*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.position/position.fidl;l=20)*
+### Position  {#Position data-text="Position"}
+*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.position/position.fidl;l=18)*
 
 <p>Describes a position on Earth.</p>
 <p>A fully-specified position includes latitude and longitude,
@@ -96,10 +98,10 @@ within <code>extras</code>.</p>
 
 ## **TABLES**
 
-### PositionExtras {#PositionExtras}
+### PositionExtras  {#PositionExtras data-text="PositionExtras"}
 
 
-*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.position/position.fidl;l=34)*
+*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.position/position.fidl;l=32)*
 
 <p>Extra information about a position on Earth.</p>
 <p>The radius of accuracy may incorporate any sources of
@@ -131,8 +133,8 @@ motion compensation.</p>
 
 ## **UNIONS**
 
-### EmergencyProvider_GetCurrent_Result {#EmergencyProvider_GetCurrent_Result}
-*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.position/position.fidl;l=45)*
+### EmergencyProvider_GetCurrent_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#EmergencyProvider_GetCurrent_Result data-text="EmergencyProvider_GetCurrent_Result"}
+*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.position/position.fidl;l=43)*
 
 
 <table>

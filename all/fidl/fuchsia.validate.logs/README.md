@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.validate.logs
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## EncodingPuppet {#EncodingPuppet}
-*Defined in [fuchsia.validate.logs/validate_logs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/encoding/fidl/validate_logs.test.fidl;l=16)*
+*Defined in [fuchsia.validate.logs/validate_logs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/encoding/fidl/validate_logs.test.fidl;l=14)*
 
 
 ### Encode {#EncodingPuppet.Encode}
@@ -14,7 +16,7 @@
 <p>Log takes a record and converts it into a buffer.
 Returns an error if record contains unsupported type</p>
 
-#### Request
+#### Request {#EncodingPuppet.Encode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -25,7 +27,7 @@ Returns an error if record contains unsupported type</p>
         </tr></table>
 
 
-#### Response
+#### Response {#EncodingPuppet.Encode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -36,14 +38,14 @@ Returns an error if record contains unsupported type</p>
         </tr></table>
 
 ## LogSinkPuppet {#LogSinkPuppet}
-*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=41)*
+*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=39)*
 
 
 ### EmitLog {#LogSinkPuppet.EmitLog}
 
 <p>Logs a record.</p>
 
-#### Request
+#### Request {#LogSinkPuppet.EmitLog_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -54,7 +56,7 @@ Returns an error if record contains unsupported type</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LogSinkPuppet.EmitLog_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -63,7 +65,7 @@ Returns an error if record contains unsupported type</p>
 
 <p>Logs a printf record.</p>
 
-#### Request
+#### Request {#LogSinkPuppet.EmitPrintfLog_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -74,7 +76,7 @@ Returns an error if record contains unsupported type</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LogSinkPuppet.EmitPrintfLog_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -83,13 +85,13 @@ Returns an error if record contains unsupported type</p>
 
 <p>Returns the information the puppet knows about itself.</p>
 
-#### Request
+#### Request {#LogSinkPuppet.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#LogSinkPuppet.GetInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -103,13 +105,13 @@ Returns an error if record contains unsupported type</p>
 
 <p>Disables the interest listener</p>
 
-#### Request
+#### Request {#LogSinkPuppet.StopInterestListener_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#LogSinkPuppet.StopInterestListener_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -118,7 +120,7 @@ Returns an error if record contains unsupported type</p>
 
 ## **STRUCTS**
 
-### EncodingPuppet_Encode_Response {#EncodingPuppet_Encode_Response}
+### EncodingPuppet_Encode_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EncodingPuppet_Encode_Response data-text="EncodingPuppet_Encode_Response"}
 *Defined in [fuchsia.validate.logs/validate_logs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/encoding/fidl/validate_logs.test.fidl;l=19)*
 
 
@@ -134,8 +136,8 @@ Returns an error if record contains unsupported type</p>
         </tr>
 </table>
 
-### PrintfRecordSpec {#PrintfRecordSpec}
-*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=34)*
+### PrintfRecordSpec  {#PrintfRecordSpec data-text="PrintfRecordSpec"}
+*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=32)*
 
 
 
@@ -164,8 +166,8 @@ Returns an error if record contains unsupported type</p>
         </tr>
 </table>
 
-### PuppetInfo {#PuppetInfo}
-*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=15)*
+### PuppetInfo  {#PuppetInfo data-text="PuppetInfo"}
+*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=13)*
 
 
 
@@ -194,8 +196,8 @@ Returns an error if record contains unsupported type</p>
         </tr>
 </table>
 
-### RecordSpec {#RecordSpec}
-*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=28)*
+### RecordSpec  {#RecordSpec data-text="RecordSpec"}
+*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=26)*
 
 
 
@@ -228,10 +230,10 @@ Returns an error if record contains unsupported type</p>
 
 ## **ENUMS**
 
-### PuppetError {#PuppetError}
+### PuppetError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PuppetError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.validate.logs/validate_logs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/encoding/fidl/validate_logs.test.fidl;l=11)*
+*Defined in [fuchsia.validate.logs/validate_logs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/encoding/fidl/validate_logs.test.fidl;l=9)*
 
 
 
@@ -248,7 +250,7 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### EncodingPuppet_Encode_Result {#EncodingPuppet_Encode_Result}
+### EncodingPuppet_Encode_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EncodingPuppet_Encode_Result data-text="EncodingPuppet_Encode_Result"}
 *Defined in [fuchsia.validate.logs/validate_logs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/encoding/fidl/validate_logs.test.fidl;l=19)*
 
 
@@ -267,8 +269,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### PrintfValue {#PrintfValue}
-*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=21)*
+### PrintfValue [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PrintfValue data-text="PrintfValue"}
+*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=19)*
 
 
 <table>
@@ -306,7 +308,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ARG_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=13">MAX_ARG_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=11">MAX_ARG_NAME_LENGTH</a></td>
             <td>
                     <code>256</code>
                 </td>

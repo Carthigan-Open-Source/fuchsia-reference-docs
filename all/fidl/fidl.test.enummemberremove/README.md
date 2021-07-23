@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.enummemberremove
@@ -9,10 +11,10 @@
 
 ## **ENUMS**
 
-### Color {#Color}
+### Color [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Color}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.enummemberremove/step_00_before.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/enum-member-remove/fidl/step_00_before.test.fidl;l=8)*
+*Defined in [fidl.test.enummemberremove/step_00_before.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/enum-member-remove/fidl/step_00_before.test.fidl;l=7)*
 
 
 
@@ -31,10 +33,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Color {#Color}
+### Color [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Color}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.enummemberremove/step_02_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/enum-member-remove/fidl/step_02_after.test.fidl;l=8)*
+*Defined in [fidl.test.enummemberremove/step_02_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/enum-member-remove/fidl/step_02_after.test.fidl;l=7)*
 
 
 

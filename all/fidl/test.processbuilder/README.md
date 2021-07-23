@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # test.processbuilder
@@ -6,19 +8,19 @@
 ## **PROTOCOLS**
 
 ## Util {#Util}
-*Defined in [test.processbuilder/test_util.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/process_builder/test_util.test.fidl;l=14)*
+*Defined in [test.processbuilder/test_util.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/process_builder/test_util.test.fidl;l=12)*
 
 
 ### DumpNamespace {#Util.DumpNamespace}
 
 
-#### Request
+#### Request {#Util.DumpNamespace_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Util.DumpNamespace_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -31,13 +33,13 @@
 ### GetArgumentCount {#Util.GetArgumentCount}
 
 
-#### Request
+#### Request {#Util.GetArgumentCount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Util.GetArgumentCount_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -50,13 +52,13 @@
 ### GetArguments {#Util.GetArguments}
 
 
-#### Request
+#### Request {#Util.GetArguments_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Util.GetArguments_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -69,13 +71,13 @@
 ### GetEnvironment {#Util.GetEnvironment}
 
 
-#### Request
+#### Request {#Util.GetEnvironment_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Util.GetEnvironment_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -88,13 +90,13 @@
 ### GetEnvironmentCount {#Util.GetEnvironmentCount}
 
 
-#### Request
+#### Request {#Util.GetEnvironmentCount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Util.GetEnvironmentCount_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -107,13 +109,13 @@
 ### GetLifecycleKoid {#Util.GetLifecycleKoid}
 
 
-#### Request
+#### Request {#Util.GetLifecycleKoid_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Util.GetLifecycleKoid_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -126,7 +128,7 @@
 ### ReadFile {#Util.ReadFile}
 
 
-#### Request
+#### Request {#Util.ReadFile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -137,7 +139,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Util.ReadFile_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -151,8 +153,8 @@
 
 ## **STRUCTS**
 
-### EnvVar {#EnvVar}
-*Defined in [test.processbuilder/test_util.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/process_builder/test_util.test.fidl;l=8)*
+### EnvVar  {#EnvVar data-text="EnvVar"}
+*Defined in [test.processbuilder/test_util.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/process_builder/test_util.test.fidl;l=6)*
 
 
 

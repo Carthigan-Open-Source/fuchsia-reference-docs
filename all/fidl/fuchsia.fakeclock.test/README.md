@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.fakeclock.test
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Example {#Example}
-*Defined in [fuchsia.fakeclock.test/fakeclock.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/examples/fidl/fakeclock.test.fidl;l=11)*
+*Defined in [fuchsia.fakeclock.test/fakeclock.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/examples/fidl/fakeclock.test.fidl;l=9)*
 
 <p>An example protocol for demonstrating fake time.</p>
 
@@ -14,13 +16,13 @@
 
 <p>Gets the current monotonic time.</p>
 
-#### Request
+#### Request {#Example.GetMonotonic_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Example.GetMonotonic_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,7 +36,7 @@
 
 <p>Wait for <code>duration</code> time, then return.</p>
 
-#### Request
+#### Request {#Example.WaitFor_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -45,7 +47,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Example.WaitFor_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -54,7 +56,7 @@
 
 <p>Wait until the given absolute time, then return.</p>
 
-#### Request
+#### Request {#Example.WaitUntil_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -65,7 +67,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Example.WaitUntil_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>

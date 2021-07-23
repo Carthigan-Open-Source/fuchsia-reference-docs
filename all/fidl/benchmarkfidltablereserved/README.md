@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # benchmarkfidltablereserved
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### TableReserved16Struct {#TableReserved16Struct}
-*Defined in [benchmarkfidltablereserved/benchmarkfidltablereserved_table_reserved.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltablereserved_table_reserved.gen.test.fidl;l=10)*
+### TableReserved16Struct  {#TableReserved16Struct data-text="TableReserved16Struct"}
+*Defined in [benchmarkfidltablereserved/benchmarkfidltablereserved_table_reserved.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltablereserved_table_reserved.gen.test.fidl;l=8)*
 
 
 
@@ -23,8 +25,8 @@
         </tr>
 </table>
 
-### TableReserved256Struct {#TableReserved256Struct}
-*Defined in [benchmarkfidltablereserved/benchmarkfidltablereserved_table_reserved.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltablereserved_table_reserved.gen.test.fidl;l=34)*
+### TableReserved256Struct  {#TableReserved256Struct data-text="TableReserved256Struct"}
+*Defined in [benchmarkfidltablereserved/benchmarkfidltablereserved_table_reserved.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltablereserved_table_reserved.gen.test.fidl;l=32)*
 
 
 
@@ -45,10 +47,10 @@
 
 ## **TABLES**
 
-### TableReserved16 {#TableReserved16}
+### TableReserved16  {#TableReserved16 data-text="TableReserved16"}
 
 
-*Defined in [benchmarkfidltablereserved/benchmarkfidltablereserved_table_reserved.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltablereserved_table_reserved.gen.test.fidl;l=14)*
+*Defined in [benchmarkfidltablereserved/benchmarkfidltablereserved_table_reserved.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltablereserved_table_reserved.gen.test.fidl;l=12)*
 
 
 
@@ -168,10 +170,10 @@
             <td></td>
         </tr></table>
 
-### TableReserved256 {#TableReserved256}
+### TableReserved256  {#TableReserved256 data-text="TableReserved256"}
 
 
-*Defined in [benchmarkfidltablereserved/benchmarkfidltablereserved_table_reserved.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltablereserved_table_reserved.gen.test.fidl;l=38)*
+*Defined in [benchmarkfidltablereserved/benchmarkfidltablereserved_table_reserved.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltablereserved_table_reserved.gen.test.fidl;l=36)*
 
 
 

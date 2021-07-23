@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.gpu.clock
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Clock {#Clock}
-*Defined in [fuchsia.hardware.gpu.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpu.clock/clock.fidl;l=11)*
+*Defined in [fuchsia.hardware.gpu.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpu.clock/clock.fidl;l=9)*
 
 
 ### SetFrequencySource {#Clock.SetFrequencySource}
 
 
-#### Request
+#### Request {#Clock.SetFrequencySource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Clock.SetFrequencySource_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

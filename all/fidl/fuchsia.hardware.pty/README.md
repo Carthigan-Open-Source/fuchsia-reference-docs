@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.pty
@@ -14,7 +16,7 @@ Controlling PTY.</p>
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.pty/pty.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=42)*
+*Defined in [fuchsia.hardware.pty/pty.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=39)*
 
 
 ### AdvisoryLock {#Device.AdvisoryLock}
@@ -41,7 +43,7 @@ example, another connection might hold a conflicting lock type.</li>
 to acquire the given type of lock.</li>
 </ul>
 
-#### Request
+#### Request {#Device.AdvisoryLock_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -52,7 +54,7 @@ to acquire the given type of lock.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.AdvisoryLock_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -82,7 +84,7 @@ Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
 
-#### Request
+#### Request {#Device.Clone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -104,13 +106,13 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Device.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.Close_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -125,7 +127,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <h2>allowed on Client PTYs</h2>
 <p>Clear and/or Set PTY Features</p>
 
-#### Request
+#### Request {#Device.ClrSetFeature_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -141,7 +143,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
         </tr></table>
 
 
-#### Response
+#### Response {#Device.ClrSetFeature_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -162,13 +164,13 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Device.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.Describe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -183,13 +185,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Device.GetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetAttr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -215,7 +217,7 @@ requested access rights.</p>
 <li><code>OPEN_RIGHT_READABLE</code> if <code>flags</code> includes <code>VMO_FLAG_READ</code> or <code>VMO_FLAG_EXEC</code>.</li>
 </ul>
 
-#### Request
+#### Request {#Device.GetBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -226,7 +228,7 @@ requested access rights.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.GetBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -246,13 +248,13 @@ requested access rights.</p>
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Device.GetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -271,13 +273,13 @@ requested access rights.</p>
 
 <p>Obtain the window size (in character cells)</p>
 
-#### Request
+#### Request {#Device.GetWindowSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetWindowSize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -298,7 +300,7 @@ requested access rights.</p>
 <p>Select which Client PTY receives input.
 Reads will simply block on non-active PTYs.</p>
 
-#### Request
+#### Request {#Device.MakeActive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -309,7 +311,7 @@ Reads will simply block on non-active PTYs.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.MakeActive_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -326,13 +328,13 @@ Reads will simply block on non-active PTYs.</p>
 This method has the same functionality as GetFlags for File and is
 meant as an in-progress replacement.</p>
 
-#### Request
+#### Request {#Device.NodeGetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.NodeGetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -358,7 +360,7 @@ Supported flags which can be turned on / off:</p>
 This method has the same functionality as SetFlags for File and is
 meant as an in-progress replacement.</p>
 
-#### Request
+#### Request {#Device.NodeSetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -369,7 +371,7 @@ meant as an in-progress replacement.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.NodeSetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -388,7 +390,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-#### Response
+#### Response {#Device.OnOpen_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -415,7 +417,7 @@ current device is not a controlling client, <code>ZX_ERR_ACCESS_DENIED</code> wi
 returned. If <code>id</code> is not unique, <code>ZX_ERR_INVALID_ARGS</code> will be returned.
 Otherwise the status code from <code>device_add</code> is passed on.</p>
 
-#### Request
+#### Request {#Device.OpenClient_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -431,7 +433,7 @@ Otherwise the status code from <code>device_add</code> is passed on.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.OpenClient_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -448,7 +450,7 @@ The seek offset is moved forward by the number of bytes read.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#Device.Read_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -459,7 +461,7 @@ The seek offset is moved forward by the number of bytes read.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.Read_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -481,7 +483,7 @@ Does not affect the seek offset.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#Device.ReadAt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -497,7 +499,7 @@ Does not affect the seek offset.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.ReadAt_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -516,13 +518,13 @@ Does not affect the seek offset.</p>
 
 <p>Returns pending OOB events, simultaneously clearing them</p>
 
-#### Request
+#### Request {#Device.ReadEvents_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.ReadEvents_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -543,7 +545,7 @@ Does not affect the seek offset.</p>
 occur.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Device.Seek_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -559,7 +561,7 @@ occur.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.Seek_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -581,7 +583,7 @@ occur.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#Device.SetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -597,7 +599,7 @@ occur.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SetAttr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -616,7 +618,7 @@ Supported flags which can be turned on / off:</p>
 </ul>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Device.SetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -627,7 +629,7 @@ Supported flags which can be turned on / off:</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -642,7 +644,7 @@ Supported flags which can be turned on / off:</p>
 <h2>allowed on the Server PTY</h2>
 <p>Sets the window size</p>
 
-#### Request
+#### Request {#Device.SetWindowSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -653,7 +655,7 @@ Supported flags which can be turned on / off:</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SetWindowSize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -668,13 +670,13 @@ Supported flags which can be turned on / off:</p>
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Device.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.Sync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -690,7 +692,7 @@ Supported flags which can be turned on / off:</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#Device.Truncate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -701,7 +703,7 @@ Supported flags which can be turned on / off:</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.Truncate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -718,7 +720,7 @@ The seek offset is moved forward by the number of bytes written.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#Device.Write_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -729,7 +731,7 @@ The seek offset is moved forward by the number of bytes written.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.Write_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -751,7 +753,7 @@ Does not affect the seek offset.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#Device.WriteAt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -767,7 +769,7 @@ Does not affect the seek offset.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.WriteAt_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -786,8 +788,8 @@ Does not affect the seek offset.</p>
 
 ## **STRUCTS**
 
-### WindowSize {#WindowSize}
-*Defined in [fuchsia.hardware.pty/pty.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=24)*
+### WindowSize  {#WindowSize data-text="WindowSize"}
+*Defined in [fuchsia.hardware.pty/pty.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=22)*
 
 
 
@@ -823,7 +825,7 @@ Does not affect the seek offset.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="EVENT_HANGUP">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=30">EVENT_HANGUP</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=28">EVENT_HANGUP</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -832,7 +834,7 @@ Does not affect the seek offset.</p>
 </td>
         </tr>
     <tr id="EVENT_INTERRUPT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=32">EVENT_INTERRUPT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=30">EVENT_INTERRUPT</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -841,7 +843,7 @@ Does not affect the seek offset.</p>
 </td>
         </tr>
     <tr id="EVENT_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=36">EVENT_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=34">EVENT_MASK</a></td>
             <td>
                     <code>7</code>
                 </td>
@@ -850,7 +852,7 @@ Does not affect the seek offset.</p>
 </td>
         </tr>
     <tr id="EVENT_SUSPEND">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=34">EVENT_SUSPEND</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=32">EVENT_SUSPEND</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -859,7 +861,7 @@ Does not affect the seek offset.</p>
 </td>
         </tr>
     <tr id="FEATURE_RAW">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=22">FEATURE_RAW</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=20">FEATURE_RAW</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -869,7 +871,7 @@ Instead the character is read from the read() input path.</p>
 </td>
         </tr>
     <tr id="SIGNAL_EVENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=39">SIGNAL_EVENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=37">SIGNAL_EVENT</a></td>
             <td>
                     <code>33554432</code>
                 </td>

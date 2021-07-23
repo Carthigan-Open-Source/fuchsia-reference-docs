@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.wlan.ieee80211
@@ -9,10 +11,10 @@
 
 ## **ENUMS**
 
-### ReasonCode {#ReasonCode}
+### ReasonCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ReasonCode}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.wlan.ieee80211/reason_code.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/reason_code.fidl;l=10)*
+*Defined in [fuchsia.wlan.ieee80211/reason_code.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/reason_code.fidl;l=8)*
 
 <p>802.11 reason codes.  These values are common throughout the standard.
 IEEE Std 802.11-2016, 9.4.1.7, Table 9-45</p>
@@ -292,10 +294,10 @@ IEEE Std 802.11-2016, 9.4.1.7, Table 9-45</p>
             <td></td>
         </tr></table>
 
-### StatusCode {#StatusCode}
+### StatusCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StatusCode}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.wlan.ieee80211/status_code.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/status_code.fidl;l=10)*
+*Defined in [fuchsia.wlan.ieee80211/status_code.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/status_code.fidl;l=8)*
 
 <p>802.11 status codes.  These values are common throughout the standard.
 IEEE Std 802.11-2016, 9.4.1.9, Table 9-46</p>
@@ -705,7 +707,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_MESH_ID_BYTE_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=17">MAX_MESH_ID_BYTE_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=15">MAX_MESH_ID_BYTE_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -714,7 +716,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 </td>
         </tr>
     <tr id="MAX_SSID_BYTE_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=14">MAX_SSID_BYTE_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=12">MAX_SSID_BYTE_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>

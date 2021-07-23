@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.posix
@@ -9,10 +11,10 @@
 
 ## **ENUMS**
 
-### Errno {#Errno}
+### Errno [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Errno}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.posix/error.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix/error.fidl;l=11)*
+*Defined in [fuchsia.posix/error.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix/error.fidl;l=9)*
 
 <p>POSIX style errnos.</p>
 <p>See https://pubs.opengroup.org/onlinepubs/9699919799/basedefs/errno.h.html for more information.</p>
@@ -557,19 +559,19 @@ Type: <code>int32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="EDEADLOCK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix/error.fidl;l=151">EDEADLOCK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix/error.fidl;l=149">EDEADLOCK</a></td>
             
             <td><p><code>EDEADLOCK</code> is aliased to <code>EDEADLK</code>.</p>
 </td>
         </tr>
     <tr id="ENOTSUP">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix/error.fidl;l=153">ENOTSUP</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix/error.fidl;l=151">ENOTSUP</a></td>
             
             <td><p><code>ENOTSUP</code> is aliased to <code>EOPNOTSUPP</code>.</p>
 </td>
         </tr>
     <tr id="EWOULDBLOCK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix/error.fidl;l=149">EWOULDBLOCK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix/error.fidl;l=147">EWOULDBLOCK</a></td>
             
             <td><p><code>EWOULDBLOCK</code> is aliased to <code>EAGAIN</code>.</p>
 </td>

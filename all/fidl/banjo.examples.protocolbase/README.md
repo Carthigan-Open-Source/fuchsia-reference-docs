@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.protocolbase
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## AsyncBase {#AsyncBase}
-*Defined in [banjo.examples.protocolbase/protocolbase.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolbase.test.fidl;l=24)*
+*Defined in [banjo.examples.protocolbase/protocolbase.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolbase.test.fidl;l=69)*
 
 
 ### Duration {#AsyncBase.Duration}
 
 
-#### Request
+#### Request {#AsyncBase.Duration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncBase.Duration_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -41,7 +43,7 @@
 ### Gpaddr {#AsyncBase.Gpaddr}
 
 
-#### Request
+#### Request {#AsyncBase.Gpaddr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -52,7 +54,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncBase.Gpaddr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -70,7 +72,7 @@
 ### Koid {#AsyncBase.Koid}
 
 
-#### Request
+#### Request {#AsyncBase.Koid_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -81,7 +83,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncBase.Koid_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -99,7 +101,7 @@
 ### Off {#AsyncBase.Off}
 
 
-#### Request
+#### Request {#AsyncBase.Off_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -110,7 +112,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncBase.Off_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -128,7 +130,7 @@
 ### Paddr {#AsyncBase.Paddr}
 
 
-#### Request
+#### Request {#AsyncBase.Paddr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -139,7 +141,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncBase.Paddr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -157,7 +159,7 @@
 ### Paddr32 {#AsyncBase.Paddr32}
 
 
-#### Request
+#### Request {#AsyncBase.Paddr32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -168,7 +170,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncBase.Paddr32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -186,7 +188,7 @@
 ### Status {#AsyncBase.Status}
 
 
-#### Request
+#### Request {#AsyncBase.Status_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -197,7 +199,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncBase.Status_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -215,7 +217,7 @@
 ### Time {#AsyncBase.Time}
 
 
-#### Request
+#### Request {#AsyncBase.Time_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -226,7 +228,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncBase.Time_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -244,7 +246,7 @@
 ### Vaddr {#AsyncBase.Vaddr}
 
 
-#### Request
+#### Request {#AsyncBase.Vaddr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -255,7 +257,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncBase.Vaddr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -271,13 +273,13 @@
         </tr></table>
 
 ## SynchronousBase {#SynchronousBase}
-*Defined in [banjo.examples.protocolbase/protocolbase.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolbase.test.fidl;l=11)*
+*Defined in [banjo.examples.protocolbase/protocolbase.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolbase.test.fidl;l=10)*
 
 
 ### Duration {#SynchronousBase.Duration}
 
 
-#### Request
+#### Request {#SynchronousBase.Duration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -288,7 +290,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousBase.Duration_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -306,7 +308,7 @@
 ### Gpaddr {#SynchronousBase.Gpaddr}
 
 
-#### Request
+#### Request {#SynchronousBase.Gpaddr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -317,7 +319,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousBase.Gpaddr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -335,7 +337,7 @@
 ### Koid {#SynchronousBase.Koid}
 
 
-#### Request
+#### Request {#SynchronousBase.Koid_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -346,7 +348,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousBase.Koid_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -364,7 +366,7 @@
 ### Off {#SynchronousBase.Off}
 
 
-#### Request
+#### Request {#SynchronousBase.Off_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -375,7 +377,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousBase.Off_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -393,7 +395,7 @@
 ### Paddr {#SynchronousBase.Paddr}
 
 
-#### Request
+#### Request {#SynchronousBase.Paddr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -404,7 +406,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousBase.Paddr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -422,7 +424,7 @@
 ### Paddr32 {#SynchronousBase.Paddr32}
 
 
-#### Request
+#### Request {#SynchronousBase.Paddr32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -433,7 +435,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousBase.Paddr32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -451,7 +453,7 @@
 ### Status {#SynchronousBase.Status}
 
 
-#### Request
+#### Request {#SynchronousBase.Status_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -462,7 +464,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousBase.Status_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -480,7 +482,7 @@
 ### Time {#SynchronousBase.Time}
 
 
-#### Request
+#### Request {#SynchronousBase.Time_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -491,7 +493,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousBase.Time_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -509,7 +511,7 @@
 ### Vaddr {#SynchronousBase.Vaddr}
 
 
-#### Request
+#### Request {#SynchronousBase.Vaddr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -520,7 +522,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousBase.Vaddr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -536,13 +538,13 @@
         </tr></table>
 
 ## WrongTransport {#WrongTransport}
-*Defined in [banjo.examples.protocolbase/protocolbase.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolbase.test.fidl;l=45)*
+*Defined in [banjo.examples.protocolbase/protocolbase.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolbase.test.fidl;l=135)*
 
 
 ### Duration {#WrongTransport.Duration}
 
 
-#### Request
+#### Request {#WrongTransport.Duration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -553,7 +555,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#WrongTransport.Duration_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -571,7 +573,7 @@
 ### Gpaddr {#WrongTransport.Gpaddr}
 
 
-#### Request
+#### Request {#WrongTransport.Gpaddr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -582,7 +584,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#WrongTransport.Gpaddr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -600,7 +602,7 @@
 ### Koid {#WrongTransport.Koid}
 
 
-#### Request
+#### Request {#WrongTransport.Koid_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -611,7 +613,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#WrongTransport.Koid_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -629,7 +631,7 @@
 ### Off {#WrongTransport.Off}
 
 
-#### Request
+#### Request {#WrongTransport.Off_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -640,7 +642,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#WrongTransport.Off_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -658,7 +660,7 @@
 ### Paddr {#WrongTransport.Paddr}
 
 
-#### Request
+#### Request {#WrongTransport.Paddr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -669,7 +671,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#WrongTransport.Paddr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -687,7 +689,7 @@
 ### Paddr32 {#WrongTransport.Paddr32}
 
 
-#### Request
+#### Request {#WrongTransport.Paddr32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -698,7 +700,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#WrongTransport.Paddr32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -716,7 +718,7 @@
 ### Status {#WrongTransport.Status}
 
 
-#### Request
+#### Request {#WrongTransport.Status_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -727,7 +729,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#WrongTransport.Status_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -745,7 +747,7 @@
 ### Time {#WrongTransport.Time}
 
 
-#### Request
+#### Request {#WrongTransport.Time_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -756,7 +758,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#WrongTransport.Time_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -774,7 +776,7 @@
 ### Vaddr {#WrongTransport.Vaddr}
 
 
-#### Request
+#### Request {#WrongTransport.Vaddr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -785,7 +787,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#WrongTransport.Vaddr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

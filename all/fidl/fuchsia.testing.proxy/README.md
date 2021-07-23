@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.testing.proxy
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## TcpProxy {#TcpProxy}
-*Defined in [fuchsia.testing.proxy/tcp_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/sl4f/fidl/tcp_proxy.fidl;l=33)*
+*Defined in [fuchsia.testing.proxy/tcp_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/sl4f/fidl/tcp_proxy.fidl;l=37)*
 
 <p>An empty protocol which serves as a token for a proxy started with
 |TcpProxyControl.OpenProxy|. The proxy stays open as long as at least one
@@ -14,7 +16,7 @@
 server may close the channel in the case an error is encountered.</p>
 
 ## TcpProxyControl {#TcpProxyControl}
-*Defined in [fuchsia.testing.proxy/tcp_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/sl4f/fidl/tcp_proxy.fidl;l=16)*
+*Defined in [fuchsia.testing.proxy/tcp_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/sl4f/fidl/tcp_proxy.fidl;l=14)*
 
 <p>A protocol that enables creating TCP proxies so that host tests may
 access debug services that normally accept only local connections.</p>
@@ -35,7 +37,7 @@ on remote host needs to reach a local device, its value is 0. This is
 only useful when the user has tunneled these ports to the local device
 and specified that port number as |proxy_port|.</p>
 
-#### Request
+#### Request {#TcpProxyControl.OpenProxy_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -56,7 +58,7 @@ and specified that port number as |proxy_port|.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TcpProxyControl.OpenProxy_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

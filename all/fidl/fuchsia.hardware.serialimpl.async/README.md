@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.serialimpl.async
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## SerialImplAsync {#SerialImplAsync}
-*Defined in [fuchsia.hardware.serialimpl.async/serial-impl-async.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serialimpl.async/serial-impl-async.fidl;l=17)*
+*Defined in [fuchsia.hardware.serialimpl.async/serial-impl-async.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serialimpl.async/serial-impl-async.fidl;l=16)*
 
 
 ### CancelAll {#SerialImplAsync.CancelAll}
 
 <p>Immediately cancels all outstanding asynchronous I/O</p>
 
-#### Request
+#### Request {#SerialImplAsync.CancelAll_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#SerialImplAsync.CancelAll_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -28,7 +30,7 @@
 
 <p>Configures the given serial port.</p>
 
-#### Request
+#### Request {#SerialImplAsync.Config_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -44,7 +46,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SerialImplAsync.Config_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -57,7 +59,7 @@
 ### Enable {#SerialImplAsync.Enable}
 
 
-#### Request
+#### Request {#SerialImplAsync.Enable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -68,7 +70,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SerialImplAsync.Enable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -81,13 +83,13 @@
 ### GetInfo {#SerialImplAsync.GetInfo}
 
 
-#### Request
+#### Request {#SerialImplAsync.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#SerialImplAsync.GetInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -110,13 +112,13 @@ The callback will be invoked on the interrupt thread or the calling thread
 if the write completes immediately.
 ZX_ERR_NOT_SUPPORTED will be returned if a read is already pending.</p>
 
-#### Request
+#### Request {#SerialImplAsync.ReadAsync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#SerialImplAsync.ReadAsync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -138,7 +140,7 @@ more than one transmit at a time. The callback will be invoked
 on the interrupt thread, or the calling thread if data is available.
 ZX_ERR_NOT_SUPPORTED will be returned if a write is already pending.</p>
 
-#### Request
+#### Request {#SerialImplAsync.WriteAsync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -149,7 +151,7 @@ ZX_ERR_NOT_SUPPORTED will be returned if a write is already pending.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SerialImplAsync.WriteAsync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -167,10 +169,10 @@ ZX_ERR_NOT_SUPPORTED will be returned if a write is already pending.</p>
 
 ## **ENUMS**
 
-### SerialState {#SerialState}
+### SerialState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SerialState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.serialimpl.async/serial-impl-async.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serialimpl.async/serial-impl-async.fidl;l=11)*
+*Defined in [fuchsia.hardware.serialimpl.async/serial-impl-async.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serialimpl.async/serial-impl-async.fidl;l=9)*
 
 
 

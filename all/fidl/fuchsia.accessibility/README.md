@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.accessibility
@@ -15,7 +17,7 @@ by the Accessibility manager and called by Root Presenter.</p>
 
 <p>Registers a handler for changes in the color transform configuration.</p>
 
-#### Request
+#### Request {#ColorTransform.RegisterColorTransformHandler_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -28,7 +30,7 @@ by the Accessibility manager and called by Root Presenter.</p>
 
 
 ## ColorTransformHandler {#ColorTransformHandler}
-*Defined in [fuchsia.accessibility/color_transform.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility/color_transform.fidl;l=56)*
+*Defined in [fuchsia.accessibility/color_transform.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility/color_transform.fidl;l=54)*
 
 <p>Handler implemented by the owner of the presentation. Accessibility manager uses this protocol
 to make changes to the screen's color transform.</p>
@@ -37,7 +39,7 @@ to make changes to the screen's color transform.</p>
 
 <p>Called when the color transform configuration has changed.</p>
 
-#### Request
+#### Request {#ColorTransformHandler.SetColorTransformConfiguration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -48,13 +50,13 @@ to make changes to the screen's color transform.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ColorTransformHandler.SetColorTransformConfiguration_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## MagnificationHandler {#MagnificationHandler}
-*Defined in [fuchsia.accessibility/magnifier.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility/magnifier.fidl;l=10)*
+*Defined in [fuchsia.accessibility/magnifier.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility/magnifier.fidl;l=8)*
 
 <p>Exposes a privileged magnifier API for camera control, typically on a
 <code>fuchsia.ui.policy.Presentation</code>.</p>
@@ -67,7 +69,7 @@ about the center of the presentation. The callback indicates when the
 update has been presented. The identity transform (0, 0, 1) is the
 natural state.</p>
 
-#### Request
+#### Request {#MagnificationHandler.SetClipSpaceTransform_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -88,13 +90,13 @@ natural state.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MagnificationHandler.SetClipSpaceTransform_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## Magnifier {#Magnifier}
-*Defined in [fuchsia.accessibility/magnifier.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility/magnifier.fidl;l=20)*
+*Defined in [fuchsia.accessibility/magnifier.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility/magnifier.fidl;l=22)*
 
 
 ### RegisterHandler {#Magnifier.RegisterHandler}
@@ -102,7 +104,7 @@ natural state.</p>
 <p>Registers the camera control to be used for applying magnification. If
 a previous handler had been registered, that handler is dropped.</p>
 
-#### Request
+#### Request {#Magnifier.RegisterHandler_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -122,10 +124,10 @@ a previous handler had been registered, that handler is dropped.</p>
 
 ## **ENUMS**
 
-### ColorCorrectionMode {#ColorCorrectionMode}
+### ColorCorrectionMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ColorCorrectionMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility/color_transform.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility/color_transform.fidl;l=9)*
+*Defined in [fuchsia.accessibility/color_transform.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility/color_transform.fidl;l=7)*
 
 <p>Specifies color correction mode.</p>
 
@@ -157,10 +159,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### ColorTransformConfiguration {#ColorTransformConfiguration}
+### ColorTransformConfiguration  {#ColorTransformConfiguration data-text="ColorTransformConfiguration"}
 
 
-*Defined in [fuchsia.accessibility/color_transform.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility/color_transform.fidl;l=31)*
+*Defined in [fuchsia.accessibility/color_transform.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility/color_transform.fidl;l=29)*
 
 <p>The current configuration for accessibility color transforms, which includes color inversion and
 color correction. This always includes the matrix required to apply the appropriate transforms.

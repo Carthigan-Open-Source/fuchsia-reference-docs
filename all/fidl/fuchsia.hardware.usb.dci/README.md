@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.usb.dci
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## UsbDci {#UsbDci}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.dci/usb-dci.fidl;l=13)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.dci/usb-dci.fidl;l=12)*
 
 
 ### CancelAll {#UsbDci.CancelAll}
 
 <p>Cancels all transactions currently queued on the specified endpoint.</p>
 
-#### Request
+#### Request {#UsbDci.CancelAll_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -24,7 +26,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#UsbDci.CancelAll_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -38,7 +40,7 @@
 
 <p>Configures an endpoint based on provided descriptors.</p>
 
-#### Request
+#### Request {#UsbDci.ConfigEp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -54,7 +56,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#UsbDci.ConfigEp_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -68,7 +70,7 @@
 
 <p>Disables the specified endpoint.</p>
 
-#### Request
+#### Request {#UsbDci.DisableEp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -79,7 +81,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#UsbDci.DisableEp_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -93,7 +95,7 @@
 
 <p>Clears a stall condition for the specified endpoint.</p>
 
-#### Request
+#### Request {#UsbDci.EpClearStall_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -104,7 +106,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#UsbDci.EpClearStall_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -118,7 +120,7 @@
 
 <p>Stalls the specified endpoint.</p>
 
-#### Request
+#### Request {#UsbDci.EpSetStall_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -129,7 +131,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#UsbDci.EpSetStall_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -144,13 +146,13 @@
 <p>Returns the size needed for a |usb_request_t|, including private storage needed by the
 HCI driver.</p>
 
-#### Request
+#### Request {#UsbDci.GetRequestSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#UsbDci.GetRequestSize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -164,7 +166,7 @@ HCI driver.</p>
 
 <p>Queues a USB request with the DCI driver.</p>
 
-#### Request
+#### Request {#UsbDci.RequestQueue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -180,7 +182,7 @@ HCI driver.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#UsbDci.RequestQueue_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -189,7 +191,7 @@ HCI driver.</p>
 
 <p>Registers callback interface with the DCI driver.</p>
 
-#### Request
+#### Request {#UsbDci.SetInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -200,7 +202,7 @@ HCI driver.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#UsbDci.SetInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -211,7 +213,7 @@ HCI driver.</p>
         </tr></table>
 
 ## UsbDciInterface {#UsbDciInterface}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.dci/usb-dci.fidl;l=37)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.dci/usb-dci.fidl;l=67)*
 
 <p>Interface for use by the DCI controller to call into the USB peripheral driver.</p>
 
@@ -219,7 +221,7 @@ HCI driver.</p>
 
 <p>Callback for handling ep0 control requests.</p>
 
-#### Request
+#### Request {#UsbDciInterface.Control_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -235,7 +237,7 @@ HCI driver.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#UsbDciInterface.Control_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -254,7 +256,7 @@ HCI driver.</p>
 
 <p>Notifies change in USB connected state.</p>
 
-#### Request
+#### Request {#UsbDciInterface.SetConnected_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -265,7 +267,7 @@ HCI driver.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#UsbDciInterface.SetConnected_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -274,7 +276,7 @@ HCI driver.</p>
 
 <p>Notifies current USB speed..</p>
 
-#### Request
+#### Request {#UsbDciInterface.SetSpeed_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -285,7 +287,7 @@ HCI driver.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#UsbDciInterface.SetSpeed_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>

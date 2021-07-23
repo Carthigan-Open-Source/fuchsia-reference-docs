@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.tee.manager
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.tee.manager/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tee.manager/provider.fidl;l=14)*
+*Defined in [fuchsia.tee.manager/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tee.manager/provider.fidl;l=12)*
 
 <p>Provider provides service access and support to the TEE driver
 for things like persistent storage, since the TEE may make upward RPC-like
@@ -15,7 +17,7 @@ requests to the REE.</p>
 ### RequestPersistentStorage {#Provider.RequestPersistentStorage}
 
 
-#### Request
+#### Request {#Provider.RequestPersistentStorage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

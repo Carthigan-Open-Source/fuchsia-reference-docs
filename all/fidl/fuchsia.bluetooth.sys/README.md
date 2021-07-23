@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.bluetooth.sys
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Access {#Access}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=50)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=47)*
 
 <p>Protocol that abstracts the operational modes and procedures defined in the Bluetooth Generic
 Access Profile (see Core Specification v5.1, Vol 3, Part C).</p>
@@ -27,7 +29,7 @@ LE transports depending on the technologies that the peer is known to support.</
 <li>error Reports <code>Error.PEER_NOT_FOUND</code> if <code>id</code> is not recognized.</li>
 </ul>
 
-#### Request
+#### Request {#Access.Connect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -38,7 +40,7 @@ LE transports depending on the technologies that the peer is known to support.</
         </tr></table>
 
 
-#### Response
+#### Response {#Access.Connect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -60,7 +62,7 @@ instances.</p>
 <li>error Reports <code>Error.PEER_NOT_FOUND</code> if <code>id</code> is not recognized.</li>
 </ul>
 
-#### Request
+#### Request {#Access.Disconnect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -71,7 +73,7 @@ instances.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Access.Disconnect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -92,7 +94,7 @@ given <code>id</code>.</p>
 <li>error Reports <code>Error.PEER_NOT_FOUND</code> if <code>id</code> is not recognized.</li>
 </ul>
 
-#### Request
+#### Request {#Access.Forget_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -103,7 +105,7 @@ given <code>id</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Access.Forget_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -126,7 +128,7 @@ discoverable mode session is active. NOTE: The system may remain discoverable un
 <li>error Reports Error.FAILED if inquiry mode cannot be entered.</li>
 </ul>
 
-#### Request
+#### Request {#Access.MakeDiscoverable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -137,7 +139,7 @@ discoverable mode session is active. NOTE: The system may remain discoverable un
         </tr></table>
 
 
-#### Response
+#### Response {#Access.MakeDiscoverable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -170,7 +172,7 @@ connected on the requested transport.</li>
 <li>error Reports <code>Error.FAILED</code> if an error occurs during pairing</li>
 </ul>
 
-#### Request
+#### Request {#Access.Pair_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -186,7 +188,7 @@ connected on the requested transport.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Access.Pair_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -204,7 +206,7 @@ discoverable mode.</p>
 <li>request <code>device_class</code> The device class to assign to the system.</li>
 </ul>
 
-#### Request
+#### Request {#Access.SetDeviceClass_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -224,7 +226,7 @@ when the system is in discoverable mode and during name discovery procedures.</p
 <li>request <code>name</code> The complete local name to assign to the system.</li>
 </ul>
 
-#### Request
+#### Request {#Access.SetLocalName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -249,7 +251,7 @@ previously assigned for this Access instance.</p>
 <li>request <code>delegate</code> The client end of a PairingDelegate channel.</li>
 </ul>
 
-#### Request
+#### Request {#Access.SetPairingDelegate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -285,7 +287,7 @@ discovery is in progress. NOTE: The radio will continue performing discovery unt
 <li>error Reports Error.FAILED if discovery on either transport cannot be initiated.</li>
 </ul>
 
-#### Request
+#### Request {#Access.StartDiscovery_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -296,7 +298,7 @@ discovery is in progress. NOTE: The radio will continue performing discovery unt
         </tr></table>
 
 
-#### Response
+#### Response {#Access.StartDiscovery_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -317,13 +319,13 @@ added, modified, or removed from the entries reported since the most recent call
 <li>response <code>removed</code> Ids of peers that were removed since the last call to WatchPeers().</li>
 </ul>
 
-#### Request
+#### Request {#Access.WatchPeers_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Access.WatchPeers_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -339,7 +341,7 @@ added, modified, or removed from the entries reported since the most recent call
         </tr></table>
 
 ## Bootstrap {#Bootstrap}
-*Defined in [fuchsia.bluetooth.sys/bootstrap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/bootstrap.fidl;l=24)*
+*Defined in [fuchsia.bluetooth.sys/bootstrap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/bootstrap.fidl;l=22)*
 
 <p>Protocol used to initialize persistent core Bluetooth data. This protocol populates data that
 determine the identity of this device as perceived by other Bluetooth devices.</p>
@@ -355,7 +357,7 @@ privileged components that can vouchsafe the origin of the data.</p>
 <p>Adds identities to be added to the unpopulated Bluetooth stack.</p>
 <p>Repeated calls will append identities.</p>
 
-#### Request
+#### Request {#Bootstrap.AddIdentities_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -375,13 +377,13 @@ considered initialized even if no bootstrapping data was written. Returns
 INVALID_HOST_IDENTITY if any host or bonded peer data is insufficient or inconsistent, with
 no effect (the client may retry by obtaining another protocol handle).</p>
 
-#### Request
+#### Request {#Bootstrap.Commit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Bootstrap.Commit_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -392,7 +394,7 @@ no effect (the client may retry by obtaining another protocol handle).</p>
         </tr></table>
 
 ## Configuration {#Configuration}
-*Defined in [fuchsia.bluetooth.sys/configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/configuration.fidl;l=44)*
+*Defined in [fuchsia.bluetooth.sys/configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/configuration.fidl;l=43)*
 
 <p>Protocol to configure parameters and features for the core Bluetooth system. These settings
 apply to all bt-host drivers known to the system.</p>
@@ -412,7 +414,7 @@ need be present.</li>
 settings are applied.</li>
 </ul>
 
-#### Request
+#### Request {#Configuration.Update_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -423,7 +425,7 @@ settings are applied.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Configuration.Update_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -434,7 +436,7 @@ settings are applied.</li>
         </tr></table>
 
 ## HostWatcher {#HostWatcher}
-*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=46)*
+*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=44)*
 
 <p>Protocol used to observe and manage the Bluetooth controllers on the system.</p>
 
@@ -447,7 +449,7 @@ procedures will be terminated.</p>
 <li>error This can fail if a host with <code>id</code> was not found.</li>
 </ul>
 
-#### Request
+#### Request {#HostWatcher.SetActive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -458,7 +460,7 @@ procedures will be terminated.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#HostWatcher.SetActive_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -473,13 +475,13 @@ procedures will be terminated.</p>
 <p>Obtain a list of all available Bluetooth controllers and their state. A response is sent
 only if this list has changed since the last time the client has sent this message.</p>
 
-#### Request
+#### Request {#HostWatcher.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HostWatcher.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -490,7 +492,7 @@ only if this list has changed since the last time the client has sent this messa
         </tr></table>
 
 ## PairingDelegate {#PairingDelegate}
-*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=56)*
+*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=54)*
 
 
 ### OnLocalKeypress {#PairingDelegate.OnLocalKeypress}
@@ -500,7 +502,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 
 
 
-#### Response
+#### Response {#PairingDelegate.OnLocalKeypress_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -521,7 +523,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 This can be due to successful completion or an error (e.g. due to cancellation
 by the peer, a timeout, or disconnection) which is indicated by <code>success</code>.</p>
 
-#### Request
+#### Request {#PairingDelegate.OnPairingComplete_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -551,7 +553,7 @@ has no meaning and should be ignored.</p>
 <p>The <code>entered_passkey</code> parameter only has meaning if <code>method</code> equals
 <code>PairingMethod.PASSKEY_ENTRY</code>. It will be ignored otherwise.</p>
 
-#### Request
+#### Request {#PairingDelegate.OnPairingRequest_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -572,7 +574,7 @@ has no meaning and should be ignored.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#PairingDelegate.OnPairingRequest_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -595,7 +597,7 @@ has no meaning and should be ignored.</p>
 experience as the user types the passkey on the peer device. This event will be called
 once for each key-press.</p>
 
-#### Request
+#### Request {#PairingDelegate.OnRemoteKeypress_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -613,7 +615,7 @@ once for each key-press.</p>
 
 
 ## ProcedureToken {#ProcedureToken}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=38)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=36)*
 
 <p>Represents an active procedure. The validity of a handle that supports this protocol is tied to
 the activity of the procedure that it is attached to. To elaborate:</p>
@@ -626,8 +628,8 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 
 ## **STRUCTS**
 
-### Access_Connect_Response {#Access_Connect_Response}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=113)*
+### Access_Connect_Response  {#Access_Connect_Response data-text="Access_Connect_Response"}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=127)*
 
 
 
@@ -635,8 +637,8 @@ the activity of the procedure that it is attached to. To elaborate:</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Access_Disconnect_Response {#Access_Disconnect_Response}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=121)*
+### Access_Disconnect_Response  {#Access_Disconnect_Response data-text="Access_Disconnect_Response"}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=137)*
 
 
 
@@ -644,8 +646,8 @@ the activity of the procedure that it is attached to. To elaborate:</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Access_Forget_Response {#Access_Forget_Response}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=148)*
+### Access_Forget_Response  {#Access_Forget_Response data-text="Access_Forget_Response"}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=169)*
 
 
 
@@ -653,8 +655,8 @@ the activity of the procedure that it is attached to. To elaborate:</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Access_MakeDiscoverable_Response {#Access_MakeDiscoverable_Response}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=82)*
+### Access_MakeDiscoverable_Response  {#Access_MakeDiscoverable_Response data-text="Access_MakeDiscoverable_Response"}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=89)*
 
 
 
@@ -662,8 +664,8 @@ the activity of the procedure that it is attached to. To elaborate:</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Access_Pair_Response {#Access_Pair_Response}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=141)*
+### Access_Pair_Response  {#Access_Pair_Response data-text="Access_Pair_Response"}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=160)*
 
 
 
@@ -671,8 +673,8 @@ the activity of the procedure that it is attached to. To elaborate:</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Access_StartDiscovery_Response {#Access_StartDiscovery_Response}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=92)*
+### Access_StartDiscovery_Response  {#Access_StartDiscovery_Response data-text="Access_StartDiscovery_Response"}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=101)*
 
 
 
@@ -680,7 +682,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Bootstrap_Commit_Response {#Bootstrap_Commit_Response}
+### Bootstrap_Commit_Response  {#Bootstrap_Commit_Response data-text="Bootstrap_Commit_Response"}
 *Defined in [fuchsia.bluetooth.sys/bootstrap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/bootstrap.fidl;l=37)*
 
 
@@ -689,8 +691,8 @@ the activity of the procedure that it is attached to. To elaborate:</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### HostWatcher_SetActive_Response {#HostWatcher_SetActive_Response}
-*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=56)*
+### HostWatcher_SetActive_Response  {#HostWatcher_SetActive_Response data-text="HostWatcher_SetActive_Response"}
+*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=58)*
 
 
 
@@ -698,8 +700,8 @@ the activity of the procedure that it is attached to. To elaborate:</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Key {#Key}
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=17)*
+### Key  {#Key data-text="Key"}
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=15)*
 
 <p>Represents a 128-bit secret key.</p>
 
@@ -715,8 +717,8 @@ the activity of the procedure that it is attached to. To elaborate:</p>
         </tr>
 </table>
 
-### LeConnectionParameters {#LeConnectionParameters}
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=42)*
+### LeConnectionParameters  {#LeConnectionParameters data-text="LeConnectionParameters"}
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=40)*
 
 <p>The preferred LE connection parameters of the peer.</p>
 
@@ -746,8 +748,8 @@ the activity of the procedure that it is attached to. To elaborate:</p>
         </tr>
 </table>
 
-### Ltk {#Ltk}
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=35)*
+### Ltk  {#Ltk data-text="Ltk"}
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=33)*
 
 <p>Represents a LE Long-Term peer key used for link encyrption. The <code>ediv</code> and <code>rand</code>
 fields are zero if distributed using LE Secure Connections pairing.</p>
@@ -778,8 +780,8 @@ fields are zero if distributed using LE Secure Connections pairing.</p>
         </tr>
 </table>
 
-### PeerKey {#PeerKey}
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=22)*
+### PeerKey  {#PeerKey data-text="PeerKey"}
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=20)*
 
 <p>Represents a key that was received from a peer.</p>
 
@@ -804,8 +806,8 @@ fields are zero if distributed using LE Secure Connections pairing.</p>
         </tr>
 </table>
 
-### SecurityProperties {#SecurityProperties}
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=10)*
+### SecurityProperties  {#SecurityProperties data-text="SecurityProperties"}
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=8)*
 
 
 
@@ -838,10 +840,10 @@ fields are zero if distributed using LE Secure Connections pairing.</p>
 
 ## **ENUMS**
 
-### BondableMode {#BondableMode}
+### BondableMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BondableMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.sys/pairing_options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_options.fidl;l=21)*
+*Defined in [fuchsia.bluetooth.sys/pairing_options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_options.fidl;l=19)*
 
 <p>Whether or not the device should form a bluetooth bond during the pairing prodecure.
 As described in Core Spec v5.2 | Vol 3, Part C, Sec 4.3</p>
@@ -860,10 +862,10 @@ As described in Core Spec v5.2 | Vol 3, Part C, Sec 4.3</p>
 </td>
         </tr></table>
 
-### BootstrapError {#BootstrapError}
+### BootstrapError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BootstrapError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.sys/bootstrap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/bootstrap.fidl;l=8)*
+*Defined in [fuchsia.bluetooth.sys/bootstrap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/bootstrap.fidl;l=6)*
 
 
 
@@ -878,10 +880,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Error {#Error}
+### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=10)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=8)*
 
 
 
@@ -923,10 +925,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### InputCapability {#InputCapability}
+### InputCapability [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#InputCapability}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=12)*
+*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=10)*
 
 <p>Input and Output Capabilities for pairing exchanges.
 See Volume 3, Part C, Table 5.3 and 5.4</p>
@@ -947,10 +949,10 @@ See Volume 3, Part C, Table 5.3 and 5.4</p>
             <td></td>
         </tr></table>
 
-### LeSecurityMode {#LeSecurityMode}
+### LeSecurityMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LeSecurityMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.sys/security_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/security_mode.fidl;l=12)*
+*Defined in [fuchsia.bluetooth.sys/security_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/security_mode.fidl;l=10)*
 
 <p>The LE Security Mode of a BLE device determines the possible security properties of the device.
 The security mode does not make specific guarantees about the current security properties of a
@@ -977,10 +979,10 @@ communication; it merely enforces stricter policies on all encrypted communicati
 </td>
         </tr></table>
 
-### OutputCapability {#OutputCapability}
+### OutputCapability [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OutputCapability}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=18)*
+*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=16)*
 
 
 
@@ -995,10 +997,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### PairingKeypress {#PairingKeypress}
+### PairingKeypress [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PairingKeypress}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=42)*
+*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=40)*
 
 
 
@@ -1025,10 +1027,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### PairingMethod {#PairingMethod}
+### PairingMethod [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PairingMethod}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=25)*
+*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=23)*
 
 <p>Different types required by the Security Manager for pairing methods.
 Bluetooth SIG has different requirements for different device capabilities.</p>
@@ -1060,10 +1062,10 @@ the passkeys match.</p>
 </td>
         </tr></table>
 
-### PairingSecurityLevel {#PairingSecurityLevel}
+### PairingSecurityLevel [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PairingSecurityLevel}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.sys/pairing_options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_options.fidl;l=10)*
+*Defined in [fuchsia.bluetooth.sys/pairing_options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_options.fidl;l=8)*
 
 <p>The security level required for this pairing - corresponds to the security
 levels defined in the Security Manager Protocol in Vol 3, Part H, Section 2.3.1</p>
@@ -1083,10 +1085,10 @@ fully protect against passive eavesdroppers</p>
 </td>
         </tr></table>
 
-### TechnologyType {#TechnologyType}
+### TechnologyType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TechnologyType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.sys/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/peer.fidl;l=10)*
+*Defined in [fuchsia.bluetooth.sys/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/peer.fidl;l=8)*
 
 
 
@@ -1109,10 +1111,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### BondingData {#BondingData}
+### BondingData  {#BondingData data-text="BondingData"}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=91)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=89)*
 
 <p>Represents the bonding data for a single peer.</p>
 
@@ -1183,10 +1185,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### BredrBondData {#BredrBondData}
+### BredrBondData  {#BredrBondData data-text="BredrBondData"}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=76)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=74)*
 
 
 
@@ -1221,10 +1223,10 @@ stronger.</p>
 </td>
         </tr></table>
 
-### HostData {#HostData}
+### HostData  {#HostData data-text="HostData"}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=115)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=113)*
 
 <p>Represents persistent local host data.</p>
 
@@ -1246,10 +1248,10 @@ care to assign an IRK that consistent with the local bt-host identity.</p>
 </td>
         </tr></table>
 
-### HostInfo {#HostInfo}
+### HostInfo  {#HostInfo data-text="HostInfo"}
 
 
-*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=12)*
+*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=10)*
 
 <p>Information about a Bluetooth controller and its associated host-subsystem state.</p>
 
@@ -1320,10 +1322,10 @@ LE physical channels.</p>
 </td>
         </tr></table>
 
-### Identity {#Identity}
+### Identity  {#Identity data-text="Identity"}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=137)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=135)*
 
 <p>Represents the persistent configuration of a single host-subsystem instance. This is used for
 identity presentation (inquiry, inquiry response, and advertisement) and for bonding secrets
@@ -1353,10 +1355,10 @@ is consistent with that distributed to its bonded peers.</p>
 </td>
         </tr></table>
 
-### LeBondData {#LeBondData}
+### LeBondData  {#LeBondData data-text="LeBondData"}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=48)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=46)*
 
 
 
@@ -1418,10 +1420,10 @@ LTK and <code>local_ltk</code> is the same as <code>peer_ltk</code>.</p>
 </td>
         </tr></table>
 
-### PairingOptions {#PairingOptions}
+### PairingOptions  {#PairingOptions data-text="PairingOptions"}
 
 
-*Defined in [fuchsia.bluetooth.sys/pairing_options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_options.fidl;l=30)*
+*Defined in [fuchsia.bluetooth.sys/pairing_options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_options.fidl;l=28)*
 
 <p>Parameters that give a caller more fine-grained control over the pairing process. All of the
 fields of this table are optional and pairing can still succeed if none of them are set.</p>
@@ -1462,10 +1464,10 @@ If not present, interpreted as TechnologyType.DUAL_MODE</p>
 </td>
         </tr></table>
 
-### Peer {#Peer}
+### Peer  {#Peer data-text="Peer"}
 
 
-*Defined in [fuchsia.bluetooth.sys/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/peer.fidl;l=21)*
+*Defined in [fuchsia.bluetooth.sys/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/peer.fidl;l=19)*
 
 <p>Represents a remote BR/EDR, LE, or dual-mode BR/EDR/LE peer.</p>
 
@@ -1592,10 +1594,10 @@ Services are not removed if peer is disconnected if subsequent searches don't fi
 </td>
         </tr></table>
 
-### Settings {#Settings}
+### Settings  {#Settings data-text="Settings"}
 
 
-*Defined in [fuchsia.bluetooth.sys/configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/configuration.fidl;l=10)*
+*Defined in [fuchsia.bluetooth.sys/configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/configuration.fidl;l=9)*
 
 <p>Represents the Bluetooth Host Subsystem parameters available for configuration. Each parameter
 is set to a default upon Bluetooth system initialization. The default values for each parameter
@@ -1655,8 +1657,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 ## **UNIONS**
 
-### Access_Connect_Result {#Access_Connect_Result}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=113)*
+### Access_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Access_Connect_Result data-text="Access_Connect_Result"}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=127)*
 
 
 <table>
@@ -1674,8 +1676,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td></td>
         </tr></table>
 
-### Access_Disconnect_Result {#Access_Disconnect_Result}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=121)*
+### Access_Disconnect_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Access_Disconnect_Result data-text="Access_Disconnect_Result"}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=137)*
 
 
 <table>
@@ -1693,8 +1695,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td></td>
         </tr></table>
 
-### Access_Forget_Result {#Access_Forget_Result}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=148)*
+### Access_Forget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Access_Forget_Result data-text="Access_Forget_Result"}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=169)*
 
 
 <table>
@@ -1712,8 +1714,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td></td>
         </tr></table>
 
-### Access_MakeDiscoverable_Result {#Access_MakeDiscoverable_Result}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=82)*
+### Access_MakeDiscoverable_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Access_MakeDiscoverable_Result data-text="Access_MakeDiscoverable_Result"}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=89)*
 
 
 <table>
@@ -1731,8 +1733,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td></td>
         </tr></table>
 
-### Access_Pair_Result {#Access_Pair_Result}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=141)*
+### Access_Pair_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Access_Pair_Result data-text="Access_Pair_Result"}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=160)*
 
 
 <table>
@@ -1750,8 +1752,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td></td>
         </tr></table>
 
-### Access_StartDiscovery_Result {#Access_StartDiscovery_Result}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=92)*
+### Access_StartDiscovery_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Access_StartDiscovery_Result data-text="Access_StartDiscovery_Result"}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=101)*
 
 
 <table>
@@ -1769,7 +1771,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td></td>
         </tr></table>
 
-### Bootstrap_Commit_Result {#Bootstrap_Commit_Result}
+### Bootstrap_Commit_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Bootstrap_Commit_Result data-text="Bootstrap_Commit_Result"}
 *Defined in [fuchsia.bluetooth.sys/bootstrap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/bootstrap.fidl;l=37)*
 
 
@@ -1788,8 +1790,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td></td>
         </tr></table>
 
-### HostWatcher_SetActive_Result {#HostWatcher_SetActive_Result}
-*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=56)*
+### HostWatcher_SetActive_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#HostWatcher_SetActive_Result data-text="HostWatcher_SetActive_Result"}
+*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=58)*
 
 
 <table>
@@ -1815,7 +1817,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_PEER_SERVICES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/peer.fidl;l=18">MAX_PEER_SERVICES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/peer.fidl;l=16">MAX_PEER_SERVICES</a></td>
             <td>
                     <code>65535</code>
                 </td>
@@ -1833,7 +1835,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LocalKey">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=31">LocalKey</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=29">LocalKey</a></td>
             <td>
                 <code>fuchsia.bluetooth.sys/Key</code></td>
             <td><p>Represents a locally generated key that is distributed across one or more bonds.</p>

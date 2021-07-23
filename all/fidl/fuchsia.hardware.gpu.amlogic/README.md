@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.gpu.amlogic
@@ -11,10 +13,10 @@
 
 ## **TABLES**
 
-### Metadata {#Metadata}
+### Metadata  {#Metadata data-text="Metadata"}
 
 
-*Defined in [fuchsia.hardware.gpu.amlogic/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpu.amlogic/metadata.fidl;l=11)*
+*Defined in [fuchsia.hardware.gpu.amlogic/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpu.amlogic/metadata.fidl;l=8)*
 
 
 
@@ -39,7 +41,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MALI_METADATA">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpu.amlogic/metadata.fidl;l=9">MALI_METADATA</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpu.amlogic/metadata.fidl;l=7">MALI_METADATA</a></td>
             <td>
                     <code>1095585124</code>
                 </td>

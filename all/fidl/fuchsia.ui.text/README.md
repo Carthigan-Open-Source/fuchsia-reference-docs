@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.text
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## EditableTextField {#EditableTextField}
-*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=46)*
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=44)*
 
 <p>Editing capabilities of the <code>TextField</code>.
 This protocol should not be used directly by clients, <code>TextField</code> should be used instead.
@@ -25,7 +27,7 @@ As a result of calling this method text field content is updated as well as
 <code>TextFieldState.revision</code>, which in turn will notify listeners via response to
 <code>ReadableTextField.WatchState()</code></p>
 
-#### Request
+#### Request {#EditableTextField.Replace_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,7 +45,7 @@ As a result of calling this method text field content is updated as well as
 
 
 ## ReadableTextField {#ReadableTextField}
-*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=59)*
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=60)*
 
 <p>Text retrieving and state monitoring capabilities of the <code>TextField</code>.
 This protocol should not be used directly by clients, <code>TextField</code> should be used instead.</p>
@@ -55,7 +57,7 @@ It's the caller's responsibility to make sure that text isn't too long for a FID
 message; if it is, the client should break up the string into separate <code>GetContents</code>
 calls.</p>
 
-#### Request
+#### Request {#ReadableTextField.GetContents_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -71,7 +73,7 @@ calls.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ReadableTextField.GetContents_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -87,13 +89,13 @@ calls.</p>
 responded immediately. Responses to subsequent requests are responded as <code>revision</code>
 number of <code>TextInputState</code> changes.</p>
 
-#### Request
+#### Request {#ReadableTextField.WatchState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ReadableTextField.WatchState_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -104,7 +106,7 @@ number of <code>TextInputState</code> changes.</p>
         </tr></table>
 
 ## TextField {#TextField}
-*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=75)*
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=83)*
 
 <p>Represents a text field or other kind of editing interface that can receive and present
 text input.
@@ -117,7 +119,7 @@ It's the caller's responsibility to make sure that text isn't too long for a FID
 message; if it is, the client should break up the string into separate <code>GetContents</code>
 calls.</p>
 
-#### Request
+#### Request {#TextField.GetContents_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -133,7 +135,7 @@ calls.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TextField.GetContents_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -153,7 +155,7 @@ As a result of calling this method text field content is updated as well as
 <code>TextFieldState.revision</code>, which in turn will notify listeners via response to
 <code>ReadableTextField.WatchState()</code></p>
 
-#### Request
+#### Request {#TextField.Replace_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -176,13 +178,13 @@ As a result of calling this method text field content is updated as well as
 responded immediately. Responses to subsequent requests are responded as <code>revision</code>
 number of <code>TextInputState</code> changes.</p>
 
-#### Request
+#### Request {#TextField.WatchState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TextField.WatchState_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -193,7 +195,7 @@ number of <code>TextInputState</code> changes.</p>
         </tr></table>
 
 ## TextFieldLegacy {#TextFieldLegacy}
-*Defined in [fuchsia.ui.text/text_field_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl;l=81)*
+*Defined in [fuchsia.ui.text/text_field_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl;l=79)*
 
 <p>Represents a text field or other kind of editing interface that wants to receive text input
 from the operating system. This interface is also what is passed to a keyboard to allow it
@@ -210,7 +212,7 @@ keep track of a separate transaction list for each client.</p>
 
 <p>Discards the current transaction.</p>
 
-#### Request
+#### Request {#TextFieldLegacy.AbortEdit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -223,7 +225,7 @@ keep track of a separate transaction list for each client.</p>
 call, the changes from the first uncommitted transaction are discarded as
 though AbortEdit() was called.</p>
 
-#### Request
+#### Request {#TextFieldLegacy.BeginEdit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -239,7 +241,7 @@ though AbortEdit() was called.</p>
 
 <p>Clears both the composition range, and the composition highlight range.</p>
 
-#### Request
+#### Request {#TextFieldLegacy.ClearComposition_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -250,7 +252,7 @@ though AbortEdit() was called.</p>
 
 <p>Clears the dead key highlight range.</p>
 
-#### Request
+#### Request {#TextFieldLegacy.ClearDeadKeyHighlight_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -263,13 +265,13 @@ though AbortEdit() was called.</p>
 runs all edit commands queued in this transaction. If not, returns
 <code>BAD_REVISION</code>.</p>
 
-#### Request
+#### Request {#TextFieldLegacy.CommitEdit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TextFieldLegacy.CommitEdit_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -283,7 +285,7 @@ runs all edit commands queued in this transaction. If not, returns
 
 <p>Returns string of unicode code points between two positions</p>
 
-#### Request
+#### Request {#TextFieldLegacy.Contents_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -299,7 +301,7 @@ runs all edit commands queued in this transaction. If not, returns
         </tr></table>
 
 
-#### Response
+#### Response {#TextFieldLegacy.Contents_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -325,7 +327,7 @@ runs all edit commands queued in this transaction. If not, returns
 range.end, then the range is considered <code>inverted</code> and distance will be negative.
 For all positions A and B, PositionOffset(A, Distance(A, B)) == B</p>
 
-#### Request
+#### Request {#TextFieldLegacy.Distance_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -341,7 +343,7 @@ For all positions A and B, PositionOffset(A, Distance(A, B)) == B</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TextFieldLegacy.Distance_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -364,7 +366,7 @@ initial state without waiting for an edit.</p>
 
 
 
-#### Response
+#### Response {#TextFieldLegacy.OnUpdate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -378,7 +380,7 @@ initial state without waiting for an edit.</p>
 
 <p>Returns a new position that is <code>offset</code> unicode code points away from <code>old_position</code></p>
 
-#### Request
+#### Request {#TextFieldLegacy.PositionOffset_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -399,7 +401,7 @@ initial state without waiting for an edit.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TextFieldLegacy.PositionOffset_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -421,7 +423,7 @@ responsibility to make sure new_text isn't too long for a FIDL message;
 if it is, the client should break up the string into separate replace
 calls.</p>
 
-#### Request
+#### Request {#TextFieldLegacy.Replace_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -443,7 +445,7 @@ calls.</p>
 <p>Sets the composition range and the composition highlight range. For more info,
 see TextState's comments.</p>
 
-#### Request
+#### Request {#TextFieldLegacy.SetComposition_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -464,7 +466,7 @@ see TextState's comments.</p>
 
 <p>Sets the dead key highlight range. For more info, see TextState's comments.</p>
 
-#### Request
+#### Request {#TextFieldLegacy.SetDeadKeyHighlight_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -480,7 +482,7 @@ see TextState's comments.</p>
 
 <p>Sets the selection range.</p>
 
-#### Request
+#### Request {#TextFieldLegacy.SetSelection_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -493,7 +495,7 @@ see TextState's comments.</p>
 
 
 ## TextInputContext {#TextInputContext}
-*Defined in [fuchsia.ui.text/text_input_context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_input_context.fidl;l=11)*
+*Defined in [fuchsia.ui.text/text_input_context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_input_context.fidl;l=9)*
 
 <p>Allows clients to receive a <code>TextField</code> interface for the currently focused text field.</p>
 
@@ -505,13 +507,13 @@ a new text field is focused. It also responds to newly connected clients, if
 there is a focused text field.
 When the text field loses focus, the <code>TextField</code> handle will be closed.</p>
 
-#### Request
+#### Request {#TextInputContext.WatchFocusedTextField_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TextInputContext.WatchFocusedTextField_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -522,7 +524,7 @@ When the text field loses focus, the <code>TextField</code> handle will be close
         </tr></table>
 
 ## TextInputContextLegacy {#TextInputContextLegacy}
-*Defined in [fuchsia.ui.text/text_manager_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_manager_legacy.fidl;l=16)*
+*Defined in [fuchsia.ui.text/text_manager_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_manager_legacy.fidl;l=15)*
 
 <p>A service provided to keyboard apps that allows them to access a TextField
 interface for the currently focused text field. Requests to this TextField
@@ -534,7 +536,7 @@ and to ensure requests aren't sent to unfocused TextFields.</p>
 <p>Tells anyone listening to ImeVisibilityService (usually a shell) to hide
 the onscreen keyboard.</p>
 
-#### Request
+#### Request {#TextInputContextLegacy.HideKeyboard_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -549,7 +551,7 @@ field. If focus is lost, the TextField handle will be closed.</p>
 
 
 
-#### Response
+#### Response {#TextInputContextLegacy.OnFocus_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -569,7 +571,7 @@ Deprecated: <code>OnKey3Event</code> should be used instead.</p>
 
 
 
-#### Response
+#### Response {#TextInputContextLegacy.OnInputEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -588,7 +590,7 @@ as the routing for keyboard events and keymaps evolves.</p>
 
 
 
-#### Response
+#### Response {#TextInputContextLegacy.OnKey3Event_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -614,7 +616,7 @@ fields are disconnected.
 Client must call <code>SetView</code> in order to receive responses on this method.
 Server will not respond until the client is focused.</p>
 
-#### Request
+#### Request {#TextInputContextManager.CreateNewFocusedTextField_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -632,7 +634,7 @@ Server will not respond until the client is focused.</p>
 Server ensures the client is focused prior to handling other methods defined in
 this protocol.</p>
 
-#### Request
+#### Request {#TextInputContextManager.SetView_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -648,8 +650,8 @@ this protocol.</p>
 
 ## **STRUCTS**
 
-### Position {#Position}
-*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=20)*
+### Position  {#Position data-text="Position"}
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=18)*
 
 <p>Indicates a character position in a text field, either between two unicode code points
 or at the very edge of the document. This is an opaque identifier generated and
@@ -674,8 +676,8 @@ revisions.</p>
         </tr>
 </table>
 
-### Range {#Range}
-*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=28)*
+### Range  {#Range data-text="Range"}
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=26)*
 
 <p>A range is the unicode code points between <code>start</code> and <code>end</code>. When sending
 ranges to clients, TextField must ensure <code>start</code> is always upstream of
@@ -701,8 +703,8 @@ ranges to clients, TextField must ensure <code>start</code> is always upstream o
         </tr>
 </table>
 
-### ReadableTextField_GetContents_Response {#ReadableTextField_GetContents_Response}
-*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=64)*
+### ReadableTextField_GetContents_Response  {#ReadableTextField_GetContents_Response data-text="ReadableTextField_GetContents_Response"}
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=68)*
 
 
 
@@ -717,8 +719,8 @@ ranges to clients, TextField must ensure <code>start</code> is always upstream o
         </tr>
 </table>
 
-### Selection {#Selection}
-*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=62)*
+### Selection  {#Selection data-text="Selection"}
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=60)*
 
 <p>A selection is the current range of the text that is selected by the user,
 or the current position of the input caret.</p>
@@ -758,10 +760,10 @@ special code is needed to handle crossing the boundary in the model.</p>
 
 ## **ENUMS**
 
-### Affinity {#Affinity}
+### Affinity [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Affinity}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=48)*
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=46)*
 
 <p>Whether a Position is visually upstream or downstream when ambiguous.</p>
 <p>For example, when a position exists at a soft line break, a single offset has
@@ -781,10 +783,10 @@ cases. (Something similar happens with between runs of bidirectional text.)</p>
             <td></td>
         </tr></table>
 
-### Error {#Error}
+### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=34)*
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=32)*
 
 <p>Indicates errors that can occur with various TextField methods.</p>
 
@@ -802,10 +804,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### ErrorLegacy {#ErrorLegacy}
+### ErrorLegacy [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ErrorLegacy}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.text/text_field_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl;l=47)*
+*Defined in [fuchsia.ui.text/text_field_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl;l=45)*
 
 <p>Indicates errors that can occur with various TextFieldLegacy methods. Until FIDL supports
 result return types, if Error has any value except OK, the client must ignore
@@ -844,10 +846,10 @@ two position is unknowably large.</p>
 </td>
         </tr></table>
 
-### SelectionAnchor {#SelectionAnchor}
+### SelectionAnchor [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SelectionAnchor}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=37)*
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=35)*
 
 <p>Selection anchor states which edge of the selection is the anchor, and which
 is the focus. While holding down shift and using the arrow keys, or while
@@ -870,10 +872,10 @@ place, and the focus is the edge that moves around.</p>
 
 ## **TABLES**
 
-### TextFieldState {#TextFieldState}
+### TextFieldState  {#TextFieldState data-text="TextFieldState"}
 
 
-*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=17)*
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=15)*
 
 <p>Current state of the <code>TextField</code>.
 Lists current revision number for the content. Any time the revision number is
@@ -917,10 +919,10 @@ Required.</p>
 </td>
         </tr></table>
 
-### TextFieldStateLegacy {#TextFieldStateLegacy}
+### TextFieldStateLegacy  {#TextFieldStateLegacy data-text="TextFieldStateLegacy"}
 
 
-*Defined in [fuchsia.ui.text/text_field_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl;l=12)*
+*Defined in [fuchsia.ui.text/text_field_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl;l=10)*
 
 <p>Lists the Positions for selection and other related ranges, at a particular
 revision number. Any time the revision number is incremented, all these Positions
@@ -994,8 +996,8 @@ if the selection is changed, or if anything else about the state is changed.</p>
 
 ## **UNIONS**
 
-### ReadableTextField_GetContents_Result {#ReadableTextField_GetContents_Result}
-*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=64)*
+### ReadableTextField_GetContents_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ReadableTextField_GetContents_Result data-text="ReadableTextField_GetContents_Result"}
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=68)*
 
 
 <table>

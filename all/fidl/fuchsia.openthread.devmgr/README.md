@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.openthread.devmgr
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## IsolatedDevmgr {#IsolatedDevmgr}
-*Defined in [fuchsia.openthread.devmgr/devmgr.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/openthread/tests/ot-devmgr/fidl/devmgr.test.fidl;l=16)*
+*Defined in [fuchsia.openthread.devmgr/devmgr.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/openthread/tests/ot-devmgr/fidl/devmgr.test.fidl;l=14)*
 
 <p>Provides an isolated devfs.</p>
 <p>IsolatedDevmgr is a wrapper around a fuchsia.io.Directory node that is provided by
@@ -38,7 +40,7 @@ have a different server end of the socket and there will be a single client end 
 inotify instance on inotify init.</li>
 </ul>
 
-#### Request
+#### Request {#IsolatedDevmgr.AddInotifyFilter_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -64,7 +66,7 @@ inotify instance on inotify init.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#IsolatedDevmgr.AddInotifyFilter_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -93,7 +95,7 @@ example, another connection might hold a conflicting lock type.</li>
 to acquire the given type of lock.</li>
 </ul>
 
-#### Request
+#### Request {#IsolatedDevmgr.AdvisoryLock_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -104,7 +106,7 @@ to acquire the given type of lock.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#IsolatedDevmgr.AdvisoryLock_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -134,7 +136,7 @@ Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
 
-#### Request
+#### Request {#IsolatedDevmgr.Clone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -156,13 +158,13 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#IsolatedDevmgr.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#IsolatedDevmgr.Close_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -178,13 +180,13 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#IsolatedDevmgr.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#IsolatedDevmgr.Describe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -199,13 +201,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#IsolatedDevmgr.GetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#IsolatedDevmgr.GetAttr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -227,13 +229,13 @@ access to it at a later point in time.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#IsolatedDevmgr.GetToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#IsolatedDevmgr.GetToken_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -259,7 +261,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#IsolatedDevmgr.Link_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -280,7 +282,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#IsolatedDevmgr.Link_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -297,13 +299,13 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 This method has the same functionality as GetFlags for File and is
 meant as an in-progress replacement.</p>
 
-#### Request
+#### Request {#IsolatedDevmgr.NodeGetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#IsolatedDevmgr.NodeGetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -329,7 +331,7 @@ Supported flags which can be turned on / off:</p>
 This method has the same functionality as SetFlags for File and is
 meant as an in-progress replacement.</p>
 
-#### Request
+#### Request {#IsolatedDevmgr.NodeSetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -340,7 +342,7 @@ meant as an in-progress replacement.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#IsolatedDevmgr.NodeSetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -359,7 +361,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-#### Response
+#### Response {#IsolatedDevmgr.OnOpen_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -377,14 +379,15 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 ### Open {#IsolatedDevmgr.Open}
 
 <p>Opens a new object relative to this directory object.</p>
-<p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters,
-and should never be empty; i.e., &quot;&quot; is an invalid path. Paths should not contain
-a leading &quot;/&quot;.</p>
+<p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters, and should never be
+empty; i.e. &quot;&quot; is an invalid path. A trailing slash implies OPEN_FLAG_DIRECTORY. Components
+must not be empty (i.e. &quot;foo//bar&quot; is invalid). &quot;..&quot; is disallowed anywhere in the path. &quot;.&quot;
+is only allowed if the path is exactly &quot;.&quot;, but not otherwise. A leading '/' is allowed (and
+is treated the same way as if not present, i.e. &quot;/foo/bar' and &quot;foo/bar&quot; are the same).</p>
 <p><code>flags</code> may be any of the <code>OPEN_FLAG_*</code> and <code>OPEN_RIGHT_*</code> values, bitwise ORed together.
 The <code>OPEN_FLAG_DESCRIBE</code> flag may cause an <code>OnOpen</code> event to be transmitted
 on the <code>object</code> handle, indicating the type of object opened.</p>
-<p>If an unknown value is sent for either flags or mode, the connection should
-be closed.</p>
+<p>If an unknown value is sent for flags the connection should be closed.</p>
 <p><code>OPEN_RIGHT_*</code> flags provided in <code>flags</code> will restrict access rights on
 the <code>object</code> channel which will be connected to the opened entity.</p>
 <p>Rights are never increased. When you open a nested entity within a directory, you may only
@@ -393,8 +396,15 @@ Exceeding those rights causes an access denied error to be transmitted in the
 <code>OnOpen</code> event if applicable, and the <code>object</code> connection closed.</p>
 <p>The caller must specify either one or more of the <code>OPEN_RIGHT_*</code> flags, or
 the <code>OPEN_FLAG_NODE_REFERENCE</code> flag.</p>
+<p><code>mode</code> is only used if an object is created and indicates the type of object to be
+created. An unsupported mode will cause the connection to be closed.
+The mode type, if set, must always be consistent with the OPEN_FLAG_DIRECTORY and
+OPEN_FLAG_NOT_DIRECTORY flags, even if an object is not being created. If an object is not
+being created, <code>mode</code> is otherwise ignored. If an object is being created and the mode
+type is not set, a directory will be created if OPEN_FLAG_DIRECTORY is set (explicitly or
+implicitly), or otherwise a server chosen object type.</p>
 
-#### Request
+#### Request {#IsolatedDevmgr.Open_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -443,7 +453,7 @@ offset which is updated on subsequent calls to ReadDirents.</p>
 <p>This method does not require any rights, since one could always probe for
 directory contents by triggering name conflicts during file creation.</p>
 
-#### Request
+#### Request {#IsolatedDevmgr.ReadDirents_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -454,7 +464,7 @@ directory contents by triggering name conflicts during file creation.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#IsolatedDevmgr.ReadDirents_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -479,7 +489,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#IsolatedDevmgr.Rename_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -500,7 +510,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#IsolatedDevmgr.Rename_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -530,7 +540,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 </li>
 </ul>
 
-#### Request
+#### Request {#IsolatedDevmgr.Rename2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -551,7 +561,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
         </tr></table>
 
 
-#### Response
+#### Response {#IsolatedDevmgr.Rename2_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -566,13 +576,13 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <p>Resets the directory seek offset.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
 
-#### Request
+#### Request {#IsolatedDevmgr.Rewind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#IsolatedDevmgr.Rewind_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -589,7 +599,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#IsolatedDevmgr.SetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -605,7 +615,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
         </tr></table>
 
 
-#### Response
+#### Response {#IsolatedDevmgr.SetAttr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -620,13 +630,13 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#IsolatedDevmgr.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#IsolatedDevmgr.Sync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -661,7 +671,7 @@ allow writable access.
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#IsolatedDevmgr.Unlink_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -672,7 +682,7 @@ allow writable access.
         </tr></table>
 
 
-#### Response
+#### Response {#IsolatedDevmgr.Unlink_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -708,7 +718,7 @@ directory was found.</li>
 <li><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></li>
 </ul>
 
-#### Request
+#### Request {#IsolatedDevmgr.Unlink2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -724,7 +734,7 @@ directory was found.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#IsolatedDevmgr.Unlink2_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -751,7 +761,7 @@ watcher request channel.</p>
 Options must be zero; it is reserved.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
 
-#### Request
+#### Request {#IsolatedDevmgr.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -772,7 +782,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#IsolatedDevmgr.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

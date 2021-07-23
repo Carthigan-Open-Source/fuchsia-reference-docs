@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.fidlhandle
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### SomeStruct {#SomeStruct}
-*Defined in [banjo.examples.fidlhandle/fidlhandle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/fidlhandle.test.fidl;l=10)*
+### SomeStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SomeStruct data-text="SomeStruct"}
+*Defined in [banjo.examples.fidlhandle/fidlhandle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/fidlhandle.test.fidl;l=8)*
 
 
 

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.dangerous.protocol.names.lower3
@@ -12,7 +14,7 @@
 ### JustOneMethod {#alignof.JustOneMethod}
 
 
-#### Request
+#### Request {#alignof.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -26,7 +28,7 @@
 ### JustOneMethod {#asm.JustOneMethod}
 
 
-#### Request
+#### Request {#asm.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -40,7 +42,7 @@
 ### JustOneMethod {#atomic_commit.JustOneMethod}
 
 
-#### Request
+#### Request {#atomic_commit.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -54,7 +56,7 @@
 ### JustOneMethod {#become.JustOneMethod}
 
 
-#### Request
+#### Request {#become.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -68,7 +70,7 @@
 ### JustOneMethod {#break.JustOneMethod}
 
 
-#### Request
+#### Request {#break.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -82,7 +84,7 @@
 ### JustOneMethod {#catch.JustOneMethod}
 
 
-#### Request
+#### Request {#catch.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -96,7 +98,7 @@
 ### JustOneMethod {#char32_t.JustOneMethod}
 
 
-#### Request
+#### Request {#char32_t.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -110,7 +112,7 @@
 ### JustOneMethod {#co_return.JustOneMethod}
 
 
-#### Request
+#### Request {#co_return.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -124,7 +126,7 @@
 ### JustOneMethod {#concept.JustOneMethod}
 
 
-#### Request
+#### Request {#concept.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -138,7 +140,7 @@
 ### JustOneMethod {#continue.JustOneMethod}
 
 
-#### Request
+#### Request {#continue.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -152,7 +154,7 @@
 ### JustOneMethod {#decltype.JustOneMethod}
 
 
-#### Request
+#### Request {#decltype.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -166,7 +168,7 @@
 ### JustOneMethod {#defer.JustOneMethod}
 
 
-#### Request
+#### Request {#defer.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -180,7 +182,7 @@
 ### JustOneMethod {#double.JustOneMethod}
 
 
-#### Request
+#### Request {#double.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -194,7 +196,7 @@
 ### JustOneMethod {#empty.JustOneMethod}
 
 
-#### Request
+#### Request {#empty.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -208,7 +210,7 @@
 ### JustOneMethod {#encodable.JustOneMethod}
 
 
-#### Request
+#### Request {#encodable.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -222,7 +224,7 @@
 ### JustOneMethod {#extends.JustOneMethod}
 
 
-#### Request
+#### Request {#extends.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -236,7 +238,7 @@
 ### JustOneMethod {#fallthrough.JustOneMethod}
 
 
-#### Request
+#### Request {#fallthrough.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -250,7 +252,7 @@
 ### JustOneMethod {#finally.JustOneMethod}
 
 
-#### Request
+#### Request {#finally.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -264,7 +266,7 @@
 ### JustOneMethod {#frame.JustOneMethod}
 
 
-#### Request
+#### Request {#frame.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -278,7 +280,7 @@
 ### JustOneMethod {#futures.JustOneMethod}
 
 
-#### Request
+#### Request {#futures.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -292,7 +294,7 @@
 ### JustOneMethod {#has_invalid_tag.JustOneMethod}
 
 
-#### Request
+#### Request {#has_invalid_tag.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -306,7 +308,7 @@
 ### JustOneMethod {#implements.JustOneMethod}
 
 
-#### Request
+#### Request {#implements.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -320,7 +322,7 @@
 ### JustOneMethod {#inline.JustOneMethod}
 
 
-#### Request
+#### Request {#inline.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -334,7 +336,7 @@
 ### JustOneMethod {#int64.JustOneMethod}
 
 
-#### Request
+#### Request {#int64.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -348,7 +350,7 @@
 ### JustOneMethod {#is.JustOneMethod}
 
 
-#### Request
+#### Request {#is.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -362,7 +364,7 @@
 ### JustOneMethod {#list.JustOneMethod}
 
 
-#### Request
+#### Request {#list.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -376,7 +378,7 @@
 ### JustOneMethod {#map.JustOneMethod}
 
 
-#### Request
+#### Request {#map.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -390,7 +392,7 @@
 ### JustOneMethod {#module.JustOneMethod}
 
 
-#### Request
+#### Request {#module.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -404,7 +406,7 @@
 ### JustOneMethod {#namespace.JustOneMethod}
 
 
-#### Request
+#### Request {#namespace.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -418,7 +420,7 @@
 ### JustOneMethod {#noexcept.JustOneMethod}
 
 
-#### Request
+#### Request {#noexcept.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -432,7 +434,7 @@
 ### JustOneMethod {#null.JustOneMethod}
 
 
-#### Request
+#### Request {#null.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -446,7 +448,7 @@
 ### JustOneMethod {#offset.JustOneMethod}
 
 
-#### Request
+#### Request {#offset.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -460,7 +462,7 @@
 ### JustOneMethod {#operator.JustOneMethod}
 
 
-#### Request
+#### Request {#operator.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -474,7 +476,7 @@
 ### JustOneMethod {#override.JustOneMethod}
 
 
-#### Request
+#### Request {#override.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -488,7 +490,7 @@
 ### JustOneMethod {#private.JustOneMethod}
 
 
-#### Request
+#### Request {#private.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -502,7 +504,7 @@
 ### JustOneMethod {#pub.JustOneMethod}
 
 
-#### Request
+#### Request {#pub.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -516,7 +518,7 @@
 ### JustOneMethod {#ref.JustOneMethod}
 
 
-#### Request
+#### Request {#ref.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -530,7 +532,7 @@
 ### JustOneMethod {#result.JustOneMethod}
 
 
-#### Request
+#### Request {#result.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -544,7 +546,7 @@
 ### JustOneMethod {#rune.JustOneMethod}
 
 
-#### Request
+#### Request {#rune.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -558,7 +560,7 @@
 ### JustOneMethod {#send.JustOneMethod}
 
 
-#### Request
+#### Request {#send.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -572,7 +574,7 @@
 ### JustOneMethod {#signed.JustOneMethod}
 
 
-#### Request
+#### Request {#signed.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -586,7 +588,7 @@
 ### JustOneMethod {#static_assert.JustOneMethod}
 
 
-#### Request
+#### Request {#static_assert.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -600,7 +602,7 @@
 ### JustOneMethod {#struct.JustOneMethod}
 
 
-#### Request
+#### Request {#struct.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -614,7 +616,7 @@
 ### JustOneMethod {#synchronized.JustOneMethod}
 
 
-#### Request
+#### Request {#synchronized.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -628,7 +630,7 @@
 ### JustOneMethod {#throw.JustOneMethod}
 
 
-#### Request
+#### Request {#throw.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -642,7 +644,7 @@
 ### JustOneMethod {#type.JustOneMethod}
 
 
-#### Request
+#### Request {#type.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -656,7 +658,7 @@
 ### JustOneMethod {#typeof.JustOneMethod}
 
 
-#### Request
+#### Request {#typeof.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -670,7 +672,7 @@
 ### JustOneMethod {#uint8.JustOneMethod}
 
 
-#### Request
+#### Request {#uint8.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -684,7 +686,7 @@
 ### JustOneMethod {#unknown_data.JustOneMethod}
 
 
-#### Request
+#### Request {#unknown_data.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -698,7 +700,7 @@
 ### JustOneMethod {#use.JustOneMethod}
 
 
-#### Request
+#### Request {#use.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -712,7 +714,7 @@
 ### JustOneMethod {#value_union.JustOneMethod}
 
 
-#### Request
+#### Request {#value_union.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -726,7 +728,7 @@
 ### JustOneMethod {#virtual.JustOneMethod}
 
 
-#### Request
+#### Request {#virtual.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -740,7 +742,7 @@
 ### JustOneMethod {#where.JustOneMethod}
 
 
-#### Request
+#### Request {#where.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -754,7 +756,7 @@
 ### JustOneMethod {#xor.JustOneMethod}
 
 
-#### Request
+#### Request {#xor.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -768,7 +770,7 @@
 ### JustOneMethod {#zx.JustOneMethod}
 
 
-#### Request
+#### Request {#zx.JustOneMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>

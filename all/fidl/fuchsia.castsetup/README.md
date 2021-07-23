@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.castsetup
@@ -8,7 +10,7 @@ This API is not to be used within the Fuchsia tree.</p>
 ## **PROTOCOLS**
 
 ## ApiRegistry {#ApiRegistry}
-*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=32)*
+*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=35)*
 
 <p>Registry that hosts APIs on behalf of clients.</p>
 
@@ -22,7 +24,7 @@ data in the form of a JSON string.</p>
 <p><code>security_state</code> indicates what level of security the caller must
 adhere to.</p>
 
-#### Request
+#### Request {#ApiRegistry.RegisterApi_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -50,7 +52,7 @@ adhere to.</p>
 
 
 ## ApiRequestHandler {#ApiRequestHandler}
-*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=18)*
+*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=16)*
 
 <p>Registered API that handles an incoming request.</p>
 
@@ -59,7 +61,7 @@ adhere to.</p>
 <p>Called to handle a request to this setup API. The request <code>data</code> is JSON.
 The response <code>data</code> must be JSON.</p>
 
-#### Request
+#### Request {#ApiRequestHandler.HandleRequest_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -70,7 +72,7 @@ The response <code>data</code> must be JSON.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ApiRequestHandler.HandleRequest_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -86,7 +88,7 @@ The response <code>data</code> must be JSON.</p>
         </tr></table>
 
 ## StateWatcher {#StateWatcher}
-*Defined in [fuchsia.castsetup/cast_setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/cast_setup.fidl;l=10)*
+*Defined in [fuchsia.castsetup/cast_setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/cast_setup.fidl;l=8)*
 
 <p>Interface that allows watching of changes to the cast setup state.</p>
 
@@ -95,13 +97,13 @@ The response <code>data</code> must be JSON.</p>
 <p>Will immediately return on first call; subsequent calls will return on
 change.</p>
 
-#### Request
+#### Request {#StateWatcher.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StateWatcher.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -119,10 +121,10 @@ change.</p>
 
 ## **ENUMS**
 
-### ApiMode {#ApiMode}
+### ApiMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ApiMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=25)*
+*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=28)*
 
 <p>API operation mode to specify during registration.</p>
 
@@ -138,10 +140,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SecurityState {#SecurityState}
+### SecurityState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SecurityState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=11)*
+*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=9)*
 
 <p>Specifies the required security for a client of the API.</p>
 
@@ -161,7 +163,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### State {#State}
+### State [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#State}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.castsetup/cast_setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/cast_setup.fidl;l=17)*

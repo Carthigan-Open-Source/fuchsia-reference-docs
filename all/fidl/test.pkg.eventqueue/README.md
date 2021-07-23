@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # test.pkg.eventqueue
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## ExampleEventMonitor {#ExampleEventMonitor}
-*Defined in [test.pkg.eventqueue/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/lib/event-queue/test.fidl;l=9)*
+*Defined in [test.pkg.eventqueue/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/lib/event-queue/test.fidl;l=7)*
 
 
 ### OnEvent {#ExampleEventMonitor.OnEvent}
 
 
-#### Request
+#### Request {#ExampleEventMonitor.OnEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#ExampleEventMonitor.OnEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>

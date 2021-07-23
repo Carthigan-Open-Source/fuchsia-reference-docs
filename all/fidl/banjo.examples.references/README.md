@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.references
@@ -12,7 +14,7 @@
 ### DoSomeDefaultThing {#InOutProtocol.DoSomeDefaultThing}
 
 
-#### Request
+#### Request {#InOutProtocol.DoSomeDefaultThing_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#InOutProtocol.DoSomeDefaultThing_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -31,7 +33,7 @@
 ### DoSomeOtherThing {#InOutProtocol.DoSomeOtherThing}
 
 
-#### Request
+#### Request {#InOutProtocol.DoSomeOtherThing_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -42,7 +44,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#InOutProtocol.DoSomeOtherThing_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -50,7 +52,7 @@
 ### DoSomething {#InOutProtocol.DoSomething}
 
 
-#### Request
+#### Request {#InOutProtocol.DoSomething_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -61,7 +63,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#InOutProtocol.DoSomething_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -70,8 +72,8 @@
 
 ## **STRUCTS**
 
-### MutableField {#MutableField}
-*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=18)*
+### MutableField  {#MutableField data-text="MutableField"}
+*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=17)*
 
 
 
@@ -100,8 +102,8 @@
         </tr>
 </table>
 
-### SomeType {#SomeType}
-*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=8)*
+### SomeType  {#SomeType data-text="SomeType"}
+*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=6)*
 
 
 
@@ -116,8 +118,8 @@
         </tr>
 </table>
 
-### VectorFieldInStruct {#VectorFieldInStruct}
-*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=12)*
+### VectorFieldInStruct  {#VectorFieldInStruct data-text="VectorFieldInStruct"}
+*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=10)*
 
 
 

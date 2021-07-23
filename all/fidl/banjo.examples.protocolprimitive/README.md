@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.protocolprimitive
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## AsyncPrimitive {#AsyncPrimitive}
-*Defined in [banjo.examples.protocolprimitive/protocolprimitive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolprimitive.test.fidl;l=24)*
+*Defined in [banjo.examples.protocolprimitive/protocolprimitive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolprimitive.test.fidl;l=79)*
 
 
 ### Bool {#AsyncPrimitive.Bool}
 
 
-#### Request
+#### Request {#AsyncPrimitive.Bool_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncPrimitive.Bool_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -41,7 +43,7 @@
 ### Float32 {#AsyncPrimitive.Float32}
 
 
-#### Request
+#### Request {#AsyncPrimitive.Float32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -52,7 +54,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncPrimitive.Float32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -70,7 +72,7 @@
 ### Float64 {#AsyncPrimitive.Float64}
 
 
-#### Request
+#### Request {#AsyncPrimitive.Float64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -81,7 +83,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncPrimitive.Float64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -99,7 +101,7 @@
 ### Int16 {#AsyncPrimitive.Int16}
 
 
-#### Request
+#### Request {#AsyncPrimitive.Int16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -110,7 +112,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncPrimitive.Int16_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -128,7 +130,7 @@
 ### Int32 {#AsyncPrimitive.Int32}
 
 
-#### Request
+#### Request {#AsyncPrimitive.Int32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -139,7 +141,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncPrimitive.Int32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -157,7 +159,7 @@
 ### Int64 {#AsyncPrimitive.Int64}
 
 
-#### Request
+#### Request {#AsyncPrimitive.Int64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -168,7 +170,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncPrimitive.Int64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -186,7 +188,7 @@
 ### Int8 {#AsyncPrimitive.Int8}
 
 
-#### Request
+#### Request {#AsyncPrimitive.Int8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -197,7 +199,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncPrimitive.Int8_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -215,7 +217,7 @@
 ### Uint16 {#AsyncPrimitive.Uint16}
 
 
-#### Request
+#### Request {#AsyncPrimitive.Uint16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -226,7 +228,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncPrimitive.Uint16_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -244,7 +246,7 @@
 ### Uint32 {#AsyncPrimitive.Uint32}
 
 
-#### Request
+#### Request {#AsyncPrimitive.Uint32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -255,7 +257,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncPrimitive.Uint32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -273,7 +275,7 @@
 ### Uint64 {#AsyncPrimitive.Uint64}
 
 
-#### Request
+#### Request {#AsyncPrimitive.Uint64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -284,7 +286,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncPrimitive.Uint64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -302,7 +304,7 @@
 ### Uint8 {#AsyncPrimitive.Uint8}
 
 
-#### Request
+#### Request {#AsyncPrimitive.Uint8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -313,7 +315,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncPrimitive.Uint8_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -329,13 +331,13 @@
         </tr></table>
 
 ## SynchronousPrimitive {#SynchronousPrimitive}
-*Defined in [banjo.examples.protocolprimitive/protocolprimitive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolprimitive.test.fidl;l=9)*
+*Defined in [banjo.examples.protocolprimitive/protocolprimitive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolprimitive.test.fidl;l=8)*
 
 
 ### Bool {#SynchronousPrimitive.Bool}
 
 
-#### Request
+#### Request {#SynchronousPrimitive.Bool_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -346,7 +348,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousPrimitive.Bool_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -364,7 +366,7 @@
 ### Float32 {#SynchronousPrimitive.Float32}
 
 
-#### Request
+#### Request {#SynchronousPrimitive.Float32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -375,7 +377,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousPrimitive.Float32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -393,7 +395,7 @@
 ### Float64 {#SynchronousPrimitive.Float64}
 
 
-#### Request
+#### Request {#SynchronousPrimitive.Float64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -404,7 +406,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousPrimitive.Float64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -422,7 +424,7 @@
 ### Int16 {#SynchronousPrimitive.Int16}
 
 
-#### Request
+#### Request {#SynchronousPrimitive.Int16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -433,7 +435,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousPrimitive.Int16_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -451,7 +453,7 @@
 ### Int32 {#SynchronousPrimitive.Int32}
 
 
-#### Request
+#### Request {#SynchronousPrimitive.Int32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -462,7 +464,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousPrimitive.Int32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -480,7 +482,7 @@
 ### Int64 {#SynchronousPrimitive.Int64}
 
 
-#### Request
+#### Request {#SynchronousPrimitive.Int64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -491,7 +493,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousPrimitive.Int64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -509,7 +511,7 @@
 ### Int8 {#SynchronousPrimitive.Int8}
 
 
-#### Request
+#### Request {#SynchronousPrimitive.Int8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -520,7 +522,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousPrimitive.Int8_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -538,7 +540,7 @@
 ### Uint16 {#SynchronousPrimitive.Uint16}
 
 
-#### Request
+#### Request {#SynchronousPrimitive.Uint16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -549,7 +551,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousPrimitive.Uint16_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -567,7 +569,7 @@
 ### Uint32 {#SynchronousPrimitive.Uint32}
 
 
-#### Request
+#### Request {#SynchronousPrimitive.Uint32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -578,7 +580,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousPrimitive.Uint32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -596,7 +598,7 @@
 ### Uint64 {#SynchronousPrimitive.Uint64}
 
 
-#### Request
+#### Request {#SynchronousPrimitive.Uint64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -607,7 +609,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousPrimitive.Uint64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -625,7 +627,7 @@
 ### Uint8 {#SynchronousPrimitive.Uint8}
 
 
-#### Request
+#### Request {#SynchronousPrimitive.Uint8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -636,7 +638,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousPrimitive.Uint8_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

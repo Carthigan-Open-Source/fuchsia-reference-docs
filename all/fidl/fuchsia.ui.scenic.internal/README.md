@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.scenic.internal
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Snapshot {#Snapshot}
-*Defined in [fuchsia.ui.scenic.internal/snapshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/snapshot.fidl;l=21)*
+*Defined in [fuchsia.ui.scenic.internal/snapshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/snapshot.fidl;l=19)*
 
 <p>Defines an internal interface to take snapshots of the entire scene graph. This
 is only to be used by trusted clients.</p>
@@ -17,13 +19,13 @@ is only to be used by trusted clients.</p>
 compositor found. A separate buffer is returned for each compositor,
 with an empty array being returned if no compositors were found at all.</p>
 
-#### Request
+#### Request {#Snapshot.TakeSnapshot_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Snapshot.TakeSnapshot_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -37,8 +39,8 @@ with an empty array being returned if no compositors were found at all.</p>
 
 ## **STRUCTS**
 
-### SnapshotResult {#SnapshotResult}
-*Defined in [fuchsia.ui.scenic.internal/snapshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/snapshot.fidl;l=13)*
+### SnapshotResult [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SnapshotResult data-text="SnapshotResult"}
+*Defined in [fuchsia.ui.scenic.internal/snapshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/snapshot.fidl;l=11)*
 
 
 

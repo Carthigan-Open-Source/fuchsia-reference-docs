@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.example.fostr
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### MyStruct {#MyStruct}
-*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl;l=18)*
+### MyStruct  {#MyStruct data-text="MyStruct"}
+*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl;l=17)*
 
 
 
@@ -55,10 +57,10 @@
 
 ## **ENUMS**
 
-### ExampleEnum {#ExampleEnum}
+### ExampleEnum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ExampleEnum}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl;l=13)*
+*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl;l=12)*
 
 
 
@@ -77,10 +79,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### SimpleTable {#SimpleTable}
+### SimpleTable  {#SimpleTable data-text="SimpleTable"}
 
 
-*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl;l=42)*
+*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl;l=41)*
 
 
 
@@ -134,8 +136,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### MyUnion {#MyUnion}
-*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl;l=34)*
+### MyUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#MyUnion data-text="MyUnion"}
+*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl;l=33)*
 
 
 <table>
@@ -171,8 +173,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### MyXunion {#MyXunion}
-*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl;l=26)*
+### MyXunion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#MyXunion data-text="MyXunion"}
+*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl;l=25)*
 
 
 <table>
@@ -212,10 +214,10 @@ Type: <code>uint32</code>
 
 ## **BITS**
 
-### ExampleBits {#ExampleBits}
+### ExampleBits [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ExampleBits}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl;l=7)*
+*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl;l=6)*
 
 
 

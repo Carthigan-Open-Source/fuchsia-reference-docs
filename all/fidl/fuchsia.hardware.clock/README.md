@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.clock
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Clock {#Clock}
-*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.clock/clock.fidl;l=11)*
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.clock/clock.fidl;l=10)*
 
 
 ### Disable {#Clock.Disable}
@@ -15,13 +17,13 @@
 Drivers should call this method to indicate to the clock subsystem that
 a particular clock signal is no longer necessary.</p>
 
-#### Request
+#### Request {#Clock.Disable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Clock.Disable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -36,13 +38,13 @@ a particular clock signal is no longer necessary.</p>
 <p>Enables (ungates) this clock.
 Drivers <em>must</em> call enable on all clocks they depend upon.</p>
 
-#### Request
+#### Request {#Clock.Enable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Clock.Enable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -56,13 +58,13 @@ Drivers <em>must</em> call enable on all clocks they depend upon.</p>
 
 <p>Returns the index of the current input of this clock.</p>
 
-#### Request
+#### Request {#Clock.GetInput_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Clock.GetInput_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -83,13 +85,13 @@ Drivers <em>must</em> call enable on all clocks they depend upon.</p>
 Any value between 0 and UINT32_MAX is a valid return for this method.
 A Root Oscillator may return 0 for instance, if it has no inputs.</p>
 
-#### Request
+#### Request {#Clock.GetNumInputs_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Clock.GetNumInputs_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -108,13 +110,13 @@ A Root Oscillator may return 0 for instance, if it has no inputs.</p>
 
 <p>Returns the current rate that a given clock is running at.</p>
 
-#### Request
+#### Request {#Clock.GetRate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Clock.GetRate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -134,13 +136,13 @@ A Root Oscillator may return 0 for instance, if it has no inputs.</p>
 <p>Returns <code>true</code> if a given clock is running.
 May query the hardware or return a cached value.</p>
 
-#### Request
+#### Request {#Clock.IsEnabled_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Clock.IsEnabled_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -160,7 +162,7 @@ May query the hardware or return a cached value.</p>
 <p>Query the hardware for the highest supported rate that does not
 exceed hz_in.</p>
 
-#### Request
+#### Request {#Clock.QuerySupportedRate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -171,7 +173,7 @@ exceed hz_in.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Clock.QuerySupportedRate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -192,7 +194,7 @@ exceed hz_in.</p>
 This clock has N inputs defined 0 through N-1, which are valid arguemts
 as the index to SetInput.</p>
 
-#### Request
+#### Request {#Clock.SetInput_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -203,7 +205,7 @@ as the index to SetInput.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Clock.SetInput_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -217,7 +219,7 @@ as the index to SetInput.</p>
 
 <p>Attempt to set the rate of the clock provider.</p>
 
-#### Request
+#### Request {#Clock.SetRate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -228,7 +230,7 @@ as the index to SetInput.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Clock.SetRate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -239,19 +241,19 @@ as the index to SetInput.</p>
         </tr></table>
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=17)*
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=15)*
 
 
 ### GetCount {#Device.GetCount}
 
 
-#### Request
+#### Request {#Device.GetCount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetCount_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -264,7 +266,7 @@ as the index to SetInput.</p>
 ### Measure {#Device.Measure}
 
 
-#### Request
+#### Request {#Device.Measure_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -275,7 +277,7 @@ as the index to SetInput.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.Measure_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -289,8 +291,8 @@ as the index to SetInput.</p>
 
 ## **STRUCTS**
 
-### FrequencyInfo {#FrequencyInfo}
-*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=11)*
+### FrequencyInfo  {#FrequencyInfo data-text="FrequencyInfo"}
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=9)*
 
 
 
@@ -326,7 +328,7 @@ as the index to SetInput.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="NAME_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=8">NAME_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=6">NAME_LEN</a></td>
             <td>
                     <code>30</code>
                 </td>

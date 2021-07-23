@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.block.volume
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## BlockVolume {#BlockVolume}
-*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.volume/volume.fidl;l=39)*
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.volume/volume.fidl;l=38)*
 
 
 ### Destroy {#BlockVolume.Destroy}
@@ -14,13 +16,13 @@
 <p>Destroys the current partition, removing it from the Volume Manager, and
 freeing all underlying storage.</p>
 
-#### Request
+#### Request {#BlockVolume.Destroy_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BlockVolume.Destroy_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,7 +36,7 @@ freeing all underlying storage.</p>
 
 <p>Attempts to extend a virtual partition.</p>
 
-#### Request
+#### Request {#BlockVolume.Extend_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -45,7 +47,7 @@ freeing all underlying storage.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#BlockVolume.Extend_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -59,13 +61,13 @@ freeing all underlying storage.</p>
 
 <p>Acquire slice size information about the parent volume.</p>
 
-#### Request
+#### Request {#BlockVolume.Query_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BlockVolume.Query_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -85,7 +87,7 @@ freeing all underlying storage.</p>
 <p>Returns the number of contiguous slices from a collection
 of start offsets.</p>
 
-#### Request
+#### Request {#BlockVolume.QuerySlices_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -96,7 +98,7 @@ of start offsets.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#BlockVolume.QuerySlices_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -115,7 +117,7 @@ of start offsets.</p>
 
 <p>Shrinks a virtual Partition.</p>
 
-#### Request
+#### Request {#BlockVolume.Shrink_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -126,7 +128,7 @@ of start offsets.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#BlockVolume.Shrink_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -137,7 +139,7 @@ of start offsets.</p>
         </tr></table>
 
 ## Volume {#Volume}
-*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=126)*
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=151)*
 
 <p>Volume is a partition which may access virtually-mapped blocks within a device.</p>
 
@@ -145,7 +147,7 @@ of start offsets.</p>
 
 <p>Attaches a VMO to the currently running FIFO server.</p>
 
-#### Request
+#### Request {#Volume.AttachVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -156,7 +158,7 @@ of start offsets.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Volume.AttachVmo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -182,13 +184,13 @@ the server automatically cleans up all resources anyway. In this case,
 however, the client will have no guarantee that the next invocation of
 &quot;GetFifo&quot; will return a connection successfully.</p>
 
-#### Request
+#### Request {#Volume.CloseFifo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Volume.CloseFifo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -203,13 +205,13 @@ however, the client will have no guarantee that the next invocation of
 <p>Destroys the current partition, removing it from the VolumeManager, and
 freeing all underlying storage. The connection to the volume is also closed.</p>
 
-#### Request
+#### Request {#Volume.Destroy_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Volume.Destroy_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -226,7 +228,7 @@ freeing all underlying storage. The connection to the volume is also closed.</p>
 underlying device, having sufficient free slots for tracking the bytes in the volume
 manager header, and the partition limit (see VolumeManager.SetPartitionLimit).</p>
 
-#### Request
+#### Request {#Volume.Extend_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -242,7 +244,7 @@ manager header, and the partition limit (see VolumeManager.SetPartitionLimit).</
         </tr></table>
 
 
-#### Response
+#### Response {#Volume.Extend_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -256,13 +258,13 @@ manager header, and the partition limit (see VolumeManager.SetPartitionLimit).</
 
 <p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
 
-#### Request
+#### Request {#Volume.GetFifo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Volume.GetFifo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -281,13 +283,13 @@ manager header, and the partition limit (see VolumeManager.SetPartitionLimit).</
 
 <p>Get information about the underlying block device.</p>
 
-#### Request
+#### Request {#Volume.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Volume.GetInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -307,13 +309,13 @@ manager header, and the partition limit (see VolumeManager.SetPartitionLimit).</
 <p>Gets the instance GUID of the partition (if one exists).
 If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
-#### Request
+#### Request {#Volume.GetInstanceGuid_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Volume.GetInstanceGuid_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -333,13 +335,13 @@ If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 <p>Gets the name of the partition (if one exists).
 If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
-#### Request
+#### Request {#Volume.GetName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Volume.GetName_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -359,7 +361,7 @@ If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
 <p>Returns stats about the block device on the provided buffer and optionally
 clears the counters.</p>
 
-#### Request
+#### Request {#Volume.GetStats_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -370,7 +372,7 @@ clears the counters.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Volume.GetStats_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -390,13 +392,13 @@ clears the counters.</p>
 <p>Gets the type GUID of the partition (if one exists).
 If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
-#### Request
+#### Request {#Volume.GetTypeGuid_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Volume.GetTypeGuid_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -415,13 +417,13 @@ If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
 <p>Gets slice size information about the parent volume.</p>
 
-#### Request
+#### Request {#Volume.Query_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Volume.Query_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -441,7 +443,7 @@ If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 <p>Returns the number of contiguous allocated (or unallocated) vslices
 starting from each vslice.</p>
 
-#### Request
+#### Request {#Volume.QuerySlices_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -452,7 +454,7 @@ starting from each vslice.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Volume.QuerySlices_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -478,13 +480,13 @@ starting from each vslice.</p>
 <p>WARNING: This is only added for parity with block device ioctls;
 this is going to move into the device FIDL API.</p>
 
-#### Request
+#### Request {#Volume.RebindDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Volume.RebindDevice_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -499,7 +501,7 @@ this is going to move into the device FIDL API.</p>
 <p>Shrinks a virtual partition. Returns <code>ZX_OK</code> if ANY slices are
 freed, even if part of the requested range contains unallocated slices.</p>
 
-#### Request
+#### Request {#Volume.Shrink_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -515,7 +517,7 @@ freed, even if part of the requested range contains unallocated slices.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Volume.Shrink_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -526,7 +528,7 @@ freed, even if part of the requested range contains unallocated slices.</p>
         </tr></table>
 
 ## VolumeManager {#VolumeManager}
-*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=53)*
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=51)*
 
 <p>VolumeManager controls a collection of Volumes.</p>
 
@@ -545,7 +547,7 @@ is rebound (i.e., on reboot).</p>
 <p>This function may be useful for A/B updates within the FVM,
 since it will allow activating updated partitions.</p>
 
-#### Request
+#### Request {#VolumeManager.Activate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -561,7 +563,7 @@ since it will allow activating updated partitions.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#VolumeManager.Activate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -579,7 +581,7 @@ offset zero. The number of slices allocated to a new partition must be at least 
 <code>type</code> and <code>value</code> indicate type and instance GUIDs for the partition, respectively.
 <code>name</code> indicates the name of the new partition.</p>
 
-#### Request
+#### Request {#VolumeManager.AllocatePartition_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -610,7 +612,7 @@ offset zero. The number of slices allocated to a new partition must be at least 
         </tr></table>
 
 
-#### Response
+#### Response {#VolumeManager.AllocatePartition_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -624,13 +626,13 @@ offset zero. The number of slices allocated to a new partition must be at least 
 
 <p>Gets the VolumeManagerInfo describing this instance of the <code>VolumeManager</code>.</p>
 
-#### Request
+#### Request {#VolumeManager.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#VolumeManager.GetInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -653,7 +655,7 @@ device.</p>
 <p>Currently the partition limit is not persisted across reboots but this may change in the
 future.</p>
 
-#### Request
+#### Request {#VolumeManager.GetPartitionLimit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -664,7 +666,7 @@ future.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#VolumeManager.GetPartitionLimit_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -683,13 +685,13 @@ future.</p>
 
 <p>Gets slice size information about all volumes.</p>
 
-#### Request
+#### Request {#VolumeManager.Query_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#VolumeManager.Query_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -714,7 +716,7 @@ users of the block device (and hence the Volume API).</p>
 <p>Currently the partition limit is not persisted across reboots but this may change in the
 future.</p>
 
-#### Request
+#### Request {#VolumeManager.SetPartitionLimit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -730,7 +732,7 @@ future.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#VolumeManager.SetPartitionLimit_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -744,8 +746,8 @@ future.</p>
 
 ## **STRUCTS**
 
-### ParentVolumeInfo {#ParentVolumeInfo}
-*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.volume/volume.fidl;l=11)*
+### ParentVolumeInfo  {#ParentVolumeInfo data-text="ParentVolumeInfo"}
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.volume/volume.fidl;l=9)*
 
 <p>Information about the parent device of the current volume.</p>
 
@@ -786,8 +788,8 @@ future.</p>
         </tr>
 </table>
 
-### SliceExtent {#SliceExtent}
-*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.volume/volume.fidl;l=23)*
+### SliceExtent  {#SliceExtent data-text="SliceExtent"}
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.volume/volume.fidl;l=21)*
 
 <p>Describes an region within a Volume. Both units are in &quot;slices&quot;.</p>
 
@@ -810,8 +812,8 @@ future.</p>
         </tr>
 </table>
 
-### SliceRegion {#SliceRegion}
-*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.volume/volume.fidl;l=31)*
+### SliceRegion  {#SliceRegion data-text="SliceRegion"}
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.volume/volume.fidl;l=29)*
 
 <p>Information about an extent of virtual slices.</p>
 
@@ -836,8 +838,8 @@ future.</p>
         </tr>
 </table>
 
-### VolumeInfo {#VolumeInfo}
-*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=13)*
+### VolumeInfo  {#VolumeInfo data-text="VolumeInfo"}
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=11)*
 
 <p>VolumeInfo describes characteristics of either a single Volume, or all
 Volumes combined.</p>
@@ -879,8 +881,8 @@ Volumes combined.</p>
         </tr>
 </table>
 
-### VolumeManagerInfo {#VolumeManagerInfo}
-*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=31)*
+### VolumeManagerInfo  {#VolumeManagerInfo data-text="VolumeManagerInfo"}
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=29)*
 
 <p>VolumeManagerInfo describes the properties of the existing volume manager.
 This properties are specific for the VolumeManager and are not specific
@@ -920,8 +922,8 @@ and adjusts the result of <code>current_slice_count</code> to reflect the curren
         </tr>
 </table>
 
-### VsliceRange {#VsliceRange}
-*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=116)*
+### VsliceRange  {#VsliceRange data-text="VsliceRange"}
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=141)*
 
 <p>VsliceRange describes a range of virtual slices: start, length, and allocated status.</p>
 <p>These ranges are returned in an ordered container, which implicitly describes the
@@ -962,7 +964,7 @@ starting offset, starting from the &quot;index zero&quot; slice.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="ALLOCATE_PARTITION_FLAG_INACTIVE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=49">ALLOCATE_PARTITION_FLAG_INACTIVE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=47">ALLOCATE_PARTITION_FLAG_INACTIVE</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -972,7 +974,7 @@ will be destroyed on reboot (unless activated by a call to &quot;Activate&quot;)
 </td>
         </tr>
     <tr id="MAX_SLICE_QUERY_REQUESTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.volume/volume.fidl;l=28">MAX_SLICE_QUERY_REQUESTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.volume/volume.fidl;l=26">MAX_SLICE_QUERY_REQUESTS</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -980,7 +982,7 @@ will be destroyed on reboot (unless activated by a call to &quot;Activate&quot;)
             <td></td>
         </tr>
     <tr id="MAX_SLICE_REQUESTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=109">MAX_SLICE_REQUESTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=134">MAX_SLICE_REQUESTS</a></td>
             <td>
                     <code>16</code>
                 </td>

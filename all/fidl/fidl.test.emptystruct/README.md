@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.emptystruct
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## EmptyProtocol {#EmptyProtocol}
-*Defined in [fidl.test.emptystruct/empty_struct.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/empty_struct.test.fidl;l=7)*
+*Defined in [fidl.test.emptystruct/empty_struct.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/empty_struct.test.fidl;l=5)*
 
 
 ### Receive {#EmptyProtocol.Receive}
@@ -14,7 +16,7 @@
 
 
 
-#### Response
+#### Response {#EmptyProtocol.Receive_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -27,7 +29,7 @@
 ### Send {#EmptyProtocol.Send}
 
 
-#### Request
+#### Request {#EmptyProtocol.Send_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -42,7 +44,7 @@
 ### SendAndReceive {#EmptyProtocol.SendAndReceive}
 
 
-#### Request
+#### Request {#EmptyProtocol.SendAndReceive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -53,7 +55,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#EmptyProtocol.SendAndReceive_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -67,8 +69,8 @@
 
 ## **STRUCTS**
 
-### Empty {#Empty}
-*Defined in [fidl.test.emptystruct/empty_struct.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/empty_struct.test.fidl;l=4)*
+### Empty  {#Empty data-text="Empty"}
+*Defined in [fidl.test.emptystruct/empty_struct.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/empty_struct.test.fidl;l=3)*
 
 
 

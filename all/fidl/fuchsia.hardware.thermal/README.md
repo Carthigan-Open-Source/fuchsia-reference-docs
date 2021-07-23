@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.thermal
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=105)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=103)*
 
 
 ### GetDeviceInfo {#Device.GetDeviceInfo}
 
 <p>Get information about the device's thermal capabilities and trip points.</p>
 
-#### Request
+#### Request {#Device.GetDeviceInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetDeviceInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -39,7 +41,7 @@
 <p>Get the device's operating points.
 TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same information.</p>
 
-#### Request
+#### Request {#Device.GetDvfsInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -50,7 +52,7 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
         </tr></table>
 
 
-#### Response
+#### Response {#Device.GetDvfsInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -69,7 +71,7 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
 
 <p>Get the current operating point index.</p>
 
-#### Request
+#### Request {#Device.GetDvfsOperatingPoint_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -80,7 +82,7 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
         </tr></table>
 
 
-#### Response
+#### Response {#Device.GetDvfsOperatingPoint_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -99,13 +101,13 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
 
 <p>Get the current fan level.</p>
 
-#### Request
+#### Request {#Device.GetFanLevel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetFanLevel_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -124,13 +126,13 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
 
 <p>Get information about the device's current state.</p>
 
-#### Request
+#### Request {#Device.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -150,13 +152,13 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
 <p>Get an event to get trip point notifications on. <code>ZX_USER_SIGNAL_</code>0 is changed when either
 trip point is reached. It is deasserted when the state is read via GetInfo.</p>
 
-#### Request
+#### Request {#Device.GetStateChangeEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetStateChangeEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -175,13 +177,13 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
 
 <p>Get a port to get trip point notification packets.</p>
 
-#### Request
+#### Request {#Device.GetStateChangePort_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetStateChangePort_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -200,13 +202,13 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
 
 <p>Get the current temperature in degrees Celsius.</p>
 
-#### Request
+#### Request {#Device.GetTemperatureCelsius_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetTemperatureCelsius_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -225,7 +227,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
 
 <p>Set the operating point index.</p>
 
-#### Request
+#### Request {#Device.SetDvfsOperatingPoint_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -241,7 +243,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SetDvfsOperatingPoint_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -255,7 +257,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
 
 <p>Set the fan level.</p>
 
-#### Request
+#### Request {#Device.SetFanLevel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -266,7 +268,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SetFanLevel_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -281,7 +283,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
 <p>Sets a trip point in degrees Celsius. When the sensor reaches the trip point temperature the
 device will notify on an event.</p>
 
-#### Request
+#### Request {#Device.SetTripCelsius_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -297,7 +299,7 @@ device will notify on an event.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SetTripCelsius_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -308,7 +310,7 @@ device will notify on an event.</p>
         </tr></table>
 
 ## Thermal {#Thermal}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.thermal/thermal.fidl;l=13)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.thermal/thermal.fidl;l=12)*
 
 <p>This is somewhat of a dummy protocol that's only useful for
 connecting to the thermal driver's FIDL interface via Banjo.</p>
@@ -318,7 +320,7 @@ connecting to the thermal driver's FIDL interface via Banjo.</p>
 <p>Pass a channel handle to the thermal driver to connect to its
 FIDL interface.</p>
 
-#### Request
+#### Request {#Thermal.Connect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -329,7 +331,7 @@ FIDL interface.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Thermal.Connect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -343,8 +345,8 @@ FIDL interface.</p>
 
 ## **STRUCTS**
 
-### OperatingPoint {#OperatingPoint}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=34)*
+### OperatingPoint  {#OperatingPoint data-text="OperatingPoint"}
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=32)*
 
 <p>scpi_opp_t is typedef'd to this.</p>
 
@@ -377,8 +379,8 @@ FIDL interface.</p>
         </tr>
 </table>
 
-### OperatingPointEntry {#OperatingPointEntry}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=45)*
+### OperatingPointEntry  {#OperatingPointEntry data-text="OperatingPointEntry"}
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=43)*
 
 <p>scpi_opp_entry_t is typedef'd to this.</p>
 
@@ -403,8 +405,8 @@ FIDL interface.</p>
         </tr>
 </table>
 
-### ThermalDeviceInfo {#ThermalDeviceInfo}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=85)*
+### ThermalDeviceInfo  {#ThermalDeviceInfo data-text="ThermalDeviceInfo"}
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=83)*
 
 
 
@@ -476,8 +478,8 @@ FIDL interface.</p>
         </tr>
 </table>
 
-### ThermalInfo {#ThermalInfo}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=54)*
+### ThermalInfo  {#ThermalInfo data-text="ThermalInfo"}
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=52)*
 
 <p>Temperature units are degrees Celsius.</p>
 
@@ -526,8 +528,8 @@ FIDL interface.</p>
         </tr>
 </table>
 
-### ThermalTemperatureInfo {#ThermalTemperatureInfo}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=69)*
+### ThermalTemperatureInfo  {#ThermalTemperatureInfo data-text="ThermalTemperatureInfo"}
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=67)*
 
 <p>Temperature units are degrees Celsius.</p>
 
@@ -588,10 +590,10 @@ FIDL interface.</p>
 
 ## **ENUMS**
 
-### PowerDomain {#PowerDomain}
+### PowerDomain [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PowerDomain}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=27)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=25)*
 
 <p>Devices with big-little architecture may have different operating points for each cluster.
 Other devices use <code>BIG_CLUSTER_POWER_DOMAIN</code> for getting/setting the operating point.</p>
@@ -620,7 +622,7 @@ Other devices use <code>BIG_CLUSTER_POWER_DOMAIN</code> for getting/setting the 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_DVFS_DOMAINS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=16">MAX_DVFS_DOMAINS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=14">MAX_DVFS_DOMAINS</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -630,7 +632,7 @@ architecture).</p>
 </td>
         </tr>
     <tr id="MAX_DVFS_OPPS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=19">MAX_DVFS_OPPS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=17">MAX_DVFS_OPPS</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -639,7 +641,7 @@ architecture).</p>
 </td>
         </tr>
     <tr id="MAX_TRIP_POINTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=12">MAX_TRIP_POINTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=10">MAX_TRIP_POINTS</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -648,7 +650,7 @@ architecture).</p>
 </td>
         </tr>
     <tr id="THERMAL_STATE_NORMAL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=22">THERMAL_STATE_NORMAL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=20">THERMAL_STATE_NORMAL</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -657,7 +659,7 @@ architecture).</p>
 </td>
         </tr>
     <tr id="THERMAL_STATE_TRIP_VIOLATION">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=23">THERMAL_STATE_TRIP_VIOLATION</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=21">THERMAL_STATE_TRIP_VIOLATION</a></td>
             <td>
                     <code>1</code>
                 </td>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # benchmarkfidlenumarraynondense
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### EnumArrayNonDense256 {#EnumArrayNonDense256}
-*Defined in [benchmarkfidlenumarraynondense/benchmarkfidlenumarraynondense_enum_array_non_dense.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlenumarraynondense_enum_array_non_dense.gen.test.fidl;l=21)*
+### EnumArrayNonDense256  {#EnumArrayNonDense256 data-text="EnumArrayNonDense256"}
+*Defined in [benchmarkfidlenumarraynondense/benchmarkfidlenumarraynondense_enum_array_non_dense.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlenumarraynondense_enum_array_non_dense.gen.test.fidl;l=19)*
 
 
 
@@ -27,10 +29,10 @@
 
 ## **ENUMS**
 
-### EnumArrayNonDenseElement {#EnumArrayNonDenseElement}
+### EnumArrayNonDenseElement [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EnumArrayNonDenseElement}
 Type: <code>uint32</code>
 
-*Defined in [benchmarkfidlenumarraynondense/benchmarkfidlenumarraynondense_enum_array_non_dense.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlenumarraynondense_enum_array_non_dense.gen.test.fidl;l=10)*
+*Defined in [benchmarkfidlenumarraynondense/benchmarkfidlenumarraynondense_enum_array_non_dense.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlenumarraynondense_enum_array_non_dense.gen.test.fidl;l=8)*
 
 
 

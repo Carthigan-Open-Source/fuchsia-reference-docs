@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.update.channelcontrol
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ChannelControl {#ChannelControl}
-*Defined in [fuchsia.update.channelcontrol/channelcontrol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.channelcontrol/channelcontrol.fidl;l=12)*
+*Defined in [fuchsia.update.channelcontrol/channelcontrol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.channelcontrol/channelcontrol.fidl;l=10)*
 
 <p>Control the target update channel, this is the channel we will use on the next update check.</p>
 
@@ -17,13 +19,13 @@
 <li>response <code>channel</code> the currently active update channel.</li>
 </ul>
 
-#### Request
+#### Request {#ChannelControl.GetCurrent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ChannelControl.GetCurrent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -45,13 +47,13 @@ checks.  It's always one of:
 <li>response <code>channel</code> the current target channel.</li>
 </ul>
 
-#### Request
+#### Request {#ChannelControl.GetTarget_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ChannelControl.GetTarget_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -66,13 +68,13 @@ checks.  It's always one of:
 <p>Get the list of well-known target channels that can be passed to SetTarget().
 There may be other, unlisted channels.</p>
 
-#### Request
+#### Request {#ChannelControl.GetTargetList_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ChannelControl.GetTargetList_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -93,7 +95,7 @@ valid.</p>
 <li>request <code>channel</code> the new target channel name (name used by the updater)</li>
 </ul>
 
-#### Request
+#### Request {#ChannelControl.SetTarget_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -104,7 +106,7 @@ valid.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ChannelControl.SetTarget_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>

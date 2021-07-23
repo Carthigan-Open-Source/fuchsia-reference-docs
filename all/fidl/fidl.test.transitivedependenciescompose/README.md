@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.transitivedependenciescompose
@@ -6,19 +8,19 @@
 ## **PROTOCOLS**
 
 ## Top {#Top}
-*Defined in [fidl.test.transitivedependenciescompose/top.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/transitive_dependencies_compose/top.test.fidl;l=6)*
+*Defined in [fidl.test.transitivedependenciescompose/top.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/transitive_dependencies_compose/top.test.fidl;l=5)*
 
 
 ### GetFoo {#Top.GetFoo}
 
 
-#### Request
+#### Request {#Top.GetFoo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Top.GetFoo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

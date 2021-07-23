@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.power
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## BatteryInfoProvider {#BatteryInfoProvider}
-*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=103)*
+*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=101)*
 
 <p>Provider interface used to obtain battery status details</p>
 
@@ -14,13 +16,13 @@
 
 <p>Gets battery info</p>
 
-#### Request
+#### Request {#BatteryInfoProvider.GetBatteryInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BatteryInfoProvider.GetBatteryInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,7 +36,7 @@
 
 <p>Registers a watcher for battery info changes</p>
 
-#### Request
+#### Request {#BatteryInfoProvider.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -47,7 +49,7 @@
 
 
 ## BatteryInfoWatcher {#BatteryInfoWatcher}
-*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=112)*
+*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=114)*
 
 <p>Watcher on battery info</p>
 
@@ -55,7 +57,7 @@
 
 <p>Callback triggered when battery info changes</p>
 
-#### Request
+#### Request {#BatteryInfoWatcher.OnChangeBatteryInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -66,13 +68,13 @@
         </tr></table>
 
 
-#### Response
+#### Response {#BatteryInfoWatcher.OnChangeBatteryInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## BatteryManager {#BatteryManager}
-*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=119)*
+*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=123)*
 
 <p>General manager interface for battery management</p>
 
@@ -80,13 +82,13 @@
 
 <p>Gets battery info</p>
 
-#### Request
+#### Request {#BatteryManager.GetBatteryInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BatteryManager.GetBatteryInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -100,7 +102,7 @@
 
 <p>Registers a watcher for battery info changes</p>
 
-#### Request
+#### Request {#BatteryManager.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -120,10 +122,10 @@
 
 ## **ENUMS**
 
-### BatteryStatus {#BatteryStatus}
+### BatteryStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BatteryStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=11)*
+*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=9)*
 
 <p>The overall status of the battery, informing its general availability.</p>
 
@@ -151,10 +153,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### ChargeSource {#ChargeSource}
+### ChargeSource [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ChargeSource}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=32)*
+*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=30)*
 
 <p>The power source for an actively charging battery.</p>
 
@@ -182,10 +184,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ChargeStatus {#ChargeStatus}
+### ChargeStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ChargeStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=23)*
+*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=21)*
 
 <p>The status of the battery with respect to charging.</p>
 
@@ -213,10 +215,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### HealthStatus {#HealthStatus}
+### HealthStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#HealthStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=50)*
+*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=48)*
 
 <p>The general status related to the overall health of the battery.</p>
 
@@ -252,10 +254,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### LevelStatus {#LevelStatus}
+### LevelStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LevelStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=41)*
+*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=39)*
 
 <p>The general status of the battery level.</p>
 
@@ -287,10 +289,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### BatteryInfo {#BatteryInfo}
+### BatteryInfo  {#BatteryInfo data-text="BatteryInfo"}
 
 
-*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=73)*
+*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=71)*
 
 <p>Current battery state information</p>
 
@@ -370,8 +372,8 @@ level status is known.</p>
 
 ## **UNIONS**
 
-### TimeRemaining {#TimeRemaining}
-*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=61)*
+### TimeRemaining [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TimeRemaining data-text="TimeRemaining"}
+*Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=59)*
 
 <p>The time remaining while actively charging or discharging.</p>
 

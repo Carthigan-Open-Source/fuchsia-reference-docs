@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.handles
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Doer {#Doer}
-*Defined in [banjo.examples.handles/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/handles.test.fidl;l=16)*
+*Defined in [banjo.examples.handles/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/handles.test.fidl;l=14)*
 
 
 ### DoSomething {#Doer.DoSomething}
 
 
-#### Request
+#### Request {#Doer.DoSomething_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Doer.DoSomething_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -31,7 +33,7 @@
 ### DoSomethingElse {#Doer.DoSomethingElse}
 
 
-#### Request
+#### Request {#Doer.DoSomethingElse_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -42,7 +44,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Doer.DoSomethingElse_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -51,8 +53,8 @@
 
 ## **STRUCTS**
 
-### Container {#Container}
-*Defined in [banjo.examples.handles/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/handles.test.fidl;l=10)*
+### Container [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Container data-text="Container"}
+*Defined in [banjo.examples.handles/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/handles.test.fidl;l=8)*
 
 
 

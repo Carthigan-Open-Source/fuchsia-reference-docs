@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # test.fidlcodec.examples
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=10)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=8)*
 
 
 ### EchoString {#Echo.EchoString}
 
 
-#### Request
+#### Request {#Echo.EchoString_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Echo.EchoString_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,13 +36,13 @@
         </tr></table>
 
 ## FidlCodecTestInterface {#FidlCodecTestInterface}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=14)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=16)*
 
 
 ### Array1 {#FidlCodecTestInterface.Array1}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Array1_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -55,7 +57,7 @@
 ### Array2 {#FidlCodecTestInterface.Array2}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Array2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -70,7 +72,7 @@
 ### ArrayNullableStruct {#FidlCodecTestInterface.ArrayNullableStruct}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.ArrayNullableStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -85,7 +87,7 @@
 ### ArrayNullableUnion {#FidlCodecTestInterface.ArrayNullableUnion}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.ArrayNullableUnion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -100,7 +102,7 @@
 ### ArrayStruct {#FidlCodecTestInterface.ArrayStruct}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.ArrayStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -115,7 +117,7 @@
 ### ArrayStruct2 {#FidlCodecTestInterface.ArrayStruct2}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.ArrayStruct2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -130,7 +132,7 @@
 ### Bool {#FidlCodecTestInterface.Bool}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Bool_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -145,7 +147,7 @@
 ### BoolStruct {#FidlCodecTestInterface.BoolStruct}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.BoolStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -160,7 +162,7 @@
 ### Complex {#FidlCodecTestInterface.Complex}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Complex_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -180,7 +182,7 @@
 ### DefaultBitsMessage {#FidlCodecTestInterface.DefaultBitsMessage}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.DefaultBitsMessage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -195,7 +197,7 @@
 ### DefaultEnumMessage {#FidlCodecTestInterface.DefaultEnumMessage}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.DefaultEnumMessage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -210,7 +212,7 @@
 ### Empty {#FidlCodecTestInterface.Empty}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Empty_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -220,7 +222,7 @@
 ### Float32 {#FidlCodecTestInterface.Float32}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Float32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -235,7 +237,7 @@
 ### Float64 {#FidlCodecTestInterface.Float64}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Float64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -250,7 +252,7 @@
 ### Handle {#FidlCodecTestInterface.Handle}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Handle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -265,7 +267,7 @@
 ### HandleStructMessage {#FidlCodecTestInterface.HandleStructMessage}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.HandleStructMessage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -280,7 +282,7 @@
 ### HandleTableMessage {#FidlCodecTestInterface.HandleTableMessage}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.HandleTableMessage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -295,7 +297,7 @@
 ### I16BitsMessage {#FidlCodecTestInterface.I16BitsMessage}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.I16BitsMessage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -310,7 +312,7 @@
 ### I16EnumMessage {#FidlCodecTestInterface.I16EnumMessage}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.I16EnumMessage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -325,7 +327,7 @@
 ### I32BitsMessage {#FidlCodecTestInterface.I32BitsMessage}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.I32BitsMessage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -340,7 +342,7 @@
 ### I32EnumMessage {#FidlCodecTestInterface.I32EnumMessage}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.I32EnumMessage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -355,7 +357,7 @@
 ### I64BitsMessage {#FidlCodecTestInterface.I64BitsMessage}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.I64BitsMessage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -370,7 +372,7 @@
 ### I64EnumMessage {#FidlCodecTestInterface.I64EnumMessage}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.I64EnumMessage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -385,7 +387,7 @@
 ### I8BitsMessage {#FidlCodecTestInterface.I8BitsMessage}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.I8BitsMessage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -400,7 +402,7 @@
 ### I8EnumMessage {#FidlCodecTestInterface.I8EnumMessage}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.I8EnumMessage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -415,7 +417,7 @@
 ### Int16 {#FidlCodecTestInterface.Int16}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Int16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -430,7 +432,7 @@
 ### Int32 {#FidlCodecTestInterface.Int32}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Int32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -445,7 +447,7 @@
 ### Int64 {#FidlCodecTestInterface.Int64}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Int64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -460,7 +462,7 @@
 ### Int8 {#FidlCodecTestInterface.Int8}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Int8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -475,7 +477,7 @@
 ### NullableHandle {#FidlCodecTestInterface.NullableHandle}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.NullableHandle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -490,7 +492,7 @@
 ### NullableStruct {#FidlCodecTestInterface.NullableStruct}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.NullableStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -505,7 +507,7 @@
 ### NullableStructAndInt {#FidlCodecTestInterface.NullableStructAndInt}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.NullableStructAndInt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -525,7 +527,7 @@
 ### NullableUnion {#FidlCodecTestInterface.NullableUnion}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.NullableUnion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -545,7 +547,7 @@
 ### NullableUnionIntFirst {#FidlCodecTestInterface.NullableUnionIntFirst}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.NullableUnionIntFirst_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -565,7 +567,7 @@
 ### NullableXUnion {#FidlCodecTestInterface.NullableXUnion}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.NullableXUnion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -585,7 +587,7 @@
 ### NullableXUnionIntFirst {#FidlCodecTestInterface.NullableXUnionIntFirst}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.NullableXUnionIntFirst_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -605,7 +607,7 @@
 ### Protocol {#FidlCodecTestInterface.Protocol}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Protocol_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -620,7 +622,7 @@
 ### RecursiveUnion {#FidlCodecTestInterface.RecursiveUnion}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.RecursiveUnion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -635,7 +637,7 @@
 ### ShortUnion {#FidlCodecTestInterface.ShortUnion}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.ShortUnion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -655,7 +657,7 @@
 ### ShortUnionReserved {#FidlCodecTestInterface.ShortUnionReserved}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.ShortUnionReserved_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -675,7 +677,7 @@
 ### ShortXUnion {#FidlCodecTestInterface.ShortXUnion}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.ShortXUnion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -695,7 +697,7 @@
 ### SmallStructAfterByte {#FidlCodecTestInterface.SmallStructAfterByte}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.SmallStructAfterByte_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -720,7 +722,7 @@
 ### String {#FidlCodecTestInterface.String}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.String_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -735,7 +737,7 @@
 ### StringInt {#FidlCodecTestInterface.StringInt}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.StringInt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -755,7 +757,7 @@
 ### Struct {#FidlCodecTestInterface.Struct}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Struct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -770,7 +772,7 @@
 ### Table {#FidlCodecTestInterface.Table}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Table_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -790,7 +792,7 @@
 ### TraversalMainMessage {#FidlCodecTestInterface.TraversalMainMessage}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.TraversalMainMessage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -810,7 +812,7 @@
 ### TraversalOrderMessage {#FidlCodecTestInterface.TraversalOrderMessage}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.TraversalOrderMessage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -825,7 +827,7 @@
 ### TwoStringArrayInt {#FidlCodecTestInterface.TwoStringArrayInt}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.TwoStringArrayInt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -845,7 +847,7 @@
 ### TwoStringNullableStructInt {#FidlCodecTestInterface.TwoStringNullableStructInt}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.TwoStringNullableStructInt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -865,7 +867,7 @@
 ### TwoStringStructInt {#FidlCodecTestInterface.TwoStringStructInt}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.TwoStringStructInt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -885,7 +887,7 @@
 ### TwoStringVectorInt {#FidlCodecTestInterface.TwoStringVectorInt}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.TwoStringVectorInt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -905,7 +907,7 @@
 ### TwoStringVectors {#FidlCodecTestInterface.TwoStringVectors}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.TwoStringVectors_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -925,7 +927,7 @@
 ### U8U16UnionStruct {#FidlCodecTestInterface.U8U16UnionStruct}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.U8U16UnionStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -940,7 +942,7 @@
 ### Uint16 {#FidlCodecTestInterface.Uint16}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Uint16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -955,7 +957,7 @@
 ### Uint32 {#FidlCodecTestInterface.Uint32}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Uint32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -970,7 +972,7 @@
 ### Uint64 {#FidlCodecTestInterface.Uint64}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Uint64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -985,7 +987,7 @@
 ### Uint8 {#FidlCodecTestInterface.Uint8}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Uint8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1000,7 +1002,7 @@
 ### Union {#FidlCodecTestInterface.Union}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Union_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1020,7 +1022,7 @@
 ### Vector {#FidlCodecTestInterface.Vector}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.Vector_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1035,7 +1037,7 @@
 ### VectorStruct {#FidlCodecTestInterface.VectorStruct}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.VectorStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1050,7 +1052,7 @@
 ### VectorStruct2 {#FidlCodecTestInterface.VectorStruct2}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.VectorStruct2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1065,7 +1067,7 @@
 ### VectorUint32 {#FidlCodecTestInterface.VectorUint32}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.VectorUint32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1080,7 +1082,7 @@
 ### VectorUint8 {#FidlCodecTestInterface.VectorUint8}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.VectorUint8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1095,7 +1097,7 @@
 ### XUnion {#FidlCodecTestInterface.XUnion}
 
 
-#### Request
+#### Request {#FidlCodecTestInterface.XUnion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1113,13 +1115,13 @@
 
 
 ## FidlCodecXUnion {#FidlCodecXUnion}
-*Defined in [test.fidlcodec.examples/xunionmigration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/xunionmigration.fidl;l=8)*
+*Defined in [test.fidlcodec.examples/xunionmigration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/xunionmigration.fidl;l=6)*
 
 
 ### SendAfterMigration {#FidlCodecXUnion.SendAfterMigration}
 
 
-#### Request
+#### Request {#FidlCodecXUnion.SendAfterMigration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1137,13 +1139,13 @@
 
 
 ## ParamProtocol {#ParamProtocol}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=276)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=427)*
 
 
 ### Method {#ParamProtocol.Method}
 
 
-#### Request
+#### Request {#ParamProtocol.Method_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -1154,8 +1156,8 @@
 
 ## **STRUCTS**
 
-### BoolStructType {#BoolStructType}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=97)*
+### BoolStructType  {#BoolStructType data-text="BoolStructType"}
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=248)*
 
 
 
@@ -1170,8 +1172,8 @@
         </tr>
 </table>
 
-### HandleStruct {#HandleStruct}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=244)*
+### HandleStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HandleStruct data-text="HandleStruct"}
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=395)*
 
 
 
@@ -1200,8 +1202,8 @@
         </tr>
 </table>
 
-### OptHandleStruct {#OptHandleStruct}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=250)*
+### OptHandleStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#OptHandleStruct data-text="OptHandleStruct"}
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=401)*
 
 
 
@@ -1223,8 +1225,8 @@
         </tr>
 </table>
 
-### PrimitiveTypes {#PrimitiveTypes}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=101)*
+### PrimitiveTypes  {#PrimitiveTypes data-text="PrimitiveTypes"}
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=252)*
 
 
 
@@ -1316,8 +1318,8 @@
         </tr>
 </table>
 
-### SmallStruct {#SmallStruct}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=116)*
+### SmallStruct  {#SmallStruct data-text="SmallStruct"}
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=267)*
 
 
 
@@ -1346,8 +1348,8 @@
         </tr>
 </table>
 
-### SmallUnevenStruct {#SmallUnevenStruct}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=122)*
+### SmallUnevenStruct  {#SmallUnevenStruct data-text="SmallUnevenStruct"}
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=273)*
 
 
 
@@ -1369,8 +1371,8 @@
         </tr>
 </table>
 
-### TraversalMain {#TraversalMain}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=271)*
+### TraversalMain [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TraversalMain data-text="TraversalMain"}
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=422)*
 
 
 
@@ -1392,8 +1394,8 @@
         </tr>
 </table>
 
-### TraversalOrder {#TraversalOrder}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=260)*
+### TraversalOrder [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TraversalOrder data-text="TraversalOrder"}
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=411)*
 
 
 
@@ -1422,8 +1424,8 @@
         </tr>
 </table>
 
-### TraversalStruct {#TraversalStruct}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=266)*
+### TraversalStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TraversalStruct data-text="TraversalStruct"}
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=417)*
 
 
 
@@ -1445,8 +1447,8 @@
         </tr>
 </table>
 
-### TwoStringStruct {#TwoStringStruct}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=127)*
+### TwoStringStruct  {#TwoStringStruct data-text="TwoStringStruct"}
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=278)*
 
 
 
@@ -1468,8 +1470,8 @@
         </tr>
 </table>
 
-### U8U16UnionStructType {#U8U16UnionStructType}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=178)*
+### U8U16UnionStructType  {#U8U16UnionStructType data-text="U8U16UnionStructType"}
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=329)*
 
 
 
@@ -1488,10 +1490,10 @@
 
 ## **ENUMS**
 
-### DefaultEnum {#DefaultEnum}
+### DefaultEnum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DefaultEnum}
 Type: <code>uint32</code>
 
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=182)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=333)*
 
 
 
@@ -1502,10 +1504,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### I16Enum {#I16Enum}
+### I16Enum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#I16Enum}
 Type: <code>int16</code>
 
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=190)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=341)*
 
 
 
@@ -1516,10 +1518,10 @@ Type: <code>int16</code>
             <td></td>
         </tr></table>
 
-### I32Enum {#I32Enum}
+### I32Enum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#I32Enum}
 Type: <code>int32</code>
 
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=194)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=345)*
 
 
 
@@ -1530,10 +1532,10 @@ Type: <code>int32</code>
             <td></td>
         </tr></table>
 
-### I64Enum {#I64Enum}
+### I64Enum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#I64Enum}
 Type: <code>int64</code>
 
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=198)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=349)*
 
 
 
@@ -1544,10 +1546,10 @@ Type: <code>int64</code>
             <td></td>
         </tr></table>
 
-### I8Enum {#I8Enum}
+### I8Enum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#I8Enum}
 Type: <code>int8</code>
 
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=186)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=337)*
 
 
 
@@ -1562,10 +1564,10 @@ Type: <code>int8</code>
 
 ## **TABLES**
 
-### HandleTable {#HandleTable}
+### HandleTable [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HandleTable data-text="HandleTable"}
 
 
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=255)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=406)*
 
 
 
@@ -1587,10 +1589,10 @@ Type: <code>int8</code>
             <td></td>
         </tr></table>
 
-### ReservedExample {#ReservedExample}
+### ReservedExample  {#ReservedExample data-text="ReservedExample"}
 
 
-*Defined in [test.fidlcodec.examples/reserved_member.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/reserved_member.test.fidl;l=8)*
+*Defined in [test.fidlcodec.examples/reserved_member.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/reserved_member.test.fidl;l=6)*
 
 
 
@@ -1612,10 +1614,10 @@ Type: <code>int8</code>
             <td></td>
         </tr></table>
 
-### ValueTable {#ValueTable}
+### ValueTable  {#ValueTable data-text="ValueTable"}
 
 
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=237)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=388)*
 
 
 
@@ -1655,8 +1657,8 @@ Type: <code>int8</code>
 
 ## **UNIONS**
 
-### DataElement {#DataElement}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=163)*
+### DataElement [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DataElement data-text="DataElement"}
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=314)*
 
 
 <table>
@@ -1734,8 +1736,8 @@ Type: <code>int8</code>
             <td></td>
         </tr></table>
 
-### IntStructUnion {#IntStructUnion}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=132)*
+### IntStructUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#IntStructUnion data-text="IntStructUnion"}
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=283)*
 
 
 <table>
@@ -1753,8 +1755,8 @@ Type: <code>int8</code>
             <td></td>
         </tr></table>
 
-### IntStructXunion {#IntStructXunion}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=137)*
+### IntStructXunion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#IntStructXunion data-text="IntStructXunion"}
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=288)*
 
 
 <table>
@@ -1772,8 +1774,8 @@ Type: <code>int8</code>
             <td></td>
         </tr></table>
 
-### NowAsXUnion {#NowAsXUnion}
-*Defined in [test.fidlcodec.examples/xunionmigration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/xunionmigration.fidl;l=12)*
+### NowAsXUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#NowAsXUnion data-text="NowAsXUnion"}
+*Defined in [test.fidlcodec.examples/xunionmigration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/xunionmigration.fidl;l=13)*
 
 
 <table>
@@ -1791,8 +1793,8 @@ Type: <code>int8</code>
             <td></td>
         </tr></table>
 
-### OriginalUnion {#OriginalUnion}
-*Defined in [test.fidlcodec.examples/xunionmigration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/xunionmigration.fidl;l=17)*
+### OriginalUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#OriginalUnion data-text="OriginalUnion"}
+*Defined in [test.fidlcodec.examples/xunionmigration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/xunionmigration.fidl;l=18)*
 
 
 <table>
@@ -1810,8 +1812,8 @@ Type: <code>int8</code>
             <td></td>
         </tr></table>
 
-### U8U16Union {#U8U16Union}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=142)*
+### U8U16Union [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#U8U16Union data-text="U8U16Union"}
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=293)*
 
 
 <table>
@@ -1829,8 +1831,8 @@ Type: <code>int8</code>
             <td></td>
         </tr></table>
 
-### U8U16UnionReserved {#U8U16UnionReserved}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=147)*
+### U8U16UnionReserved [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#U8U16UnionReserved data-text="U8U16UnionReserved"}
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=298)*
 
 
 <table>
@@ -1854,8 +1856,8 @@ Type: <code>int8</code>
             <td></td>
         </tr></table>
 
-### U8U16Xunion {#U8U16Xunion}
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=153)*
+### U8U16Xunion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#U8U16Xunion data-text="U8U16Xunion"}
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=304)*
 
 
 <table>
@@ -1877,10 +1879,10 @@ Type: <code>int8</code>
 
 ## **BITS**
 
-### DefaultBits {#DefaultBits}
+### DefaultBits [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DefaultBits}
 Type: <code>uint32</code>
 
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=202)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=353)*
 
 
 
@@ -1903,10 +1905,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### I16Bits {#I16Bits}
+### I16Bits [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#I16Bits}
 Type: <code>uint16</code>
 
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=216)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=367)*
 
 
 
@@ -1929,10 +1931,10 @@ Type: <code>uint16</code>
             <td></td>
         </tr></table>
 
-### I32Bits {#I32Bits}
+### I32Bits [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#I32Bits}
 Type: <code>uint64</code>
 
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=223)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=374)*
 
 
 
@@ -1955,10 +1957,10 @@ Type: <code>uint64</code>
             <td></td>
         </tr></table>
 
-### I64Bits {#I64Bits}
+### I64Bits [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#I64Bits}
 Type: <code>uint64</code>
 
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=230)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=381)*
 
 
 
@@ -1981,10 +1983,10 @@ Type: <code>uint64</code>
             <td></td>
         </tr></table>
 
-### I8Bits {#I8Bits}
+### I8Bits [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#I8Bits}
 Type: <code>uint8</code>
 
-*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=209)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=360)*
 
 
 
@@ -2013,7 +2015,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_SEQUENCE_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=160">MAX_SEQUENCE_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=311">MAX_SEQUENCE_LENGTH</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -2021,7 +2023,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="MAX_STRING_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=161">MAX_STRING_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/types.test.fidl;l=312">MAX_STRING_LENGTH</a></td>
             <td>
                     <code>1024</code>
                 </td>

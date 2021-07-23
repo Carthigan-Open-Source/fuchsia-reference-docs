@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.pwm
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Pwm {#Pwm}
-*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pwm/pwm.fidl;l=38)*
+*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pwm/pwm.fidl;l=39)*
 
 
 ### Disable {#Pwm.Disable}
@@ -14,13 +16,13 @@
 <p>Disables the PWM.
 @Returns : |s| : ZX_OK  if success.</p>
 
-#### Request
+#### Request {#Pwm.Disable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Pwm.Disable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -35,13 +37,13 @@
 <p>Enables the PWM.
 @Returns : |s| : ZX_OK if success.</p>
 
-#### Request
+#### Request {#Pwm.Enable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Pwm.Enable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -57,13 +59,13 @@
 @Returns : |s| : ZX_OK if success.
 @Returns : |config| : current config of PWM.</p>
 
-#### Request
+#### Request {#Pwm.GetConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Pwm.GetConfig_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -84,7 +86,7 @@
 |config| : Configurations.
 @Returns : |s| : ZX_OK if success.</p>
 
-#### Request
+#### Request {#Pwm.SetConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -95,7 +97,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Pwm.SetConfig_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -106,7 +108,7 @@
         </tr></table>
 
 ## PwmImpl {#PwmImpl}
-*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pwm/pwm.fidl;l=59)*
+*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pwm/pwm.fidl;l=72)*
 
 
 ### Disable {#PwmImpl.Disable}
@@ -115,7 +117,7 @@
 |idx| : Index of requested PWM.
 @Returns : |s| : ZX_OK  if success.</p>
 
-#### Request
+#### Request {#PwmImpl.Disable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -126,7 +128,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#PwmImpl.Disable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -142,7 +144,7 @@
 |idx| : Index of requested PWM.
 @Returns : |s| : ZX_OK if success.</p>
 
-#### Request
+#### Request {#PwmImpl.Enable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -153,7 +155,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#PwmImpl.Enable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -170,7 +172,7 @@
 @Returns: |s| : ZX_OK if success.
 @Returns : |config| : current config of PWM.</p>
 
-#### Request
+#### Request {#PwmImpl.GetConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -181,7 +183,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#PwmImpl.GetConfig_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -203,7 +205,7 @@
 |config| : Configurations.
 @Returns : |s| : ZX_OK if success.</p>
 
-#### Request
+#### Request {#PwmImpl.SetConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -219,7 +221,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#PwmImpl.SetConfig_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -233,8 +235,8 @@
 
 ## **STRUCTS**
 
-### PwmConfig {#PwmConfig}
-*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pwm/pwm.fidl;l=10)*
+### PwmConfig  {#PwmConfig data-text="PwmConfig"}
+*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pwm/pwm.fidl;l=8)*
 
 
 

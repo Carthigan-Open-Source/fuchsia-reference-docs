@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.simple
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Drawing {#Drawing}
-*Defined in [banjo.examples.simple/simple.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/simple.test.fidl;l=27)*
+*Defined in [banjo.examples.simple/simple.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/simple.test.fidl;l=26)*
 
 
 ### Describe {#Drawing.Describe}
 
 
-#### Request
+#### Request {#Drawing.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Drawing.Describe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -36,7 +38,7 @@
 ### Draw {#Drawing.Draw}
 
 
-#### Request
+#### Request {#Drawing.Draw_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -52,7 +54,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Drawing.Draw_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -60,7 +62,7 @@
 ### DrawArray {#Drawing.DrawArray}
 
 
-#### Request
+#### Request {#Drawing.DrawArray_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -71,7 +73,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Drawing.DrawArray_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -84,7 +86,7 @@
 ### DrawLots {#Drawing.DrawLots}
 
 
-#### Request
+#### Request {#Drawing.DrawLots_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -95,7 +97,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Drawing.DrawLots_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -114,8 +116,8 @@
 
 ## **STRUCTS**
 
-### Point {#Point}
-*Defined in [banjo.examples.simple/simple.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/simple.test.fidl;l=10)*
+### Point  {#Point data-text="Point"}
+*Defined in [banjo.examples.simple/simple.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/simple.test.fidl;l=8)*
 
 
 
@@ -137,8 +139,8 @@
         </tr>
 </table>
 
-### StructWithZxField {#StructWithZxField}
-*Defined in [banjo.examples.simple/simple.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/simple.test.fidl;l=15)*
+### StructWithZxField  {#StructWithZxField data-text="StructWithZxField"}
+*Defined in [banjo.examples.simple/simple.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/simple.test.fidl;l=13)*
 
 
 
@@ -157,10 +159,10 @@
 
 ## **ENUMS**
 
-### Direction {#Direction}
+### Direction [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Direction}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.simple/simple.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/simple.test.fidl;l=19)*
+*Defined in [banjo.examples.simple/simple.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/simple.test.fidl;l=17)*
 
 
 

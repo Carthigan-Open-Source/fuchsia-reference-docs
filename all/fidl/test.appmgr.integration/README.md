@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # test.appmgr.integration
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## DataFileReaderWriter {#DataFileReaderWriter}
-*Defined in [test.appmgr.integration/data_file_reader_writer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/util/data_file_reader_writer.fidl;l=13)*
+*Defined in [test.appmgr.integration/data_file_reader_writer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/util/data_file_reader_writer.fidl;l=11)*
 
 
 ### ReadFile {#DataFileReaderWriter.ReadFile}
 
 
-#### Request
+#### Request {#DataFileReaderWriter.ReadFile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DataFileReaderWriter.ReadFile_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -36,7 +38,7 @@
 ### WriteFile {#DataFileReaderWriter.WriteFile}
 
 
-#### Request
+#### Request {#DataFileReaderWriter.WriteFile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -52,7 +54,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DataFileReaderWriter.WriteFile_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # benchmarkfidlmedia
@@ -12,7 +14,7 @@
 ### Echo {#StreamPacketEchoCall.Echo}
 
 
-#### Request
+#### Request {#StreamPacketEchoCall.Echo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#StreamPacketEchoCall.Echo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,7 +36,7 @@
         </tr></table>
 
 ## StreamPacketEventProtocol {#StreamPacketEventProtocol}
-*Defined in [benchmarkfidlmedia/benchmarkfidlmedia_media.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlmedia_media.test.fidl;l=20)*
+*Defined in [benchmarkfidlmedia/benchmarkfidlmedia_media.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlmedia_media.test.fidl;l=18)*
 
 
 ### Send {#StreamPacketEventProtocol.Send}
@@ -42,7 +44,7 @@
 
 
 
-#### Response
+#### Response {#StreamPacketEventProtocol.Send_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -56,8 +58,8 @@
 
 ## **STRUCTS**
 
-### StreamPacket {#StreamPacket}
-*Defined in [benchmarkfidlmedia/benchmarkfidlmedia_media.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlmedia_media.test.fidl;l=10)*
+### StreamPacket  {#StreamPacket data-text="StreamPacket"}
+*Defined in [benchmarkfidlmedia/benchmarkfidlmedia_media.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlmedia_media.test.fidl;l=8)*
 
 
 

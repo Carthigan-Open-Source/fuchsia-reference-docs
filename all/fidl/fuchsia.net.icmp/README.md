@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.net.icmp
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## EchoSocket {#EchoSocket}
-*Defined in [fuchsia.net.icmp/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.icmp/echo.fidl;l=50)*
+*Defined in [fuchsia.net.icmp/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.icmp/echo.fidl;l=51)*
 
 <p>EchoSocket is a socket that allows sending ICMP echo requests and receiving
 ICMP echo replies.</p>
@@ -23,7 +25,7 @@ addresses do not match IP versions.</p>
 
 
 
-#### Response
+#### Response {#EchoSocket.OnOpen_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -40,7 +42,7 @@ addresses do not match IP versions.</p>
 address for the time being. The configured local address from
 <code>EchoSocketConfig</code> is ignored.</p>
 
-#### Request
+#### Request {#EchoSocket.SendRequest_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -65,13 +67,13 @@ ignored local address from <code>EchoSocketConfig</code>.</p>
 <li><code>OUT_OF_RANGE</code> when the packet is larger than the MTU</li>
 </ul>
 
-#### Request
+#### Request {#EchoSocket.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#EchoSocket.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -82,7 +84,7 @@ ignored local address from <code>EchoSocketConfig</code>.</p>
         </tr></table>
 
 ## Provider {#Provider}
-*Defined in [fuchsia.net.icmp/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.icmp/echo.fidl;l=36)*
+*Defined in [fuchsia.net.icmp/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.icmp/echo.fidl;l=34)*
 
 <p>Provides clients access to ICMP echo sockets through EchoSockets.</p>
 
@@ -92,7 +94,7 @@ ignored local address from <code>EchoSocketConfig</code>.</p>
 ICMP echo replies. A protocol request <code>socket</code> provides an interface to
 the EchoSocket for the new ICMP echo socket.</p>
 
-#### Request
+#### Request {#Provider.OpenEchoSocket_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -113,8 +115,8 @@ the EchoSocket for the new ICMP echo socket.</p>
 
 ## **STRUCTS**
 
-### EchoPacket {#EchoPacket}
-*Defined in [fuchsia.net.icmp/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.icmp/echo.fidl;l=80)*
+### EchoPacket  {#EchoPacket data-text="EchoPacket"}
+*Defined in [fuchsia.net.icmp/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.icmp/echo.fidl;l=87)*
 
 <p>EchoPacket specifies ICMP fields for an echo request or reply. IP fields
 are set and verified upon <code>OpenEchoSocket</code>.</p>
@@ -142,8 +144,8 @@ of the network to avoid being fragmented.</p>
         </tr>
 </table>
 
-### EchoSocket_Watch_Response {#EchoSocket_Watch_Response}
-*Defined in [fuchsia.net.icmp/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.icmp/echo.fidl;l=68)*
+### EchoSocket_Watch_Response  {#EchoSocket_Watch_Response data-text="EchoSocket_Watch_Response"}
+*Defined in [fuchsia.net.icmp/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.icmp/echo.fidl;l=71)*
 
 
 
@@ -164,10 +166,10 @@ of the network to avoid being fragmented.</p>
 
 ## **TABLES**
 
-### EchoSocketConfig {#EchoSocketConfig}
+### EchoSocketConfig  {#EchoSocketConfig data-text="EchoSocketConfig"}
 
 
-*Defined in [fuchsia.net.icmp/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.icmp/echo.fidl;l=12)*
+*Defined in [fuchsia.net.icmp/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.icmp/echo.fidl;l=10)*
 
 <p>Configuration for an ICMP echo socket.</p>
 
@@ -207,8 +209,8 @@ in error.</p>
 
 ## **UNIONS**
 
-### EchoSocket_Watch_Result {#EchoSocket_Watch_Result}
-*Defined in [fuchsia.net.icmp/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.icmp/echo.fidl;l=68)*
+### EchoSocket_Watch_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#EchoSocket_Watch_Result data-text="EchoSocket_Watch_Result"}
+*Defined in [fuchsia.net.icmp/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.icmp/echo.fidl;l=71)*
 
 
 <table>

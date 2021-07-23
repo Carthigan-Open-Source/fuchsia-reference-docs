@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ldsvc
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
-*Defined in [fuchsia.ldsvc/ldsvc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ldsvc/ldsvc.fidl;l=19)*
+*Defined in [fuchsia.ldsvc/ldsvc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ldsvc/ldsvc.fidl;l=15)*
 
 <p>See ///docs/zircon/program_loading.md for a more complete
 description of this and related process bootstrapping protocols, and
@@ -17,7 +19,7 @@ interpretation of names, paths, and configurations.</p>
 
 <p>Obtain a new loader service connection.</p>
 
-#### Request
+#### Request {#Loader.Clone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -28,7 +30,7 @@ interpretation of names, paths, and configurations.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Loader.Clone_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -45,7 +47,7 @@ configuration.  This is intended to affect how later
 <code>LoadObject</code> requests decide what particular implementation
 file to supply for a given name.</p>
 
-#### Request
+#### Request {#Loader.Config_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -56,7 +58,7 @@ file to supply for a given name.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Loader.Config_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -70,7 +72,7 @@ file to supply for a given name.</p>
 
 <p>Cleanly shutdown the connection to the Loader service.</p>
 
-#### Request
+#### Request {#Loader.Done_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -82,7 +84,7 @@ file to supply for a given name.</p>
 <p>The dynamic linker sends <code>object_name</code> and gets back a VMO
 handle containing the file.</p>
 
-#### Request
+#### Request {#Loader.LoadObject_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -93,7 +95,7 @@ handle containing the file.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Loader.LoadObject_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

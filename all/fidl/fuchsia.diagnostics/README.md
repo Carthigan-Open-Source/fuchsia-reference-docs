@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.diagnostics
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ArchiveAccessor {#ArchiveAccessor}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=148)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=147)*
 
 <p>Outer protocol for interacting with the different diagnostics data sources.</p>
 
@@ -41,7 +43,7 @@ specifies how to configure the stream.</p>
 </li>
 </ul>
 
-#### Request
+#### Request {#ArchiveAccessor.StreamDiagnostics_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -59,7 +61,7 @@ specifies how to configure the stream.</p>
 
 
 ## BatchIterator {#BatchIterator}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=171)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=173)*
 
 <p>Conceptually, a directory iterator, where each element in the iterator is a single
 complete file that can be concatenated with other results.</p>
@@ -90,13 +92,13 @@ dropped, but future calls to GetNext will provide new subsets of
 FormattedDataHierarchies.</li>
 </ul>
 
-#### Request
+#### Request {#BatchIterator.GetNext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BatchIterator.GetNext_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -110,8 +112,8 @@ FormattedDataHierarchies.</li>
 
 ## **STRUCTS**
 
-### BatchIterator_GetNext_Response {#BatchIterator_GetNext_Response}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=196)*
+### BatchIterator_GetNext_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BatchIterator_GetNext_Response data-text="BatchIterator_GetNext_Response"}
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=198)*
 
 
 
@@ -126,8 +128,8 @@ FormattedDataHierarchies.</li>
         </tr>
 </table>
 
-### PropertySelector {#PropertySelector}
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=97)*
+### PropertySelector  {#PropertySelector data-text="PropertySelector"}
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=96)*
 
 <p>A selector defining a set of nodes to match, and on those matched nodes a set of named
 properties to match.</p>
@@ -166,8 +168,8 @@ on any node matched by node_path.</p>
         </tr>
 </table>
 
-### SubtreeSelector {#SubtreeSelector}
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=79)*
+### SubtreeSelector  {#SubtreeSelector data-text="SubtreeSelector"}
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=78)*
 
 <p>A selector defining a set of nodes to match, for which the entire subtree including
 those nodes are selected.</p>
@@ -199,10 +201,10 @@ will match all nodes below b which start with the character &quot;c&quot;.</p>
 
 ## **ENUMS**
 
-### DataType {#DataType}
+### DataType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DataType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=68)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=67)*
 
 
 
@@ -224,10 +226,10 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
-### Format {#Format}
+### Format [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Format}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.diagnostics/format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/format.fidl;l=10)*
+*Defined in [fuchsia.diagnostics/format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/format.fidl;l=8)*
 
 <p>Enum used to specify the output format for
 Reader results.</p>
@@ -247,10 +249,10 @@ Schema specifications.</p>
 </td>
         </tr></table>
 
-### ReaderError {#ReaderError}
+### ReaderError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ReaderError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=19)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=18)*
 
 <p>Enum describing the potential failure states of the streaming protocol when serving results
 to the client over the result iterator.</p>
@@ -263,10 +265,10 @@ to the client over the result iterator.</p>
             <td></td>
         </tr></table>
 
-### Severity {#Severity}
+### Severity [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Severity}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.diagnostics/severity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/severity.fidl;l=11)*
+*Defined in [fuchsia.diagnostics/severity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/severity.fidl;l=9)*
 
 <p>The severity of a given record.</p>
 
@@ -304,10 +306,10 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
-### StreamMode {#StreamMode}
+### StreamMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StreamMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=54)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=53)*
 
 <p>Enum specifying the modes by which a user can connect to and stream diagnostics metrics.</p>
 
@@ -338,10 +340,10 @@ the stream, newly arrived data is buffered.</p>
 
 ## **TABLES**
 
-### ComponentSelector {#ComponentSelector}
+### ComponentSelector  {#ComponentSelector data-text="ComponentSelector"}
 
 
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=66)*
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=65)*
 
 <p>Specifies a pattern of component relative monikers which
 identify components being selected for.</p>
@@ -378,10 +380,10 @@ the current selector.</p>
 </td>
         </tr></table>
 
-### Interest {#Interest}
+### Interest  {#Interest data-text="Interest"}
 
 
-*Defined in [fuchsia.diagnostics/interest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/interest.fidl;l=10)*
+*Defined in [fuchsia.diagnostics/interest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/interest.fidl;l=8)*
 
 <p>Interest expresses the scope of clients' desired diagnostics data,
 e.g. for filtering messages or controlling their generation.</p>
@@ -401,10 +403,10 @@ above this severity.</p>
 </td>
         </tr></table>
 
-### PerformanceConfiguration {#PerformanceConfiguration}
+### PerformanceConfiguration  {#PerformanceConfiguration data-text="PerformanceConfiguration"}
 
 
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=89)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=88)*
 
 <p>Parameters which configure a diagnostics stream's performance properties.</p>
 
@@ -440,10 +442,10 @@ NOTE: OPTIONAL</p>
 </td>
         </tr></table>
 
-### Selector {#Selector}
+### Selector  {#Selector data-text="Selector"}
 
 
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=145)*
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=144)*
 
 <p>Structured selector containing all required information for pattern-matching onto
 string-named properties owned by nodes in a data hierarchy, where data hierarchies belong
@@ -482,10 +484,10 @@ within the data hierarchies owned by components matched by
 </td>
         </tr></table>
 
-### StreamParameters {#StreamParameters}
+### StreamParameters  {#StreamParameters data-text="StreamParameters"}
 
 
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=109)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=108)*
 
 <p>Parameters needed to configure a stream of diagnostics information.</p>
 
@@ -563,8 +565,8 @@ NOTE: OPTIONAL</p>
 
 ## **UNIONS**
 
-### BatchIterator_GetNext_Result {#BatchIterator_GetNext_Result}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=196)*
+### BatchIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BatchIterator_GetNext_Result data-text="BatchIterator_GetNext_Result"}
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=198)*
 
 
 <table>
@@ -582,8 +584,8 @@ NOTE: OPTIONAL</p>
             <td></td>
         </tr></table>
 
-### ClientSelectorConfiguration {#ClientSelectorConfiguration}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=77)*
+### ClientSelectorConfiguration [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ClientSelectorConfiguration data-text="ClientSelectorConfiguration"}
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=76)*
 
 
 <table>
@@ -606,8 +608,8 @@ all data that their connection is able to expose.</p>
 </td>
         </tr></table>
 
-### FormattedContent {#FormattedContent}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=43)*
+### FormattedContent [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FormattedContent data-text="FormattedContent"}
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=42)*
 
 <p>A fidl union containing a complete hierarchy of structured diagnostics
 data, such that the content can be parsed into a file by itself.</p>
@@ -631,8 +633,8 @@ The VMO will contain up to 1mb of diagnostics data.</p>
 </td>
         </tr></table>
 
-### SelectorArgument {#SelectorArgument}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=27)*
+### SelectorArgument [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SelectorArgument data-text="SelectorArgument"}
+*Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=26)*
 
 <p>Argument used for Archive selectors, can be either the pre-parsed
 fidl struct or string representation.</p>
@@ -660,8 +662,8 @@ See https://fuchsia.dev/fuchsia-src/reference/diagnostics/selectors for more inf
 </td>
         </tr></table>
 
-### StringSelector {#StringSelector}
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=21)*
+### StringSelector [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StringSelector data-text="StringSelector"}
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=20)*
 
 <p>StringSelector is an union defining different ways to describe a pattern to match
 strings against.</p>
@@ -699,8 +701,8 @@ characters are treated as special, or carry special syntax.</p>
 </td>
         </tr></table>
 
-### TreeSelector {#TreeSelector}
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=122)*
+### TreeSelector [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TreeSelector data-text="TreeSelector"}
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=121)*
 
 <p>TreeSelector represents a selection request on a hierarchy of named nodes, with
 named properties on those nodes.</p>
@@ -732,7 +734,7 @@ propperties to match.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAXIMUM_ENTRIES_PER_BATCH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=15">MAXIMUM_ENTRIES_PER_BATCH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=14">MAXIMUM_ENTRIES_PER_BATCH</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -742,7 +744,7 @@ VMOs and there is a limit of 64 handles per fidl message.</p>
 </td>
         </tr>
     <tr id="MAXIMUM_RAW_SELECTOR_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=11">MAXIMUM_RAW_SELECTOR_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=10">MAXIMUM_RAW_SELECTOR_LENGTH</a></td>
             <td>
                     <code>1024</code>
                 </td>
@@ -752,7 +754,7 @@ canonical selectors we've ecountered.</p>
 </td>
         </tr>
     <tr id="MAX_DATA_HIERARCHY_DEPTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=17">MAX_DATA_HIERARCHY_DEPTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=16">MAX_DATA_HIERARCHY_DEPTH</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -760,7 +762,7 @@ canonical selectors we've ecountered.</p>
             <td></td>
         </tr>
     <tr id="MAX_MONIKER_SEGMENTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=13">MAX_MONIKER_SEGMENTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=12">MAX_MONIKER_SEGMENTS</a></td>
             <td>
                     <code>25</code>
                 </td>
@@ -768,7 +770,7 @@ canonical selectors we've ecountered.</p>
             <td></td>
         </tr>
     <tr id="MAX_STRING_SELECTOR_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=9">MAX_STRING_SELECTOR_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=8">MAX_STRING_SELECTOR_LENGTH</a></td>
             <td>
                     <code>100</code>
                 </td>

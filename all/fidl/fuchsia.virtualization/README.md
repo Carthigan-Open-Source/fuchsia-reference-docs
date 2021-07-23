@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.virtualization
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## BalloonController {#BalloonController}
-*Defined in [fuchsia.virtualization/balloon_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/balloon_controller.fidl;l=18)*
+*Defined in [fuchsia.virtualization/balloon_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/balloon_controller.fidl;l=16)*
 
 <p>A <code>BalloonController</code> controls a guest instance's memory balloon.</p>
 
@@ -14,13 +16,13 @@
 
 <p>Get memory statistics of the guest instance.</p>
 
-#### Request
+#### Request {#BalloonController.GetMemStats_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BalloonController.GetMemStats_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -39,13 +41,13 @@
 
 <p>Get the number of pages in the memory balloon.</p>
 
-#### Request
+#### Request {#BalloonController.GetNumPages_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BalloonController.GetNumPages_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -63,7 +65,7 @@ provide additional pages to the memory balloon. If <code>num_pages</code> is les
 than the current value, the guest instance is free to reclaim pages from
 the memory balloon.</p>
 
-#### Request
+#### Request {#BalloonController.RequestNumPages_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -76,23 +78,48 @@ the memory balloon.</p>
 
 
 ## Guest {#Guest}
-*Defined in [fuchsia.virtualization/guest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest.fidl;l=12)*
+*Defined in [fuchsia.virtualization/guest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest.fidl;l=10)*
 
 <p>A <code>Guest</code> provides access to services of a guest instance.</p>
 
-### GetSerial {#Guest.GetSerial}
+### GetConsole {#Guest.GetConsole}
 
-<p>Get the socket for the primary serial device of the guest. The details
-regarding what output is produced and what input is accepted are
-determined by each guest.</p>
+<p>Get a guest console.</p>
+<p>The details regarding what output is produced and what input is accepted
+are determined by each guest, but will typically be a read/write socket
+with a shell.</p>
+<p>Returns ZX_ERR_UNAVAILABLE if the guest has no configured console.</p>
 
-#### Request
+#### Request {#Guest.GetConsole_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Guest.GetConsole_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Guest_GetConsole_Result'>Guest_GetConsole_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetSerial {#Guest.GetSerial}
+
+<p>Get the socket for low-level guest debug logs.</p>
+<p>The details regarding what output is produced and what input is accepted
+are determined by each guest, but will typically be a read-only socket
+with the guest kernel's serial logs.</p>
+
+#### Request {#Guest.GetSerial_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response {#Guest.GetSerial_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -111,13 +138,13 @@ determined by each guest.</p>
 
 <p>Get the |guest_config|.</p>
 
-#### Request
+#### Request {#GuestConfigProvider.Get_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#GuestConfigProvider.Get_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -128,7 +155,7 @@ determined by each guest.</p>
         </tr></table>
 
 ## GuestVsockAcceptor {#GuestVsockAcceptor}
-*Defined in [fuchsia.virtualization/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/vsock.fidl;l=21)*
+*Defined in [fuchsia.virtualization/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/vsock.fidl;l=19)*
 
 <p>Exposed by guests capable of listening via vsocks. On a request to establish
 a connection, the <code>Accept</code> method will be called. If the port is open and
@@ -138,7 +165,7 @@ accepting connections, the implementation should return <code>ZX_OK</code>.</p>
 ### Accept {#GuestVsockAcceptor.Accept}
 
 
-#### Request
+#### Request {#GuestVsockAcceptor.Accept_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -164,7 +191,7 @@ accepting connections, the implementation should return <code>ZX_OK</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#GuestVsockAcceptor.Accept_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -175,7 +202,7 @@ accepting connections, the implementation should return <code>ZX_OK</code>.</p>
         </tr></table>
 
 ## GuestVsockEndpoint {#GuestVsockEndpoint}
-*Defined in [fuchsia.virtualization/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/vsock.fidl;l=51)*
+*Defined in [fuchsia.virtualization/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/vsock.fidl;l=68)*
 
 <p>Exposed by guests capable of handling vsock traffic. During
 initialization the Manager will assign a unique CID to this endpoint and
@@ -188,7 +215,7 @@ implementation that can handle any inbound connection requests.</p>
 
 
 
-#### Response
+#### Response {#GuestVsockEndpoint.OnShutdown_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -216,7 +243,7 @@ implementation that can handle any inbound connection requests.</p>
 ### SetContextId {#GuestVsockEndpoint.SetContextId}
 
 
-#### Request
+#### Request {#GuestVsockEndpoint.SetContextId_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -239,7 +266,7 @@ implementation that can handle any inbound connection requests.</p>
 
 
 ## HostVsockAcceptor {#HostVsockAcceptor}
-*Defined in [fuchsia.virtualization/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/vsock.fidl;l=30)*
+*Defined in [fuchsia.virtualization/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/vsock.fidl;l=34)*
 
 <p>Exposed by a host capable of listening via vsocks. A variant of a
 <code>GuestVsockAcceptor</code> that is responsible for creating the <code>handle</code> with which
@@ -249,7 +276,7 @@ on the current configuration.</p>
 ### Accept {#HostVsockAcceptor.Accept}
 
 
-#### Request
+#### Request {#HostVsockAcceptor.Accept_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -270,7 +297,7 @@ on the current configuration.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#HostVsockAcceptor.Accept_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -286,7 +313,7 @@ on the current configuration.</p>
         </tr></table>
 
 ## HostVsockConnector {#HostVsockConnector}
-*Defined in [fuchsia.virtualization/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/vsock.fidl;l=40)*
+*Defined in [fuchsia.virtualization/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/vsock.fidl;l=50)*
 
 <p>Exposed by a host capable of connecting via vsocks. This allows a guest to
 identify itself via {src_cid, src_port}, and request to connect to
@@ -297,7 +324,7 @@ on the current configuration.</p>
 ### Connect {#HostVsockConnector.Connect}
 
 
-#### Request
+#### Request {#HostVsockConnector.Connect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -323,7 +350,7 @@ on the current configuration.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#HostVsockConnector.Connect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -339,7 +366,7 @@ on the current configuration.</p>
         </tr></table>
 
 ## HostVsockEndpoint {#HostVsockEndpoint}
-*Defined in [fuchsia.virtualization/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/vsock.fidl;l=59)*
+*Defined in [fuchsia.virtualization/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/vsock.fidl;l=84)*
 
 <p>Exposed by a host to provide the ability for listeners to be multiplexed by
 port and to manage dynamic port allocation for outbound connections.</p>
@@ -349,7 +376,7 @@ port and to manage dynamic port allocation for outbound connections.</p>
 <p>Similar to <code>HostVsockConnector.Connect</code> except the <code>src_cid</code> is
 <code>HOST_CID</code> and <code>src_port</code> is generated automatically.</p>
 
-#### Request
+#### Request {#HostVsockEndpoint.Connect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -370,7 +397,7 @@ port and to manage dynamic port allocation for outbound connections.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#HostVsockEndpoint.Connect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -384,7 +411,7 @@ port and to manage dynamic port allocation for outbound connections.</p>
 
 <p>Register <code>acceptor</code> to be invoked for any connection requests to <code>port</code>.</p>
 
-#### Request
+#### Request {#HostVsockEndpoint.Listen_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -400,7 +427,7 @@ port and to manage dynamic port allocation for outbound connections.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#HostVsockEndpoint.Listen_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -411,7 +438,7 @@ port and to manage dynamic port allocation for outbound connections.</p>
         </tr></table>
 
 ## Manager {#Manager}
-*Defined in [fuchsia.virtualization/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/manager.fidl;l=30)*
+*Defined in [fuchsia.virtualization/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/manager.fidl;l=28)*
 
 
 ### Connect {#Manager.Connect}
@@ -420,7 +447,7 @@ port and to manage dynamic port allocation for outbound connections.</p>
 <code>id</code> can be found via a call to <code>List</code>.</p>
 <p>This is intended for diagnostic purposes only.</p>
 
-#### Request
+#### Request {#Manager.Connect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -443,7 +470,7 @@ port and to manage dynamic port allocation for outbound connections.</p>
 <p>The <code>label</code> is a string that is used for diagnostic purposes, such as
 naming resources and dumping debug info.</p>
 
-#### Request
+#### Request {#Manager.Create_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -465,13 +492,13 @@ naming resources and dumping debug info.</p>
 <p>Query for existing guest environments.</p>
 <p>This is intended for diagnostic purposes only.</p>
 
-#### Request
+#### Request {#Manager.List_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Manager.List_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -482,7 +509,7 @@ naming resources and dumping debug info.</p>
         </tr></table>
 
 ## Realm {#Realm}
-*Defined in [fuchsia.virtualization/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/realm.fidl;l=10)*
+*Defined in [fuchsia.virtualization/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/realm.fidl;l=8)*
 
 
 ### ConnectToBalloon {#Realm.ConnectToBalloon}
@@ -490,7 +517,7 @@ naming resources and dumping debug info.</p>
 <p>Connect to the memory balloon of a currently running guest instance
 identified by <code>cid</code>.</p>
 
-#### Request
+#### Request {#Realm.ConnectToBalloon_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -513,7 +540,7 @@ identified by <code>cid</code>.</p>
 <code>cid</code> can be found via the return value of <code>LaunchInstance</code> or a call to
 <code>ListInstances</code>.</p>
 
-#### Request
+#### Request {#Realm.ConnectToInstance_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -534,7 +561,7 @@ identified by <code>cid</code>.</p>
 
 <p>Returns an interface that can be used to access the host vsock endpoint.</p>
 
-#### Request
+#### Request {#Realm.GetHostVsockEndpoint_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -551,7 +578,7 @@ identified by <code>cid</code>.</p>
 <p>Launch a new guest instance into this environment. The <code>cid</code> of the
 instance is returned so that it can be uniquely identified.</p>
 
-#### Request
+#### Request {#Realm.LaunchInstance_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -577,7 +604,7 @@ instance is returned so that it can be uniquely identified.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Realm.LaunchInstance_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -591,13 +618,13 @@ instance is returned so that it can be uniquely identified.</p>
 
 <p>Query for guests running in this environment.</p>
 
-#### Request
+#### Request {#Realm.ListInstances_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Realm.ListInstances_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -608,7 +635,7 @@ instance is returned so that it can be uniquely identified.</p>
         </tr></table>
 
 ## WaylandDispatcher {#WaylandDispatcher}
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=86)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=84)*
 
 <p>Protocol to receive channels for Wayland connections.</p>
 
@@ -622,7 +649,7 @@ provided to this method. The messages on the channel will be Wayland
 protocol messages as sent by the client. Each channel datagram will
 contain 1 or more complete Wayland messages.</p>
 
-#### Request
+#### Request {#WaylandDispatcher.OnNewConnection_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -638,8 +665,8 @@ contain 1 or more complete Wayland messages.</p>
 
 ## **STRUCTS**
 
-### BlockSpec {#BlockSpec}
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=65)*
+### BlockSpec [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BlockSpec data-text="BlockSpec"}
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=63)*
 
 <p>Properties describing a block device.</p>
 
@@ -680,8 +707,8 @@ contain 1 or more complete Wayland messages.</p>
         </tr>
 </table>
 
-### EnvironmentInfo {#EnvironmentInfo}
-*Defined in [fuchsia.virtualization/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/manager.fidl;l=8)*
+### EnvironmentInfo  {#EnvironmentInfo data-text="EnvironmentInfo"}
+*Defined in [fuchsia.virtualization/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/manager.fidl;l=6)*
 
 
 
@@ -713,8 +740,24 @@ contain 1 or more complete Wayland messages.</p>
         </tr>
 </table>
 
-### InstanceInfo {#InstanceInfo}
-*Defined in [fuchsia.virtualization/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/manager.fidl;l=19)*
+### Guest_GetConsole_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Guest_GetConsole_Response data-text="Guest_GetConsole_Response"}
+*Defined in [fuchsia.virtualization/guest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest.fidl;l=18)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Guest_GetConsole_Response.socket">
+            <td><code>socket</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### InstanceInfo  {#InstanceInfo data-text="InstanceInfo"}
+*Defined in [fuchsia.virtualization/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/manager.fidl;l=17)*
 
 
 
@@ -740,7 +783,7 @@ or, if it was the null, the <code>url</code></p>
         </tr>
 </table>
 
-### MagmaDevice {#MagmaDevice}
+### MagmaDevice  {#MagmaDevice data-text="MagmaDevice"}
 *Defined in [fuchsia.virtualization/guest_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=111)*
 
 <p>Properties describing a virtio_magma device.</p>
@@ -760,8 +803,8 @@ buffers.</p>
         </tr>
 </table>
 
-### MemStat {#MemStat}
-*Defined in [fuchsia.virtualization/balloon_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/balloon_controller.fidl;l=11)*
+### MemStat  {#MemStat data-text="MemStat"}
+*Defined in [fuchsia.virtualization/balloon_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/balloon_controller.fidl;l=9)*
 
 <p>Contains a memory statistic for the balloon device.</p>
 
@@ -784,8 +827,8 @@ buffers.</p>
         </tr>
 </table>
 
-### MemorySpec {#MemorySpec}
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=37)*
+### MemorySpec  {#MemorySpec data-text="MemorySpec"}
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=35)*
 
 <p>Properties describing a region of guest physical address space.</p>
 
@@ -818,8 +861,8 @@ buffers.</p>
         </tr>
 </table>
 
-### NetSpec {#NetSpec}
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=77)*
+### NetSpec  {#NetSpec data-text="NetSpec"}
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=75)*
 
 <p>Properites describing a network device.</p>
 
@@ -844,7 +887,7 @@ buffers.</p>
         </tr>
 </table>
 
-### WaylandDevice {#WaylandDevice}
+### WaylandDevice [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WaylandDevice data-text="WaylandDevice"}
 *Defined in [fuchsia.virtualization/guest_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=99)*
 
 <p>Properties describing a virtio_wl device.</p>
@@ -876,10 +919,10 @@ buffers.</p>
 
 ## **ENUMS**
 
-### BlockFormat {#BlockFormat}
+### BlockFormat [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BlockFormat}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=57)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=55)*
 
 <p>Data format of the file backing a block device.</p>
 
@@ -897,10 +940,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### BlockMode {#BlockMode}
+### BlockMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BlockMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=47)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=45)*
 
 <p>Mode of the file backing a block device.</p>
 
@@ -923,10 +966,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### KernelType {#KernelType}
+### KernelType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#KernelType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=19)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=17)*
 
 <p>Type of kernel used by a guest.</p>
 
@@ -942,10 +985,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### MemoryPolicy {#MemoryPolicy}
+### MemoryPolicy [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MemoryPolicy}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=25)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=23)*
 
 <p>Memory policy for a MemorySpec.</p>
 
@@ -974,7 +1017,7 @@ a guest physical address space.</p>
 
 ## **TABLES**
 
-### GuestConfig {#GuestConfig}
+### GuestConfig [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#GuestConfig data-text="GuestConfig"}
 
 
 *Defined in [fuchsia.virtualization/guest_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=120)*
@@ -1143,6 +1186,27 @@ command-line.</p>
 
 
 
+## **UNIONS**
+
+### Guest_GetConsole_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Guest_GetConsole_Result data-text="Guest_GetConsole_Result"}
+*Defined in [fuchsia.virtualization/guest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest.fidl;l=18)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Guest_GetConsole_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Guest_GetConsole_Response'>Guest_GetConsole_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Guest_GetConsole_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 
@@ -1151,7 +1215,7 @@ command-line.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="HOST_CID">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/vsock.fidl;l=14">HOST_CID</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/vsock.fidl;l=12">HOST_CID</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -1162,7 +1226,7 @@ corresponding <code>InstanceInfo</code> structure.</p>
 </td>
         </tr>
     <tr id="MAX_BLOCK_DEVICES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=14">MAX_BLOCK_DEVICES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=12">MAX_BLOCK_DEVICES</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1170,7 +1234,7 @@ corresponding <code>InstanceInfo</code> structure.</p>
             <td></td>
         </tr>
     <tr id="MAX_BLOCK_DEVICE_ID">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=12">MAX_BLOCK_DEVICE_ID</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=10">MAX_BLOCK_DEVICE_ID</a></td>
             <td>
                     <code>20</code>
                 </td>
@@ -1178,7 +1242,7 @@ corresponding <code>InstanceInfo</code> structure.</p>
             <td></td>
         </tr>
     <tr id="MAX_INTERRUPTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=16">MAX_INTERRUPTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=14">MAX_INTERRUPTS</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -1186,7 +1250,7 @@ corresponding <code>InstanceInfo</code> structure.</p>
             <td></td>
         </tr>
     <tr id="MAX_MEMORY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=13">MAX_MEMORY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=11">MAX_MEMORY</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1194,7 +1258,7 @@ corresponding <code>InstanceInfo</code> structure.</p>
             <td></td>
         </tr>
     <tr id="MAX_NET_DEVICES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=15">MAX_NET_DEVICES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=13">MAX_NET_DEVICES</a></td>
             <td>
                     <code>32</code>
                 </td>

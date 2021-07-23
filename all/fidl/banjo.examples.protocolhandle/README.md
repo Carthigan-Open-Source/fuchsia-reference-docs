@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.protocolhandle
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## AnotherSynchronousHandle {#AnotherSynchronousHandle}
-*Defined in [banjo.examples.protocolhandle/protocolhandle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolhandle.test.fidl;l=34)*
+*Defined in [banjo.examples.protocolhandle/protocolhandle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolhandle.test.fidl;l=119)*
 
 
 ### Handle {#AnotherSynchronousHandle.Handle}
 
 
-#### Request
+#### Request {#AnotherSynchronousHandle.Handle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AnotherSynchronousHandle.Handle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -39,13 +41,13 @@
         </tr></table>
 
 ## AsyncHandle {#AsyncHandle}
-*Defined in [banjo.examples.protocolhandle/protocolhandle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolhandle.test.fidl;l=39)*
+*Defined in [banjo.examples.protocolhandle/protocolhandle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolhandle.test.fidl;l=130)*
 
 
 ### Channel {#AsyncHandle.Channel}
 
 
-#### Request
+#### Request {#AsyncHandle.Channel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -56,7 +58,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncHandle.Channel_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -74,7 +76,7 @@
 ### Event {#AsyncHandle.Event}
 
 
-#### Request
+#### Request {#AsyncHandle.Event_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -85,7 +87,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncHandle.Event_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -103,7 +105,7 @@
 ### EventPair {#AsyncHandle.EventPair}
 
 
-#### Request
+#### Request {#AsyncHandle.EventPair_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -114,7 +116,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncHandle.EventPair_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -132,7 +134,7 @@
 ### Fifo {#AsyncHandle.Fifo}
 
 
-#### Request
+#### Request {#AsyncHandle.Fifo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -143,7 +145,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncHandle.Fifo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -161,7 +163,7 @@
 ### Guest {#AsyncHandle.Guest}
 
 
-#### Request
+#### Request {#AsyncHandle.Guest_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -172,7 +174,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncHandle.Guest_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -190,7 +192,7 @@
 ### Handle {#AsyncHandle.Handle}
 
 
-#### Request
+#### Request {#AsyncHandle.Handle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -201,7 +203,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncHandle.Handle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -219,7 +221,7 @@
 ### Interrupt {#AsyncHandle.Interrupt}
 
 
-#### Request
+#### Request {#AsyncHandle.Interrupt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -230,7 +232,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncHandle.Interrupt_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -248,7 +250,7 @@
 ### Job {#AsyncHandle.Job}
 
 
-#### Request
+#### Request {#AsyncHandle.Job_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -259,7 +261,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncHandle.Job_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -277,7 +279,7 @@
 ### Port {#AsyncHandle.Port}
 
 
-#### Request
+#### Request {#AsyncHandle.Port_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -288,7 +290,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncHandle.Port_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -306,7 +308,7 @@
 ### Process {#AsyncHandle.Process}
 
 
-#### Request
+#### Request {#AsyncHandle.Process_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -317,7 +319,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncHandle.Process_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -335,7 +337,7 @@
 ### Profile {#AsyncHandle.Profile}
 
 
-#### Request
+#### Request {#AsyncHandle.Profile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -346,7 +348,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncHandle.Profile_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -364,7 +366,7 @@
 ### Resource {#AsyncHandle.Resource}
 
 
-#### Request
+#### Request {#AsyncHandle.Resource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -375,7 +377,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncHandle.Resource_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -393,7 +395,7 @@
 ### Socket {#AsyncHandle.Socket}
 
 
-#### Request
+#### Request {#AsyncHandle.Socket_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -404,7 +406,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncHandle.Socket_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -422,7 +424,7 @@
 ### Thread {#AsyncHandle.Thread}
 
 
-#### Request
+#### Request {#AsyncHandle.Thread_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -433,7 +435,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncHandle.Thread_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -451,7 +453,7 @@
 ### Timer {#AsyncHandle.Timer}
 
 
-#### Request
+#### Request {#AsyncHandle.Timer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -462,7 +464,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncHandle.Timer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -480,7 +482,7 @@
 ### Vmar {#AsyncHandle.Vmar}
 
 
-#### Request
+#### Request {#AsyncHandle.Vmar_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -491,7 +493,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncHandle.Vmar_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -509,7 +511,7 @@
 ### Vmo {#AsyncHandle.Vmo}
 
 
-#### Request
+#### Request {#AsyncHandle.Vmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -520,7 +522,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#AsyncHandle.Vmo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -536,13 +538,13 @@
         </tr></table>
 
 ## SynchronousHandle {#SynchronousHandle}
-*Defined in [banjo.examples.protocolhandle/protocolhandle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolhandle.test.fidl;l=13)*
+*Defined in [banjo.examples.protocolhandle/protocolhandle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolhandle.test.fidl;l=12)*
 
 
 ### Channel {#SynchronousHandle.Channel}
 
 
-#### Request
+#### Request {#SynchronousHandle.Channel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -553,7 +555,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousHandle.Channel_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -571,7 +573,7 @@
 ### Event {#SynchronousHandle.Event}
 
 
-#### Request
+#### Request {#SynchronousHandle.Event_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -582,7 +584,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousHandle.Event_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -600,7 +602,7 @@
 ### EventPair {#SynchronousHandle.EventPair}
 
 
-#### Request
+#### Request {#SynchronousHandle.EventPair_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -611,7 +613,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousHandle.EventPair_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -629,7 +631,7 @@
 ### Fifo {#SynchronousHandle.Fifo}
 
 
-#### Request
+#### Request {#SynchronousHandle.Fifo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -640,7 +642,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousHandle.Fifo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -658,7 +660,7 @@
 ### Guest {#SynchronousHandle.Guest}
 
 
-#### Request
+#### Request {#SynchronousHandle.Guest_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -669,7 +671,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousHandle.Guest_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -687,7 +689,7 @@
 ### Handle {#SynchronousHandle.Handle}
 
 
-#### Request
+#### Request {#SynchronousHandle.Handle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -698,7 +700,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousHandle.Handle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -716,7 +718,7 @@
 ### Interrupt {#SynchronousHandle.Interrupt}
 
 
-#### Request
+#### Request {#SynchronousHandle.Interrupt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -727,7 +729,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousHandle.Interrupt_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -745,7 +747,7 @@
 ### Job {#SynchronousHandle.Job}
 
 
-#### Request
+#### Request {#SynchronousHandle.Job_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -756,7 +758,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousHandle.Job_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -774,7 +776,7 @@
 ### Port {#SynchronousHandle.Port}
 
 
-#### Request
+#### Request {#SynchronousHandle.Port_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -785,7 +787,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousHandle.Port_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -803,7 +805,7 @@
 ### Process {#SynchronousHandle.Process}
 
 
-#### Request
+#### Request {#SynchronousHandle.Process_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -814,7 +816,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousHandle.Process_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -832,7 +834,7 @@
 ### Profile {#SynchronousHandle.Profile}
 
 
-#### Request
+#### Request {#SynchronousHandle.Profile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -843,7 +845,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousHandle.Profile_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -861,7 +863,7 @@
 ### Resource {#SynchronousHandle.Resource}
 
 
-#### Request
+#### Request {#SynchronousHandle.Resource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -872,7 +874,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousHandle.Resource_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -890,7 +892,7 @@
 ### Socket {#SynchronousHandle.Socket}
 
 
-#### Request
+#### Request {#SynchronousHandle.Socket_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -901,7 +903,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousHandle.Socket_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -919,7 +921,7 @@
 ### Thread {#SynchronousHandle.Thread}
 
 
-#### Request
+#### Request {#SynchronousHandle.Thread_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -930,7 +932,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousHandle.Thread_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -948,7 +950,7 @@
 ### Timer {#SynchronousHandle.Timer}
 
 
-#### Request
+#### Request {#SynchronousHandle.Timer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -959,7 +961,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousHandle.Timer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -977,7 +979,7 @@
 ### Vmar {#SynchronousHandle.Vmar}
 
 
-#### Request
+#### Request {#SynchronousHandle.Vmar_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -988,7 +990,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousHandle.Vmar_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1006,7 +1008,7 @@
 ### Vmo {#SynchronousHandle.Vmo}
 
 
-#### Request
+#### Request {#SynchronousHandle.Vmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1017,7 +1019,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SynchronousHandle.Vmo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

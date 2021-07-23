@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.examples.shadertoy
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Shadertoy {#Shadertoy}
-*Defined in [fuchsia.examples.shadertoy/shadertoy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/examples/shadertoy/service/services/shadertoy.fidl;l=25)*
+*Defined in [fuchsia.examples.shadertoy/shadertoy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/examples/shadertoy/service/services/shadertoy.fidl;l=23)*
 
 
 ### SetImage {#Shadertoy.SetImage}
 
 
-#### Request
+#### Request {#Shadertoy.SetImage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -32,7 +34,7 @@
 ### SetMouse {#Shadertoy.SetMouse}
 
 
-#### Request
+#### Request {#Shadertoy.SetMouse_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -47,7 +49,7 @@
 ### SetPaused {#Shadertoy.SetPaused}
 
 
-#### Request
+#### Request {#Shadertoy.SetPaused_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -62,7 +64,7 @@
 ### SetResolution {#Shadertoy.SetResolution}
 
 
-#### Request
+#### Request {#Shadertoy.SetResolution_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -82,7 +84,7 @@
 ### SetShaderCode {#Shadertoy.SetShaderCode}
 
 
-#### Request
+#### Request {#Shadertoy.SetShaderCode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -93,7 +95,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Shadertoy.SetShaderCode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -104,13 +106,13 @@
         </tr></table>
 
 ## ShadertoyFactory {#ShadertoyFactory}
-*Defined in [fuchsia.examples.shadertoy/shadertoy_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/examples/shadertoy/service/services/shadertoy_factory.fidl;l=14)*
+*Defined in [fuchsia.examples.shadertoy/shadertoy_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/examples/shadertoy/service/services/shadertoy_factory.fidl;l=12)*
 
 
 ### NewImagePipeShadertoy {#ShadertoyFactory.NewImagePipeShadertoy}
 
 
-#### Request
+#### Request {#ShadertoyFactory.NewImagePipeShadertoy_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -130,7 +132,7 @@
 ### NewViewShadertoy {#ShadertoyFactory.NewViewShadertoy}
 
 
-#### Request
+#### Request {#ShadertoyFactory.NewViewShadertoy_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.arrays
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### StructLargeArray {#StructLargeArray}
-*Defined in [fidl.test.arrays/arrays.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/arrays.test.fidl;l=8)*
+### StructLargeArray  {#StructLargeArray data-text="StructLargeArray"}
+*Defined in [fidl.test.arrays/arrays.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/arrays.test.fidl;l=7)*
 
 
 
@@ -23,8 +25,8 @@
         </tr>
 </table>
 
-### StructSmallArray {#StructSmallArray}
-*Defined in [fidl.test.arrays/arrays.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/arrays.test.fidl;l=4)*
+### StructSmallArray  {#StructSmallArray data-text="StructSmallArray"}
+*Defined in [fidl.test.arrays/arrays.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/arrays.test.fidl;l=3)*
 
 
 
@@ -45,10 +47,10 @@
 
 ## **TABLES**
 
-### TableLargeArray {#TableLargeArray}
+### TableLargeArray  {#TableLargeArray data-text="TableLargeArray"}
 
 
-*Defined in [fidl.test.arrays/arrays.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/arrays.test.fidl;l=16)*
+*Defined in [fidl.test.arrays/arrays.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/arrays.test.fidl;l=15)*
 
 
 
@@ -63,10 +65,10 @@
             <td></td>
         </tr></table>
 
-### TableSmallArray {#TableSmallArray}
+### TableSmallArray  {#TableSmallArray data-text="TableSmallArray"}
 
 
-*Defined in [fidl.test.arrays/arrays.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/arrays.test.fidl;l=12)*
+*Defined in [fidl.test.arrays/arrays.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/arrays.test.fidl;l=11)*
 
 
 
@@ -85,8 +87,8 @@
 
 ## **UNIONS**
 
-### UnionLargeArray {#UnionLargeArray}
-*Defined in [fidl.test.arrays/arrays.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/arrays.test.fidl;l=24)*
+### UnionLargeArray [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionLargeArray data-text="UnionLargeArray"}
+*Defined in [fidl.test.arrays/arrays.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/arrays.test.fidl;l=23)*
 
 
 <table>
@@ -98,8 +100,8 @@
             <td></td>
         </tr></table>
 
-### UnionSmallArray {#UnionSmallArray}
-*Defined in [fidl.test.arrays/arrays.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/arrays.test.fidl;l=20)*
+### UnionSmallArray [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionSmallArray data-text="UnionSmallArray"}
+*Defined in [fidl.test.arrays/arrays.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/arrays.test.fidl;l=19)*
 
 
 <table>

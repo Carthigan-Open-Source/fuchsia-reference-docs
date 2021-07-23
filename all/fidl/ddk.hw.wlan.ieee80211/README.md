@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # ddk.hw.wlan.ieee80211
@@ -14,8 +16,8 @@ specification, in particular IEEE Std 802.11-2016. Accordingly:</p>
 
 ## **STRUCTS**
 
-### Ieee80211HtCapabilities {#Ieee80211HtCapabilities}
-*Defined in [ddk.hw.wlan.ieee80211/ieee80211.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=44)*
+### Ieee80211HtCapabilities  {#Ieee80211HtCapabilities data-text="Ieee80211HtCapabilities"}
+*Defined in [ddk.hw.wlan.ieee80211/ieee80211.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=42)*
 
 <p>The HT capabilities element, as defined in 9.4.2.56.</p>
 
@@ -66,8 +68,8 @@ specification, in particular IEEE Std 802.11-2016. Accordingly:</p>
         </tr>
 </table>
 
-### Ieee80211HtCapabilitiesSupportedMcsSetFields {#Ieee80211HtCapabilitiesSupportedMcsSetFields}
-*Defined in [ddk.hw.wlan.ieee80211/ieee80211.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=30)*
+### Ieee80211HtCapabilitiesSupportedMcsSetFields  {#Ieee80211HtCapabilitiesSupportedMcsSetFields data-text="Ieee80211HtCapabilitiesSupportedMcsSetFields"}
+*Defined in [ddk.hw.wlan.ieee80211/ieee80211.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=28)*
 
 <p>Bitfields in the HT Capabilities element &quot;Supported MCS Set&quot; field. These
 are approximately as defined in 9.4.2.56.4.</p>
@@ -98,8 +100,8 @@ are approximately as defined in 9.4.2.56.4.</p>
         </tr>
 </table>
 
-### Ieee80211VhtCapabilities {#Ieee80211VhtCapabilities}
-*Defined in [ddk.hw.wlan.ieee80211/ieee80211.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=55)*
+### Ieee80211VhtCapabilities  {#Ieee80211VhtCapabilities data-text="Ieee80211VhtCapabilities"}
+*Defined in [ddk.hw.wlan.ieee80211/ieee80211.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=53)*
 
 <p>The VHT capabilities element, as defined in 9.4.2.158.</p>
 
@@ -126,10 +128,10 @@ are approximately as defined in 9.4.2.56.4.</p>
 
 ## **ENUMS**
 
-### ReasonCode {#ReasonCode}
+### ReasonCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ReasonCode}
 Type: <code>uint16</code>
 
-*Defined in [ddk.hw.wlan.ieee80211/ieee80211.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=62)*
+*Defined in [ddk.hw.wlan.ieee80211/ieee80211.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=60)*
 
 <p>802.11 reason codes.  These values are common throughout the standard.
 IEEE Std 802.11-2016, 9.4.1.7, Table 9-45</p>
@@ -398,10 +400,10 @@ IEEE Std 802.11-2016, 9.4.1.7, Table 9-45</p>
 </td>
         </tr></table>
 
-### StatusCode {#StatusCode}
+### StatusCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StatusCode}
 Type: <code>uint16</code>
 
-*Defined in [ddk.hw.wlan.ieee80211/ieee80211.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=140)*
+*Defined in [ddk.hw.wlan.ieee80211/ieee80211.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=138)*
 
 <p>802.11 status codes.  These values are common throughout the standard.
 IEEE Std 802.11-2016, 9.4.1.9, Table 9-46</p>
@@ -805,8 +807,8 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 
 ## **UNIONS**
 
-### Ieee80211HtCapabilitiesSupportedMcsSet {#Ieee80211HtCapabilitiesSupportedMcsSet}
-*Defined in [ddk.hw.wlan.ieee80211/ieee80211.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=37)*
+### Ieee80211HtCapabilitiesSupportedMcsSet [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Ieee80211HtCapabilitiesSupportedMcsSet data-text="Ieee80211HtCapabilitiesSupportedMcsSet"}
+*Defined in [ddk.hw.wlan.ieee80211/ieee80211.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=35)*
 
 
 <table>
@@ -832,7 +834,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="IEEE80211_CCMP_128_MIC_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=24">IEEE80211_CCMP_128_MIC_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=22">IEEE80211_CCMP_128_MIC_LEN</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -840,7 +842,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
             <td></td>
         </tr>
     <tr id="IEEE80211_CCMP_256_MIC_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=25">IEEE80211_CCMP_256_MIC_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=23">IEEE80211_CCMP_256_MIC_LEN</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -848,7 +850,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
             <td></td>
         </tr>
     <tr id="IEEE80211_CCMP_HDR_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=22">IEEE80211_CCMP_HDR_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=20">IEEE80211_CCMP_HDR_LEN</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -857,7 +859,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 </td>
         </tr>
     <tr id="IEEE80211_CCMP_PN_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=23">IEEE80211_CCMP_PN_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=21">IEEE80211_CCMP_PN_LEN</a></td>
             <td>
                     <code>6</code>
                 </td>
@@ -865,7 +867,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
             <td></td>
         </tr>
     <tr id="IEEE80211_MAX_SSID_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=16">IEEE80211_MAX_SSID_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=14">IEEE80211_MAX_SSID_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -874,7 +876,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 </td>
         </tr>
     <tr id="IEEE80211_TIDS_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=19">IEEE80211_TIDS_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.fidl;l=17">IEEE80211_TIDS_MAX</a></td>
             <td>
                     <code>16</code>
                 </td>

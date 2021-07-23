@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.preservenames
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### SomeData {#SomeData}
-*Defined in [banjo.examples.preservenames/preservenames.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/preservenames.test.fidl;l=9)*
+### SomeData  {#SomeData data-text="SomeData"}
+*Defined in [banjo.examples.preservenames/preservenames.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/preservenames.test.fidl;l=7)*
 
 
 

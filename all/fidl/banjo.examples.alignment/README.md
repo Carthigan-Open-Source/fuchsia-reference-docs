@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.alignment
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### packing_0 {#packing_0}
-*Defined in [banjo.examples.alignment/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/alignment.test.fidl;l=9)*
+### packing_0  {#packing_0 data-text="packing_0"}
+*Defined in [banjo.examples.alignment/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/alignment.test.fidl;l=7)*
 
 
 
@@ -37,8 +39,8 @@
         </tr>
 </table>
 
-### packing_1 {#packing_1}
-*Defined in [banjo.examples.alignment/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/alignment.test.fidl;l=16)*
+### packing_1  {#packing_1 data-text="packing_1"}
+*Defined in [banjo.examples.alignment/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/alignment.test.fidl;l=14)*
 
 
 
@@ -74,8 +76,8 @@
         </tr>
 </table>
 
-### packing_2 {#packing_2}
-*Defined in [banjo.examples.alignment/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/alignment.test.fidl;l=24)*
+### packing_2  {#packing_2 data-text="packing_2"}
+*Defined in [banjo.examples.alignment/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/alignment.test.fidl;l=22)*
 
 
 
@@ -111,8 +113,8 @@
         </tr>
 </table>
 
-### packing_3 {#packing_3}
-*Defined in [banjo.examples.alignment/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/alignment.test.fidl;l=32)*
+### packing_3  {#packing_3 data-text="packing_3"}
+*Defined in [banjo.examples.alignment/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/alignment.test.fidl;l=30)*
 
 
 

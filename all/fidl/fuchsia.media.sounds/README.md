@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.media.sounds
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Player {#Player}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=15)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=13)*
 
 <p>Allows clients to play fire-and-forget sounds.</p>
 
@@ -18,7 +20,7 @@ sound is removed and is no longer playing or until the connection is closed.</p>
 <p>If <code>id</code> identifies an existing sound in the collection, the service will close the
 connection.</p>
 
-#### Request
+#### Request {#Player.AddSoundBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -48,7 +50,7 @@ connection. Returns the duration of the sound or an error status returned from a
 operation.</p>
 <p>Currently, only PCM WAV files and Ogg/Opus files are supported.</p>
 
-#### Request
+#### Request {#Player.AddSoundFromFile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -64,7 +66,7 @@ operation.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Player.AddSoundFromFile_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -83,7 +85,7 @@ If <code>id</code> doesn't identify an existing sound in the collection, the met
 be stopped using <code>StopPlayingSound</code>, in which case, this method returns
 <code>PlaySoundError.STOPPED</code>.</p>
 
-#### Request
+#### Request {#Player.PlaySound_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -99,7 +101,7 @@ be stopped using <code>StopPlayingSound</code>, in which case, this method retur
         </tr></table>
 
 
-#### Response
+#### Response {#Player.PlaySound_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -119,7 +121,7 @@ This is tolerated so that clients don't have to wait for the response from
 <p>Removing an unneeded sound frees the resources associated with that sound, principally
 the VMO required to store the uncompressed sound.</p>
 
-#### Request
+#### Request {#Player.RemoveSound_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -138,7 +140,7 @@ the VMO required to store the uncompressed sound.</p>
 or if the sound is not currently playing, this method does nothing. If more than one
 <code>PlaySound</code> method is currently pending for that sound, only the most recent is stopped.</p>
 
-#### Request
+#### Request {#Player.StopPlayingSound_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -154,8 +156,8 @@ or if the sound is not currently playing, this method does nothing. If more than
 
 ## **STRUCTS**
 
-### Player_AddSoundFromFile_Response {#Player_AddSoundFromFile_Response}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=22)*
+### Player_AddSoundFromFile_Response  {#Player_AddSoundFromFile_Response data-text="Player_AddSoundFromFile_Response"}
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=23)*
 
 
 
@@ -170,8 +172,8 @@ or if the sound is not currently playing, this method does nothing. If more than
         </tr>
 </table>
 
-### Player_PlaySound_Response {#Player_PlaySound_Response}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=49)*
+### Player_PlaySound_Response  {#Player_PlaySound_Response data-text="Player_PlaySound_Response"}
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=61)*
 
 
 
@@ -183,10 +185,10 @@ or if the sound is not currently playing, this method does nothing. If more than
 
 ## **ENUMS**
 
-### PlaySoundError {#PlaySoundError}
+### PlaySoundError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PlaySoundError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=60)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=74)*
 
 <p>Error type for <code>Player.PlaySound</code>.</p>
 
@@ -215,8 +217,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Player_AddSoundFromFile_Result {#Player_AddSoundFromFile_Result}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=22)*
+### Player_AddSoundFromFile_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Player_AddSoundFromFile_Result data-text="Player_AddSoundFromFile_Result"}
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=23)*
 
 
 <table>
@@ -234,8 +236,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Player_PlaySound_Result {#Player_PlaySound_Result}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=49)*
+### Player_PlaySound_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Player_PlaySound_Result data-text="Player_PlaySound_Result"}
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=61)*
 
 
 <table>

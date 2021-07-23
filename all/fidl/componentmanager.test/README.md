@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # componentmanager.test
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## TestOutcomeReport {#TestOutcomeReport}
-*Defined in [componentmanager.test/componentmanager.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/utc-time/componentmanager.test.fidl;l=11)*
+*Defined in [componentmanager.test/componentmanager.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/utc-time/componentmanager.test.fidl;l=9)*
 
 
 ### Report {#TestOutcomeReport.Report}
 
 
-#### Request
+#### Request {#TestOutcomeReport.Report_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -28,7 +30,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#TestOutcomeReport.Report_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>

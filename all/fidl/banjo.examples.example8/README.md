@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.example8
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### foo {#foo}
-*Defined in [banjo.examples.example8/example8.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example8.test.fidl;l=8)*
+### foo  {#foo data-text="foo"}
+*Defined in [banjo.examples.example8/example8.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example8.test.fidl;l=6)*
 
 
 

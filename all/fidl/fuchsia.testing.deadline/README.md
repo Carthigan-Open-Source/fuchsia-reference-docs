@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.testing.deadline
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### DeadlineId {#DeadlineId}
-*Defined in [fuchsia.testing.deadline/deadline.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/named-timer/deadline.fidl;l=11)*
+### DeadlineId  {#DeadlineId data-text="DeadlineId"}
+*Defined in [fuchsia.testing.deadline/deadline.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/named-timer/deadline.fidl;l=9)*
 
 <p>An identifier for a specific deadline.</p>
 
@@ -47,7 +49,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="IDENTIFIER_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/named-timer/deadline.fidl;l=8">IDENTIFIER_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/named-timer/deadline.fidl;l=6">IDENTIFIER_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>

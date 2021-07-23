@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.netemul.environment
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ManagedEnvironment {#ManagedEnvironment}
-*Defined in [fuchsia.netemul.environment/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/environment.fidl;l=75)*
+*Defined in [fuchsia.netemul.environment/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/environment.fidl;l=73)*
 
 <p>Managed environment is made available on netemul runners.
 Typically this interface will be used by the root runner
@@ -16,7 +18,7 @@ to setup the testing environment.</p>
 
 <p>Exposes new virtual device <code>device</code> for all components within this environment</p>
 
-#### Request
+#### Request {#ManagedEnvironment.AddDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -32,7 +34,7 @@ to setup the testing environment.</p>
 
 <p>Connects to a service named <code>name</code> provided by this environment.</p>
 
-#### Request
+#### Request {#ManagedEnvironment.ConnectToService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -53,7 +55,7 @@ to setup the testing environment.</p>
 
 <p>Creates a nested managed environment.</p>
 
-#### Request
+#### Request {#ManagedEnvironment.CreateChildEnvironment_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -74,7 +76,7 @@ to setup the testing environment.</p>
 
 <p>Gets the managed launcher for the environment.</p>
 
-#### Request
+#### Request {#ManagedEnvironment.GetLauncher_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -90,7 +92,7 @@ to setup the testing environment.</p>
 
 <p>Removes virtual device mounted at <code>path</code> (relative to /vdev)</p>
 
-#### Request
+#### Request {#ManagedEnvironment.RemoveDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -106,8 +108,8 @@ to setup the testing environment.</p>
 
 ## **STRUCTS**
 
-### LaunchService {#LaunchService}
-*Defined in [fuchsia.netemul.environment/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/environment.fidl;l=14)*
+### LaunchService  {#LaunchService data-text="LaunchService"}
+*Defined in [fuchsia.netemul.environment/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/environment.fidl;l=12)*
 
 <p>A single service to be launched in managed environment.</p>
 
@@ -140,8 +142,8 @@ to setup the testing environment.</p>
         </tr>
 </table>
 
-### VirtualDevice {#VirtualDevice}
-*Defined in [fuchsia.netemul.environment/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/environment.fidl;l=25)*
+### VirtualDevice [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VirtualDevice data-text="VirtualDevice"}
+*Defined in [fuchsia.netemul.environment/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/environment.fidl;l=23)*
 
 <p>A single virtual device to make available for child processes.
 Virtual devices are mounted on /vdev.</p>
@@ -173,10 +175,10 @@ Virtual devices are mounted on /vdev.</p>
 
 ## **TABLES**
 
-### EnvironmentOptions {#EnvironmentOptions}
+### EnvironmentOptions [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EnvironmentOptions data-text="EnvironmentOptions"}
 
 
-*Defined in [fuchsia.netemul.environment/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/environment.fidl;l=51)*
+*Defined in [fuchsia.netemul.environment/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/environment.fidl;l=49)*
 
 <p>Options used to create environment.</p>
 
@@ -232,10 +234,10 @@ If none provided, log printing is disabled by default.</p>
 </td>
         </tr></table>
 
-### LoggerOptions {#LoggerOptions}
+### LoggerOptions  {#LoggerOptions data-text="LoggerOptions"}
 
 
-*Defined in [fuchsia.netemul.environment/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/environment.fidl;l=33)*
+*Defined in [fuchsia.netemul.environment/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/environment.fidl;l=31)*
 
 <p>Logger specific options for a created environment</p>
 

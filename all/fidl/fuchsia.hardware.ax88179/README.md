@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.ax88179
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## Hooks {#Hooks}
-*Defined in [fuchsia.hardware.ax88179/hooks.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/ethernet/drivers/asix-88179/hooks.test.fidl;l=12)*
+*Defined in [fuchsia.hardware.ax88179/hooks.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/ethernet/drivers/asix-88179/hooks.test.fidl;l=10)*
 
 <p>Test helper for asix-88179-function to explicitly control online.</p>
 
 ### SetOnline {#Hooks.SetOnline}
 
 
-#### Request
+#### Request {#Hooks.SetOnline_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -24,7 +26,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Hooks.SetOnline_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

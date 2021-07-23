@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.keyboard.focus
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.ui.keyboard.focus/focus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.keyboard.focus/focus.fidl;l=23)*
+*Defined in [fuchsia.ui.keyboard.focus/focus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.keyboard.focus/focus.fidl;l=21)*
 
 <p>Updates the focus of the keyboard subsystem.</p>
 <h1>Roles</h1>
@@ -41,7 +43,7 @@ before calling again, to avoid queueing large numbers of
 of updates.</li>
 </ul>
 
-#### Request
+#### Request {#Controller.Notify_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -52,7 +54,7 @@ of updates.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.Notify_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.inspect.deprecated
@@ -6,19 +8,19 @@
 ## **PROTOCOLS**
 
 ## Inspect {#Inspect}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl;l=45)*
+*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl;l=43)*
 
 
 ### ListChildren {#Inspect.ListChildren}
 
 
-#### Request
+#### Request {#Inspect.ListChildren_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Inspect.ListChildren_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -31,7 +33,7 @@
 ### OpenChild {#Inspect.OpenChild}
 
 
-#### Request
+#### Request {#Inspect.OpenChild_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -47,7 +49,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Inspect.OpenChild_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -60,13 +62,13 @@
 ### ReadData {#Inspect.ReadData}
 
 
-#### Request
+#### Request {#Inspect.ReadData_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Inspect.ReadData_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -80,8 +82,8 @@
 
 ## **STRUCTS**
 
-### Metric {#Metric}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl;l=30)*
+### Metric  {#Metric data-text="Metric"}
+*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl;l=28)*
 
 
 
@@ -103,8 +105,8 @@
         </tr>
 </table>
 
-### Object {#Object}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl;l=36)*
+### Object  {#Object data-text="Object"}
+*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl;l=34)*
 
 
 
@@ -133,8 +135,8 @@
         </tr>
 </table>
 
-### Property {#Property}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl;l=17)*
+### Property  {#Property data-text="Property"}
+*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl;l=15)*
 
 
 
@@ -164,8 +166,8 @@
 
 ## **UNIONS**
 
-### MetricValue {#MetricValue}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl;l=23)*
+### MetricValue [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#MetricValue data-text="MetricValue"}
+*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl;l=21)*
 
 
 <table>
@@ -189,8 +191,8 @@
             <td></td>
         </tr></table>
 
-### PropertyValue {#PropertyValue}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl;l=11)*
+### PropertyValue [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PropertyValue data-text="PropertyValue"}
+*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl;l=9)*
 
 
 <table>

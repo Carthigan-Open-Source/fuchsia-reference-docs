@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # middle
@@ -6,19 +8,19 @@
 ## **PROTOCOLS**
 
 ## Middle {#Middle}
-*Defined in [middle/middle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/foreign_type_in_response_used_through_compose/middle.test.fidl;l=6)*
+*Defined in [middle/middle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/foreign_type_in_response_used_through_compose/middle.test.fidl;l=5)*
 
 
 ### GetFoo {#Middle.GetFoo}
 
 
-#### Request
+#### Request {#Middle.GetFoo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Middle.GetFoo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -29,19 +31,19 @@
         </tr></table>
 
 ## Middle {#Middle}
-*Defined in [middle/middle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/transitive_dependencies_compose/middle.test.fidl;l=6)*
+*Defined in [middle/middle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/transitive_dependencies_compose/middle.test.fidl;l=5)*
 
 
 ### GetFoo {#Middle.GetFoo}
 
 
-#### Request
+#### Request {#Middle.GetFoo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Middle.GetFoo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -55,8 +57,8 @@
 
 ## **STRUCTS**
 
-### Bar {#Bar}
-*Defined in [middle/middle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/transitive_dependencies/middle.test.fidl;l=6)*
+### Bar  {#Bar data-text="Bar"}
+*Defined in [middle/middle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/transitive_dependencies/middle.test.fidl;l=5)*
 
 
 

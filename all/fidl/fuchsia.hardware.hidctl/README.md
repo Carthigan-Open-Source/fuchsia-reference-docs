@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.hidctl
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.hidctl/hidctl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hidctl/hidctl.fidl;l=30)*
+*Defined in [fuchsia.hardware.hidctl/hidctl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hidctl/hidctl.fidl;l=28)*
 
 <p>Interface for creating a fake HID device.</p>
 <p>The device is controlled through a socket that can Read/Write HID reports. When the socket
@@ -17,7 +19,7 @@ is closed the device will remove itself from the system.</p>
 <p>Create a fake HID device with a given report descriptor. Returns a
 socket that can Read/Write HID reports.</p>
 
-#### Request
+#### Request {#Device.MakeHidDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -33,7 +35,7 @@ socket that can Read/Write HID reports.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.MakeHidDevice_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -47,8 +49,8 @@ socket that can Read/Write HID reports.</p>
 
 ## **STRUCTS**
 
-### HidCtlConfig {#HidCtlConfig}
-*Defined in [fuchsia.hardware.hidctl/hidctl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hidctl/hidctl.fidl;l=13)*
+### HidCtlConfig  {#HidCtlConfig data-text="HidCtlConfig"}
+*Defined in [fuchsia.hardware.hidctl/hidctl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hidctl/hidctl.fidl;l=11)*
 
 
 
@@ -97,7 +99,7 @@ hidbus.banjo in the HidDeviceClass enum.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_RPT_DESC_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hidctl/hidctl.fidl;l=10">MAX_RPT_DESC_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hidctl/hidctl.fidl;l=8">MAX_RPT_DESC_LEN</a></td>
             <td>
                     <code>8196</code>
                 </td>

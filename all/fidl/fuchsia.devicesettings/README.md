@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.devicesettings
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## DeviceSettingsManager {#DeviceSettingsManager}
-*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.devicesettings/devicesettings.fidl;l=23)*
+*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.devicesettings/devicesettings.fidl;l=22)*
 
 <p>Manager interface used to manage settings</p>
 
 ### GetInteger {#DeviceSettingsManager.GetInteger}
 
 
-#### Request
+#### Request {#DeviceSettingsManager.GetInteger_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -24,7 +26,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceSettingsManager.GetInteger_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -42,7 +44,7 @@
 ### GetString {#DeviceSettingsManager.GetString}
 
 
-#### Request
+#### Request {#DeviceSettingsManager.GetString_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -53,7 +55,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceSettingsManager.GetString_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -72,7 +74,7 @@
 
 <p>Returns false on database error and true on success.</p>
 
-#### Request
+#### Request {#DeviceSettingsManager.SetInteger_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -88,7 +90,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceSettingsManager.SetInteger_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -102,7 +104,7 @@
 
 <p>Returns false on database error and true on success.</p>
 
-#### Request
+#### Request {#DeviceSettingsManager.SetString_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -118,7 +120,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceSettingsManager.SetString_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -133,7 +135,7 @@
 <p>Register a watcher to be called when a setting changes
 Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
 
-#### Request
+#### Request {#DeviceSettingsManager.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -149,7 +151,7 @@ Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceSettingsManager.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -160,14 +162,14 @@ Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
         </tr></table>
 
 ## DeviceSettingsWatcher {#DeviceSettingsWatcher}
-*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.devicesettings/devicesettings.fidl;l=40)*
+*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.devicesettings/devicesettings.fidl;l=64)*
 
 <p>A watcher for device settings changes</p>
 
 ### OnChangeSettings {#DeviceSettingsWatcher.OnChangeSettings}
 
 
-#### Request
+#### Request {#DeviceSettingsWatcher.OnChangeSettings_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -187,10 +189,10 @@ Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
 
 ## **ENUMS**
 
-### Status {#Status}
+### Status [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Status}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.devicesettings/devicesettings.fidl;l=7)*
+*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.devicesettings/devicesettings.fidl;l=6)*
 
 
 
@@ -221,10 +223,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### ValueType {#ValueType}
+### ValueType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ValueType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.devicesettings/devicesettings.fidl;l=16)*
+*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.devicesettings/devicesettings.fidl;l=15)*
 
 
 

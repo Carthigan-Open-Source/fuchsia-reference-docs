@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.intl.merge
@@ -11,10 +13,10 @@
 
 ## **TABLES**
 
-### Data {#Data}
+### Data  {#Data data-text="Data"}
 
 
-*Defined in [fuchsia.intl.merge/merge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/intl/intl_property_provider_impl/merge.fidl;l=14)*
+*Defined in [fuchsia.intl.merge/merge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/intl/intl_property_provider_impl/merge.fidl;l=12)*
 
 <p>Raw inputs for producing a <code>fuchsia.intl.Profile</code>. This is only used
 internally in <code>IntlPropertyProviderImpl</code>, for keeping track of incoming

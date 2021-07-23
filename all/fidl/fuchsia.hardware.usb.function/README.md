@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.usb.function
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## UsbFunction {#UsbFunction}
-*Defined in [fuchsia.hardware.usb.function/usb-function.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.function/usb-function.fidl;l=13)*
+*Defined in [fuchsia.hardware.usb.function/usb-function.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.function/usb-function.fidl;l=12)*
 
 
 ### AllocEp {#UsbFunction.AllocEp}
 
 <p>Allocates a unique endpoint descriptor number.</p>
 
-#### Request
+#### Request {#UsbFunction.AllocEp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -24,7 +26,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#UsbFunction.AllocEp_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,13 +45,13 @@
 
 <p>Allocates a unique interface descriptor number.</p>
 
-#### Request
+#### Request {#UsbFunction.AllocInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#UsbFunction.AllocInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -68,7 +70,7 @@
 
 <p>Adds a string descriptor to the device configuration.</p>
 
-#### Request
+#### Request {#UsbFunction.AllocStringDesc_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -79,7 +81,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#UsbFunction.AllocStringDesc_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -98,7 +100,7 @@
 
 <p>Cancels all transactions currently queued on the specified endpoint.</p>
 
-#### Request
+#### Request {#UsbFunction.CancelAll_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -109,7 +111,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#UsbFunction.CancelAll_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -123,7 +125,7 @@
 
 <p>Configures an endpoint based on provided descriptors.</p>
 
-#### Request
+#### Request {#UsbFunction.ConfigEp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -139,7 +141,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#UsbFunction.ConfigEp_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -153,7 +155,7 @@
 
 <p>Disables the specified endpoint.</p>
 
-#### Request
+#### Request {#UsbFunction.DisableEp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -164,7 +166,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#UsbFunction.DisableEp_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -178,7 +180,7 @@
 
 <p>Clears a stall condition for the specified endpoint.</p>
 
-#### Request
+#### Request {#UsbFunction.EpClearStall_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -189,7 +191,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#UsbFunction.EpClearStall_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -203,7 +205,7 @@
 
 <p>Stalls the specified endpoint.</p>
 
-#### Request
+#### Request {#UsbFunction.EpSetStall_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -214,7 +216,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#UsbFunction.EpSetStall_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -229,13 +231,13 @@
 <p>Returns the size needed for a |usb_request_t|, including private storage needed by the
 HCI driver.</p>
 
-#### Request
+#### Request {#UsbFunction.GetRequestSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#UsbFunction.GetRequestSize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -249,7 +251,7 @@ HCI driver.</p>
 
 <p>Queues a USB request with the lower level driver.</p>
 
-#### Request
+#### Request {#UsbFunction.RequestQueue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -265,7 +267,7 @@ HCI driver.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#UsbFunction.RequestQueue_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -274,7 +276,7 @@ HCI driver.</p>
 
 <p>Registers callbacks to the USB function driver.</p>
 
-#### Request
+#### Request {#UsbFunction.SetInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -285,7 +287,7 @@ HCI driver.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#UsbFunction.SetInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -296,7 +298,7 @@ HCI driver.</p>
         </tr></table>
 
 ## UsbFunctionInterface {#UsbFunctionInterface}
-*Defined in [fuchsia.hardware.usb.function/usb-function.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.function/usb-function.fidl;l=53)*
+*Defined in [fuchsia.hardware.usb.function/usb-function.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.function/usb-function.fidl;l=96)*
 
 <p>Interface implemented by the USB function driver.</p>
 
@@ -304,7 +306,7 @@ HCI driver.</p>
 
 <p>Callback for handling ep0 control requests.</p>
 
-#### Request
+#### Request {#UsbFunctionInterface.Control_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -320,7 +322,7 @@ HCI driver.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#UsbFunctionInterface.Control_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -342,13 +344,13 @@ TODO(voydanoff) - descriptors will likely vary (different max packet sizes, etc)
 depending on whether we are in low/full, high or super speed mode.
 We will need to add a usb_speed_t argument to this callback.</p>
 
-#### Request
+#### Request {#UsbFunctionInterface.GetDescriptors_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#UsbFunctionInterface.GetDescriptors_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -362,13 +364,13 @@ We will need to add a usb_speed_t argument to this callback.</p>
 
 <p>Returns the size of the descriptor list for the function.</p>
 
-#### Request
+#### Request {#UsbFunctionInterface.GetDescriptorsSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#UsbFunctionInterface.GetDescriptorsSize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -387,7 +389,7 @@ should call usb_function_config_ep() to configure its endpoints.
 Called with configured == false when configuration is disabled or USB is disconnected.
 The function driver should then call usb_function_disable_ep() to disable its endpoints.</p>
 
-#### Request
+#### Request {#UsbFunctionInterface.SetConfigured_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -403,7 +405,7 @@ The function driver should then call usb_function_disable_ep() to disable its en
         </tr></table>
 
 
-#### Response
+#### Response {#UsbFunctionInterface.SetConfigured_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -419,7 +421,7 @@ The function driver should then call usb_function_disable_ep() to disable its en
 The function driver should call usb_function_config_ep() and/or usb_function_config_ep()
 to configure or disable the interface's endpoints as appropriate.</p>
 
-#### Request
+#### Request {#UsbFunctionInterface.SetInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -435,7 +437,7 @@ to configure or disable the interface's endpoints as appropriate.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#UsbFunctionInterface.SetInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

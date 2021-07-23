@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.misc
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=149)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=147)*
 
 
 ### EchoString {#Echo.EchoString}
 
 
-#### Request
+#### Request {#Echo.EchoString_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Echo.EchoString_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -37,8 +39,8 @@
 
 ## **STRUCTS**
 
-### Empty {#Empty}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=40)*
+### Empty  {#Empty data-text="Empty"}
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=38)*
 
 
 
@@ -46,8 +48,8 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### EmptyStructSandwich {#EmptyStructSandwich}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=47)*
+### EmptyStructSandwich  {#EmptyStructSandwich data-text="EmptyStructSandwich"}
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=44)*
 
 
 
@@ -76,8 +78,8 @@
         </tr>
 </table>
 
-### Has2OptionalFieldStruct {#Has2OptionalFieldStruct}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=35)*
+### Has2OptionalFieldStruct  {#Has2OptionalFieldStruct data-text="Has2OptionalFieldStruct"}
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=33)*
 
 
 
@@ -99,8 +101,8 @@
         </tr>
 </table>
 
-### HasOptionalFieldStruct {#HasOptionalFieldStruct}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=31)*
+### HasOptionalFieldStruct  {#HasOptionalFieldStruct data-text="HasOptionalFieldStruct"}
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=29)*
 
 
 
@@ -115,8 +117,8 @@
         </tr>
 </table>
 
-### InlineXUnionInStruct {#InlineXUnionInStruct}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=104)*
+### InlineXUnionInStruct  {#InlineXUnionInStruct data-text="InlineXUnionInStruct"}
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=101)*
 
 
 
@@ -145,8 +147,8 @@
         </tr>
 </table>
 
-### Int64Struct {#Int64Struct}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=27)*
+### Int64Struct  {#Int64Struct data-text="Int64Struct"}
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=25)*
 
 
 
@@ -161,8 +163,8 @@
         </tr>
 </table>
 
-### OptionalXUnionInStruct {#OptionalXUnionInStruct}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=110)*
+### OptionalXUnionInStruct  {#OptionalXUnionInStruct data-text="OptionalXUnionInStruct"}
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=107)*
 
 
 
@@ -191,8 +193,8 @@
         </tr>
 </table>
 
-### SampleXUnionInStruct {#SampleXUnionInStruct}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=100)*
+### SampleXUnionInStruct  {#SampleXUnionInStruct data-text="SampleXUnionInStruct"}
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=97)*
 
 
 
@@ -207,8 +209,8 @@
         </tr>
 </table>
 
-### VariousDefaults {#VariousDefaults}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=141)*
+### VariousDefaults  {#VariousDefaults data-text="VariousDefaults"}
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=139)*
 
 
 
@@ -255,10 +257,10 @@
 
 ## **ENUMS**
 
-### FlexibleEnum {#FlexibleEnum}
+### FlexibleEnum [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleEnum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=134)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=131)*
 
 
 
@@ -281,10 +283,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### StrictEnum {#StrictEnum}
+### StrictEnum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictEnum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=128)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=125)*
 
 
 
@@ -307,10 +309,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### ComplexTable {#ComplexTable}
+### ComplexTable  {#ComplexTable data-text="ComplexTable"}
 
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=88)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=85)*
 
 
 
@@ -339,10 +341,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### NewerSimpleTable {#NewerSimpleTable}
+### NewerSimpleTable  {#NewerSimpleTable data-text="NewerSimpleTable"}
 
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=78)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=75)*
 
 
 
@@ -399,10 +401,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### OlderSimpleTable {#OlderSimpleTable}
+### OlderSimpleTable  {#OlderSimpleTable data-text="OlderSimpleTable"}
 
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=71)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=68)*
 
 
 
@@ -424,10 +426,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### PrimitiveArrayInTable {#PrimitiveArrayInTable}
+### PrimitiveArrayInTable  {#PrimitiveArrayInTable data-text="PrimitiveArrayInTable"}
 
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=122)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=119)*
 
 
 
@@ -456,10 +458,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SimpleTable {#SimpleTable}
+### SimpleTable  {#SimpleTable data-text="SimpleTable"}
 
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=61)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=58)*
 
 
 
@@ -502,10 +504,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### XUnionInTable {#XUnionInTable}
+### XUnionInTable  {#XUnionInTable data-text="XUnionInTable"}
 
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=116)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=113)*
 
 
 
@@ -538,8 +540,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### SampleXUnion {#SampleXUnion}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=94)*
+### SampleXUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SampleXUnion data-text="SampleXUnion"}
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=91)*
 
 
 <table>
@@ -563,8 +565,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SimpleUnion {#SimpleUnion}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=53)*
+### SimpleUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SimpleUnion data-text="SimpleUnion"}
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=50)*
 
 
 <table>
@@ -600,8 +602,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### XUnionContainingEmptyStruct {#XUnionContainingEmptyStruct}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=43)*
+### XUnionContainingEmptyStruct [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#XUnionContainingEmptyStruct data-text="XUnionContainingEmptyStruct"}
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=40)*
 
 
 <table>
@@ -617,10 +619,10 @@ Type: <code>uint32</code>
 
 ## **BITS**
 
-### FlexibleBits {#FlexibleBits}
+### FlexibleBits [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleBits}
 Type: <code>uint8</code>
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=21)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=19)*
 
 <p>The members should be kept in sync with those in <a class='link' href='#StrictBits'>StrictBits</a>, as we have
 tests parameterized on both bits types.</p>
@@ -641,10 +643,10 @@ tests parameterized on both bits types.</p>
             <td></td>
         </tr></table>
 
-### StrictBits {#StrictBits}
+### StrictBits [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictBits}
 Type: <code>uint8</code>
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=13)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=11)*
 
 
 
@@ -663,10 +665,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### Uint32Bits {#Uint32Bits}
+### Uint32Bits [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Uint32Bits}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=8)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=6)*
 
 
 

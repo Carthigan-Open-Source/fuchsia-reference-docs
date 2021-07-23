@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.sys.index
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ComponentIndex {#ComponentIndex}
-*Defined in [fuchsia.sys.index/index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_index/fidl/index.fidl;l=15)*
+*Defined in [fuchsia.sys.index/index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_index/fidl/index.fidl;l=13)*
 
 <p>ComponentIndex provides search and indexing interfaces for components.</p>
 
@@ -21,7 +23,7 @@ segments. Period '.' is also allowed, to match file extensions.</p>
 <p>There is no support for globbing.</p>
 <p>Returns an empty list if there are no matches, or if needle is empty.</p>
 
-#### Request
+#### Request {#ComponentIndex.FuzzySearch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -32,7 +34,7 @@ segments. Period '.' is also allowed, to match file extensions.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ComponentIndex.FuzzySearch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -46,7 +48,7 @@ segments. Period '.' is also allowed, to match file extensions.</p>
 
 ## **STRUCTS**
 
-### ComponentIndex_FuzzySearch_Response {#ComponentIndex_FuzzySearch_Response}
+### ComponentIndex_FuzzySearch_Response  {#ComponentIndex_FuzzySearch_Response data-text="ComponentIndex_FuzzySearch_Response"}
 *Defined in [fuchsia.sys.index/index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_index/fidl/index.fidl;l=27)*
 
 
@@ -66,10 +68,10 @@ segments. Period '.' is also allowed, to match file extensions.</p>
 
 ## **ENUMS**
 
-### FuzzySearchError {#FuzzySearchError}
+### FuzzySearchError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FuzzySearchError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys.index/index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_index/fidl/index.fidl;l=9)*
+*Defined in [fuchsia.sys.index/index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_index/fidl/index.fidl;l=7)*
 
 <p>Errors that the FuzzySearch interface presents.</p>
 
@@ -87,7 +89,7 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### ComponentIndex_FuzzySearch_Result {#ComponentIndex_FuzzySearch_Result}
+### ComponentIndex_FuzzySearch_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ComponentIndex_FuzzySearch_Result data-text="ComponentIndex_FuzzySearch_Result"}
 *Defined in [fuchsia.sys.index/index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_index/fidl/index.fidl;l=27)*
 
 

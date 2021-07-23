@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.ramdisk
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Ramdisk {#Ramdisk}
-*Defined in [fuchsia.hardware.ramdisk/ramdisk.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=35)*
+*Defined in [fuchsia.hardware.ramdisk/ramdisk.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=33)*
 
 <p>The protocol for interacting with a instance of a ramdisk.</p>
 
@@ -15,13 +17,13 @@
 <p>Returns the number of write requests since the last call to either
 &quot;SleepAfter&quot; or &quot;Wake&quot;.</p>
 
-#### Request
+#### Request {#Ramdisk.GetBlockCounts_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Ramdisk.GetBlockCounts_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -42,7 +44,7 @@
 If <code>required_size</code> is smaller than the current size an error will be
 returned. <code>required_size</code> must be a multiple of <code>block_size</code>.</p>
 
-#### Request
+#### Request {#Ramdisk.Grow_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -53,7 +55,7 @@ returned. <code>required_size</code> must be a multiple of <code>block_size</cod
         </tr></table>
 
 
-#### Response
+#### Response {#Ramdisk.Grow_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -67,7 +69,7 @@ returned. <code>required_size</code> must be a multiple of <code>block_size</cod
 
 <p>Sets any of the <code>RAMDISK_FLAG_*</code> flags.</p>
 
-#### Request
+#### Request {#Ramdisk.SetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -78,7 +80,7 @@ returned. <code>required_size</code> must be a multiple of <code>block_size</cod
         </tr></table>
 
 
-#### Response
+#### Response {#Ramdisk.SetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -95,7 +97,7 @@ After <code>count</code> blocks are written, requests either wait for the ramdis
 be awoken (if RESUME_ON_WAKE has been set), or begin failing immediately.</p>
 <p>Resets the block counts being stored by the ramdisk.</p>
 
-#### Request
+#### Request {#Ramdisk.SleepAfter_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -106,7 +108,7 @@ be awoken (if RESUME_ON_WAKE has been set), or begin failing immediately.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Ramdisk.SleepAfter_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -121,13 +123,13 @@ be awoken (if RESUME_ON_WAKE has been set), or begin failing immediately.</p>
 <p>Wakes a ramdisk, if it was sleeping.</p>
 <p>Resets the block counts being stored by the ramdisk.</p>
 
-#### Request
+#### Request {#Ramdisk.Wake_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Ramdisk.Wake_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -138,7 +140,7 @@ be awoken (if RESUME_ON_WAKE has been set), or begin failing immediately.</p>
         </tr></table>
 
 ## RamdiskController {#RamdiskController}
-*Defined in [fuchsia.hardware.ramdisk/ramdisk.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=76)*
+*Defined in [fuchsia.hardware.ramdisk/ramdisk.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=91)*
 
 
 ### Create {#RamdiskController.Create}
@@ -146,7 +148,7 @@ be awoken (if RESUME_ON_WAKE has been set), or begin failing immediately.</p>
 <p>Initializes a new Ramdisk instance with the provided block size and block count.
 Takes an optional <code>type_guid</code>, which may be queried from the ramdisk instance.</p>
 
-#### Request
+#### Request {#RamdiskController.Create_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -167,7 +169,7 @@ Takes an optional <code>type_guid</code>, which may be queried from the ramdisk 
         </tr></table>
 
 
-#### Response
+#### Response {#RamdiskController.Create_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -187,7 +189,7 @@ Takes an optional <code>type_guid</code>, which may be queried from the ramdisk 
 <p>Initializes a new Ramdisk instance from a VMO. Uses a block size of <code>PAGE_SIZE</code>,
 and derives the block count from the size of the VMO.</p>
 
-#### Request
+#### Request {#RamdiskController.CreateFromVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -198,7 +200,7 @@ and derives the block count from the size of the VMO.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#RamdiskController.CreateFromVmo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -216,7 +218,7 @@ and derives the block count from the size of the VMO.</p>
 ### CreateFromVmoWithBlockSize {#RamdiskController.CreateFromVmoWithBlockSize}
 
 
-#### Request
+#### Request {#RamdiskController.CreateFromVmoWithBlockSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -232,7 +234,7 @@ and derives the block count from the size of the VMO.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#RamdiskController.CreateFromVmoWithBlockSize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -251,8 +253,8 @@ and derives the block count from the size of the VMO.</p>
 
 ## **STRUCTS**
 
-### BlockWriteCounts {#BlockWriteCounts}
-*Defined in [fuchsia.hardware.ramdisk/ramdisk.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=27)*
+### BlockWriteCounts  {#BlockWriteCounts data-text="BlockWriteCounts"}
+*Defined in [fuchsia.hardware.ramdisk/ramdisk.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=25)*
 
 <p>Counters for the number of write requests since the last call to either
 &quot;SleepAfter&quot; or &quot;Wake&quot;. All units are in individual blocks.</p>
@@ -283,8 +285,8 @@ and derives the block count from the size of the VMO.</p>
         </tr>
 </table>
 
-### GUID {#GUID}
-*Defined in [fuchsia.hardware.ramdisk/ramdisk.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=69)*
+### GUID  {#GUID data-text="GUID"}
+*Defined in [fuchsia.hardware.ramdisk/ramdisk.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=84)*
 
 <p>An array of bytes interpreted as a GUID. Wrapped in a struct to
 allow optional GUIDs.</p>
@@ -315,7 +317,7 @@ allow optional GUIDs.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="GUID_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=64">GUID_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=79">GUID_LEN</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -324,7 +326,7 @@ allow optional GUIDs.</p>
 </td>
         </tr>
     <tr id="MAX_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=73">MAX_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=88">MAX_NAME_LENGTH</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -332,7 +334,7 @@ allow optional GUIDs.</p>
             <td></td>
         </tr>
     <tr id="RAMDISK_FLAG_DISCARD_NOT_FLUSHED_ON_WAKE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=17">RAMDISK_FLAG_DISCARD_NOT_FLUSHED_ON_WAKE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=15">RAMDISK_FLAG_DISCARD_NOT_FLUSHED_ON_WAKE</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -340,7 +342,7 @@ allow optional GUIDs.</p>
             <td></td>
         </tr>
     <tr id="RAMDISK_FLAG_DISCARD_RANDOM">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=22">RAMDISK_FLAG_DISCARD_RANDOM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=20">RAMDISK_FLAG_DISCARD_RANDOM</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -348,7 +350,7 @@ allow optional GUIDs.</p>
             <td></td>
         </tr>
     <tr id="RAMDISK_FLAG_RESUME_ON_WAKE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=13">RAMDISK_FLAG_RESUME_ON_WAKE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=11">RAMDISK_FLAG_RESUME_ON_WAKE</a></td>
             <td>
                     <code>1</code>
                 </td>

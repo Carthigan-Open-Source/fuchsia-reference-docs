@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.example9
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
-*Defined in [banjo.examples.example9/example9.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example9.test.fidl;l=21)*
+*Defined in [banjo.examples.example9/example9.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example9.test.fidl;l=20)*
 
 
 ### Echo32 {#Echo.Echo32}
 
 
-#### Request
+#### Request {#Echo.Echo32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Echo.Echo32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -36,7 +38,7 @@
 ### Echo64 {#Echo.Echo64}
 
 
-#### Request
+#### Request {#Echo.Echo64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -47,7 +49,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Echo.Echo64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -60,7 +62,7 @@
 ### EchoChannel {#Echo.EchoChannel}
 
 
-#### Request
+#### Request {#Echo.EchoChannel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -71,7 +73,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Echo.EchoChannel_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -84,7 +86,7 @@
 ### EchoEnum {#Echo.EchoEnum}
 
 
-#### Request
+#### Request {#Echo.EchoEnum_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -95,7 +97,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Echo.EchoEnum_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -108,7 +110,7 @@
 ### EchoHandle {#Echo.EchoHandle}
 
 
-#### Request
+#### Request {#Echo.EchoHandle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -119,7 +121,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Echo.EchoHandle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -132,7 +134,7 @@
 ### EchoStruct {#Echo.EchoStruct}
 
 
-#### Request
+#### Request {#Echo.EchoStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -143,7 +145,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Echo.EchoStruct_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -157,8 +159,8 @@
 
 ## **STRUCTS**
 
-### EchoMore {#EchoMore}
-*Defined in [banjo.examples.example9/example9.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example9.test.fidl;l=15)*
+### EchoMore  {#EchoMore data-text="EchoMore"}
+*Defined in [banjo.examples.example9/example9.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example9.test.fidl;l=13)*
 
 
 
@@ -184,10 +186,10 @@
 
 ## **ENUMS**
 
-### EchoMe {#EchoMe}
+### EchoMe [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EchoMe}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.example9/example9.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example9.test.fidl;l=10)*
+*Defined in [banjo.examples.example9/example9.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example9.test.fidl;l=8)*
 
 
 
@@ -214,7 +216,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="favorite_echo">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example9.test.fidl;l=30">favorite_echo</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example9.test.fidl;l=53">favorite_echo</a></td>
             
             <td></td>
         </tr>

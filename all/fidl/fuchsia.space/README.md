@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.space
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## Manager {#Manager}
-*Defined in [fuchsia.space/space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.space/space.fidl;l=18)*
+*Defined in [fuchsia.space/space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.space/space.fidl;l=16)*
 
 
 ### Gc {#Manager.Gc}
 
 <p>Trigger a garbage collection.</p>
 
-#### Request
+#### Request {#Manager.Gc_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Manager.Gc_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -33,8 +35,8 @@
 
 ## **STRUCTS**
 
-### Manager_Gc_Response {#Manager_Gc_Response}
-*Defined in [fuchsia.space/space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.space/space.fidl;l=20)*
+### Manager_Gc_Response  {#Manager_Gc_Response data-text="Manager_Gc_Response"}
+*Defined in [fuchsia.space/space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.space/space.fidl;l=18)*
 
 
 
@@ -46,10 +48,10 @@
 
 ## **ENUMS**
 
-### ErrorCode {#ErrorCode}
+### ErrorCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ErrorCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.space/space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.space/space.fidl;l=8)*
+*Defined in [fuchsia.space/space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.space/space.fidl;l=6)*
 
 
 
@@ -74,8 +76,8 @@ when the commit completes.</p>
 
 ## **UNIONS**
 
-### Manager_Gc_Result {#Manager_Gc_Result}
-*Defined in [fuchsia.space/space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.space/space.fidl;l=20)*
+### Manager_Gc_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Manager_Gc_Result data-text="Manager_Gc_Result"}
+*Defined in [fuchsia.space/space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.space/space.fidl;l=18)*
 
 
 <table>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.gdc
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Gdc {#Gdc}
-*Defined in [fuchsia.hardware.gdc/gdc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gdc/gdc.fidl;l=17)*
+*Defined in [fuchsia.hardware.gdc/gdc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gdc/gdc.fidl;l=16)*
 
 
 ### InitTask {#Gdc.InitTask}
 
 
-#### Request
+#### Request {#Gdc.InitTask_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -63,7 +65,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Gdc.InitTask_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -81,7 +83,7 @@
 ### ProcessFrame {#Gdc.ProcessFrame}
 
 
-#### Request
+#### Request {#Gdc.ProcessFrame_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -102,7 +104,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Gdc.ProcessFrame_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -115,7 +117,7 @@
 ### ReleaseFrame {#Gdc.ReleaseFrame}
 
 
-#### Request
+#### Request {#Gdc.ReleaseFrame_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -135,7 +137,7 @@
 ### RemoveTask {#Gdc.RemoveTask}
 
 
-#### Request
+#### Request {#Gdc.RemoveTask_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -150,7 +152,7 @@
 ### SetOutputResolution {#Gdc.SetOutputResolution}
 
 
-#### Request
+#### Request {#Gdc.SetOutputResolution_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -166,7 +168,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Gdc.SetOutputResolution_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -180,8 +182,8 @@
 
 ## **STRUCTS**
 
-### GdcConfigInfo {#GdcConfigInfo}
-*Defined in [fuchsia.hardware.gdc/gdc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gdc/gdc.fidl;l=11)*
+### GdcConfigInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#GdcConfigInfo data-text="GdcConfigInfo"}
+*Defined in [fuchsia.hardware.gdc/gdc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gdc/gdc.fidl;l=9)*
 
 
 

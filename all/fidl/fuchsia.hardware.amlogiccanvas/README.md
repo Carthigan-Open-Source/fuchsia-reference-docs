@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.amlogiccanvas
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## AmlogicCanvas {#AmlogicCanvas}
-*Defined in [fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl;l=25)*
+*Defined in [fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl;l=24)*
 
 
 ### Config {#AmlogicCanvas.Config}
@@ -14,7 +16,7 @@
 <p>Configures a canvas.
 Adds a framebuffer to the canvas lookup table.</p>
 
-#### Request
+#### Request {#AmlogicCanvas.Config_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -35,7 +37,7 @@ Adds a framebuffer to the canvas lookup table.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#AmlogicCanvas.Config_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -54,7 +56,7 @@ Adds a framebuffer to the canvas lookup table.</p>
 
 <p>Frees up a canvas.</p>
 
-#### Request
+#### Request {#AmlogicCanvas.Free_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -65,7 +67,7 @@ Adds a framebuffer to the canvas lookup table.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#AmlogicCanvas.Free_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -79,8 +81,8 @@ Adds a framebuffer to the canvas lookup table.</p>
 
 ## **STRUCTS**
 
-### CanvasInfo {#CanvasInfo}
-*Defined in [fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl;l=15)*
+### CanvasInfo  {#CanvasInfo data-text="CanvasInfo"}
+*Defined in [fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl;l=13)*
 
 
 
@@ -134,10 +136,10 @@ Adds a framebuffer to the canvas lookup table.</p>
 
 ## **ENUMS**
 
-### CanvasFlags {#CanvasFlags}
+### CanvasFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CanvasFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl;l=10)*
+*Defined in [fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl;l=8)*
 
 
 

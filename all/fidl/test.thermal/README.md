@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # test.thermal
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Control {#Control}
-*Defined in [test.thermal/thermal_test_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/power/fidl/testing/thermal_test_control.fidl;l=31)*
+*Defined in [test.thermal/thermal_test_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/power/fidl/testing/thermal_test_control.fidl;l=29)*
 
 <p>test.thermal.Control</p>
 <p>This protocol enables tests to manipulate thermal states via a test service.
@@ -21,13 +23,13 @@ directly trigger state-change commands sent to subscribed actors.</p>
 <p>Retrieve the subscriber type and the number of thermal states supported by
 each subscriber, sorted by time of subscription (from earliest to latest).</p>
 
-#### Request
+#### Request {#Control.GetSubscriberInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Control.GetSubscriberInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,7 +45,7 @@ each subscriber, sorted by time of subscription (from earliest to latest).</p>
 This method's completion occurs only after its internal
 fuchsia.thermal.Agent.SetThermalState call has completed.</p>
 
-#### Request
+#### Request {#Control.SetThermalState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -59,7 +61,7 @@ fuchsia.thermal.Agent.SetThermalState call has completed.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Control.SetThermalState_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -68,8 +70,8 @@ fuchsia.thermal.Agent.SetThermalState call has completed.</p>
 
 ## **STRUCTS**
 
-### SubscriberInfo {#SubscriberInfo}
-*Defined in [test.thermal/thermal_test_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/power/fidl/testing/thermal_test_control.fidl;l=10)*
+### SubscriberInfo  {#SubscriberInfo data-text="SubscriberInfo"}
+*Defined in [test.thermal/thermal_test_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/power/fidl/testing/thermal_test_control.fidl;l=8)*
 
 
 
@@ -107,7 +109,7 @@ fuchsia.thermal.Agent.SetThermalState call has completed.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_SUBSCRIBER_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/power/fidl/testing/thermal_test_control.fidl;l=20">MAX_SUBSCRIBER_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/power/fidl/testing/thermal_test_control.fidl;l=18">MAX_SUBSCRIBER_COUNT</a></td>
             <td>
                     <code>256</code>
                 </td>

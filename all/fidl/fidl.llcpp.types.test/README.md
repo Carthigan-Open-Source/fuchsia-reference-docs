@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.llcpp.types.test
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Baz {#Baz}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=90)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=91)*
 
 
 ### Foo {#Baz.Foo}
 
 
-#### Request
+#### Request {#Baz.Foo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Baz.Foo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,7 +36,7 @@
         </tr></table>
 
 ## MsgWrapper {#MsgWrapper}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=136)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=141)*
 
 <p>Certain traits are only implemented for top level (i.e. request/response struct)
 types, since LLCPP only calls encode/decode on those top level types.
@@ -53,13 +55,13 @@ do:</li>
 ### TestNonResourceXUnion {#MsgWrapper.TestNonResourceXUnion}
 
 
-#### Request
+#### Request {#MsgWrapper.TestNonResourceXUnion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#MsgWrapper.TestNonResourceXUnion_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -72,13 +74,13 @@ do:</li>
 ### TestResourceTable {#MsgWrapper.TestResourceTable}
 
 
-#### Request
+#### Request {#MsgWrapper.TestResourceTable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#MsgWrapper.TestResourceTable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -91,13 +93,13 @@ do:</li>
 ### TestTable {#MsgWrapper.TestTable}
 
 
-#### Request
+#### Request {#MsgWrapper.TestTable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#MsgWrapper.TestTable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -110,13 +112,13 @@ do:</li>
 ### TestXUnion {#MsgWrapper.TestXUnion}
 
 
-#### Request
+#### Request {#MsgWrapper.TestXUnion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#MsgWrapper.TestXUnion_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -127,13 +129,13 @@ do:</li>
         </tr></table>
 
 ## TestInterface {#TestInterface}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=77)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=74)*
 
 
 ### TestMethod {#TestInterface.TestMethod}
 
 
-#### Request
+#### Request {#TestInterface.TestMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -144,7 +146,7 @@ do:</li>
         </tr></table>
 
 
-#### Response
+#### Response {#TestInterface.TestMethod_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -155,13 +157,13 @@ do:</li>
         </tr></table>
 
 ## TypesTest {#TypesTest}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=143)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=156)*
 
 
 ### NonNullableChannel {#TypesTest.NonNullableChannel}
 
 
-#### Request
+#### Request {#TypesTest.NonNullableChannel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -176,7 +178,7 @@ do:</li>
 ### RequestOf512Bytes {#TypesTest.RequestOf512Bytes}
 
 
-#### Request
+#### Request {#TypesTest.RequestOf512Bytes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -191,7 +193,7 @@ do:</li>
 ### RequestOf513Bytes {#TypesTest.RequestOf513Bytes}
 
 
-#### Request
+#### Request {#TypesTest.RequestOf513Bytes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -207,8 +209,8 @@ do:</li>
 
 ## **STRUCTS**
 
-### CopyableStruct {#CopyableStruct}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=10)*
+### CopyableStruct  {#CopyableStruct data-text="CopyableStruct"}
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=8)*
 
 
 
@@ -223,8 +225,8 @@ do:</li>
         </tr>
 </table>
 
-### EmptyStruct {#EmptyStruct}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=113)*
+### EmptyStruct  {#EmptyStruct data-text="EmptyStruct"}
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=119)*
 
 
 
@@ -232,8 +234,8 @@ do:</li>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### FooRequest {#FooRequest}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=82)*
+### FooRequest  {#FooRequest data-text="FooRequest"}
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=83)*
 
 <p>Verifies that method argument types don't conflict with user-defined types.</p>
 
@@ -249,8 +251,8 @@ do:</li>
         </tr>
 </table>
 
-### FooResponse {#FooResponse}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=86)*
+### FooResponse  {#FooResponse data-text="FooResponse"}
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=87)*
 
 
 
@@ -265,8 +267,8 @@ do:</li>
         </tr>
 </table>
 
-### MoveOnlyStruct {#MoveOnlyStruct}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=14)*
+### MoveOnlyStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MoveOnlyStruct data-text="MoveOnlyStruct"}
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=12)*
 
 
 
@@ -281,8 +283,8 @@ do:</li>
         </tr>
 </table>
 
-### TestStrictXUnionInStruct {#TestStrictXUnionInStruct}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=40)*
+### TestStrictXUnionInStruct  {#TestStrictXUnionInStruct data-text="TestStrictXUnionInStruct"}
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=38)*
 
 
 
@@ -297,8 +299,8 @@ do:</li>
         </tr>
 </table>
 
-### VectorStruct {#VectorStruct}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=18)*
+### VectorStruct  {#VectorStruct data-text="VectorStruct"}
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=16)*
 
 
 
@@ -317,10 +319,10 @@ do:</li>
 
 ## **ENUMS**
 
-### FlexibleEnum {#FlexibleEnum}
+### FlexibleEnum [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleEnum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=106)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=111)*
 
 
 
@@ -343,10 +345,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### StrictEnum {#StrictEnum}
+### StrictEnum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictEnum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=100)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=105)*
 
 
 
@@ -369,10 +371,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### SampleEmptyTable {#SampleEmptyTable}
+### SampleEmptyTable  {#SampleEmptyTable data-text="SampleEmptyTable"}
 
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=74)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=72)*
 
 <p>Verifies that an empty table compiles.</p>
 
@@ -381,10 +383,10 @@ Type: <code>uint32</code>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### SampleTable {#SampleTable}
+### SampleTable  {#SampleTable data-text="SampleTable"}
 
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=67)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=65)*
 
 <p>Verifies that user code can build and access tables.</p>
 
@@ -414,10 +416,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### TableWithSubTables {#TableWithSubTables}
+### TableWithSubTables  {#TableWithSubTables data-text="TableWithSubTables"}
 
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=94)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=99)*
 
 
 
@@ -446,10 +448,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### TestResourceTable {#TestResourceTable}
+### TestResourceTable [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TestResourceTable data-text="TestResourceTable"}
 
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=120)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=125)*
 
 
 
@@ -464,10 +466,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### TestTable {#TestTable}
+### TestTable  {#TestTable data-text="TestTable"}
 
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=116)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=121)*
 
 
 
@@ -486,8 +488,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### TestNonResourceXUnion {#TestNonResourceXUnion}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=44)*
+### TestNonResourceXUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestNonResourceXUnion data-text="TestNonResourceXUnion"}
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=42)*
 
 
 <table>
@@ -499,8 +501,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### TestStrictXUnion {#TestStrictXUnion}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=35)*
+### TestStrictXUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestStrictXUnion data-text="TestStrictXUnion"}
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=33)*
 
 
 <table>
@@ -518,8 +520,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### TestUnion {#TestUnion}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=23)*
+### TestUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TestUnion data-text="TestUnion"}
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=21)*
 
 <p>Verifies that user code can manipulate these union payloads.</p>
 
@@ -544,8 +546,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### TestXUnion {#TestXUnion}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=29)*
+### TestXUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TestXUnion data-text="TestXUnion"}
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=27)*
 
 
 <table>
@@ -573,10 +575,10 @@ Type: <code>uint32</code>
 
 ## **BITS**
 
-### FlexibleBits {#FlexibleBits}
+### FlexibleBits [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleBits}
 Type: <code>uint8</code>
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=60)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=58)*
 
 <p>The members should be kept in sync with those in <a class='link' href='#StrictBits'>StrictBits</a>, as we have
 tests parameterized on both bits types.</p>
@@ -597,10 +599,10 @@ tests parameterized on both bits types.</p>
             <td></td>
         </tr></table>
 
-### StrictBits {#StrictBits}
+### StrictBits [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictBits}
 Type: <code>uint8</code>
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=52)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=50)*
 
 <p>Verifies that user code can manipulate these bits.</p>
 <p>We use a uint8 since most bitwise operations will cast their operands to

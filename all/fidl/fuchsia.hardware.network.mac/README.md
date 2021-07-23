@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.network.mac
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## MacAddr {#MacAddr}
-*Defined in [fuchsia.hardware.network.mac/network-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=43)*
+*Defined in [fuchsia.hardware.network.mac/network-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=42)*
 
 
 ### GetAddress {#MacAddr.GetAddress}
 
 <p>Gets this device's MAC address.</p>
 
-#### Request
+#### Request {#MacAddr.GetAddress_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#MacAddr.GetAddress_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -33,13 +35,13 @@
 
 <p>Gets this device's features.</p>
 
-#### Request
+#### Request {#MacAddr.GetFeatures_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#MacAddr.GetFeatures_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -57,7 +59,7 @@ in this device's reported features. <code>multicast_macs</code> is only provided
 be empty) when <code>mode</code> is <code>MULTICAST_FILTER</code>. <code>multicast_macs</code> is always guaranteed to be at
 most <code>multicast_filter_count</code> entries.</p>
 
-#### Request
+#### Request {#MacAddr.SetMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -73,7 +75,7 @@ most <code>multicast_filter_count</code> entries.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MacAddr.SetMode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -82,8 +84,8 @@ most <code>multicast_filter_count</code> entries.</p>
 
 ## **STRUCTS**
 
-### Features {#Features}
-*Defined in [fuchsia.hardware.network.mac/network-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=30)*
+### Features  {#Features data-text="Features"}
+*Defined in [fuchsia.hardware.network.mac/network-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=28)*
 
 <p>Device features reported by <a class='link' href='#MacAddr.GetFeatures'>MacAddr.GetFeatures</a>.</p>
 
@@ -115,10 +117,10 @@ saturated to <a class='link' href='#MAX_MAC_FILTER'>MAX_MAC_FILTER</a>.</p>
 
 ## **ENUMS**
 
-### Mode {#Mode}
+### Mode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Mode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network.mac/network-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=19)*
+*Defined in [fuchsia.hardware.network.mac/network-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=17)*
 
 <p>Device MAC filtering modes supported.</p>
 
@@ -154,7 +156,7 @@ that are part of the multicast address filter list.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAC_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=9">MAC_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=7">MAC_SIZE</a></td>
             <td>
                     <code>6</code>
                 </td>
@@ -163,7 +165,7 @@ that are part of the multicast address filter list.</p>
 </td>
         </tr>
     <tr id="MAX_MAC_FILTER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=16">MAX_MAC_FILTER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=14">MAX_MAC_FILTER</a></td>
             <td>
                     <code>64</code>
                 </td>

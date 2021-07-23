@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.examples.intl.manager
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## PropertyManager {#PropertyManager}
-*Defined in [fuchsia.examples.intl.manager/manager.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/examples/intl/manager/fidl/manager.test.fidl;l=17)*
+*Defined in [fuchsia.examples.intl.manager/manager.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/examples/intl/manager/fidl/manager.test.fidl;l=16)*
 
 <p>For toy examples, defines the setter counterpart to the getter in
 <code>fuchsia.intl.PropertyProvider</code>, allowing the internationalization <code>Profile</code> to be set via FIDL,
@@ -19,7 +21,7 @@ rather than allowing a <code>Profile</code> to be set directly.</p>
 
 <p>Set the internationalization profile that is served by this provider.</p>
 
-#### Request
+#### Request {#PropertyManager.SetProfile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -30,7 +32,7 @@ rather than allowing a <code>Profile</code> to be set directly.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#PropertyManager.SetProfile_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>

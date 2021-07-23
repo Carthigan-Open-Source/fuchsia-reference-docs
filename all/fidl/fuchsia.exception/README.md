@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.exception
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Handler {#Handler}
-*Defined in [fuchsia.exception/handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/handler.fidl;l=13)*
+*Defined in [fuchsia.exception/handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/handler.fidl;l=11)*
 
 <p>Protocol meant for clients interested in handling exceptions for a
 particular service.</p>
@@ -22,7 +24,7 @@ lifetime. See exception zircon docs for more information.</p>
 <p><code>info</code> represents basic exception information as provided by the
 exception channel.</p>
 
-#### Request
+#### Request {#Handler.OnException_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -38,13 +40,13 @@ exception channel.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Handler.OnException_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## ProcessLimbo {#ProcessLimbo}
-*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=27)*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=25)*
 
 <p>Protocol meant for clients interested in obtaining processes that are
 suspended waiting for an exception handler (in limbo). This is the core
@@ -75,7 +77,7 @@ on an exception, but rather which future processes that will remain in
 the limbo.</p>
 <p>Returns ZX_ERR_UNAVAILABLE if limbo is not active.</p>
 
-#### Request
+#### Request {#ProcessLimbo.AppendFilters_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -86,7 +88,7 @@ the limbo.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ProcessLimbo.AppendFilters_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -101,13 +103,13 @@ the limbo.</p>
 <p>Returns filters that are currently active within the limbo. If the limbo
 is inactive, it will return an empty vector.</p>
 
-#### Request
+#### Request {#ProcessLimbo.GetFilters_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ProcessLimbo.GetFilters_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -123,7 +125,7 @@ is inactive, it will return an empty vector.</p>
 it &quot;bubble up&quot; beyond the scope of of this limbo, making it
 unretrievable in the future from here.</p>
 
-#### Request
+#### Request {#ProcessLimbo.ReleaseProcess_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -134,7 +136,7 @@ unretrievable in the future from here.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ProcessLimbo.ReleaseProcess_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -150,7 +152,7 @@ unretrievable in the future from here.</p>
 on the limbo will be ignored.</p>
 <p>Returns ZX_ERR_UNAVAILABLE if limbo is not active.</p>
 
-#### Request
+#### Request {#ProcessLimbo.RemoveFilters_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -161,7 +163,7 @@ on the limbo will be ignored.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ProcessLimbo.RemoveFilters_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -180,7 +182,7 @@ list of available exceptions.</p>
 <p>Returns ZX_ERR_NOT_FOUND if the process is not waiting on an exception.
 Returns ZX_ERR_UNAVAILABLE if limbo is not active.</p>
 
-#### Request
+#### Request {#ProcessLimbo.RetrieveException_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -191,7 +193,7 @@ Returns ZX_ERR_UNAVAILABLE if limbo is not active.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ProcessLimbo.RetrieveException_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -210,7 +212,7 @@ a notification. This includes the caller of <code>SetActive</code>.</p>
 meaning that any waiting processes will be freed upon deactivating the
 limbo.</p>
 
-#### Request
+#### Request {#ProcessLimbo.SetActive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -221,7 +223,7 @@ limbo.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ProcessLimbo.SetActive_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -233,13 +235,13 @@ using a Hanging Get pattern. An active limbo could be empty (not have
 any processes waiting on an exception).
 When a limbo is inactive, there will not be any processes waiting on it.</p>
 
-#### Request
+#### Request {#ProcessLimbo.WatchActive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ProcessLimbo.WatchActive_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -263,13 +265,13 @@ becomes inactive.</p>
 <p>NOTE: The <code>process</code> and <code>thread</code> handle will only have the ZX_RIGHT_READ
 right, so no modification will be able to be done on them.</p>
 
-#### Request
+#### Request {#ProcessLimbo.WatchProcessesWaitingOnException_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ProcessLimbo.WatchProcessesWaitingOnException_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -283,8 +285,8 @@ right, so no modification will be able to be done on them.</p>
 
 ## **STRUCTS**
 
-### ExceptionInfo {#ExceptionInfo}
-*Defined in [fuchsia.exception/handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/handler.fidl;l=32)*
+### ExceptionInfo  {#ExceptionInfo data-text="ExceptionInfo"}
+*Defined in [fuchsia.exception/handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/handler.fidl;l=33)*
 
 <p>Basic exception information associated with a particular exception.
 Maps to <code>zx_exception_info_t</code>.</p>
@@ -315,8 +317,8 @@ Maps to <code>zx_exception_info_t</code>.</p>
         </tr>
 </table>
 
-### ProcessLimbo_AppendFilters_Response {#ProcessLimbo_AppendFilters_Response}
-*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=96)*
+### ProcessLimbo_AppendFilters_Response  {#ProcessLimbo_AppendFilters_Response data-text="ProcessLimbo_AppendFilters_Response"}
+*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=108)*
 
 
 
@@ -324,8 +326,8 @@ Maps to <code>zx_exception_info_t</code>.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### ProcessLimbo_ReleaseProcess_Response {#ProcessLimbo_ReleaseProcess_Response}
-*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=72)*
+### ProcessLimbo_ReleaseProcess_Response  {#ProcessLimbo_ReleaseProcess_Response data-text="ProcessLimbo_ReleaseProcess_Response"}
+*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=82)*
 
 
 
@@ -333,8 +335,8 @@ Maps to <code>zx_exception_info_t</code>.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### ProcessLimbo_RemoveFilters_Response {#ProcessLimbo_RemoveFilters_Response}
-*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=102)*
+### ProcessLimbo_RemoveFilters_Response  {#ProcessLimbo_RemoveFilters_Response data-text="ProcessLimbo_RemoveFilters_Response"}
+*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=116)*
 
 
 
@@ -342,8 +344,8 @@ Maps to <code>zx_exception_info_t</code>.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### ProcessLimbo_RetrieveException_Response {#ProcessLimbo_RetrieveException_Response}
-*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=67)*
+### ProcessLimbo_RetrieveException_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProcessLimbo_RetrieveException_Response data-text="ProcessLimbo_RetrieveException_Response"}
+*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=73)*
 
 
 
@@ -358,8 +360,8 @@ Maps to <code>zx_exception_info_t</code>.</p>
         </tr>
 </table>
 
-### ProcessLimbo_WatchProcessesWaitingOnException_Response {#ProcessLimbo_WatchProcessesWaitingOnException_Response}
-*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=57)*
+### ProcessLimbo_WatchProcessesWaitingOnException_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProcessLimbo_WatchProcessesWaitingOnException_Response data-text="ProcessLimbo_WatchProcessesWaitingOnException_Response"}
+*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=59)*
 
 
 
@@ -378,10 +380,10 @@ Maps to <code>zx_exception_info_t</code>.</p>
 
 ## **ENUMS**
 
-### ExceptionType {#ExceptionType}
+### ExceptionType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ExceptionType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.exception/handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/handler.fidl;l=64)*
+*Defined in [fuchsia.exception/handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/handler.fidl;l=65)*
 
 <p>What type of exception was triggered.
 Maps to the types defined in <code>zx_excp_type_t</code>.
@@ -436,10 +438,10 @@ reflect that.</p>
 
 ## **TABLES**
 
-### ProcessException {#ProcessException}
+### ProcessException [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProcessException data-text="ProcessException"}
 
 
-*Defined in [fuchsia.exception/handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/handler.fidl;l=45)*
+*Defined in [fuchsia.exception/handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/handler.fidl;l=46)*
 
 <p>Generic wrapper over a thread exception. Mirrors closely the information
 given by an exception channel.
@@ -482,10 +484,10 @@ The process may have other threads that are not reflected here.</p>
 </td>
         </tr></table>
 
-### ProcessExceptionMetadata {#ProcessExceptionMetadata}
+### ProcessExceptionMetadata [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProcessExceptionMetadata data-text="ProcessExceptionMetadata"}
 
 
-*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=114)*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=130)*
 
 <p>Intended to be read only metadada associated with an exception waiting in
 limbo. The handles provided will only have read-only access to the resource,
@@ -526,8 +528,8 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
 
 ## **UNIONS**
 
-### ProcessLimbo_AppendFilters_Result {#ProcessLimbo_AppendFilters_Result}
-*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=96)*
+### ProcessLimbo_AppendFilters_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ProcessLimbo_AppendFilters_Result data-text="ProcessLimbo_AppendFilters_Result"}
+*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=108)*
 
 
 <table>
@@ -545,8 +547,8 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
             <td></td>
         </tr></table>
 
-### ProcessLimbo_ReleaseProcess_Result {#ProcessLimbo_ReleaseProcess_Result}
-*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=72)*
+### ProcessLimbo_ReleaseProcess_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ProcessLimbo_ReleaseProcess_Result data-text="ProcessLimbo_ReleaseProcess_Result"}
+*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=82)*
 
 
 <table>
@@ -564,8 +566,8 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
             <td></td>
         </tr></table>
 
-### ProcessLimbo_RemoveFilters_Result {#ProcessLimbo_RemoveFilters_Result}
-*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=102)*
+### ProcessLimbo_RemoveFilters_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ProcessLimbo_RemoveFilters_Result data-text="ProcessLimbo_RemoveFilters_Result"}
+*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=116)*
 
 
 <table>
@@ -583,8 +585,8 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
             <td></td>
         </tr></table>
 
-### ProcessLimbo_RetrieveException_Result {#ProcessLimbo_RetrieveException_Result}
-*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=67)*
+### ProcessLimbo_RetrieveException_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProcessLimbo_RetrieveException_Result data-text="ProcessLimbo_RetrieveException_Result"}
+*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=73)*
 
 
 <table>
@@ -602,8 +604,8 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
             <td></td>
         </tr></table>
 
-### ProcessLimbo_WatchProcessesWaitingOnException_Result {#ProcessLimbo_WatchProcessesWaitingOnException_Result}
-*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=57)*
+### ProcessLimbo_WatchProcessesWaitingOnException_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProcessLimbo_WatchProcessesWaitingOnException_Result data-text="ProcessLimbo_WatchProcessesWaitingOnException_Result"}
+*Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=59)*
 
 
 <table>
@@ -629,7 +631,7 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_EXCEPTIONS_PER_CALL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=12">MAX_EXCEPTIONS_PER_CALL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=10">MAX_EXCEPTIONS_PER_CALL</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -639,7 +641,7 @@ call to <code>ListProcessesWaitingOnException</code>.</p>
 </td>
         </tr>
     <tr id="MAX_FILTERS_PER_CALL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=15">MAX_FILTERS_PER_CALL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=13">MAX_FILTERS_PER_CALL</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -647,7 +649,7 @@ call to <code>ListProcessesWaitingOnException</code>.</p>
             <td></td>
         </tr>
     <tr id="MAX_FILTER_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=14">MAX_FILTER_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=12">MAX_FILTER_LENGTH</a></td>
             <td>
                     <code>32</code>
                 </td>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.ethernet
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=79)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=77)*
 
 <p>Operation</p>
 <p>Packets are transmitted by writing data into the IO buffer and writing
@@ -30,7 +32,7 @@ and request / response message bits.</p>
 ### ConfigMulticastAddMac {#Device.ConfigMulticastAddMac}
 
 
-#### Request
+#### Request {#Device.ConfigMulticastAddMac_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -41,7 +43,7 @@ and request / response message bits.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.ConfigMulticastAddMac_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -54,7 +56,7 @@ and request / response message bits.</p>
 ### ConfigMulticastDeleteMac {#Device.ConfigMulticastDeleteMac}
 
 
-#### Request
+#### Request {#Device.ConfigMulticastDeleteMac_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -65,7 +67,7 @@ and request / response message bits.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.ConfigMulticastDeleteMac_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -78,7 +80,7 @@ and request / response message bits.</p>
 ### ConfigMulticastSetPromiscuousMode {#Device.ConfigMulticastSetPromiscuousMode}
 
 
-#### Request
+#### Request {#Device.ConfigMulticastSetPromiscuousMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -89,7 +91,7 @@ and request / response message bits.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.ConfigMulticastSetPromiscuousMode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -102,13 +104,13 @@ and request / response message bits.</p>
 ### ConfigMulticastTestFilter {#Device.ConfigMulticastTestFilter}
 
 
-#### Request
+#### Request {#Device.ConfigMulticastTestFilter_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.ConfigMulticastTestFilter_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -121,13 +123,13 @@ and request / response message bits.</p>
 ### DumpRegisters {#Device.DumpRegisters}
 
 
-#### Request
+#### Request {#Device.DumpRegisters_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.DumpRegisters_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -141,13 +143,13 @@ and request / response message bits.</p>
 
 <p>Obtain a pair of fifos for queueing tx and rx operations</p>
 
-#### Request
+#### Request {#Device.GetFifos_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetFifos_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -166,13 +168,13 @@ and request / response message bits.</p>
 
 <p>Obtain information about device</p>
 
-#### Request
+#### Request {#Device.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -188,13 +190,13 @@ and request / response message bits.</p>
 When these change, the signal SIGNAL_STATUS is asserted on the rx fifo.
 When these are read, the signal is deasserted.</p>
 
-#### Request
+#### Request {#Device.GetStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetStatus_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -209,13 +211,13 @@ When these are read, the signal is deasserted.</p>
 <p>Start listening to the packets that we're transmitting
 as well as the packets we're receiving.</p>
 
-#### Request
+#### Request {#Device.ListenStart_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.ListenStart_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -229,13 +231,13 @@ as well as the packets we're receiving.</p>
 
 <p>Stop listening to the packets that we're transmitting.</p>
 
-#### Request
+#### Request {#Device.ListenStop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.ListenStop_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -243,7 +245,7 @@ as well as the packets we're receiving.</p>
 ### SetClientName {#Device.SetClientName}
 
 
-#### Request
+#### Request {#Device.SetClientName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -254,7 +256,7 @@ as well as the packets we're receiving.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SetClientName_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -268,7 +270,7 @@ as well as the packets we're receiving.</p>
 
 <p>Set the IO Buffer that will provide the data buffers for tx and rx operations</p>
 
-#### Request
+#### Request {#Device.SetIOBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -279,7 +281,7 @@ as well as the packets we're receiving.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SetIOBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -292,7 +294,7 @@ as well as the packets we're receiving.</p>
 ### SetPromiscuousMode {#Device.SetPromiscuousMode}
 
 
-#### Request
+#### Request {#Device.SetPromiscuousMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -303,7 +305,7 @@ as well as the packets we're receiving.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SetPromiscuousMode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -319,13 +321,13 @@ as well as the packets we're receiving.</p>
 Start will not succeed (ZX_ERR_BAD_STATE) until the fifos have been
 obtained and an io buffer vmo has been registered.</p>
 
-#### Request
+#### Request {#Device.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.Start_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -339,13 +341,13 @@ obtained and an io buffer vmo has been registered.</p>
 
 <p>Stop transferring packets</p>
 
-#### Request
+#### Request {#Device.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.Stop_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -357,7 +359,7 @@ obtained and an io buffer vmo has been registered.</p>
 ### Recv {#EthernetIfc.Recv}
 
 
-#### Request
+#### Request {#EthernetIfc.Recv_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -373,7 +375,7 @@ obtained and an io buffer vmo has been registered.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#EthernetIfc.Recv_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -382,7 +384,7 @@ obtained and an io buffer vmo has been registered.</p>
 
 <p>Value with bits set from the |ETHERNET_STATUS_*| flags</p>
 
-#### Request
+#### Request {#EthernetIfc.Status_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -393,13 +395,13 @@ obtained and an io buffer vmo has been registered.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#EthernetIfc.Status_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## EthernetImpl {#EthernetImpl}
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=98)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=105)*
 
 <p>The ethernet midlayer will never call ethermac_protocol
 methods from multiple threads simultaneously, but it
@@ -412,13 +414,13 @@ methods.</p>
 This method is only valid on devices that advertise ETHERNET_FEATURE_DMA
 The caller takes ownership of the BTI handle.</p>
 
-#### Request
+#### Request {#EthernetImpl.GetBti_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#EthernetImpl.GetBti_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -433,7 +435,7 @@ The caller takes ownership of the BTI handle.</p>
 <p>Obtain information about the ethermac device and supported features
 Safe to call at any time.</p>
 
-#### Request
+#### Request {#EthernetImpl.Query_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -444,7 +446,7 @@ Safe to call at any time.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#EthernetImpl.Query_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -473,7 +475,7 @@ Other: Packet could not be enqueued.
 Upon a return of ZX_OK, the packet has been enqueued, but no information is returned as to
 the completion state of the transmission itself.</p>
 
-#### Request
+#### Request {#EthernetImpl.QueueTx_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -489,7 +491,7 @@ the completion state of the transmission itself.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#EthernetImpl.QueueTx_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -514,7 +516,7 @@ Other: Error trying to support this request.</p>
 <p>set_param() may be called at any time after start() is called including from multiple threads
 simultaneously.</p>
 
-#### Request
+#### Request {#EthernetImpl.SetParam_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -535,7 +537,7 @@ simultaneously.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#EthernetImpl.SetParam_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -550,7 +552,7 @@ simultaneously.</p>
 <p>Start ethermac running with ifc_virt
 Callbacks on ifc may be invoked from now until stop() is called</p>
 
-#### Request
+#### Request {#EthernetImpl.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -561,7 +563,7 @@ Callbacks on ifc may be invoked from now until stop() is called</p>
         </tr></table>
 
 
-#### Response
+#### Response {#EthernetImpl.Start_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -576,13 +578,13 @@ Callbacks on ifc may be invoked from now until stop() is called</p>
 <p>Shut down a running ethermac
 Safe to call if the ethermac is already stopped.</p>
 
-#### Request
+#### Request {#EthernetImpl.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#EthernetImpl.Stop_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -591,8 +593,8 @@ Safe to call if the ethermac is already stopped.</p>
 
 ## **STRUCTS**
 
-### EthDevMetadata {#EthDevMetadata}
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=64)*
+### EthDevMetadata  {#EthDevMetadata data-text="EthDevMetadata"}
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=70)*
 
 
 
@@ -621,8 +623,8 @@ Safe to call if the ethermac is already stopped.</p>
         </tr>
 </table>
 
-### EthernetInfo {#EthernetInfo}
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=36)*
+### EthernetInfo  {#EthernetInfo data-text="EthernetInfo"}
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=34)*
 
 
 
@@ -672,8 +674,8 @@ Safe to call if the ethermac is already stopped.</p>
         </tr>
 </table>
 
-### EthernetNetbuf {#EthernetNetbuf}
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=47)*
+### EthernetNetbuf  {#EthernetNetbuf data-text="EthernetNetbuf"}
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=45)*
 
 <p>Note that this struct may have a private section encoded after it. Allocator much call parent
 device's |Query| to get the correct size.</p>
@@ -713,8 +715,8 @@ device's |Query| to get the correct size.</p>
         </tr>
 </table>
 
-### Fifos {#Fifos}
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=30)*
+### Fifos [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Fifos data-text="Fifos"}
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=28)*
 
 
 
@@ -750,8 +752,8 @@ device's |Query| to get the correct size.</p>
         </tr>
 </table>
 
-### Info {#Info}
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=23)*
+### Info  {#Info data-text="Info"}
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=21)*
 
 
 
@@ -780,8 +782,8 @@ device's |Query| to get the correct size.</p>
         </tr>
 </table>
 
-### MacAddress {#MacAddress}
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=11)*
+### MacAddress  {#MacAddress data-text="MacAddress"}
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=9)*
 
 
 
@@ -800,10 +802,10 @@ device's |Query| to get the correct size.</p>
 
 ## **ENUMS**
 
-### EthernetFeature {#EthernetFeature}
+### EthernetFeature [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EthernetFeature}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=28)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=26)*
 
 <p>The ethernet interface supports both synchronous and asynchronous transmissions using the
 proto-&gt;queue_tx() and ifc-&gt;complete_tx() methods.</p>
@@ -837,10 +839,10 @@ that physical addresses are provided in netbufs.</p>
 
 ## **BITS**
 
-### DeviceStatus {#DeviceStatus}
+### DeviceStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DeviceStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=45)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=43)*
 
 
 
@@ -851,10 +853,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Features {#Features}
+### Features [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Features}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=16)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=14)*
 
 <p>Features distinguishes between NICs with different features.</p>
 
@@ -880,7 +882,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="ETHERNET_MULTICAST_FILTER_OVERFLOW">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=84">ETHERNET_MULTICAST_FILTER_OVERFLOW</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=90">ETHERNET_MULTICAST_FILTER_OVERFLOW</a></td>
             <td>
                     <code>-1</code>
                 </td>
@@ -888,7 +890,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="ETHERNET_SETPARAM_DUMP_REGS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=91">ETHERNET_SETPARAM_DUMP_REGS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=97">ETHERNET_SETPARAM_DUMP_REGS</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -896,7 +898,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="ETHERNET_SETPARAM_MULTICAST_FILTER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=89">ETHERNET_SETPARAM_MULTICAST_FILTER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=95">ETHERNET_SETPARAM_MULTICAST_FILTER</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -907,7 +909,7 @@ If |value| is _OVERFLOW, |data| is ignored.</p>
 </td>
         </tr>
     <tr id="ETHERNET_SETPARAM_MULTICAST_PROMISC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=82">ETHERNET_SETPARAM_MULTICAST_PROMISC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=88">ETHERNET_SETPARAM_MULTICAST_PROMISC</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -916,7 +918,7 @@ If |value| is _OVERFLOW, |data| is ignored.</p>
 </td>
         </tr>
     <tr id="ETHERNET_SETPARAM_PROMISC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=79">ETHERNET_SETPARAM_PROMISC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=85">ETHERNET_SETPARAM_PROMISC</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -928,7 +930,7 @@ the parameter being set.</p>
 </td>
         </tr>
     <tr id="ETHERNET_STATUS_ONLINE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=34">ETHERNET_STATUS_ONLINE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=32">ETHERNET_STATUS_ONLINE</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -936,7 +938,7 @@ the parameter being set.</p>
             <td></td>
         </tr>
     <tr id="ETHERNET_TX_OPT_MORE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=72">ETHERNET_TX_OPT_MORE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=78">ETHERNET_TX_OPT_MORE</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -946,7 +948,7 @@ driver to batch tx to hardware if possible.</p>
 </td>
         </tr>
     <tr id="ETH_FRAME_MAX_HDR_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=12">ETH_FRAME_MAX_HDR_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=10">ETH_FRAME_MAX_HDR_SIZE</a></td>
             <td>
                     <code>18</code>
                 </td>
@@ -954,7 +956,7 @@ driver to batch tx to hardware if possible.</p>
             <td></td>
         </tr>
     <tr id="ETH_FRAME_MAX_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=13">ETH_FRAME_MAX_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=11">ETH_FRAME_MAX_SIZE</a></td>
             <td>
                     <code>1518</code>
                 </td>
@@ -962,7 +964,7 @@ driver to batch tx to hardware if possible.</p>
             <td></td>
         </tr>
     <tr id="ETH_MAC_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=10">ETH_MAC_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=8">ETH_MAC_SIZE</a></td>
             <td>
                     <code>6</code>
                 </td>
@@ -970,7 +972,7 @@ driver to batch tx to hardware if possible.</p>
             <td></td>
         </tr>
     <tr id="ETH_MTU_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=11">ETH_MTU_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=9">ETH_MTU_SIZE</a></td>
             <td>
                     <code>1500</code>
                 </td>
@@ -978,7 +980,7 @@ driver to batch tx to hardware if possible.</p>
             <td></td>
         </tr>
     <tr id="MAX_CLIENT_NAME_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=50">MAX_CLIENT_NAME_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=48">MAX_CLIENT_NAME_LEN</a></td>
             <td>
                     <code>15</code>
                 </td>
@@ -987,7 +989,7 @@ driver to batch tx to hardware if possible.</p>
 </td>
         </tr>
     <tr id="SET_CLIENT_NAME_MAX_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=54">SET_CLIENT_NAME_MAX_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=52">SET_CLIENT_NAME_MAX_LEN</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -997,7 +999,7 @@ null-terminator.</p>
 </td>
         </tr>
     <tr id="SIGNAL_STATUS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=43">SIGNAL_STATUS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=41">SIGNAL_STATUS</a></td>
             <td>
                     <code>16777216</code>
                 </td>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.identity.transfer
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## AccountManagerPeer {#AccountManagerPeer}
-*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer.fidl;l=18)*
+*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer.fidl;l=16)*
 
 <p>The control protocol used by two AccountManager components on different
 devices to exchange information.</p>
@@ -21,7 +23,7 @@ the same device should connect over this protocol.</p>
 on the target device.
 <code>account_transfer</code> The server end of an <code>AccountTransfer</code> channel.</p>
 
-#### Request
+#### Request {#AccountManagerPeer.ReceiveAccount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -61,7 +63,7 @@ using the <code>target_key</code> received through <code>OnTransferReady</code>.
 <p>If the account is already present on the target device this fails
 with UNSUPPORTED_OPERATION.</p>
 
-#### Request
+#### Request {#AccountTransfer.CompleteAccountTransfer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -72,7 +74,7 @@ with UNSUPPORTED_OPERATION.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#AccountTransfer.CompleteAccountTransfer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -91,7 +93,7 @@ which should be used to encrypt the account data sent through
 
 
 
-#### Response
+#### Response {#AccountTransfer.OnTransferReady_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -105,8 +107,8 @@ which should be used to encrypt the account data sent through
 
 ## **STRUCTS**
 
-### AccountTransfer_CompleteAccountTransfer_Response {#AccountTransfer_CompleteAccountTransfer_Response}
-*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer.fidl;l=54)*
+### AccountTransfer_CompleteAccountTransfer_Response  {#AccountTransfer_CompleteAccountTransfer_Response data-text="AccountTransfer_CompleteAccountTransfer_Response"}
+*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer.fidl;l=57)*
 
 
 
@@ -122,8 +124,8 @@ which should be used to encrypt the account data sent through
 
 ## **UNIONS**
 
-### AccountTransfer_CompleteAccountTransfer_Result {#AccountTransfer_CompleteAccountTransfer_Result}
-*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer.fidl;l=54)*
+### AccountTransfer_CompleteAccountTransfer_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AccountTransfer_CompleteAccountTransfer_Result data-text="AccountTransfer_CompleteAccountTransfer_Result"}
+*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer.fidl;l=57)*
 
 
 <table>

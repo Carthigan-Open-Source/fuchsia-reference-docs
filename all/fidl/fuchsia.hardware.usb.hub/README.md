@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.usb.hub
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## UsbHubInterface {#UsbHubInterface}
-*Defined in [fuchsia.hardware.usb.hub/usb-hub.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.hub/usb-hub.fidl;l=11)*
+*Defined in [fuchsia.hardware.usb.hub/usb-hub.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.hub/usb-hub.fidl;l=10)*
 
 
 ### ResetPort {#UsbHubInterface.ResetPort}
 
 <p>Resets the specified port on the hub.</p>
 
-#### Request
+#### Request {#UsbHubInterface.ResetPort_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -24,7 +26,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#UsbHubInterface.ResetPort_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

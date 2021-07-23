@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.intelhda.codec
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## IhdaCodec {#IhdaCodec}
-*Defined in [fuchsia.hardware.intelhda.codec/intel-hda-codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelhda.codec/intel-hda-codec.fidl;l=11)*
+*Defined in [fuchsia.hardware.intelhda.codec/intel-hda-codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelhda.codec/intel-hda-codec.fidl;l=10)*
 
 
 ### GetDriverChannel {#IhdaCodec.GetDriverChannel}
 
 <p>Fetch a zx_handle_t to a channel which can be used to communicate with the codec device.</p>
 
-#### Request
+#### Request {#IhdaCodec.GetDriverChannel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#IhdaCodec.GetDriverChannel_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

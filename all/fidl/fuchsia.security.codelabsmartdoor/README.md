@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.security.codelabsmartdoor
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Access {#Access}
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door.fidl;l=24)*
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door.fidl;l=22)*
 
 
 ### AddHomeMember {#Access.AddHomeMember}
 
 
-#### Request
+#### Request {#Access.AddHomeMember_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -28,7 +30,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Access.AddHomeMember_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -41,7 +43,7 @@
 ### Close {#Access.Close}
 
 
-#### Request
+#### Request {#Access.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -51,7 +53,7 @@
 ### Open {#Access.Open}
 
 
-#### Request
+#### Request {#Access.Open_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -67,7 +69,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Access.Open_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -80,7 +82,7 @@
 ### SetDebugFlag {#Access.SetDebugFlag}
 
 
-#### Request
+#### Request {#Access.SetDebugFlag_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -91,43 +93,43 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Access.SetDebugFlag_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## AccessReset {#AccessReset}
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door.fidl;l=39)*
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door.fidl;l=45)*
 
 
 ### Reset {#AccessReset.Reset}
 
 
-#### Request
+#### Request {#AccessReset.Reset_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#AccessReset.Reset_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## Memory {#Memory}
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=15)*
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=13)*
 
 
 ### GenerateToken {#Memory.GenerateToken}
 
 
-#### Request
+#### Request {#Memory.GenerateToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Memory.GenerateToken_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -140,7 +142,7 @@
 ### GetReader {#Memory.GetReader}
 
 
-#### Request
+#### Request {#Memory.GetReader_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -156,7 +158,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Memory.GetReader_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -169,7 +171,7 @@
 ### GetWriter {#Memory.GetWriter}
 
 
-#### Request
+#### Request {#Memory.GetWriter_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -185,7 +187,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Memory.GetWriter_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -196,37 +198,37 @@
         </tr></table>
 
 ## MemoryReset {#MemoryReset}
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=27)*
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=33)*
 
 
 ### Reset {#MemoryReset.Reset}
 
 
-#### Request
+#### Request {#MemoryReset.Reset_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#MemoryReset.Reset_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## Reader {#Reader}
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=33)*
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=39)*
 
 
 ### Read {#Reader.Read}
 
 
-#### Request
+#### Request {#Reader.Read_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Reader.Read_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -237,13 +239,13 @@
         </tr></table>
 
 ## Writer {#Writer}
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=39)*
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=47)*
 
 
 ### Write {#Writer.Write}
 
 
-#### Request
+#### Request {#Writer.Write_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -254,7 +256,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Writer.Write_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -268,7 +270,7 @@
 
 ## **STRUCTS**
 
-### Access_AddHomeMember_Response {#Access_AddHomeMember_Response}
+### Access_AddHomeMember_Response  {#Access_AddHomeMember_Response data-text="Access_AddHomeMember_Response"}
 *Defined in [fuchsia.security.codelabsmartdoor/smart_door.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door.fidl;l=28)*
 
 
@@ -277,8 +279,8 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Access_Open_Response {#Access_Open_Response}
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door.fidl;l=31)*
+### Access_Open_Response  {#Access_Open_Response data-text="Access_Open_Response"}
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door.fidl;l=33)*
 
 
 
@@ -293,8 +295,8 @@
         </tr>
 </table>
 
-### Memory_GenerateToken_Response {#Memory_GenerateToken_Response}
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=17)*
+### Memory_GenerateToken_Response  {#Memory_GenerateToken_Response data-text="Memory_GenerateToken_Response"}
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=15)*
 
 
 
@@ -309,16 +311,7 @@
         </tr>
 </table>
 
-### Memory_GetReader_Response {#Memory_GetReader_Response}
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=20)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Memory_GetWriter_Response {#Memory_GetWriter_Response}
+### Memory_GetReader_Response  {#Memory_GetReader_Response data-text="Memory_GetReader_Response"}
 *Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=23)*
 
 
@@ -327,8 +320,17 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Reader_Read_Response {#Reader_Read_Response}
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=35)*
+### Memory_GetWriter_Response  {#Memory_GetWriter_Response data-text="Memory_GetWriter_Response"}
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=29)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Reader_Read_Response  {#Reader_Read_Response data-text="Reader_Read_Response"}
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=41)*
 
 
 
@@ -343,8 +345,8 @@
         </tr>
 </table>
 
-### Writer_Write_Response {#Writer_Write_Response}
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=42)*
+### Writer_Write_Response  {#Writer_Write_Response data-text="Writer_Write_Response"}
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=52)*
 
 
 
@@ -363,10 +365,10 @@
 
 ## **ENUMS**
 
-### Error {#Error}
+### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door.fidl;l=11)*
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door.fidl;l=9)*
 
 
 
@@ -389,10 +391,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### UserGroup {#UserGroup}
+### UserGroup [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#UserGroup}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door.fidl;l=18)*
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door.fidl;l=16)*
 
 
 
@@ -411,10 +413,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### Token {#Token}
+### Token  {#Token data-text="Token"}
 
 
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=10)*
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=8)*
 
 
 
@@ -433,7 +435,7 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Access_AddHomeMember_Result {#Access_AddHomeMember_Result}
+### Access_AddHomeMember_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Access_AddHomeMember_Result data-text="Access_AddHomeMember_Result"}
 *Defined in [fuchsia.security.codelabsmartdoor/smart_door.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door.fidl;l=28)*
 
 
@@ -452,8 +454,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Access_Open_Result {#Access_Open_Result}
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door.fidl;l=31)*
+### Access_Open_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Access_Open_Result data-text="Access_Open_Result"}
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door.fidl;l=33)*
 
 
 <table>
@@ -471,8 +473,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Memory_GenerateToken_Result {#Memory_GenerateToken_Result}
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=17)*
+### Memory_GenerateToken_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Memory_GenerateToken_Result data-text="Memory_GenerateToken_Result"}
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=15)*
 
 
 <table>
@@ -490,8 +492,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Memory_GetReader_Result {#Memory_GetReader_Result}
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=20)*
+### Memory_GetReader_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Memory_GetReader_Result data-text="Memory_GetReader_Result"}
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=23)*
 
 
 <table>
@@ -509,8 +511,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Memory_GetWriter_Result {#Memory_GetWriter_Result}
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=23)*
+### Memory_GetWriter_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Memory_GetWriter_Result data-text="Memory_GetWriter_Result"}
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=29)*
 
 
 <table>
@@ -528,8 +530,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Reader_Read_Result {#Reader_Read_Result}
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=35)*
+### Reader_Read_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Reader_Read_Result data-text="Reader_Read_Result"}
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=41)*
 
 
 <table>
@@ -547,8 +549,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Writer_Write_Result {#Writer_Write_Result}
-*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=42)*
+### Writer_Write_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Writer_Write_Result data-text="Writer_Write_Result"}
+*Defined in [fuchsia.security.codelabsmartdoor/smart_door_memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=52)*
 
 
 <table>
@@ -574,7 +576,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NAME_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door.fidl;l=8">MAX_NAME_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door.fidl;l=6">MAX_NAME_SIZE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -582,7 +584,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAX_PASSPHRASE_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door.fidl;l=9">MAX_PASSPHRASE_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door.fidl;l=7">MAX_PASSPHRASE_SIZE</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -590,7 +592,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="TOKEN_ID_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=8">TOKEN_ID_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/security/codelab/services/smart_door_memory.fidl;l=6">TOKEN_ID_SIZE</a></td>
             <td>
                     <code>32</code>
                 </td>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.test.workscheduler
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## WorkSchedulerDispatchReporter {#WorkSchedulerDispatchReporter}
-*Defined in [fuchsia.test.workscheduler/fuchsia.test.workscheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/fidl/fuchsia.test.workscheduler.fidl;l=22)*
+*Defined in [fuchsia.test.workscheduler/fuchsia.test.workscheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/fidl/fuchsia.test.workscheduler.fidl;l=20)*
 
 <p>A protocol used in testing by a component instance to report that work has been dispatched.</p>
 <p>For example:</p>
@@ -23,7 +25,7 @@
 
 <p>Report that <code>WorkScheduler.DoWork(work_id)</code> was successfully invoked on a component.</p>
 
-#### Request
+#### Request {#WorkSchedulerDispatchReporter.OnDoWorkCalled_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,7 +36,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#WorkSchedulerDispatchReporter.OnDoWorkCalled_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>

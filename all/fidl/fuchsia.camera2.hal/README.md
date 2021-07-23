@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.camera2.hal
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.camera2.hal/hal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=47)*
+*Defined in [fuchsia.camera2.hal/hal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=45)*
 
 <p>This is the interface to the camera driver
 which allows setting up a given configuration
@@ -25,7 +27,7 @@ and honor this new setup call.
 If the new stream requested is already part of the existing running configuration
 the HAL will just be creating this new stream while the other stream still exists as is.</p>
 
-#### Request
+#### Request {#Controller.CreateStream_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -55,7 +57,7 @@ the HAL will just be creating this new stream while the other stream still exist
 ### DisableStreaming {#Controller.DisableStreaming}
 
 
-#### Request
+#### Request {#Controller.DisableStreaming_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -66,7 +68,7 @@ the HAL will just be creating this new stream while the other stream still exist
 
 <p>Enable/Disable Streaming</p>
 
-#### Request
+#### Request {#Controller.EnableStreaming_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -76,13 +78,13 @@ the HAL will just be creating this new stream while the other stream still exist
 ### GetDeviceInfo {#Controller.GetDeviceInfo}
 
 
-#### Request
+#### Request {#Controller.GetDeviceInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.GetDeviceInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -97,13 +99,13 @@ the HAL will just be creating this new stream while the other stream still exist
 <p>Returns the next available configuration which the camera driver supports.
 Returns ZX_ERR_STOP if no new configurations are available.</p>
 
-#### Request
+#### Request {#Controller.GetNextConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.GetNextConfig_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -122,8 +124,8 @@ Returns ZX_ERR_STOP if no new configurations are available.</p>
 
 ## **STRUCTS**
 
-### Config {#Config}
-*Defined in [fuchsia.camera2.hal/hal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=38)*
+### Config  {#Config data-text="Config"}
+*Defined in [fuchsia.camera2.hal/hal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=36)*
 
 <p>Represents one configuration</p>
 
@@ -139,8 +141,8 @@ Returns ZX_ERR_STOP if no new configurations are available.</p>
         </tr>
 </table>
 
-### StreamConfig {#StreamConfig}
-*Defined in [fuchsia.camera2.hal/hal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=19)*
+### StreamConfig  {#StreamConfig data-text="StreamConfig"}
+*Defined in [fuchsia.camera2.hal/hal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=17)*
 
 <p>Represents one stream within a particular configuration.</p>
 
@@ -200,7 +202,7 @@ At least one format must be provided.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_CONFIGURATIONS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=13">MAX_CONFIGURATIONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=11">MAX_CONFIGURATIONS</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -209,7 +211,7 @@ At least one format must be provided.</p>
 </td>
         </tr>
     <tr id="MAX_STREAMS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=16">MAX_STREAMS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=14">MAX_STREAMS</a></td>
             <td>
                     <code>64</code>
                 </td>

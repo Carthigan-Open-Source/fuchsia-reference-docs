@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.rustderive
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### Bar {#Bar}
-*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=56)*
+### Bar  {#Bar data-text="Bar"}
+*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=54)*
 
 
 
@@ -30,8 +32,8 @@
         </tr>
 </table>
 
-### Bar2 {#Bar2}
-*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=73)*
+### Bar2  {#Bar2 data-text="Bar2"}
+*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=71)*
 
 
 
@@ -53,8 +55,8 @@
         </tr>
 </table>
 
-### Baz {#Baz}
-*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=61)*
+### Baz  {#Baz data-text="Baz"}
+*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=59)*
 
 
 
@@ -83,8 +85,8 @@
         </tr>
 </table>
 
-### Baz2 {#Baz2}
-*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=78)*
+### Baz2  {#Baz2 data-text="Baz2"}
+*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=76)*
 
 
 
@@ -120,8 +122,8 @@
         </tr>
 </table>
 
-### BigArrayStruct {#BigArrayStruct}
-*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=46)*
+### BigArrayStruct  {#BigArrayStruct data-text="BigArrayStruct"}
+*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=44)*
 
 
 
@@ -136,8 +138,8 @@
         </tr>
 </table>
 
-### EnumGrandParentStruct {#EnumGrandParentStruct}
-*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=36)*
+### EnumGrandParentStruct  {#EnumGrandParentStruct data-text="EnumGrandParentStruct"}
+*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=34)*
 
 
 
@@ -152,8 +154,8 @@
         </tr>
 </table>
 
-### EnumParentStruct {#EnumParentStruct}
-*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=32)*
+### EnumParentStruct  {#EnumParentStruct data-text="EnumParentStruct"}
+*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=30)*
 
 
 
@@ -168,8 +170,8 @@
         </tr>
 </table>
 
-### Foo {#Foo}
-*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=52)*
+### Foo  {#Foo data-text="Foo"}
+*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=50)*
 
 
 
@@ -184,8 +186,8 @@
         </tr>
 </table>
 
-### Foo2 {#Foo2}
-*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=69)*
+### Foo2  {#Foo2 data-text="Foo2"}
+*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=67)*
 
 
 
@@ -200,8 +202,8 @@
         </tr>
 </table>
 
-### SmallArrayStruct {#SmallArrayStruct}
-*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=41)*
+### SmallArrayStruct  {#SmallArrayStruct data-text="SmallArrayStruct"}
+*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=39)*
 
 
 
@@ -216,8 +218,8 @@
         </tr>
 </table>
 
-### UnionGrandParentStruct {#UnionGrandParentStruct}
-*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=22)*
+### UnionGrandParentStruct  {#UnionGrandParentStruct data-text="UnionGrandParentStruct"}
+*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=20)*
 
 
 
@@ -232,8 +234,8 @@
         </tr>
 </table>
 
-### UnionParentStruct {#UnionParentStruct}
-*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=18)*
+### UnionParentStruct  {#UnionParentStruct data-text="UnionParentStruct"}
+*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=16)*
 
 
 
@@ -252,10 +254,10 @@
 
 ## **ENUMS**
 
-### SomeEnum {#SomeEnum}
+### SomeEnum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SomeEnum}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=27)*
+*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=25)*
 
 
 
@@ -276,8 +278,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### SomeUnion {#SomeUnion}
-*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=13)*
+### SomeUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SomeUnion data-text="SomeUnion"}
+*Defined in [banjo.examples.rustderive/rustderive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=11)*
 
 
 <table>
@@ -303,7 +305,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="LARGE_ARRAY_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=9">LARGE_ARRAY_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=7">LARGE_ARRAY_SIZE</a></td>
             <td>
                     <code>2048</code>
                 </td>
@@ -311,7 +313,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="SMALL_ARRAY_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=8">SMALL_ARRAY_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/rustderive.test.fidl;l=6">SMALL_ARRAY_SIZE</a></td>
             <td>
                     <code>8</code>
                 </td>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.power
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## Power {#Power}
-*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.power/power.fidl;l=16)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.power/power.fidl;l=15)*
 
 
 ### GetCurrentVoltage {#Power.GetCurrentVoltage}
 
 <p>Get current voltage in uV.</p>
 
-#### Request
+#### Request {#Power.GetCurrentVoltage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -24,7 +26,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Power.GetCurrentVoltage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,13 +45,13 @@
 
 <p>Get power domain status</p>
 
-#### Request
+#### Request {#Power.GetPowerDomainStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Power.GetPowerDomainStatus_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -68,13 +70,13 @@
 
 <p>Get Supported Voltage Range. min and max are in micorVolts(uV)</p>
 
-#### Request
+#### Request {#Power.GetSupportedVoltageRange_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Power.GetSupportedVoltageRange_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -98,7 +100,7 @@
 
 <p>Read ctrl register of PMIC</p>
 
-#### Request
+#### Request {#Power.ReadPmicCtrlReg_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -109,7 +111,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Power.ReadPmicCtrlReg_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -132,7 +134,7 @@ be made considering the min_needed_voltage(in uV) and max_supported_voltage(in u
 If voltages mentioned are out of supported voltage range of domain(obtained by calling
 GetSupportedVoltageRange), the callee will be registered with the supported voltage range.</p>
 
-#### Request
+#### Request {#Power.RegisterPowerDomain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -148,7 +150,7 @@ GetSupportedVoltageRange), the callee will be registered with the supported volt
         </tr></table>
 
 
-#### Response
+#### Response {#Power.RegisterPowerDomain_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -164,7 +166,7 @@ GetSupportedVoltageRange), the callee will be registered with the supported volt
 is transitioned to after considering supported voltage ranges of all the registered
 dependents. &quot;voltage&quot; should be in uV.</p>
 
-#### Request
+#### Request {#Power.RequestVoltage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -175,7 +177,7 @@ dependents. &quot;voltage&quot; should be in uV.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Power.RequestVoltage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -195,13 +197,13 @@ dependents. &quot;voltage&quot; should be in uV.</p>
 <p>Unregister the callee for this power domain. The callee will no longer be considered as
 a dependent of this power domain.</p>
 
-#### Request
+#### Request {#Power.UnregisterPowerDomain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Power.UnregisterPowerDomain_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -215,7 +217,7 @@ a dependent of this power domain.</p>
 
 <p>Write to ctrl register of PMIC</p>
 
-#### Request
+#### Request {#Power.WritePmicCtrlReg_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -231,7 +233,7 @@ a dependent of this power domain.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Power.WritePmicCtrlReg_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -242,20 +244,20 @@ a dependent of this power domain.</p>
         </tr></table>
 
 ## Source {#Source}
-*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=62)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=60)*
 
 
 ### GetBatteryInfo {#Source.GetBatteryInfo}
 
 <p>Get battery info. Only supported if type == PowerType::BATTERY.</p>
 
-#### Request
+#### Request {#Source.GetBatteryInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Source.GetBatteryInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -274,13 +276,13 @@ a dependent of this power domain.</p>
 
 <p>Get device info.</p>
 
-#### Request
+#### Request {#Source.GetPowerInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Source.GetPowerInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -301,13 +303,13 @@ a dependent of this power domain.</p>
 asserted when power_info_t.state is changed. It is deasserted when the
 state is read via <code>GetPowerInfo</code>.</p>
 
-#### Request
+#### Request {#Source.GetStateChangeEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Source.GetStateChangeEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -326,8 +328,8 @@ state is read via <code>GetPowerInfo</code>.</p>
 
 ## **STRUCTS**
 
-### BatteryInfo {#BatteryInfo}
-*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=33)*
+### BatteryInfo  {#BatteryInfo data-text="BatteryInfo"}
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=31)*
 
 
 
@@ -425,8 +427,8 @@ negative is discharging</p>
         </tr>
 </table>
 
-### SourceInfo {#SourceInfo}
-*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=20)*
+### SourceInfo  {#SourceInfo data-text="SourceInfo"}
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=18)*
 
 
 
@@ -452,10 +454,10 @@ negative is discharging</p>
 
 ## **ENUMS**
 
-### BatteryUnit {#BatteryUnit}
+### BatteryUnit [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BatteryUnit}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=25)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=23)*
 
 
 
@@ -472,10 +474,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### PowerDomainStatus {#PowerDomainStatus}
+### PowerDomainStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PowerDomainStatus}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.power/power.fidl;l=10)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.power/power.fidl;l=8)*
 
 
 
@@ -490,10 +492,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### PowerType {#PowerType}
+### PowerType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PowerType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=9)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=7)*
 
 
 
@@ -520,7 +522,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="POWER_STATE_CHARGING">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=16">POWER_STATE_CHARGING</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=14">POWER_STATE_CHARGING</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -528,7 +530,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="POWER_STATE_CRITICAL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=17">POWER_STATE_CRITICAL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=15">POWER_STATE_CRITICAL</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -536,7 +538,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="POWER_STATE_DISCHARGING">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=15">POWER_STATE_DISCHARGING</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=13">POWER_STATE_DISCHARGING</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -544,7 +546,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="POWER_STATE_ONLINE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=14">POWER_STATE_ONLINE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=12">POWER_STATE_ONLINE</a></td>
             <td>
                     <code>1</code>
                 </td>

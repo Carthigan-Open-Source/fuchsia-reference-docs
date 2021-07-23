@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.isp
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Isp {#Isp}
-*Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=43)*
+*Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=58)*
 
 
 ### CreateOutputStream {#Isp.CreateOutputStream}
 
 
-#### Request
+#### Request {#Isp.CreateOutputStream_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,7 +45,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Isp.CreateOutputStream_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -61,7 +63,7 @@
 ### SetFrameRateRange {#Isp.SetFrameRateRange}
 
 
-#### Request
+#### Request {#Isp.SetFrameRateRange_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -77,7 +79,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Isp.SetFrameRateRange_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -96,7 +98,7 @@ Returns ZX_OK if the mode was successfully applied.
 Returns ZX_ERR_INVALID_ARGS if |mode| is invalid
 or if |data| is invalid for the given |mode|.</p>
 
-#### Request
+#### Request {#Isp.SetTestPattern_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -112,7 +114,7 @@ or if |data| is invalid for the given |mode|.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Isp.SetTestPattern_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -123,13 +125,13 @@ or if |data| is invalid for the given |mode|.</p>
         </tr></table>
 
 ## IspStreamShutdownCallback {#IspStreamShutdownCallback}
-*Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=21)*
+*Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=20)*
 
 
 ### ShutdownComplete {#IspStreamShutdownCallback.ShutdownComplete}
 
 
-#### Request
+#### Request {#IspStreamShutdownCallback.ShutdownComplete_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -142,13 +144,13 @@ or if |data| is invalid for the given |mode|.</p>
 
 
 ## OutputStream {#OutputStream}
-*Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=27)*
+*Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=29)*
 
 
 ### ReleaseFrame {#OutputStream.ReleaseFrame}
 
 
-#### Request
+#### Request {#OutputStream.ReleaseFrame_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -159,7 +161,7 @@ or if |data| is invalid for the given |mode|.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#OutputStream.ReleaseFrame_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -172,7 +174,7 @@ or if |data| is invalid for the given |mode|.</p>
 ### Shutdown {#OutputStream.Shutdown}
 
 
-#### Request
+#### Request {#OutputStream.Shutdown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -183,7 +185,7 @@ or if |data| is invalid for the given |mode|.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#OutputStream.Shutdown_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -196,13 +198,13 @@ or if |data| is invalid for the given |mode|.</p>
 ### Start {#OutputStream.Start}
 
 
-#### Request
+#### Request {#OutputStream.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#OutputStream.Start_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -215,13 +217,13 @@ or if |data| is invalid for the given |mode|.</p>
 ### Stop {#OutputStream.Stop}
 
 
-#### Request
+#### Request {#OutputStream.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#OutputStream.Stop_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -239,10 +241,10 @@ or if |data| is invalid for the given |mode|.</p>
 
 ## **ENUMS**
 
-### StreamType {#StreamType}
+### StreamType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StreamType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=13)*
+*Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=11)*
 
 
 

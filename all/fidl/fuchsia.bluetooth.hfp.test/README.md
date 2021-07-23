@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.bluetooth.hfp.test
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## HfpTest {#HfpTest}
-*Defined in [fuchsia.bluetooth.hfp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp.test/test.fidl;l=17)*
+*Defined in [fuchsia.bluetooth.hfp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp.test/test.fidl;l=15)*
 
 <p>Provides additional methods not in <code>Hfp</code> that are strictly for testing.</p>
 
@@ -16,7 +18,7 @@
 <p><code>level</code> must be within the range 0-5 inclusive. Values outside of this
 range cause the channel to close.</p>
 
-#### Request
+#### Request {#HfpTest.BatteryIndicator_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -32,7 +34,7 @@ range cause the channel to close.</p>
 
 <p>Configure the connection behavior when the component discovers new peers.</p>
 
-#### Request
+#### Request {#HfpTest.SetConnectionBehavior_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -54,10 +56,10 @@ range cause the channel to close.</p>
 
 ## **TABLES**
 
-### ConnectionBehavior {#ConnectionBehavior}
+### ConnectionBehavior  {#ConnectionBehavior data-text="ConnectionBehavior"}
 
 
-*Defined in [fuchsia.bluetooth.hfp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp.test/test.fidl;l=9)*
+*Defined in [fuchsia.bluetooth.hfp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp.test/test.fidl;l=7)*
 
 <p>Configure behavior for connections to remote peers.</p>
 

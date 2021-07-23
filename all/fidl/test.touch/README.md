@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # test.touch
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ResponseListener {#ResponseListener}
-*Defined in [test.touch/response_listener.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/tests/integration_input_tests/touch/response_listener.test.fidl;l=27)*
+*Defined in [test.touch/response_listener.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/tests/integration_input_tests/touch/response_listener.test.fidl;l=25)*
 
 <p>A test-specific scheme to gather signal from the client-under-test.</p>
 
@@ -14,7 +16,7 @@
 
 <p>Notify the test that client-under-test has received expected input.</p>
 
-#### Request
+#### Request {#ResponseListener.Respond_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -36,10 +38,10 @@
 
 ## **TABLES**
 
-### PointerData {#PointerData}
+### PointerData  {#PointerData data-text="PointerData"}
 
 
-*Defined in [test.touch/response_listener.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/tests/integration_input_tests/touch/response_listener.test.fidl;l=11)*
+*Defined in [test.touch/response_listener.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/tests/integration_input_tests/touch/response_listener.test.fidl;l=9)*
 
 <p>A set of pointer event-related data that is returned to the test for verification.</p>
 

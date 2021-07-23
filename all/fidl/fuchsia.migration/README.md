@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.migration
@@ -12,7 +14,7 @@
 ### Get {#CastProvider.Get}
 
 
-#### Request
+#### Request {#CastProvider.Get_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -27,7 +29,7 @@
 ### Processed {#CastProvider.Processed}
 
 
-#### Request
+#### Request {#CastProvider.Processed_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -41,7 +43,7 @@
 ### Get {#DisplayProvider.Get}
 
 
-#### Request
+#### Request {#DisplayProvider.Get_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -56,7 +58,7 @@
 ### Processed {#DisplayProvider.Processed}
 
 
-#### Request
+#### Request {#DisplayProvider.Processed_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -70,7 +72,7 @@
 ### Get {#KronkProvider.Get}
 
 
-#### Request
+#### Request {#KronkProvider.Get_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -85,7 +87,7 @@
 ### Processed {#KronkProvider.Processed}
 
 
-#### Request
+#### Request {#KronkProvider.Processed_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -93,13 +95,13 @@
 
 
 ## Provider {#Provider}
-*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=22)*
+*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=20)*
 
 
 ### Get {#Provider.Get}
 
 
-#### Request
+#### Request {#Provider.Get_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -114,7 +116,7 @@
 ### Processed {#Provider.Processed}
 
 
-#### Request
+#### Request {#Provider.Processed_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -131,13 +133,13 @@
 <p>Hanging get. Will return immediatedly on first call per connection
 and then on change after that.</p>
 
-#### Request
+#### Request {#State.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#State.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -154,7 +156,7 @@ and then on change after that.</p>
 ### Get {#UltrasoundProvider.Get}
 
 
-#### Request
+#### Request {#UltrasoundProvider.Get_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -169,7 +171,7 @@ and then on change after that.</p>
 ### Processed {#UltrasoundProvider.Processed}
 
 
-#### Request
+#### Request {#UltrasoundProvider.Processed_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -184,10 +186,10 @@ and then on change after that.</p>
 
 ## **ENUMS**
 
-### MigrationStatus {#MigrationStatus}
+### MigrationStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MigrationStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=9)*
+*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=7)*
 
 
 
@@ -214,10 +216,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### MigrationState {#MigrationState}
+### MigrationState  {#MigrationState data-text="MigrationState"}
 
 
-*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=17)*
+*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=15)*
 
 <p>Table for state of migration operations.</p>
 

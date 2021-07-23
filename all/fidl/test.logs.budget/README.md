@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # test.logs.budget
@@ -12,13 +14,13 @@
 ### ConnectToLogSink {#SocketPuppet.ConnectToLogSink}
 
 
-#### Request
+#### Request {#SocketPuppet.ConnectToLogSink_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#SocketPuppet.ConnectToLogSink_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -26,7 +28,7 @@
 ### EmitPacket {#SocketPuppet.EmitPacket}
 
 
-#### Request
+#### Request {#SocketPuppet.EmitPacket_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -37,20 +39,20 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SocketPuppet.EmitPacket_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## SocketPuppetController {#SocketPuppetController}
-*Defined in [test.logs.budget/socket_puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/archivist/tests/logs-budget/fidl/socket_puppet.test.fidl;l=9)*
+*Defined in [test.logs.budget/socket_puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/archivist/tests/logs-budget/fidl/socket_puppet.test.fidl;l=7)*
 
 
 ### ControlPuppet {#SocketPuppetController.ControlPuppet}
 
 <p>Send a puppet client to the controller. This channel is closed after this call.</p>
 
-#### Request
+#### Request {#SocketPuppetController.ControlPuppet_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

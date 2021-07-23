@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.policy.accessibility
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## PointerEventRegistry {#PointerEventRegistry}
-*Defined in [fuchsia.ui.policy.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy.accessibility/accessibility.fidl;l=11)*
+*Defined in [fuchsia.ui.policy.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy.accessibility/accessibility.fidl;l=9)*
 
 
 ### Register {#PointerEventRegistry.Register}
@@ -17,7 +19,7 @@ listener, which will have the chance to either consume or reject them.
 If rejected, they will continue their normal flow. Only one listener can
 be registered.</p>
 
-#### Request
+#### Request {#PointerEventRegistry.Register_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -28,7 +30,7 @@ be registered.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#PointerEventRegistry.Register_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

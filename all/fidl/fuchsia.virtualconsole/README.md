@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.virtualconsole
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## SessionManager {#SessionManager}
-*Defined in [fuchsia.virtualconsole/session-manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualconsole/session-manager.fidl;l=13)*
+*Defined in [fuchsia.virtualconsole/session-manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualconsole/session-manager.fidl;l=12)*
 
 <p>Manages virtual console sessions.</p>
 
@@ -14,7 +16,7 @@
 
 <p>Create a new virtual console session.</p>
 
-#### Request
+#### Request {#SessionManager.CreateSession_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -25,7 +27,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SessionManager.CreateSession_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -39,13 +41,13 @@
 
 <p>Returns true if virtcon currently has a display that it can display something on.</p>
 
-#### Request
+#### Request {#SessionManager.HasPrimaryConnected_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#SessionManager.HasPrimaryConnected_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

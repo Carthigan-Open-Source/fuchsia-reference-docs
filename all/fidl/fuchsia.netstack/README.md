@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.netstack
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## Netstack {#Netstack}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=50)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=49)*
 
 
 ### AddEthernetDevice {#Netstack.AddEthernetDevice}
 
 <p>Adds a new interface backed by the given ethernet device.</p>
 
-#### Request
+#### Request {#Netstack.AddEthernetDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,7 +36,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Netstack.AddEthernetDevice_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -49,7 +51,7 @@
 <p>Creates a bridge and returns the newly created nicid or an
 error if the creation fails.</p>
 
-#### Request
+#### Request {#Netstack.BridgeInterfaces_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -60,7 +62,7 @@ error if the creation fails.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Netstack.BridgeInterfaces_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -78,7 +80,7 @@ error if the creation fails.</p>
 ### GetDhcpClient {#Netstack.GetDhcpClient}
 
 
-#### Request
+#### Request {#Netstack.GetDhcpClient_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -94,7 +96,7 @@ error if the creation fails.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Netstack.GetDhcpClient_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -108,13 +110,13 @@ error if the creation fails.</p>
 
 <p>Returns current route table.</p>
 
-#### Request
+#### Request {#Netstack.GetRouteTable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Netstack.GetRouteTable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -129,7 +131,7 @@ error if the creation fails.</p>
 <p>Removes the address for the interface with the given nicid.
 Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
 
-#### Request
+#### Request {#Netstack.RemoveInterfaceAddress_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -150,7 +152,7 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Netstack.RemoveInterfaceAddress_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -165,7 +167,7 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
 <p>Sets the address for the interface with the given nicid.
 Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
 
-#### Request
+#### Request {#Netstack.SetInterfaceAddress_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -186,7 +188,7 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Netstack.SetInterfaceAddress_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -200,7 +202,7 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
 
 <p>Sets the route metric for the interface with the given nicid.</p>
 
-#### Request
+#### Request {#Netstack.SetInterfaceMetric_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -216,7 +218,7 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Netstack.SetInterfaceMetric_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -230,7 +232,7 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
 
 <p>Sets the status (up or down) for the interface with the given nicid.</p>
 
-#### Request
+#### Request {#Netstack.SetInterfaceStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -253,7 +255,7 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
 <p>Returns <code>ZX_OK</code> if a transaction can be started; <code>ZX_ERR_SHOULD_WAIT</code> if a transaction is
 currently in progress.</p>
 
-#### Request
+#### Request {#Netstack.StartRouteTableTransaction_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -264,7 +266,7 @@ currently in progress.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Netstack.StartRouteTableTransaction_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -275,13 +277,13 @@ currently in progress.</p>
         </tr></table>
 
 ## RouteTableTransaction {#RouteTableTransaction}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=88)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=127)*
 
 
 ### AddRoute {#RouteTableTransaction.AddRoute}
 
 
-#### Request
+#### Request {#RouteTableTransaction.AddRoute_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -292,7 +294,7 @@ currently in progress.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#RouteTableTransaction.AddRoute_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -305,7 +307,7 @@ currently in progress.</p>
 ### DelRoute {#RouteTableTransaction.DelRoute}
 
 
-#### Request
+#### Request {#RouteTableTransaction.DelRoute_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -316,7 +318,7 @@ currently in progress.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#RouteTableTransaction.DelRoute_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -330,8 +332,8 @@ currently in progress.</p>
 
 ## **STRUCTS**
 
-### InterfaceConfig {#InterfaceConfig}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=27)*
+### InterfaceConfig  {#InterfaceConfig data-text="InterfaceConfig"}
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=26)*
 
 
 
@@ -339,7 +341,7 @@ currently in progress.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InterfaceConfig.name">
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#interface_name'>interface_name</a></code>
+                <code><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#name'>name</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -362,8 +364,8 @@ and destruction of the interface, or in accessing the interface using netdump.</
         </tr>
 </table>
 
-### NetErr {#NetErr}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=22)*
+### NetErr  {#NetErr data-text="NetErr"}
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=21)*
 
 
 
@@ -385,8 +387,8 @@ and destruction of the interface, or in accessing the interface using netdump.</
         </tr>
 </table>
 
-### Netstack_AddEthernetDevice_Response {#Netstack_AddEthernetDevice_Response}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=73)*
+### Netstack_AddEthernetDevice_Response  {#Netstack_AddEthernetDevice_Response data-text="Netstack_AddEthernetDevice_Response"}
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=103)*
 
 
 
@@ -401,8 +403,8 @@ and destruction of the interface, or in accessing the interface using netdump.</
         </tr>
 </table>
 
-### Netstack_GetDhcpClient_Response {#Netstack_GetDhcpClient_Response}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=78)*
+### Netstack_GetDhcpClient_Response  {#Netstack_GetDhcpClient_Response data-text="Netstack_GetDhcpClient_Response"}
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=113)*
 
 
 
@@ -410,8 +412,8 @@ and destruction of the interface, or in accessing the interface using netdump.</
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### RouteTableEntry {#RouteTableEntry}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=37)*
+### RouteTableEntry  {#RouteTableEntry data-text="RouteTableEntry"}
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=36)*
 
 
 
@@ -447,8 +449,8 @@ and destruction of the interface, or in accessing the interface using netdump.</
         </tr>
 </table>
 
-### SocketAddress {#SocketAddress}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=44)*
+### SocketAddress  {#SocketAddress data-text="SocketAddress"}
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=43)*
 
 
 
@@ -474,10 +476,10 @@ and destruction of the interface, or in accessing the interface using netdump.</
 
 ## **ENUMS**
 
-### Status {#Status}
+### Status [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Status}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=13)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=12)*
 
 
 
@@ -514,8 +516,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Netstack_AddEthernetDevice_Result {#Netstack_AddEthernetDevice_Result}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=73)*
+### Netstack_AddEthernetDevice_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Netstack_AddEthernetDevice_Result data-text="Netstack_AddEthernetDevice_Result"}
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=103)*
 
 
 <table>
@@ -533,8 +535,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Netstack_GetDhcpClient_Result {#Netstack_GetDhcpClient_Result}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=78)*
+### Netstack_GetDhcpClient_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Netstack_GetDhcpClient_Result data-text="Netstack_GetDhcpClient_Result"}
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=113)*
 
 
 <table>

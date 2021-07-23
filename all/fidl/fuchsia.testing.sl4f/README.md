@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.testing.sl4f
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## FacadeIterator {#FacadeIterator}
-*Defined in [fuchsia.testing.sl4f/sl4f.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.testing.sl4f/sl4f.fidl;l=12)*
+*Defined in [fuchsia.testing.sl4f/sl4f.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.testing.sl4f/sl4f.fidl;l=10)*
 
 <p>Implemented by a backend component hosting one or more facades. Used to acquire the list of
 facades hosted by a <code>FacadeProvider</code> instance.</p>
@@ -14,13 +16,13 @@ facades hosted by a <code>FacadeProvider</code> instance.</p>
 ### GetNext {#FacadeIterator.GetNext}
 
 
-#### Request
+#### Request {#FacadeIterator.GetNext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#FacadeIterator.GetNext_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,13 +45,13 @@ instance. This is intended to change and may result in changes to the protocol.<
 <p>Cleans up any resources and transient state associated with SL4F facades hosted by this
 <code>FacadeProvider</code>. Returns on completion.</p>
 
-#### Request
+#### Request {#FacadeProvider.Cleanup_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#FacadeProvider.Cleanup_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -58,7 +60,7 @@ instance. This is intended to change and may result in changes to the protocol.<
 
 <p>Executes 'command' on 'facade'. Returns an optional result JSON blob and error string.</p>
 
-#### Request
+#### Request {#FacadeProvider.Execute_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -79,7 +81,7 @@ instance. This is intended to change and may result in changes to the protocol.<
         </tr></table>
 
 
-#### Response
+#### Response {#FacadeProvider.Execute_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -98,7 +100,7 @@ instance. This is intended to change and may result in changes to the protocol.<
 
 <p>Connect to a <code>FacadeIterator</code> to obtain the list of facades hosted by this <code>FacadeProvider</code>.</p>
 
-#### Request
+#### Request {#FacadeProvider.GetFacades_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -114,13 +116,13 @@ instance. This is intended to change and may result in changes to the protocol.<
 
 <p>Prints the state of all facades hosted by this <code>FacadeProvider</code>. Returns on completion.</p>
 
-#### Request
+#### Request {#FacadeProvider.Print_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#FacadeProvider.Print_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # benchmarkfidlinline
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### EmptyStruct {#EmptyStruct}
-*Defined in [benchmarkfidlinline/benchmarkfidlinline_inline.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlinline_inline.test.fidl;l=8)*
+### EmptyStruct  {#EmptyStruct data-text="EmptyStruct"}
+*Defined in [benchmarkfidlinline/benchmarkfidlinline_inline.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlinline_inline.test.fidl;l=6)*
 
 
 
@@ -16,8 +18,8 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### MessageHeader {#MessageHeader}
-*Defined in [benchmarkfidlinline/benchmarkfidlinline_inline.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlinline_inline.test.fidl;l=13)*
+### MessageHeader  {#MessageHeader data-text="MessageHeader"}
+*Defined in [benchmarkfidlinline/benchmarkfidlinline_inline.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlinline_inline.test.fidl;l=10)*
 
 
 

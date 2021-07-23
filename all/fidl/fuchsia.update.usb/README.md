@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.update.usb
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Checker {#Checker}
-*Defined in [fuchsia.update.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.usb/usb.fidl;l=13)*
+*Defined in [fuchsia.update.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.usb/usb.fidl;l=11)*
 
 <p>The front door of an OTA via USB.</p>
 
@@ -30,7 +32,7 @@ newer than the system version, and no update was necessary.</li>
 system update.</li>
 </ul>
 
-#### Request
+#### Request {#Checker.Check_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -51,7 +53,7 @@ system update.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Checker.Check_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -71,7 +73,7 @@ system update.</li>
 <p>Called if and when <code>Checker.Check</code> triggers a system update.</p>
 <p>Never called if no update is needed.</p>
 
-#### Request
+#### Request {#Monitor.OnUpdateStarted_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -82,8 +84,8 @@ system update.</li>
 
 ## **STRUCTS**
 
-### Checker_Check_Response {#Checker_Check_Response}
-*Defined in [fuchsia.update.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.usb/usb.fidl;l=33)*
+### Checker_Check_Response  {#Checker_Check_Response data-text="Checker_Check_Response"}
+*Defined in [fuchsia.update.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.usb/usb.fidl;l=31)*
 
 
 
@@ -102,7 +104,7 @@ system update.</li>
 
 ## **ENUMS**
 
-### CheckError {#CheckError}
+### CheckError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CheckError}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.update.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.usb/usb.fidl;l=55)*
@@ -123,7 +125,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### CheckSuccess {#CheckSuccess}
+### CheckSuccess [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CheckSuccess}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.update.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.usb/usb.fidl;l=37)*
@@ -152,8 +154,8 @@ installed system version, so no update needs to be installed.</p>
 
 ## **UNIONS**
 
-### Checker_Check_Result {#Checker_Check_Result}
-*Defined in [fuchsia.update.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.usb/usb.fidl;l=33)*
+### Checker_Check_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Checker_Check_Result data-text="Checker_Check_Result"}
+*Defined in [fuchsia.update.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.usb/usb.fidl;l=31)*
 
 
 <table>

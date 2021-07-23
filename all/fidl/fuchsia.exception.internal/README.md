@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.exception.internal
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## CrashReporter {#CrashReporter}
-*Defined in [fuchsia.exception.internal/crash_reporter.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/exceptions/fidl/crash_reporter.internal.fidl;l=13)*
+*Defined in [fuchsia.exception.internal/crash_reporter.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/exceptions/fidl/crash_reporter.internal.fidl;l=11)*
 
 <p>Internal protocol that allows exceptions.cmx to build crash reports and send them to the system
 crash reporter in an isolated process.</p>
@@ -17,7 +19,7 @@ crash reporter in an isolated process.</p>
 a crash report with a minidump and annotations on the thread that crashed.</p>
 <p>Returns the moniker of the component that crashed, if available.</p>
 
-#### Request
+#### Request {#CrashReporter.Send_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -38,7 +40,7 @@ a crash report with a minidump and annotations on the thread that crashed.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#CrashReporter.Send_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.block
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Block {#Block}
-*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=256)*
+*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=266)*
 
 
 ### Query {#Block.Query}
@@ -16,13 +18,13 @@ the required size of block_txn_t.  The block_txn_t's submitted
 via queue() must have block_op_size_out - sizeof(block_op_t) bytes
 available at the end of the structure for the use of the driver.</p>
 
-#### Request
+#### Request {#Block.Query_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Block.Query_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -44,7 +46,7 @@ callee until |completion_cb| is invoked|. Success or failure will
 be reported via the |completion_cb|.  This / callback may be called
 before the queue() method returns.</p>
 
-#### Request
+#### Request {#Block.Queue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -55,7 +57,7 @@ before the queue() method returns.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Block.Queue_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -71,7 +73,7 @@ before the queue() method returns.</p>
         </tr></table>
 
 ## Block {#Block}
-*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=84)*
+*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=82)*
 
 <p>Defines access to a device which is accessible in block-granularity chunks
 for reading and writing.</p>
@@ -80,7 +82,7 @@ for reading and writing.</p>
 
 <p>Attaches a VMO to the currently running FIFO server.</p>
 
-#### Request
+#### Request {#Block.AttachVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -91,7 +93,7 @@ for reading and writing.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Block.AttachVmo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -117,13 +119,13 @@ the server automatically cleans up all resources anyway. In this case,
 however, the client will have no guarantee that the next invocation of
 &quot;GetFifo&quot; will return a connection successfully.</p>
 
-#### Request
+#### Request {#Block.CloseFifo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Block.CloseFifo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -137,13 +139,13 @@ however, the client will have no guarantee that the next invocation of
 
 <p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
 
-#### Request
+#### Request {#Block.GetFifo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Block.GetFifo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -162,13 +164,13 @@ however, the client will have no guarantee that the next invocation of
 
 <p>Get information about the underlying block device.</p>
 
-#### Request
+#### Request {#Block.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Block.GetInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -188,7 +190,7 @@ however, the client will have no guarantee that the next invocation of
 <p>Returns stats about the block device on the provided buffer and optionally
 clears the counters.</p>
 
-#### Request
+#### Request {#Block.GetStats_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -199,7 +201,7 @@ clears the counters.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Block.GetStats_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -220,13 +222,13 @@ clears the counters.</p>
 <p>WARNING: This is only added for parity with block device ioctls;
 this is going to move into the device FIDL API.</p>
 
-#### Request
+#### Request {#Block.RebindDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Block.RebindDevice_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -237,7 +239,7 @@ this is going to move into the device FIDL API.</p>
         </tr></table>
 
 ## BlockImpl {#BlockImpl}
-*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=240)*
+*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=239)*
 
 
 ### Query {#BlockImpl.Query}
@@ -247,13 +249,13 @@ the required size of block_txn_t.  The block_txn_t's submitted
 via queue() must have block_op_size_out - sizeof(block_op_t) bytes
 available at the end of the structure for the use of the driver.</p>
 
-#### Request
+#### Request {#BlockImpl.Query_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BlockImpl.Query_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -275,7 +277,7 @@ callee until |completion_cb| is invoked|. Success or failure will
 be reported via the |completion_cb|.  This / callback may be called
 before the queue() method returns.</p>
 
-#### Request
+#### Request {#BlockImpl.Queue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -286,7 +288,7 @@ before the queue() method returns.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#BlockImpl.Queue_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -309,13 +311,13 @@ before the queue() method returns.</p>
 
 <p>Discards previous contents and reinitializes the device.</p>
 
-#### Request
+#### Request {#Ftl.Format_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Ftl.Format_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -332,13 +334,13 @@ before the queue() method returns.</p>
 <li>|vmo| has |ZX_RIGHTS_DUPLICATE|, |ZX_RIGHTS_TRANSFER|, |ZX_RIGHTS_READ|</li>
 </ul>
 
-#### Request
+#### Request {#Ftl.GetVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Ftl.GetVmo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -349,7 +351,7 @@ before the queue() method returns.</p>
         </tr></table>
 
 ## InspectVmoProvider {#InspectVmoProvider}
-*Defined in [fuchsia.hardware.block/ftl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/ftl.fidl;l=11)*
+*Defined in [fuchsia.hardware.block/ftl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/ftl.fidl;l=9)*
 
 <p>It is treated as a separate protocol for extension if necessary.</p>
 
@@ -360,13 +362,13 @@ before the queue() method returns.</p>
 <li>|vmo| has |ZX_RIGHTS_DUPLICATE|, |ZX_RIGHTS_TRANSFER|, |ZX_RIGHTS_READ|</li>
 </ul>
 
-#### Request
+#### Request {#InspectVmoProvider.GetVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#InspectVmoProvider.GetVmo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -380,8 +382,8 @@ before the queue() method returns.</p>
 
 ## **STRUCTS**
 
-### BlockFifoRequest {#BlockFifoRequest}
-*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=120)*
+### BlockFifoRequest  {#BlockFifoRequest data-text="BlockFifoRequest"}
+*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=118)*
 
 
 
@@ -447,8 +449,8 @@ before the queue() method returns.</p>
         </tr>
 </table>
 
-### BlockFifoResponse {#BlockFifoResponse}
-*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=133)*
+### BlockFifoResponse  {#BlockFifoResponse data-text="BlockFifoResponse"}
+*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=131)*
 
 
 
@@ -514,8 +516,8 @@ before the queue() method returns.</p>
         </tr>
 </table>
 
-### BlockInfo {#BlockInfo}
-*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=24)*
+### BlockInfo  {#BlockInfo data-text="BlockInfo"}
+*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=22)*
 
 
 
@@ -563,8 +565,8 @@ is no restriction.</p>
         </tr>
 </table>
 
-### BlockInfo {#BlockInfo}
-*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=28)*
+### BlockInfo  {#BlockInfo data-text="BlockInfo"}
+*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=26)*
 
 <p>Describes metatadata about a block device.</p>
 
@@ -613,8 +615,8 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
         </tr>
 </table>
 
-### BlockReadWrite {#BlockReadWrite}
-*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=150)*
+### BlockReadWrite [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BlockReadWrite data-text="BlockReadWrite"}
+*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=148)*
 
 <p><code>BLOCK_OP_READ</code>, <code>BLOCK_OP_WRITE</code></p>
 
@@ -671,8 +673,8 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
         </tr>
 </table>
 
-### BlockStats {#BlockStats}
-*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=40)*
+### BlockStats  {#BlockStats data-text="BlockStats"}
+*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=38)*
 
 
 
@@ -724,8 +726,8 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
         </tr>
 </table>
 
-### BlockStats {#BlockStats}
-*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=49)*
+### BlockStats  {#BlockStats data-text="BlockStats"}
+*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=47)*
 
 <p>Describes statistics about the operations on the block device since boot.
 storage_metrics.CallStat.bytes_transferred is number of bytes requested
@@ -784,8 +786,8 @@ to be transferred.</p>
         </tr>
 </table>
 
-### BlockTrim {#BlockTrim}
-*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=171)*
+### BlockTrim  {#BlockTrim data-text="BlockTrim"}
+*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=169)*
 
 <p><code>BLOCK_OP_TRIM</code></p>
 
@@ -818,8 +820,8 @@ to be transferred.</p>
         </tr>
 </table>
 
-### InspectVmoProvider_GetVmo_Response {#InspectVmoProvider_GetVmo_Response}
-*Defined in [fuchsia.hardware.block/ftl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/ftl.fidl;l=14)*
+### InspectVmoProvider_GetVmo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectVmoProvider_GetVmo_Response data-text="InspectVmoProvider_GetVmo_Response"}
+*Defined in [fuchsia.hardware.block/ftl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/ftl.fidl;l=12)*
 
 
 
@@ -834,8 +836,8 @@ to be transferred.</p>
         </tr>
 </table>
 
-### VmoId {#VmoId}
-*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=73)*
+### VmoId  {#VmoId data-text="VmoId"}
+*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=71)*
 
 <p>A client-identifier to a VMO.
 This value may be utilized by clients to refer to a VMO which is being held
@@ -861,8 +863,8 @@ by a block device server.</p>
 
 ## **UNIONS**
 
-### BlockOp {#BlockOp}
-*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=182)*
+### BlockOp [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BlockOp data-text="BlockOp"}
+*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=180)*
 
 
 <table>
@@ -888,8 +890,8 @@ by a block device server.</p>
             <td></td>
         </tr></table>
 
-### InspectVmoProvider_GetVmo_Result {#InspectVmoProvider_GetVmo_Result}
-*Defined in [fuchsia.hardware.block/ftl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/ftl.fidl;l=14)*
+### InspectVmoProvider_GetVmo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectVmoProvider_GetVmo_Result data-text="InspectVmoProvider_GetVmo_Result"}
+*Defined in [fuchsia.hardware.block/ftl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/ftl.fidl;l=12)*
 
 
 <table>
@@ -915,7 +917,7 @@ by a block device server.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="BLOCK_FLAG_BOOTPART">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=18">BLOCK_FLAG_BOOTPART</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=16">BLOCK_FLAG_BOOTPART</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -924,7 +926,7 @@ by a block device server.</p>
 </td>
         </tr>
     <tr id="BLOCK_FLAG_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=237">BLOCK_FLAG_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=235">BLOCK_FLAG_MASK</a></td>
             <td>
                     <code>65280</code>
                 </td>
@@ -932,7 +934,7 @@ by a block device server.</p>
             <td></td>
         </tr>
     <tr id="BLOCK_FLAG_READONLY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=15">BLOCK_FLAG_READONLY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=13">BLOCK_FLAG_READONLY</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -940,7 +942,7 @@ by a block device server.</p>
             <td></td>
         </tr>
     <tr id="BLOCK_FLAG_REMOVABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=16">BLOCK_FLAG_REMOVABLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=14">BLOCK_FLAG_REMOVABLE</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -948,7 +950,7 @@ by a block device server.</p>
             <td></td>
         </tr>
     <tr id="BLOCK_FLAG_TRIM_SUPPORT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=20">BLOCK_FLAG_TRIM_SUPPORT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=18">BLOCK_FLAG_TRIM_SUPPORT</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -957,7 +959,7 @@ by a block device server.</p>
 </td>
         </tr>
     <tr id="BLOCK_FL_BARRIER_AFTER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=229">BLOCK_FL_BARRIER_AFTER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=227">BLOCK_FL_BARRIER_AFTER</a></td>
             <td>
                     <code>512</code>
                 </td>
@@ -968,7 +970,7 @@ operations are started.</p>
 </td>
         </tr>
     <tr id="BLOCK_FL_BARRIER_BEFORE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=223">BLOCK_FL_BARRIER_BEFORE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=221">BLOCK_FL_BARRIER_BEFORE</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -979,7 +981,7 @@ operations have completed.</p>
 </td>
         </tr>
     <tr id="BLOCK_FL_FORCE_ACCESS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=217">BLOCK_FL_FORCE_ACCESS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=215">BLOCK_FL_FORCE_ACCESS</a></td>
             <td>
                     <code>4096</code>
                 </td>
@@ -990,7 +992,7 @@ medium (write), and that reads should bypass any on-device caches.</p>
 </td>
         </tr>
     <tr id="BLOCK_GROUP_ITEM">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=232">BLOCK_GROUP_ITEM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=230">BLOCK_GROUP_ITEM</a></td>
             <td>
                     <code>1024</code>
                 </td>
@@ -999,7 +1001,7 @@ medium (write), and that reads should bypass any on-device caches.</p>
 </td>
         </tr>
     <tr id="BLOCK_GROUP_LAST">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=236">BLOCK_GROUP_LAST</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=234">BLOCK_GROUP_LAST</a></td>
             <td>
                     <code>2048</code>
                 </td>
@@ -1009,7 +1011,7 @@ Only valid with BLOCKIO_GROUP_ITEM.</p>
 </td>
         </tr>
     <tr id="BLOCK_GUID_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=57">BLOCK_GUID_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=55">BLOCK_GUID_LEN</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -1017,7 +1019,7 @@ Only valid with BLOCKIO_GROUP_ITEM.</p>
             <td></td>
         </tr>
     <tr id="BLOCK_MAX_TRANSFER_UNBOUNDED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=22">BLOCK_MAX_TRANSFER_UNBOUNDED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=20">BLOCK_MAX_TRANSFER_UNBOUNDED</a></td>
             <td>
                     <code>4294967295</code>
                 </td>
@@ -1025,7 +1027,7 @@ Only valid with BLOCKIO_GROUP_ITEM.</p>
             <td></td>
         </tr>
     <tr id="BLOCK_OP_CLOSE_VMO">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=210">BLOCK_OP_CLOSE_VMO</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=208">BLOCK_OP_CLOSE_VMO</a></td>
             <td>
                     <code>5</code>
                 </td>
@@ -1034,7 +1036,7 @@ Only valid with BLOCKIO_GROUP_ITEM.</p>
 </td>
         </tr>
     <tr id="BLOCK_OP_FLUSH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=200">BLOCK_OP_FLUSH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=198">BLOCK_OP_FLUSH</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -1046,7 +1048,7 @@ and later operations will not start until it is done.</p>
 </td>
         </tr>
     <tr id="BLOCK_OP_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=212">BLOCK_OP_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=210">BLOCK_OP_MASK</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -1054,7 +1056,7 @@ and later operations will not start until it is done.</p>
             <td></td>
         </tr>
     <tr id="BLOCK_OP_READ">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=193">BLOCK_OP_READ</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=191">BLOCK_OP_READ</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1064,7 +1066,7 @@ be cached internally.</p>
 </td>
         </tr>
     <tr id="BLOCK_OP_TRIM">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=207">BLOCK_OP_TRIM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=205">BLOCK_OP_TRIM</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -1077,7 +1079,7 @@ internally.</p>
 </td>
         </tr>
     <tr id="BLOCK_OP_WRITE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=194">BLOCK_OP_WRITE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=192">BLOCK_OP_WRITE</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -1085,7 +1087,7 @@ internally.</p>
             <td></td>
         </tr>
     <tr id="BLOCK_VMOID_INVALID">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=55">BLOCK_VMOID_INVALID</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=53">BLOCK_VMOID_INVALID</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -1093,7 +1095,7 @@ internally.</p>
             <td></td>
         </tr>
     <tr id="FLAG_BOOTPART">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=17">FLAG_BOOTPART</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=15">FLAG_BOOTPART</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -1102,7 +1104,7 @@ internally.</p>
 </td>
         </tr>
     <tr id="FLAG_READONLY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=11">FLAG_READONLY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=9">FLAG_READONLY</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1111,7 +1113,7 @@ internally.</p>
 </td>
         </tr>
     <tr id="FLAG_REMOVABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=14">FLAG_REMOVABLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=12">FLAG_REMOVABLE</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -1120,7 +1122,7 @@ internally.</p>
 </td>
         </tr>
     <tr id="FLAG_TRIM_SUPPORT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=20">FLAG_TRIM_SUPPORT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=18">FLAG_TRIM_SUPPORT</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -1129,7 +1131,7 @@ internally.</p>
 </td>
         </tr>
     <tr id="MAX_TRANSFER_UNBOUNDED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=24">MAX_TRANSFER_UNBOUNDED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=22">MAX_TRANSFER_UNBOUNDED</a></td>
             <td>
                     <code>4294967295</code>
                 </td>
@@ -1139,7 +1141,7 @@ effectively exists no maximum for a single operation.</p>
 </td>
         </tr>
     <tr id="MAX_TXN_GROUP_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=112">MAX_TXN_GROUP_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=110">MAX_TXN_GROUP_COUNT</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -1196,7 +1198,7 @@ the end of the device, ZX_ERR_OUT_OF_RANGE is returned.</p>
 </td>
         </tr>
     <tr id="VMOID_INVALID">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=79">VMOID_INVALID</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=77">VMOID_INVALID</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -1214,12 +1216,12 @@ and may be utilized as a local value for an unallocated ID.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Groupid">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=118">Groupid</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=116">Groupid</a></td>
             <td>
                 <code>uint16</code></td>
             <td></td>
         </tr><tr id="Reqid">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=117">Reqid</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=115">Reqid</a></td>
             <td>
                 <code>uint32</code></td>
             <td><p>The Request ID allowing callers to correspond requests with responses.
@@ -1227,7 +1229,7 @@ This field is entirely for client-side bookkeeping; there is no obligation
 to make request IDs unique.</p>
 </td>
         </tr><tr id="Vmoid">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=51">Vmoid</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=49">Vmoid</a></td>
             <td>
                 <code>uint16</code></td>
             <td></td>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.session
@@ -23,13 +25,13 @@ itself, which will cause <code>ElementController</code> to close.</p>
 <li>error <code>AnnotationError.NOT_FOUND</code> if the annotations could not be read.</li>
 </ul>
 
-#### Request
+#### Request {#ElementController.GetAnnotations_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ElementController.GetAnnotations_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -63,7 +65,7 @@ see <a class='link' href='#AnnotationError.REJECTED'>AnnotationError.REJECTED</a
 </li>
 </ul>
 
-#### Request
+#### Request {#ElementController.SetAnnotations_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -74,7 +76,7 @@ see <a class='link' href='#AnnotationError.REJECTED'>AnnotationError.REJECTED</a
         </tr></table>
 
 
-#### Response
+#### Response {#ElementController.SetAnnotations_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -85,7 +87,7 @@ see <a class='link' href='#AnnotationError.REJECTED'>AnnotationError.REJECTED</a
         </tr></table>
 
 ## ElementManager {#ElementManager}
-*Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=27)*
+*Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=25)*
 
 <p>An interface used to add elements to a session.</p>
 <p>An <em>element</em> is a component that is expected to be instantiated as a child
@@ -142,7 +144,7 @@ does not have a valid <a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a 
 contains a non-null <a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList.provider'>ServiceList.provider</a></li>
 </ul>
 
-#### Request
+#### Request {#ElementManager.ProposeElement_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -158,7 +160,7 @@ contains a non-null <a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a cl
         </tr></table>
 
 
-#### Response
+#### Response {#ElementManager.ProposeElement_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -169,7 +171,7 @@ contains a non-null <a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a cl
         </tr></table>
 
 ## GraphicalPresenter {#GraphicalPresenter}
-*Defined in [fuchsia.session/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/graphical_presenter.fidl;l=18)*
+*Defined in [fuchsia.session/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/graphical_presenter.fidl;l=17)*
 
 <p>An interface used to present graphical views.</p>
 <p>The <code>GraphicalPresenter</code> protocol is typically implemented by a session component or
@@ -199,7 +201,7 @@ with an epitaph, <code>ViewControllerEpitaph</code>. See <a class='link' href='#
 <li><code>view_controller_request</code> an optional request for a controller for the view</li>
 </ul>
 
-#### Request
+#### Request {#GraphicalPresenter.PresentView_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -217,7 +219,7 @@ with an epitaph, <code>ViewControllerEpitaph</code>. See <a class='link' href='#
 
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=12)*
+*Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=10)*
 
 <p>A protocol used to launch sessions.</p>
 
@@ -239,7 +241,7 @@ could not be destroyed. The existing session remains running at this point.</li>
 could not be started. No session will be running at this point.</li>
 </ul>
 
-#### Request
+#### Request {#Launcher.Launch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -250,7 +252,7 @@ could not be started. No session will be running at this point.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Launcher.Launch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -277,13 +279,13 @@ could not be destroyed. The existing session remains running at this point.</li>
 could not be started. No session will be running at this point.</li>
 </ul>
 
-#### Request
+#### Request {#Restarter.Restart_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Restarter.Restart_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -294,7 +296,7 @@ could not be started. No session will be running at this point.</li>
         </tr></table>
 
 ## ViewController {#ViewController}
-*Defined in [fuchsia.session/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/graphical_presenter.fidl;l=106)*
+*Defined in [fuchsia.session/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/graphical_presenter.fidl;l=108)*
 
 <p>An interface that gives clients of <code>GraphicalPresenter</code> control over a view
 that was presented.</p>
@@ -331,7 +333,7 @@ previous set of annotations</li>
 <p>When the <code>Annotate</code> call returns, clients can assume that annotations have
 been updated and incorporated into the presentation.</p>
 
-#### Request
+#### Request {#ViewController.Annotate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -342,7 +344,7 @@ been updated and incorporated into the presentation.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ViewController.Annotate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -355,7 +357,7 @@ been updated and incorporated into the presentation.</p>
 view/view holder connection has been severed, and the component
 instance serving the view can be terminated.</p>
 
-#### Request
+#### Request {#ViewController.Dismiss_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -368,7 +370,7 @@ instance serving the view can be terminated.</p>
 
 
 
-#### Response
+#### Response {#ViewController.OnPresented_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -377,8 +379,8 @@ instance serving the view can be terminated.</p>
 
 ## **STRUCTS**
 
-### Annotation {#Annotation}
-*Defined in [fuchsia.session/annotation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/annotation.fidl;l=23)*
+### Annotation [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Annotation data-text="Annotation"}
+*Defined in [fuchsia.session/annotation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/annotation.fidl;l=21)*
 
 <p>An annotation defined dynamically by key/value pair.</p>
 <p>The Session Framework does not constrain the contents of <code>key</code> and <code>value</code>
@@ -406,8 +408,8 @@ and validate annotation entries based on their own conventions.</p>
         </tr>
 </table>
 
-### ElementController_GetAnnotations_Response {#ElementController_GetAnnotations_Response}
-*Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=95)*
+### ElementController_GetAnnotations_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ElementController_GetAnnotations_Response data-text="ElementController_GetAnnotations_Response"}
+*Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=97)*
 
 
 
@@ -422,8 +424,8 @@ and validate annotation entries based on their own conventions.</p>
         </tr>
 </table>
 
-### ElementController_SetAnnotations_Response {#ElementController_SetAnnotations_Response}
-*Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=90)*
+### ElementController_SetAnnotations_Response  {#ElementController_SetAnnotations_Response data-text="ElementController_SetAnnotations_Response"}
+*Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=92)*
 
 
 
@@ -431,7 +433,7 @@ and validate annotation entries based on their own conventions.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### ElementManager_ProposeElement_Response {#ElementManager_ProposeElement_Response}
+### ElementManager_ProposeElement_Response  {#ElementManager_ProposeElement_Response data-text="ElementManager_ProposeElement_Response"}
 *Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=63)*
 
 
@@ -440,7 +442,7 @@ and validate annotation entries based on their own conventions.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Launcher_Launch_Response {#Launcher_Launch_Response}
+### Launcher_Launch_Response  {#Launcher_Launch_Response data-text="Launcher_Launch_Response"}
 *Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=26)*
 
 
@@ -449,7 +451,7 @@ and validate annotation entries based on their own conventions.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Restarter_Restart_Response {#Restarter_Restart_Response}
+### Restarter_Restart_Response  {#Restarter_Restart_Response data-text="Restarter_Restart_Response"}
 *Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=55)*
 
 
@@ -462,10 +464,10 @@ and validate annotation entries based on their own conventions.</p>
 
 ## **ENUMS**
 
-### AnnotationError {#AnnotationError}
+### AnnotationError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AnnotationError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.session/annotation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/annotation.fidl;l=32)*
+*Defined in [fuchsia.session/annotation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/annotation.fidl;l=30)*
 
 <p>Error returned from methods that operate on annotations.</p>
 
@@ -490,7 +492,7 @@ type constraints, such as:</p>
 </td>
         </tr></table>
 
-### LaunchError {#LaunchError}
+### LaunchError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LaunchError}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=30)*
@@ -521,10 +523,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### ProposeElementError {#ProposeElementError}
+### ProposeElementError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ProposeElementError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=99)*
+*Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=103)*
 
 <p>Errors that can be returned when attempting to add elements to a session.</p>
 
@@ -543,7 +545,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### RestartError {#RestartError}
+### RestartError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RestartError}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=59)*
@@ -574,10 +576,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### ViewControllerEpitaph {#ViewControllerEpitaph}
+### ViewControllerEpitaph [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ViewControllerEpitaph}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.session/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/graphical_presenter.fidl;l=50)*
+*Defined in [fuchsia.session/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/graphical_presenter.fidl;l=52)*
 
 <p>Epitaph returned when <code>ViewController</code> is closed to signal an error.</p>
 
@@ -599,10 +601,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### Annotations {#Annotations}
+### Annotations [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Annotations data-text="Annotations"}
 
 
-*Defined in [fuchsia.session/annotation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/annotation.fidl;l=49)*
+*Defined in [fuchsia.session/annotation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/annotation.fidl;l=47)*
 
 <p>The annotations applied to an element.</p>
 
@@ -619,10 +621,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### ElementSpec {#ElementSpec}
+### ElementSpec [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ElementSpec data-text="ElementSpec"}
 
 
-*Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=110)*
+*Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=114)*
 
 <p>Description of an element to be added to a session.</p>
 
@@ -655,7 +657,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### LaunchConfiguration {#LaunchConfiguration}
+### LaunchConfiguration  {#LaunchConfiguration data-text="LaunchConfiguration"}
 
 
 *Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=74)*
@@ -675,10 +677,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### ViewSpec {#ViewSpec}
+### ViewSpec [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ViewSpec data-text="ViewSpec"}
 
 
-*Defined in [fuchsia.session/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/graphical_presenter.fidl;l=60)*
+*Defined in [fuchsia.session/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/graphical_presenter.fidl;l=62)*
 
 <p>A description of a view that can be presented by a <code>GraphicalPresenter</code>.</p>
 
@@ -723,8 +725,8 @@ an annotation, the presenter can expect that annotation to be passed back in
 
 ## **UNIONS**
 
-### ElementController_GetAnnotations_Result {#ElementController_GetAnnotations_Result}
-*Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=95)*
+### ElementController_GetAnnotations_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ElementController_GetAnnotations_Result data-text="ElementController_GetAnnotations_Result"}
+*Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=97)*
 
 
 <table>
@@ -742,8 +744,8 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td></td>
         </tr></table>
 
-### ElementController_SetAnnotations_Result {#ElementController_SetAnnotations_Result}
-*Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=90)*
+### ElementController_SetAnnotations_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ElementController_SetAnnotations_Result data-text="ElementController_SetAnnotations_Result"}
+*Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=92)*
 
 
 <table>
@@ -761,7 +763,7 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td></td>
         </tr></table>
 
-### ElementManager_ProposeElement_Result {#ElementManager_ProposeElement_Result}
+### ElementManager_ProposeElement_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ElementManager_ProposeElement_Result data-text="ElementManager_ProposeElement_Result"}
 *Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=63)*
 
 
@@ -780,7 +782,7 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td></td>
         </tr></table>
 
-### Launcher_Launch_Result {#Launcher_Launch_Result}
+### Launcher_Launch_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Launcher_Launch_Result data-text="Launcher_Launch_Result"}
 *Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=26)*
 
 
@@ -799,7 +801,7 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td></td>
         </tr></table>
 
-### Restarter_Restart_Result {#Restarter_Restart_Result}
+### Restarter_Restart_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Restarter_Restart_Result data-text="Restarter_Restart_Result"}
 *Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=55)*
 
 
@@ -818,8 +820,8 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td></td>
         </tr></table>
 
-### Value {#Value}
-*Defined in [fuchsia.session/annotation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/annotation.fidl;l=13)*
+### Value [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Value data-text="Value"}
+*Defined in [fuchsia.session/annotation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/annotation.fidl;l=11)*
 
 <p>The value of an <a class='link' href='#Annotation'>Annotation</a>.</p>
 <p>The actual field used depends on the type of annotation.</p>

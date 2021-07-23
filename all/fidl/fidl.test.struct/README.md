@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.struct
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### BasicStruct {#BasicStruct}
-*Defined in [fidl.test.struct/struct.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/struct.test.fidl;l=9)*
+### BasicStruct  {#BasicStruct data-text="BasicStruct"}
+*Defined in [fidl.test.struct/struct.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/struct.test.fidl;l=8)*
 
 
 
@@ -30,8 +32,8 @@
         </tr>
 </table>
 
-### Simple {#Simple}
-*Defined in [fidl.test.struct/struct.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/struct.test.fidl;l=4)*
+### Simple  {#Simple data-text="Simple"}
+*Defined in [fidl.test.struct/struct.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/struct.test.fidl;l=3)*
 
 
 

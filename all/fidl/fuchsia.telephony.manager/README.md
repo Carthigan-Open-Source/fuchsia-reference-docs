@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.telephony.manager
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Manager {#Manager}
-*Defined in [fuchsia.telephony.manager/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.telephony.manager/manager.fidl;l=12)*
+*Defined in [fuchsia.telephony.manager/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.telephony.manager/manager.fidl;l=10)*
 
 <p>Primary Telephony management interface</p>
 
@@ -14,7 +16,7 @@
 
 <p>Get access to a RIL</p>
 
-#### Request
+#### Request {#Manager.GetRilHandle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -25,7 +27,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Manager.GetRilHandle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -39,13 +41,13 @@
 
 <p>Returns whether or not a modem is currently available on the system.</p>
 
-#### Request
+#### Request {#Manager.IsAvailable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Manager.IsAvailable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

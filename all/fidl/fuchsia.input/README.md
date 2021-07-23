@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.input
@@ -9,10 +11,10 @@
 
 ## **ENUMS**
 
-### Key {#Key}
+### Key [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Key}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input/keys.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/keys.fidl;l=18)*
+*Defined in [fuchsia.input/keys.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/keys.fidl;l=16)*
 
 <p>A Fuchsia key represents a control that can be pressed or released such as a key or
 a button on a keyboard or another input device.</p>

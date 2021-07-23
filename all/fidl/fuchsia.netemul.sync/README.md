@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.netemul.sync
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Bus {#Bus}
-*Defined in [fuchsia.netemul.sync/sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/sync.fidl;l=23)*
+*Defined in [fuchsia.netemul.sync/sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/sync.fidl;l=21)*
 
 <p>Represents a named bus:
 a bus is a broadcast pub/sub network that distributes Events.
@@ -19,7 +21,7 @@ Use this if you need guarantees that the data was broadcast before continuing.
 Note that this ensures that the data will be <em>published</em> to all listening clients,
 but it cannot guarantee that all clients will have observed the event before it returns.</p>
 
-#### Request
+#### Request {#Bus.EnsurePublish_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -30,7 +32,7 @@ but it cannot guarantee that all clients will have observed the event before it 
         </tr></table>
 
 
-#### Response
+#### Response {#Bus.EnsurePublish_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -39,13 +41,13 @@ but it cannot guarantee that all clients will have observed the event before it 
 
 <p>Get list of named clients.</p>
 
-#### Request
+#### Request {#Bus.GetClients_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Bus.GetClients_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -61,7 +63,7 @@ but it cannot guarantee that all clients will have observed the event before it 
 
 
 
-#### Response
+#### Response {#Bus.OnBusData_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -79,7 +81,7 @@ client present on the bus at the moment it joined.</p>
 
 
 
-#### Response
+#### Response {#Bus.OnClientAttached_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -95,7 +97,7 @@ client present on the bus at the moment it joined.</p>
 
 
 
-#### Response
+#### Response {#Bus.OnClientDetached_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -109,7 +111,7 @@ client present on the bus at the moment it joined.</p>
 
 <p>Publishes event on the bus.</p>
 
-#### Request
+#### Request {#Bus.Publish_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -129,7 +131,7 @@ If <code>result</code> is false, <code>absent</code> will contain the entries in
 present on the bus when the timout expired.
 Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
 
-#### Request
+#### Request {#Bus.WaitForClients_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -145,7 +147,7 @@ Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Bus.WaitForClients_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -167,7 +169,7 @@ Event equality is performed by comparing <em>all</em> set fields in <code>data</
 Returns true if event was received before timeout expired.
 Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
 
-#### Request
+#### Request {#Bus.WaitForEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -183,7 +185,7 @@ Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Bus.WaitForEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -194,7 +196,7 @@ Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
         </tr></table>
 
 ## SyncManager {#SyncManager}
-*Defined in [fuchsia.netemul.sync/sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/sync.fidl;l=58)*
+*Defined in [fuchsia.netemul.sync/sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/sync.fidl;l=79)*
 
 <p>The SyncManager is the entry point to attach a client to a bus or use other synchronization
 primitives.
@@ -205,7 +207,7 @@ The client's 'ticket' to remain on the bus is the channel obtained through the '
 <p>Subscribes to bus 'busName' with a given client name.
 Duplicate client names are disallowed and will cause the request to return unfulfilled.</p>
 
-#### Request
+#### Request {#SyncManager.BusSubscribe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -234,7 +236,7 @@ Functon will return true if the number of waits pending on the barrier matches o
 <code>threshold</code> before  <code>timeout</code> (nsec) expires.
 Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
 
-#### Request
+#### Request {#SyncManager.WaitForBarrierThreshold_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -255,7 +257,7 @@ Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SyncManager.WaitForBarrierThreshold_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -275,10 +277,10 @@ Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
 
 ## **TABLES**
 
-### Event {#Event}
+### Event  {#Event data-text="Event"}
 
 
-*Defined in [fuchsia.netemul.sync/sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/sync.fidl;l=11)*
+*Defined in [fuchsia.netemul.sync/sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/sync.fidl;l=9)*
 
 <p>Simple data structure passed on netemul bus.</p>
 

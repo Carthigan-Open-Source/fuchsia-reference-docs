@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.mediacodec
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.mediacodec/mediacodec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mediacodec/mediacodec.fidl;l=11)*
+*Defined in [fuchsia.hardware.mediacodec/mediacodec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mediacodec/mediacodec.fidl;l=9)*
 
 
 ### GetCodecFactory {#Device.GetCodecFactory}
 
 <p>This method connects the caller with a fuchsia.mediacodec.CodecFactory.</p>
 
-#### Request
+#### Request {#Device.GetCodecFactory_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -33,7 +35,7 @@ service directory are services we'd prefer to get via the DDK.  A device can sim
 this channel if the device doesn't need to use any services available via this service
 directory.</p>
 
-#### Request
+#### Request {#Device.SetAuxServiceDirectory_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -46,7 +48,7 @@ directory.</p>
 
 
 ## Tester {#Tester}
-*Defined in [fuchsia.hardware.mediacodec/tester.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mediacodec/tester.fidl;l=12)*
+*Defined in [fuchsia.hardware.mediacodec/tester.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mediacodec/tester.fidl;l=10)*
 
 <p>This protocol is used by a client to run the amlogic video decoder tests.</p>
 
@@ -54,13 +56,13 @@ directory.</p>
 
 <p>Runs the full suite of tests. Test output will go to klog.</p>
 
-#### Request
+#### Request {#Tester.RunTests_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Tester.RunTests_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -74,7 +76,7 @@ directory.</p>
 
 <p>Takes a directory handle from the client and installs that as /tmp in the driver so that debugging files can be written there.</p>
 
-#### Request
+#### Request {#Tester.SetOutputDirectoryHandle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

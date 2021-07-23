@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # benchmarkfidlstructarray
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### StructArray256 {#StructArray256}
-*Defined in [benchmarkfidlstructarray/benchmarkfidlstructarray_struct_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructarray_struct_array.gen.test.fidl;l=16)*
+### StructArray256  {#StructArray256 data-text="StructArray256"}
+*Defined in [benchmarkfidlstructarray/benchmarkfidlstructarray_struct_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructarray_struct_array.gen.test.fidl;l=14)*
 
 
 
@@ -23,8 +25,8 @@
         </tr>
 </table>
 
-### StructArrayElement {#StructArrayElement}
-*Defined in [benchmarkfidlstructarray/benchmarkfidlstructarray_struct_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructarray_struct_array.gen.test.fidl;l=10)*
+### StructArrayElement  {#StructArrayElement data-text="StructArrayElement"}
+*Defined in [benchmarkfidlstructarray/benchmarkfidlstructarray_struct_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructarray_struct_array.gen.test.fidl;l=8)*
 
 
 

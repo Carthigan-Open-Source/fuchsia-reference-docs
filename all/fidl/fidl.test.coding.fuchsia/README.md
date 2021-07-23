@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.coding.fuchsia
@@ -9,13 +11,13 @@ instead.</p>
 ## **PROTOCOLS**
 
 ## Arrays {#Arrays}
-*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=26)*
+*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=40)*
 
 
 ### ArrayOfArrayOfNonnullableHandles {#Arrays.ArrayOfArrayOfNonnullableHandles}
 
 
-#### Request
+#### Request {#Arrays.ArrayOfArrayOfNonnullableHandles_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -30,7 +32,7 @@ instead.</p>
 ### ArrayOfNonnullableHandles {#Arrays.ArrayOfNonnullableHandles}
 
 
-#### Request
+#### Request {#Arrays.ArrayOfNonnullableHandles_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -45,7 +47,7 @@ instead.</p>
 ### ArrayOfNullableHandles {#Arrays.ArrayOfNullableHandles}
 
 
-#### Request
+#### Request {#Arrays.ArrayOfNullableHandles_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -60,7 +62,7 @@ instead.</p>
 ### OutOfLineArrayOfNonnullableHandles {#Arrays.OutOfLineArrayOfNonnullableHandles}
 
 
-#### Request
+#### Request {#Arrays.OutOfLineArrayOfNonnullableHandles_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -73,7 +75,7 @@ instead.</p>
 
 
 ## Example {#Example}
-*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/llcpp.test.fidl;l=19)*
+*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/llcpp.test.fidl;l=21)*
 
 
 ### OnEvent {#Example.OnEvent}
@@ -81,7 +83,7 @@ instead.</p>
 
 
 
-#### Response
+#### Response {#Example.OnEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -96,7 +98,7 @@ instead.</p>
 
 
 
-#### Response
+#### Response {#Example.OnResourceEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -109,7 +111,7 @@ instead.</p>
 ### OneWay {#Example.OneWay}
 
 
-#### Request
+#### Request {#Example.OneWay_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -124,7 +126,7 @@ instead.</p>
 ### TwoWay {#Example.TwoWay}
 
 
-#### Request
+#### Request {#Example.TwoWay_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -135,7 +137,7 @@ instead.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Example.TwoWay_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -146,13 +148,13 @@ instead.</p>
         </tr></table>
 
 ## Handles {#Handles}
-*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=13)*
+*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=11)*
 
 
 ### MultipleNonnullableHandles {#Handles.MultipleNonnullableHandles}
 
 
-#### Request
+#### Request {#Handles.MultipleNonnullableHandles_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -192,7 +194,7 @@ instead.</p>
 ### MultipleNullableHandles {#Handles.MultipleNullableHandles}
 
 
-#### Request
+#### Request {#Handles.MultipleNullableHandles_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -232,7 +234,7 @@ instead.</p>
 ### NonnullableHandle {#Handles.NonnullableHandle}
 
 
-#### Request
+#### Request {#Handles.NonnullableHandle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -245,13 +247,13 @@ instead.</p>
 
 
 ## LinearizerTest {#LinearizerTest}
-*Defined in [fidl.test.coding.fuchsia/extra_messages_fuchsia.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages_fuchsia.test.fidl;l=13)*
+*Defined in [fidl.test.coding.fuchsia/extra_messages_fuchsia.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages_fuchsia.test.fidl;l=11)*
 
 
 ### VectorOfString {#LinearizerTest.VectorOfString}
 
 
-#### Request
+#### Request {#LinearizerTest.VectorOfString_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -266,7 +268,7 @@ instead.</p>
 ### VectorOfUint32 {#LinearizerTest.VectorOfUint32}
 
 
-#### Request
+#### Request {#LinearizerTest.VectorOfUint32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -279,19 +281,19 @@ instead.</p>
 
 
 ## Llcpp {#Llcpp}
-*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/llcpp.test.fidl;l=14)*
+*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/llcpp.test.fidl;l=12)*
 
 
 ### Action {#Llcpp.Action}
 
 
-#### Request
+#### Request {#Llcpp.Action_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Llcpp.Action_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -304,13 +306,13 @@ instead.</p>
 ### EnumAction {#Llcpp.EnumAction}
 
 
-#### Request
+#### Request {#Llcpp.EnumAction_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Llcpp.EnumAction_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -321,20 +323,20 @@ instead.</p>
         </tr></table>
 
 ## Simple {#Simple}
-*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/llcpp.test.fidl;l=26)*
+*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/llcpp.test.fidl;l=38)*
 
 
 ### Close {#Simple.Close}
 
 <p>Never actually replies.  Just closes instead.</p>
 
-#### Request
+#### Request {#Simple.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Simple.Close_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -348,7 +350,7 @@ instead.</p>
 
 <p>Replies with the value requested.</p>
 
-#### Request
+#### Request {#Simple.Echo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -359,7 +361,7 @@ instead.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Simple.Echo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -370,13 +372,13 @@ instead.</p>
         </tr></table>
 
 ## Strings {#Strings}
-*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=33)*
+*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=55)*
 
 
 ### Bounded32NonnullableString {#Strings.Bounded32NonnullableString}
 
 
-#### Request
+#### Request {#Strings.Bounded32NonnullableString_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -391,7 +393,7 @@ instead.</p>
 ### Bounded32NullableString {#Strings.Bounded32NullableString}
 
 
-#### Request
+#### Request {#Strings.Bounded32NullableString_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -406,7 +408,7 @@ instead.</p>
 ### MultipleNonnullableStrings {#Strings.MultipleNonnullableStrings}
 
 
-#### Request
+#### Request {#Strings.MultipleNonnullableStrings_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -426,7 +428,7 @@ instead.</p>
 ### MultipleNullableStrings {#Strings.MultipleNullableStrings}
 
 
-#### Request
+#### Request {#Strings.MultipleNullableStrings_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -446,7 +448,7 @@ instead.</p>
 ### UnboundedNonnullableString {#Strings.UnboundedNonnullableString}
 
 
-#### Request
+#### Request {#Strings.UnboundedNonnullableString_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -461,7 +463,7 @@ instead.</p>
 ### UnboundedNullableString {#Strings.UnboundedNullableString}
 
 
-#### Request
+#### Request {#Strings.UnboundedNullableString_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -474,13 +476,13 @@ instead.</p>
 
 
 ## Structs {#Structs}
-*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=136)*
+*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=210)*
 
 
 ### Inline {#Structs.Inline}
 
 
-#### Request
+#### Request {#Structs.Inline_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -495,7 +497,7 @@ instead.</p>
 ### OutOfLine {#Structs.OutOfLine}
 
 
-#### Request
+#### Request {#Structs.OutOfLine_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -508,13 +510,13 @@ instead.</p>
 
 
 ## Unions {#Unions}
-*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=77)*
+*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=141)*
 
 
 ### MultipleHandlesUnion {#Unions.MultipleHandlesUnion}
 
 
-#### Request
+#### Request {#Unions.MultipleHandlesUnion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -529,7 +531,7 @@ instead.</p>
 ### MultipleHandlesUnionPointer {#Unions.MultipleHandlesUnionPointer}
 
 
-#### Request
+#### Request {#Unions.MultipleHandlesUnionPointer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -544,7 +546,7 @@ instead.</p>
 ### Recursion {#Unions.Recursion}
 
 
-#### Request
+#### Request {#Unions.Recursion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -559,7 +561,7 @@ instead.</p>
 ### SingleHandleUnion {#Unions.SingleHandleUnion}
 
 
-#### Request
+#### Request {#Unions.SingleHandleUnion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -574,7 +576,7 @@ instead.</p>
 ### SingleHandleUnionPointer {#Unions.SingleHandleUnionPointer}
 
 
-#### Request
+#### Request {#Unions.SingleHandleUnionPointer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -587,13 +589,13 @@ instead.</p>
 
 
 ## Vectors {#Vectors}
-*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=42)*
+*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=78)*
 
 
 ### Bounded32NonnullableVectorOfHandles {#Vectors.Bounded32NonnullableVectorOfHandles}
 
 
-#### Request
+#### Request {#Vectors.Bounded32NonnullableVectorOfHandles_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -608,7 +610,7 @@ instead.</p>
 ### Bounded32NonnullableVectorOfUint32s {#Vectors.Bounded32NonnullableVectorOfUint32s}
 
 
-#### Request
+#### Request {#Vectors.Bounded32NonnullableVectorOfUint32s_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -623,7 +625,7 @@ instead.</p>
 ### Bounded32NullableVectorOfHandles {#Vectors.Bounded32NullableVectorOfHandles}
 
 
-#### Request
+#### Request {#Vectors.Bounded32NullableVectorOfHandles_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -638,7 +640,7 @@ instead.</p>
 ### Bounded32NullableVectorOfUint32s {#Vectors.Bounded32NullableVectorOfUint32s}
 
 
-#### Request
+#### Request {#Vectors.Bounded32NullableVectorOfUint32s_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -653,7 +655,7 @@ instead.</p>
 ### MultipleNonnullableVectorsOfHandles {#Vectors.MultipleNonnullableVectorsOfHandles}
 
 
-#### Request
+#### Request {#Vectors.MultipleNonnullableVectorsOfHandles_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -673,7 +675,7 @@ instead.</p>
 ### MultipleNonnullableVectorsOfUint32s {#Vectors.MultipleNonnullableVectorsOfUint32s}
 
 
-#### Request
+#### Request {#Vectors.MultipleNonnullableVectorsOfUint32s_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -693,7 +695,7 @@ instead.</p>
 ### MultipleNullableVectorsOfHandles {#Vectors.MultipleNullableVectorsOfHandles}
 
 
-#### Request
+#### Request {#Vectors.MultipleNullableVectorsOfHandles_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -713,7 +715,7 @@ instead.</p>
 ### MultipleNullableVectorsOfUint32s {#Vectors.MultipleNullableVectorsOfUint32s}
 
 
-#### Request
+#### Request {#Vectors.MultipleNullableVectorsOfUint32s_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -733,7 +735,7 @@ instead.</p>
 ### UnboundedNonnullableVectorOfHandles {#Vectors.UnboundedNonnullableVectorOfHandles}
 
 
-#### Request
+#### Request {#Vectors.UnboundedNonnullableVectorOfHandles_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -748,7 +750,7 @@ instead.</p>
 ### UnboundedNonnullableVectorOfUint32s {#Vectors.UnboundedNonnullableVectorOfUint32s}
 
 
-#### Request
+#### Request {#Vectors.UnboundedNonnullableVectorOfUint32s_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -763,7 +765,7 @@ instead.</p>
 ### UnboundedNullableVectorOfHandles {#Vectors.UnboundedNullableVectorOfHandles}
 
 
-#### Request
+#### Request {#Vectors.UnboundedNullableVectorOfHandles_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -778,7 +780,7 @@ instead.</p>
 ### UnboundedNullableVectorOfUint32s {#Vectors.UnboundedNullableVectorOfUint32s}
 
 
-#### Request
+#### Request {#Vectors.UnboundedNullableVectorOfUint32s_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -794,8 +796,8 @@ instead.</p>
 
 ## **STRUCTS**
 
-### Inline0 {#Inline0}
-*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=102)*
+### Inline0 [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Inline0 data-text="Inline0"}
+*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=176)*
 
 
 
@@ -824,8 +826,8 @@ instead.</p>
         </tr>
 </table>
 
-### Inline1 {#Inline1}
-*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=96)*
+### Inline1 [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Inline1 data-text="Inline1"}
+*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=170)*
 
 
 
@@ -854,8 +856,8 @@ instead.</p>
         </tr>
 </table>
 
-### Inline2 {#Inline2}
-*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=90)*
+### Inline2 [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Inline2 data-text="Inline2"}
+*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=164)*
 
 
 
@@ -884,8 +886,8 @@ instead.</p>
         </tr>
 </table>
 
-### Inline3 {#Inline3}
-*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=85)*
+### Inline3 [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Inline3 data-text="Inline3"}
+*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=159)*
 
 
 
@@ -907,8 +909,8 @@ instead.</p>
         </tr>
 </table>
 
-### MaybeRecurseHelper {#MaybeRecurseHelper}
-*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=73)*
+### MaybeRecurseHelper [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MaybeRecurseHelper data-text="MaybeRecurseHelper"}
+*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=137)*
 
 
 
@@ -923,8 +925,8 @@ instead.</p>
         </tr>
 </table>
 
-### NonnullableHandleArray {#NonnullableHandleArray}
-*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=22)*
+### NonnullableHandleArray [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NonnullableHandleArray data-text="NonnullableHandleArray"}
+*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=36)*
 
 
 
@@ -939,8 +941,8 @@ instead.</p>
         </tr>
 </table>
 
-### OutOfLine0 {#OutOfLine0}
-*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=128)*
+### OutOfLine0 [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#OutOfLine0 data-text="OutOfLine0"}
+*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=202)*
 
 
 
@@ -983,8 +985,8 @@ instead.</p>
         </tr>
 </table>
 
-### OutOfLine1 {#OutOfLine1}
-*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=120)*
+### OutOfLine1 [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#OutOfLine1 data-text="OutOfLine1"}
+*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=194)*
 
 
 
@@ -1027,8 +1029,8 @@ instead.</p>
         </tr>
 </table>
 
-### OutOfLine2 {#OutOfLine2}
-*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=113)*
+### OutOfLine2 [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#OutOfLine2 data-text="OutOfLine2"}
+*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=187)*
 
 
 
@@ -1064,8 +1066,8 @@ instead.</p>
         </tr>
 </table>
 
-### OutOfLine3 {#OutOfLine3}
-*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=108)*
+### OutOfLine3 [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#OutOfLine3 data-text="OutOfLine3"}
+*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=182)*
 
 
 
@@ -1087,8 +1089,8 @@ instead.</p>
         </tr>
 </table>
 
-### StructWithHandle {#StructWithHandle}
-*Defined in [fidl.test.coding.fuchsia/extra_messages_fuchsia.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages_fuchsia.test.fidl;l=18)*
+### StructWithHandle [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StructWithHandle data-text="StructWithHandle"}
+*Defined in [fidl.test.coding.fuchsia/extra_messages_fuchsia.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages_fuchsia.test.fidl;l=20)*
 
 
 
@@ -1110,8 +1112,8 @@ instead.</p>
         </tr>
 </table>
 
-### StructWithManyHandles {#StructWithManyHandles}
-*Defined in [fidl.test.coding.fuchsia/extra_messages_fuchsia.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages_fuchsia.test.fidl;l=23)*
+### StructWithManyHandles [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StructWithManyHandles data-text="StructWithManyHandles"}
+*Defined in [fidl.test.coding.fuchsia/extra_messages_fuchsia.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages_fuchsia.test.fidl;l=25)*
 
 
 
@@ -1144,10 +1146,10 @@ instead.</p>
 
 ## **ENUMS**
 
-### TestEnum {#TestEnum}
+### TestEnum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TestEnum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/llcpp.test.fidl;l=10)*
+*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/llcpp.test.fidl;l=8)*
 
 
 
@@ -1162,10 +1164,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### SmallerTableOfStructWithHandle {#SmallerTableOfStructWithHandle}
+### SmallerTableOfStructWithHandle [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SmallerTableOfStructWithHandle data-text="SmallerTableOfStructWithHandle"}
 
 
-*Defined in [fidl.test.coding.fuchsia/extra_messages_fuchsia.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages_fuchsia.test.fidl;l=34)*
+*Defined in [fidl.test.coding.fuchsia/extra_messages_fuchsia.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages_fuchsia.test.fidl;l=36)*
 
 
 
@@ -1187,10 +1189,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### TableOfStructWithHandle {#TableOfStructWithHandle}
+### TableOfStructWithHandle [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TableOfStructWithHandle data-text="TableOfStructWithHandle"}
 
 
-*Defined in [fidl.test.coding.fuchsia/extra_messages_fuchsia.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages_fuchsia.test.fidl;l=29)*
+*Defined in [fidl.test.coding.fuchsia/extra_messages_fuchsia.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages_fuchsia.test.fidl;l=31)*
 
 
 
@@ -1216,8 +1218,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### MaybeRecurse {#MaybeRecurse}
-*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=67)*
+### MaybeRecurse [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MaybeRecurse data-text="MaybeRecurse"}
+*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=131)*
 
 
 <table>
@@ -1235,8 +1237,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### MultipleHandlesUnion {#MultipleHandlesUnion}
-*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=61)*
+### MultipleHandlesUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MultipleHandlesUnion data-text="MultipleHandlesUnion"}
+*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=125)*
 
 
 <table>
@@ -1260,8 +1262,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SingleHandleUnion {#SingleHandleUnion}
-*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=57)*
+### SingleHandleUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SingleHandleUnion data-text="SingleHandleUnion"}
+*Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=121)*
 
 
 <table>

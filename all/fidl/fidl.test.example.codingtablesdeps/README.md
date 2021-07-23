@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.example.codingtablesdeps
@@ -13,8 +15,8 @@
 
 ## **UNIONS**
 
-### MyXUnionA {#MyXUnionA}
-*Defined in [fidl.test.example.codingtablesdeps/coding_tables_deps.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables_deps.test.fidl;l=8)*
+### MyXUnionA [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#MyXUnionA data-text="MyXUnionA"}
+*Defined in [fidl.test.example.codingtablesdeps/coding_tables_deps.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables_deps.test.fidl;l=6)*
 
 
 <table>
@@ -32,8 +34,8 @@
             <td></td>
         </tr></table>
 
-### MyXUnionB {#MyXUnionB}
-*Defined in [fidl.test.example.codingtablesdeps/coding_tables_deps.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables_deps.test.fidl;l=13)*
+### MyXUnionB [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#MyXUnionB data-text="MyXUnionB"}
+*Defined in [fidl.test.example.codingtablesdeps/coding_tables_deps.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables_deps.test.fidl;l=11)*
 
 
 <table>

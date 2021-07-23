@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # test.peridot.lib.fidl.jsonxdr
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### ArrayData {#ArrayData}
-*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=83)*
+### ArrayData  {#ArrayData data-text="ArrayData"}
+*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=81)*
 
 
 
@@ -121,8 +123,8 @@
         </tr>
 </table>
 
-### OptionalData {#OptionalData}
-*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=26)*
+### OptionalData  {#OptionalData data-text="OptionalData"}
+*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=24)*
 
 
 
@@ -151,8 +153,8 @@
         </tr>
 </table>
 
-### OptionalRepeatedOptionalData {#OptionalRepeatedOptionalData}
-*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=77)*
+### OptionalRepeatedOptionalData  {#OptionalRepeatedOptionalData data-text="OptionalRepeatedOptionalData"}
+*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=75)*
 
 
 
@@ -181,8 +183,8 @@
         </tr>
 </table>
 
-### OptionalRepeatedRequiredData {#OptionalRepeatedRequiredData}
-*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=59)*
+### OptionalRepeatedRequiredData  {#OptionalRepeatedRequiredData data-text="OptionalRepeatedRequiredData"}
+*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=57)*
 
 
 
@@ -295,8 +297,8 @@
         </tr>
 </table>
 
-### RequiredData {#RequiredData}
-*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=8)*
+### RequiredData  {#RequiredData data-text="RequiredData"}
+*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=6)*
 
 
 
@@ -409,8 +411,8 @@
         </tr>
 </table>
 
-### RequiredRepeatedOptionalData {#RequiredRepeatedOptionalData}
-*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=50)*
+### RequiredRepeatedOptionalData  {#RequiredRepeatedOptionalData data-text="RequiredRepeatedOptionalData"}
+*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=48)*
 
 
 
@@ -439,8 +441,8 @@
         </tr>
 </table>
 
-### RequiredRepeatedRequiredData {#RequiredRepeatedRequiredData}
-*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=32)*
+### RequiredRepeatedRequiredData  {#RequiredRepeatedRequiredData data-text="RequiredRepeatedRequiredData"}
+*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=30)*
 
 
 
@@ -553,8 +555,8 @@
         </tr>
 </table>
 
-### Struct {#Struct}
-*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=104)*
+### Struct  {#Struct data-text="Struct"}
+*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=102)*
 
 
 
@@ -573,10 +575,10 @@
 
 ## **ENUMS**
 
-### Enum {#Enum}
+### Enum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Enum}
 Type: <code>uint32</code>
 
-*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=108)*
+*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=106)*
 
 
 
@@ -599,10 +601,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### FillWithDefaultValues {#FillWithDefaultValues}
+### FillWithDefaultValues  {#FillWithDefaultValues data-text="FillWithDefaultValues"}
 
 
-*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=122)*
+*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=120)*
 
 
 
@@ -708,10 +710,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ObjectWithOptionalFields {#ObjectWithOptionalFields}
+### ObjectWithOptionalFields  {#ObjectWithOptionalFields data-text="ObjectWithOptionalFields"}
 
 
-*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=143)*
+*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=141)*
 
 
 
@@ -758,8 +760,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Union {#Union}
-*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=115)*
+### Union [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Union data-text="Union"}
+*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/json_xdr_unittest.test.fidl;l=113)*
 
 
 <table>

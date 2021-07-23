@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.io.test
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## Io1Harness {#Io1Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=97)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=95)*
 
 
 ### GetConfig {#Io1Harness.GetConfig}
 
 <p>Returns the list of properties of the filesystem.</p>
 
-#### Request
+#### Request {#Io1Harness.GetConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Io1Harness.GetConfig_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -37,7 +39,7 @@ used for the test case. The root directory that is served (returned via
 <code>directory_request</code>) will have the equivalent contents, served with the
 given <code>flags</code>.</p>
 
-#### Request
+#### Request {#Io1Harness.GetDirectory_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -76,7 +78,7 @@ request to the remote.</p>
 <p>TODO(fxbug.dev/33880): Add suppport for remote directories to
 GetDirectory and then delete this method.</p>
 
-#### Request
+#### Request {#Io1Harness.GetDirectoryWithRemoteDirectory_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -104,7 +106,7 @@ GetDirectory and then delete this method.</p>
 
 
 ## Io2Harness {#Io2Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=136)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=140)*
 
 <p>Stub harness api for the io2.fidl protocol.
 TODO(fxbug.dev/46082): Add separate io2 test harness api once we come up with a
@@ -128,7 +130,7 @@ and directory entires should be read-only.</p>
  * &lt;a class='link' href='../fuchsia.io2/'&gt;fuchsia.io2&lt;/a&gt;/&lt;a class='link' href='../fuchsia.io2/#Rights.UPDATE_ATTRIBUTES'&gt;Rights.UPDATE_ATTRIBUTES&lt;/a&gt;.
 </code></pre>
 
-#### Request
+#### Request {#Io2Harness.GetEmptyDirectory_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -150,10 +152,10 @@ and directory entires should be read-only.</p>
 
 ## **TABLES**
 
-### Directory {#Directory}
+### Directory [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Directory data-text="Directory"}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=72)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=70)*
 
 
 
@@ -177,10 +179,10 @@ and directory entires should be read-only.</p>
 </td>
         </tr></table>
 
-### File {#File}
+### File  {#File data-text="File"}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=80)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=78)*
 
 
 
@@ -202,10 +204,10 @@ and directory entires should be read-only.</p>
             <td></td>
         </tr></table>
 
-### Io1Config {#Io1Config}
+### Io1Config  {#Io1Config data-text="Io1Config"}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=40)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=38)*
 
 <p>Conformance test harnesses will implement this protocol to setup its
 associated filesystem servers with the described directory layout,
@@ -312,10 +314,10 @@ support mutation.</p>
 </td>
         </tr></table>
 
-### VmoFile {#VmoFile}
+### VmoFile [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VmoFile data-text="VmoFile"}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=85)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=83)*
 
 
 
@@ -341,8 +343,8 @@ support mutation.</p>
 
 ## **UNIONS**
 
-### DirectoryEntry {#DirectoryEntry}
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=90)*
+### DirectoryEntry [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DirectoryEntry data-text="DirectoryEntry"}
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=88)*
 
 
 <table>

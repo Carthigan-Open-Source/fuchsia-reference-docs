@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.sys2
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ChildIterator {#ChildIterator}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=132)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=143)*
 
 <p>A protocol to iterate over the list of children in a realm.</p>
 
@@ -16,13 +18,13 @@
 <p>Returns a vector of <code>ChildRef</code>. Returns an empty vector when there are
 no more children.</p>
 
-#### Request
+#### Request {#ChildIterator.Next_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ChildIterator.Next_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -33,7 +35,7 @@ no more children.</p>
         </tr></table>
 
 ## ComponentResolver {#ComponentResolver}
-*Defined in [fuchsia.sys2/component_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/runtime/component_resolver.fidl;l=21)*
+*Defined in [fuchsia.sys2/component_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/runtime/component_resolver.fidl;l=19)*
 
 <p>An interface for resolving a URL to a component.</p>
 <p>This interface is implemented by components that provide support
@@ -53,7 +55,7 @@ interface.</p>
 that was resolved.</p>
 <p>On failure, returns a <code>ResolverError</code> error.</p>
 
-#### Request
+#### Request {#ComponentResolver.Resolve_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -64,7 +66,7 @@ that was resolved.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ComponentResolver.Resolve_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -75,7 +77,7 @@ that was resolved.</p>
         </tr></table>
 
 ## EventSource {#EventSource}
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=312)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=299)*
 
 <p>Subscribe to events in component manager.</p>
 
@@ -90,7 +92,7 @@ to expect the registered types.</p>
 to some event in the requested <code>events</code>.</li>
 </ul>
 
-#### Request
+#### Request {#EventSource.Subscribe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -106,7 +108,7 @@ to some event in the requested <code>events</code>.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#EventSource.Subscribe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -127,7 +129,7 @@ Errors:</p>
 or has already been taken.</li>
 </ul>
 
-#### Request
+#### Request {#EventSource.TakeStaticEventStream_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -138,7 +140,7 @@ or has already been taken.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#EventSource.TakeStaticEventStream_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -149,7 +151,7 @@ or has already been taken.</li>
         </tr></table>
 
 ## EventStream {#EventStream}
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=338)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=329)*
 
 <p>Listener for events on the component hierarchy. The server won't wait for the client
 to handle the request before sending more events.</p>
@@ -157,7 +159,7 @@ to handle the request before sending more events.</p>
 ### OnEvent {#EventStream.OnEvent}
 
 
-#### Request
+#### Request {#EventStream.OnEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -170,7 +172,7 @@ to handle the request before sending more events.</p>
 
 
 ## Handler {#Handler}
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=343)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=336)*
 
 <p>Every Event supports this basic handler to allow resumption.</p>
 
@@ -178,19 +180,19 @@ to handle the request before sending more events.</p>
 
 <p>Resumes/unblocks from an event.</p>
 
-#### Request
+#### Request {#Handler.Resume_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Handler.Resume_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## LifecycleController {#LifecycleController}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=13)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=11)*
 
 <p>A protocol exposed in a component's hub to allow component tools
 to resolve, bind, stop component manifests.</p>
@@ -202,7 +204,7 @@ relative to the component to which the protocol is scoped.</p>
 <p>The function returns once the component is successfully bound, or the
 operation fails.</p>
 
-#### Request
+#### Request {#LifecycleController.Bind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -213,7 +215,7 @@ operation fails.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LifecycleController.Bind_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -230,7 +232,7 @@ relative to the component to which the protocol is scoped.</p>
 <p>The function returns once the component successfully resolves, or the
 operation fails.</p>
 
-#### Request
+#### Request {#LifecycleController.Resolve_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -241,7 +243,7 @@ operation fails.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LifecycleController.Resolve_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -258,7 +260,7 @@ relative to the component to which the protocol is scoped.</p>
 <p>The function returns once the component successfully stops, or the
 operation fails.</p>
 
-#### Request
+#### Request {#LifecycleController.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -274,7 +276,7 @@ operation fails.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LifecycleController.Stop_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -285,7 +287,7 @@ operation fails.</p>
         </tr></table>
 
 ## Realm {#Realm}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=20)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=19)*
 
 <p>A protocol used by a component instance to manage its own realm, such as for
 binding to its children.</p>
@@ -318,7 +320,7 @@ starting it.</li>
 <li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
 </ul>
 
-#### Request
+#### Request {#Realm.BindChild_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -334,7 +336,7 @@ starting it.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Realm.BindChild_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -362,7 +364,7 @@ in a <code>SingleRun</code> collection.</li>
 <li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
 </ul>
 
-#### Request
+#### Request {#Realm.CreateChild_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -383,7 +385,7 @@ in a <code>SingleRun</code> collection.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Realm.CreateChild_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -409,7 +411,7 @@ to a dynamic instance.</li>
 <li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
 </ul>
 
-#### Request
+#### Request {#Realm.DestroyChild_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -420,7 +422,7 @@ to a dynamic instance.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Realm.DestroyChild_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -446,7 +448,7 @@ does not have <code>ZX_RIGHT_WAIT</code>.</li>
 return <code>ACCESS_DENIED</code> or component manager may close <code>iter</code>.</li>
 </ul>
 
-#### Request
+#### Request {#Realm.ListChildren_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -462,7 +464,7 @@ return <code>ACCESS_DENIED</code> or component manager may close <code>iter</cod
         </tr></table>
 
 
-#### Response
+#### Response {#Realm.ListChildren_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -493,7 +495,7 @@ successfully returns, it may return <code>INSTANCE_NOT_FOUND</code>.</p>
 <li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
 </ul>
 
-#### Request
+#### Request {#Realm.OpenExposedDir_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -509,7 +511,7 @@ successfully returns, it may return <code>INSTANCE_NOT_FOUND</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Realm.OpenExposedDir_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -520,7 +522,7 @@ successfully returns, it may return <code>INSTANCE_NOT_FOUND</code>.</p>
         </tr></table>
 
 ## StorageAdmin {#StorageAdmin}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=12)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=10)*
 
 
 ### DeleteComponentStorage {#StorageAdmin.DeleteComponentStorage}
@@ -528,7 +530,7 @@ successfully returns, it may return <code>INSTANCE_NOT_FOUND</code>.</p>
 <p>Deletes the contents of the storage for this component. Does not delete the component's
 subdirectory itself from the backing directory.</p>
 
-#### Request
+#### Request {#StorageAdmin.DeleteComponentStorage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -539,7 +541,7 @@ subdirectory itself from the backing directory.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#StorageAdmin.DeleteComponentStorage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -554,7 +556,7 @@ subdirectory itself from the backing directory.</p>
 <p>Opens the isolated directory for the given component. The open request will fail if
 the given component's storage has not been provisioned yet.</p>
 
-#### Request
+#### Request {#StorageAdmin.OpenComponentStorage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -582,7 +584,7 @@ the given component's storage has not been provisioned yet.</p>
 
 
 ## SystemController {#SystemController}
-*Defined in [fuchsia.sys2/system_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/system_controller.fidl;l=11)*
+*Defined in [fuchsia.sys2/system_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/system_controller.fidl;l=9)*
 
 <p>An interface implemented by ComponentManager that requests the
 ComponentManager stop all components and exit.</p>
@@ -593,19 +595,19 @@ ComponentManager stop all components and exit.</p>
 channel, and exit ComponentManager. If this is the root ComponentManager
 is exited we expect the system will reboot.</p>
 
-#### Request
+#### Request {#SystemController.Shutdown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#SystemController.Shutdown_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## WorkScheduler {#WorkScheduler}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=42)*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=40)*
 
 <p>Framework service: API for scheduling and canceling work. Each component instance can access
 work items that it has scheduled (but not others' scheduled work items). Work items are
@@ -619,7 +621,7 @@ component instance.</p>
 
 <p>Cancel the scheduled work item specified by <code>work_id</code>.</p>
 
-#### Request
+#### Request {#WorkScheduler.CancelWork_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -630,7 +632,7 @@ component instance.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#WorkScheduler.CancelWork_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -646,7 +648,7 @@ component instance.</p>
 at the time corresponding to <code>work_request.start</code>. When <code>work_request.period</code> is specified,
 reschedule work roughly every <code>work_request.period</code> until the the work item is canceled.</p>
 
-#### Request
+#### Request {#WorkScheduler.ScheduleWork_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -662,7 +664,7 @@ reschedule work roughly every <code>work_request.period</code> until the the wor
         </tr></table>
 
 
-#### Response
+#### Response {#WorkScheduler.ScheduleWork_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -673,7 +675,7 @@ reschedule work roughly every <code>work_request.period</code> until the the wor
         </tr></table>
 
 ## WorkSchedulerControl {#WorkSchedulerControl}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=71)*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=76)*
 
 <p>Framework service: Administrative API for controlling parameters of the <code>WorkScheduler</code>
 framework service. So long as there are work items with deadlines in the next <code>batch_period</code>,
@@ -689,13 +691,13 @@ deadline. This strategy ensures that each work item is dispatched approximately 
 <code>batch_period</code> is a non-negative 64-bit integer in the range [0, 2^63-1], representing a
 number of nanoseconds between dispatching batches of work.</p>
 
-#### Request
+#### Request {#WorkSchedulerControl.GetBatchPeriod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#WorkSchedulerControl.GetBatchPeriod_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -711,7 +713,7 @@ number of nanoseconds between dispatching batches of work.</p>
 work. <code>batch_period</code> is a non-negative 64-bit integer in the range [0, 2^63-1], representing
 a number of nanoseconds between dispatching batches of work.</p>
 
-#### Request
+#### Request {#WorkSchedulerControl.SetBatchPeriod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -722,7 +724,7 @@ a number of nanoseconds between dispatching batches of work.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#WorkSchedulerControl.SetBatchPeriod_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -733,7 +735,7 @@ a number of nanoseconds between dispatching batches of work.</p>
         </tr></table>
 
 ## Worker {#Worker}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=59)*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=62)*
 
 <p>Component-exposed service: Work scheduler connects to this service to invoke scheduled work item
 callbacks. The service implementation is responsible for invoking the code that corresponds to
@@ -744,7 +746,7 @@ provider (i.e., the framework) and no one else.</p>
 ### DoWork {#Worker.DoWork}
 
 
-#### Request
+#### Request {#Worker.DoWork_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -755,7 +757,7 @@ provider (i.e., the framework) and no one else.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Worker.DoWork_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -769,8 +771,8 @@ provider (i.e., the framework) and no one else.</p>
 
 ## **STRUCTS**
 
-### CapabilityRef {#CapabilityRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=56)*
+### CapabilityRef  {#CapabilityRef data-text="CapabilityRef"}
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=50)*
 
 <p>A reference to a capability declared in this component.</p>
 
@@ -786,8 +788,8 @@ provider (i.e., the framework) and no one else.</p>
         </tr>
 </table>
 
-### ChildRef {#ChildRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=35)*
+### ChildRef  {#ChildRef data-text="ChildRef"}
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=30)*
 
 <p>A reference to one of the component's child instances.</p>
 
@@ -816,8 +818,8 @@ a component declaration. Optional.</p>
         </tr>
 </table>
 
-### CollectionRef {#CollectionRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=47)*
+### CollectionRef  {#CollectionRef data-text="CollectionRef"}
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=42)*
 
 <p>A reference to one of the component's collections.</p>
 
@@ -833,8 +835,8 @@ a component declaration. Optional.</p>
         </tr>
 </table>
 
-### ComponentResolver_Resolve_Response {#ComponentResolver_Resolve_Response}
-*Defined in [fuchsia.sys2/component_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/runtime/component_resolver.fidl;l=31)*
+### ComponentResolver_Resolve_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentResolver_Resolve_Response data-text="ComponentResolver_Resolve_Response"}
+*Defined in [fuchsia.sys2/component_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/runtime/component_resolver.fidl;l=30)*
 
 
 
@@ -849,8 +851,8 @@ a component declaration. Optional.</p>
         </tr>
 </table>
 
-### DebugRef {#DebugRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=31)*
+### DebugRef  {#DebugRef data-text="DebugRef"}
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=27)*
 
 <p>A reference to the environment's debug capabilities.</p>
 
@@ -859,8 +861,8 @@ a component declaration. Optional.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Entry {#Entry}
-*Defined in [fuchsia.sys2/object.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/object.fidl;l=31)*
+### Entry  {#Entry data-text="Entry"}
+*Defined in [fuchsia.sys2/object.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/object.fidl;l=29)*
 
 <p>A key/value pair in an <code>Object</code>.</p>
 
@@ -883,8 +885,8 @@ a component declaration. Optional.</p>
         </tr>
 </table>
 
-### EventSource_Subscribe_Response {#EventSource_Subscribe_Response}
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=323)*
+### EventSource_Subscribe_Response  {#EventSource_Subscribe_Response data-text="EventSource_Subscribe_Response"}
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=311)*
 
 
 
@@ -892,8 +894,8 @@ a component declaration. Optional.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### EventSource_TakeStaticEventStream_Response {#EventSource_TakeStaticEventStream_Response}
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=332)*
+### EventSource_TakeStaticEventStream_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EventSource_TakeStaticEventStream_Response data-text="EventSource_TakeStaticEventStream_Response"}
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=321)*
 
 
 
@@ -908,8 +910,8 @@ a component declaration. Optional.</p>
         </tr>
 </table>
 
-### FrameworkRef {#FrameworkRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=52)*
+### FrameworkRef  {#FrameworkRef data-text="FrameworkRef"}
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=47)*
 
 <p>A reference to the component framework itself.</p>
 
@@ -918,8 +920,8 @@ a component declaration. Optional.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### LifecycleController_Bind_Response {#LifecycleController_Bind_Response}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=26)*
+### LifecycleController_Bind_Response  {#LifecycleController_Bind_Response data-text="LifecycleController_Bind_Response"}
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=28)*
 
 
 
@@ -927,7 +929,7 @@ a component declaration. Optional.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### LifecycleController_Resolve_Response {#LifecycleController_Resolve_Response}
+### LifecycleController_Resolve_Response  {#LifecycleController_Resolve_Response data-text="LifecycleController_Resolve_Response"}
 *Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=19)*
 
 
@@ -936,8 +938,8 @@ a component declaration. Optional.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### LifecycleController_Stop_Response {#LifecycleController_Stop_Response}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=33)*
+### LifecycleController_Stop_Response  {#LifecycleController_Stop_Response data-text="LifecycleController_Stop_Response"}
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=38)*
 
 
 
@@ -945,8 +947,8 @@ a component declaration. Optional.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Object {#Object}
-*Defined in [fuchsia.sys2/object.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/object.fidl;l=26)*
+### Object  {#Object data-text="Object"}
+*Defined in [fuchsia.sys2/object.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/object.fidl;l=24)*
 
 <p>An object is a sequence of key/value pairs.
 Keys must be unique and sorted in lexicographically increasing order.</p>
@@ -963,8 +965,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
         </tr>
 </table>
 
-### ParentRef {#ParentRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=23)*
+### ParentRef  {#ParentRef data-text="ParentRef"}
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=21)*
 
 <p>A reference to a component's parent instance.</p>
 
@@ -973,8 +975,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Realm_BindChild_Response {#Realm_BindChild_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=47)*
+### Realm_BindChild_Response  {#Realm_BindChild_Response data-text="Realm_BindChild_Response"}
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=48)*
 
 
 
@@ -982,8 +984,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Realm_CreateChild_Response {#Realm_CreateChild_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=86)*
+### Realm_CreateChild_Response  {#Realm_CreateChild_Response data-text="Realm_CreateChild_Response"}
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=93)*
 
 
 
@@ -991,8 +993,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Realm_DestroyChild_Response {#Realm_DestroyChild_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=100)*
+### Realm_DestroyChild_Response  {#Realm_DestroyChild_Response data-text="Realm_DestroyChild_Response"}
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=109)*
 
 
 
@@ -1000,8 +1002,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Realm_ListChildren_Response {#Realm_ListChildren_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=115)*
+### Realm_ListChildren_Response  {#Realm_ListChildren_Response data-text="Realm_ListChildren_Response"}
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=127)*
 
 
 
@@ -1009,8 +1011,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Realm_OpenExposedDir_Response {#Realm_OpenExposedDir_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=69)*
+### Realm_OpenExposedDir_Response  {#Realm_OpenExposedDir_Response data-text="Realm_OpenExposedDir_Response"}
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=72)*
 
 
 
@@ -1018,8 +1020,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SelfRef {#SelfRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=27)*
+### SelfRef  {#SelfRef data-text="SelfRef"}
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=24)*
 
 <p>A reference to the component itself.</p>
 
@@ -1028,8 +1030,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### StorageAdmin_DeleteComponentStorage_Response {#StorageAdmin_DeleteComponentStorage_Response}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=19)*
+### StorageAdmin_DeleteComponentStorage_Response  {#StorageAdmin_DeleteComponentStorage_Response data-text="StorageAdmin_DeleteComponentStorage_Response"}
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=24)*
 
 
 
@@ -1037,8 +1039,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Vector {#Vector}
-*Defined in [fuchsia.sys2/object.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/object.fidl;l=20)*
+### Vector  {#Vector data-text="Vector"}
+*Defined in [fuchsia.sys2/object.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/object.fidl;l=18)*
 
 <p>A vector is a sequence of values.</p>
 
@@ -1054,8 +1056,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
         </tr>
 </table>
 
-### WorkSchedulerControl_GetBatchPeriod_Response {#WorkSchedulerControl_GetBatchPeriod_Response}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=75)*
+### WorkSchedulerControl_GetBatchPeriod_Response  {#WorkSchedulerControl_GetBatchPeriod_Response data-text="WorkSchedulerControl_GetBatchPeriod_Response"}
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=80)*
 
 
 
@@ -1070,8 +1072,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
         </tr>
 </table>
 
-### WorkSchedulerControl_SetBatchPeriod_Response {#WorkSchedulerControl_SetBatchPeriod_Response}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=79)*
+### WorkSchedulerControl_SetBatchPeriod_Response  {#WorkSchedulerControl_SetBatchPeriod_Response data-text="WorkSchedulerControl_SetBatchPeriod_Response"}
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=88)*
 
 
 
@@ -1079,8 +1081,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### WorkScheduler_CancelWork_Response {#WorkScheduler_CancelWork_Response}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=49)*
+### WorkScheduler_CancelWork_Response  {#WorkScheduler_CancelWork_Response data-text="WorkScheduler_CancelWork_Response"}
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=52)*
 
 
 
@@ -1088,8 +1090,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### WorkScheduler_ScheduleWork_Response {#WorkScheduler_ScheduleWork_Response}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=46)*
+### WorkScheduler_ScheduleWork_Response  {#WorkScheduler_ScheduleWork_Response data-text="WorkScheduler_ScheduleWork_Response"}
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=47)*
 
 
 
@@ -1097,8 +1099,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Worker_DoWork_Response {#Worker_DoWork_Response}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=60)*
+### Worker_DoWork_Response  {#Worker_DoWork_Response data-text="Worker_DoWork_Response"}
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=65)*
 
 
 
@@ -1110,10 +1112,10 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 ## **ENUMS**
 
-### DependencyType {#DependencyType}
+### DependencyType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DependencyType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=26)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=24)*
 
 <p>Describes the type of dependency implied by the capability.</p>
 
@@ -1139,10 +1141,10 @@ migrated v1 components.</p>
 </td>
         </tr></table>
 
-### Durability {#Durability}
+### Durability [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Durability}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/collection_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/collection_decl.fidl;l=28)*
+*Defined in [fuchsia.sys2/collection_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/collection_decl.fidl;l=26)*
 
 <p>The durability of component instances created in a collection.</p>
 
@@ -1167,10 +1169,10 @@ it stops.</p>
 </td>
         </tr></table>
 
-### EnvironmentExtends {#EnvironmentExtends}
+### EnvironmentExtends [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EnvironmentExtends}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/environment_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl;l=44)*
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl;l=42)*
 
 <p>Specifies how a declared environment's initial set of properties are assigned.</p>
 
@@ -1189,10 +1191,10 @@ Inherited properties include any fields defined in <code>EnvironmentDecl</code>.
 </td>
         </tr></table>
 
-### EventMode {#EventMode}
+### EventMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EventMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=21)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=19)*
 
 <p>Describes the consumption mode of an event.</p>
 
@@ -1211,10 +1213,10 @@ to handle it.</p>
 </td>
         </tr></table>
 
-### EventType {#EventType}
+### EventType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EventType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=33)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=31)*
 
 <p>These EventTypes are used for the EventStream protocol.
 They are FIDL versions of the EventType enum in hooks.rs and have
@@ -1287,10 +1289,34 @@ that the instance has already started and is still running.</p>
 </td>
         </tr></table>
 
-### ResolverError {#ResolverError}
+### OnTerminate [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OnTerminate}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/component_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/runtime/component_resolver.fidl;l=36)*
+*Defined in [fuchsia.sys2/child_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/child_decl.fidl;l=55)*
+
+<p>Describes the action to take if this component instance terminates
+unexpectedly.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OnTerminate.NONE">
+            <td><code>NONE</code></td>
+            <td><code>0</code></td>
+            <td><p>No action, the default</p>
+</td>
+        </tr><tr id="OnTerminate.REBOOT">
+            <td><code>REBOOT</code></td>
+            <td><code>1</code></td>
+            <td><p>Trigger a graceful system reboot if the component terminates for any
+reason. This is a specialized feature gated by Component Framework
+security policy.</p>
+</td>
+        </tr></table>
+
+### ResolverError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ResolverError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.sys2/component_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/runtime/component_resolver.fidl;l=37)*
 
 <p>The possible error conditions returned by ComponentResolver.</p>
 
@@ -1338,10 +1364,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### StartupMode {#StartupMode}
+### StartupMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StartupMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/child_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/child_decl.fidl;l=41)*
+*Defined in [fuchsia.sys2/child_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/child_decl.fidl;l=44)*
 
 <p>Describes under what conditions the component may be started.</p>
 
@@ -1361,10 +1387,10 @@ started by binding to it.</p>
 </td>
         </tr></table>
 
-### StorageId {#StorageId}
+### StorageId [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StorageId}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=84)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=82)*
 
 <p>Declares which identifier to use to key a component's isolated storage directory.</p>
 
@@ -1390,10 +1416,10 @@ capability is used to key its isolated storage directory.</p>
 
 ## **TABLES**
 
-### CapabilityRequestedError {#CapabilityRequestedError}
+### CapabilityRequestedError  {#CapabilityRequestedError data-text="CapabilityRequestedError"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=140)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=138)*
 
 <p>Error payload for CapabilityRequested events</p>
 
@@ -1410,10 +1436,10 @@ capability is used to key its isolated storage directory.</p>
 </td>
         </tr></table>
 
-### CapabilityRequestedPayload {#CapabilityRequestedPayload}
+### CapabilityRequestedPayload [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CapabilityRequestedPayload data-text="CapabilityRequestedPayload"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=224)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=216)*
 
 <p>Payload for CapabilityRequested events</p>
 
@@ -1439,10 +1465,10 @@ capability.</p>
 </td>
         </tr></table>
 
-### CapabilityRoutedError {#CapabilityRoutedError}
+### CapabilityRoutedError  {#CapabilityRoutedError data-text="CapabilityRoutedError"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=146)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=144)*
 
 <p>Error payload for CapabilityRouted events</p>
 
@@ -1459,10 +1485,10 @@ capability.</p>
 </td>
         </tr></table>
 
-### CapabilityRoutedPayload {#CapabilityRoutedPayload}
+### CapabilityRoutedPayload [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CapabilityRoutedPayload data-text="CapabilityRoutedPayload"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=234)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=226)*
 
 <p>Payload for CapabilityRouted events</p>
 
@@ -1479,10 +1505,10 @@ capability.</p>
 </td>
         </tr></table>
 
-### ChildDecl {#ChildDecl}
+### ChildDecl  {#ChildDecl data-text="ChildDecl"}
 
 
-*Defined in [fuchsia.sys2/child_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/child_decl.fidl;l=12)*
+*Defined in [fuchsia.sys2/child_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/child_decl.fidl;l=10)*
 
 <p>Statically declares a child component instance.</p>
 
@@ -1527,12 +1553,21 @@ following characters: [a-z0-9-_.].</p>
 <code>ComponentDecl</code>, and contain only the following characters:
 [a-z0-9-_.].</p>
 </td>
+        </tr><tr id="ChildDecl.on_terminate">
+            <td>5</td>
+            <td><code>on_terminate</code></td>
+            <td>
+                <code><a class='link' href='#OnTerminate'>OnTerminate</a></code>
+            </td>
+            <td><p>The action to take if this component instance terminates unexpectedly.</p>
+<p>May be unset, in which case defaults to <code>NONE</code>.</p>
+</td>
         </tr></table>
 
-### CollectionDecl {#CollectionDecl}
+### CollectionDecl  {#CollectionDecl data-text="CollectionDecl"}
 
 
-*Defined in [fuchsia.sys2/collection_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/collection_decl.fidl;l=11)*
+*Defined in [fuchsia.sys2/collection_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/collection_decl.fidl;l=9)*
 
 <p>Statically declares a component instance collection.</p>
 
@@ -1569,10 +1604,10 @@ scoped to this name.</p>
 </td>
         </tr></table>
 
-### Component {#Component}
+### Component [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Component data-text="Component"}
 
 
-*Defined in [fuchsia.sys2/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/runtime/component.fidl;l=14)*
+*Defined in [fuchsia.sys2/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/runtime/component.fidl;l=12)*
 
 <p>A component is a unit of executable software.</p>
 <p>This object provides the component's declaration, access to its package's
@@ -1620,10 +1655,10 @@ rights in order to run the resolved component.</p>
 </td>
         </tr></table>
 
-### ComponentDecl {#ComponentDecl}
+### ComponentDecl  {#ComponentDecl data-text="ComponentDecl"}
 
 
-*Defined in [fuchsia.sys2/component_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/component_decl.fidl;l=13)*
+*Defined in [fuchsia.sys2/component_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/component_decl.fidl;l=11)*
 
 <p>A component declaration.</p>
 <p>This information is typically encoded in the component manifest (.cm file)
@@ -1720,10 +1755,10 @@ runtime.</p>
 </td>
         </tr></table>
 
-### CreateChildArgs {#CreateChildArgs}
+### CreateChildArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateChildArgs data-text="CreateChildArgs"}
 
 
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=119)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=130)*
 
 
 
@@ -1744,10 +1779,10 @@ expected to close the handles.</p>
 </td>
         </tr></table>
 
-### DebugProtocolRegistration {#DebugProtocolRegistration}
+### DebugProtocolRegistration  {#DebugProtocolRegistration data-text="DebugProtocolRegistration"}
 
 
-*Defined in [fuchsia.sys2/environment_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl;l=93)*
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl;l=91)*
 
 <p>Registers a protocol in the environment as a debug capability. This makes
 it available to any component in the environment that uses it with
@@ -1785,10 +1820,10 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 </td>
         </tr></table>
 
-### DestroyedError {#DestroyedError}
+### DestroyedError  {#DestroyedError data-text="DestroyedError"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=170)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=165)*
 
 <p>Error payload for Destroyed events.</p>
 
@@ -1797,10 +1832,10 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### DestroyedPayload {#DestroyedPayload}
+### DestroyedPayload  {#DestroyedPayload data-text="DestroyedPayload"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=248)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=238)*
 
 <p>Payload for Destroyed events.</p>
 
@@ -1809,10 +1844,10 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### DirectoryDecl {#DirectoryDecl}
+### DirectoryDecl  {#DirectoryDecl data-text="DirectoryDecl"}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=49)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=47)*
 
 <p>Declares a directory capability backed by this component.</p>
 <p>To learn more about directories, see:
@@ -1847,10 +1882,10 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 </td>
         </tr></table>
 
-### DirectoryReadyError {#DirectoryReadyError}
+### DirectoryReadyError  {#DirectoryReadyError data-text="DirectoryReadyError"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=134)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=132)*
 
 <p>Error payload for DirectoryReady events</p>
 
@@ -1867,10 +1902,10 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 </td>
         </tr></table>
 
-### DirectoryReadyPayload {#DirectoryReadyPayload}
+### DirectoryReadyPayload [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DirectoryReadyPayload data-text="DirectoryReadyPayload"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=215)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=207)*
 
 <p>Payload for DirectoryReady events</p>
 
@@ -1895,10 +1930,10 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 </td>
         </tr></table>
 
-### DiscoveredError {#DiscoveredError}
+### DiscoveredError  {#DiscoveredError data-text="DiscoveredError"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=152)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=150)*
 
 <p>Error payload for Discovered events.</p>
 
@@ -1907,10 +1942,10 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### DiscoveredPayload {#DiscoveredPayload}
+### DiscoveredPayload  {#DiscoveredPayload data-text="DiscoveredPayload"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=244)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=235)*
 
 <p>Payload for Discovered events.</p>
 
@@ -1919,10 +1954,10 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### EnvironmentDecl {#EnvironmentDecl}
+### EnvironmentDecl  {#EnvironmentDecl data-text="EnvironmentDecl"}
 
 
-*Defined in [fuchsia.sys2/environment_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl;l=11)*
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl;l=9)*
 
 <p>Declares an environment which configures a realm.</p>
 
@@ -1989,10 +2024,10 @@ it is killed.</p>
 </td>
         </tr></table>
 
-### Event {#Event}
+### Event [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Event data-text="Event"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=290)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=277)*
 
 <p>Contains all information about a single event</p>
 
@@ -2026,10 +2061,10 @@ This will be absent if this is an async event.</p>
 </td>
         </tr></table>
 
-### EventError {#EventError}
+### EventError  {#EventError data-text="EventError"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=90)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=88)*
 
 <p>Corresponds to an error that occurred during a state transition.</p>
 
@@ -2056,10 +2091,10 @@ This is a placeholder pending further internal component manager refactors.</p>
 </td>
         </tr></table>
 
-### EventHeader {#EventHeader}
+### EventHeader  {#EventHeader data-text="EventHeader"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=275)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=262)*
 
 <p>A head providing metadata about a target component instance.</p>
 
@@ -2100,10 +2135,10 @@ This is a placeholder pending further internal component manager refactors.</p>
 </td>
         </tr></table>
 
-### EventSubscription {#EventSubscription}
+### EventSubscription  {#EventSubscription data-text="EventSubscription"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=303)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=290)*
 
 <p>Indicates the event name to subscribe to with a given event mode.</p>
 
@@ -2127,10 +2162,10 @@ This is a placeholder pending further internal component manager refactors.</p>
 </td>
         </tr></table>
 
-### ExposeDirectoryDecl {#ExposeDirectoryDecl}
+### ExposeDirectoryDecl  {#ExposeDirectoryDecl data-text="ExposeDirectoryDecl"}
 
 
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl;l=67)*
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl;l=65)*
 
 <p>Declares a directory exposed to a component's containing realm, such as a
 directory exposed by the component or one of its children at runtime.</p>
@@ -2192,10 +2227,10 @@ required iff <code>source == self</code>.</p>
 </td>
         </tr></table>
 
-### ExposeProtocolDecl {#ExposeProtocolDecl}
+### ExposeProtocolDecl  {#ExposeProtocolDecl data-text="ExposeProtocolDecl"}
 
 
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl;l=48)*
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl;l=46)*
 
 <p>Declares a protocol exposed to a component's containing realm, such as
 a protocol exposed by the component or one of its children at runtime.</p>
@@ -2242,10 +2277,10 @@ realm or the framework.</p>
 </td>
         </tr></table>
 
-### ExposeResolverDecl {#ExposeResolverDecl}
+### ExposeResolverDecl  {#ExposeResolverDecl data-text="ExposeResolverDecl"}
 
 
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl;l=111)*
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl;l=109)*
 
 <p>Declares a resolver exposed to a component's containing realm, such as a
 resolver exposed by the component or one of its children at runtime.</p>
@@ -2289,10 +2324,10 @@ framework.</p>
 </td>
         </tr></table>
 
-### ExposeRunnerDecl {#ExposeRunnerDecl}
+### ExposeRunnerDecl  {#ExposeRunnerDecl data-text="ExposeRunnerDecl"}
 
 
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl;l=93)*
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl;l=91)*
 
 <p>Declares a runner exposed to a component's containing realm, such as a
 runner exposed by the component or one of its children at runtime.</p>
@@ -2336,10 +2371,10 @@ framework.</p>
 </td>
         </tr></table>
 
-### ExposeServiceDecl {#ExposeServiceDecl}
+### ExposeServiceDecl  {#ExposeServiceDecl data-text="ExposeServiceDecl"}
 
 
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl;l=26)*
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl;l=24)*
 
 <p>Declares a service exposed to a component's containing realm, such as a
 service exposed by the component or one of its children at runtime.</p>
@@ -2386,10 +2421,10 @@ framework.</p>
 </td>
         </tr></table>
 
-### OfferDirectoryDecl {#OfferDirectoryDecl}
+### OfferDirectoryDecl  {#OfferDirectoryDecl data-text="OfferDirectoryDecl"}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=88)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=86)*
 
 <p>Declares a directory offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component
@@ -2461,10 +2496,10 @@ point.</p>
 </td>
         </tr></table>
 
-### OfferEventDecl {#OfferEventDecl}
+### OfferEventDecl  {#OfferEventDecl data-text="OfferEventDecl"}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=173)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=171)*
 
 <p>Declares an event offered by a component.</p>
 
@@ -2522,10 +2557,10 @@ for some events.</p>
 </td>
         </tr></table>
 
-### OfferProtocolDecl {#OfferProtocolDecl}
+### OfferProtocolDecl  {#OfferProtocolDecl data-text="OfferProtocolDecl"}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=65)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=63)*
 
 <p>Declares a protocol offered by a component to one of its children,
 which may have been offered by the component's containing realm, the
@@ -2581,10 +2616,10 @@ point.</p>
 </td>
         </tr></table>
 
-### OfferResolverDecl {#OfferResolverDecl}
+### OfferResolverDecl  {#OfferResolverDecl data-text="OfferResolverDecl"}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=156)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=154)*
 
 <p>Declares a resolver capability offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component itself,
@@ -2629,10 +2664,10 @@ or one of its other children.</p>
 </td>
         </tr></table>
 
-### OfferRunnerDecl {#OfferRunnerDecl}
+### OfferRunnerDecl  {#OfferRunnerDecl data-text="OfferRunnerDecl"}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=137)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=135)*
 
 <p>Declares a runner offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
@@ -2677,10 +2712,10 @@ or one of its other children.</p>
 </td>
         </tr></table>
 
-### OfferServiceDecl {#OfferServiceDecl}
+### OfferServiceDecl  {#OfferServiceDecl data-text="OfferServiceDecl"}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=44)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=42)*
 
 <p>Declares a service offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
@@ -2726,10 +2761,10 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 </td>
         </tr></table>
 
-### OfferStorageDecl {#OfferStorageDecl}
+### OfferStorageDecl  {#OfferStorageDecl data-text="OfferStorageDecl"}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=119)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=117)*
 
 <p>Declares a storage capability offered by a component to one of its children,
 such as meta storage offered by the component's containing realm or cache
@@ -2773,10 +2808,10 @@ storage offered by the component itself.</p>
 </td>
         </tr></table>
 
-### Package {#Package}
+### Package [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Package data-text="Package"}
 
 
-*Defined in [fuchsia.sys2/package.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/runtime/package.fidl;l=13)*
+*Defined in [fuchsia.sys2/package.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/runtime/package.fidl;l=11)*
 
 <p>A package is a signed collection of immutable files.</p>
 <p>This object provides access to a package's content and relevant metadata.</p>
@@ -2802,10 +2837,10 @@ storage offered by the component itself.</p>
 </td>
         </tr></table>
 
-### ProgramDecl {#ProgramDecl}
+### ProgramDecl  {#ProgramDecl data-text="ProgramDecl"}
 
 
-*Defined in [fuchsia.sys2/program_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/program_decl.fidl;l=18)*
+*Defined in [fuchsia.sys2/program_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/program_decl.fidl;l=16)*
 
 <p>A program declaration.</p>
 <p>This declaration is set by executable components to designate the runner to
@@ -2840,10 +2875,10 @@ image, or program arguments.</p>
 </td>
         </tr></table>
 
-### ProtocolDecl {#ProtocolDecl}
+### ProtocolDecl  {#ProtocolDecl data-text="ProtocolDecl"}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=37)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=35)*
 
 <p>Declares a protocol capability backed by this component.</p>
 <p>To learn more about protocols, see:
@@ -2870,10 +2905,10 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 </td>
         </tr></table>
 
-### PurgedError {#PurgedError}
+### PurgedError  {#PurgedError data-text="PurgedError"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=156)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=153)*
 
 <p>Error payload for Purged events.</p>
 
@@ -2882,10 +2917,10 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### PurgedPayload {#PurgedPayload}
+### PurgedPayload  {#PurgedPayload data-text="PurgedPayload"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=240)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=232)*
 
 <p>Payload for Purged events.</p>
 
@@ -2894,10 +2929,10 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### ResolvedError {#ResolvedError}
+### ResolvedError  {#ResolvedError data-text="ResolvedError"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=160)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=156)*
 
 <p>Error payload for Resolved events.</p>
 
@@ -2906,10 +2941,10 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### ResolvedPayload {#ResolvedPayload}
+### ResolvedPayload  {#ResolvedPayload data-text="ResolvedPayload"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=252)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=241)*
 
 <p>Payload for Resolved events.</p>
 
@@ -2918,10 +2953,10 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### ResolverDecl {#ResolverDecl}
+### ResolverDecl  {#ResolverDecl data-text="ResolverDecl"}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=107)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=105)*
 
 <p>Declares a resolver which is responsible for resolving component URLs to actual components.
 See <code>fuchsia.sys2.ComponentResolver</code> for the protocol resolvers are expected to implement.</p>
@@ -2948,10 +2983,10 @@ Must be non-empty, unique among resolvers declared in the same <code>ComponentDe
 </td>
         </tr></table>
 
-### ResolverRegistration {#ResolverRegistration}
+### ResolverRegistration  {#ResolverRegistration data-text="ResolverRegistration"}
 
 
-*Defined in [fuchsia.sys2/environment_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl;l=67)*
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl;l=65)*
 
 <p>A mapping of URL scheme to resolver name.</p>
 
@@ -2988,10 +3023,10 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
 </td>
         </tr></table>
 
-### RunnerDecl {#RunnerDecl}
+### RunnerDecl  {#RunnerDecl data-text="RunnerDecl"}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=96)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=94)*
 
 <p>Declares a runner capability backed by a service.</p>
 
@@ -3017,10 +3052,10 @@ Must be non-empty, unique among runners declared in the same <code>ComponentDecl
 </td>
         </tr></table>
 
-### RunnerRegistration {#RunnerRegistration}
+### RunnerRegistration  {#RunnerRegistration data-text="RunnerRegistration"}
 
 
-*Defined in [fuchsia.sys2/environment_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl;l=53)*
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl;l=51)*
 
 <p>A repository of the runners available in an environment.</p>
 
@@ -3055,10 +3090,10 @@ defined by this component.</p>
 </td>
         </tr></table>
 
-### RunningError {#RunningError}
+### RunningError  {#RunningError data-text="RunningError"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=164)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=159)*
 
 <p>Error payload for Running events.</p>
 
@@ -3075,10 +3110,10 @@ defined by this component.</p>
 </td>
         </tr></table>
 
-### RunningPayload {#RunningPayload}
+### RunningPayload  {#RunningPayload data-text="RunningPayload"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=256)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=244)*
 
 <p>Payload for Running events.</p>
 
@@ -3095,10 +3130,10 @@ defined by this component.</p>
 </td>
         </tr></table>
 
-### ServiceDecl {#ServiceDecl}
+### ServiceDecl  {#ServiceDecl data-text="ServiceDecl"}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=25)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=23)*
 
 <p>Declares a service capability backed by this component.</p>
 <p>To learn more about services, see:
@@ -3125,10 +3160,10 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 </td>
         </tr></table>
 
-### StartedError {#StartedError}
+### StartedError  {#StartedError data-text="StartedError"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=174)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=168)*
 
 <p>Error payload for Started events.</p>
 
@@ -3137,10 +3172,10 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### StartedPayload {#StartedPayload}
+### StartedPayload  {#StartedPayload data-text="StartedPayload"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=262)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=250)*
 
 <p>Payload for Started events.</p>
 
@@ -3149,10 +3184,10 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### StoppedError {#StoppedError}
+### StoppedError  {#StoppedError data-text="StoppedError"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=178)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=171)*
 
 <p>Error payload for Stopped events.</p>
 
@@ -3161,10 +3196,10 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### StoppedPayload {#StoppedPayload}
+### StoppedPayload  {#StoppedPayload data-text="StoppedPayload"}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=266)*
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=253)*
 
 <p>Payload for Stopped events.</p>
 
@@ -3184,10 +3219,10 @@ of the ComponentController protocol.</p>
 </td>
         </tr></table>
 
-### StorageDecl {#StorageDecl}
+### StorageDecl  {#StorageDecl data-text="StorageDecl"}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=62)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=60)*
 
 <p>Declares a storage capability backed by a directory from which data, cache,
 or meta storage can be offered.</p>
@@ -3241,10 +3276,10 @@ This field is required.</p>
 </td>
         </tr></table>
 
-### UseDirectoryDecl {#UseDirectoryDecl}
+### UseDirectoryDecl  {#UseDirectoryDecl data-text="UseDirectoryDecl"}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=83)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=81)*
 
 <p>Declares a directory used by a component, which was offered to it.</p>
 
@@ -3311,10 +3346,10 @@ dependency, the parent shuts down before the child.</p>
 </td>
         </tr></table>
 
-### UseEventDecl {#UseEventDecl}
+### UseEventDecl  {#UseEventDecl data-text="UseEventDecl"}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=129)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=127)*
 
 <p>Declares an event used by a component, which was offered to it.</p>
 
@@ -3378,10 +3413,10 @@ dependency, the parent shuts down before the child.</p>
 </td>
         </tr></table>
 
-### UseEventStreamDecl {#UseEventStreamDecl}
+### UseEventStreamDecl  {#UseEventStreamDecl data-text="UseEventStreamDecl"}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=158)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=156)*
 
 <p>Declares a static EventStream used by a component.</p>
 
@@ -3407,10 +3442,10 @@ Note: This vector must be non-empty.</p>
 </td>
         </tr></table>
 
-### UseProtocolDecl {#UseProtocolDecl}
+### UseProtocolDecl  {#UseProtocolDecl data-text="UseProtocolDecl"}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=56)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=54)*
 
 <p>Declares a protocol used by a component, which was offered to it.</p>
 <p>A protocol is a service with a single instance, provided by a single FIDL
@@ -3463,10 +3498,10 @@ dependency, the parent shuts down before the child.</p>
 </td>
         </tr></table>
 
-### UseServiceDecl {#UseServiceDecl}
+### UseServiceDecl  {#UseServiceDecl data-text="UseServiceDecl"}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=26)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=24)*
 
 <p>Declares a service used by a component, which was offered to it.</p>
 <p>To learn more about services, see:
@@ -3519,10 +3554,10 @@ dependency, the parent shuts down before the child.</p>
 </td>
         </tr></table>
 
-### UseStorageDecl {#UseStorageDecl}
+### UseStorageDecl  {#UseStorageDecl data-text="UseStorageDecl"}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=116)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=114)*
 
 <p>Declares storage used by a component, which was offered to it.</p>
 
@@ -3550,10 +3585,10 @@ namespace.</p>
 </td>
         </tr></table>
 
-### WorkRequest {#WorkRequest}
+### WorkRequest  {#WorkRequest data-text="WorkRequest"}
 
 
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=24)*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=22)*
 
 <p>Parameters for a new piece of work to be scheduled.</p>
 
@@ -3584,8 +3619,8 @@ until it is canceled.</p>
 
 ## **UNIONS**
 
-### CapabilityDecl {#CapabilityDecl}
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=12)*
+### CapabilityDecl [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#CapabilityDecl data-text="CapabilityDecl"}
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=10)*
 
 <p>Declares a capability defined by this component.</p>
 
@@ -3628,8 +3663,8 @@ until it is canceled.</p>
             <td></td>
         </tr></table>
 
-### ComponentResolver_Resolve_Result {#ComponentResolver_Resolve_Result}
-*Defined in [fuchsia.sys2/component_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/runtime/component_resolver.fidl;l=31)*
+### ComponentResolver_Resolve_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentResolver_Resolve_Result data-text="ComponentResolver_Resolve_Result"}
+*Defined in [fuchsia.sys2/component_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/runtime/component_resolver.fidl;l=30)*
 
 
 <table>
@@ -3647,8 +3682,8 @@ until it is canceled.</p>
             <td></td>
         </tr></table>
 
-### DebugRegistration {#DebugRegistration}
-*Defined in [fuchsia.sys2/environment_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl;l=83)*
+### DebugRegistration [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DebugRegistration data-text="DebugRegistration"}
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl;l=81)*
 
 <p>Declares a capability registered in the debug section of an environment.</p>
 
@@ -3661,8 +3696,8 @@ until it is canceled.</p>
             <td></td>
         </tr></table>
 
-### EventErrorPayload {#EventErrorPayload}
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=101)*
+### EventErrorPayload [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#EventErrorPayload data-text="EventErrorPayload"}
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=99)*
 
 <p>Encapsulates additional data for some event errors.</p>
 
@@ -3739,8 +3774,8 @@ until it is canceled.</p>
 </td>
         </tr></table>
 
-### EventPayload {#EventPayload}
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=182)*
+### EventPayload [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EventPayload data-text="EventPayload"}
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=174)*
 
 <p>Encapsulates additional data/protocols for some event types.</p>
 
@@ -3817,8 +3852,8 @@ until it is canceled.</p>
 </td>
         </tr></table>
 
-### EventResult {#EventResult}
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=79)*
+### EventResult [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EventResult data-text="EventResult"}
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=77)*
 
 <p>Describes the result of a state transition.</p>
 
@@ -3841,8 +3876,8 @@ fail.</p>
 </td>
         </tr></table>
 
-### EventSource_Subscribe_Result {#EventSource_Subscribe_Result}
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=323)*
+### EventSource_Subscribe_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#EventSource_Subscribe_Result data-text="EventSource_Subscribe_Result"}
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=311)*
 
 
 <table>
@@ -3860,8 +3895,8 @@ fail.</p>
             <td></td>
         </tr></table>
 
-### EventSource_TakeStaticEventStream_Result {#EventSource_TakeStaticEventStream_Result}
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=332)*
+### EventSource_TakeStaticEventStream_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EventSource_TakeStaticEventStream_Result data-text="EventSource_TakeStaticEventStream_Result"}
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=321)*
 
 
 <table>
@@ -3879,8 +3914,8 @@ fail.</p>
             <td></td>
         </tr></table>
 
-### ExposeDecl {#ExposeDecl}
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl;l=13)*
+### ExposeDecl [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ExposeDecl data-text="ExposeDecl"}
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl;l=11)*
 
 <p>Declares a capability exposed to either a component's containing realm or to the framework.
 For example, a legacy service exposed by the component at runtime.</p>
@@ -3918,8 +3953,8 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td></td>
         </tr></table>
 
-### LifecycleController_Bind_Result {#LifecycleController_Bind_Result}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=26)*
+### LifecycleController_Bind_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LifecycleController_Bind_Result data-text="LifecycleController_Bind_Result"}
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=28)*
 
 
 <table>
@@ -3937,7 +3972,7 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td></td>
         </tr></table>
 
-### LifecycleController_Resolve_Result {#LifecycleController_Resolve_Result}
+### LifecycleController_Resolve_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LifecycleController_Resolve_Result data-text="LifecycleController_Resolve_Result"}
 *Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=19)*
 
 
@@ -3956,8 +3991,8 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td></td>
         </tr></table>
 
-### LifecycleController_Stop_Result {#LifecycleController_Stop_Result}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=33)*
+### LifecycleController_Stop_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LifecycleController_Stop_Result data-text="LifecycleController_Stop_Result"}
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=38)*
 
 
 <table>
@@ -3975,8 +4010,8 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td></td>
         </tr></table>
 
-### OfferDecl {#OfferDecl}
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=15)*
+### OfferDecl [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#OfferDecl data-text="OfferDecl"}
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=13)*
 
 <p>Declares a capability offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component
@@ -4027,8 +4062,8 @@ itself, or one of its other children.</p>
             <td></td>
         </tr></table>
 
-### Realm_BindChild_Result {#Realm_BindChild_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=47)*
+### Realm_BindChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_BindChild_Result data-text="Realm_BindChild_Result"}
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=48)*
 
 
 <table>
@@ -4046,8 +4081,8 @@ itself, or one of its other children.</p>
             <td></td>
         </tr></table>
 
-### Realm_CreateChild_Result {#Realm_CreateChild_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=86)*
+### Realm_CreateChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_CreateChild_Result data-text="Realm_CreateChild_Result"}
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=93)*
 
 
 <table>
@@ -4065,8 +4100,8 @@ itself, or one of its other children.</p>
             <td></td>
         </tr></table>
 
-### Realm_DestroyChild_Result {#Realm_DestroyChild_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=100)*
+### Realm_DestroyChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_DestroyChild_Result data-text="Realm_DestroyChild_Result"}
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=109)*
 
 
 <table>
@@ -4084,8 +4119,8 @@ itself, or one of its other children.</p>
             <td></td>
         </tr></table>
 
-### Realm_ListChildren_Result {#Realm_ListChildren_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=115)*
+### Realm_ListChildren_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_ListChildren_Result data-text="Realm_ListChildren_Result"}
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=127)*
 
 
 <table>
@@ -4103,8 +4138,8 @@ itself, or one of its other children.</p>
             <td></td>
         </tr></table>
 
-### Realm_OpenExposedDir_Result {#Realm_OpenExposedDir_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=69)*
+### Realm_OpenExposedDir_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_OpenExposedDir_Result data-text="Realm_OpenExposedDir_Result"}
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=72)*
 
 
 <table>
@@ -4122,8 +4157,8 @@ itself, or one of its other children.</p>
             <td></td>
         </tr></table>
 
-### Ref {#Ref}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=12)*
+### Ref [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Ref data-text="Ref"}
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=10)*
 
 <p>A reference to a capability source or destination relative to this
 component.</p>
@@ -4173,8 +4208,8 @@ component.</p>
             <td></td>
         </tr></table>
 
-### Start {#Start}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=15)*
+### Start [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Start data-text="Start"}
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=13)*
 
 <p>Different ways to specify when to schedule a work item for the first time.</p>
 
@@ -4196,8 +4231,8 @@ number of nanoseconds since the system was powered on.</p>
 </td>
         </tr></table>
 
-### StorageAdmin_DeleteComponentStorage_Result {#StorageAdmin_DeleteComponentStorage_Result}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=19)*
+### StorageAdmin_DeleteComponentStorage_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_DeleteComponentStorage_Result data-text="StorageAdmin_DeleteComponentStorage_Result"}
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=24)*
 
 
 <table>
@@ -4215,8 +4250,8 @@ number of nanoseconds since the system was powered on.</p>
             <td></td>
         </tr></table>
 
-### UseDecl {#UseDecl}
-*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=13)*
+### UseDecl [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UseDecl data-text="UseDecl"}
+*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=11)*
 
 <p>Declares a capability used by a component, which was offered to it.</p>
 
@@ -4259,8 +4294,8 @@ number of nanoseconds since the system was powered on.</p>
             <td></td>
         </tr></table>
 
-### Value {#Value}
-*Defined in [fuchsia.sys2/object.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/object.fidl;l=9)*
+### Value [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
+*Defined in [fuchsia.sys2/object.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/object.fidl;l=7)*
 
 <p>A value is a boolean, integer, float, string, vector, or object.</p>
 
@@ -4303,8 +4338,8 @@ number of nanoseconds since the system was powered on.</p>
             <td></td>
         </tr></table>
 
-### WorkSchedulerControl_GetBatchPeriod_Result {#WorkSchedulerControl_GetBatchPeriod_Result}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=75)*
+### WorkSchedulerControl_GetBatchPeriod_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#WorkSchedulerControl_GetBatchPeriod_Result data-text="WorkSchedulerControl_GetBatchPeriod_Result"}
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=80)*
 
 
 <table>
@@ -4322,8 +4357,8 @@ number of nanoseconds since the system was powered on.</p>
             <td></td>
         </tr></table>
 
-### WorkSchedulerControl_SetBatchPeriod_Result {#WorkSchedulerControl_SetBatchPeriod_Result}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=79)*
+### WorkSchedulerControl_SetBatchPeriod_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#WorkSchedulerControl_SetBatchPeriod_Result data-text="WorkSchedulerControl_SetBatchPeriod_Result"}
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=88)*
 
 
 <table>
@@ -4341,8 +4376,8 @@ number of nanoseconds since the system was powered on.</p>
             <td></td>
         </tr></table>
 
-### WorkScheduler_CancelWork_Result {#WorkScheduler_CancelWork_Result}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=49)*
+### WorkScheduler_CancelWork_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#WorkScheduler_CancelWork_Result data-text="WorkScheduler_CancelWork_Result"}
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=52)*
 
 
 <table>
@@ -4360,8 +4395,8 @@ number of nanoseconds since the system was powered on.</p>
             <td></td>
         </tr></table>
 
-### WorkScheduler_ScheduleWork_Result {#WorkScheduler_ScheduleWork_Result}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=46)*
+### WorkScheduler_ScheduleWork_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#WorkScheduler_ScheduleWork_Result data-text="WorkScheduler_ScheduleWork_Result"}
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=47)*
 
 
 <table>
@@ -4379,8 +4414,8 @@ number of nanoseconds since the system was powered on.</p>
             <td></td>
         </tr></table>
 
-### Worker_DoWork_Result {#Worker_DoWork_Result}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=60)*
+### Worker_DoWork_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Worker_DoWork_Result data-text="Worker_DoWork_Result"}
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=65)*
 
 
 <table>
@@ -4406,7 +4441,7 @@ number of nanoseconds since the system was powered on.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_CAPABILITY_ID_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=15">MAX_CAPABILITY_ID_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=13">MAX_CAPABILITY_ID_LENGTH</a></td>
             <td>
                     <code>50</code>
                 </td>
@@ -4416,7 +4451,7 @@ This value is currently set arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_ERROR_DESCRIPTION_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=18">MAX_ERROR_DESCRIPTION_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=16">MAX_ERROR_DESCRIPTION_LENGTH</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -4425,7 +4460,7 @@ This value is currently set arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_HANDLE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=12">MAX_HANDLE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=11">MAX_HANDLE_COUNT</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -4434,7 +4469,7 @@ This value is currently set arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_WORK_ID_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=11">MAX_WORK_ID_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=9">MAX_WORK_ID_LENGTH</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -4450,7 +4485,7 @@ This value is currently set arbitrarily.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WorkId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=12">WorkId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=10">WorkId</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_WORK_ID_LENGTH'>MAX_WORK_ID_LENGTH</a></code>]</td>
             <td></td>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.identity.authentication
@@ -11,7 +13,7 @@ act as the client.</p>
 ## **PROTOCOLS**
 
 ## StorageUnlockMechanism {#StorageUnlockMechanism}
-*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl;l=17)*
+*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl;l=15)*
 
 <p>A stateless interface serving an authentication mechanism capable of
 supplying pre-key material for use with storage unlock. Clients are
@@ -31,7 +33,7 @@ to one of the provided enrollments, and the optional
 enrollment with said id must also be updated if the
 attempt is successful.</p>
 
-#### Request
+#### Request {#StorageUnlockMechanism.Authenticate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -42,7 +44,7 @@ attempt is successful.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#StorageUnlockMechanism.Authenticate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -62,13 +64,13 @@ the future.
 produced by successfully authenticating
 against this enrollment.</p>
 
-#### Request
+#### Request {#StorageUnlockMechanism.Enroll_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#StorageUnlockMechanism.Enroll_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -82,8 +84,8 @@ against this enrollment.</p>
 
 ## **STRUCTS**
 
-### AttemptedEvent {#AttemptedEvent}
-*Defined in [fuchsia.identity.authentication/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=120)*
+### AttemptedEvent  {#AttemptedEvent data-text="AttemptedEvent"}
+*Defined in [fuchsia.identity.authentication/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=118)*
 
 <p>A attempted authentication event may contribute to an increase in
 authentication state if and only if the pre-key material is correct.
@@ -128,8 +130,8 @@ change in enrollment data is required.</p>
         </tr>
 </table>
 
-### Enrollment {#Enrollment}
-*Defined in [fuchsia.identity.authentication/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=65)*
+### Enrollment  {#Enrollment data-text="Enrollment"}
+*Defined in [fuchsia.identity.authentication/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=63)*
 
 <p>Enrollments allow some authentication mechanisms to produce authentication
 events. An enrollment must first be created in order to be authenticated
@@ -158,8 +160,8 @@ such as a fingerprint, a password or a security key.</p>
         </tr>
 </table>
 
-### NegativeEvent {#NegativeEvent}
-*Defined in [fuchsia.identity.authentication/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=109)*
+### NegativeEvent  {#NegativeEvent data-text="NegativeEvent"}
+*Defined in [fuchsia.identity.authentication/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=107)*
 
 <p>A negative authentication event may contribute to a decrease in
 authentication state.</p>
@@ -177,8 +179,8 @@ authentication state.</p>
         </tr>
 </table>
 
-### PositiveEvent {#PositiveEvent}
-*Defined in [fuchsia.identity.authentication/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=98)*
+### PositiveEvent  {#PositiveEvent data-text="PositiveEvent"}
+*Defined in [fuchsia.identity.authentication/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=96)*
 
 <p>An authentication event is a statement which an authentication mechanism
 makes about the presence and/or engagement of an account owner, and thus
@@ -200,8 +202,8 @@ authentication state.</p>
         </tr>
 </table>
 
-### StorageUnlockMechanism_Authenticate_Response {#StorageUnlockMechanism_Authenticate_Response}
-*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl;l=29)*
+### StorageUnlockMechanism_Authenticate_Response  {#StorageUnlockMechanism_Authenticate_Response data-text="StorageUnlockMechanism_Authenticate_Response"}
+*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl;l=28)*
 
 
 
@@ -216,8 +218,8 @@ authentication state.</p>
         </tr>
 </table>
 
-### StorageUnlockMechanism_Enroll_Response {#StorageUnlockMechanism_Enroll_Response}
-*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl;l=39)*
+### StorageUnlockMechanism_Enroll_Response  {#StorageUnlockMechanism_Enroll_Response data-text="StorageUnlockMechanism_Enroll_Response"}
+*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl;l=40)*
 
 
 
@@ -243,10 +245,10 @@ authentication state.</p>
 
 ## **ENUMS**
 
-### Error {#Error}
+### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.identity.authentication/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=17)*
+*Defined in [fuchsia.identity.authentication/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=15)*
 
 <p>Specifies the reason that a fuchsia.identity.authentication method failed.</p>
 
@@ -308,8 +310,8 @@ failure. Retry, after a delay, is recommended.</p>
 
 ## **UNIONS**
 
-### StorageUnlockMechanism_Authenticate_Result {#StorageUnlockMechanism_Authenticate_Result}
-*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl;l=29)*
+### StorageUnlockMechanism_Authenticate_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StorageUnlockMechanism_Authenticate_Result data-text="StorageUnlockMechanism_Authenticate_Result"}
+*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl;l=28)*
 
 
 <table>
@@ -327,8 +329,8 @@ failure. Retry, after a delay, is recommended.</p>
             <td></td>
         </tr></table>
 
-### StorageUnlockMechanism_Enroll_Result {#StorageUnlockMechanism_Enroll_Result}
-*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl;l=39)*
+### StorageUnlockMechanism_Enroll_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StorageUnlockMechanism_Enroll_Result data-text="StorageUnlockMechanism_Enroll_Result"}
+*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl;l=40)*
 
 
 <table>
@@ -354,7 +356,7 @@ failure. Retry, after a delay, is recommended.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="ENROLLMENT_DATA_MAX_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=14">ENROLLMENT_DATA_MAX_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=12">ENROLLMENT_DATA_MAX_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -363,7 +365,7 @@ failure. Retry, after a delay, is recommended.</p>
 </td>
         </tr>
     <tr id="MAX_ENROLLMENTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=57">MAX_ENROLLMENTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=55">MAX_ENROLLMENTS</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -373,7 +375,7 @@ account.</p>
 </td>
         </tr>
     <tr id="PREKEY_MATERIAL_MAX_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=11">PREKEY_MATERIAL_MAX_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=9">PREKEY_MATERIAL_MAX_SIZE</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -390,7 +392,7 @@ account.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EnrollmentData">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=84">EnrollmentData</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=82">EnrollmentData</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#ENROLLMENT_DATA_MAX_SIZE'>ENROLLMENT_DATA_MAX_SIZE</a></code>]</td>
             <td><p>Arbitrary opaque data associated with an authentication enrollment, created
@@ -399,14 +401,14 @@ enrollment. It is meaningful only to the authenticator, and opaque to its
 clients.</p>
 </td>
         </tr><tr id="EnrollmentId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=78">EnrollmentId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=76">EnrollmentId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>A unique identifier for an <code>Enrollment</code> within an account and an
 authentication mechanism.</p>
 </td>
         </tr><tr id="PrekeyMaterial">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=89">PrekeyMaterial</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.authentication/common.fidl;l=87">PrekeyMaterial</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#PREKEY_MATERIAL_MAX_SIZE'>PREKEY_MATERIAL_MAX_SIZE</a></code>]</td>
             <td><p>Pseudo-random data associated with an enrollment of an authentication

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.views.accessibility
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## FocuserRegistry {#FocuserRegistry}
-*Defined in [fuchsia.ui.views.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views.accessibility/accessibility.fidl;l=24)*
+*Defined in [fuchsia.ui.views.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views.accessibility/accessibility.fidl;l=22)*
 
 <p>A protocol for registering a 'fuchsia.ui.views.Focuser' to be used by an
 accessibility service.</p>
@@ -23,7 +25,7 @@ hierarchy.</p>
 ### RegisterFocuser {#FocuserRegistry.RegisterFocuser}
 
 
-#### Request
+#### Request {#FocuserRegistry.RegisterFocuser_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

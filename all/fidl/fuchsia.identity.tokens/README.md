@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.identity.tokens
@@ -11,7 +13,7 @@ defined in <code>fuchsia.id.external</code>.</p>
 ## **PROTOCOLS**
 
 ## TokenManager {#TokenManager}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=27)*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=25)*
 
 <p><code>TokenManager</code> maintains a set of credentials for accounts with service
 providers (such as Google) and provides access to standard tokens based on
@@ -45,7 +47,7 @@ newly authorized account.</li>
 the requested token.</li>
 </ul>
 
-#### Request
+#### Request {#TokenManager.AddAccount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -61,7 +63,7 @@ the requested token.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#TokenManager.AddAccount_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -95,7 +97,7 @@ this <code>ServiceProvider</code>.</li>
 revocation cannot be completed.</li>
 </ul>
 
-#### Request
+#### Request {#TokenManager.DeleteAccount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -116,7 +118,7 @@ revocation cannot be completed.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#TokenManager.DeleteAccount_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -163,7 +165,7 @@ token. The client should call the <code>ReauthorizeAccount</code> method
 before retrying the request.</li>
 </ul>
 
-#### Request
+#### Request {#TokenManager.GetOauthAccessToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -189,7 +191,7 @@ before retrying the request.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#TokenManager.GetOauthAccessToken_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -227,7 +229,7 @@ that the user reauthenticate before supplying the user info.</li>
 OpenID Connect.</li>
 </ul>
 
-#### Request
+#### Request {#TokenManager.GetOpenIdToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -248,7 +250,7 @@ OpenID Connect.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#TokenManager.GetOpenIdToken_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -279,7 +281,7 @@ that the user reauthenticate before supplying the user info.</li>
 OpenID Connect.</li>
 </ul>
 
-#### Request
+#### Request {#TokenManager.GetOpenIdUserInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -295,7 +297,7 @@ OpenID Connect.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#TokenManager.GetOpenIdUserInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -316,7 +318,7 @@ service provider.</p>
 <li><code>account_ids</code> a vector of authorized accounts for <code>service_provider</code>.</li>
 </ul>
 
-#### Request
+#### Request {#TokenManager.ListAccounts_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -327,7 +329,7 @@ service provider.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TokenManager.ListAccounts_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -345,13 +347,13 @@ service provider.</p>
 <li><code>service_providers</code> a vector of available service providers.</li>
 </ul>
 
-#### Request
+#### Request {#TokenManager.ListServiceProviders_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TokenManager.ListServiceProviders_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -383,7 +385,7 @@ default or threshold scopes.</li>
 the requested token.</li>
 </ul>
 
-#### Request
+#### Request {#TokenManager.ReauthorizeAccount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -404,7 +406,7 @@ the requested token.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#TokenManager.ReauthorizeAccount_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -415,7 +417,7 @@ the requested token.</li>
         </tr></table>
 
 ## TokenManagerFactory {#TokenManagerFactory}
-*Defined in [fuchsia.identity.tokens/token_manager_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager_factory.fidl;l=16)*
+*Defined in [fuchsia.identity.tokens/token_manager_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager_factory.fidl;l=14)*
 
 <p><code>TokenManagerFactory</code> provides access to a global <code>TokenManager</code> on systems
 that do not include an <code>AccountManager</code>.</p>
@@ -433,7 +435,7 @@ authentication and authorization flows.</li>
 <li><code>token_manager</code> The server end of a <code>TokenManager</code> channel.</li>
 </ul>
 
-#### Request
+#### Request {#TokenManagerFactory.GetTokenManager_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -454,8 +456,8 @@ authentication and authorization flows.</li>
 
 ## **STRUCTS**
 
-### TokenManager_AddAccount_Response {#TokenManager_AddAccount_Response}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=65)*
+### TokenManager_AddAccount_Response  {#TokenManager_AddAccount_Response data-text="TokenManager_AddAccount_Response"}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=67)*
 
 
 
@@ -470,8 +472,8 @@ authentication and authorization flows.</li>
         </tr>
 </table>
 
-### TokenManager_DeleteAccount_Response {#TokenManager_DeleteAccount_Response}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=191)*
+### TokenManager_DeleteAccount_Response  {#TokenManager_DeleteAccount_Response data-text="TokenManager_DeleteAccount_Response"}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=208)*
 
 
 
@@ -479,8 +481,8 @@ authentication and authorization flows.</li>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### TokenManager_GetOauthAccessToken_Response {#TokenManager_GetOauthAccessToken_Response}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=123)*
+### TokenManager_GetOauthAccessToken_Response  {#TokenManager_GetOauthAccessToken_Response data-text="TokenManager_GetOauthAccessToken_Response"}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=130)*
 
 
 
@@ -495,8 +497,8 @@ authentication and authorization flows.</li>
         </tr>
 </table>
 
-### TokenManager_GetOpenIdToken_Response {#TokenManager_GetOpenIdToken_Response}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=165)*
+### TokenManager_GetOpenIdToken_Response  {#TokenManager_GetOpenIdToken_Response data-text="TokenManager_GetOpenIdToken_Response"}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=179)*
 
 
 
@@ -511,8 +513,8 @@ authentication and authorization flows.</li>
         </tr>
 </table>
 
-### TokenManager_GetOpenIdUserInfo_Response {#TokenManager_GetOpenIdUserInfo_Response}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=139)*
+### TokenManager_GetOpenIdUserInfo_Response  {#TokenManager_GetOpenIdUserInfo_Response data-text="TokenManager_GetOpenIdUserInfo_Response"}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=150)*
 
 
 
@@ -527,8 +529,8 @@ authentication and authorization flows.</li>
         </tr>
 </table>
 
-### TokenManager_ListAccounts_Response {#TokenManager_ListAccounts_Response}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=42)*
+### TokenManager_ListAccounts_Response  {#TokenManager_ListAccounts_Response data-text="TokenManager_ListAccounts_Response"}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=41)*
 
 
 
@@ -543,8 +545,8 @@ authentication and authorization flows.</li>
         </tr>
 </table>
 
-### TokenManager_ListServiceProviders_Response {#TokenManager_ListServiceProviders_Response}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=32)*
+### TokenManager_ListServiceProviders_Response  {#TokenManager_ListServiceProviders_Response data-text="TokenManager_ListServiceProviders_Response"}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=30)*
 
 
 
@@ -559,8 +561,8 @@ authentication and authorization flows.</li>
         </tr>
 </table>
 
-### TokenManager_ReauthorizeAccount_Response {#TokenManager_ReauthorizeAccount_Response}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=86)*
+### TokenManager_ReauthorizeAccount_Response  {#TokenManager_ReauthorizeAccount_Response data-text="TokenManager_ReauthorizeAccount_Response"}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=92)*
 
 
 
@@ -572,10 +574,10 @@ authentication and authorization flows.</li>
 
 ## **ENUMS**
 
-### Error {#Error}
+### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.identity.tokens/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=41)*
+*Defined in [fuchsia.identity.tokens/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=39)*
 
 <p>Specifies the reason that a fuchsia.identity.tokens method failed.</p>
 
@@ -661,10 +663,10 @@ gather user consent before any retry of the request.</p>
 
 ## **TABLES**
 
-### OauthAccessToken {#OauthAccessToken}
+### OauthAccessToken  {#OauthAccessToken data-text="OauthAccessToken"}
 
 
-*Defined in [fuchsia.identity.tokens/token_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_types.fidl;l=25)*
+*Defined in [fuchsia.identity.tokens/token_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_types.fidl;l=23)*
 
 <p>An OAuth 2.0 Access Token.</p>
 
@@ -690,10 +692,10 @@ token does not have a fixed expiry time.</p>
 </td>
         </tr></table>
 
-### OauthRefreshToken {#OauthRefreshToken}
+### OauthRefreshToken  {#OauthRefreshToken data-text="OauthRefreshToken"}
 
 
-*Defined in [fuchsia.identity.tokens/token_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_types.fidl;l=11)*
+*Defined in [fuchsia.identity.tokens/token_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_types.fidl;l=9)*
 
 <p>A long-lived OAuth 2.0 Refresh Token.</p>
 
@@ -719,10 +721,10 @@ specified by the authorization server.</p>
 </td>
         </tr></table>
 
-### OpenIdToken {#OpenIdToken}
+### OpenIdToken  {#OpenIdToken data-text="OpenIdToken"}
 
 
-*Defined in [fuchsia.identity.tokens/token_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_types.fidl;l=39)*
+*Defined in [fuchsia.identity.tokens/token_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_types.fidl;l=37)*
 
 <p>An OpenID Connect ID Token.</p>
 
@@ -748,10 +750,10 @@ token does not have a fixed expiry time.</p>
 </td>
         </tr></table>
 
-### OpenIdUserInfo {#OpenIdUserInfo}
+### OpenIdUserInfo  {#OpenIdUserInfo data-text="OpenIdUserInfo"}
 
 
-*Defined in [fuchsia.identity.tokens/token_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_types.fidl;l=52)*
+*Defined in [fuchsia.identity.tokens/token_types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_types.fidl;l=50)*
 
 <p>The reponse from an OpenID Connect UserInfo endpoint.</p>
 
@@ -796,8 +798,8 @@ token does not have a fixed expiry time.</p>
 
 ## **UNIONS**
 
-### TokenManager_AddAccount_Result {#TokenManager_AddAccount_Result}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=65)*
+### TokenManager_AddAccount_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TokenManager_AddAccount_Result data-text="TokenManager_AddAccount_Result"}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=67)*
 
 
 <table>
@@ -815,8 +817,8 @@ token does not have a fixed expiry time.</p>
             <td></td>
         </tr></table>
 
-### TokenManager_DeleteAccount_Result {#TokenManager_DeleteAccount_Result}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=191)*
+### TokenManager_DeleteAccount_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TokenManager_DeleteAccount_Result data-text="TokenManager_DeleteAccount_Result"}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=208)*
 
 
 <table>
@@ -834,8 +836,8 @@ token does not have a fixed expiry time.</p>
             <td></td>
         </tr></table>
 
-### TokenManager_GetOauthAccessToken_Result {#TokenManager_GetOauthAccessToken_Result}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=123)*
+### TokenManager_GetOauthAccessToken_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TokenManager_GetOauthAccessToken_Result data-text="TokenManager_GetOauthAccessToken_Result"}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=130)*
 
 
 <table>
@@ -853,8 +855,8 @@ token does not have a fixed expiry time.</p>
             <td></td>
         </tr></table>
 
-### TokenManager_GetOpenIdToken_Result {#TokenManager_GetOpenIdToken_Result}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=165)*
+### TokenManager_GetOpenIdToken_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TokenManager_GetOpenIdToken_Result data-text="TokenManager_GetOpenIdToken_Result"}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=179)*
 
 
 <table>
@@ -872,8 +874,8 @@ token does not have a fixed expiry time.</p>
             <td></td>
         </tr></table>
 
-### TokenManager_GetOpenIdUserInfo_Result {#TokenManager_GetOpenIdUserInfo_Result}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=139)*
+### TokenManager_GetOpenIdUserInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TokenManager_GetOpenIdUserInfo_Result data-text="TokenManager_GetOpenIdUserInfo_Result"}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=150)*
 
 
 <table>
@@ -891,8 +893,8 @@ token does not have a fixed expiry time.</p>
             <td></td>
         </tr></table>
 
-### TokenManager_ListAccounts_Result {#TokenManager_ListAccounts_Result}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=42)*
+### TokenManager_ListAccounts_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TokenManager_ListAccounts_Result data-text="TokenManager_ListAccounts_Result"}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=41)*
 
 
 <table>
@@ -910,8 +912,8 @@ token does not have a fixed expiry time.</p>
             <td></td>
         </tr></table>
 
-### TokenManager_ListServiceProviders_Result {#TokenManager_ListServiceProviders_Result}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=32)*
+### TokenManager_ListServiceProviders_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TokenManager_ListServiceProviders_Result data-text="TokenManager_ListServiceProviders_Result"}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=30)*
 
 
 <table>
@@ -929,8 +931,8 @@ token does not have a fixed expiry time.</p>
             <td></td>
         </tr></table>
 
-### TokenManager_ReauthorizeAccount_Result {#TokenManager_ReauthorizeAccount_Result}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=86)*
+### TokenManager_ReauthorizeAccount_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TokenManager_ReauthorizeAccount_Result data-text="TokenManager_ReauthorizeAccount_Result"}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=92)*
 
 
 <table>
@@ -956,7 +958,7 @@ token does not have a fixed expiry time.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ACCOUNT_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=14">MAX_ACCOUNT_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=12">MAX_ACCOUNT_COUNT</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -966,7 +968,7 @@ provider for a single instance of TokenManager.</p>
 </td>
         </tr>
     <tr id="MAX_ACCOUNT_ID_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=9">MAX_ACCOUNT_ID_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=7">MAX_ACCOUNT_ID_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -975,7 +977,7 @@ provider for a single instance of TokenManager.</p>
 </td>
         </tr>
     <tr id="MAX_AUDIENCE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=38">MAX_AUDIENCE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=36">MAX_AUDIENCE_COUNT</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -984,7 +986,7 @@ provider for a single instance of TokenManager.</p>
 </td>
         </tr>
     <tr id="MAX_AUDIENCE_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=32">MAX_AUDIENCE_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=30">MAX_AUDIENCE_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -993,7 +995,7 @@ provider for a single instance of TokenManager.</p>
 </td>
         </tr>
     <tr id="MAX_CLIENT_ID_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=17">MAX_CLIENT_ID_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=15">MAX_CLIENT_ID_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -1002,7 +1004,7 @@ provider for a single instance of TokenManager.</p>
 </td>
         </tr>
     <tr id="MAX_SCOPE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=29">MAX_SCOPE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=27">MAX_SCOPE_COUNT</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1011,7 +1013,7 @@ provider for a single instance of TokenManager.</p>
 </td>
         </tr>
     <tr id="MAX_SCOPE_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=23">MAX_SCOPE_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=21">MAX_SCOPE_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -1020,7 +1022,7 @@ provider for a single instance of TokenManager.</p>
 </td>
         </tr>
     <tr id="MAX_SERVICE_PROVIDER_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=10">MAX_SERVICE_PROVIDER_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=8">MAX_SERVICE_PROVIDER_COUNT</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -1038,7 +1040,7 @@ can be simultaneously installed.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AccountId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=14">AccountId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=12">AccountId</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_ACCOUNT_ID_SIZE'>MAX_ACCOUNT_ID_SIZE</a></code>]</td>
             <td><p>An identifier for the account that a token is issued against, as specified
@@ -1046,25 +1048,25 @@ by the authorization server. Account identifiers are guaranteed to be unique
 within an auth provider type.</p>
 </td>
         </tr><tr id="Audience">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=35">Audience</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=33">Audience</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_AUDIENCE_SIZE'>MAX_AUDIENCE_SIZE</a></code>]</td>
             <td><p>An OpenID audience string.</p>
 </td>
         </tr><tr id="ClientId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=20">ClientId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=18">ClientId</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_CLIENT_ID_SIZE'>MAX_CLIENT_ID_SIZE</a></code>]</td>
             <td><p>An OAuth client ID string.</p>
 </td>
         </tr><tr id="Scope">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=26">Scope</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=24">Scope</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_SCOPE_SIZE'>MAX_SCOPE_SIZE</a></code>]</td>
             <td><p>An OAuth scope string.</p>
 </td>
         </tr><tr id="ServiceProvider">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=19">ServiceProvider</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=17">ServiceProvider</a></td>
             <td>
                 <code>string</code>[<code>256</code>]</td>
             <td><p>The primary domain name of the service provider used to authorize accounts.

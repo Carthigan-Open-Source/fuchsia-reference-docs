@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # banjo.examples.attributes
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### none_struct {#none_struct}
-*Defined in [banjo.examples.attributes/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/attributes.test.fidl;l=8)*
+### none_struct  {#none_struct data-text="none_struct"}
+*Defined in [banjo.examples.attributes/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/attributes.test.fidl;l=6)*
 
 
 
@@ -37,8 +39,8 @@
         </tr>
 </table>
 
-### packed_struct {#packed_struct}
-*Defined in [banjo.examples.attributes/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/attributes.test.fidl;l=15)*
+### packed_struct  {#packed_struct data-text="packed_struct"}
+*Defined in [banjo.examples.attributes/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/attributes.test.fidl;l=13)*
 
 
 
@@ -75,8 +77,8 @@
 
 ## **UNIONS**
 
-### none_union {#none_union}
-*Defined in [banjo.examples.attributes/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/attributes.test.fidl;l=21)*
+### none_union [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#none_union data-text="none_union"}
+*Defined in [banjo.examples.attributes/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/attributes.test.fidl;l=19)*
 
 
 <table>
@@ -100,8 +102,8 @@
             <td></td>
         </tr></table>
 
-### packed_union {#packed_union}
-*Defined in [banjo.examples.attributes/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/attributes.test.fidl;l=28)*
+### packed_union [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#packed_union data-text="packed_union"}
+*Defined in [banjo.examples.attributes/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/attributes.test.fidl;l=26)*
 
 
 <table>

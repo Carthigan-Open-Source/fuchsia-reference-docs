@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.bluetooth.avrcp
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## AbsoluteVolumeHandler {#AbsoluteVolumeHandler}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=31)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=36)*
 
 <p>Handler for absolute volume requests from a remote peer. See AVRCP v 1.6.2 section 6.13.2.
 Absolute volume is represented as a percentage using one byte with the most significant bit
@@ -17,13 +19,13 @@ two values.</p>
 
 <p>Returns the current volume immediately.</p>
 
-#### Request
+#### Request {#AbsoluteVolumeHandler.GetCurrentVolume_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#AbsoluteVolumeHandler.GetCurrentVolume_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -41,13 +43,13 @@ function, otherwise it should only return when the volume has been changed.
 Multiple outstanding <code>OnVolumeChanged</code> requests can be made - all outstanding calls will
 return when the volume has been changed.</p>
 
-#### Request
+#### Request {#AbsoluteVolumeHandler.OnVolumeChanged_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#AbsoluteVolumeHandler.OnVolumeChanged_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -63,7 +65,7 @@ return when the volume has been changed.</p>
 <code>requested_volume</code> is the requested volume by the peer.
 Returns the actual volume set locally by the handler.</p>
 
-#### Request
+#### Request {#AbsoluteVolumeHandler.SetVolume_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -74,7 +76,7 @@ Returns the actual volume set locally by the handler.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#AbsoluteVolumeHandler.SetVolume_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -85,7 +87,7 @@ Returns the actual volume set locally by the handler.</p>
         </tr></table>
 
 ## Controller {#Controller}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=53)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=66)*
 
 <p>Client wrapper for local controller (CT) -&gt; remote target (TG) AVCTP connections between devices.
 A client is high level construct and does not represent a connection with a device.
@@ -98,13 +100,13 @@ The actual connection may be opened on-demand after any command here is called.<
 May send either the GetElementAttributes or GetItemAttributes command depending on what
 is supported.</p>
 
-#### Request
+#### Request {#Controller.GetMediaAttributes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.GetMediaAttributes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -118,13 +120,13 @@ is supported.</p>
 
 <p>Returns the status of the currently playing media.</p>
 
-#### Request
+#### Request {#Controller.GetPlayStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.GetPlayStatus_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -140,7 +142,7 @@ is supported.</p>
 If no <code>attribute_ids</code> are provided, this method will query the TG for all valid
 attribute ID's, and return the currently set player application setting values.</p>
 
-#### Request
+#### Request {#Controller.GetPlayerApplicationSettings_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -151,7 +153,7 @@ attribute ID's, and return the currently set player application setting values.<
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.GetPlayerApplicationSettings_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -165,7 +167,7 @@ attribute ID's, and return the currently set player application setting values.<
 
 <p>Inform target of the controller's battery level.</p>
 
-#### Request
+#### Request {#Controller.InformBatteryStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -176,7 +178,7 @@ attribute ID's, and return the currently set player application setting values.<
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.InformBatteryStatus_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -190,7 +192,7 @@ attribute ID's, and return the currently set player application setting values.<
 
 <p>Call to acknowledge handling of a notification from <a class='link' href='#OnNotification'>OnNotification</a>.</p>
 
-#### Request
+#### Request {#Controller.NotifyNotificationHandled_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -210,7 +212,7 @@ notifications.</p>
 
 
 
-#### Response
+#### Response {#Controller.OnNotification_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -229,7 +231,7 @@ notifications.</p>
 
 <p>Send an AV\C passthrough key command. Sends both a key down and key up event.</p>
 
-#### Request
+#### Request {#Controller.SendCommand_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -240,7 +242,7 @@ notifications.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.SendCommand_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -256,7 +258,7 @@ notifications.</p>
 peer. Values can range from 0x00 to 0x7F (with 100% volume being 0x7F). You may not get a
 volume changed notification event from the remote peer as result of changing this.</p>
 
-#### Request
+#### Request {#Controller.SetAbsoluteVolume_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -267,7 +269,7 @@ volume changed notification event from the remote peer as result of changing thi
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.SetAbsoluteVolume_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -281,7 +283,7 @@ volume changed notification event from the remote peer as result of changing thi
 
 <p>Changes the addressed <code>player_id</code> on the target when multiple are supported.</p>
 
-#### Request
+#### Request {#Controller.SetAddressedPlayer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -292,7 +294,7 @@ volume changed notification event from the remote peer as result of changing thi
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.SetAddressedPlayer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -313,7 +315,7 @@ controller client would like to be notified of <code>TRACK_POS_CHANGED</code> ev
 is best effort and not a guarantee and events may arrive more frequently or less frequently
 than requested.</p>
 
-#### Request
+#### Request {#Controller.SetNotificationFilter_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -339,7 +341,7 @@ Settings provided in the <code>requested_settings</code> that are unsupported or
 will not be set; the returned <code>set_settings</code> will include only the settings
 that were successfully set on the remote target.</p>
 
-#### Request
+#### Request {#Controller.SetPlayerApplicationSettings_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -350,7 +352,7 @@ that were successfully set on the remote target.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.SetPlayerApplicationSettings_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -361,7 +363,7 @@ that were successfully set on the remote target.</p>
         </tr></table>
 
 ## PeerManager {#PeerManager}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=12)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=10)*
 
 
 ### GetControllerForTarget {#PeerManager.GetControllerForTarget}
@@ -369,7 +371,7 @@ that were successfully set on the remote target.</p>
 <p>Returns a controller client to a remote target (TG) service at the peer specified by
 <code>peer_id</code>.</p>
 
-#### Request
+#### Request {#PeerManager.GetControllerForTarget_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -385,7 +387,7 @@ that were successfully set on the remote target.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#PeerManager.GetControllerForTarget_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -400,7 +402,7 @@ that were successfully set on the remote target.</p>
 <p>Sets an implementation of target handler that will vend delegates for each incoming
 remote TG -&gt; local CT connections to handle the commands being sent by the remote TG.</p>
 
-#### Request
+#### Request {#PeerManager.RegisterTargetHandler_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -411,7 +413,7 @@ remote TG -&gt; local CT connections to handle the commands being sent by the re
         </tr></table>
 
 
-#### Response
+#### Response {#PeerManager.RegisterTargetHandler_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -427,7 +429,7 @@ remote TG -&gt; local CT connections to handle the commands being sent by the re
 If a second handler is registered it will be dropped and an error will
 be returned.</p>
 
-#### Request
+#### Request {#PeerManager.SetAbsoluteVolumeHandler_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -438,7 +440,7 @@ be returned.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#PeerManager.SetAbsoluteVolumeHandler_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -449,7 +451,7 @@ be returned.</p>
         </tr></table>
 
 ## TargetHandler {#TargetHandler}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=10)*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=8)*
 
 <p>Client wrapper for the local target.
 A client is a high level construct and does not represent a connection with a device.</p>
@@ -458,13 +460,13 @@ A client is a high level construct and does not represent a connection with a de
 
 <p>Returns the event notification ids that are supported by the TG.</p>
 
-#### Request
+#### Request {#TargetHandler.GetEventsSupported_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TargetHandler.GetEventsSupported_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -480,13 +482,13 @@ A client is a high level construct and does not represent a connection with a de
 May send either the GetElementAttributes or GetItemAttributes command depending on what
 is supported.</p>
 
-#### Request
+#### Request {#TargetHandler.GetMediaAttributes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TargetHandler.GetMediaAttributes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -500,13 +502,13 @@ is supported.</p>
 
 <p>Returns a list of media player information about the players on the target.</p>
 
-#### Request
+#### Request {#TargetHandler.GetMediaPlayerItems_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TargetHandler.GetMediaPlayerItems_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -520,7 +522,7 @@ is supported.</p>
 
 <p>Returns the current value for the notification specified by <code>event_id</code>.</p>
 
-#### Request
+#### Request {#TargetHandler.GetNotification_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -531,7 +533,7 @@ is supported.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TargetHandler.GetNotification_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -545,13 +547,13 @@ is supported.</p>
 
 <p>Returns the status of the currently playing media.</p>
 
-#### Request
+#### Request {#TargetHandler.GetPlayStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TargetHandler.GetPlayStatus_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -567,7 +569,7 @@ is supported.</p>
 If no <code>attribute_ids</code> are provided, this method will query the TG for all valid
 attribute ID's, and return the currently set player application setting values.</p>
 
-#### Request
+#### Request {#TargetHandler.GetPlayerApplicationSettings_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -578,7 +580,7 @@ attribute ID's, and return the currently set player application setting values.<
         </tr></table>
 
 
-#### Response
+#### Response {#TargetHandler.GetPlayerApplicationSettings_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -593,13 +595,13 @@ attribute ID's, and return the currently set player application setting values.<
 <p>Request the target device to provide all the target supported player application
 setting attributes.</p>
 
-#### Request
+#### Request {#TargetHandler.ListPlayerApplicationSettingAttributes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TargetHandler.ListPlayerApplicationSettingAttributes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -615,7 +617,7 @@ setting attributes.</p>
 If <code>key_pressed</code>, then the AV\C passthrough command shall be interpreted as a key
 press down event. Otherwise, the command shall be interpreted as a key release event.</p>
 
-#### Request
+#### Request {#TargetHandler.SendCommand_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -631,7 +633,7 @@ press down event. Otherwise, the command shall be interpreted as a key release e
         </tr></table>
 
 
-#### Response
+#### Response {#TargetHandler.SendCommand_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -645,7 +647,7 @@ press down event. Otherwise, the command shall be interpreted as a key release e
 
 <p>Changes the addressed <code>player_id</code> on the target when multiple are supported.</p>
 
-#### Request
+#### Request {#TargetHandler.SetAddressedPlayer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -656,7 +658,7 @@ press down event. Otherwise, the command shall be interpreted as a key release e
         </tr></table>
 
 
-#### Response
+#### Response {#TargetHandler.SetAddressedPlayer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -676,7 +678,7 @@ will not be set; and <code>SetPlayerApplicationSettings</code> will not return a
 Instead, the returned <code>set_settings</code> will include only the settings that were
 successfully set on the remote target.</p>
 
-#### Request
+#### Request {#TargetHandler.SetPlayerApplicationSettings_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -687,7 +689,7 @@ successfully set on the remote target.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TargetHandler.SetPlayerApplicationSettings_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -705,7 +707,7 @@ A changed value refers to any value that is different than the input parameter
 <code>WatchNotification</code> will not respond until the Notification value associated
 with <code>event_id</code> has changed from the <code>current</code> Notification.</p>
 
-#### Request
+#### Request {#TargetHandler.WatchNotification_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -726,7 +728,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
         </tr></table>
 
 
-#### Response
+#### Response {#TargetHandler.WatchNotification_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -740,8 +742,8 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 
 ## **STRUCTS**
 
-### AddressedPlayerId {#AddressedPlayerId}
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=52)*
+### AddressedPlayerId  {#AddressedPlayerId data-text="AddressedPlayerId"}
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=50)*
 
 <p>The <code>AddressedPlayerId</code> is a unique identifier, assigned by AVRCP, for a media player.
 This ID is only used for AVRCP purposes, and should not be interpreted as an
@@ -760,8 +762,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
         </tr>
 </table>
 
-### Controller_GetMediaAttributes_Response {#Controller_GetMediaAttributes_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=72)*
+### Controller_GetMediaAttributes_Response  {#Controller_GetMediaAttributes_Response data-text="Controller_GetMediaAttributes_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=91)*
 
 
 
@@ -776,8 +778,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
         </tr>
 </table>
 
-### Controller_GetPlayStatus_Response {#Controller_GetPlayStatus_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=75)*
+### Controller_GetPlayStatus_Response  {#Controller_GetPlayStatus_Response data-text="Controller_GetPlayStatus_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=96)*
 
 
 
@@ -792,8 +794,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
         </tr>
 </table>
 
-### Controller_GetPlayerApplicationSettings_Response {#Controller_GetPlayerApplicationSettings_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=58)*
+### Controller_GetPlayerApplicationSettings_Response  {#Controller_GetPlayerApplicationSettings_Response data-text="Controller_GetPlayerApplicationSettings_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=72)*
 
 
 
@@ -808,8 +810,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
         </tr>
 </table>
 
-### Controller_InformBatteryStatus_Response {#Controller_InformBatteryStatus_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=83)*
+### Controller_InformBatteryStatus_Response  {#Controller_InformBatteryStatus_Response data-text="Controller_InformBatteryStatus_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=112)*
 
 
 
@@ -817,8 +819,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Controller_SendCommand_Response {#Controller_SendCommand_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=113)*
+### Controller_SendCommand_Response  {#Controller_SendCommand_Response data-text="Controller_SendCommand_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=152)*
 
 
 
@@ -826,8 +828,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Controller_SetAbsoluteVolume_Response {#Controller_SetAbsoluteVolume_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=80)*
+### Controller_SetAbsoluteVolume_Response  {#Controller_SetAbsoluteVolume_Response data-text="Controller_SetAbsoluteVolume_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=105)*
 
 
 
@@ -842,8 +844,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
         </tr>
 </table>
 
-### Controller_SetAddressedPlayer_Response {#Controller_SetAddressedPlayer_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=110)*
+### Controller_SetAddressedPlayer_Response  {#Controller_SetAddressedPlayer_Response data-text="Controller_SetAddressedPlayer_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=147)*
 
 
 
@@ -851,8 +853,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Controller_SetPlayerApplicationSettings_Response {#Controller_SetPlayerApplicationSettings_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=67)*
+### Controller_SetPlayerApplicationSettings_Response  {#Controller_SetPlayerApplicationSettings_Response data-text="Controller_SetPlayerApplicationSettings_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=84)*
 
 
 
@@ -867,8 +869,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
         </tr>
 </table>
 
-### CustomAttributeValue {#CustomAttributeValue}
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=225)*
+### CustomAttributeValue  {#CustomAttributeValue data-text="CustomAttributeValue"}
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=223)*
 
 <p>The custom attribute value and its description.</p>
 
@@ -891,8 +893,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
         </tr>
 </table>
 
-### PeerManager_GetControllerForTarget_Response {#PeerManager_GetControllerForTarget_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=15)*
+### PeerManager_GetControllerForTarget_Response  {#PeerManager_GetControllerForTarget_Response data-text="PeerManager_GetControllerForTarget_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=16)*
 
 
 
@@ -900,8 +902,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### PeerManager_RegisterTargetHandler_Response {#PeerManager_RegisterTargetHandler_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=24)*
+### PeerManager_RegisterTargetHandler_Response  {#PeerManager_RegisterTargetHandler_Response data-text="PeerManager_RegisterTargetHandler_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=29)*
 
 
 
@@ -909,8 +911,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### PeerManager_SetAbsoluteVolumeHandler_Response {#PeerManager_SetAbsoluteVolumeHandler_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=20)*
+### PeerManager_SetAbsoluteVolumeHandler_Response  {#PeerManager_SetAbsoluteVolumeHandler_Response data-text="PeerManager_SetAbsoluteVolumeHandler_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=23)*
 
 
 
@@ -918,8 +920,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### TargetHandler_GetEventsSupported_Response {#TargetHandler_GetEventsSupported_Response}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=13)*
+### TargetHandler_GetEventsSupported_Response  {#TargetHandler_GetEventsSupported_Response data-text="TargetHandler_GetEventsSupported_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=10)*
 
 
 
@@ -934,8 +936,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
         </tr>
 </table>
 
-### TargetHandler_GetMediaAttributes_Response {#TargetHandler_GetMediaAttributes_Response}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=18)*
+### TargetHandler_GetMediaAttributes_Response  {#TargetHandler_GetMediaAttributes_Response data-text="TargetHandler_GetMediaAttributes_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=17)*
 
 
 
@@ -950,8 +952,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
         </tr>
 </table>
 
-### TargetHandler_GetMediaPlayerItems_Response {#TargetHandler_GetMediaPlayerItems_Response}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=64)*
+### TargetHandler_GetMediaPlayerItems_Response  {#TargetHandler_GetMediaPlayerItems_Response data-text="TargetHandler_GetMediaPlayerItems_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=88)*
 
 
 
@@ -966,8 +968,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
         </tr>
 </table>
 
-### TargetHandler_GetNotification_Response {#TargetHandler_GetNotification_Response}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=50)*
+### TargetHandler_GetNotification_Response  {#TargetHandler_GetNotification_Response data-text="TargetHandler_GetNotification_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=65)*
 
 
 
@@ -982,8 +984,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
         </tr>
 </table>
 
-### TargetHandler_GetPlayStatus_Response {#TargetHandler_GetPlayStatus_Response}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=21)*
+### TargetHandler_GetPlayStatus_Response  {#TargetHandler_GetPlayStatus_Response data-text="TargetHandler_GetPlayStatus_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=22)*
 
 
 
@@ -998,8 +1000,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
         </tr>
 </table>
 
-### TargetHandler_GetPlayerApplicationSettings_Response {#TargetHandler_GetPlayerApplicationSettings_Response}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=37)*
+### TargetHandler_GetPlayerApplicationSettings_Response  {#TargetHandler_GetPlayerApplicationSettings_Response data-text="TargetHandler_GetPlayerApplicationSettings_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=45)*
 
 
 
@@ -1014,8 +1016,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
         </tr>
 </table>
 
-### TargetHandler_ListPlayerApplicationSettingAttributes_Response {#TargetHandler_ListPlayerApplicationSettingAttributes_Response}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=31)*
+### TargetHandler_ListPlayerApplicationSettingAttributes_Response  {#TargetHandler_ListPlayerApplicationSettingAttributes_Response data-text="TargetHandler_ListPlayerApplicationSettingAttributes_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=36)*
 
 
 
@@ -1030,8 +1032,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
         </tr>
 </table>
 
-### TargetHandler_SendCommand_Response {#TargetHandler_SendCommand_Response}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=26)*
+### TargetHandler_SendCommand_Response  {#TargetHandler_SendCommand_Response data-text="TargetHandler_SendCommand_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=32)*
 
 
 
@@ -1039,8 +1041,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### TargetHandler_SetAddressedPlayer_Response {#TargetHandler_SetAddressedPlayer_Response}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=61)*
+### TargetHandler_SetAddressedPlayer_Response  {#TargetHandler_SetAddressedPlayer_Response data-text="TargetHandler_SetAddressedPlayer_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=85)*
 
 
 
@@ -1048,8 +1050,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### TargetHandler_SetPlayerApplicationSettings_Response {#TargetHandler_SetPlayerApplicationSettings_Response}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=47)*
+### TargetHandler_SetPlayerApplicationSettings_Response  {#TargetHandler_SetPlayerApplicationSettings_Response data-text="TargetHandler_SetPlayerApplicationSettings_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=58)*
 
 
 
@@ -1064,8 +1066,8 @@ identification created, assigned, or used by MediaSession or any other API surfa
         </tr>
 </table>
 
-### TargetHandler_WatchNotification_Response {#TargetHandler_WatchNotification_Response}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=58)*
+### TargetHandler_WatchNotification_Response  {#TargetHandler_WatchNotification_Response data-text="TargetHandler_WatchNotification_Response"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=78)*
 
 
 
@@ -1084,10 +1086,10 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 ## **ENUMS**
 
-### AvcPanelCommand {#AvcPanelCommand}
+### AvcPanelCommand [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AvcPanelCommand}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=349)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=347)*
 
 <p>Defined by AV\C Panel specification.</p>
 
@@ -1331,10 +1333,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### BatteryStatus {#BatteryStatus}
+### BatteryStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BatteryStatus}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=166)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=164)*
 
 <p>Defined by AVRCP 1.6.2 section 6.7.2 (RegisterNotification).
 Format for <code>EVENT_BATT_STATUS_CHANGED</code>.
@@ -1368,10 +1370,10 @@ Same encoding also defined by 6.5.8 (InformBatteryStatusOfCT).</p>
             <td></td>
         </tr></table>
 
-### ControllerError {#ControllerError}
+### ControllerError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ControllerError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=13)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=11)*
 
 <p>Status codes for commands sent as the controller.</p>
 
@@ -1423,10 +1425,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Equalizer {#Equalizer}
+### Equalizer [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Equalizer}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=198)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=196)*
 
 <p>Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
 
@@ -1442,10 +1444,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### NotificationEvent {#NotificationEvent}
+### NotificationEvent [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#NotificationEvent}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=63)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=61)*
 
 <p>Defined by AVRCP 1.6.2 section 6.7.2 (RegisterNotification) and Appendix H.
 Style note: named exactly as they are in the specification with the &quot;EVENT_&quot; prefix.</p>
@@ -1506,10 +1508,10 @@ Style note: named exactly as they are in the specification with the &quot;EVENT_
             <td></td>
         </tr></table>
 
-### PlaybackStatus {#PlaybackStatus}
+### PlaybackStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PlaybackStatus}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=154)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=152)*
 
 <p>Defined by AVRCP 1.6.2 section 6.7.2 (RegisterNotification).
 Format for <code>EVENT_PLAYBACK_STATUS_CHANGED</code>.</p>
@@ -1542,10 +1544,10 @@ Format for <code>EVENT_PLAYBACK_STATUS_CHANGED</code>.</p>
             <td></td>
         </tr></table>
 
-### PlayerApplicationSettingAttributeId {#PlayerApplicationSettingAttributeId}
+### PlayerApplicationSettingAttributeId [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PlayerApplicationSettingAttributeId}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=217)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=215)*
 
 <p>0x80 - 0xFF is reserved for custom player application settings.
 Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
@@ -1570,10 +1572,10 @@ Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
             <td></td>
         </tr></table>
 
-### RepeatStatusMode {#RepeatStatusMode}
+### RepeatStatusMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RepeatStatusMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=176)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=174)*
 
 <p>Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
 
@@ -1597,10 +1599,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### ScanMode {#ScanMode}
+### ScanMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ScanMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=191)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=189)*
 
 <p>Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
 
@@ -1620,10 +1622,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### ShuffleMode {#ShuffleMode}
+### ShuffleMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ShuffleMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=184)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=182)*
 
 <p>Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
 
@@ -1643,10 +1645,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### SystemStatus {#SystemStatus}
+### SystemStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SystemStatus}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=146)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=144)*
 
 <p>Defined by AVRCP 1.6.2 section 6.7.2 (RegisterNotification).
 Format for <code>EVENT_SYSTEM_STATUS_CHANGED</code>.</p>
@@ -1667,10 +1669,10 @@ Format for <code>EVENT_SYSTEM_STATUS_CHANGED</code>.</p>
             <td></td>
         </tr></table>
 
-### TargetAvcError {#TargetAvcError}
+### TargetAvcError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TargetAvcError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=36)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=34)*
 
 <p>Status codes for AVRCP specific AV/C commands.
 Defined in AVRCP 1.6.2 section 6.15.3, Table 6.49.
@@ -1712,10 +1714,10 @@ Style note: named exactly as they are in Table 6.49 with the &quot;REJECTED_&quo
             <td></td>
         </tr></table>
 
-### TargetPassthroughError {#TargetPassthroughError}
+### TargetPassthroughError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TargetPassthroughError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=28)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=26)*
 
 <p>Status codes for passthrough responses received from the target.</p>
 
@@ -1735,10 +1737,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### CustomPlayerApplicationSetting {#CustomPlayerApplicationSetting}
+### CustomPlayerApplicationSetting  {#CustomPlayerApplicationSetting data-text="CustomPlayerApplicationSetting"}
 
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=232)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=230)*
 
 <p>Specification allowed player application settings.
 Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
@@ -1781,10 +1783,10 @@ defined in AVRCP 1.6.2 Appendix F.</p>
 </td>
         </tr></table>
 
-### MediaAttributes {#MediaAttributes}
+### MediaAttributes  {#MediaAttributes data-text="MediaAttributes"}
 
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=270)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=268)*
 
 <p>Defined by AVRCP 1.6.2 Appendix E (media attributes).</p>
 
@@ -1849,10 +1851,10 @@ defined in AVRCP 1.6.2 Appendix F.</p>
 </td>
         </tr></table>
 
-### MediaPlayerItem {#MediaPlayerItem}
+### MediaPlayerItem  {#MediaPlayerItem data-text="MediaPlayerItem"}
 
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=336)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=334)*
 
 <p>Response data for the browseable items associated with a media player.
 Defined by AVRCP 1.6.2 section 6.10.2.1.</p>
@@ -1897,10 +1899,10 @@ Defined by AVRCP 1.6.2 section 6.10.2.1.</p>
             <td></td>
         </tr></table>
 
-### Notification {#Notification}
+### Notification  {#Notification data-text="Notification"}
 
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=115)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=113)*
 
 <p>Event data from incoming target notifications.
 Defined by AVRCP 1.6.2 Sec 6.7.2.</p>
@@ -1982,10 +1984,10 @@ Defined by AVRCP 1.6.2 Sec 6.7.2.</p>
 </td>
         </tr></table>
 
-### PlayStatus {#PlayStatus}
+### PlayStatus  {#PlayStatus data-text="PlayStatus"}
 
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=290)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=288)*
 
 <p>Status of currently playing media on the TG.
 Defined by AVRCP 1.6.2 section 6.7.1, Table 6.29.</p>
@@ -2022,10 +2024,10 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 </td>
         </tr></table>
 
-### PlayerApplicationSettings {#PlayerApplicationSettings}
+### PlayerApplicationSettings  {#PlayerApplicationSettings data-text="PlayerApplicationSettings"}
 
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=248)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=246)*
 
 <p>Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
 
@@ -2078,8 +2080,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 ## **UNIONS**
 
-### Controller_GetMediaAttributes_Result {#Controller_GetMediaAttributes_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=72)*
+### Controller_GetMediaAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_GetMediaAttributes_Result data-text="Controller_GetMediaAttributes_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=91)*
 
 
 <table>
@@ -2097,8 +2099,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### Controller_GetPlayStatus_Result {#Controller_GetPlayStatus_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=75)*
+### Controller_GetPlayStatus_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_GetPlayStatus_Result data-text="Controller_GetPlayStatus_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=96)*
 
 
 <table>
@@ -2116,8 +2118,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### Controller_GetPlayerApplicationSettings_Result {#Controller_GetPlayerApplicationSettings_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=58)*
+### Controller_GetPlayerApplicationSettings_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_GetPlayerApplicationSettings_Result data-text="Controller_GetPlayerApplicationSettings_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=72)*
 
 
 <table>
@@ -2135,8 +2137,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### Controller_InformBatteryStatus_Result {#Controller_InformBatteryStatus_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=83)*
+### Controller_InformBatteryStatus_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_InformBatteryStatus_Result data-text="Controller_InformBatteryStatus_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=112)*
 
 
 <table>
@@ -2154,8 +2156,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### Controller_SendCommand_Result {#Controller_SendCommand_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=113)*
+### Controller_SendCommand_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_SendCommand_Result data-text="Controller_SendCommand_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=152)*
 
 
 <table>
@@ -2173,8 +2175,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### Controller_SetAbsoluteVolume_Result {#Controller_SetAbsoluteVolume_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=80)*
+### Controller_SetAbsoluteVolume_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_SetAbsoluteVolume_Result data-text="Controller_SetAbsoluteVolume_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=105)*
 
 
 <table>
@@ -2192,8 +2194,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### Controller_SetAddressedPlayer_Result {#Controller_SetAddressedPlayer_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=110)*
+### Controller_SetAddressedPlayer_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_SetAddressedPlayer_Result data-text="Controller_SetAddressedPlayer_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=147)*
 
 
 <table>
@@ -2211,8 +2213,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### Controller_SetPlayerApplicationSettings_Result {#Controller_SetPlayerApplicationSettings_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=67)*
+### Controller_SetPlayerApplicationSettings_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_SetPlayerApplicationSettings_Result data-text="Controller_SetPlayerApplicationSettings_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=84)*
 
 
 <table>
@@ -2230,8 +2232,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### PeerManager_GetControllerForTarget_Result {#PeerManager_GetControllerForTarget_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=15)*
+### PeerManager_GetControllerForTarget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PeerManager_GetControllerForTarget_Result data-text="PeerManager_GetControllerForTarget_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=16)*
 
 
 <table>
@@ -2249,8 +2251,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### PeerManager_RegisterTargetHandler_Result {#PeerManager_RegisterTargetHandler_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=24)*
+### PeerManager_RegisterTargetHandler_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PeerManager_RegisterTargetHandler_Result data-text="PeerManager_RegisterTargetHandler_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=29)*
 
 
 <table>
@@ -2268,8 +2270,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### PeerManager_SetAbsoluteVolumeHandler_Result {#PeerManager_SetAbsoluteVolumeHandler_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=20)*
+### PeerManager_SetAbsoluteVolumeHandler_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PeerManager_SetAbsoluteVolumeHandler_Result data-text="PeerManager_SetAbsoluteVolumeHandler_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=23)*
 
 
 <table>
@@ -2287,8 +2289,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### TargetHandler_GetEventsSupported_Result {#TargetHandler_GetEventsSupported_Result}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=13)*
+### TargetHandler_GetEventsSupported_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetHandler_GetEventsSupported_Result data-text="TargetHandler_GetEventsSupported_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=10)*
 
 
 <table>
@@ -2306,8 +2308,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### TargetHandler_GetMediaAttributes_Result {#TargetHandler_GetMediaAttributes_Result}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=18)*
+### TargetHandler_GetMediaAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetHandler_GetMediaAttributes_Result data-text="TargetHandler_GetMediaAttributes_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=17)*
 
 
 <table>
@@ -2325,8 +2327,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### TargetHandler_GetMediaPlayerItems_Result {#TargetHandler_GetMediaPlayerItems_Result}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=64)*
+### TargetHandler_GetMediaPlayerItems_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetHandler_GetMediaPlayerItems_Result data-text="TargetHandler_GetMediaPlayerItems_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=88)*
 
 
 <table>
@@ -2344,8 +2346,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### TargetHandler_GetNotification_Result {#TargetHandler_GetNotification_Result}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=50)*
+### TargetHandler_GetNotification_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetHandler_GetNotification_Result data-text="TargetHandler_GetNotification_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=65)*
 
 
 <table>
@@ -2363,8 +2365,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### TargetHandler_GetPlayStatus_Result {#TargetHandler_GetPlayStatus_Result}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=21)*
+### TargetHandler_GetPlayStatus_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetHandler_GetPlayStatus_Result data-text="TargetHandler_GetPlayStatus_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=22)*
 
 
 <table>
@@ -2382,8 +2384,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### TargetHandler_GetPlayerApplicationSettings_Result {#TargetHandler_GetPlayerApplicationSettings_Result}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=37)*
+### TargetHandler_GetPlayerApplicationSettings_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetHandler_GetPlayerApplicationSettings_Result data-text="TargetHandler_GetPlayerApplicationSettings_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=45)*
 
 
 <table>
@@ -2401,8 +2403,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### TargetHandler_ListPlayerApplicationSettingAttributes_Result {#TargetHandler_ListPlayerApplicationSettingAttributes_Result}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=31)*
+### TargetHandler_ListPlayerApplicationSettingAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetHandler_ListPlayerApplicationSettingAttributes_Result data-text="TargetHandler_ListPlayerApplicationSettingAttributes_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=36)*
 
 
 <table>
@@ -2420,8 +2422,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### TargetHandler_SendCommand_Result {#TargetHandler_SendCommand_Result}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=26)*
+### TargetHandler_SendCommand_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetHandler_SendCommand_Result data-text="TargetHandler_SendCommand_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=32)*
 
 
 <table>
@@ -2439,8 +2441,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### TargetHandler_SetAddressedPlayer_Result {#TargetHandler_SetAddressedPlayer_Result}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=61)*
+### TargetHandler_SetAddressedPlayer_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetHandler_SetAddressedPlayer_Result data-text="TargetHandler_SetAddressedPlayer_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=85)*
 
 
 <table>
@@ -2458,8 +2460,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### TargetHandler_SetPlayerApplicationSettings_Result {#TargetHandler_SetPlayerApplicationSettings_Result}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=47)*
+### TargetHandler_SetPlayerApplicationSettings_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetHandler_SetPlayerApplicationSettings_Result data-text="TargetHandler_SetPlayerApplicationSettings_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=58)*
 
 
 <table>
@@ -2477,8 +2479,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
-### TargetHandler_WatchNotification_Result {#TargetHandler_WatchNotification_Result}
-*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=58)*
+### TargetHandler_WatchNotification_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetHandler_WatchNotification_Result data-text="TargetHandler_WatchNotification_Result"}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=78)*
 
 
 <table>
@@ -2500,10 +2502,10 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 ## **BITS**
 
-### MajorPlayerType {#MajorPlayerType}
+### MajorPlayerType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MajorPlayerType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=312)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=310)*
 
 <p>The Major Player Type associated with a media player.
 Defined by AVRCP 1.6.2 section 6.10.2.1.</p>
@@ -2528,10 +2530,10 @@ Defined by AVRCP 1.6.2 section 6.10.2.1.</p>
             <td></td>
         </tr></table>
 
-### Notifications {#Notifications}
+### Notifications [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Notifications}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=80)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=78)*
 
 <p>Change notifications that a controller client can register.</p>
 
@@ -2584,10 +2586,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### PlayerSubType {#PlayerSubType}
+### PlayerSubType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PlayerSubType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=326)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=324)*
 
 <p>The Player Sub Type associated with a media player.
 Defined by AVRCP 1.6.2 section 6.10.2.1.</p>
@@ -2610,7 +2612,7 @@ Defined by AVRCP 1.6.2 section 6.10.2.1.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ATTRIBUTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=213">MAX_ATTRIBUTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=211">MAX_ATTRIBUTES</a></td>
             <td>
                     <code>131</code>
                 </td>
@@ -2620,7 +2622,7 @@ defined attributes, <code>PlayerApplicationSettingAttributeId</code>. 4 + 127 = 
 </td>
         </tr>
     <tr id="MAX_ATTRIBUTE_VALUES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=209">MAX_ATTRIBUTE_VALUES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=207">MAX_ATTRIBUTE_VALUES</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -2630,7 +2632,7 @@ Defined by AVRCP 1.6.2 Sec 6.5.2</p>
 </td>
         </tr>
     <tr id="MAX_ATTRIBUTE_VALUE_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=267">MAX_ATTRIBUTE_VALUE_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=265">MAX_ATTRIBUTE_VALUE_LENGTH</a></td>
             <td>
                     <code>65535</code>
                 </td>
@@ -2640,7 +2642,7 @@ Defined by AVRCP 1.6.2 Sec 6.6.1.</p>
 </td>
         </tr>
     <tr id="MAX_CUSTOM_ATTRIBUTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=205">MAX_CUSTOM_ATTRIBUTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=203">MAX_CUSTOM_ATTRIBUTES</a></td>
             <td>
                     <code>127</code>
                 </td>
@@ -2650,7 +2652,7 @@ Defined by AVRCP 1.6.2 Appendix F.</p>
 </td>
         </tr>
     <tr id="MAX_MEDIA_PLAYER_ITEMS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=308">MAX_MEDIA_PLAYER_ITEMS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=306">MAX_MEDIA_PLAYER_ITEMS</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -2662,7 +2664,7 @@ AVRCP 1.6.2, Section 6.10.4.2.2 defines the <code>Number of Items</code> paramet
 </td>
         </tr>
     <tr id="MAX_NOTIFICATIONS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=59">MAX_NOTIFICATIONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl;l=57">MAX_NOTIFICATIONS</a></td>
             <td>
                     <code>255</code>
                 </td>

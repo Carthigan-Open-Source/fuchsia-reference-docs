@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.recovery
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## FactoryReset {#FactoryReset}
-*Defined in [fuchsia.recovery/factory_reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.recovery/factory_reset.fidl;l=12)*
+*Defined in [fuchsia.recovery/factory_reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.recovery/factory_reset.fidl;l=10)*
 
 <p>A protocol for intitiating a factory reset.</p>
 
@@ -15,13 +17,13 @@
 <p>Request an immediate factory reset. If unsuccessful will return an
 error.</p>
 
-#### Request
+#### Request {#FactoryReset.Reset_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#FactoryReset.Reset_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

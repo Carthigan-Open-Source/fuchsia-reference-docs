@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.netemul.sandbox
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Sandbox {#Sandbox}
-*Defined in [fuchsia.netemul.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/sandbox.fidl;l=22)*
+*Defined in [fuchsia.netemul.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/sandbox.fidl;l=20)*
 
 <p>Every connection to <code>Sandbox</code> represents a self-contained
 context where ManagedEnvironments can be created. The
@@ -22,7 +24,7 @@ components created within them will be terminated.</p>
 
 <p>Creates a new empty environment <code>root_env</code> configured by <code>options</code>.</p>
 
-#### Request
+#### Request {#Sandbox.CreateEnvironment_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,7 +45,7 @@ components created within them will be terminated.</p>
 
 <p>Gets this sandbox's NetworkContext.</p>
 
-#### Request
+#### Request {#Sandbox.GetNetworkContext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -59,7 +61,7 @@ components created within them will be terminated.</p>
 
 <p>Gets this sandbox's SyncManager.</p>
 
-#### Request
+#### Request {#Sandbox.GetSyncManager_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

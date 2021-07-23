@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.testing.runner
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## TestRunner {#TestRunner}
-*Defined in [fuchsia.testing.runner/test_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.testing.runner/test_runner.fidl;l=21)*
+*Defined in [fuchsia.testing.runner/test_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.testing.runner/test_runner.fidl;l=19)*
 
 <p>This service is included in the Environment of multi-process tests
 that are launched by the test runner harness. Test processes can connect to
@@ -22,13 +24,13 @@ service will assume that the connection broke due to the test crashing.
 The test runner will send a reply back as an acknowledgement when it starts
 processing this method.</p>
 
-#### Request
+#### Request {#TestRunner.Done_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TestRunner.Done_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -40,7 +42,7 @@ message. May be called multiple times. When <code>Teardown()</code> is called, t
 test program ends as a failure.</p>
 <p><code>Fail()</code> is deprecated in favor of <code>ReportResult</code>.</p>
 
-#### Request
+#### Request {#TestRunner.Fail_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -56,7 +58,7 @@ test program ends as a failure.</p>
 
 <p>Tells the test runner how to identify this test program.</p>
 
-#### Request
+#### Request {#TestRunner.Identify_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -67,7 +69,7 @@ test program ends as a failure.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TestRunner.Identify_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -76,7 +78,7 @@ test program ends as a failure.</p>
 
 <p>Signals that a test point has been passed.</p>
 
-#### Request
+#### Request {#TestRunner.PassTestPoint_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -88,7 +90,7 @@ test program ends as a failure.</p>
 <p>Tells the test runner that a paritcular test case finished. May be called
 multiple times.</p>
 
-#### Request
+#### Request {#TestRunner.ReportResult_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -104,7 +106,7 @@ multiple times.</p>
 
 <p>Declare how many test points this test is expected to pass to complete.</p>
 
-#### Request
+#### Request {#TestRunner.SetTestPointCount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -124,13 +126,13 @@ ever called, or if <code>ReportResult()</code> was ever called where <code>faile
 Otherwise the test will be declared successful. The test runner will send a
 reply back as an acknowledgement when it starts processing this method.</p>
 
-#### Request
+#### Request {#TestRunner.Teardown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TestRunner.Teardown_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -141,7 +143,7 @@ reply back as an acknowledgement when it starts processing this method.</p>
 specified. If it is not killed that is a failure. A test that calls this
 should not call <code>Done()</code> or <code>Teardown()</code>.</p>
 
-#### Request
+#### Request {#TestRunner.WillTerminate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -154,7 +156,7 @@ should not call <code>Done()</code> or <code>Teardown()</code>.</p>
 
 
 ## TestRunnerStore {#TestRunnerStore}
-*Defined in [fuchsia.testing.runner/test_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.testing.runner/test_runner.fidl;l=80)*
+*Defined in [fuchsia.testing.runner/test_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.testing.runner/test_runner.fidl;l=88)*
 
 <p>This service is included in the Environment of the test runner
 harness, along with TestRunner. This service represents a producer-consumer
@@ -177,7 +179,7 @@ assert that it was able to connect to the right agent.</p>
 are no values queued for key, this method will not return until one has
 been Put().</p>
 
-#### Request
+#### Request {#TestRunnerStore.Get_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -188,7 +190,7 @@ been Put().</p>
         </tr></table>
 
 
-#### Response
+#### Response {#TestRunnerStore.Get_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -203,7 +205,7 @@ been Put().</p>
 <p>This will store <code>key</code> with value <code>value</code> and respond back. Subsequent
 Put()s to <code>key</code> are queued up until they are read by a <code>Get()</code>.</p>
 
-#### Request
+#### Request {#TestRunnerStore.Put_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -219,7 +221,7 @@ Put()s to <code>key</code> are queued up until they are read by a <code>Get()</c
         </tr></table>
 
 
-#### Response
+#### Response {#TestRunnerStore.Put_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -228,8 +230,8 @@ Put()s to <code>key</code> are queued up until they are read by a <code>Get()</c
 
 ## **STRUCTS**
 
-### TestResult {#TestResult}
-*Defined in [fuchsia.testing.runner/test_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.testing.runner/test_runner.fidl;l=8)*
+### TestResult  {#TestResult data-text="TestResult"}
+*Defined in [fuchsia.testing.runner/test_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.testing.runner/test_runner.fidl;l=6)*
 
 
 

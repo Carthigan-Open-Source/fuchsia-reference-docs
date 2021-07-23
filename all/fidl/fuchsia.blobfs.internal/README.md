@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.blobfs.internal
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## DecompressorCreator {#DecompressorCreator}
-*Defined in [fuchsia.blobfs.internal/decompressor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/blobfs/compression/decompressor_sandbox/decompressor.fidl;l=53)*
+*Defined in [fuchsia.blobfs.internal/decompressor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/blobfs/compression/decompressor_sandbox/decompressor.fidl;l=51)*
 
 
 ### Create {#DecompressorCreator.Create}
@@ -16,7 +18,7 @@ handle requests and put <code>DecopmressRangeResponse</code> responses on. Data
 for requests is read from <code>compressed_vmo</code> and results written to
 <code>decompressed_vmo</code>.</p>
 
-#### Request
+#### Request {#DecompressorCreator.Create_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -37,7 +39,7 @@ for requests is read from <code>compressed_vmo</code> and results written to
         </tr></table>
 
 
-#### Response
+#### Response {#DecompressorCreator.Create_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -51,8 +53,8 @@ for requests is read from <code>compressed_vmo</code> and results written to
 
 ## **STRUCTS**
 
-### DecompressRequest {#DecompressRequest}
-*Defined in [fuchsia.blobfs.internal/decompressor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/blobfs/compression/decompressor_sandbox/decompressor.fidl;l=31)*
+### DecompressRequest  {#DecompressRequest data-text="DecompressRequest"}
+*Defined in [fuchsia.blobfs.internal/decompressor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/blobfs/compression/decompressor_sandbox/decompressor.fidl;l=29)*
 
 <p>A request sent to the decompressor.</p>
 
@@ -85,8 +87,8 @@ for requests is read from <code>compressed_vmo</code> and results written to
         </tr>
 </table>
 
-### DecompressResponse {#DecompressResponse}
-*Defined in [fuchsia.blobfs.internal/decompressor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/blobfs/compression/decompressor_sandbox/decompressor.fidl;l=42)*
+### DecompressResponse  {#DecompressResponse data-text="DecompressResponse"}
+*Defined in [fuchsia.blobfs.internal/decompressor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/blobfs/compression/decompressor_sandbox/decompressor.fidl;l=40)*
 
 <p>A response from the decompressor after handling a <code>DecompressRangeRequest</code>.</p>
 
@@ -119,8 +121,8 @@ for requests is read from <code>compressed_vmo</code> and results written to
         </tr>
 </table>
 
-### Range {#Range}
-*Defined in [fuchsia.blobfs.internal/decompressor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/blobfs/compression/decompressor_sandbox/decompressor.fidl;l=23)*
+### Range  {#Range data-text="Range"}
+*Defined in [fuchsia.blobfs.internal/decompressor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/blobfs/compression/decompressor_sandbox/decompressor.fidl;l=21)*
 
 <p>A range of bytes.</p>
 
@@ -149,10 +151,10 @@ for requests is read from <code>compressed_vmo</code> and results written to
 
 ## **ENUMS**
 
-### CompressionAlgorithm {#CompressionAlgorithm}
+### CompressionAlgorithm [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CompressionAlgorithm}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.blobfs.internal/decompressor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/blobfs/compression/decompressor_sandbox/decompressor.fidl;l=11)*
+*Defined in [fuchsia.blobfs.internal/decompressor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/blobfs/compression/decompressor_sandbox/decompressor.fidl;l=9)*
 
 <p>Used to transport the Blobfs CompressionAlgorithm enum.</p>
 

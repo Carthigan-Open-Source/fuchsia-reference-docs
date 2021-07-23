@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.byteandbytes
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### ByteAndBytes {#ByteAndBytes}
-*Defined in [fidl.test.byteandbytes/byte_and_bytes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/byte_and_bytes.test.fidl;l=4)*
+### ByteAndBytes  {#ByteAndBytes data-text="ByteAndBytes"}
+*Defined in [fidl.test.byteandbytes/byte_and_bytes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/byte_and_bytes.test.fidl;l=3)*
 
 
 

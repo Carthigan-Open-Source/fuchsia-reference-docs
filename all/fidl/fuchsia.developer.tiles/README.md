@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.developer.tiles
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.developer.tiles/tiles.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.tiles/tiles.fidl;l=12)*
+*Defined in [fuchsia.developer.tiles/tiles.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.tiles/tiles.fidl;l=10)*
 
 
 ### AddTileFromURL {#Controller.AddTileFromURL}
@@ -14,7 +16,7 @@
 <p>Instantiates a component by its URL and adds a tile backed by that component's ViewProvider.
 Returns a key for the tile that can be used for resizing or removing the tile, or 0 on failure.</p>
 
-#### Request
+#### Request {#Controller.AddTileFromURL_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -35,7 +37,7 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.AddTileFromURL_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -50,7 +52,7 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
 <p>Adds a tile backed by a view from the view provider.
 Returns a key for the tile that can be used for resizing or removing the tile, or 0 on failure.</p>
 
-#### Request
+#### Request {#Controller.AddTileFromViewProvider_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -66,7 +68,7 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.AddTileFromViewProvider_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -80,13 +82,13 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
 
 <p>Returns a list of tiles.</p>
 
-#### Request
+#### Request {#Controller.ListTiles_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.ListTiles_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -115,7 +117,7 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
 
 <p>Asks the tiles component to quit.</p>
 
-#### Request
+#### Request {#Controller.Quit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -126,7 +128,7 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
 
 <p>Removes the tile with the given key.</p>
 
-#### Request
+#### Request {#Controller.RemoveTile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

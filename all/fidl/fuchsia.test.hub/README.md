@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.test.hub
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## HubReport {#HubReport}
-*Defined in [fuchsia.test.hub/hub.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/fidl/hub.fidl;l=17)*
+*Defined in [fuchsia.test.hub/hub.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/fidl/hub.fidl;l=15)*
 
 <p>A protocol used in testing by a component instance to propagate its view of
 hub directory to the integration test.</p>
@@ -16,7 +18,7 @@ hub directory to the integration test.</p>
 <p>Returns a list of the entiries within the directories specified by the
 provided path.</p>
 
-#### Request
+#### Request {#HubReport.ListDirectory_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -32,7 +34,7 @@ provided path.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#HubReport.ListDirectory_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -41,7 +43,7 @@ provided path.</p>
 
 <p>Returns the content of the file specified by the provided path.</p>
 
-#### Request
+#### Request {#HubReport.ReportFileContent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -57,7 +59,7 @@ provided path.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#HubReport.ReportFileContent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -80,7 +82,7 @@ provided path.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NUM_ENTRIES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/fidl/hub.fidl;l=12">MAX_NUM_ENTRIES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/fidl/hub.fidl;l=10">MAX_NUM_ENTRIES</a></td>
             <td>
                     <code>100</code>
                 </td>

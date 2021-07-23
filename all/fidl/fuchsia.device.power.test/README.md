@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.device.power.test
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## TestDevice {#TestDevice}
-*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=22)*
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=20)*
 
 
 ### AddDeviceWithPowerArgs {#TestDevice.AddDeviceWithPowerArgs}
 
 <p>Add Test Device with some powerargs</p>
 
-#### Request
+#### Request {#TestDevice.AddDeviceWithPowerArgs_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,7 +36,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#TestDevice.AddDeviceWithPowerArgs_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -48,13 +50,13 @@
 
 <p>Get current auto suspend status and deepest_sleep_state</p>
 
-#### Request
+#### Request {#TestDevice.GetCurrentDeviceAutoSuspendConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TestDevice.GetCurrentDeviceAutoSuspendConfig_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -68,13 +70,13 @@
 
 <p>Get current power state of the device</p>
 
-#### Request
+#### Request {#TestDevice.GetCurrentDevicePowerState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TestDevice.GetCurrentDevicePowerState_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -88,13 +90,13 @@
 
 <p>Get the suspend reason of the last suspend call</p>
 
-#### Request
+#### Request {#TestDevice.GetCurrentSuspendReason_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TestDevice.GetCurrentSuspendReason_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -107,13 +109,13 @@
 ### GetSuspendCompletionEvent {#TestDevice.GetSuspendCompletionEvent}
 
 
-#### Request
+#### Request {#TestDevice.GetSuspendCompletionEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TestDevice.GetSuspendCompletionEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -126,7 +128,7 @@
 ### SetTestStatusInfo {#TestDevice.SetTestStatusInfo}
 
 
-#### Request
+#### Request {#TestDevice.SetTestStatusInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -137,7 +139,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#TestDevice.SetTestStatusInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -151,8 +153,8 @@
 
 ## **STRUCTS**
 
-### TestDevice_AddDeviceWithPowerArgs_Response {#TestDevice_AddDeviceWithPowerArgs_Response}
-*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=25)*
+### TestDevice_AddDeviceWithPowerArgs_Response  {#TestDevice_AddDeviceWithPowerArgs_Response data-text="TestDevice_AddDeviceWithPowerArgs_Response"}
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=26)*
 
 
 
@@ -160,8 +162,8 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### TestDevice_GetCurrentDeviceAutoSuspendConfig_Response {#TestDevice_GetCurrentDeviceAutoSuspendConfig_Response}
-*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=31)*
+### TestDevice_GetCurrentDeviceAutoSuspendConfig_Response  {#TestDevice_GetCurrentDeviceAutoSuspendConfig_Response data-text="TestDevice_GetCurrentDeviceAutoSuspendConfig_Response"}
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=36)*
 
 
 
@@ -183,8 +185,8 @@
         </tr>
 </table>
 
-### TestDevice_GetCurrentDevicePowerState_Response {#TestDevice_GetCurrentDevicePowerState_Response}
-*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=27)*
+### TestDevice_GetCurrentDevicePowerState_Response  {#TestDevice_GetCurrentDevicePowerState_Response data-text="TestDevice_GetCurrentDevicePowerState_Response"}
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=28)*
 
 
 
@@ -199,8 +201,8 @@
         </tr>
 </table>
 
-### TestDevice_GetCurrentSuspendReason_Response {#TestDevice_GetCurrentSuspendReason_Response}
-*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=29)*
+### TestDevice_GetCurrentSuspendReason_Response  {#TestDevice_GetCurrentSuspendReason_Response data-text="TestDevice_GetCurrentSuspendReason_Response"}
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=32)*
 
 
 
@@ -215,8 +217,8 @@
         </tr>
 </table>
 
-### TestDevice_GetSuspendCompletionEvent_Response {#TestDevice_GetSuspendCompletionEvent_Response}
-*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=35)*
+### TestDevice_GetSuspendCompletionEvent_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TestDevice_GetSuspendCompletionEvent_Response data-text="TestDevice_GetSuspendCompletionEvent_Response"}
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=44)*
 
 
 
@@ -231,8 +233,8 @@
         </tr>
 </table>
 
-### TestDevice_SetTestStatusInfo_Response {#TestDevice_SetTestStatusInfo_Response}
-*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=33)*
+### TestDevice_SetTestStatusInfo_Response  {#TestDevice_SetTestStatusInfo_Response data-text="TestDevice_SetTestStatusInfo_Response"}
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=42)*
 
 
 
@@ -240,8 +242,8 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### TestStatusInfo {#TestStatusInfo}
-*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=11)*
+### TestStatusInfo  {#TestStatusInfo data-text="TestStatusInfo"}
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=9)*
 
 
 
@@ -289,8 +291,8 @@
 
 ## **UNIONS**
 
-### TestDevice_AddDeviceWithPowerArgs_Result {#TestDevice_AddDeviceWithPowerArgs_Result}
-*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=25)*
+### TestDevice_AddDeviceWithPowerArgs_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestDevice_AddDeviceWithPowerArgs_Result data-text="TestDevice_AddDeviceWithPowerArgs_Result"}
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=26)*
 
 
 <table>
@@ -308,8 +310,8 @@
             <td></td>
         </tr></table>
 
-### TestDevice_GetCurrentDeviceAutoSuspendConfig_Result {#TestDevice_GetCurrentDeviceAutoSuspendConfig_Result}
-*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=31)*
+### TestDevice_GetCurrentDeviceAutoSuspendConfig_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestDevice_GetCurrentDeviceAutoSuspendConfig_Result data-text="TestDevice_GetCurrentDeviceAutoSuspendConfig_Result"}
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=36)*
 
 
 <table>
@@ -327,8 +329,8 @@
             <td></td>
         </tr></table>
 
-### TestDevice_GetCurrentDevicePowerState_Result {#TestDevice_GetCurrentDevicePowerState_Result}
-*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=27)*
+### TestDevice_GetCurrentDevicePowerState_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestDevice_GetCurrentDevicePowerState_Result data-text="TestDevice_GetCurrentDevicePowerState_Result"}
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=28)*
 
 
 <table>
@@ -346,8 +348,8 @@
             <td></td>
         </tr></table>
 
-### TestDevice_GetCurrentSuspendReason_Result {#TestDevice_GetCurrentSuspendReason_Result}
-*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=29)*
+### TestDevice_GetCurrentSuspendReason_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestDevice_GetCurrentSuspendReason_Result data-text="TestDevice_GetCurrentSuspendReason_Result"}
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=32)*
 
 
 <table>
@@ -365,8 +367,8 @@
             <td></td>
         </tr></table>
 
-### TestDevice_GetSuspendCompletionEvent_Result {#TestDevice_GetSuspendCompletionEvent_Result}
-*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=35)*
+### TestDevice_GetSuspendCompletionEvent_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TestDevice_GetSuspendCompletionEvent_Result data-text="TestDevice_GetSuspendCompletionEvent_Result"}
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=44)*
 
 
 <table>
@@ -384,8 +386,8 @@
             <td></td>
         </tr></table>
 
-### TestDevice_SetTestStatusInfo_Result {#TestDevice_SetTestStatusInfo_Result}
-*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=33)*
+### TestDevice_SetTestStatusInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestDevice_SetTestStatusInfo_Result data-text="TestDevice_SetTestStatusInfo_Result"}
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=42)*
 
 
 <table>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # dependent
@@ -9,10 +11,10 @@
 
 ## **ENUMS**
 
-### MyEnum {#MyEnum}
+### MyEnum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MyEnum}
 Type: <code>int32</code>
 
-*Defined in [dependent/dependent.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/struct_default_value_enum_library_reference/dependent.test.fidl;l=4)*
+*Defined in [dependent/dependent.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/struct_default_value_enum_library_reference/dependent.test.fidl;l=3)*
 
 
 

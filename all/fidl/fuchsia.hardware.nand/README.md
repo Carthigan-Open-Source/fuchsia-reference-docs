@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.nand
@@ -16,7 +18,7 @@ fail, and corrected_bit_flips will be undefined.</p>
 ## **PROTOCOLS**
 
 ## Nand {#Nand}
-*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=109)*
+*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=108)*
 
 
 ### GetFactoryBadBlockList {#Nand.GetFactoryBadBlockList}
@@ -26,13 +28,13 @@ This should only be called before writing any data to the nand, and the
 returned data should be saved somewhere else, along blocks that become
 bad after they've been in use.</p>
 
-#### Request
+#### Request {#Nand.GetFactoryBadBlockList_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Nand.GetFactoryBadBlockList_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -54,13 +56,13 @@ size of |NandOperation|. The |NandOperation| submitted via Queue() must have
 <code>nand_op_size - sizeof(NandOperation)</code> bytes available at the end of the
 structure for the use of the driver.</p>
 
-#### Request
+#### Request {#Nand.Query_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Nand.Query_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -83,7 +85,7 @@ Should return ZX_ERR_IO <em>only</em> when error ocurred due to underlying hardw
 When the hardware is not able to correct all bitflips for a page, the
 driver should return ZX_ERR_IO_DATA_INTEGRITY.</p>
 
-#### Request
+#### Request {#Nand.Queue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -94,7 +96,7 @@ driver should return ZX_ERR_IO_DATA_INTEGRITY.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Nand.Queue_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -110,20 +112,20 @@ driver should return ZX_ERR_IO_DATA_INTEGRITY.</p>
         </tr></table>
 
 ## RamNand {#RamNand}
-*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=81)*
+*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=84)*
 
 
 ### Unlink {#RamNand.Unlink}
 
 <p>Removes the device.</p>
 
-#### Request
+#### Request {#RamNand.Unlink_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#RamNand.Unlink_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -134,7 +136,7 @@ driver should return ZX_ERR_IO_DATA_INTEGRITY.</p>
         </tr></table>
 
 ## RamNandCtl {#RamNandCtl}
-*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=74)*
+*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=72)*
 
 
 ### CreateDevice {#RamNandCtl.CreateDevice}
@@ -142,7 +144,7 @@ driver should return ZX_ERR_IO_DATA_INTEGRITY.</p>
 <p>Creates a new ram-nand device. On success, returns the device's name (not the full
 topological name, just the last component).</p>
 
-#### Request
+#### Request {#RamNandCtl.CreateDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -153,7 +155,7 @@ topological name, just the last component).</p>
         </tr></table>
 
 
-#### Response
+#### Response {#RamNandCtl.CreateDevice_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -172,8 +174,8 @@ topological name, just the last component).</p>
 
 ## **STRUCTS**
 
-### Info {#Info}
-*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/nand.fidl;l=20)*
+### Info  {#Info data-text="Info"}
+*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/nand.fidl;l=21)*
 
 
 
@@ -230,8 +232,8 @@ topological name, just the last component).</p>
         </tr>
 </table>
 
-### NandErase {#NandErase}
-*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=86)*
+### NandErase  {#NandErase data-text="NandErase"}
+*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=84)*
 
 
 
@@ -263,8 +265,8 @@ topological name, just the last component).</p>
         </tr>
 </table>
 
-### NandReadWrite {#NandReadWrite}
-*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=56)*
+### NandReadWrite [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NandReadWrite data-text="NandReadWrite"}
+*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=54)*
 
 <p>A single operation can read or write an arbitrary number of pages,
 including out of band (OOB) data for each page. If either regular
@@ -361,8 +363,8 @@ be recycled.</p>
         </tr>
 </table>
 
-### Partition {#Partition}
-*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=14)*
+### Partition  {#Partition data-text="Partition"}
+*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=12)*
 
 
 
@@ -439,8 +441,8 @@ be recycled.</p>
         </tr>
 </table>
 
-### PartitionMap {#PartitionMap}
-*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=40)*
+### PartitionMap  {#PartitionMap data-text="PartitionMap"}
+*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=38)*
 
 
 
@@ -470,8 +472,8 @@ be recycled.</p>
         </tr>
 </table>
 
-### RamNandInfo {#RamNandInfo}
-*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=50)*
+### RamNandInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RamNandInfo data-text="RamNandInfo"}
+*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=48)*
 
 <p>Defines how a newly created ram-nand volume should operate.</p>
 
@@ -536,10 +538,10 @@ it will be extracted from this map.</p>
 
 ## **ENUMS**
 
-### Class {#Class}
+### Class [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Class}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/nand.fidl;l=11)*
+*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/nand.fidl;l=9)*
 
 
 
@@ -564,12 +566,17 @@ Type: <code>uint32</code>
             <td><code>TEST</code></td>
             <td><code>4</code></td>
             <td></td>
+        </tr><tr id="Class.INTEL_FLASH_DESCRIPTOR">
+            <td><code>INTEL_FLASH_DESCRIPTOR</code></td>
+            <td><code>5</code></td>
+            <td><p>NAND device contains an Intel flash descriptor.</p>
+</td>
         </tr></table>
 
-### NandOp {#NandOp}
+### NandOp [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#NandOp}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=25)*
+*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=23)*
 
 <p>NOTE: The protocol can be extended with barriers to support controllers that
 may issue multiple simultaneous request to the IO chips.</p>
@@ -596,8 +603,8 @@ may issue multiple simultaneous request to the IO chips.</p>
 
 ## **UNIONS**
 
-### NandOperation {#NandOperation}
-*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=97)*
+### NandOperation [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NandOperation data-text="NandOperation"}
+*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=95)*
 
 
 <table>
@@ -632,7 +639,7 @@ may issue multiple simultaneous request to the IO chips.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="GUID_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/nand.fidl;l=9">GUID_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/nand.fidl;l=7">GUID_LEN</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -640,7 +647,7 @@ may issue multiple simultaneous request to the IO chips.</p>
             <td></td>
         </tr>
     <tr id="MAX_PARTITIONS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=10">MAX_PARTITIONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=8">MAX_PARTITIONS</a></td>
             <td>
                     <code>10</code>
                 </td>
@@ -648,7 +655,7 @@ may issue multiple simultaneous request to the IO chips.</p>
             <td></td>
         </tr>
     <tr id="NAME_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=11">NAME_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=9">NAME_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>

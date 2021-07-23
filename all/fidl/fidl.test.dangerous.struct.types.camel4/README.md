@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fidl.test.dangerous.struct.types.camel4
@@ -7,7 +9,7 @@
 
 ## **STRUCTS**
 
-### And {#And}
+### And  {#And data-text="And"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=7)*
 
 
@@ -23,7 +25,7 @@
         </tr>
 </table>
 
-### Assert {#Assert}
+### Assert  {#Assert data-text="Assert"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=8)*
 
 
@@ -39,7 +41,7 @@
         </tr>
 </table>
 
-### AtomicNoexcept {#AtomicNoexcept}
+### AtomicNoexcept  {#AtomicNoexcept data-text="AtomicNoexcept"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=9)*
 
 
@@ -55,7 +57,7 @@
         </tr>
 </table>
 
-### Bitand {#Bitand}
+### Bitand  {#Bitand data-text="Bitand"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=10)*
 
 
@@ -71,7 +73,7 @@
         </tr>
 </table>
 
-### Byte {#Byte}
+### Byte  {#Byte data-text="Byte"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=11)*
 
 
@@ -87,7 +89,7 @@
         </tr>
 </table>
 
-### Chan {#Chan}
+### Chan  {#Chan data-text="Chan"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=12)*
 
 
@@ -103,7 +105,7 @@
         </tr>
 </table>
 
-### Class {#Class}
+### Class  {#Class data-text="Class"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=13)*
 
 
@@ -119,7 +121,7 @@
         </tr>
 </table>
 
-### CoYield {#CoYield}
+### CoYield  {#CoYield data-text="CoYield"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=14)*
 
 
@@ -135,7 +137,7 @@
         </tr>
 </table>
 
-### Const {#Const}
+### Const  {#Const data-text="Const"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=15)*
 
 
@@ -151,7 +153,7 @@
         </tr>
 </table>
 
-### Controller {#Controller}
+### Controller  {#Controller data-text="Controller"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=16)*
 
 
@@ -167,7 +169,7 @@
         </tr>
 </table>
 
-### DangerousMembers {#DangerousMembers}
+### DangerousMembers  {#DangerousMembers data-text="DangerousMembers"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=61)*
 
 
@@ -554,7 +556,7 @@
         </tr>
 </table>
 
-### Decodable {#Decodable}
+### Decodable  {#Decodable data-text="Decodable"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=17)*
 
 
@@ -570,7 +572,7 @@
         </tr>
 </table>
 
-### Deferred {#Deferred}
+### Deferred  {#Deferred data-text="Deferred"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=18)*
 
 
@@ -586,7 +588,7 @@
         </tr>
 </table>
 
-### Dynamic {#Dynamic}
+### Dynamic  {#Dynamic data-text="Dynamic"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=19)*
 
 
@@ -602,7 +604,7 @@
         </tr>
 </table>
 
-### Encoder {#Encoder}
+### Encoder  {#Encoder data-text="Encoder"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=20)*
 
 
@@ -618,7 +620,7 @@
         </tr>
 </table>
 
-### Err {#Err}
+### Err  {#Err data-text="Err"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=21)*
 
 
@@ -634,7 +636,7 @@
         </tr>
 </table>
 
-### Extern {#Extern}
+### Extern  {#Extern data-text="Extern"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=22)*
 
 
@@ -650,7 +652,7 @@
         </tr>
 </table>
 
-### Fidl {#Fidl}
+### Fidl  {#Fidl data-text="Fidl"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=23)*
 
 
@@ -666,7 +668,7 @@
         </tr>
 </table>
 
-### Float {#Float}
+### Float  {#Float data-text="Float"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=24)*
 
 
@@ -682,7 +684,7 @@
         </tr>
 </table>
 
-### Friend {#Friend}
+### Friend  {#Friend data-text="Friend"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=25)*
 
 
@@ -698,7 +700,7 @@
         </tr>
 </table>
 
-### Get {#Get}
+### Get  {#Get data-text="Get"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=26)*
 
 
@@ -714,7 +716,7 @@
         </tr>
 </table>
 
-### HashCode {#HashCode}
+### HashCode  {#HashCode data-text="HashCode"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=27)*
 
 
@@ -730,7 +732,7 @@
         </tr>
 </table>
 
-### Import {#Import}
+### Import  {#Import data-text="Import"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=28)*
 
 
@@ -746,7 +748,7 @@
         </tr>
 </table>
 
-### Int {#Int}
+### Int  {#Int data-text="Int"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=29)*
 
 
@@ -762,7 +764,7 @@
         </tr>
 </table>
 
-### Int8 {#Int8}
+### Int8  {#Int8 data-text="Int8"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=30)*
 
 
@@ -778,7 +780,7 @@
         </tr>
 </table>
 
-### Let {#Let}
+### Let  {#Let data-text="Let"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=31)*
 
 
@@ -794,7 +796,7 @@
         </tr>
 </table>
 
-### Long {#Long}
+### Long  {#Long data-text="Long"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=32)*
 
 
@@ -810,7 +812,7 @@
         </tr>
 </table>
 
-### Match {#Match}
+### Match  {#Match data-text="Match"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=33)*
 
 
@@ -826,7 +828,7 @@
         </tr>
 </table>
 
-### Move {#Move}
+### Move  {#Move data-text="Move"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=34)*
 
 
@@ -842,7 +844,7 @@
         </tr>
 </table>
 
-### Never {#Never}
+### Never  {#Never data-text="Never"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=35)*
 
 
@@ -858,7 +860,7 @@
         </tr>
 </table>
 
-### None {#None}
+### None  {#None data-text="None"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=36)*
 
 
@@ -874,7 +876,7 @@
         </tr>
 </table>
 
-### Nullptr {#Nullptr}
+### Nullptr  {#Nullptr data-text="Nullptr"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=37)*
 
 
@@ -890,7 +892,7 @@
         </tr>
 </table>
 
-### Offsetof {#Offsetof}
+### Offsetof  {#Offsetof data-text="Offsetof"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=38)*
 
 
@@ -906,7 +908,7 @@
         </tr>
 </table>
 
-### Option {#Option}
+### Option  {#Option data-text="Option"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=39)*
 
 
@@ -922,7 +924,7 @@
         </tr>
 </table>
 
-### Package {#Package}
+### Package  {#Package data-text="Package"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=40)*
 
 
@@ -938,7 +940,7 @@
         </tr>
 </table>
 
-### Proc {#Proc}
+### Proc  {#Proc data-text="Proc"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=41)*
 
 
@@ -954,7 +956,7 @@
         </tr>
 </table>
 
-### Public {#Public}
+### Public  {#Public data-text="Public"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=42)*
 
 
@@ -970,7 +972,7 @@
         </tr>
 </table>
 
-### Register {#Register}
+### Register  {#Register data-text="Register"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=43)*
 
 
@@ -986,7 +988,7 @@
         </tr>
 </table>
 
-### Rethrow {#Rethrow}
+### Rethrow  {#Rethrow data-text="Rethrow"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=44)*
 
 
@@ -1002,7 +1004,7 @@
         </tr>
 </table>
 
-### RuntimeType {#RuntimeType}
+### RuntimeType  {#RuntimeType data-text="RuntimeType"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=45)*
 
 
@@ -1018,7 +1020,7 @@
         </tr>
 </table>
 
-### Set {#Set}
+### Set  {#Set data-text="Set"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=46)*
 
 
@@ -1034,7 +1036,7 @@
         </tr>
 </table>
 
-### Sizeof {#Sizeof}
+### Sizeof  {#Sizeof data-text="Sizeof"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=47)*
 
 
@@ -1050,7 +1052,7 @@
         </tr>
 </table>
 
-### StaticCast {#StaticCast}
+### StaticCast  {#StaticCast data-text="StaticCast"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=48)*
 
 
@@ -1066,7 +1068,7 @@
         </tr>
 </table>
 
-### Stub {#Stub}
+### Stub  {#Stub data-text="Stub"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=49)*
 
 
@@ -1082,7 +1084,7 @@
         </tr>
 </table>
 
-### Template {#Template}
+### Template  {#Template data-text="Template"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=50)*
 
 
@@ -1098,7 +1100,7 @@
         </tr>
 </table>
 
-### ToString {#ToString}
+### ToString  {#ToString data-text="ToString"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=51)*
 
 
@@ -1114,7 +1116,7 @@
         </tr>
 </table>
 
-### Typedef {#Typedef}
+### Typedef  {#Typedef data-text="Typedef"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=52)*
 
 
@@ -1130,7 +1132,7 @@
         </tr>
 </table>
 
-### Uint16 {#Uint16}
+### Uint16  {#Uint16 data-text="Uint16"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=53)*
 
 
@@ -1146,7 +1148,7 @@
         </tr>
 </table>
 
-### Union {#Union}
+### Union  {#Union data-text="Union"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=54)*
 
 
@@ -1162,7 +1164,7 @@
         </tr>
 </table>
 
-### Unsafe {#Unsafe}
+### Unsafe  {#Unsafe data-text="Unsafe"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=55)*
 
 
@@ -1178,7 +1180,7 @@
         </tr>
 </table>
 
-### Using {#Using}
+### Using  {#Using data-text="Using"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=56)*
 
 
@@ -1194,7 +1196,7 @@
         </tr>
 </table>
 
-### ValuesMap {#ValuesMap}
+### ValuesMap  {#ValuesMap data-text="ValuesMap"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=57)*
 
 
@@ -1210,7 +1212,7 @@
         </tr>
 </table>
 
-### Void {#Void}
+### Void  {#Void data-text="Void"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=58)*
 
 
@@ -1226,7 +1228,7 @@
         </tr>
 </table>
 
-### Which {#Which}
+### Which  {#Which data-text="Which"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=59)*
 
 
@@ -1242,7 +1244,7 @@
         </tr>
 </table>
 
-### XorEq {#XorEq}
+### XorEq  {#XorEq data-text="XorEq"}
 *Defined in [fidl.test.dangerous.struct.types.camel4/fidl.test.dangerous.struct.types.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.camel4.test.fidl;l=60)*
 
 

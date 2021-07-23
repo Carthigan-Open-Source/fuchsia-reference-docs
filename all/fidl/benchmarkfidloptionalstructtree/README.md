@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # benchmarkfidloptionalstructtree
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### OptionalStructTree {#OptionalStructTree}
-*Defined in [benchmarkfidloptionalstructtree/benchmarkfidloptionalstructtree_optional_struct_tree.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidloptionalstructtree_optional_struct_tree.test.fidl;l=10)*
+### OptionalStructTree  {#OptionalStructTree data-text="OptionalStructTree"}
+*Defined in [benchmarkfidloptionalstructtree/benchmarkfidloptionalstructtree_optional_struct_tree.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidloptionalstructtree_optional_struct_tree.test.fidl;l=8)*
 
 
 
