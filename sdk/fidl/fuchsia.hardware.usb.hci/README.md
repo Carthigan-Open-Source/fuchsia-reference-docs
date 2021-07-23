@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.usb.hci
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## UsbHci {#UsbHci}
-*Defined in [fuchsia.hardware.usb.hci/usb-hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.hci/usb-hci.fidl;l=15)*
+*Defined in [fuchsia.hardware.usb.hci/usb-hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.hci/usb-hci.fidl;l=14)*
 
 
 ### CancelAll {#UsbHci.CancelAll}
 
 <p>Cancels all transactions currently queued on the specified endpoint.</p>
 
-#### Request
+#### Request {#UsbHci.CancelAll_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -29,7 +31,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#UsbHci.CancelAll_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,7 +45,7 @@
 
 <p>Used by the USB hub driver to configure a newly enumerated USB hub.</p>
 
-#### Request
+#### Request {#UsbHci.ConfigureHub_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -69,7 +71,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#UsbHci.ConfigureHub_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -83,7 +85,7 @@
 
 <p>Enables or disables an endpoint using parameters derived from |ep_desc|.</p>
 
-#### Request
+#### Request {#UsbHci.EnableEndpoint_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -109,7 +111,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#UsbHci.EnableEndpoint_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -123,13 +125,13 @@
 
 <p>Returns the current frame (in milliseconds), used for isochronous transfers.</p>
 
-#### Request
+#### Request {#UsbHci.GetCurrentFrame_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#UsbHci.GetCurrentFrame_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -143,13 +145,13 @@
 
 <p>Returns the maximum number of USB devices that might be connected to the controller.</p>
 
-#### Request
+#### Request {#UsbHci.GetMaxDeviceCount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#UsbHci.GetMaxDeviceCount_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -163,7 +165,7 @@
 
 <p>Returns the maximum size of a packet that can be queued on the specified endpoint.</p>
 
-#### Request
+#### Request {#UsbHci.GetMaxTransferSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -179,7 +181,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#UsbHci.GetMaxTransferSize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -194,13 +196,13 @@
 <p>Returns the size needed for a |usb_request_t|, including private storage needed by the
 HCI driver.</p>
 
-#### Request
+#### Request {#UsbHci.GetRequestSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#UsbHci.GetRequestSize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -214,7 +216,7 @@ HCI driver.</p>
 
 <p>Used by the USB hub driver to notify the HCI driver when a new device is attached.</p>
 
-#### Request
+#### Request {#UsbHci.HubDeviceAdded_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -235,7 +237,7 @@ HCI driver.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#UsbHci.HubDeviceAdded_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -249,7 +251,7 @@ HCI driver.</p>
 
 <p>Used by the USB hub driver to notify the HCI driver when a device has been removed.</p>
 
-#### Request
+#### Request {#UsbHci.HubDeviceRemoved_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -265,7 +267,7 @@ HCI driver.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#UsbHci.HubDeviceRemoved_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -279,7 +281,7 @@ HCI driver.</p>
 
 <p>Used by the USB hub driver to notify the HCI driver when a device has been reset.</p>
 
-#### Request
+#### Request {#UsbHci.HubDeviceReset_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -295,7 +297,7 @@ HCI driver.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#UsbHci.HubDeviceReset_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -309,7 +311,7 @@ HCI driver.</p>
 
 <p>Queues a USB request with the HCI driver.</p>
 
-#### Request
+#### Request {#UsbHci.RequestQueue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -325,7 +327,7 @@ HCI driver.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#UsbHci.RequestQueue_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -334,7 +336,7 @@ HCI driver.</p>
 
 <p>Resets the specified device.</p>
 
-#### Request
+#### Request {#UsbHci.ResetDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -350,7 +352,7 @@ HCI driver.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#UsbHci.ResetDevice_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -364,7 +366,7 @@ HCI driver.</p>
 
 <p>Resets an endpoint on the specified device.</p>
 
-#### Request
+#### Request {#UsbHci.ResetEndpoint_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -380,7 +382,7 @@ HCI driver.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#UsbHci.ResetEndpoint_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -394,7 +396,7 @@ HCI driver.</p>
 
 <p>Registers callbacks to the USB bus driver with the HCI driver.</p>
 
-#### Request
+#### Request {#UsbHci.SetBusInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -405,7 +407,7 @@ HCI driver.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#UsbHci.SetBusInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>

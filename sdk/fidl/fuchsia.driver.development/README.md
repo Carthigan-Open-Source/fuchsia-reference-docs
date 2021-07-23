@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.driver.development
@@ -22,7 +24,7 @@ ZX_ERR_BAD_PATH indicates that the given path is not valid.
 ZX_ERR_BUFFER_TOO_SMALL indicates either that the given path is too long,
 or that the device has more than the maximum number of properties (PROPERTIES_MAX).</p>
 
-#### Request
+#### Request {#DriverDevelopment.GetDeviceInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -33,7 +35,7 @@ or that the device has more than the maximum number of properties (PROPERTIES_MA
         </tr></table>
 
 
-#### Response
+#### Response {#DriverDevelopment.GetDeviceInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -53,7 +55,7 @@ one driver in |driver_filter|.
 ZX_ERR_BUFFER_TOO_SMALL indicates that the driver's bind program is longer than the
 maximum number of instructions (BIND_PROGRAM_INSTRUCTIONS_MAX).</p>
 
-#### Request
+#### Request {#DriverDevelopment.GetDriverInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -64,7 +66,7 @@ maximum number of instructions (BIND_PROGRAM_INSTRUCTIONS_MAX).</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DriverDevelopment.GetDriverInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -79,7 +81,7 @@ maximum number of instructions (BIND_PROGRAM_INSTRUCTIONS_MAX).</p>
 <p>Restart all Driver Hosts containing the driver specified by <code>driver path</code>.
 ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path.</p>
 
-#### Request
+#### Request {#DriverDevelopment.RestartDriverHosts_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -90,7 +92,7 @@ ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DriverDevelopment.RestartDriverHosts_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -104,8 +106,8 @@ ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path.</p>
 
 ## **STRUCTS**
 
-### DriverDevelopment_GetDeviceInfo_Response {#DriverDevelopment_GetDeviceInfo_Response}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=127)*
+### DriverDevelopment_GetDeviceInfo_Response  {#DriverDevelopment_GetDeviceInfo_Response data-text="DriverDevelopment_GetDeviceInfo_Response"}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=132)*
 
 
 
@@ -120,8 +122,8 @@ ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path.</p>
         </tr>
 </table>
 
-### DriverDevelopment_GetDriverInfo_Response {#DriverDevelopment_GetDriverInfo_Response}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=116)*
+### DriverDevelopment_GetDriverInfo_Response  {#DriverDevelopment_GetDriverInfo_Response data-text="DriverDevelopment_GetDriverInfo_Response"}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=118)*
 
 
 
@@ -136,8 +138,8 @@ ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path.</p>
         </tr>
 </table>
 
-### DriverDevelopment_RestartDriverHosts_Response {#DriverDevelopment_RestartDriverHosts_Response}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=106)*
+### DriverDevelopment_RestartDriverHosts_Response  {#DriverDevelopment_RestartDriverHosts_Response data-text="DriverDevelopment_RestartDriverHosts_Response"}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=107)*
 
 
 
@@ -151,7 +153,7 @@ ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path.</p>
 
 ## **TABLES**
 
-### DeviceInfo {#DeviceInfo}
+### DeviceInfo  {#DeviceInfo data-text="DeviceInfo"}
 
 
 *Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=71)*
@@ -233,7 +235,7 @@ will also be the collection relative moniker.</p>
             <td></td>
         </tr></table>
 
-### DriverInfo {#DriverInfo}
+### DriverInfo  {#DriverInfo data-text="DriverInfo"}
 
 
 *Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=19)*
@@ -284,8 +286,8 @@ device.</p>
 
 ## **UNIONS**
 
-### BindRulesBytecode {#BindRulesBytecode}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=11)*
+### BindRulesBytecode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BindRulesBytecode data-text="BindRulesBytecode"}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=10)*
 
 
 <table>
@@ -305,8 +307,8 @@ device.</p>
 </td>
         </tr></table>
 
-### DriverDevelopment_GetDeviceInfo_Result {#DriverDevelopment_GetDeviceInfo_Result}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=127)*
+### DriverDevelopment_GetDeviceInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DriverDevelopment_GetDeviceInfo_Result data-text="DriverDevelopment_GetDeviceInfo_Result"}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=132)*
 
 
 <table>
@@ -324,8 +326,8 @@ device.</p>
             <td></td>
         </tr></table>
 
-### DriverDevelopment_GetDriverInfo_Result {#DriverDevelopment_GetDriverInfo_Result}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=116)*
+### DriverDevelopment_GetDriverInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DriverDevelopment_GetDriverInfo_Result data-text="DriverDevelopment_GetDriverInfo_Result"}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=118)*
 
 
 <table>
@@ -343,8 +345,8 @@ device.</p>
             <td></td>
         </tr></table>
 
-### DriverDevelopment_RestartDriverHosts_Result {#DriverDevelopment_RestartDriverHosts_Result}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=106)*
+### DriverDevelopment_RestartDriverHosts_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DriverDevelopment_RestartDriverHosts_Result data-text="DriverDevelopment_RestartDriverHosts_Result"}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=107)*
 
 
 <table>
@@ -366,7 +368,7 @@ device.</p>
 
 ## **BITS**
 
-### DeviceFlags {#DeviceFlags}
+### DeviceFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DeviceFlags}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=37)*

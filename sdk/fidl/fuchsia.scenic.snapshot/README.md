@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.scenic.snapshot
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
-*Defined in [fuchsia.scenic.snapshot/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.snapshot/loader.fidl;l=13)*
+*Defined in [fuchsia.scenic.snapshot/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.snapshot/loader.fidl;l=11)*
 
 <p>Snapshot loader exported by <code>ViewProvider</code> to load snapshots into views
 created from it.</p>
@@ -15,7 +17,7 @@ created from it.</p>
 
 <p>Load the snapshot from the Vmo buffer payload.</p>
 
-#### Request
+#### Request {#Loader.Load_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.usb.fwloader
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.usb.fwloader/usb-fwloader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.fwloader/usb-fwloader.fidl;l=21)*
+*Defined in [fuchsia.hardware.usb.fwloader/usb-fwloader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.fwloader/usb-fwloader.fidl;l=19)*
 
 
 ### LoadFirmware {#Device.LoadFirmware}
 
 <p>Loads the firmware onto the USB test device, and renumerates as the new device.</p>
 
-#### Request
+#### Request {#Device.LoadFirmware_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -24,7 +26,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Device.LoadFirmware_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -38,7 +40,7 @@
 
 <p>Loads the prebuilt firmware onto the USB test device, and renumerates as the new device.</p>
 
-#### Request
+#### Request {#Device.LoadPrebuiltFirmware_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -49,7 +51,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Device.LoadPrebuiltFirmware_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -67,10 +69,10 @@
 
 ## **ENUMS**
 
-### PrebuiltType {#PrebuiltType}
+### PrebuiltType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PrebuiltType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.usb.fwloader/usb-fwloader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.fwloader/usb-fwloader.fidl;l=11)*
+*Defined in [fuchsia.hardware.usb.fwloader/usb-fwloader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.fwloader/usb-fwloader.fidl;l=9)*
 
 
 

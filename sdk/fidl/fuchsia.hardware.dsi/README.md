@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.dsi
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Dsi {#Dsi}
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dsi/dsi.fidl;l=10)*
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dsi/dsi.fidl;l=9)*
 
 
 ### Connect {#Dsi.Connect}
@@ -18,7 +20,7 @@ open and valid throughout the lifecycle of the display driver.</p>
 <p>The protocol only accepts one client at a time.
 Returns ZX_OK upon successful connection.</p>
 
-#### Request
+#### Request {#Dsi.Connect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -29,7 +31,7 @@ Returns ZX_OK upon successful connection.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Dsi.Connect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -40,14 +42,14 @@ Returns ZX_OK upon successful connection.</p>
         </tr></table>
 
 ## DsiBase {#DsiBase}
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=79)*
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=78)*
 
 
 ### SendCmd {#DsiBase.SendCmd}
 
 <p>This function is used to send a MIPI-DSI command.</p>
 
-#### Request
+#### Request {#DsiBase.SendCmd_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -63,7 +65,7 @@ Returns ZX_OK upon successful connection.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DsiBase.SendCmd_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -74,7 +76,7 @@ Returns ZX_OK upon successful connection.</p>
         </tr></table>
 
 ## DsiExtended {#DsiExtended}
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=86)*
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=89)*
 
 
 ### Config {#DsiExtended.Config}
@@ -82,7 +84,7 @@ Returns ZX_OK upon successful connection.</p>
 <p>This function is used to configure all the DSI parameters needed to operated in both
 Command and Video Mode.</p>
 
-#### Request
+#### Request {#DsiExtended.Config_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -93,7 +95,7 @@ Command and Video Mode.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DsiExtended.Config_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -107,7 +109,7 @@ Command and Video Mode.</p>
 
 <p>This function enables Built-In Self-Test (BIST) pattern generation.</p>
 
-#### Request
+#### Request {#DsiExtended.EnableBist_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -118,7 +120,7 @@ Command and Video Mode.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DsiExtended.EnableBist_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -132,13 +134,13 @@ Command and Video Mode.</p>
 
 <p>This function returns true if the DSI IP block is powered on and not in reset.</p>
 
-#### Request
+#### Request {#DsiExtended.IsPoweredUp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DsiExtended.IsPoweredUp_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -152,7 +154,7 @@ Command and Video Mode.</p>
 
 <p>This function configures the MIPI D-PHY block if it exists within the DSI IP block.</p>
 
-#### Request
+#### Request {#DsiExtended.PhyConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -163,7 +165,7 @@ Command and Video Mode.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DsiExtended.PhyConfig_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -177,13 +179,13 @@ Command and Video Mode.</p>
 
 <p>This function is used to power down the MIPI D-PHY block.</p>
 
-#### Request
+#### Request {#DsiExtended.PhyPowerDown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DsiExtended.PhyPowerDown_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -192,13 +194,13 @@ Command and Video Mode.</p>
 
 <p>This function is used to power up the MIPI D-PHY block.</p>
 
-#### Request
+#### Request {#DsiExtended.PhyPowerUp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DsiExtended.PhyPowerUp_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -207,7 +209,7 @@ Command and Video Mode.</p>
 
 <p>This function is used to communicate with the MIPI D-PHY block.</p>
 
-#### Request
+#### Request {#DsiExtended.PhySendCode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -223,7 +225,7 @@ Command and Video Mode.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DsiExtended.PhySendCode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -233,13 +235,13 @@ Command and Video Mode.</p>
 <p>This function returns ZX_OK once MIPI D-PHY block is ready. MIPI D-PHY block is
 considered ready once the LOCK Bit and StopStateClk bit are set.</p>
 
-#### Request
+#### Request {#DsiExtended.PhyWaitForReady_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DsiExtended.PhyWaitForReady_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -253,13 +255,13 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
 
 <p>This function is called to power down the DSI interface.</p>
 
-#### Request
+#### Request {#DsiExtended.PowerDown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DsiExtended.PowerDown_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -268,13 +270,13 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
 
 <p>This function is called to power up the DSI interface.</p>
 
-#### Request
+#### Request {#DsiExtended.PowerUp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DsiExtended.PowerUp_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -283,13 +285,13 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
 
 <p>This function prints the value of all DSI IP block registers.</p>
 
-#### Request
+#### Request {#DsiExtended.PrintDsiRegisters_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DsiExtended.PrintDsiRegisters_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -298,7 +300,7 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
 
 <p>This function returns the value of any register within the DSI IP block.</p>
 
-#### Request
+#### Request {#DsiExtended.ReadReg_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -309,7 +311,7 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DsiExtended.ReadReg_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -323,13 +325,13 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
 
 <p>This function resets the DSI IP block.</p>
 
-#### Request
+#### Request {#DsiExtended.Reset_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DsiExtended.Reset_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -338,7 +340,7 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
 
 <p>This function is used to send a MIPI-DSI command.</p>
 
-#### Request
+#### Request {#DsiExtended.SendCmd_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -354,7 +356,7 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DsiExtended.SendCmd_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -368,7 +370,7 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
 
 <p>This function is used to change modes between Video and Command.</p>
 
-#### Request
+#### Request {#DsiExtended.SetMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -379,7 +381,7 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DsiExtended.SetMode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -389,7 +391,7 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
 <p>This function allows writing to any register within the DSI IP block. This could be used
 for debug purposes during development stages.</p>
 
-#### Request
+#### Request {#DsiExtended.WriteReg_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -405,7 +407,7 @@ for debug purposes during development stages.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DsiExtended.WriteReg_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -419,8 +421,8 @@ for debug purposes during development stages.</p>
 
 ## **STRUCTS**
 
-### DsiBase_SendCmd_Response {#DsiBase_SendCmd_Response}
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=82)*
+### DsiBase_SendCmd_Response  {#DsiBase_SendCmd_Response data-text="DsiBase_SendCmd_Response"}
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=83)*
 
 
 
@@ -435,8 +437,8 @@ for debug purposes during development stages.</p>
         </tr>
 </table>
 
-### DsiExtended_Config_Response {#DsiExtended_Config_Response}
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=90)*
+### DsiExtended_Config_Response  {#DsiExtended_Config_Response data-text="DsiExtended_Config_Response"}
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=95)*
 
 
 
@@ -444,8 +446,8 @@ for debug purposes during development stages.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### DsiExtended_EnableBist_Response {#DsiExtended_EnableBist_Response}
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=118)*
+### DsiExtended_EnableBist_Response  {#DsiExtended_EnableBist_Response data-text="DsiExtended_EnableBist_Response"}
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=141)*
 
 
 
@@ -453,8 +455,8 @@ for debug purposes during development stages.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### DsiExtended_PhyConfig_Response {#DsiExtended_PhyConfig_Response}
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=102)*
+### DsiExtended_PhyConfig_Response  {#DsiExtended_PhyConfig_Response data-text="DsiExtended_PhyConfig_Response"}
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=113)*
 
 
 
@@ -462,8 +464,8 @@ for debug purposes during development stages.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### DsiExtended_PhyWaitForReady_Response {#DsiExtended_PhyWaitForReady_Response}
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=111)*
+### DsiExtended_PhyWaitForReady_Response  {#DsiExtended_PhyWaitForReady_Response data-text="DsiExtended_PhyWaitForReady_Response"}
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=125)*
 
 
 
@@ -471,8 +473,8 @@ for debug purposes during development stages.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### DsiExtended_ReadReg_Response {#DsiExtended_ReadReg_Response}
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=116)*
+### DsiExtended_ReadReg_Response  {#DsiExtended_ReadReg_Response data-text="DsiExtended_ReadReg_Response"}
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=135)*
 
 
 
@@ -487,8 +489,8 @@ for debug purposes during development stages.</p>
         </tr>
 </table>
 
-### DsiExtended_WriteReg_Response {#DsiExtended_WriteReg_Response}
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=114)*
+### DsiExtended_WriteReg_Response  {#DsiExtended_WriteReg_Response data-text="DsiExtended_WriteReg_Response"}
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=131)*
 
 
 
@@ -500,10 +502,10 @@ for debug purposes during development stages.</p>
 
 ## **ENUMS**
 
-### ColorCode {#ColorCode}
+### ColorCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ColorCode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=24)*
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=23)*
 
 <p>Supported color codes for the DSI interface</p>
 
@@ -527,10 +529,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### DsiMode {#DsiMode}
+### DsiMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DsiMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=11)*
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=10)*
 
 
 
@@ -545,10 +547,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### VideoMode {#VideoMode}
+### VideoMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#VideoMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=17)*
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=16)*
 
 
 
@@ -571,10 +573,10 @@ Type: <code>uint8</code>
 
 ## **TABLES**
 
-### DisplaySetting {#DisplaySetting}
+### DisplaySetting  {#DisplaySetting data-text="DisplaySetting"}
 
 
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=33)*
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=32)*
 
 <p>Vendor-provided configurations based on hardware/lcd type.</p>
 
@@ -681,10 +683,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### DsiConfig {#DsiConfig}
+### DsiConfig  {#DsiConfig data-text="DsiConfig"}
 
 
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=62)*
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=61)*
 
 <p>Complete MIPI-DSI and MIPI D-PHY configuration information</p>
 
@@ -721,10 +723,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### MipiDsiCmd {#MipiDsiCmd}
+### MipiDsiCmd  {#MipiDsiCmd data-text="MipiDsiCmd"}
 
 
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=70)*
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=69)*
 
 <p>Generic MIPI-DSI command structure</p>
 
@@ -768,10 +770,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### VendorConfig {#VendorConfig}
+### VendorConfig  {#VendorConfig data-text="VendorConfig"}
 
 
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=51)*
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=50)*
 
 <p>Vendor specific data</p>
 
@@ -833,8 +835,8 @@ Type: <code>uint8</code>
 
 ## **UNIONS**
 
-### DsiBase_SendCmd_Result {#DsiBase_SendCmd_Result}
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=82)*
+### DsiBase_SendCmd_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DsiBase_SendCmd_Result data-text="DsiBase_SendCmd_Result"}
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=83)*
 
 
 <table>
@@ -852,8 +854,8 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### DsiExtended_Config_Result {#DsiExtended_Config_Result}
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=90)*
+### DsiExtended_Config_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DsiExtended_Config_Result data-text="DsiExtended_Config_Result"}
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=95)*
 
 
 <table>
@@ -871,8 +873,8 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### DsiExtended_EnableBist_Result {#DsiExtended_EnableBist_Result}
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=118)*
+### DsiExtended_EnableBist_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DsiExtended_EnableBist_Result data-text="DsiExtended_EnableBist_Result"}
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=141)*
 
 
 <table>
@@ -890,8 +892,8 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### DsiExtended_PhyConfig_Result {#DsiExtended_PhyConfig_Result}
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=102)*
+### DsiExtended_PhyConfig_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DsiExtended_PhyConfig_Result data-text="DsiExtended_PhyConfig_Result"}
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=113)*
 
 
 <table>
@@ -909,8 +911,8 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### DsiExtended_PhyWaitForReady_Result {#DsiExtended_PhyWaitForReady_Result}
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=111)*
+### DsiExtended_PhyWaitForReady_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DsiExtended_PhyWaitForReady_Result data-text="DsiExtended_PhyWaitForReady_Result"}
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=125)*
 
 
 <table>
@@ -928,8 +930,8 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### DsiExtended_ReadReg_Result {#DsiExtended_ReadReg_Result}
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=116)*
+### DsiExtended_ReadReg_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DsiExtended_ReadReg_Result data-text="DsiExtended_ReadReg_Result"}
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=135)*
 
 
 <table>
@@ -947,8 +949,8 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### DsiExtended_WriteReg_Result {#DsiExtended_WriteReg_Result}
-*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=114)*
+### DsiExtended_WriteReg_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DsiExtended_WriteReg_Result data-text="DsiExtended_WriteReg_Result"}
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=131)*
 
 
 <table>
@@ -974,7 +976,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_PAYLOAD_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=8">MAX_PAYLOAD_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=7">MAX_PAYLOAD_SIZE</a></td>
             <td>
                     <code>64</code>
                 </td>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.diagnostics.persist
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## DataPersistence {#DataPersistence}
-*Defined in [fuchsia.diagnostics.persist/persist.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/persistence/fidl/persist.fidl;l=27)*
+*Defined in [fuchsia.diagnostics.persist/persist.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/persistence/fidl/persist.fidl;l=25)*
 
 <p>Stores limited amounts of Inspect-formatted data till the next boot and publishes it in
 the &quot;diagnostics-persistence&quot; component's inspect tree.</p>
@@ -17,7 +19,7 @@ the &quot;diagnostics-persistence&quot; component's inspect tree.</p>
 tag in diagnostics-persistence config files.  Fetching the selected
 data may be delayed if there is other work in a given service's queue.</p>
 
-#### Request
+#### Request {#DataPersistence.Persist_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -28,7 +30,7 @@ data may be delayed if there is other work in a given service's queue.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DataPersistence.Persist_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -46,10 +48,10 @@ data may be delayed if there is other work in a given service's queue.</p>
 
 ## **ENUMS**
 
-### PersistResult {#PersistResult}
+### PersistResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PersistResult}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.diagnostics.persist/persist.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/persistence/fidl/persist.fidl;l=10)*
+*Defined in [fuchsia.diagnostics.persist/persist.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/persistence/fidl/persist.fidl;l=8)*
 
 
 
@@ -84,7 +86,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NAME_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/persistence/fidl/persist.fidl;l=8">MAX_NAME_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/persistence/fidl/persist.fidl;l=6">MAX_NAME_SIZE</a></td>
             <td>
                     <code>100</code>
                 </td>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.cobalt
@@ -32,7 +34,7 @@ where they are used to generate Reports.</p>
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.cobalt/cobalt_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt_controller.fidl;l=26)*
+*Defined in [fuchsia.cobalt/cobalt_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt_controller.fidl;l=24)*
 
 <p>The Controller is primarily useful for testing the Cobalt service.
 Cobalt clients should use the Logger.</p>
@@ -49,7 +51,7 @@ is possible that the worker thread is currently waiting for the next
 scheduled send time and so the empty state will not be achieved prior
 that time.</p>
 
-#### Request
+#### Request {#Controller.BlockUntilEmpty_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -60,7 +62,7 @@ that time.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.BlockUntilEmpty_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -81,7 +83,7 @@ return the number of observations for.</p>
 generated for the k-th element of <code>report_specs</code>. If <code>report_specs</code>
 is the empty vector, then an empty vector is returned.</p>
 
-#### Request
+#### Request {#Controller.GenerateAggregatedObservations_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -97,7 +99,7 @@ is the empty vector, then an empty vector is returned.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.GenerateAggregatedObservations_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -110,13 +112,13 @@ is the empty vector, then an empty vector is returned.</p>
 ### GetFailedSendAttempts {#Controller.GetFailedSendAttempts}
 
 
-#### Request
+#### Request {#Controller.GetFailedSendAttempts_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.GetFailedSendAttempts_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -129,13 +131,13 @@ is the empty vector, then an empty vector is returned.</p>
 ### GetNumEventAggregatorRuns {#Controller.GetNumEventAggregatorRuns}
 
 
-#### Request
+#### Request {#Controller.GetNumEventAggregatorRuns_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.GetNumEventAggregatorRuns_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -148,13 +150,13 @@ is the empty vector, then an empty vector is returned.</p>
 ### GetNumObservationsAdded {#Controller.GetNumObservationsAdded}
 
 
-#### Request
+#### Request {#Controller.GetNumObservationsAdded_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.GetNumObservationsAdded_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -169,13 +171,13 @@ is the empty vector, then an empty vector is returned.</p>
 <p>These diagnostic stats are mostly useful in a testing environment but
 may possibly prove useful in production also.</p>
 
-#### Request
+#### Request {#Controller.GetNumSendAttempts_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.GetNumSendAttempts_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -202,13 +204,13 @@ fetched from a trusted network resource.</li>
 </ul>
 <p>The callback to this method will be invoked after Cobalt transistions</p>
 
-#### Request
+#### Request {#Controller.ListenForInitialized_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.ListenForInitialized_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -222,13 +224,13 @@ failure. The response occurs only after that procedure is completed. A
 return value of true indicates that all Observations were successfully
 sent. A return value of false indicates otherwise.</p>
 
-#### Request
+#### Request {#Controller.RequestSendSoon_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.RequestSendSoon_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -239,7 +241,7 @@ sent. A return value of false indicates otherwise.</p>
         </tr></table>
 
 ## Logger {#Logger}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=467)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=512)*
 
 <p>Logger is an extension of the LoggerBase interface that adds some additional
 methods that do not naturally conform to the Simple layout. We opt for
@@ -295,7 +297,7 @@ will be forgotten.
 Any error returned by LogElapsedTime() may also be returned by this
 method.</p>
 
-#### Request
+#### Request {#Logger.EndTimer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -316,7 +318,7 @@ method.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Logger.EndTimer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -334,7 +336,7 @@ methods defined above. The reason to use this method is that a
 CobaltEvent allows multiple event codes to be specified whereas the
 methods above allow only a single event code.</p>
 
-#### Request
+#### Request {#Logger.LogCobaltEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -345,7 +347,7 @@ methods above allow only a single event code.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Logger.LogCobaltEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -361,7 +363,7 @@ methods above allow only a single event code.</p>
 LogCobaltEvent() multiple times but is more efficient as it requires only
 a single FIDL call.</p>
 
-#### Request
+#### Request {#Logger.LogCobaltEvents_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -372,7 +374,7 @@ a single FIDL call.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Logger.LogCobaltEvents_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -393,7 +395,7 @@ type CUSTOM.</p>
 each dimension of the Metric. The number and types of the values must
 be consistent with the dimensions declared in the Metric definition.</p>
 
-#### Request
+#### Request {#Logger.LogCustomEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -409,7 +411,7 @@ be consistent with the dimensions declared in the Metric definition.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Logger.LogCustomEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -433,7 +435,7 @@ empty string if there is no natural notion of component.</p>
 <p><code>elapsed_micros</code> The elapsed time of the event, specified as a number of
 microseconds.</p>
 
-#### Request
+#### Request {#Logger.LogElapsedTime_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -459,7 +461,7 @@ microseconds.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Logger.LogElapsedTime_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -478,7 +480,7 @@ type EVENT_OCCURRED.</p>
 <p><code>event_code</code> The index of the event that occurred. The indexed set of all
 event codes and their labels is specified in the metric definition.</p>
 
-#### Request
+#### Request {#Logger.LogEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -494,7 +496,7 @@ event codes and their labels is specified in the metric definition.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Logger.LogEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -524,7 +526,7 @@ set this value to 1 and always set</p>
 <p><code>period_duration_micros</code> to 0 in order to achieve a semantics similar to
 the LogEventOccurred() method, but with a <code>component</code>.</p>
 
-#### Request
+#### Request {#Logger.LogEventCount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -555,7 +557,7 @@ the LogEventOccurred() method, but with a <code>component</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Logger.LogEventCount_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -580,7 +582,7 @@ may be used or use the empty string if there is no natural notion of
 component.</p>
 <p><code>fps</code> The average-frame rate in frames-per-second.</p>
 
-#### Request
+#### Request {#Logger.LogFrameRate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -606,7 +608,7 @@ component.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Logger.LogFrameRate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -640,7 +642,7 @@ component.</p>
 for one bucket of the histogram. The definitions of the buckets is given
 in the Metric definition.</p>
 
-#### Request
+#### Request {#Logger.LogIntHistogram_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -666,7 +668,7 @@ in the Metric definition.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Logger.LogIntHistogram_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -690,7 +692,7 @@ also be logged. Any notion of component that makes sense may be used or
 use the empty string if there is no natural notion of component.</p>
 <p><code>bytes</code> The memory used, in bytes.</p>
 
-#### Request
+#### Request {#Logger.LogMemoryUsage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -716,7 +718,7 @@ use the empty string if there is no natural notion of component.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Logger.LogMemoryUsage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -781,7 +783,7 @@ will be forgotten.
 Any error returned by LogElapsedTime() may also be returned by this
 method.</p>
 
-#### Request
+#### Request {#Logger.StartTimer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -817,7 +819,7 @@ method.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Logger.StartTimer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -828,7 +830,7 @@ method.</p>
         </tr></table>
 
 ## LoggerBase {#LoggerBase}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=150)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=159)*
 
 <p>LoggerBase and its extensions are used to log Events to the Cobalt system.
 The Cobalt FIDL service stores the Events locally for some period of time,
@@ -890,7 +892,7 @@ will be forgotten.
 Any error returned by LogElapsedTime() may also be returned by this
 method.</p>
 
-#### Request
+#### Request {#LoggerBase.EndTimer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -911,7 +913,7 @@ method.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerBase.EndTimer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -935,7 +937,7 @@ empty string if there is no natural notion of component.</p>
 <p><code>elapsed_micros</code> The elapsed time of the event, specified as a number of
 microseconds.</p>
 
-#### Request
+#### Request {#LoggerBase.LogElapsedTime_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -961,7 +963,7 @@ microseconds.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerBase.LogElapsedTime_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -980,7 +982,7 @@ type EVENT_OCCURRED.</p>
 <p><code>event_code</code> The index of the event that occurred. The indexed set of all
 event codes and their labels is specified in the metric definition.</p>
 
-#### Request
+#### Request {#LoggerBase.LogEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -996,7 +998,7 @@ event codes and their labels is specified in the metric definition.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerBase.LogEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1026,7 +1028,7 @@ set this value to 1 and always set</p>
 <p><code>period_duration_micros</code> to 0 in order to achieve a semantics similar to
 the LogEventOccurred() method, but with a <code>component</code>.</p>
 
-#### Request
+#### Request {#LoggerBase.LogEventCount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1057,7 +1059,7 @@ the LogEventOccurred() method, but with a <code>component</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerBase.LogEventCount_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1082,7 +1084,7 @@ may be used or use the empty string if there is no natural notion of
 component.</p>
 <p><code>fps</code> The average-frame rate in frames-per-second.</p>
 
-#### Request
+#### Request {#LoggerBase.LogFrameRate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1108,7 +1110,7 @@ component.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerBase.LogFrameRate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1132,7 +1134,7 @@ also be logged. Any notion of component that makes sense may be used or
 use the empty string if there is no natural notion of component.</p>
 <p><code>bytes</code> The memory used, in bytes.</p>
 
-#### Request
+#### Request {#LoggerBase.LogMemoryUsage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1158,7 +1160,7 @@ use the empty string if there is no natural notion of component.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerBase.LogMemoryUsage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1223,7 +1225,7 @@ will be forgotten.
 Any error returned by LogElapsedTime() may also be returned by this
 method.</p>
 
-#### Request
+#### Request {#LoggerBase.StartTimer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1259,7 +1261,7 @@ method.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerBase.StartTimer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1270,7 +1272,7 @@ method.</p>
         </tr></table>
 
 ## LoggerFactory {#LoggerFactory}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=88)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=87)*
 
 <p>LoggerFactory creates Loggers.</p>
 
@@ -1285,7 +1287,7 @@ creating new loggers, or INVALID_ARGUMENTS if there is no project with
 the given ID in the version of the metrics registry that is bundled
 with Cobalt.</p>
 
-#### Request
+#### Request {#LoggerFactory.CreateLoggerFromProjectId_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1301,7 +1303,7 @@ with Cobalt.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerFactory.CreateLoggerFromProjectId_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1321,7 +1323,7 @@ metrics registry that is bundled with Cobalt.</p>
 project with the given IDs in the version of the metrics registry that
 is bundled with Cobalt.</p>
 
-#### Request
+#### Request {#LoggerFactory.CreateLoggerFromProjectSpec_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1342,7 +1344,7 @@ is bundled with Cobalt.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerFactory.CreateLoggerFromProjectSpec_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1362,7 +1364,7 @@ must be in the &quot;fuchsia&quot; customer.</p>
 project with the given ID in the version of the metrics registry that
 is bundled with Cobalt.</p>
 
-#### Request
+#### Request {#LoggerFactory.CreateLoggerSimpleFromProjectId_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1378,7 +1380,7 @@ is bundled with Cobalt.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerFactory.CreateLoggerSimpleFromProjectId_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1389,7 +1391,7 @@ is bundled with Cobalt.</p>
         </tr></table>
 
 ## LoggerSimple {#LoggerSimple}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=537)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=599)*
 
 <p>LoggerSimple is an extension of the LoggerBase interface that adds some
 additional methods intended to be used by lower-levels of the Fuchsia system.</p>
@@ -1444,7 +1446,7 @@ will be forgotten.
 Any error returned by LogElapsedTime() may also be returned by this
 method.</p>
 
-#### Request
+#### Request {#LoggerSimple.EndTimer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1465,7 +1467,7 @@ method.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerSimple.EndTimer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1489,7 +1491,7 @@ empty string if there is no natural notion of component.</p>
 <p><code>elapsed_micros</code> The elapsed time of the event, specified as a number of
 microseconds.</p>
 
-#### Request
+#### Request {#LoggerSimple.LogElapsedTime_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1515,7 +1517,7 @@ microseconds.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerSimple.LogElapsedTime_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1534,7 +1536,7 @@ type EVENT_OCCURRED.</p>
 <p><code>event_code</code> The index of the event that occurred. The indexed set of all
 event codes and their labels is specified in the metric definition.</p>
 
-#### Request
+#### Request {#LoggerSimple.LogEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1550,7 +1552,7 @@ event codes and their labels is specified in the metric definition.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerSimple.LogEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1580,7 +1582,7 @@ set this value to 1 and always set</p>
 <p><code>period_duration_micros</code> to 0 in order to achieve a semantics similar to
 the LogEventOccurred() method, but with a <code>component</code>.</p>
 
-#### Request
+#### Request {#LoggerSimple.LogEventCount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1611,7 +1613,7 @@ the LogEventOccurred() method, but with a <code>component</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerSimple.LogEventCount_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1636,7 +1638,7 @@ may be used or use the empty string if there is no natural notion of
 component.</p>
 <p><code>fps</code> The average-frame rate in frames-per-second.</p>
 
-#### Request
+#### Request {#LoggerSimple.LogFrameRate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1662,7 +1664,7 @@ component.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerSimple.LogFrameRate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1682,7 +1684,7 @@ requirements of Simple layout. Instead of a vector of HistogramBucekts
 this version takes two parallel vectors of bucket indices and the
 corresponding bucket counts.</p>
 
-#### Request
+#### Request {#LoggerSimple.LogIntHistogram_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1713,7 +1715,7 @@ corresponding bucket counts.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerSimple.LogIntHistogram_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1737,7 +1739,7 @@ also be logged. Any notion of component that makes sense may be used or
 use the empty string if there is no natural notion of component.</p>
 <p><code>bytes</code> The memory used, in bytes.</p>
 
-#### Request
+#### Request {#LoggerSimple.LogMemoryUsage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1763,7 +1765,7 @@ use the empty string if there is no natural notion of component.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerSimple.LogMemoryUsage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1828,7 +1830,7 @@ will be forgotten.
 Any error returned by LogElapsedTime() may also be returned by this
 method.</p>
 
-#### Request
+#### Request {#LoggerSimple.StartTimer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1864,7 +1866,7 @@ method.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LoggerSimple.StartTimer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1875,7 +1877,7 @@ method.</p>
         </tr></table>
 
 ## SystemDataUpdater {#SystemDataUpdater}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=584)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=650)*
 
 <p>The SystemDataUpdater interface allows callers to update the state of
 the System Data in Cobalt. This includes the SystemProfile and experiment
@@ -1889,7 +1891,7 @@ with the given values.</p>
 the device belongs to for each of them. These are the only experiments
 the device can collect data for.</p>
 
-#### Request
+#### Request {#SystemDataUpdater.SetExperimentState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1900,7 +1902,7 @@ the device can collect data for.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SystemDataUpdater.SetExperimentState_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1916,7 +1918,7 @@ the device can collect data for.</p>
 existing values.</p>
 <p><code>info</code> The specifications of the current system's software distribution.</p>
 
-#### Request
+#### Request {#SystemDataUpdater.SetSoftwareDistributionInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1927,7 +1929,7 @@ existing values.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SystemDataUpdater.SetSoftwareDistributionInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1941,8 +1943,8 @@ existing values.</p>
 
 ## **STRUCTS**
 
-### CobaltEvent {#CobaltEvent}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=443)*
+### CobaltEvent  {#CobaltEvent data-text="CobaltEvent"}
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=488)*
 
 <p>A specification of an event that occurred to be passed to LogCobaltEvent().
 This is part of an alternative API to cobalt that uses a single method with a
@@ -1992,8 +1994,8 @@ used or use the empty string if there is no natural notion of component.</p>
         </tr>
 </table>
 
-### CountEvent {#CountEvent}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=401)*
+### CountEvent  {#CountEvent data-text="CountEvent"}
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=447)*
 
 <p>Used to log that an event has occurred a given number of times. Using this
 struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
@@ -2019,8 +2021,8 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
         </tr>
 </table>
 
-### CustomEventValue {#CustomEventValue}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=371)*
+### CustomEventValue  {#CustomEventValue data-text="CustomEventValue"}
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=417)*
 
 <p>A value for a custom Event. This is used by the method LogCustomEvent().</p>
 
@@ -2045,8 +2047,8 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
         </tr>
 </table>
 
-### Event {#Event}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=411)*
+### Event  {#Event data-text="Event"}
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=457)*
 
 <p>Used to log an event that has no extra fields. Using this struct with
 LogCobaltEvent() is equivalent to invoking LogEvent().</p>
@@ -2056,8 +2058,8 @@ LogCobaltEvent() is equivalent to invoking LogEvent().</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Experiment {#Experiment}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=561)*
+### Experiment  {#Experiment data-text="Experiment"}
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=627)*
 
 <p>The state of a single experiment on a device or binary.</p>
 
@@ -2082,8 +2084,8 @@ LogCobaltEvent() is equivalent to invoking LogEvent().</p>
         </tr>
 </table>
 
-### HistogramBucket {#HistogramBucket}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=389)*
+### HistogramBucket  {#HistogramBucket data-text="HistogramBucket"}
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=435)*
 
 <p>One bucket of histogram. This is used by the methods LogIntHistogram() from
 Cobalt 1.0 and LogIntegerHistogram from Cobalt 1.1.</p>
@@ -2115,10 +2117,10 @@ of a sequence of N+1 integer-range buckets that are indexed from
 
 ## **ENUMS**
 
-### Status {#Status}
+### Status [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Status}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=64)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=62)*
 
 <p>Response codes for Logger operations.</p>
 
@@ -2160,10 +2162,10 @@ Events at this time. Try again later. This condition should be rare</p>
 
 ## **TABLES**
 
-### ReportSpec {#ReportSpec}
+### ReportSpec  {#ReportSpec data-text="ReportSpec"}
 
 
-*Defined in [fuchsia.cobalt/cobalt_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt_controller.fidl;l=9)*
+*Defined in [fuchsia.cobalt/cobalt_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt_controller.fidl;l=7)*
 
 <p>A specification to identify a single Cobalt report.</p>
 
@@ -2204,10 +2206,10 @@ Events at this time. Try again later. This condition should be rare</p>
 </td>
         </tr></table>
 
-### SoftwareDistributionInfo {#SoftwareDistributionInfo}
+### SoftwareDistributionInfo  {#SoftwareDistributionInfo data-text="SoftwareDistributionInfo"}
 
 
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=569)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=635)*
 
 <p>A collection of fields describing a system's software distribution.</p>
 
@@ -2240,8 +2242,8 @@ with any realm.</p>
 
 ## **UNIONS**
 
-### EventPayload {#EventPayload}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=415)*
+### EventPayload [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#EventPayload data-text="EventPayload"}
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=460)*
 
 <p>The variadic part of a CobaltEvent.</p>
 
@@ -2296,8 +2298,8 @@ with any realm.</p>
 </td>
         </tr></table>
 
-### Value {#Value}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=380)*
+### Value [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=426)*
 
 <p>A value that may be a string, int, double, or index.</p>
 
@@ -2336,7 +2338,7 @@ with any realm.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_BATCHED_EVENTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=46">MAX_BATCHED_EVENTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=44">MAX_BATCHED_EVENTS</a></td>
             <td>
                     <code>500</code>
                 </td>
@@ -2346,7 +2348,7 @@ FIDL call.</p>
 </td>
         </tr>
     <tr id="MAX_BYTES_PER_EVENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=39">MAX_BYTES_PER_EVENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=37">MAX_BYTES_PER_EVENT</a></td>
             <td>
                     <code>102400</code>
                 </td>
@@ -2355,7 +2357,7 @@ FIDL call.</p>
 </td>
         </tr>
     <tr id="MAX_CHANNEL_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=58">MAX_CHANNEL_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=56">MAX_CHANNEL_NAME_LENGTH</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -2364,7 +2366,7 @@ FIDL call.</p>
 </td>
         </tr>
     <tr id="MAX_COMPONENT_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=49">MAX_COMPONENT_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=47">MAX_COMPONENT_LENGTH</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -2373,7 +2375,7 @@ FIDL call.</p>
 </td>
         </tr>
     <tr id="MAX_EVENT_CODE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=55">MAX_EVENT_CODE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=53">MAX_EVENT_CODE_COUNT</a></td>
             <td>
                     <code>5</code>
                 </td>
@@ -2382,7 +2384,7 @@ FIDL call.</p>
 </td>
         </tr>
     <tr id="MAX_HISTOGRAM_BUCKETS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=42">MAX_HISTOGRAM_BUCKETS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=40">MAX_HISTOGRAM_BUCKETS</a></td>
             <td>
                     <code>500</code>
                 </td>
@@ -2391,7 +2393,7 @@ FIDL call.</p>
 </td>
         </tr>
     <tr id="MAX_REALM_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=61">MAX_REALM_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=59">MAX_REALM_NAME_LENGTH</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -2400,7 +2402,7 @@ FIDL call.</p>
 </td>
         </tr>
     <tr id="MAX_TIMER_ID_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=52">MAX_TIMER_ID_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=50">MAX_TIMER_ID_LENGTH</a></td>
             <td>
                     <code>64</code>
                 </td>

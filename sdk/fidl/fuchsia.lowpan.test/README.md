@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.lowpan.test
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## DeviceTest {#DeviceTest}
-*Defined in [fuchsia.lowpan.test/device_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=13)*
+*Defined in [fuchsia.lowpan.test/device_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=11)*
 
 
 ### GetCurrentChannel {#DeviceTest.GetCurrentChannel}
 
 <p>Returns the current channel index for the radio.</p>
 
-#### Request
+#### Request {#DeviceTest.GetCurrentChannel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceTest.GetCurrentChannel_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,13 +36,13 @@
 <p>Returns the currently used MAC address, which can
 differ from the static factory-assigned MAC address.</p>
 
-#### Request
+#### Request {#DeviceTest.GetCurrentMacAddress_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceTest.GetCurrentMacAddress_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -54,13 +56,13 @@ differ from the static factory-assigned MAC address.</p>
 
 <p>Returns the current RSSI measured by the radio.</p>
 
-#### Request
+#### Request {#DeviceTest.GetCurrentRssi_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceTest.GetCurrentRssi_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -74,13 +76,13 @@ differ from the static factory-assigned MAC address.</p>
 
 <p>Returns the factory-assigned static MAC address.</p>
 
-#### Request
+#### Request {#DeviceTest.GetFactoryMacAddress_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceTest.GetFactoryMacAddress_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -94,13 +96,13 @@ differ from the static factory-assigned MAC address.</p>
 
 <p>Returns the current address filter settings.</p>
 
-#### Request
+#### Request {#DeviceTest.GetMacAddressFilterSettings_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceTest.GetMacAddressFilterSettings_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -115,13 +117,13 @@ differ from the static factory-assigned MAC address.</p>
 <p>Returns the version string describing the firmware/stack
 version that is in use.</p>
 
-#### Request
+#### Request {#DeviceTest.GetNcpVersion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceTest.GetNcpVersion_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -135,13 +137,13 @@ version that is in use.</p>
 
 <p>Returns a snapshot of the current neighbor table.</p>
 
-#### Request
+#### Request {#DeviceTest.GetNeighborTable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceTest.GetNeighborTable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -156,13 +158,13 @@ version that is in use.</p>
 <p>Returns the partition ID of the currently associated
 network partition.</p>
 
-#### Request
+#### Request {#DeviceTest.GetPartitionId_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceTest.GetPartitionId_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -175,13 +177,13 @@ network partition.</p>
 ### GetThreadRloc16 {#DeviceTest.GetThreadRloc16}
 
 
-#### Request
+#### Request {#DeviceTest.GetThreadRloc16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceTest.GetThreadRloc16_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -194,13 +196,13 @@ network partition.</p>
 ### GetThreadRouterId {#DeviceTest.GetThreadRouterId}
 
 
-#### Request
+#### Request {#DeviceTest.GetThreadRouterId_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceTest.GetThreadRouterId_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -215,7 +217,7 @@ network partition.</p>
 <p>Updates the address filter settings.</p>
 <p>Responds once the filter settings have taken effect.</p>
 
-#### Request
+#### Request {#DeviceTest.ReplaceMacAddressFilterSettings_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -226,7 +228,7 @@ network partition.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceTest.ReplaceMacAddressFilterSettings_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -243,13 +245,13 @@ interface has finished initialization the
 interface will attempt to reattach to the
 previous network.</p>
 
-#### Request
+#### Request {#DeviceTest.Reset_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceTest.Reset_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -262,10 +264,10 @@ previous network.</p>
 
 ## **ENUMS**
 
-### MacAddressFilterMode {#MacAddressFilterMode}
+### MacAddressFilterMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MacAddressFilterMode}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.lowpan.test/device_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=97)*
+*Defined in [fuchsia.lowpan.test/device_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=117)*
 
 <p>Describes the address filtering mode of the interface.</p>
 
@@ -300,10 +302,10 @@ dropped.</p>
 
 ## **TABLES**
 
-### MacAddressFilterItem {#MacAddressFilterItem}
+### MacAddressFilterItem  {#MacAddressFilterItem data-text="MacAddressFilterItem"}
 
 
-*Defined in [fuchsia.lowpan.test/device_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=66)*
+*Defined in [fuchsia.lowpan.test/device_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=86)*
 
 <p>An item in the MAC filter list.</p>
 
@@ -331,10 +333,10 @@ what the mesh topology ultimately looks like.</p>
 </td>
         </tr></table>
 
-### MacAddressFilterSettings {#MacAddressFilterSettings}
+### MacAddressFilterSettings  {#MacAddressFilterSettings data-text="MacAddressFilterSettings"}
 
 
-*Defined in [fuchsia.lowpan.test/device_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=82)*
+*Defined in [fuchsia.lowpan.test/device_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=102)*
 
 
 
@@ -362,10 +364,10 @@ the epitaph <code>ZX_ERR_INVALID_ARGUMENT</code>.</p>
 </td>
         </tr></table>
 
-### NeighborInfo {#NeighborInfo}
+### NeighborInfo  {#NeighborInfo data-text="NeighborInfo"}
 
 
-*Defined in [fuchsia.lowpan.test/device_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=120)*
+*Defined in [fuchsia.lowpan.test/device_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=140)*
 
 <p>Neighbor Table Entry</p>
 <p>See also: https://github.com/openthread/wpantund/blob/8db2a71c9597e08949dfc38d8c10f830e3de565c/third_party/openthread/src/ncp/spinel.h#L2356-L2373</p>
@@ -480,7 +482,7 @@ interpreted as if the LQI field were absent.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_FILTERED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=80">MAX_FILTERED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=100">MAX_FILTERED</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -489,7 +491,7 @@ interpreted as if the LQI field were absent.</p>
 </td>
         </tr>
     <tr id="MAX_NEIGHBORS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=11">MAX_NEIGHBORS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=9">MAX_NEIGHBORS</a></td>
             <td>
                     <code>1024</code>
                 </td>
@@ -505,7 +507,7 @@ interpreted as if the LQI field were absent.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MacAddress">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=63">MacAddress</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=83">MacAddress</a></td>
             <td>
                 <code>vector</code>[<code>8</code>]</td>
             <td><p>LoWPAN MAC address</p>

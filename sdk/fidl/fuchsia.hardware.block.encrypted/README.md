@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.block.encrypted
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## DeviceManager {#DeviceManager}
-*Defined in [fuchsia.hardware.block.encrypted/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.encrypted/devicemanager.fidl;l=22)*
+*Defined in [fuchsia.hardware.block.encrypted/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.encrypted/devicemanager.fidl;l=20)*
 
 <p>An interface to the zxcrypt driver, as bound to a single block device with
 a zxcrypt superblock.  zxcrypt devices are encrypted, and before their
@@ -23,13 +25,13 @@ the unsealed child device is removed, but that's not straightforward today.)
 Returns <code>ZX_ERR_BAD_STATE</code> if the device is already sealed.
 Returns <code>ZX_OK</code> on success.</p>
 
-#### Request
+#### Request {#DeviceManager.Seal_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceManager.Seal_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -49,13 +51,13 @@ or the device is unbound.
 Returns <code>ZX_OK</code> on success.
 Returns other errors if operations on the underlying block device return errors.</p>
 
-#### Request
+#### Request {#DeviceManager.Shred_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceManager.Shred_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -77,7 +79,7 @@ Returns <code>ZX_ERR_BAD_STATE</code> and keeps the device open if the device is
 Returns other errors if operations on the underlying block device return errors.
 Returns <code>ZX_OK</code> on success.</p>
 
-#### Request
+#### Request {#DeviceManager.Unseal_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -93,7 +95,7 @@ Returns <code>ZX_OK</code> on success.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceManager.Unseal_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -121,7 +123,7 @@ Returns <code>ZX_OK</code> on success.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_KEY_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.encrypted/devicemanager.fidl;l=13">MAX_KEY_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.encrypted/devicemanager.fidl;l=11">MAX_KEY_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>

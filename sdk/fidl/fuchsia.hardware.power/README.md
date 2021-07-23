@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.power
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## Power {#Power}
-*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.power/power.fidl;l=16)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.power/power.fidl;l=15)*
 
 
 ### GetCurrentVoltage {#Power.GetCurrentVoltage}
 
 <p>Get current voltage in uV.</p>
 
-#### Request
+#### Request {#Power.GetCurrentVoltage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -24,7 +26,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Power.GetCurrentVoltage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,13 +45,13 @@
 
 <p>Get power domain status</p>
 
-#### Request
+#### Request {#Power.GetPowerDomainStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Power.GetPowerDomainStatus_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -68,13 +70,13 @@
 
 <p>Get Supported Voltage Range. min and max are in micorVolts(uV)</p>
 
-#### Request
+#### Request {#Power.GetSupportedVoltageRange_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Power.GetSupportedVoltageRange_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -98,7 +100,7 @@
 
 <p>Read ctrl register of PMIC</p>
 
-#### Request
+#### Request {#Power.ReadPmicCtrlReg_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -109,7 +111,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Power.ReadPmicCtrlReg_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -132,7 +134,7 @@ be made considering the min_needed_voltage(in uV) and max_supported_voltage(in u
 If voltages mentioned are out of supported voltage range of domain(obtained by calling
 GetSupportedVoltageRange), the callee will be registered with the supported voltage range.</p>
 
-#### Request
+#### Request {#Power.RegisterPowerDomain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -148,7 +150,7 @@ GetSupportedVoltageRange), the callee will be registered with the supported volt
         </tr></table>
 
 
-#### Response
+#### Response {#Power.RegisterPowerDomain_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -164,7 +166,7 @@ GetSupportedVoltageRange), the callee will be registered with the supported volt
 is transitioned to after considering supported voltage ranges of all the registered
 dependents. &quot;voltage&quot; should be in uV.</p>
 
-#### Request
+#### Request {#Power.RequestVoltage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -175,7 +177,7 @@ dependents. &quot;voltage&quot; should be in uV.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Power.RequestVoltage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -195,13 +197,13 @@ dependents. &quot;voltage&quot; should be in uV.</p>
 <p>Unregister the callee for this power domain. The callee will no longer be considered as
 a dependent of this power domain.</p>
 
-#### Request
+#### Request {#Power.UnregisterPowerDomain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Power.UnregisterPowerDomain_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -215,7 +217,7 @@ a dependent of this power domain.</p>
 
 <p>Write to ctrl register of PMIC</p>
 
-#### Request
+#### Request {#Power.WritePmicCtrlReg_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -231,7 +233,7 @@ a dependent of this power domain.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Power.WritePmicCtrlReg_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -249,10 +251,10 @@ a dependent of this power domain.</p>
 
 ## **ENUMS**
 
-### PowerDomainStatus {#PowerDomainStatus}
+### PowerDomainStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PowerDomainStatus}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.power/power.fidl;l=10)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.power/power.fidl;l=8)*
 
 
 

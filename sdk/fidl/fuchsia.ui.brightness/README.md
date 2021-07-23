@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.brightness
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ColorAdjustmentHandler {#ColorAdjustmentHandler}
-*Defined in [fuchsia.ui.brightness/color_adjustment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/color_adjustment.fidl;l=12)*
+*Defined in [fuchsia.ui.brightness/color_adjustment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/color_adjustment.fidl;l=10)*
 
 <p>Handler implemented by the owner of the presentation.
 The UI component that controls brightness and screen tint uses this protocol to request changes
@@ -16,7 +18,7 @@ to the screen's color adjustment matrix.</p>
 
 <p>Called when the color adjustment  has changed.</p>
 
-#### Request
+#### Request {#ColorAdjustmentHandler.SetColorAdjustment_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -29,7 +31,7 @@ to the screen's color adjustment matrix.</p>
 
 
 ## Control {#Control}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=16)*
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=14)*
 
 <p>Control provides an interface to manage the brightness component.</p>
 
@@ -37,13 +39,13 @@ to the screen's color adjustment matrix.</p>
 
 <p>Gets the maximum supported backlight brightness in nits, if known.</p>
 
-#### Request
+#### Request {#Control.GetMaxAbsoluteBrightness_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Control.GetMaxAbsoluteBrightness_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -58,7 +60,7 @@ to the screen's color adjustment matrix.</p>
 <p>Turns the auto-brightness mode on.
 SetManualBrightness will turn it off.</p>
 
-#### Request
+#### Request {#Control.SetAutoBrightness_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -71,7 +73,7 @@ SetManualBrightness will turn it off.</p>
 This will change the brightness curve by the factor of the adjustment.
 The adjustment is in the range of -1.0 to 1.0.</p>
 
-#### Request
+#### Request {#Control.SetAutoBrightnessAdjustment_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -90,7 +92,7 @@ This will override the built-in brightness curve.
 The default brightness curve will be used if the table is empty.
 The connection will be closed if table errors are detected.</p>
 
-#### Request
+#### Request {#Control.SetBrightnessTable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -109,7 +111,7 @@ Used by e.g. Settings to set manual brightness using a slider
 Value is in the range 0.0 to 1.0 representing min to max and
 will be clamped if out of range.</p>
 
-#### Request
+#### Request {#Control.SetManualBrightness_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -126,7 +128,7 @@ will be clamped if out of range.</p>
 <p>Set manual brightness specifying the duration over which the
 target brightness will be set.</p>
 
-#### Request
+#### Request {#Control.SetManualBrightnessSmooth_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -148,13 +150,13 @@ target brightness will be set.</p>
 <p>Requests the current auto-brightness mode.
 This call implements the Hanging Get protocol.</p>
 
-#### Request
+#### Request {#Control.WatchAutoBrightness_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Control.WatchAutoBrightness_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -169,13 +171,13 @@ This call implements the Hanging Get protocol.</p>
 <p>Gets the current auto brightness adjustment.
 This call implements the Hanging Get protocol.</p>
 
-#### Request
+#### Request {#Control.WatchAutoBrightnessAdjustment_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Control.WatchAutoBrightnessAdjustment_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -192,13 +194,13 @@ This result is valid for both manual and auto-brightness modes
 and is typically used to show the current brightness on a slider.
 This call implements the Hanging Get protocol.</p>
 
-#### Request
+#### Request {#Control.WatchCurrentBrightness_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Control.WatchCurrentBrightness_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -212,8 +214,8 @@ This call implements the Hanging Get protocol.</p>
 
 ## **STRUCTS**
 
-### BrightnessPoint {#BrightnessPoint}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=62)*
+### BrightnessPoint  {#BrightnessPoint data-text="BrightnessPoint"}
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=77)*
 
 <p>A tuple representing a point on the auto-brightness curve
 Ambient_lux and nits must be positive values.</p>
@@ -237,8 +239,8 @@ Ambient_lux and nits must be positive values.</p>
         </tr>
 </table>
 
-### BrightnessTable {#BrightnessTable}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=69)*
+### BrightnessTable  {#BrightnessTable data-text="BrightnessTable"}
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=84)*
 
 <p>A set of points defining the auto-brightness curve.
 The ambient_lux values must be monotonically increasing.</p>
@@ -255,8 +257,8 @@ The ambient_lux values must be monotonically increasing.</p>
         </tr>
 </table>
 
-### Control_GetMaxAbsoluteBrightness_Response {#Control_GetMaxAbsoluteBrightness_Response}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=57)*
+### Control_GetMaxAbsoluteBrightness_Response  {#Control_GetMaxAbsoluteBrightness_Response data-text="Control_GetMaxAbsoluteBrightness_Response"}
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=70)*
 
 
 
@@ -277,7 +279,7 @@ The ambient_lux values must be monotonically increasing.</p>
 
 ## **TABLES**
 
-### ColorAdjustmentTable {#ColorAdjustmentTable}
+### ColorAdjustmentTable  {#ColorAdjustmentTable data-text="ColorAdjustmentTable"}
 
 
 *Defined in [fuchsia.ui.brightness/color_adjustment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/color_adjustment.fidl;l=18)*
@@ -303,8 +305,8 @@ This field may be omitted to disable color adjustment.</p>
 
 ## **UNIONS**
 
-### Control_GetMaxAbsoluteBrightness_Result {#Control_GetMaxAbsoluteBrightness_Result}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=57)*
+### Control_GetMaxAbsoluteBrightness_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Control_GetMaxAbsoluteBrightness_Result data-text="Control_GetMaxAbsoluteBrightness_Result"}
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=70)*
 
 
 <table>
@@ -332,7 +334,7 @@ This field may be omitted to disable color adjustment.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="brightness">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=12">brightness</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=10">brightness</a></td>
             <td>
                 <code>float32</code></td>
             <td><p>A normalized relative brightness adjustment in the range

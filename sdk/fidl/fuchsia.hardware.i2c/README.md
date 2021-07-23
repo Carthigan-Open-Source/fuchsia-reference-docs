@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.i2c
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=64)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=61)*
 
 
 ### SubordinateTransfer {#Device.SubordinateTransfer}
 
 <p>Send and receive data on the I2C device.</p>
 
-#### Request
+#### Request {#Device.SubordinateTransfer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -24,7 +26,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SubordinateTransfer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -40,7 +42,7 @@
         </tr></table>
 
 ## Device2 {#Device2}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=72)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=73)*
 
 
 ### Transfer {#Device2.Transfer}
@@ -59,7 +61,7 @@ data itself returned in vectors.</p>
 read. Upon success <code>read_segments_data</code> would return a vector with one element, the byte
 read.</p>
 
-#### Request
+#### Request {#Device2.Transfer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -80,7 +82,7 @@ read.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device2.Transfer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -91,13 +93,13 @@ read.</p>
         </tr></table>
 
 ## I2c {#I2c}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=22)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=23)*
 
 
 ### GetInterrupt {#I2c.GetInterrupt}
 
 
-#### Request
+#### Request {#I2c.GetInterrupt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -108,7 +110,7 @@ read.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#I2c.GetInterrupt_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -127,13 +129,13 @@ read.</p>
 
 <p>Returns the maximum transfer size for read and write operations on the channel.</p>
 
-#### Request
+#### Request {#I2c.GetMaxTransferSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#I2c.GetMaxTransferSize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -158,7 +160,7 @@ reads and writes can be specified.  At least the last op must have the stop flag
 The results of the operations are returned asynchronously via the transact_cb.
 The cookie parameter can be used to pass your own private data to the transact_cb callback.</p>
 
-#### Request
+#### Request {#I2c.Transact_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -169,7 +171,7 @@ The cookie parameter can be used to pass your own private data to the transact_c
         </tr></table>
 
 
-#### Response
+#### Response {#I2c.Transact_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -188,8 +190,8 @@ The cookie parameter can be used to pass your own private data to the transact_c
 
 ## **STRUCTS**
 
-### Device2_Transfer_Response {#Device2_Transfer_Response}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=91)*
+### Device2_Transfer_Response  {#Device2_Transfer_Response data-text="Device2_Transfer_Response"}
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=93)*
 
 
 
@@ -204,8 +206,8 @@ The cookie parameter can be used to pass your own private data to the transact_c
         </tr>
 </table>
 
-### I2cOp {#I2cOp}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=15)*
+### I2cOp  {#I2cOp data-text="I2cOp"}
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=13)*
 
 <p>See <code>Transact</code> below for usage.</p>
 
@@ -235,8 +237,8 @@ The cookie parameter can be used to pass your own private data to the transact_c
         </tr>
 </table>
 
-### Segment {#Segment}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=58)*
+### Segment  {#Segment data-text="Segment"}
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=55)*
 
 <p>Segment header for a serialized SubordinateTransfer.
 TODO(fxbug.dev/32864): Avoid requiring serialization and have SubordinateTransfer take an argument of
@@ -265,10 +267,10 @@ TODO(fxbug.dev/32864): Avoid requiring serialization and have SubordinateTransfe
 
 ## **ENUMS**
 
-### SegmentType {#SegmentType}
+### SegmentType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SegmentType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=14)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=11)*
 
 
 
@@ -294,10 +296,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### I2CBusMetadata {#I2CBusMetadata}
+### I2CBusMetadata  {#I2CBusMetadata data-text="I2CBusMetadata"}
 
 
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=50)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=47)*
 
 <p>Passed to the i2c driver in metadata as DEVICE_METADATA_I2C_CHANNELS.</p>
 
@@ -313,10 +315,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### I2CChannel {#I2CChannel}
+### I2CChannel  {#I2CChannel data-text="I2CChannel"}
 
 
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=24)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=21)*
 
 <p>Used to inform the i2c driver about an attached i2c device.</p>
 
@@ -402,8 +404,8 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
 
 ## **UNIONS**
 
-### Device2_Transfer_Result {#Device2_Transfer_Result}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=91)*
+### Device2_Transfer_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device2_Transfer_Result data-text="Device2_Transfer_Result"}
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=93)*
 
 
 <table>
@@ -429,7 +431,7 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="I2C_10_BIT_ADDR_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=10">I2C_10_BIT_ADDR_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=8">I2C_10_BIT_ADDR_MASK</a></td>
             <td>
                     <code>61440</code>
                 </td>
@@ -437,7 +439,7 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
             <td></td>
         </tr>
     <tr id="I2C_MAX_RW_OPS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=11">I2C_MAX_RW_OPS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=9">I2C_MAX_RW_OPS</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -445,7 +447,7 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
             <td></td>
         </tr>
     <tr id="I2C_MAX_TOTAL_TRANSFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=12">I2C_MAX_TOTAL_TRANSFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=10">I2C_MAX_TOTAL_TRANSFER</a></td>
             <td>
                     <code>4096</code>
                 </td>
@@ -453,7 +455,7 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_SEGMENTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=11">MAX_COUNT_SEGMENTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=9">MAX_COUNT_SEGMENTS</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -461,7 +463,7 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
             <td></td>
         </tr>
     <tr id="MAX_I2C_CHANNEL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=12">MAX_I2C_CHANNEL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=10">MAX_I2C_CHANNEL</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -469,7 +471,7 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
             <td></td>
         </tr>
     <tr id="MAX_TRANSFER_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=10">MAX_TRANSFER_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=8">MAX_TRANSFER_SIZE</a></td>
             <td>
                     <code>8196</code>
                 </td>

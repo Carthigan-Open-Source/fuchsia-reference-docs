@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.annotation
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Registry {#Registry}
-*Defined in [fuchsia.ui.annotation/annotation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.annotation/annotation.fidl;l=14)*
+*Defined in [fuchsia.ui.annotation/annotation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.annotation/annotation.fidl;l=12)*
 
 <p>Annotation allows a privileged client service to create an &quot;annotation&quot;
 <code>ViewHolder</code>, linked with an annotation <code>View</code> drawn within the View-space
@@ -47,7 +49,7 @@ Clients should remove the annotation <code>View</code> and <code>Session</code> 
 <li>ZX_ERR_PEER_CLOSED, if Scenic fails creating the annotation <code>ViewHolder</code>.</li>
 </ul>
 
-#### Request
+#### Request {#Registry.CreateAnnotationViewHolder_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -63,7 +65,7 @@ Clients should remove the annotation <code>View</code> and <code>Session</code> 
         </tr></table>
 
 
-#### Response
+#### Response {#Registry.CreateAnnotationViewHolder_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>

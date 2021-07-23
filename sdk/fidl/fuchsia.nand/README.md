@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.nand
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Broker {#Broker}
-*Defined in [fuchsia.nand/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.nand/broker.fidl;l=27)*
+*Defined in [fuchsia.nand/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.nand/broker.fidl;l=25)*
 
 <p>The Broker allows for serialized entry to the raw nand, which ensures only a single client is
 ever talking to the nand device, and all higher level clients have disconnected. In addition,
@@ -16,7 +18,7 @@ present.</p>
 ### Erase {#Broker.Erase}
 
 
-#### Request
+#### Request {#Broker.Erase_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -27,7 +29,7 @@ present.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Broker.Erase_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -40,13 +42,13 @@ present.</p>
 ### GetInfo {#Broker.GetInfo}
 
 
-#### Request
+#### Request {#Broker.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Broker.GetInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -64,7 +66,7 @@ present.</p>
 ### Read {#Broker.Read}
 
 
-#### Request
+#### Request {#Broker.Read_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -75,7 +77,7 @@ present.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Broker.Read_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -93,7 +95,7 @@ present.</p>
 ### Write {#Broker.Write}
 
 
-#### Request
+#### Request {#Broker.Write_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -104,7 +106,7 @@ present.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Broker.Write_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -118,8 +120,8 @@ present.</p>
 
 ## **STRUCTS**
 
-### BrokerRequest {#BrokerRequest}
-*Defined in [fuchsia.nand/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.nand/broker.fidl;l=12)*
+### BrokerRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BrokerRequest data-text="BrokerRequest"}
+*Defined in [fuchsia.nand/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.nand/broker.fidl;l=10)*
 
 
 

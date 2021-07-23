@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.castwindow
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## InteractionHandler {#InteractionHandler}
-*Defined in [fuchsia.castwindow/window.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castwindow/window.fidl;l=15)*
+*Defined in [fuchsia.castwindow/window.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castwindow/window.fidl;l=13)*
 
 <p>Routes interaction requests to the application instance identified
 by |session_id|.</p>
@@ -14,7 +16,7 @@ by |session_id|.</p>
 ### SendInteraction {#InteractionHandler.SendInteraction}
 
 
-#### Request
+#### Request {#InteractionHandler.SendInteraction_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -39,10 +41,10 @@ by |session_id|.</p>
 
 ## **ENUMS**
 
-### Interaction {#Interaction}
+### Interaction [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Interaction}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castwindow/window.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castwindow/window.fidl;l=8)*
+*Defined in [fuchsia.castwindow/window.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castwindow/window.fidl;l=6)*
 
 
 

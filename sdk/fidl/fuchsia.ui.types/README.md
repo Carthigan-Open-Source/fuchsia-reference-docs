@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.types
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### ColorRgb {#ColorRgb}
-*Defined in [fuchsia.ui.types/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.types/types.fidl;l=20)*
+### ColorRgb  {#ColorRgb data-text="ColorRgb"}
+*Defined in [fuchsia.ui.types/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.types/types.fidl;l=18)*
 
 <p>Represents a color without alpha channel. Range per channel is usually
 between 0.0 and 1.0.</p>
@@ -39,8 +41,8 @@ between 0.0 and 1.0.</p>
         </tr>
 </table>
 
-### ColorRgba {#ColorRgba}
-*Defined in [fuchsia.ui.types/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.types/types.fidl;l=11)*
+### ColorRgba  {#ColorRgba data-text="ColorRgba"}
+*Defined in [fuchsia.ui.types/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.types/types.fidl;l=9)*
 
 <p>Represents a color. Interfaces that use this struct should document whether
 or not the floats have been premultiplied by alpha. Range per channel is

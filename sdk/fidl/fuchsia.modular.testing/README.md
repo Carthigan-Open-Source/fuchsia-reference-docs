@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.modular.testing
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## InterceptedComponent {#InterceptedComponent}
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.testing/test_harness.fidl;l=88)*
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.testing/test_harness.fidl;l=98)*
 
 <p>InterceptedComponent represents an intercepted component's lifecycle.
 Closing this connection causes the component to be killed, and is
@@ -19,7 +21,7 @@ values here are bubbled up to the
 <code>fuchsia.sys.ComponentController.OnTerminated</code> event. The <code>OnKill</code> event
 is sent, and this InterceptedComponent handle is closed.</p>
 
-#### Request
+#### Request {#InterceptedComponent.Exit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,13 +45,13 @@ is sent, and this InterceptedComponent handle is closed.</p>
 
 
 
-#### Response
+#### Response {#InterceptedComponent.OnKill_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## TestHarness {#TestHarness}
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.testing/test_harness.fidl;l=32)*
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.testing/test_harness.fidl;l=30)*
 
 <p>The <code>TestHarness</code> service is used to run the modular runtime under a
 hermetic environment and drive integration tests under it. Tests may use
@@ -73,7 +75,7 @@ twice.</li>
 <p>Connects to environment services injected into the TestHarness
 environment.</p>
 
-#### Request
+#### Request {#TestHarness.ConnectToEnvironmentService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -103,7 +105,7 @@ names).</p>
 <li><code>ZX_ERR_INVALID_ARGS</code>: if <code>service</code> is not set to a value.</li>
 </ul>
 
-#### Request
+#### Request {#TestHarness.ConnectToModularService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -126,7 +128,7 @@ InterceptedComponent/Exit to provide exit code and reason.</p>
 
 
 
-#### Response
+#### Response {#TestHarness.OnNewComponent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -146,7 +148,7 @@ InterceptedComponent/Exit to provide exit code and reason.</p>
 <p>Parses a JSON modular configuration string into BasemgrConfig and
 SessionmgrConfig. This method may be called before <code>Run()</code> is called.</p>
 
-#### Request
+#### Request {#TestHarness.ParseConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -157,7 +159,7 @@ SessionmgrConfig. This method may be called before <code>Run()</code> is called.
         </tr></table>
 
 
-#### Response
+#### Response {#TestHarness.ParseConfig_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -186,7 +188,7 @@ twice in <code>spec.env_services</code></li>
 <li><code>ZX_ERR_ALREADY_BOUND</code>: Run() was already called.</li>
 </ul>
 
-#### Request
+#### Request {#TestHarness.Run_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -202,8 +204,8 @@ twice in <code>spec.env_services</code></li>
 
 ## **STRUCTS**
 
-### ComponentService {#ComponentService}
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.testing/test_harness.fidl;l=186)*
+### ComponentService  {#ComponentService data-text="ComponentService"}
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.testing/test_harness.fidl;l=199)*
 
 <p>Describes a service to be provided by a component instance.</p>
 
@@ -235,10 +237,10 @@ The service is retrieved from this component's /out/svc namespace.</p>
 
 ## **TABLES**
 
-### EnvironmentServicesSpec {#EnvironmentServicesSpec}
+### EnvironmentServicesSpec [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EnvironmentServicesSpec data-text="EnvironmentServicesSpec"}
 
 
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.testing/test_harness.fidl;l=168)*
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.testing/test_harness.fidl;l=181)*
 
 <p>Options for configuring the test harness environment with services.</p>
 <p>If the same service is provided in more than one place, <code>TestHarness</code>
@@ -272,10 +274,10 @@ environment's life.</p>
 </td>
         </tr></table>
 
-### InterceptSpec {#InterceptSpec}
+### InterceptSpec [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InterceptSpec data-text="InterceptSpec"}
 
 
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.testing/test_harness.fidl;l=197)*
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.testing/test_harness.fidl;l=210)*
 
 <p>Describes a component to intercept. Malformed parameters result in closing
 <code>TestHarness</code> with a <code>ZX_ERR_INVALID_ARGS</code> epitaph.</p>
@@ -313,10 +315,10 @@ override the default constructed manifest, which only has the required
 </td>
         </tr></table>
 
-### TestHarnessSpec {#TestHarnessSpec}
+### TestHarnessSpec [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TestHarnessSpec data-text="TestHarnessSpec"}
 
 
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.testing/test_harness.fidl;l=113)*
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.testing/test_harness.fidl;l=126)*
 
 <p>Defines the setup of an environment running an instance of the modular
 framework used for testing purposes. This table is supplied to
@@ -423,8 +425,8 @@ parent environment.</p>
 
 ## **UNIONS**
 
-### ModularService {#ModularService}
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.testing/test_harness.fidl;l=78)*
+### ModularService [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ModularService data-text="ModularService"}
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.testing/test_harness.fidl;l=88)*
 
 <p>Describes which service to connect to using <code>ConnectToModularService()</code>.</p>
 

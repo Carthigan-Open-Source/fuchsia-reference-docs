@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.sessionmanager
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Startup {#Startup}
-*Defined in [fuchsia.sessionmanager/startup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/session/fidl/fuchsia.sessionmanager/startup.fidl;l=17)*
+*Defined in [fuchsia.sessionmanager/startup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/session/fidl/fuchsia.sessionmanager/startup.fidl;l=15)*
 
 <p>A protocol that instructs session manager to launch.</p>
 <p>This protocol is used to allow session manager to exist as a child
@@ -18,7 +20,7 @@ explanation.</p>
 ### LaunchSessionManager {#Startup.LaunchSessionManager}
 
 
-#### Request
+#### Request {#Startup.LaunchSessionManager_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>

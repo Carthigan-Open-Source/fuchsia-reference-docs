@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.mipicsi
@@ -6,19 +8,19 @@
 ## **PROTOCOLS**
 
 ## MipiCsi {#MipiCsi}
-*Defined in [fuchsia.hardware.mipicsi/mipicsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.mipicsi/mipicsi.fidl;l=54)*
+*Defined in [fuchsia.hardware.mipicsi/mipicsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.mipicsi/mipicsi.fidl;l=53)*
 
 
 ### DeInit {#MipiCsi.DeInit}
 
 
-#### Request
+#### Request {#MipiCsi.DeInit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#MipiCsi.DeInit_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -31,7 +33,7 @@
 ### Init {#MipiCsi.Init}
 
 
-#### Request
+#### Request {#MipiCsi.Init_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -47,7 +49,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#MipiCsi.Init_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -61,8 +63,8 @@
 
 ## **STRUCTS**
 
-### MipiAdapInfo {#MipiAdapInfo}
-*Defined in [fuchsia.hardware.mipicsi/mipicsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.mipicsi/mipicsi.fidl;l=46)*
+### MipiAdapInfo  {#MipiAdapInfo data-text="MipiAdapInfo"}
+*Defined in [fuchsia.hardware.mipicsi/mipicsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.mipicsi/mipicsi.fidl;l=44)*
 
 
 
@@ -98,8 +100,8 @@
         </tr>
 </table>
 
-### MipiInfo {#MipiInfo}
-*Defined in [fuchsia.hardware.mipicsi/mipicsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.mipicsi/mipicsi.fidl;l=10)*
+### MipiInfo  {#MipiInfo data-text="MipiInfo"}
+*Defined in [fuchsia.hardware.mipicsi/mipicsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.mipicsi/mipicsi.fidl;l=8)*
 
 
 
@@ -139,10 +141,10 @@
 
 ## **ENUMS**
 
-### MipiImageFormat {#MipiImageFormat}
+### MipiImageFormat [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MipiImageFormat}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.mipicsi/mipicsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.mipicsi/mipicsi.fidl;l=22)*
+*Defined in [fuchsia.hardware.mipicsi/mipicsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.mipicsi/mipicsi.fidl;l=20)*
 
 <p>Values for Image Formats.</p>
 
@@ -174,10 +176,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### MipiModes {#MipiModes}
+### MipiModes [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MipiModes}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.mipicsi/mipicsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.mipicsi/mipicsi.fidl;l=32)*
+*Defined in [fuchsia.hardware.mipicsi/mipicsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.mipicsi/mipicsi.fidl;l=30)*
 
 <p>Values for different MIPI modes.</p>
 
@@ -197,10 +199,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### MipiPath {#MipiPath}
+### MipiPath [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MipiPath}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.mipicsi/mipicsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.mipicsi/mipicsi.fidl;l=41)*
+*Defined in [fuchsia.hardware.mipicsi/mipicsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.mipicsi/mipicsi.fidl;l=39)*
 
 <p>Values for virtual channel.</p>
 

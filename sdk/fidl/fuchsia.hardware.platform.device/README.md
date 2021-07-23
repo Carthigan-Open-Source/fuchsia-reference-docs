@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.platform.device
@@ -6,19 +8,19 @@
 ## **PROTOCOLS**
 
 ## PDev {#PDev}
-*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.device/platform-device.fidl;l=44)*
+*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.device/platform-device.fidl;l=43)*
 
 
 ### GetBoardInfo {#PDev.GetBoardInfo}
 
 
-#### Request
+#### Request {#PDev.GetBoardInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#PDev.GetBoardInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -36,7 +38,7 @@
 ### GetBti {#PDev.GetBti}
 
 
-#### Request
+#### Request {#PDev.GetBti_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -47,7 +49,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#PDev.GetBti_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -65,13 +67,13 @@
 ### GetDeviceInfo {#PDev.GetDeviceInfo}
 
 
-#### Request
+#### Request {#PDev.GetDeviceInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#PDev.GetDeviceInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -89,7 +91,7 @@
 ### GetInterrupt {#PDev.GetInterrupt}
 
 
-#### Request
+#### Request {#PDev.GetInterrupt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -105,7 +107,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#PDev.GetInterrupt_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -123,7 +125,7 @@
 ### GetMmio {#PDev.GetMmio}
 
 
-#### Request
+#### Request {#PDev.GetMmio_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -134,7 +136,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#PDev.GetMmio_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -152,7 +154,7 @@
 ### GetSmc {#PDev.GetSmc}
 
 
-#### Request
+#### Request {#PDev.GetSmc_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -163,7 +165,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#PDev.GetSmc_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -182,8 +184,8 @@
 
 ## **STRUCTS**
 
-### PdevBoardInfo {#PdevBoardInfo}
-*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.device/platform-device.fidl;l=23)*
+### PdevBoardInfo  {#PdevBoardInfo data-text="PdevBoardInfo"}
+*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.device/platform-device.fidl;l=21)*
 
 
 
@@ -224,8 +226,8 @@
         </tr>
 </table>
 
-### PdevDeviceInfo {#PdevDeviceInfo}
-*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.device/platform-device.fidl;l=10)*
+### PdevDeviceInfo  {#PdevDeviceInfo data-text="PdevDeviceInfo"}
+*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.device/platform-device.fidl;l=8)*
 
 
 
@@ -303,8 +305,8 @@
         </tr>
 </table>
 
-### PdevMmio {#PdevMmio}
-*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.device/platform-device.fidl;l=35)*
+### PdevMmio [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PdevMmio data-text="PdevMmio"}
+*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.device/platform-device.fidl;l=33)*
 
 
 

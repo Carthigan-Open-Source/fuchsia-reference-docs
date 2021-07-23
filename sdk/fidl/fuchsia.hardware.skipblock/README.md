@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.skipblock
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## SkipBlock {#SkipBlock}
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=79)*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=77)*
 
 <p>SkipBlock is a layer on top of a raw NAND device that skips bad blocks, but provides no
 higher-level processing like wear leveling.</p>
@@ -20,13 +22,13 @@ frequently enough for performance or wear-leveling to be an issue.</p>
 <p>The block count can shrink in the event that a bad block is grown. It is
 recommended to call this again after a bad block is grown.</p>
 
-#### Request
+#### Request {#SkipBlock.GetPartitionInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#SkipBlock.GetPartitionInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -45,7 +47,7 @@ recommended to call this again after a bad block is grown.</p>
 
 <p>Reads the specified blocks into the provided vmo.</p>
 
-#### Request
+#### Request {#SkipBlock.Read_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -56,7 +58,7 @@ recommended to call this again after a bad block is grown.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SkipBlock.Read_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -75,7 +77,7 @@ physical block map to change, all previously written blocks at logical
 addresses after the section being written should be considered corrupted,
 and rewritten if applicable.</p>
 
-#### Request
+#### Request {#SkipBlock.Write_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -86,7 +88,7 @@ and rewritten if applicable.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SkipBlock.Write_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -113,7 +115,7 @@ physical block map to change, all previously written blocks at logical
 addresses after the section being written should be considered corrupted,
 and rewritten if applicable.</p>
 
-#### Request
+#### Request {#SkipBlock.WriteBytes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -124,7 +126,7 @@ and rewritten if applicable.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SkipBlock.WriteBytes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -156,7 +158,7 @@ block range that covers the write range. If the method returns failure, fall bac
 re-write the backed-up data (can be updated with the new data) to the minimal block
 range using either WriteBytes or Write method.</p>
 
-#### Request
+#### Request {#SkipBlock.WriteBytesWithoutErase_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -167,7 +169,7 @@ range using either WriteBytes or Write method.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SkipBlock.WriteBytesWithoutErase_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -181,8 +183,8 @@ range using either WriteBytes or Write method.</p>
 
 ## **STRUCTS**
 
-### PartitionInfo {#PartitionInfo}
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=14)*
+### PartitionInfo  {#PartitionInfo data-text="PartitionInfo"}
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=12)*
 
 
 
@@ -214,8 +216,8 @@ range using either WriteBytes or Write method.</p>
         </tr>
 </table>
 
-### ReadWriteOperation {#ReadWriteOperation}
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=24)*
+### ReadWriteOperation [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ReadWriteOperation data-text="ReadWriteOperation"}
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=22)*
 
 
 
@@ -255,8 +257,8 @@ range using either WriteBytes or Write method.</p>
         </tr>
 </table>
 
-### WriteBytesOperation {#WriteBytesOperation}
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=57)*
+### WriteBytesOperation [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WriteBytesOperation data-text="WriteBytesOperation"}
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=55)*
 
 
 
@@ -310,10 +312,10 @@ Must be flash page aligned.</p>
 
 ## **ENUMS**
 
-### WriteBytesMode {#WriteBytesMode}
+### WriteBytesMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WriteBytesMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=35)*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=33)*
 
 
 
@@ -358,7 +360,7 @@ for write in the future.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="GUID_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=11">GUID_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=9">GUID_LEN</a></td>
             <td>
                     <code>16</code>
                 </td>

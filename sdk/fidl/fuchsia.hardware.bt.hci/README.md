@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.bt.hci
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## BtHci {#BtHci}
-*Defined in [fuchsia.hardware.bt.hci/bt-hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.hci/bt-hci.fidl;l=11)*
+*Defined in [fuchsia.hardware.bt.hci/bt-hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.hci/bt-hci.fidl;l=10)*
 
 
 ### OpenAclDataChannel {#BtHci.OpenAclDataChannel}
@@ -14,7 +16,7 @@
 <p>Open the two-way HCI ACL data channel.
 Returns ZX_ERR_ALREADY_BOUND if the channel is already open.</p>
 
-#### Request
+#### Request {#BtHci.OpenAclDataChannel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -25,7 +27,7 @@ Returns ZX_ERR_ALREADY_BOUND if the channel is already open.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#BtHci.OpenAclDataChannel_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -41,7 +43,7 @@ Returns ZX_ERR_ALREADY_BOUND if the channel is already open.</p>
 receiving event packets.  Returns ZX_ERR_ALREADY_BOUND if the channel
 is already open.</p>
 
-#### Request
+#### Request {#BtHci.OpenCommandChannel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -52,7 +54,7 @@ is already open.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#BtHci.OpenCommandChannel_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -74,7 +76,7 @@ controller.</li>
 Returns ZX_ERR_ALREADY_BOUND if the channel is already open.</li>
 </ul>
 
-#### Request
+#### Request {#BtHci.OpenSnoopChannel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -85,7 +87,7 @@ Returns ZX_ERR_ALREADY_BOUND if the channel is already open.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#BtHci.OpenSnoopChannel_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

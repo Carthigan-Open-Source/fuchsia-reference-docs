@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.block.partition
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## BlockPartition {#BlockPartition}
-*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=30)*
+*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=29)*
 
 
 ### GetGuid {#BlockPartition.GetGuid}
 
 <p>Get a GUID of the partition (if one exists).</p>
 
-#### Request
+#### Request {#BlockPartition.GetGuid_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -24,7 +26,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#BlockPartition.GetGuid_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,13 +45,13 @@
 
 <p>Get the name of the partition (if one exists).</p>
 
-#### Request
+#### Request {#BlockPartition.GetName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BlockPartition.GetName_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -65,7 +67,7 @@
         </tr></table>
 
 ## Partition {#Partition}
-*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=23)*
+*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=21)*
 
 <p>Partition describes a region of one or more block devices, labelled
 with distinguishing identifiers.</p>
@@ -74,7 +76,7 @@ with distinguishing identifiers.</p>
 
 <p>Attaches a VMO to the currently running FIFO server.</p>
 
-#### Request
+#### Request {#Partition.AttachVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -85,7 +87,7 @@ with distinguishing identifiers.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Partition.AttachVmo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -111,13 +113,13 @@ the server automatically cleans up all resources anyway. In this case,
 however, the client will have no guarantee that the next invocation of
 &quot;GetFifo&quot; will return a connection successfully.</p>
 
-#### Request
+#### Request {#Partition.CloseFifo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Partition.CloseFifo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -131,13 +133,13 @@ however, the client will have no guarantee that the next invocation of
 
 <p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
 
-#### Request
+#### Request {#Partition.GetFifo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Partition.GetFifo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -156,13 +158,13 @@ however, the client will have no guarantee that the next invocation of
 
 <p>Get information about the underlying block device.</p>
 
-#### Request
+#### Request {#Partition.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Partition.GetInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -182,13 +184,13 @@ however, the client will have no guarantee that the next invocation of
 <p>Gets the instance GUID of the partition (if one exists).
 If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
-#### Request
+#### Request {#Partition.GetInstanceGuid_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Partition.GetInstanceGuid_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -208,13 +210,13 @@ If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 <p>Gets the name of the partition (if one exists).
 If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
-#### Request
+#### Request {#Partition.GetName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Partition.GetName_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -234,7 +236,7 @@ If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
 <p>Returns stats about the block device on the provided buffer and optionally
 clears the counters.</p>
 
-#### Request
+#### Request {#Partition.GetStats_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -245,7 +247,7 @@ clears the counters.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Partition.GetStats_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -265,13 +267,13 @@ clears the counters.</p>
 <p>Gets the type GUID of the partition (if one exists).
 If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
-#### Request
+#### Request {#Partition.GetTypeGuid_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Partition.GetTypeGuid_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -292,13 +294,13 @@ If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 <p>WARNING: This is only added for parity with block device ioctls;
 this is going to move into the device FIDL API.</p>
 
-#### Request
+#### Request {#Partition.RebindDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Partition.RebindDevice_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -312,8 +314,8 @@ this is going to move into the device FIDL API.</p>
 
 ## **STRUCTS**
 
-### GUID {#GUID}
-*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=17)*
+### GUID  {#GUID data-text="GUID"}
+*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=15)*
 
 <p>A Globally Unique Identifier (GUID) used to distinguish partitions.</p>
 
@@ -350,8 +352,8 @@ this is going to move into the device FIDL API.</p>
         </tr>
 </table>
 
-### GUID {#GUID}
-*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=16)*
+### GUID  {#GUID data-text="GUID"}
+*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=14)*
 
 <p>A Globally Unique IDentifier, which may be utilized to identify
 a partition.</p>
@@ -372,10 +374,10 @@ a partition.</p>
 
 ## **ENUMS**
 
-### GUIDType {#GUIDType}
+### GUIDType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#GUIDType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=24)*
+*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=22)*
 
 
 
@@ -402,7 +404,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="GUID_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=11">GUID_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=9">GUID_LENGTH</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -411,7 +413,7 @@ Type: <code>uint8</code>
 </td>
         </tr>
     <tr id="GUID_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=10">GUID_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=8">GUID_LENGTH</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -419,7 +421,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="MAX_PARTITION_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=14">MAX_PARTITION_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=12">MAX_PARTITION_NAME_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -428,7 +430,7 @@ Type: <code>uint8</code>
 </td>
         </tr>
     <tr id="NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=11">NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=9">NAME_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.images
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ImagePipe {#ImagePipe}
-*Defined in [fuchsia.images/image_pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_pipe.fidl;l=67)*
+*Defined in [fuchsia.images/image_pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_pipe.fidl;l=65)*
 
 <p>ImagePipe is a mechanism for streaming shared images between a producer
 and a consumer which may be running in different processes.</p>
@@ -88,7 +90,7 @@ host memory).</p>
 exceeds the memory object's bounds</li>
 </ul>
 
-#### Request
+#### Request {#ImagePipe.AddImage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -144,7 +146,7 @@ and future frames (see presentation_info.fidl).</p>
 <li><code>image_id</code> does not reference a currently registered image resource</li>
 </ul>
 
-#### Request
+#### Request {#ImagePipe.PresentImage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -170,7 +172,7 @@ and future frames (see presentation_info.fidl).</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ImagePipe.PresentImage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -195,7 +197,7 @@ the image may still be in use in the presentation queue.</p>
 <li><code>image_id</code> does not reference a currently registered image resource</li>
 </ul>
 
-#### Request
+#### Request {#ImagePipe.RemoveImage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -208,7 +210,7 @@ the image may still be in use in the presentation queue.</p>
 
 
 ## ImagePipe2 {#ImagePipe2}
-*Defined in [fuchsia.images/image_pipe2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_pipe2.fidl;l=73)*
+*Defined in [fuchsia.images/image_pipe2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_pipe2.fidl;l=71)*
 
 <p>ImagePipe is a mechanism for streaming shared images between a producer
 and a consumer which may be running in different processes.</p>
@@ -286,7 +288,7 @@ details.</p>
 <li><code>buffer_collection_id</code> is already registered</li>
 </ul>
 
-#### Request
+#### Request {#ImagePipe2.AddBufferCollection_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -323,7 +325,7 @@ BufferCollection bounds</li>
 <li>No resource is allocated in the registered BufferCollection.</li>
 </ul>
 
-#### Request
+#### Request {#ImagePipe2.AddImage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -376,7 +378,7 @@ This sequence works as a cancellation mechanism.</p>
 <li><code>image_id</code> does not reference a currently registered image resource</li>
 </ul>
 
-#### Request
+#### Request {#ImagePipe2.PresentImage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -402,7 +404,7 @@ This sequence works as a cancellation mechanism.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ImagePipe2.PresentImage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -426,7 +428,7 @@ the image may still be in use in the presentation queue.</p>
 <li><code>buffer_collection_id</code> does not reference a currently registered BufferCollection</li>
 </ul>
 
-#### Request
+#### Request {#ImagePipe2.RemoveBufferCollection_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -453,7 +455,7 @@ the image may still be in use in the presentation queue.</p>
 <li><code>image_id</code> does not reference a currently registered image resource</li>
 </ul>
 
-#### Request
+#### Request {#ImagePipe2.RemoveImage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -469,8 +471,8 @@ the image may still be in use in the presentation queue.</p>
 
 ## **STRUCTS**
 
-### EncodedImage {#EncodedImage}
-*Defined in [fuchsia.images/encoded_image.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/encoded_image.fidl;l=10)*
+### EncodedImage [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EncodedImage data-text="EncodedImage"}
+*Defined in [fuchsia.images/encoded_image.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/encoded_image.fidl;l=8)*
 
 
 
@@ -494,8 +496,8 @@ the image may still be in use in the presentation queue.</p>
         </tr>
 </table>
 
-### ImageInfo {#ImageInfo}
-*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=128)*
+### ImageInfo  {#ImageInfo data-text="ImageInfo"}
+*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=126)*
 
 <p>Information about a graphical image (texture) including its format and size.</p>
 
@@ -567,8 +569,8 @@ the image may still be in use in the presentation queue.</p>
         </tr>
 </table>
 
-### PresentationInfo {#PresentationInfo}
-*Defined in [fuchsia.images/presentation_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/presentation_info.fidl;l=11)*
+### PresentationInfo  {#PresentationInfo data-text="PresentationInfo"}
+*Defined in [fuchsia.images/presentation_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/presentation_info.fidl;l=9)*
 
 <p>Information returned by methods such as <code>ImagePipe.PresentImage()</code> and
 <code>Session.Present()</code>, when the consumer begins preparing the first frame
@@ -608,10 +610,10 @@ changing display modes.</p>
 
 ## **ENUMS**
 
-### AlphaFormat {#AlphaFormat}
+### AlphaFormat [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AlphaFormat}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=101)*
+*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=99)*
 
 <p>Specifies how alpha information should be interpreted.</p>
 
@@ -637,10 +639,10 @@ Blend function is: (src.RGB * src.A) + (dest.RGB * (1 - src.A))</p>
 </td>
         </tr></table>
 
-### ColorSpace {#ColorSpace}
+### ColorSpace [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ColorSpace}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=85)*
+*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=83)*
 
 <p>Specifies how pixel color information should be interpreted.</p>
 
@@ -652,10 +654,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### MemoryType {#MemoryType}
+### MemoryType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MemoryType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/memory_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/memory_type.fidl;l=9)*
+*Defined in [fuchsia.images/memory_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/memory_type.fidl;l=7)*
 
 <p>Specifies the type of VMO's memory.</p>
 
@@ -674,10 +676,10 @@ VkImportMemoryFuchsiaHandleInfoKHR wrapped in a VkMemoryAllocateInfo.</p>
 </td>
         </tr></table>
 
-### PixelFormat {#PixelFormat}
+### PixelFormat [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PixelFormat}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=9)*
+*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=7)*
 
 <p>Specifies how pixels are represented in the image buffer.</p>
 
@@ -752,10 +754,10 @@ Equivalent to Zircon <code>ABGR_8888</code> pixel format on little-endian arch.<
 </td>
         </tr></table>
 
-### Tiling {#Tiling}
+### Tiling [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Tiling}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=90)*
+*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=88)*
 
 <p>Specifies how pixels are arranged in memory.</p>
 
@@ -775,10 +777,10 @@ Equivalent to <code>VK_IMAGE_TILING_OPTIMAL</code>.</p>
 </td>
         </tr></table>
 
-### Transform {#Transform}
+### Transform [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Transform}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=113)*
+*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=111)*
 
 
 
@@ -817,7 +819,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ACQUIRE_RELEASE_FENCE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_pipe2.fidl;l=12">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_pipe2.fidl;l=10">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
             <td>
                     <code>16</code>
                 </td>

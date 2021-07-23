@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.thermal
@@ -38,7 +40,7 @@ respectively.</p>
 ranges, which are defined based on the Actor's specified <code>trip_points</code>.</li>
 </ul>
 
-#### Request
+#### Request {#Actor.SetThermalState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -49,13 +51,13 @@ ranges, which are defined based on the Actor's specified <code>trip_points</code
         </tr></table>
 
 
-#### Response
+#### Response {#Actor.SetThermalState_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## Controller {#Controller}
-*Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=49)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=47)*
 
 <p>A protocol providing the API for a client service to subscribe to receive thermal state updates.</p>
 
@@ -90,7 +92,7 @@ be returned.</li>
 <li>error a [fuchsia.thermal/Error] value indicating the reason (if any) that Subscribe failed</li>
 </ul>
 
-#### Request
+#### Request {#Controller.Subscribe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -111,7 +113,7 @@ be returned.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.Subscribe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -125,7 +127,7 @@ be returned.</li>
 
 ## **STRUCTS**
 
-### Controller_Subscribe_Response {#Controller_Subscribe_Response}
+### Controller_Subscribe_Response  {#Controller_Subscribe_Response data-text="Controller_Subscribe_Response"}
 *Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=76)*
 
 
@@ -134,8 +136,8 @@ be returned.</li>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### TripPoint {#TripPoint}
-*Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=39)*
+### TripPoint  {#TripPoint data-text="TripPoint"}
+*Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=37)*
 
 <p>Configuration for a single trip point. The trip point will be activated when the thermal load
 is greater than or equal to <code>activate_at</code>, and deactivated when it is less than
@@ -168,10 +170,10 @@ states.</p>
 
 ## **ENUMS**
 
-### ActorType {#ActorType}
+### ActorType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ActorType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=10)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=8)*
 
 <p>A value to indicate which type of subsystem an Actor connection represents. The Controller may
 leverage this extra information to thermally limit only specific subsystems as needed.</p>
@@ -188,10 +190,10 @@ leverage this extra information to thermally limit only specific subsystems as n
             <td></td>
         </tr></table>
 
-### Error {#Error}
+### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=16)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=14)*
 
 <p>Error codes for the thermal protocol.</p>
 
@@ -215,7 +217,7 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Controller_Subscribe_Result {#Controller_Subscribe_Result}
+### Controller_Subscribe_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_Subscribe_Result data-text="Controller_Subscribe_Result"}
 *Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=76)*
 
 
@@ -242,7 +244,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_THERMAL_LOAD">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=31">MAX_THERMAL_LOAD</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=29">MAX_THERMAL_LOAD</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -253,7 +255,7 @@ be specified within this range.</p>
 </td>
         </tr>
     <tr id="MAX_TRIP_POINT_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=26">MAX_TRIP_POINT_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=24">MAX_TRIP_POINT_COUNT</a></td>
             <td>
                     <code>100</code>
                 </td>

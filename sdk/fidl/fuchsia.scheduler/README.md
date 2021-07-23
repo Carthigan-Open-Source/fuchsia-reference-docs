@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.scheduler
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ProfileProvider {#ProfileProvider}
-*Defined in [fuchsia.scheduler/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/profile.fidl;l=17)*
+*Defined in [fuchsia.scheduler/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/profile.fidl;l=16)*
 
 
 ### GetCpuAffinityProfile {#ProfileProvider.GetCpuAffinityProfile}
@@ -15,7 +17,7 @@
 <p>TODO(fxbug.dev/40858): This API will be deprecated and removed in the future, use
 SetProfileByRole instead.</p>
 
-#### Request
+#### Request {#ProfileProvider.GetCpuAffinityProfile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -26,7 +28,7 @@ SetProfileByRole instead.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ProfileProvider.GetCpuAffinityProfile_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -47,7 +49,7 @@ SetProfileByRole instead.</p>
 <p>TODO(fxbug.dev/40858): This API will be deprecated and removed in the future, use
 SetProfileByRole instead.</p>
 
-#### Request
+#### Request {#ProfileProvider.GetDeadlineProfile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -73,7 +75,7 @@ SetProfileByRole instead.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ProfileProvider.GetDeadlineProfile_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -94,7 +96,7 @@ SetProfileByRole instead.</p>
 <p>TODO(fxbug.dev/40858): This API will be deprecated and removed in the future, use
 SetProfileByRole instead.</p>
 
-#### Request
+#### Request {#ProfileProvider.GetProfile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -110,7 +112,7 @@ SetProfileByRole instead.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ProfileProvider.GetProfile_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -131,7 +133,7 @@ SetProfileByRole instead.</p>
 parameters of the profile are system dependent and may vary based on
 device-specific tuning and/or runtime system goals.</p>
 
-#### Request
+#### Request {#ProfileProvider.SetProfileByRole_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -147,7 +149,7 @@ device-specific tuning and/or runtime system goals.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ProfileProvider.SetProfileByRole_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -161,8 +163,8 @@ device-specific tuning and/or runtime system goals.</p>
 
 ## **STRUCTS**
 
-### CpuSet {#CpuSet}
-*Defined in [fuchsia.scheduler/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/profile.fidl;l=12)*
+### CpuSet  {#CpuSet data-text="CpuSet"}
+*Defined in [fuchsia.scheduler/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/profile.fidl;l=10)*
 
 
 

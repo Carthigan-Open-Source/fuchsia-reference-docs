@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # zx
@@ -9,10 +11,10 @@
 
 ## **ENUMS**
 
-### obj_type {#obj_type}
+### obj_type [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#obj_type}
 Type: <code>uint32</code>
 
-*Defined in [zx/zx_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=61)*
+*Defined in [zx/zx_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=59)*
 
 
 
@@ -147,10 +149,10 @@ Type: <code>uint32</code>
 
 ## **BITS**
 
-### rights {#rights}
+### rights [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#rights}
 Type: <code>uint32</code>
 
-*Defined in [zx/rights.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=9)*
+*Defined in [zx/rights.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=7)*
 
 
 
@@ -235,6 +237,10 @@ Type: <code>uint32</code>
             <td>APPLY_PROFILE</td>
             <td>524288</td>
             <td></td>
+        </tr><tr id="rights.MANAGE_SOCKET">
+            <td>MANAGE_SOCKET</td>
+            <td>1048576</td>
+            <td></td>
         </tr><tr id="rights.SAME_RIGHTS">
             <td>SAME_RIGHTS</td>
             <td>2147483648</td>
@@ -247,7 +253,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CHANNEL_MAX_MSG_BYTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=56">CHANNEL_MAX_MSG_BYTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=54">CHANNEL_MAX_MSG_BYTES</a></td>
             <td>
                     <code>65536</code>
                 </td>
@@ -255,7 +261,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="CHANNEL_MAX_MSG_HANDLES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=57">CHANNEL_MAX_MSG_HANDLES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=55">CHANNEL_MAX_MSG_HANDLES</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -263,7 +269,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="DEFAULT_CHANNEL_RIGHTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=40">DEFAULT_CHANNEL_RIGHTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=39">DEFAULT_CHANNEL_RIGHTS</a></td>
             
             <td></td>
         </tr>
@@ -273,7 +279,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAX_CPUS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=59">MAX_CPUS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=57">MAX_CPUS</a></td>
             <td>
                     <code>512</code>
                 </td>
@@ -281,7 +287,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAX_NAME_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=58">MAX_NAME_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=56">MAX_NAME_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -289,22 +295,22 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="RIGHTS_BASIC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=35">RIGHTS_BASIC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=34">RIGHTS_BASIC</a></td>
             
             <td></td>
         </tr>
     <tr id="RIGHTS_IO">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=36">RIGHTS_IO</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=35">RIGHTS_IO</a></td>
             
             <td></td>
         </tr>
     <tr id="RIGHTS_POLICY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=38">RIGHTS_POLICY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=37">RIGHTS_POLICY</a></td>
             
             <td></td>
         </tr>
     <tr id="RIGHTS_PROPERTY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=37">RIGHTS_PROPERTY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/rights.fidl;l=36">RIGHTS_PROPERTY</a></td>
             
             <td></td>
         </tr>
@@ -317,62 +323,62 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="duration">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=24">duration</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=22">duration</a></td>
             <td>
                 <code>int64</code></td>
             <td></td>
         </tr><tr id="gpaddr">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=42">gpaddr</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=40">gpaddr</a></td>
             <td>
                 <code>uint64</code></td>
             <td></td>
         </tr><tr id="koid">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=30">koid</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=28">koid</a></td>
             <td>
                 <code>uint64</code></td>
             <td></td>
         </tr><tr id="off">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=45">off</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=43">off</a></td>
             <td>
                 <code>uint64</code></td>
             <td></td>
         </tr><tr id="paddr">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=36">paddr</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=34">paddr</a></td>
             <td>
                 <code>uint64</code></td>
             <td></td>
         </tr><tr id="paddr32">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=39">paddr32</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=37">paddr32</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>
         </tr><tr id="procarg">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=48">procarg</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=46">procarg</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>
         </tr><tr id="signals">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=51">signals</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=49">signals</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>
         </tr><tr id="status">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=17">status</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=15">status</a></td>
             <td>
                 <code>int32</code></td>
             <td></td>
         </tr><tr id="ticks">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=27">ticks</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=25">ticks</a></td>
             <td>
                 <code>int64</code></td>
             <td></td>
         </tr><tr id="time">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=21">time</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=19">time</a></td>
             <td>
                 <code>int64</code></td>
             <td></td>
         </tr><tr id="vaddr">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=33">vaddr</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/vdso/zx_common.fidl;l=31">vaddr</a></td>
             <td>
                 <code>uint64</code></td>
             <td></td>

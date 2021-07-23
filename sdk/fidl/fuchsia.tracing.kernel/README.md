@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.tracing.kernel
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.tracing.kernel/ktrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl;l=13)*
+*Defined in [fuchsia.tracing.kernel/ktrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl;l=10)*
 
 
 ### Rewind {#Controller.Rewind}
 
 <p>Rewind the trace buffer.</p>
 
-#### Request
+#### Request {#Controller.Rewind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.Rewind_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -33,7 +35,7 @@
 
 <p>Start tracing.</p>
 
-#### Request
+#### Request {#Controller.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -44,7 +46,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.Start_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -58,13 +60,13 @@
 
 <p>Stop tracing.</p>
 
-#### Request
+#### Request {#Controller.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.Stop_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -75,7 +77,7 @@
         </tr></table>
 
 ## Reader {#Reader}
-*Defined in [fuchsia.tracing.kernel/ktrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl;l=27)*
+*Defined in [fuchsia.tracing.kernel/ktrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl;l=32)*
 
 
 ### GetBytesWritten {#Reader.GetBytesWritten}
@@ -83,13 +85,13 @@
 <p>Get the number of bytes written to the trace buffer.
 <code>size</code> is valid if, and only if, <code>status</code> is <code>ZX_OK</code>.</p>
 
-#### Request
+#### Request {#Reader.GetBytesWritten_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Reader.GetBytesWritten_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -109,7 +111,7 @@
 <p>Read <code>count</code> bytes from ktrace buffer at <code>offset</code>
 and return <code>data</code> read upon success</p>
 
-#### Request
+#### Request {#Reader.ReadAt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -125,7 +127,7 @@ and return <code>data</code> read upon success</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Reader.ReadAt_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -158,7 +160,7 @@ and return <code>data</code> read upon success</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_BUF">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl;l=24">MAX_BUF</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl;l=29">MAX_BUF</a></td>
             <td>
                     <code>8192</code>
                 </td>

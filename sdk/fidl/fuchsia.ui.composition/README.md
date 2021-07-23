@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.composition
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Allocator {#Allocator}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=76)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=75)*
 
 
 ### RegisterBufferCollection {#Allocator.RegisterBufferCollection}
@@ -16,7 +18,7 @@ participants, one of which is the Flatland Renderer. Some content, such as Image
 BufferCollection as their backing memory.</p>
 <p>See <a class='link' href='#RegisterBufferCollectionArgs'>RegisterBufferCollectionArgs</a> for information on each argument.</p>
 
-#### Request
+#### Request {#Allocator.RegisterBufferCollection_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -27,7 +29,7 @@ BufferCollection as their backing memory.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Allocator.RegisterBufferCollection_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -38,7 +40,7 @@ BufferCollection as their backing memory.</p>
         </tr></table>
 
 ## ContentLink {#ContentLink}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=96)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=97)*
 
 <p>A protocol that provides information about a particular Link to the parent client. Flatland
 instances may contain any number of ContentLinks, each of which may or may not be attached to
@@ -53,13 +55,13 @@ returned ContentLinkStatus.</p>
 <p>It is invalid to call <code>GetStatus</code> while a previous call is still pending. Doing so will
 cause both this channel and the Flatland channel that handed out ContentLink to be closed.</p>
 
-#### Request
+#### Request {#ContentLink.GetStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ContentLink.GetStatus_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -70,7 +72,7 @@ cause both this channel and the Flatland channel that handed out ContentLink to 
         </tr></table>
 
 ## Flatland {#Flatland}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=228)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=230)*
 
 <p>Each Flatland instance contains a Graph, which consists of a set of objects, and the
 relationships between those objects. The client can specify a subset of those objects
@@ -88,7 +90,7 @@ executed until <a class='link' href='#Present'>Present</a> is called.</p>
 attached to it or its children, will be rendered on top of the parent's Content, as well as
 any previously added children.</p>
 
-#### Request
+#### Request {#Flatland.AddChild_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -110,7 +112,7 @@ any previously added children.</p>
 <p>This function will reset all state on this interface. This includes destroying all existing
 Links without returning the associated Token to the caller.</p>
 
-#### Request
+#### Request {#Flatland.ClearGraph_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -129,7 +131,7 @@ valid range, etc.)</p>
 <p>Zero is not a valid Image id. All other values are valid, assuming they are not already in
 use for another piece of Content (see <a class='link' href='#ReleaseImage'>ReleaseImage</a> for more details).</p>
 
-#### Request
+#### Request {#Flatland.CreateImage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -172,7 +174,7 @@ in use for another piece of Content (see <a class='link' href='#ReleaseLink'>Rel
 <p>Lifecycle note. The lifetime of the ContentLink channel is bound by the peer GraphLinkToken.
 When the GraphLinkToken dies, this ContentLink channel is destroyed.</p>
 
-#### Request
+#### Request {#Flatland.CreateLink_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -216,7 +218,7 @@ Transforms in the order the children were added. See <a class='link' href='#AddC
 <p>Zero is not a valid transform id. All other values are valid, assuming they are not already
 in use (see <a class='link' href='#ReleaseTransform'>ReleaseTransform</a> for more details).</p>
 
-#### Request
+#### Request {#Flatland.CreateTransform_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -250,7 +252,7 @@ channel to be torn down.</p>
 <p>Lifecycle note. The lifetime of the GraphLink channel is bound by the peer ContentLinkToken.
 When the ContentLinkToken dies, this GraphLink channel is destroyed.</p>
 
-#### Request
+#### Request {#Flatland.LinkToParent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -267,6 +269,28 @@ When the ContentLinkToken dies, this GraphLink channel is destroyed.</p>
 
 
 
+### OnError {#Flatland.OnError}
+
+<p>If an error occurrs after a <a class='link' href='#Present'>Present</a>, an <code>OnError</code> event will fire
+with associated information.</p>
+<p>FlatlandErrors will close the connection with the client.</p>
+<ul>
+<li>response <code>error</code> the error a client may receive after performing some
+invalid operations.</li>
+</ul>
+
+
+
+#### Response {#Flatland.OnError_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#FlatlandError'>FlatlandError</a></code>
+            </td>
+        </tr></table>
+
 ### OnFramePresented {#Flatland.OnFramePresented}
 
 <p>This event is fired whenever a set of one or more <a class='link' href='#Present'>Present</a>s are
@@ -275,13 +299,13 @@ presented simultaneously, and are therefore no longer in flight.</p>
 have taken effect in the scene graph, and are globally visible.</p>
 <p>Clients do NOT have to implement a handler for this event for basic
 frame scheduling, unless they explicitly want feedback on prior frame
-presentation. All future frame information is given in the <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a>
+presentation. All future frame information is given in the <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a>
 event.</p>
 <p>TODO(fxbug.dev/63305): remove <code>num_presents_allowed</code> from this event.</p>
 
 
 
-#### Response
+#### Response {#Flatland.OnFramePresented_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -291,38 +315,29 @@ event.</p>
             </td>
         </tr></table>
 
-### OnPresentProcessed {#Flatland.OnPresentProcessed}
+### OnNextFrameBegin {#Flatland.OnNextFrameBegin}
 
 <p>This event is fired when clients should expect minimal resource
 contention. Clients may use the timing of this event to begin their
 rendering work, using the information returned to inform their
 scheduling decisions.</p>
+<p>Importantly, OnNextFrameBegin is only fired when the client has one or
+more present credits, including what is returned in this event. It is
+therefore safe to present once every time this event fires.</p>
 <ul>
-<li>
-<p>response <code>values</code> the table of information a client needs to produce
-its next frame. See <a class='link' href='#OnPresentProcessedValues'>OnPresentProcessedValues</a> for more information.</p>
-</li>
-<li>
-<p>response <code>error</code> the error a client may receive after performing some
-invalid operations. If there is an <code>error</code> with a positive int value, then
-<code>values</code> is not guaranteed to hold any valid fields.</p>
-</li>
+<li>response <code>values</code> the table of information a client needs to produce
+its next frame. See <a class='link' href='#OnNextFrameBeginValues'>OnNextFrameBeginValues</a> for more information.</li>
 </ul>
 
 
 
-#### Response
+#### Response {#Flatland.OnNextFrameBegin_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>values</code></td>
             <td>
-                <code><a class='link' href='#OnPresentProcessedValues'>OnPresentProcessedValues</a></code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code><a class='link' href='#OnNextFrameBeginValues'>OnNextFrameBeginValues</a></code>
             </td>
         </tr></table>
 
@@ -330,20 +345,20 @@ invalid operations. If there is an <code>error</code> with a positive int value,
 
 <p>Complete execution of all feed-forward operations.</p>
 <p>If executing an operation produces an error (e.g., CreateTransform(0)),
-<a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a> emits a non-success Error type. Operations that produce errors
-are ignored and the channel is closed.</p>
-<p>If the execution is completed successfully, <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a> emits NO_ERROR along
+an <a class='link' href='#OnError'>OnError</a> event is emitted. Operations that produce errors are ignored and
+the channel is closed.</p>
+<p>If the execution is completed successfully, <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a> emits NO_ERROR along
 with other valid fields.</p>
 <p>The client may only call <a class='link' href='#Present'>Present</a> when they have a non-zero number
 of present credits, which are tracked by the server. The server may
-increment the number of credits when it fires the <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a> event, which
+increment the number of credits when it fires the <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a> event, which
 informs the client when it receives additional present credits. Each <a class='link' href='#Present'>Present</a>
 call uses one present credit and decrements the server count by one. If
 the client calls <a class='link' href='#Present'>Present</a> with no present credits, the server will return a
 <code>NO_PRESENTS_REMAINING</code> error.</p>
-<p>The client should assume that prior to receiving any <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a>
+<p>The client should assume that prior to receiving any <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a>
 events, they have one present credit.</p>
-<p>Every <a class='link' href='#Present'>Present</a> call results in one <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a> event, and one
+<p>Every <a class='link' href='#Present'>Present</a> call results in one <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a> event, and one
 <a class='link' href='#OnFramePresented'>OnFramePresented</a> event, typically in that order.</p>
 <p>When the commands flushed by <a class='link' href='#Present'>Present</a> make it to display, an
 <a class='link' href='#OnFramePresented'>OnFramePresented</a> event is fired. This event includes information
@@ -353,7 +368,7 @@ frame.</p>
 more detailed information on what arguments are passed in and their
 role.</p>
 
-#### Request
+#### Request {#Flatland.Present_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -376,7 +391,7 @@ reused when creating new Images.</p>
 <p>It is an error to call functions with a released id (unless that id has been reused to
 construct a new Image).</p>
 
-#### Request
+#### Request {#Flatland.ReleaseImage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -399,7 +414,7 @@ content.</p>
 requires a call to <a class='link' href='#Present'>Present</a> to be executed. The ContentLinkToken will be returned after the
 presented operations have been executed.</p>
 
-#### Request
+#### Request {#Flatland.ReleaseLink_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -410,7 +425,7 @@ presented operations have been executed.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Flatland.ReleaseLink_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -430,7 +445,7 @@ reused when creating new Transforms.</p>
 <p>It is an error to call functions with a released id (unless that id has been reused to
 construct a new Transform).</p>
 
-#### Request
+#### Request {#Flatland.ReleaseTransform_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -446,7 +461,7 @@ construct a new Transform).</p>
 
 <p>Removes a child Transform from a parent Transform.</p>
 
-#### Request
+#### Request {#Flatland.RemoveChild_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -474,7 +489,7 @@ function on a Transform that already has Content will replace that Content.</p>
 <p>Calling this function with a Content id of 0 will remove any Content currently on the
 Transform.</p>
 
-#### Request
+#### Request {#Flatland.SetContent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -497,7 +512,7 @@ Transform.</p>
 to logs to help client distinguish what is theirs. |name| can be an arbitrary string, but
 the current process name (see fsl::GetCurrentProcessName()) is a good default.</p>
 
-#### Request
+#### Request {#Flatland.SetDebugName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -515,7 +530,7 @@ the current process name (see fsl::GetCurrentProcessName()) is a good default.</
 image occupies. This combined with the global translation of the transform it is attached
 to determines the size and location of where the content is rendered on the display.</p>
 
-#### Request
+#### Request {#Flatland.SetImageDestinationSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -544,7 +559,7 @@ image. In other words, the region specifed by |rect| must not exceed the ranges
 (rect.y + rect.height &gt; image_height) or if any of the values are negative, this will
 result in an error.</p>
 
-#### Request
+#### Request {#Flatland.SetImageSampleRegion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -568,7 +583,7 @@ special properties that are not part of the Transform hierarchy. Those propertie
 using this function.</p>
 <p>The logical_size must have positive X and Y components.</p>
 
-#### Request
+#### Request {#Flatland.SetLinkProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -596,7 +611,7 @@ the moment |SetOpacity| is only valid when called on a leaf transform. Flatland 
 report an error if the opacity is changed to be anything other than 1.0 on a non-leaf
 node, or if a child is added to an existing leaf node with an opacity value &lt; 1.0.</p>
 
-#### Request
+#### Request {#Flatland.SetOpacity_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -618,7 +633,7 @@ node, or if a child is added to an existing leaf node with an opacity value &lt;
 <p>Sets the orientation on a Transform. The order of geometric attribute application is
 addressed in the documentation for <a class='link' href='#SetTranslation'>SetTranslation</a>.</p>
 
-#### Request
+#### Request {#Flatland.SetOrientation_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -647,7 +662,7 @@ released (see <a class='link' href='#ReleaseTransform'>ReleaseTransform</a> for 
 calling SetRootTransform(0) clears the current Root, destroying any previously released
 objects that are not referenced by the new root.</p>
 
-#### Request
+#### Request {#Flatland.SetRootTransform_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -670,7 +685,7 @@ objects that are not referenced by the new root.</p>
 <p>Sets the translation on a Transform. The order of geometric attribute application is
 addressed above.</p>
 
-#### Request
+#### Request {#Flatland.SetTranslation_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -698,13 +713,13 @@ SetRootTransform(0) instead.</p>
 requires a call to <a class='link' href='#Present'>Present</a> to be executed. The GraphLinkToken will be returned after the
 presented operations have been executed.</p>
 
-#### Request
+#### Request {#Flatland.UnlinkFromParent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Flatland.UnlinkFromParent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -715,7 +730,7 @@ presented operations have been executed.</p>
         </tr></table>
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=546)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=617)*
 
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
@@ -723,7 +738,7 @@ be attached underneath.  Only one FlatlandDisplay client connection is allowed a
 ### SetContent {#FlatlandDisplay.SetContent}
 
 
-#### Request
+#### Request {#FlatlandDisplay.SetContent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -741,7 +756,7 @@ be attached underneath.  Only one FlatlandDisplay client connection is allowed a
 
 
 ## GraphLink {#GraphLink}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=60)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=57)*
 
 <p>A protocol that provides information about a particular Link to the child client. Each Flatland
 instance may only specify a single root transform, so other objects in the graph can only be
@@ -763,13 +778,13 @@ changed.</p>
 <p>It is invalid to call <code>GetLayout</code> while a previous call is still pending. Doing so will
 cause both this channel and the Flatland channel that handed out GraphLink to be closed.</p>
 
-#### Request
+#### Request {#GraphLink.GetLayout_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#GraphLink.GetLayout_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -788,13 +803,13 @@ returned GraphLinkStatus.</p>
 <p>It is invalid to call <code>GetStatus</code> while a previous call is still pending. Doing so will
 cause both this channel and the Flatland channel that handed out GraphLink to be closed.</p>
 
-#### Request
+#### Request {#GraphLink.GetStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#GraphLink.GetStatus_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -804,11 +819,48 @@ cause both this channel and the Flatland channel that handed out GraphLink to be
             </td>
         </tr></table>
 
+## Screenshot {#Screenshot}
+*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=42)*
+
+<p>This protocol provides a low-level Screenshot API for clients to use.
+Screenshot clients should familiarize themselves with the sysmem and
+Allocator protocols as those are necessary to create the BufferCollections
+and images Screenshot uses.</p>
+
+### CreateImage {#Screenshot.CreateImage}
+
+<p>Clients should first use the Allocator protocol to register a
+BufferCollection for screenshot use.</p>
+<p>Afterwards, clients should create the image that will eventually be
+rendered to using this method.</p>
+<p>Finally, clients can use their specified <code>ImageId</code> in TakeScreenshot().</p>
+
+#### Request {#Screenshot.CreateImage_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>args</code></td>
+            <td>
+                <code><a class='link' href='#CreateImageArgs'>CreateImageArgs</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Screenshot.CreateImage_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Screenshot_CreateImage_Result'>Screenshot_CreateImage_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
-### Allocator_RegisterBufferCollection_Response {#Allocator_RegisterBufferCollection_Response}
+### Allocator_RegisterBufferCollection_Response  {#Allocator_RegisterBufferCollection_Response data-text="Allocator_RegisterBufferCollection_Response"}
 *Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=83)*
 
 
@@ -817,8 +869,8 @@ cause both this channel and the Flatland channel that handed out GraphLink to be
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BufferCollectionExportToken {#BufferCollectionExportToken}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=16)*
+### BufferCollectionExportToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionExportToken data-text="BufferCollectionExportToken"}
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=15)*
 
 <p>A typed wrapper for an eventpair, representing the registry endpoint of a buffer collection.</p>
 
@@ -834,8 +886,8 @@ cause both this channel and the Flatland channel that handed out GraphLink to be
         </tr>
 </table>
 
-### BufferCollectionImportToken {#BufferCollectionImportToken}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=22)*
+### BufferCollectionImportToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionImportToken data-text="BufferCollectionImportToken"}
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=21)*
 
 <p>A typed wrapper for an eventpair, representing the Image import endpoint of a buffer
 collection.</p>
@@ -852,8 +904,8 @@ collection.</p>
         </tr>
 </table>
 
-### ContentId {#ContentId}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=143)*
+### ContentId  {#ContentId data-text="ContentId"}
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=146)*
 
 <p>A user-defined identifier for a particular piece of Content. See Content creation functions
 (e.g. <a class='link' href='#CreateLink'>CreateLink</a>, <a class='link' href='#CreateImage'>CreateImage</a>) for more information.</p>
@@ -870,8 +922,8 @@ collection.</p>
         </tr>
 </table>
 
-### ContentLinkToken {#ContentLinkToken}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=116)*
+### ContentLinkToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ContentLinkToken data-text="ContentLinkToken"}
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=119)*
 
 <p>A typed wrapper for a channel, representing the parent endpoint of a Link. No messages will be
 sent over this channel, because it is only used as an unclonable object with peer.</p>
@@ -888,8 +940,8 @@ sent over this channel, because it is only used as an unclonable object with pee
         </tr>
 </table>
 
-### GraphLinkToken {#GraphLinkToken}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=110)*
+### GraphLinkToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#GraphLinkToken data-text="GraphLinkToken"}
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=113)*
 
 <p>A typed wrapper for a channel, representing the child endpoint of a Link. No messages will be
 sent over this channel, because it is only used as an unclonable object with peer.</p>
@@ -906,8 +958,17 @@ sent over this channel, because it is only used as an unclonable object with pee
         </tr>
 </table>
 
-### TransformId {#TransformId}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=137)*
+### Screenshot_CreateImage_Response  {#Screenshot_CreateImage_Response data-text="Screenshot_CreateImage_Response"}
+*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=50)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### TransformId  {#TransformId data-text="TransformId"}
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=140)*
 
 <p>A user-defined identifier for a particular transform. See <a class='link' href='#CreateTransform'>CreateTransform</a> and
 <a class='link' href='#ReleaseTransform'>ReleaseTransform</a> for more information.</p>
@@ -928,10 +989,10 @@ sent over this channel, because it is only used as an unclonable object with pee
 
 ## **ENUMS**
 
-### ContentLinkStatus {#ContentLinkStatus}
+### ContentLinkStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ContentLinkStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=86)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=87)*
 
 
 
@@ -945,43 +1006,59 @@ displayed.</p>
 </td>
         </tr></table>
 
-### Error {#Error}
+### CreateImageError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CreateImageError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=13)*
+*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=10)*
 
-<p>The set of error codes returned in <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a>. Everything except NO_ERROR, causes
+<p>The enum of possible errors following a <a class='link' href='#CreateImage'>CreateImage</a> call.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CreateImageError.MISSING_ARGS">
+            <td><code>MISSING_ARGS</code></td>
+            <td><code>1</code></td>
+            <td><p>One or more arguments are missing in <a class='link' href='#CreateImageArgs'>CreateImageArgs</a>.</p>
+</td>
+        </tr><tr id="CreateImageError.BAD_OPERATION">
+            <td><code>BAD_OPERATION</code></td>
+            <td><code>2</code></td>
+            <td><p>A general error occurred in <a class='link' href='#CreateImage'>CreateImage</a>.</p>
+</td>
+        </tr></table>
+
+### FlatlandError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlatlandError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=12)*
+
+<p>The set of error codes returned in <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a>. Everything except NO_ERROR, causes
 Flatland channel to be closed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.NO_ERROR">
-            <td><code>NO_ERROR</code></td>
-            <td><code>0</code></td>
-            <td><p>Indicates that the operation was successful.</p>
-</td>
-        </tr><tr id="Error.BAD_OPERATION">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlatlandError.BAD_OPERATION">
             <td><code>BAD_OPERATION</code></td>
             <td><code>1</code></td>
             <td><p>Indicates that the parameters used the function calls are invalid.</p>
 </td>
-        </tr><tr id="Error.NO_PRESENTS_REMAINING">
+        </tr><tr id="FlatlandError.NO_PRESENTS_REMAINING">
             <td><code>NO_PRESENTS_REMAINING</code></td>
             <td><code>2</code></td>
             <td><p>Indicates that <code>additional_present_credits</code> field was not properly processed and the client
 queued more <a class='link' href='#Present'>Present</a>s than allowed.</p>
 </td>
-        </tr><tr id="Error.BAD_HANGING_GET">
+        </tr><tr id="FlatlandError.BAD_HANGING_GET">
             <td><code>BAD_HANGING_GET</code></td>
             <td><code>3</code></td>
             <td><p>Indicates that the client has overwritten hanging gets in the protocols returned.</p>
 </td>
         </tr></table>
 
-### GraphLinkStatus {#GraphLinkStatus}
+### GraphLinkStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#GraphLinkStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=49)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=46)*
 
 <p>GraphLinks will be informed when they are actively attached to a output display (either
 directly, or through a chain of parent links) and when they are not. Until they are connected to
@@ -999,10 +1076,10 @@ a display, some pieces of information (such as pixel scale) may be unavailable.<
             <td></td>
         </tr></table>
 
-### Orientation {#Orientation}
+### Orientation [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Orientation}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=25)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=22)*
 
 
 
@@ -1025,10 +1102,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### RegisterBufferCollectionError {#RegisterBufferCollectionError}
+### RegisterBufferCollectionError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RegisterBufferCollectionError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=11)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=10)*
 
 <p>The set of error codes returned by Allocator::RegisterBufferCollection().</p>
 
@@ -1040,10 +1117,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### RegisterBufferCollectionUsage {#RegisterBufferCollectionUsage}
+### RegisterBufferCollectionUsage [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RegisterBufferCollectionUsage}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=27)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=26)*
 
 <p>The possible usages for registered buffer collection.</p>
 
@@ -1068,10 +1145,69 @@ screenshotting purposes.</p>
 
 ## **TABLES**
 
-### ImageProperties {#ImageProperties}
+### CreateImageArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateImageArgs data-text="CreateImageArgs"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=130)*
+*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=19)*
+
+<p>The table of arguments passed into the <a class='link' href='#CreateImage'>CreateImage</a> call. Note that all
+fields are necessary.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="CreateImageArgs.image_id">
+            <td>1</td>
+            <td><code>image_id</code></td>
+            <td>
+                <code><a class='link' href='#ImageId'>ImageId</a></code>
+            </td>
+            <td><p>The image ID for the image about to be created. It must be unique, and
+may not be 0, which is invalid.</p>
+</td>
+        </tr><tr id="CreateImageArgs.import_token">
+            <td>2</td>
+            <td><code>import_token</code></td>
+            <td>
+                <code><a class='link' href='#BufferCollectionImportToken'>BufferCollectionImportToken</a></code>
+            </td>
+            <td><p>The import token referencing a BufferCollection registered with
+Allocator. This function will fail unless all clients of the specified
+BufferCollection have set their constraints.</p>
+</td>
+        </tr><tr id="CreateImageArgs.vmo_index">
+            <td>3</td>
+            <td><code>vmo_index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The VMO index must be valid and in the range of constraints of the specified
+BufferCollection.</p>
+</td>
+        </tr><tr id="CreateImageArgs.image_width">
+            <td>4</td>
+            <td><code>image_width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>image_width must be valid and in the range of constraints of the specified
+BufferCollection.</p>
+</td>
+        </tr><tr id="CreateImageArgs.image_height">
+            <td>5</td>
+            <td><code>image_height</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>image_height must be valid and in the range of constraints of the specified
+BufferCollection.</p>
+</td>
+        </tr></table>
+
+### ImageProperties  {#ImageProperties data-text="ImageProperties"}
+
+
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=133)*
 
 <p>The properties of an Image as defined by the client. These properties determine how an Image
 uses the backing BufferCollection. See <a class='link' href='#CreateImage'>CreateImage</a> for more information.</p>
@@ -1089,10 +1225,10 @@ uses the backing BufferCollection. See <a class='link' href='#CreateImage'>Creat
 </td>
         </tr></table>
 
-### LayoutInfo {#LayoutInfo}
+### LayoutInfo  {#LayoutInfo data-text="LayoutInfo"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=36)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=33)*
 
 <p>The return type of <a class='link' href='#GetLayout'>GetLayout</a>. This table contains most of the information necessary
 for a client to decide how to layout their content in a Flatland instance. This data may be
@@ -1123,10 +1259,10 @@ value changes.</p>
 </td>
         </tr></table>
 
-### LinkProperties {#LinkProperties}
+### LinkProperties  {#LinkProperties data-text="LinkProperties"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=122)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=125)*
 
 <p>The properties of a Link as defined by the parent. This data, along with the set of attached
 Transforms, will be used to compute the LayoutInfo for the child of the Link.</p>
@@ -1145,19 +1281,18 @@ LayoutInfo.</p>
 </td>
         </tr></table>
 
-### OnPresentProcessedValues {#OnPresentProcessedValues}
+### OnNextFrameBeginValues  {#OnNextFrameBeginValues data-text="OnNextFrameBeginValues"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=206)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=208)*
 
 <p>Fields that a client needs in order to produce its next frame, returned in
-<a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a>. For a non-error case, each field is guaranteed to be
-set and contain valid information.  Otherwise, no field will be set.</p>
+<a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a>. Each field is guaranteed to be  set and contain valid information.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="OnPresentProcessedValues.additional_present_credits">
+    <tr id="OnNextFrameBeginValues.additional_present_credits">
             <td>1</td>
             <td><code>additional_present_credits</code></td>
             <td>
@@ -1167,7 +1302,7 @@ set and contain valid information.  Otherwise, no field will be set.</p>
 can call <a class='link' href='#Present'>Present</a> further times. This is a delta in the present
 credit budget, not the absolute number of present credits.</p>
 </td>
-        </tr><tr id="OnPresentProcessedValues.future_presentation_infos">
+        </tr><tr id="OnNextFrameBeginValues.future_presentation_infos">
             <td>2</td>
             <td><code>future_presentation_infos</code></td>
             <td>
@@ -1178,10 +1313,10 @@ precise scheduling behavior.</p>
 </td>
         </tr></table>
 
-### PresentArgs {#PresentArgs}
+### PresentArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PresentArgs data-text="PresentArgs"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=152)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=155)*
 
 <p>Arguments passed into <a class='link' href='#Present'>Present</a>. All arguments are optional, and if an
 argument is omitted Flatland will use a reasonable default, specified below.</p>
@@ -1246,10 +1381,10 @@ it.</p>
 </td>
         </tr></table>
 
-### RegisterBufferCollectionArgs {#RegisterBufferCollectionArgs}
+### RegisterBufferCollectionArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegisterBufferCollectionArgs data-text="RegisterBufferCollectionArgs"}
 
 
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=41)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=40)*
 
 <p>The table of arguments for <a class='link' href='#RegisterBufferCollection'>RegisterBufferCollection</a>. Note that some
 fields below are REQUIRED.</p>
@@ -1304,7 +1439,7 @@ it has the DEFAULT option.</p>
 
 ## **UNIONS**
 
-### Allocator_RegisterBufferCollection_Result {#Allocator_RegisterBufferCollection_Result}
+### Allocator_RegisterBufferCollection_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Allocator_RegisterBufferCollection_Result data-text="Allocator_RegisterBufferCollection_Result"}
 *Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=83)*
 
 
@@ -1323,6 +1458,25 @@ it has the DEFAULT option.</p>
             <td></td>
         </tr></table>
 
+### Screenshot_CreateImage_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Screenshot_CreateImage_Result data-text="Screenshot_CreateImage_Result"}
+*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=50)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Screenshot_CreateImage_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Screenshot_CreateImage_Response'>Screenshot_CreateImage_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Screenshot_CreateImage_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#CreateImageError'>CreateImageError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 
@@ -1331,7 +1485,7 @@ it has the DEFAULT option.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ACQUIRE_RELEASE_FENCE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=148">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=151">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -1347,11 +1501,16 @@ it has the DEFAULT option.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FuturePresentationInfos">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=201">FuturePresentationInfos</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=204">FuturePresentationInfos</a></td>
             <td>
                 <code>vector</code>[<code>8</code>]</td>
             <td><p>A user-defined identifier for future presentation info. A maximum of 8
 future presentation counts is enough for the current usage of these APIs.</p>
 </td>
+        </tr><tr id="ImageId">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=7">ImageId</a></td>
+            <td>
+                <code>uint64</code></td>
+            <td></td>
         </tr></table>
 

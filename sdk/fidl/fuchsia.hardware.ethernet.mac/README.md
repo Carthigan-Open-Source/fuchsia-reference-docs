@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.ethernet.mac
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## EthMac {#EthMac}
-*Defined in [fuchsia.hardware.ethernet.mac/ethernet-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet.mac/ethernet-mac.fidl;l=18)*
+*Defined in [fuchsia.hardware.ethernet.mac/ethernet-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet.mac/ethernet-mac.fidl;l=22)*
 
 
 ### MdioRead {#EthMac.MdioRead}
 
 
-#### Request
+#### Request {#EthMac.MdioRead_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#EthMac.MdioRead_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -41,7 +43,7 @@
 ### MdioWrite {#EthMac.MdioWrite}
 
 
-#### Request
+#### Request {#EthMac.MdioWrite_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -57,7 +59,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#EthMac.MdioWrite_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -70,7 +72,7 @@
 ### RegisterCallbacks {#EthMac.RegisterCallbacks}
 
 
-#### Request
+#### Request {#EthMac.RegisterCallbacks_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -81,7 +83,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#EthMac.RegisterCallbacks_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -92,13 +94,13 @@
         </tr></table>
 
 ## EthMacCallbacks {#EthMacCallbacks}
-*Defined in [fuchsia.hardware.ethernet.mac/ethernet-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet.mac/ethernet-mac.fidl;l=13)*
+*Defined in [fuchsia.hardware.ethernet.mac/ethernet-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet.mac/ethernet-mac.fidl;l=12)*
 
 
 ### ConfigPhy {#EthMacCallbacks.ConfigPhy}
 
 
-#### Request
+#### Request {#EthMacCallbacks.ConfigPhy_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -109,7 +111,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#EthMacCallbacks.ConfigPhy_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -137,7 +139,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAC_ARRAY_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet.mac/ethernet-mac.fidl;l=10">MAC_ARRAY_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet.mac/ethernet-mac.fidl;l=8">MAC_ARRAY_LENGTH</a></td>
             <td>
                     <code>6</code>
                 </td>

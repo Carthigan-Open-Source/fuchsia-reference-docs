@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.test
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## CaseIterator {#CaseIterator}
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=103)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=107)*
 
 <p>Iterator for listing available test cases.</p>
 
@@ -14,13 +16,13 @@
 
 <p>Returns the next batch of test cases.</p>
 
-#### Request
+#### Request {#CaseIterator.GetNext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#CaseIterator.GetNext_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -31,7 +33,7 @@
         </tr></table>
 
 ## CaseListener {#CaseListener}
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=78)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=76)*
 
 <p>Listens to updates from an individual test case run.</p>
 
@@ -40,7 +42,7 @@
 <p>Indicates that an invididual test case has completed and result is
 available.</p>
 
-#### Request
+#### Request {#CaseListener.Finished_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -61,7 +63,7 @@ available.</p>
 
 <p>Indicates that the last test case that started has finished, and no more test cases will start.</p>
 
-#### Request
+#### Request {#RunListener.OnFinished_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -72,7 +74,7 @@ available.</p>
 
 <p>Indicates that an individual test invocation has started execution.</p>
 
-#### Request
+#### Request {#RunListener.OnTestCaseStarted_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -95,14 +97,14 @@ available.</p>
 
 
 ## Suite {#Suite}
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=109)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=115)*
 
 
 ### GetTests {#Suite.GetTests}
 
 <p>Enumerate the test cases available in this test suite.</p>
 
-#### Request
+#### Request {#Suite.GetTests_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -122,7 +124,7 @@ channel.</p>
 run multiple times as indicated.
 Closing <code>test_listener</code> marks the end of this call.</p>
 
-#### Request
+#### Request {#Suite.Run_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -152,10 +154,10 @@ Closing <code>test_listener</code> marks the end of this call.</p>
 
 ## **ENUMS**
 
-### Status {#Status}
+### Status [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Status}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=27)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=25)*
 
 <p>Represents success, failure, or other possible conditions following a test invocation.</p>
 
@@ -187,10 +189,10 @@ A precondition for running the test was not satisfied.</p>
 
 ## **TABLES**
 
-### Case {#Case}
+### Case  {#Case data-text="Case"}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=17)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=15)*
 
 <p>Describes a single test case.</p>
 
@@ -217,10 +219,10 @@ If the member is omitted, the test is assumed to be enabled.</p>
 </td>
         </tr></table>
 
-### Invocation {#Invocation}
+### Invocation  {#Invocation data-text="Invocation"}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=45)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=43)*
 
 <p>Specification of a test to run.</p>
 
@@ -248,10 +250,10 @@ back as is by <code>OnTestCaseStarted</code>.</p>
 </td>
         </tr></table>
 
-### Result {#Result}
+### Result  {#Result data-text="Result"}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=72)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=70)*
 
 <p>Result of invoking a single test case.</p>
 
@@ -268,10 +270,10 @@ back as is by <code>OnTestCaseStarted</code>.</p>
 </td>
         </tr></table>
 
-### RunOptions {#RunOptions}
+### RunOptions  {#RunOptions data-text="RunOptions"}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=57)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=55)*
 
 <p>Optional additional instructions for running test cases.</p>
 
@@ -307,7 +309,7 @@ implementation.</p>
 </td>
         </tr></table>
 
-### StdHandles {#StdHandles}
+### StdHandles [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StdHandles data-text="StdHandles"}
 
 
 *Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=85)*
@@ -347,13 +349,13 @@ implementation.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Name">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=11">Name</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=9">Name</a></td>
             <td>
                 <code>string</code>[<code>512</code>]</td>
             <td><p>Human-readable name for a test case.</p>
 </td>
         </tr><tr id="Tag">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=14">Tag</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=12">Tag</a></td>
             <td>
                 <code>string</code>[<code>512</code>]</td>
             <td><p>Optional unique tag to identitfy Invocation.</p>

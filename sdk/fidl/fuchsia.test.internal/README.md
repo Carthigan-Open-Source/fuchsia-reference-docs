@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.test.internal
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Info {#Info}
-*Defined in [fuchsia.test.internal/introspection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.internal/introspection.fidl;l=14)*
+*Defined in [fuchsia.test.internal/introspection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.internal/introspection.fidl;l=12)*
 
 <p>Introspection API to get information about a test.</p>
 
@@ -21,7 +23,7 @@ On error returns:
 <code>ZX_ERR_NOT_SUPPORTED</code>: Moniker is not relative to test_manager and
 doesn't pertain to a test realm.</p>
 
-#### Request
+#### Request {#Info.GetTestUrl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -32,7 +34,7 @@ doesn't pertain to a test realm.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Info.GetTestUrl_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -46,7 +48,7 @@ doesn't pertain to a test realm.</p>
 
 ## **STRUCTS**
 
-### Info_GetTestUrl_Response {#Info_GetTestUrl_Response}
+### Info_GetTestUrl_Response  {#Info_GetTestUrl_Response data-text="Info_GetTestUrl_Response"}
 *Defined in [fuchsia.test.internal/introspection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.internal/introspection.fidl;l=23)*
 
 
@@ -70,7 +72,7 @@ doesn't pertain to a test realm.</p>
 
 ## **UNIONS**
 
-### Info_GetTestUrl_Result {#Info_GetTestUrl_Result}
+### Info_GetTestUrl_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Info_GetTestUrl_Result data-text="Info_GetTestUrl_Result"}
 *Defined in [fuchsia.test.internal/introspection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.internal/introspection.fidl;l=23)*
 
 

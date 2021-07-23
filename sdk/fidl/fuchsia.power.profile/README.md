@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.power.profile
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.power.profile/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.profile/profile.fidl;l=26)*
+*Defined in [fuchsia.power.profile/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.profile/profile.fidl;l=24)*
 
 <p>Protocol for observing changes to the system power profile.</p>
 
@@ -19,13 +21,13 @@ changes. This follows the
 <a href="https://fuchsia.dev/fuchsia-src/concepts/api/fidl#hanging-get">hanging get</a> pattern. Any
 errors are considered fatal and will result in the channel being closed.</p>
 
-#### Request
+#### Request {#Watcher.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Watcher.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,10 +45,10 @@ errors are considered fatal and will result in the channel being closed.</p>
 
 ## **ENUMS**
 
-### Profile {#Profile}
+### Profile [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Profile}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power.profile/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.profile/profile.fidl;l=9)*
+*Defined in [fuchsia.power.profile/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.profile/profile.fidl;l=7)*
 
 <p>System power profiles that may be returned by [Watcher.Watch].</p>
 

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.policy
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## DeviceListenerRegistry {#DeviceListenerRegistry}
-*Defined in [fuchsia.ui.policy/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/device_listener.fidl;l=12)*
+*Defined in [fuchsia.ui.policy/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/device_listener.fidl;l=10)*
 
 <p>Service for exposing state and events of devices, such as media buttons.</p>
 
@@ -17,7 +19,7 @@ changes from volume buttons and mute switches.
 On registration, the <code>listener</code> receives the last media button event that
 occured, if one exists, and all media button events going forward.</p>
 
-#### Request
+#### Request {#DeviceListenerRegistry.RegisterListener_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -28,7 +30,7 @@ occured, if one exists, and all media button events going forward.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceListenerRegistry.RegisterListener_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -38,7 +40,7 @@ occured, if one exists, and all media button events going forward.</p>
 <p>Registers a listener to receive media button related events, such as
 changes from volume buttons and mute switches.</p>
 
-#### Request
+#### Request {#DeviceListenerRegistry.RegisterMediaButtonsListener_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -51,7 +53,7 @@ changes from volume buttons and mute switches.</p>
 
 
 ## DisplayBacklight {#DisplayBacklight}
-*Defined in [fuchsia.ui.policy/display_backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/display_backlight.fidl;l=23)*
+*Defined in [fuchsia.ui.policy/display_backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/display_backlight.fidl;l=21)*
 
 <p>Manipulates global policy for display backlight. Serves as the main &quot;front
 end&quot; interface for usage by UX components; other protocols (such as
@@ -73,7 +75,7 @@ minimum value M, each color channel's range will be limited to [M, 255].</p>
 |SetMinimumRgb| at at time. Subsequent calls must wait until the
 acknowledgment returns. Non-compliance results in channel closure.</p>
 
-#### Request
+#### Request {#DisplayBacklight.SetMinimumRgb_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -84,13 +86,13 @@ acknowledgment returns. Non-compliance results in channel closure.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DisplayBacklight.SetMinimumRgb_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## MediaButtonsListener {#MediaButtonsListener}
-*Defined in [fuchsia.ui.policy/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/device_listener.fidl;l=30)*
+*Defined in [fuchsia.ui.policy/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/device_listener.fidl;l=32)*
 
 <p>A listener for media buttons events. <code>DeviceListenerRegistry.RegisterMediaButtonsListener</code>
 will consume this listener interface and call <code>OnMediaButtonsEvent</code> when the
@@ -99,7 +101,7 @@ registered media buttons event occurs.</p>
 ### OnEvent {#MediaButtonsListener.OnEvent}
 
 
-#### Request
+#### Request {#MediaButtonsListener.OnEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -110,7 +112,7 @@ registered media buttons event occurs.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MediaButtonsListener.OnEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -118,7 +120,7 @@ registered media buttons event occurs.</p>
 ### OnMediaButtonsEvent {#MediaButtonsListener.OnMediaButtonsEvent}
 
 
-#### Request
+#### Request {#MediaButtonsListener.OnMediaButtonsEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -131,7 +133,7 @@ registered media buttons event occurs.</p>
 
 
 ## PointerCaptureListenerHACK {#PointerCaptureListenerHACK}
-*Defined in [fuchsia.ui.policy/presentation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presentation.fidl;l=12)*
+*Defined in [fuchsia.ui.policy/presentation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presentation.fidl;l=10)*
 
 <p><code>Presentation.CapturePointerEvent</code> will consume this listener interface and
 call <code>OnEvent</code> when a pointer event occurs.</p>
@@ -139,7 +141,7 @@ call <code>OnEvent</code> when a pointer event occurs.</p>
 ### OnPointerEvent {#PointerCaptureListenerHACK.OnPointerEvent}
 
 
-#### Request
+#### Request {#PointerCaptureListenerHACK.OnPointerEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -161,7 +163,7 @@ Experimental.</p>
 
 <p>This call exists so that base shell can capture pointer events.</p>
 
-#### Request
+#### Request {#Presentation.CapturePointerEventsHACK_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -174,7 +176,7 @@ Experimental.</p>
 
 
 ## Presenter {#Presenter}
-*Defined in [fuchsia.ui.policy/presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presenter.fidl;l=14)*
+*Defined in [fuchsia.ui.policy/presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presenter.fidl;l=12)*
 
 <p>The Presenter service provides a way for applications to ask that a view be
 added to a view tree, leaving any window management concerns up to the
@@ -187,7 +189,7 @@ Destroys any existing presentations and replaces them with the new one.
 This is true whether the existing view was created by a call to
 PresentView, PresentOrReplaceView or PresentOrReplaceView2.</p>
 
-#### Request
+#### Request {#Presenter.PresentOrReplaceView_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -207,7 +209,7 @@ PresentView, PresentOrReplaceView or PresentOrReplaceView2.</p>
 ### PresentOrReplaceView2 {#Presenter.PresentOrReplaceView2}
 
 
-#### Request
+#### Request {#Presenter.PresentOrReplaceView2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -235,7 +237,7 @@ PresentView, PresentOrReplaceView or PresentOrReplaceView2.</p>
 Each call to <code>PresentView</code> creates a new <code>Presentation</code>. Having more than one simultaneous
 <code>Presentation</code> (i.e. calling <code>PresentView</code> more than once) is not allowed and will result</p>
 
-#### Request
+#### Request {#Presenter.PresentView_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -260,10 +262,10 @@ Each call to <code>PresentView</code> creates a new <code>Presentation</code>. H
 
 ## **ENUMS**
 
-### DisplayUsage {#DisplayUsage}
+### DisplayUsage [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DisplayUsage}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.policy/display_usage.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/display_usage.fidl;l=9)*
+*Defined in [fuchsia.ui.policy/display_usage.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/display_usage.fidl;l=7)*
 
 <p>Describes the intended usage of the display.</p>
 

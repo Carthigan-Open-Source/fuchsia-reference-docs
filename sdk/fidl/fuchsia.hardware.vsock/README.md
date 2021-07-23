@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.vsock
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Callbacks {#Callbacks}
-*Defined in [fuchsia.hardware.vsock/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vsock/vsock.fidl;l=23)*
+*Defined in [fuchsia.hardware.vsock/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vsock/vsock.fidl;l=21)*
 
 
 ### Request {#Callbacks.Request}
 
 
-#### Request
+#### Request {#Callbacks.Request_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -27,7 +29,7 @@
 ### Response {#Callbacks.Response}
 
 
-#### Request
+#### Request {#Callbacks.Response_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -42,7 +44,7 @@
 ### Rst {#Callbacks.Rst}
 
 
-#### Request
+#### Request {#Callbacks.Rst_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -57,7 +59,7 @@
 ### SendVmoComplete {#Callbacks.SendVmoComplete}
 
 
-#### Request
+#### Request {#Callbacks.SendVmoComplete_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -72,7 +74,7 @@
 ### Shutdown {#Callbacks.Shutdown}
 
 
-#### Request
+#### Request {#Callbacks.Shutdown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -87,7 +89,7 @@
 ### TransportReset {#Callbacks.TransportReset}
 
 
-#### Request
+#### Request {#Callbacks.TransportReset_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -98,25 +100,25 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Callbacks.TransportReset_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.vsock/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vsock/vsock.fidl;l=48)*
+*Defined in [fuchsia.hardware.vsock/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vsock/vsock.fidl;l=58)*
 
 
 ### GetCid {#Device.GetCid}
 
 
-#### Request
+#### Request {#Device.GetCid_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetCid_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -129,7 +131,7 @@
 ### SendRequest {#Device.SendRequest}
 
 
-#### Request
+#### Request {#Device.SendRequest_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -145,7 +147,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SendRequest_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -158,7 +160,7 @@
 ### SendResponse {#Device.SendResponse}
 
 
-#### Request
+#### Request {#Device.SendResponse_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -174,7 +176,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SendResponse_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -187,7 +189,7 @@
 ### SendRst {#Device.SendRst}
 
 
-#### Request
+#### Request {#Device.SendRst_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -198,7 +200,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SendRst_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -211,7 +213,7 @@
 ### SendShutdown {#Device.SendShutdown}
 
 
-#### Request
+#### Request {#Device.SendShutdown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -222,7 +224,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SendShutdown_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -235,7 +237,7 @@
 ### SendVmo {#Device.SendVmo}
 
 
-#### Request
+#### Request {#Device.SendVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -261,7 +263,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SendVmo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -274,7 +276,7 @@
 ### Start {#Device.Start}
 
 
-#### Request
+#### Request {#Device.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -285,7 +287,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Device.Start_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -299,8 +301,8 @@
 
 ## **STRUCTS**
 
-### Addr {#Addr}
-*Defined in [fuchsia.hardware.vsock/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vsock/vsock.fidl;l=14)*
+### Addr  {#Addr data-text="Addr"}
+*Defined in [fuchsia.hardware.vsock/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vsock/vsock.fidl;l=12)*
 
 
 

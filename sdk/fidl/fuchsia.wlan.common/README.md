@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.wlan.common
@@ -7,27 +9,27 @@
 
 ## **STRUCTS**
 
-### WlanChan {#WlanChan}
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=42)*
+### WlanChannel  {#WlanChannel data-text="WlanChannel"}
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=39)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanChan.primary">
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanChannel.primary">
             <td><code>primary</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="WlanChan.cbw">
+        </tr><tr id="WlanChannel.cbw">
             <td><code>cbw</code></td>
             <td>
-                <code><a class='link' href='#CBW'>CBW</a></code>
+                <code><a class='link' href='#ChannelBandwidth'>ChannelBandwidth</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="WlanChan.secondary80">
+        </tr><tr id="WlanChannel.secondary80">
             <td><code>secondary80</code></td>
             <td>
                 <code>uint8</code>
@@ -41,10 +43,10 @@
 
 ## **ENUMS**
 
-### Band {#Band}
+### Band [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Band}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=48)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=45)*
 
 
 
@@ -63,44 +65,44 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### CBW {#CBW}
+### ChannelBandwidth [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ChannelBandwidth}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=32)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=30)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CBW.CBW20">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ChannelBandwidth.CBW20">
             <td><code>CBW20</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr id="CBW.CBW40">
+        </tr><tr id="ChannelBandwidth.CBW40">
             <td><code>CBW40</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr id="CBW.CBW40BELOW">
+        </tr><tr id="ChannelBandwidth.CBW40BELOW">
             <td><code>CBW40BELOW</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr id="CBW.CBW80">
+        </tr><tr id="ChannelBandwidth.CBW80">
             <td><code>CBW80</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr id="CBW.CBW160">
+        </tr><tr id="ChannelBandwidth.CBW160">
             <td><code>CBW160</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr id="CBW.CBW80P80">
+        </tr><tr id="ChannelBandwidth.CBW80P80">
             <td><code>CBW80P80</code></td>
             <td><code>5</code></td>
             <td></td>
         </tr></table>
 
-### DriverFeature {#DriverFeature}
+### DriverFeature [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DriverFeature}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=61)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=58)*
 
 
 
@@ -150,10 +152,10 @@ TODO(fxbug.dev/41640): Remove this flag once FullMAC drivers no longer use SME.<
 </td>
         </tr></table>
 
-### GuardInterval {#GuardInterval}
+### GuardInterval [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#GuardInterval}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=79)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=76)*
 
 <p>HT and VHT guard interval.
 See IEEE 802.11-2016 Table 19-1 and Table 21-1.</p>
@@ -170,10 +172,10 @@ See IEEE 802.11-2016 Table 19-1 and Table 21-1.</p>
             <td></td>
         </tr></table>
 
-### PHY {#PHY}
+### PHY [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PHY}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=19)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=17)*
 
 
 
@@ -205,10 +207,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### RequestStatus {#RequestStatus}
+### RequestStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RequestStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=8)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=6)*
 
 
 
@@ -235,10 +237,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ScanType {#ScanType}
+### ScanType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ScanType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=56)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=53)*
 
 
 

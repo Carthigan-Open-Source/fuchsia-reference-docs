@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.wlan.product.deprecatedclient
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## DeprecatedClient {#DeprecatedClient}
-*Defined in [fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl;l=33)*
+*Defined in [fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl;l=31)*
 
 <p>Allows legacy interactions with a WLAN client interface.</p>
 
@@ -14,13 +16,13 @@
 
 <p>Queries the status of the most recently discovered WLAN client interface.</p>
 
-#### Request
+#### Request {#DeprecatedClient.Status_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeprecatedClient.Status_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,8 +36,8 @@
 
 ## **STRUCTS**
 
-### Ap {#Ap}
-*Defined in [fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl;l=19)*
+### Ap  {#Ap data-text="Ap"}
+*Defined in [fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl;l=17)*
 
 <p>Encapsulates information associated with the access point to which a WLAN client is associated.</p>
 
@@ -58,8 +60,8 @@
         </tr>
 </table>
 
-### WlanStatus {#WlanStatus}
-*Defined in [fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl;l=25)*
+### WlanStatus  {#WlanStatus data-text="WlanStatus"}
+*Defined in [fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl;l=23)*
 
 <p>Represents the current state of a WLAN client interface.</p>
 
@@ -86,10 +88,10 @@
 
 ## **ENUMS**
 
-### State {#State}
+### State [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#State}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl;l=11)*
+*Defined in [fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl;l=9)*
 
 <p>Represents the current association state of a client interface if one exists.</p>
 

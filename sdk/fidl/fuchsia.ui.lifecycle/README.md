@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.lifecycle
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## LifecycleController {#LifecycleController}
-*Defined in [fuchsia.ui.lifecycle/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.lifecycle/lifecycle_controller.fidl;l=10)*
+*Defined in [fuchsia.ui.lifecycle/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.lifecycle/lifecycle_controller.fidl;l=8)*
 
 <p>An interface implemented by system UI components that wish to terminate gracefully.</p>
 
@@ -19,7 +21,7 @@ terminate the component.</p>
 clients should listen for channel closure to learn the approximate moment that the target
 terminates.</p>
 
-#### Request
+#### Request {#LifecycleController.Terminate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.shareddma
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## DmaNotifyCallback {#DmaNotifyCallback}
-*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=20)*
+*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=19)*
 
 
 ### Callback {#DmaNotifyCallback.Callback}
 
 
-#### Request
+#### Request {#DmaNotifyCallback.Callback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,20 +25,20 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DmaNotifyCallback.Callback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## SharedDma {#SharedDma}
-*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=25)*
+*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=27)*
 
 
 ### GetBufferPosition {#SharedDma.GetBufferPosition}
 
 <p>Returns the current position within memory where is the DMA has written to or read from.</p>
 
-#### Request
+#### Request {#SharedDma.GetBufferPosition_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -47,7 +49,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SharedDma.GetBufferPosition_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -64,7 +66,7 @@ of data (accounting for warp around) into or from memory, hence for:
 Device to memory DMAs, it is not safe to read this amount past the buffer position.
 Memory to device DMAs, it is not safe to write this amount before the buffer position.</p>
 
-#### Request
+#### Request {#SharedDma.GetTransferSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -75,7 +77,7 @@ Memory to device DMAs, it is not safe to write this amount before the buffer pos
         </tr></table>
 
 
-#### Response
+#### Response {#SharedDma.GetTransferSize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -93,7 +95,7 @@ The provided id is opaque and HW specific.  The id implicitly defines the direct
 DMA (biderectional DMAs are not supported yet).  Transfer sizes and alignment are
 managed within the shared DMA driver.</p>
 
-#### Request
+#### Request {#SharedDma.InitializeAndGetBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -114,7 +116,7 @@ managed within the shared DMA driver.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SharedDma.InitializeAndGetBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -133,7 +135,7 @@ managed within the shared DMA driver.</p>
 
 <p>Specifies a callback for notifications of state change.</p>
 
-#### Request
+#### Request {#SharedDma.SetNotifyCallback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -149,7 +151,7 @@ managed within the shared DMA driver.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SharedDma.SetNotifyCallback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -163,7 +165,7 @@ managed within the shared DMA driver.</p>
 
 <p>Start DMA</p>
 
-#### Request
+#### Request {#SharedDma.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -179,7 +181,7 @@ managed within the shared DMA driver.</p>
 
 <p>Stop DMA</p>
 
-#### Request
+#### Request {#SharedDma.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -199,10 +201,10 @@ managed within the shared DMA driver.</p>
 
 ## **ENUMS**
 
-### DmaState {#DmaState}
+### DmaState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DmaState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=14)*
+*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=12)*
 
 
 
@@ -217,10 +219,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### DmaType {#DmaType}
+### DmaType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DmaType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=9)*
+*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=7)*
 
 
 

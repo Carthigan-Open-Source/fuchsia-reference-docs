@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.wlan.policy
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## AccessPointController {#AccessPointController}
-*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=39)*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=42)*
 
 <p>AccessPointControllers allow the caller to trigger wlan state changes.  This
 includes whether the device will act as an access point and provide a wlan
@@ -17,7 +19,7 @@ network for other co-located devices.</p>
 <p>Enables wlan to initiate AccessPoint operation using the provided network
 configuration, connectivity mode and band.</p>
 
-#### Request
+#### Request {#AccessPointController.StartAccessPoint_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -38,7 +40,7 @@ configuration, connectivity mode and band.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#AccessPointController.StartAccessPoint_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -52,7 +54,7 @@ configuration, connectivity mode and band.</p>
 
 <p>Deactivate AccessPoint operation for a specified network configuration.</p>
 
-#### Request
+#### Request {#AccessPointController.StopAccessPoint_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -63,7 +65,7 @@ configuration, connectivity mode and band.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#AccessPointController.StopAccessPoint_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -77,7 +79,7 @@ configuration, connectivity mode and band.</p>
 
 <p>Deactivates all AccessPoints currently operating on the device.</p>
 
-#### Request
+#### Request {#AccessPointController.StopAllAccessPoints_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -85,7 +87,7 @@ configuration, connectivity mode and band.</p>
 
 
 ## AccessPointListener {#AccessPointListener}
-*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=31)*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=32)*
 
 <p>The AccessPointListener API provides a mechanism for callers to receive state change
 updates about wlan access point operation.</p>
@@ -94,7 +96,7 @@ updates about wlan access point operation.</p>
 
 <p>Registration for callers to receive wlan access point (ap) mode state updates.</p>
 
-#### Request
+#### Request {#AccessPointListener.GetListener_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -107,7 +109,7 @@ updates about wlan access point operation.</p>
 
 
 ## AccessPointProvider {#AccessPointProvider}
-*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=19)*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=17)*
 
 <p>The AccessPointProvider API provides a mechanism for access point
 control and is intended to be called by applications or entities representing
@@ -125,7 +127,7 @@ Only one caller can have the control channel open at a time.  Attempts to
 register as a controller while there is an active control registration
 will result in the new caller's provided channel being closed.</p>
 
-#### Request
+#### Request {#AccessPointProvider.GetController_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -143,7 +145,7 @@ will result in the new caller's provided channel being closed.</p>
 
 
 ## AccessPointStateUpdates {#AccessPointStateUpdates}
-*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=53)*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=65)*
 
 <p>AccessPoint operation status changes along with associated connection status.</p>
 
@@ -156,7 +158,7 @@ individual activity.  Registered listeners are responsible for deciding
 what information has changed (this is dependent on when they last
 acknowledged the update).</p>
 
-#### Request
+#### Request {#AccessPointStateUpdates.OnAccessPointStateUpdate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -167,13 +169,13 @@ acknowledged the update).</p>
         </tr></table>
 
 
-#### Response
+#### Response {#AccessPointStateUpdates.OnAccessPointStateUpdate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## ClientController {#ClientController}
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=43)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=46)*
 
 <p>ClientControllers allow the caller to trigger wlan state changes.  This includes
 whether connections will be attempted, scan triggers and saved network
@@ -192,7 +194,7 @@ to the connection status are disseminated via the ClientStateUpdates protocol.
 If the connect attempt fails, the service will fall back to default behavior
 with scanning and connecting via network selection.</p>
 
-#### Request
+#### Request {#ClientController.Connect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -203,7 +205,7 @@ with scanning and connecting via network selection.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ClientController.Connect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -217,7 +219,7 @@ with scanning and connecting via network selection.</p>
 
 <p>Retrieve the currently saved networks using the provided iterator.</p>
 
-#### Request
+#### Request {#ClientController.GetSavedNetworks_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -235,7 +237,7 @@ with scanning and connecting via network selection.</p>
 automatically trigger a disconnection if the NetworkConfig was used to
 establish the connection.</p>
 
-#### Request
+#### Request {#ClientController.RemoveNetwork_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -246,7 +248,7 @@ establish the connection.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ClientController.RemoveNetwork_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -264,7 +266,7 @@ different.  If a caller attempts to save a NetworkConfig with the same
 NetworkIdentifier and same Credentials as a previously saved network
 the method will effectively be a no-op.</p>
 
-#### Request
+#### Request {#ClientController.SaveNetwork_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -275,7 +277,7 @@ the method will effectively be a no-op.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ClientController.SaveNetwork_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -294,7 +296,7 @@ notified via a status update in the ScanResultIterator.
 In the current implementation, client connections must be started for a scan
 to be performed.</p>
 
-#### Request
+#### Request {#ClientController.ScanForNetworks_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -313,13 +315,13 @@ to saved networks or acting on incoming calls triggering connections).
 Depending on the underlying capabilities of the device, this call may impact
 other device operation (for example, acting as an access point).</p>
 
-#### Request
+#### Request {#ClientController.StartClientConnections_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ClientController.StartClientConnections_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -334,13 +336,13 @@ other device operation (for example, acting as an access point).</p>
 <p>Tears down any existing connections to wlan networks and disables initiation of
 new connections.</p>
 
-#### Request
+#### Request {#ClientController.StopClientConnections_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ClientController.StopClientConnections_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -351,7 +353,7 @@ new connections.</p>
         </tr></table>
 
 ## ClientListener {#ClientListener}
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=32)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=33)*
 
 <p>The ClientListener API provides a mechanism for callers to receive state change
 updates about wlan operation.</p>
@@ -360,7 +362,7 @@ updates about wlan operation.</p>
 
 <p>Registration for callers to receive wlan client mode state updates.</p>
 
-#### Request
+#### Request {#ClientListener.GetListener_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -373,7 +375,7 @@ updates about wlan operation.</p>
 
 
 ## ClientProvider {#ClientProvider}
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=20)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=18)*
 
 <p>The ClientProvider API provides a mechanism for wlan control and is intended
 to be called by applications or entities representing the user (ex, Settings).
@@ -391,7 +393,7 @@ Only one caller can have the control channel open at a time.  Attempts to
 register as a controller while there is an active control registration
 will result in the new caller's provided channel being closed.</p>
 
-#### Request
+#### Request {#ClientProvider.GetController_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -409,7 +411,7 @@ will result in the new caller's provided channel being closed.</p>
 
 
 ## ClientStateUpdates {#ClientStateUpdates}
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=152)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=175)*
 
 <p>Wlan status changes for client connections and the associated network state.
 These updates contain information about whether or not the device will attempt
@@ -426,7 +428,7 @@ This will be called when there is any change to the state and the
 registered listeners are responsible for deciding what information has
 changed (since this is dependent on when they last acknowledged the update).</p>
 
-#### Request
+#### Request {#ClientStateUpdates.OnClientStateUpdate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -437,13 +439,13 @@ changed (since this is dependent on when they last acknowledged the update).</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ClientStateUpdates.OnClientStateUpdate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## NetworkConfigIterator {#NetworkConfigIterator}
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=139)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=160)*
 
 <p>Iterator used by callers to retrieve saved network information.</p>
 
@@ -451,13 +453,13 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 
 <p>Method allowing the next block of saved networks to be handled.</p>
 
-#### Request
+#### Request {#NetworkConfigIterator.GetNext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NetworkConfigIterator.GetNext_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -468,7 +470,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
         </tr></table>
 
 ## ScanResultIterator {#ScanResultIterator}
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=91)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=110)*
 
 <p>Iterator used to send back scan results to the caller.  The corresponding channel
 will be closed after the scan is complete and results are returned or fails due
@@ -481,13 +483,13 @@ have been handled, GetNext will return an empty vector and the channel will
 be closed.  If an error is encountered during the scan, it will be returned
 after all scan results have been retrieved.</p>
 
-#### Request
+#### Request {#ScanResultIterator.GetNext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ScanResultIterator.GetNext_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -501,8 +503,8 @@ after all scan results have been retrieved.</p>
 
 ## **STRUCTS**
 
-### ClientController_RemoveNetwork_Response {#ClientController_RemoveNetwork_Response}
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=72)*
+### ClientController_RemoveNetwork_Response  {#ClientController_RemoveNetwork_Response data-text="ClientController_RemoveNetwork_Response"}
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=85)*
 
 
 
@@ -510,8 +512,8 @@ after all scan results have been retrieved.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### ClientController_SaveNetwork_Response {#ClientController_SaveNetwork_Response}
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=67)*
+### ClientController_SaveNetwork_Response  {#ClientController_SaveNetwork_Response data-text="ClientController_SaveNetwork_Response"}
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=78)*
 
 
 
@@ -519,8 +521,8 @@ after all scan results have been retrieved.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Empty {#Empty}
-*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=69)*
+### Empty  {#Empty data-text="Empty"}
+*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=67)*
 
 <p>Empty struct used in place of optional values.</p>
 
@@ -529,8 +531,8 @@ after all scan results have been retrieved.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### NetworkIdentifier {#NetworkIdentifier}
-*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=26)*
+### NetworkIdentifier  {#NetworkIdentifier data-text="NetworkIdentifier"}
+*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=24)*
 
 <p>Primary means of distinguishing between available networks - the combination of
 the (mostly) human recognizable name and the security type.  The security type is used
@@ -557,8 +559,8 @@ to distinguish between different network protection (or lack thereof) types.</p>
         </tr>
 </table>
 
-### ScanResultIterator_GetNext_Response {#ScanResultIterator_GetNext_Response}
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=96)*
+### ScanResultIterator_GetNext_Response  {#ScanResultIterator_GetNext_Response data-text="ScanResultIterator_GetNext_Response"}
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=115)*
 
 
 
@@ -577,10 +579,10 @@ to distinguish between different network protection (or lack thereof) types.</p>
 
 ## **ENUMS**
 
-### Compatibility {#Compatibility}
+### Compatibility [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Compatibility}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=194)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=219)*
 
 <p>High level compatibility for the scan result.  Not all network security protocols
 are supported.  New protocols may be detected before they are connectable
@@ -607,10 +609,10 @@ appropriate credentials when required).</p>
 </td>
         </tr></table>
 
-### ConnectionState {#ConnectionState}
+### ConnectionState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ConnectionState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=213)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=258)*
 
 <p>Connection states used to update registered wlan observers.</p>
 
@@ -639,10 +641,10 @@ about higher level network reachability.</p>
 </td>
         </tr></table>
 
-### ConnectivityMode {#ConnectivityMode}
+### ConnectivityMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ConnectivityMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=87)*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=101)*
 
 <p>Connectivity operating mode for the access point.</p>
 
@@ -662,10 +664,10 @@ to other network connections (ex., tethering mode).</p>
 </td>
         </tr></table>
 
-### DisconnectStatus {#DisconnectStatus}
+### DisconnectStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DisconnectStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=229)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=274)*
 
 <p>Disconnect and connection attempt failure status codes</p>
 
@@ -699,13 +701,12 @@ firmware, etc.), beacon loss, access point failure.</p>
 </td>
         </tr></table>
 
-### NetworkConfigChangeError {#NetworkConfigChangeError}
+### NetworkConfigChangeError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#NetworkConfigChangeError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=208)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=232)*
 
-<p>Potential error cases for saving and removing network configurations.  This is
-intentionally sparse and will be expanded as use cases develop.</p>
+<p>Potential error cases for saving and removing network configurations.</p>
 
 
 <table>
@@ -713,12 +714,40 @@ intentionally sparse and will be expanded as use cases develop.</p>
             <td><code>GENERAL_ERROR</code></td>
             <td><code>1</code></td>
             <td></td>
+        </tr><tr id="NetworkConfigChangeError.NETWORK_CONFIG_MISSING_FIELD_ERROR">
+            <td><code>NETWORK_CONFIG_MISSING_FIELD_ERROR</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="NetworkConfigChangeError.NETWORK_CONFIG_WRITE_ERROR">
+            <td><code>NETWORK_CONFIG_WRITE_ERROR</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr id="NetworkConfigChangeError.SSID_EMPTY_ERROR">
+            <td><code>SSID_EMPTY_ERROR</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr id="NetworkConfigChangeError.SSID_EXCEEDS_MAX_LEN_ERROR">
+            <td><code>SSID_EXCEEDS_MAX_LEN_ERROR</code></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr><tr id="NetworkConfigChangeError.CREDENTIAL_LEN_ERROR">
+            <td><code>CREDENTIAL_LEN_ERROR</code></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr><tr id="NetworkConfigChangeError.INVALID_SECURITY_CREDENTIAL_ERROR">
+            <td><code>INVALID_SECURITY_CREDENTIAL_ERROR</code></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr><tr id="NetworkConfigChangeError.UNSUPPORTED_CREDENTIAL_ERROR">
+            <td><code>UNSUPPORTED_CREDENTIAL_ERROR</code></td>
+            <td><code>8</code></td>
+            <td></td>
         </tr></table>
 
-### OperatingBand {#OperatingBand}
+### OperatingBand [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OperatingBand}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=56)*
+*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=54)*
 
 <p>Operating band for wlan control request and status updates.</p>
 
@@ -741,10 +770,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### OperatingState {#OperatingState}
+### OperatingState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OperatingState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=98)*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=112)*
 
 <p>Current detailed operating state for an access point.</p>
 
@@ -769,10 +798,10 @@ additional update with the access point removed from the list.</p>
 </td>
         </tr></table>
 
-### ScanErrorCode {#ScanErrorCode}
+### ScanErrorCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ScanErrorCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=100)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=121)*
 
 <p>Wlan scan error codes.</p>
 
@@ -791,10 +820,10 @@ higher priority operations or conflicting requests.</p>
 </td>
         </tr></table>
 
-### SecurityType {#SecurityType}
+### SecurityType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SecurityType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=15)*
+*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=13)*
 
 <p>High level protection type for the network.  This does not convey all details needed
 for the mechanism of the connection, but is primarily used to map the target network
@@ -824,10 +853,10 @@ to proper scan results.</p>
             <td></td>
         </tr></table>
 
-### WlanClientState {#WlanClientState}
+### WlanClientState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanClientState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=185)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=210)*
 
 <p>Wlan operating state for client connections</p>
 
@@ -847,10 +876,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### AccessPointState {#AccessPointState}
+### AccessPointState  {#AccessPointState data-text="AccessPointState"}
 
 
-*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=66)*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=80)*
 
 <p>Information about the individual operating access points.  This includes limited
 information about any connected clients.</p>
@@ -908,10 +937,10 @@ information about any connected clients.</p>
 </td>
         </tr></table>
 
-### Bss {#Bss}
+### Bss  {#Bss data-text="Bss"}
 
 
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=124)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=145)*
 
 <p>Information for a particular ScanResult entry.</p>
 
@@ -952,10 +981,10 @@ information about any connected clients.</p>
 </td>
         </tr></table>
 
-### ClientStateSummary {#ClientStateSummary}
+### ClientStateSummary  {#ClientStateSummary data-text="ClientStateSummary"}
 
 
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=164)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=189)*
 
 <p>Information about the current client state for the device.  This includes if the
 device will attempt to connect to access points (when applicable), any existing
@@ -982,10 +1011,10 @@ connections and active connection attempts and their outcomes.</p>
 </td>
         </tr></table>
 
-### ConnectedClientInformation {#ConnectedClientInformation}
+### ConnectedClientInformation  {#ConnectedClientInformation data-text="ConnectedClientInformation"}
 
 
-*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=113)*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=127)*
 
 <p>Connected client information.  This is initially limited to the number of
 connected clients.</p>
@@ -1003,10 +1032,10 @@ connected clients.</p>
 </td>
         </tr></table>
 
-### NetworkConfig {#NetworkConfig}
+### NetworkConfig  {#NetworkConfig data-text="NetworkConfig"}
 
 
-*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=35)*
+*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=33)*
 
 <p>Network information used to establish a connection.</p>
 
@@ -1031,10 +1060,10 @@ connected clients.</p>
 </td>
         </tr></table>
 
-### NetworkState {#NetworkState}
+### NetworkState  {#NetworkState data-text="NetworkState"}
 
 
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=173)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=198)*
 
 <p>Information about current network connections and attempts.</p>
 
@@ -1067,10 +1096,10 @@ connected clients.</p>
 </td>
         </tr></table>
 
-### ScanResult {#ScanResult}
+### ScanResult  {#ScanResult data-text="ScanResult"}
 
 
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=111)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=132)*
 
 <p>Information from an observed wlan network.  This includes the
 network name, security type, detected access point information and network
@@ -1110,8 +1139,8 @@ individual APs.</p>
 
 ## **UNIONS**
 
-### ClientController_RemoveNetwork_Result {#ClientController_RemoveNetwork_Result}
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=72)*
+### ClientController_RemoveNetwork_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ClientController_RemoveNetwork_Result data-text="ClientController_RemoveNetwork_Result"}
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=85)*
 
 
 <table>
@@ -1129,8 +1158,8 @@ individual APs.</p>
             <td></td>
         </tr></table>
 
-### ClientController_SaveNetwork_Result {#ClientController_SaveNetwork_Result}
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=67)*
+### ClientController_SaveNetwork_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ClientController_SaveNetwork_Result data-text="ClientController_SaveNetwork_Result"}
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=78)*
 
 
 <table>
@@ -1148,8 +1177,8 @@ individual APs.</p>
             <td></td>
         </tr></table>
 
-### Credential {#Credential}
-*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=44)*
+### Credential [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Credential data-text="Credential"}
+*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=42)*
 
 <p>Information used to verify access to a target network.</p>
 
@@ -1177,8 +1206,8 @@ individual APs.</p>
 </td>
         </tr></table>
 
-### ScanResultIterator_GetNext_Result {#ScanResultIterator_GetNext_Result}
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=96)*
+### ScanResultIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ScanResultIterator_GetNext_Result data-text="ScanResultIterator_GetNext_Result"}
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=115)*
 
 
 <table>

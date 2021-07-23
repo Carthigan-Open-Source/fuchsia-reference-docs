@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.nandinfo
@@ -7,7 +9,7 @@
 
 ## **STRUCTS**
 
-### NandInfo {#NandInfo}
+### NandInfo  {#NandInfo data-text="NandInfo"}
 *Defined in [fuchsia.hardware.nandinfo/nand_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nandinfo/nand_info.fidl;l=19)*
 
 
@@ -69,10 +71,10 @@
 
 ## **ENUMS**
 
-### NandClass {#NandClass}
+### NandClass [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#NandClass}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.nandinfo/nand_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nandinfo/nand_info.fidl;l=11)*
+*Defined in [fuchsia.hardware.nandinfo/nand_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nandinfo/nand_info.fidl;l=9)*
 
 
 
@@ -97,6 +99,11 @@ Type: <code>uint32</code>
             <td><code>TEST</code></td>
             <td><code>4</code></td>
             <td></td>
+        </tr><tr id="NandClass.INTEL_FLASH_DESCRIPTOR">
+            <td><code>INTEL_FLASH_DESCRIPTOR</code></td>
+            <td><code>5</code></td>
+            <td><p>NAND device contains an Intel flash descriptor.</p>
+</td>
         </tr></table>
 
 
@@ -111,7 +118,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="NAND_GUID_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nandinfo/nand_info.fidl;l=9">NAND_GUID_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nandinfo/nand_info.fidl;l=7">NAND_GUID_LEN</a></td>
             <td>
                     <code>16</code>
                 </td>

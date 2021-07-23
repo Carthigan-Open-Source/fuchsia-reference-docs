@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.goldfish.control
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## GoldfishControl {#GoldfishControl}
-*Defined in [fuchsia.hardware.goldfish.control/goldfish-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.control/goldfish-control.fidl;l=11)*
+*Defined in [fuchsia.hardware.goldfish.control/goldfish-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.control/goldfish-control.fidl;l=10)*
 
 
 ### CreateSyncFence {#GoldfishControl.CreateSyncFence}
@@ -18,7 +20,7 @@ has finished.
 Returns ZX_ERR_INTERNAL if the device cannot create a fence or cannot
 trigger the wait.</p>
 
-#### Request
+#### Request {#GoldfishControl.CreateSyncFence_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -29,7 +31,7 @@ trigger the wait.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#GoldfishControl.CreateSyncFence_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -44,7 +46,7 @@ trigger the wait.</p>
 <p>Get color buffer for VMO. Fails if VMO is not associated with a color
 buffer.</p>
 
-#### Request
+#### Request {#GoldfishControl.GetColorBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -55,7 +57,7 @@ buffer.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#GoldfishControl.GetColorBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

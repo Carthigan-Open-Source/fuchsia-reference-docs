@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.serialimpl
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## SerialImpl {#SerialImpl}
-*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serialimpl/serial-impl.fidl;l=26)*
+*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serialimpl/serial-impl.fidl;l=28)*
 
 
 ### Config {#SerialImpl.Config}
 
 <p>Configures the given serial port.</p>
 
-#### Request
+#### Request {#SerialImpl.Config_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -29,7 +31,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SerialImpl.Config_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -42,7 +44,7 @@
 ### Enable {#SerialImpl.Enable}
 
 
-#### Request
+#### Request {#SerialImpl.Enable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -53,7 +55,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SerialImpl.Enable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -66,13 +68,13 @@
 ### GetInfo {#SerialImpl.GetInfo}
 
 
-#### Request
+#### Request {#SerialImpl.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#SerialImpl.GetInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -90,13 +92,13 @@
 ### Read {#SerialImpl.Read}
 
 
-#### Request
+#### Request {#SerialImpl.Read_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#SerialImpl.Read_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -114,7 +116,7 @@
 ### SetNotifyCallback {#SerialImpl.SetNotifyCallback}
 
 
-#### Request
+#### Request {#SerialImpl.SetNotifyCallback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -125,7 +127,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SerialImpl.SetNotifyCallback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -138,7 +140,7 @@
 ### Write {#SerialImpl.Write}
 
 
-#### Request
+#### Request {#SerialImpl.Write_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -149,7 +151,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#SerialImpl.Write_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -165,7 +167,7 @@
         </tr></table>
 
 ## SerialNotify {#SerialNotify}
-*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serialimpl/serial-impl.fidl;l=21)*
+*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serialimpl/serial-impl.fidl;l=20)*
 
 <p>Callback for notification of readable/writeable state changes
 This may be called from an interrupt thread it should just signal another thread
@@ -175,7 +177,7 @@ from these callbacks.</p>
 ### Callback {#SerialNotify.Callback}
 
 
-#### Request
+#### Request {#SerialNotify.Callback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -186,7 +188,7 @@ from these callbacks.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SerialNotify.Callback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -199,10 +201,10 @@ from these callbacks.</p>
 
 ## **ENUMS**
 
-### SerialState {#SerialState}
+### SerialState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SerialState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serialimpl/serial-impl.fidl;l=11)*
+*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serialimpl/serial-impl.fidl;l=9)*
 
 
 

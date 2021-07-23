@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.pointerinjector.configuration
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Setup {#Setup}
-*Defined in [fuchsia.ui.pointerinjector.configuration/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector.configuration/setup.fidl;l=15)*
+*Defined in [fuchsia.ui.pointerinjector.configuration/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector.configuration/setup.fidl;l=13)*
 
 <p>A service used by an input pipeline to set up pointer injection into Scenic.
 This should be implemented by the component that configures the scene
@@ -19,13 +21,13 @@ destination (<code>Config.target</code>).</p>
 <p>This only returns when valid context and target views exist.
 Typically called just once.</p>
 
-#### Request
+#### Request {#Setup.GetViewRefs_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Setup.GetViewRefs_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -49,13 +51,13 @@ one exists. Subsequent calls will block until the viewport has been updated.</p>
 The channel will be closed if an additional call to this function is made
 while a call is outstanding.</p>
 
-#### Request
+#### Request {#Setup.WatchViewport_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Setup.WatchViewport_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

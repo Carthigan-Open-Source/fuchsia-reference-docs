@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.paver
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## BootManager {#BootManager}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=216)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=262)*
 
 <p>Protocol for managing boot configurations.</p>
 <p>All functions will first check the A/B/R metadata and reset it to
@@ -17,13 +19,13 @@ The new configuration is not guaranteed to persist to storage before Flush() is 
 
 <p>Flush all previously buffered writes to persistent storage.</p>
 
-#### Request
+#### Request {#BootManager.Flush_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BootManager.Flush_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -40,13 +42,13 @@ boot, which may differ from the currently running configuration. <code>Configura
 should never be active.</p>
 <p>Returns <code>ZX_ERR_NOT_SUPPORTED</code> if <code>Configuration.RECOVERY</code> is active.</p>
 
-#### Request
+#### Request {#BootManager.QueryActiveConfiguration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BootManager.QueryActiveConfiguration_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -61,7 +63,7 @@ should never be active.</p>
 <p>Queries status of <code>configuration</code>.</p>
 <p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>Configuration.RECOVERY</code> is passed in via <code>configuration</code>.</p>
 
-#### Request
+#### Request {#BootManager.QueryConfigurationStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -72,7 +74,7 @@ should never be active.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#BootManager.QueryConfigurationStatus_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -88,13 +90,13 @@ should never be active.</p>
 <p>Returns <code>ZX_ERR_NOT_SUPPORTED</code> if the <code>zvb.current_slot</code> boot argument cannot be read
 or is an unexpected value.</p>
 
-#### Request
+#### Request {#BootManager.QueryCurrentConfiguration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BootManager.QueryCurrentConfiguration_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -111,7 +113,7 @@ for booting purposes. Should only be called after <code>KERNEL</code> as well as
 <code>VERIFIED_BOOT_METADATA</code> assets for specified <code>configuration</code> were written successfully.</p>
 <p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>Configuration.RECOVERY</code> is passed in via <code>configuration</code>.</p>
 
-#### Request
+#### Request {#BootManager.SetConfigurationActive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -122,7 +124,7 @@ for booting purposes. Should only be called after <code>KERNEL</code> as well as
         </tr></table>
 
 
-#### Response
+#### Response {#BootManager.SetConfigurationActive_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -155,7 +157,7 @@ not be <code>RECOVERY</code>.</li>
 <li>response <code>status</code> a zx_status value indicating success or failure.</li>
 </ul>
 
-#### Request
+#### Request {#BootManager.SetConfigurationHealthy_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -166,7 +168,7 @@ not be <code>RECOVERY</code>.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#BootManager.SetConfigurationHealthy_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -191,7 +193,7 @@ error during health check. This method would be then called on the new configura
 <p>If the configuration is unbootable, no action is taken.</p>
 <p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>Configuration.RECOVERY</code> is passed in via <code>configuration</code>.</p>
 
-#### Request
+#### Request {#BootManager.SetConfigurationUnbootable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -202,7 +204,7 @@ error during health check. This method would be then called on the new configura
         </tr></table>
 
 
-#### Response
+#### Response {#BootManager.SetConfigurationUnbootable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -213,7 +215,7 @@ error during health check. This method would be then called on the new configura
         </tr></table>
 
 ## DataSink {#DataSink}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=127)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=139)*
 
 <p>Protocol for reading and writing boot partitions.</p>
 <p>A note on DataSink.Flush() (and BootManager.Flush() coming after):</p>
@@ -234,13 +236,13 @@ DataSink.Write<a href="">...</a> --&gt; BootManager.Set<a href="">...</a> --&gt;
 
 <p>Flush all previously buffered writes to persistent storage.</p>
 
-#### Request
+#### Request {#DataSink.Flush_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DataSink.Flush_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -255,7 +257,7 @@ DataSink.Write<a href="">...</a> --&gt; BootManager.Set<a href="">...</a> --&gt;
 <p>Reads partition corresponding to <code>configuration</code> and <code>asset</code> into a
 vmo and returns it.</p>
 
-#### Request
+#### Request {#DataSink.ReadAsset_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -271,7 +273,7 @@ vmo and returns it.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DataSink.ReadAsset_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -293,13 +295,13 @@ which one to target. It assumed that channel backing <code>block_device</code> a
 <code>fuchsia.io.Node</code> for now.</p>
 <p>On success, returns a channel to the initialized FVM volume.</p>
 
-#### Request
+#### Request {#DataSink.WipeVolume_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DataSink.WipeVolume_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -318,7 +320,7 @@ been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was 
 than the size of the partition being written.</p>
 <p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>configuration</code> specifies active configuration.</p>
 
-#### Request
+#### Request {#DataSink.WriteAsset_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -339,7 +341,7 @@ than the size of the partition being written.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DataSink.WriteAsset_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -356,7 +358,7 @@ than the size of the partition being written.</p>
 been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was created with
 <code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
 
-#### Request
+#### Request {#DataSink.WriteBootloader_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -367,7 +369,7 @@ been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was 
         </tr></table>
 
 
-#### Response
+#### Response {#DataSink.WriteBootloader_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -381,7 +383,7 @@ been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was 
 
 <p>Writes /data/<code>filename</code> with data from <code>payload</code>. Overwrites file if it already exists.</p>
 
-#### Request
+#### Request {#DataSink.WriteDataFile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -397,7 +399,7 @@ been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was 
         </tr></table>
 
 
-#### Response
+#### Response {#DataSink.WriteDataFile_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -421,7 +423,7 @@ indicates the default type.</p>
 vmo must have been created with <code>ZX_VMO_RESIZABLE</code> or must be a child
 VMO that was created with <code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
 
-#### Request
+#### Request {#DataSink.WriteFirmware_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -442,7 +444,7 @@ VMO that was created with <code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DataSink.WriteFirmware_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -457,7 +459,7 @@ VMO that was created with <code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
 <p>Writes FVM with data from streamed via <code>payload</code>. This potentially affects all
 configurations.</p>
 
-#### Request
+#### Request {#DataSink.WriteVolumes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -468,7 +470,7 @@ configurations.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DataSink.WriteVolumes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -479,7 +481,7 @@ configurations.</p>
         </tr></table>
 
 ## DynamicDataSink {#DynamicDataSink}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=197)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=239)*
 
 <p>Specialized DataSink with dynamic partition tables.</p>
 
@@ -487,13 +489,13 @@ configurations.</p>
 
 <p>Flush all previously buffered writes to persistent storage.</p>
 
-#### Request
+#### Request {#DynamicDataSink.Flush_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DynamicDataSink.Flush_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -507,13 +509,13 @@ configurations.</p>
 
 <p>Initializes partitions on given block device.</p>
 
-#### Request
+#### Request {#DynamicDataSink.InitializePartitionTables_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DynamicDataSink.InitializePartitionTables_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -528,7 +530,7 @@ configurations.</p>
 <p>Reads partition corresponding to <code>configuration</code> and <code>asset</code> into a
 vmo and returns it.</p>
 
-#### Request
+#### Request {#DynamicDataSink.ReadAsset_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -544,7 +546,7 @@ vmo and returns it.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DynamicDataSink.ReadAsset_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -561,13 +563,13 @@ Currently only supported on devices with a GPT.</p>
 <p><em>WARNING</em>: This API may destructively remove non-fuchsia maintained partitions from
 the block device.</p>
 
-#### Request
+#### Request {#DynamicDataSink.WipePartitionTables_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DynamicDataSink.WipePartitionTables_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -589,13 +591,13 @@ which one to target. It assumed that channel backing <code>block_device</code> a
 <code>fuchsia.io.Node</code> for now.</p>
 <p>On success, returns a channel to the initialized FVM volume.</p>
 
-#### Request
+#### Request {#DynamicDataSink.WipeVolume_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DynamicDataSink.WipeVolume_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -614,7 +616,7 @@ been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was 
 than the size of the partition being written.</p>
 <p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>configuration</code> specifies active configuration.</p>
 
-#### Request
+#### Request {#DynamicDataSink.WriteAsset_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -635,7 +637,7 @@ than the size of the partition being written.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DynamicDataSink.WriteAsset_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -652,7 +654,7 @@ than the size of the partition being written.</p>
 been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was created with
 <code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
 
-#### Request
+#### Request {#DynamicDataSink.WriteBootloader_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -663,7 +665,7 @@ been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was 
         </tr></table>
 
 
-#### Response
+#### Response {#DynamicDataSink.WriteBootloader_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -677,7 +679,7 @@ been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was 
 
 <p>Writes /data/<code>filename</code> with data from <code>payload</code>. Overwrites file if it already exists.</p>
 
-#### Request
+#### Request {#DynamicDataSink.WriteDataFile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -693,7 +695,7 @@ been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was 
         </tr></table>
 
 
-#### Response
+#### Response {#DynamicDataSink.WriteDataFile_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -717,7 +719,7 @@ indicates the default type.</p>
 vmo must have been created with <code>ZX_VMO_RESIZABLE</code> or must be a child
 VMO that was created with <code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
 
-#### Request
+#### Request {#DynamicDataSink.WriteFirmware_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -738,7 +740,7 @@ VMO that was created with <code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DynamicDataSink.WriteFirmware_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -753,7 +755,7 @@ VMO that was created with <code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
 <p>Writes FVM with data from streamed via <code>payload</code>. This potentially affects all
 configurations.</p>
 
-#### Request
+#### Request {#DynamicDataSink.WriteVolumes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -764,7 +766,7 @@ configurations.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DynamicDataSink.WriteVolumes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -775,7 +777,7 @@ configurations.</p>
         </tr></table>
 
 ## Paver {#Paver}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=82)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=86)*
 
 
 ### FindBootManager {#Paver.FindBootManager}
@@ -784,7 +786,7 @@ configurations.</p>
 <p><code>boot_manager</code> will be closed on error, with an epitaph provided on failure reason.
 ZX_ERR_NOT_SUPPORTED indicates lack of support and configuration A is always booted from.</p>
 
-#### Request
+#### Request {#Paver.FindBootManager_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -803,7 +805,7 @@ On devices with GPT, the partition must have a valid FVM partition in order for
 auto-discovery to find it. If multiple devices are found suitable, error is returned.</p>
 <p><code>data_sink</code> will be closed on error, with an epitaph provided on failure reason.</p>
 
-#### Request
+#### Request {#Paver.FindDataSink_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -819,7 +821,7 @@ auto-discovery to find it. If multiple devices are found suitable, error is retu
 
 <p>Find Sysconfig service.</p>
 
-#### Request
+#### Request {#Paver.FindSysconfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -838,7 +840,7 @@ partitions within this block device.</p>
 <p>It assumes that channel backing <code>block_device</code> also implements <code>fuchsia.io.Node</code> for now.</p>
 <p><code>data_sink</code> will be closed on error, with an epitaph provided on failure reason.</p>
 
-#### Request
+#### Request {#Paver.UseBlockDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -856,7 +858,7 @@ partitions within this block device.</p>
 
 
 ## PayloadStream {#PayloadStream}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=70)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=68)*
 
 <p>Protocol for streaming the FVM payload.</p>
 
@@ -864,13 +866,13 @@ partitions within this block device.</p>
 
 <p>Reads data into the pre-registered vmo.</p>
 
-#### Request
+#### Request {#PayloadStream.ReadData_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#PayloadStream.ReadData_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -886,7 +888,7 @@ partitions within this block device.</p>
 <p>This can be called once per PayloadStream.
 Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
 
-#### Request
+#### Request {#PayloadStream.RegisterVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -897,7 +899,7 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#PayloadStream.RegisterVmo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -908,7 +910,7 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
         </tr></table>
 
 ## Sysconfig {#Sysconfig}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=286)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=353)*
 
 <p>Protocol that provides access to sysconfig-data sub-partition in sysconfig partition.
 The main user of the protocol are pkg-solver and system update-checker, which need to
@@ -918,13 +920,13 @@ read/write sysconfig-data channel.</p>
 
 <p>Flush all previously buffered data to persistent storage.</p>
 
-#### Request
+#### Request {#Sysconfig.Flush_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Sysconfig.Flush_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -938,13 +940,13 @@ read/write sysconfig-data channel.</p>
 
 <p>Get sub-partition size.</p>
 
-#### Request
+#### Request {#Sysconfig.GetPartitionSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Sysconfig.GetPartitionSize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -958,13 +960,13 @@ read/write sysconfig-data channel.</p>
 
 <p>Read from the sub-partition</p>
 
-#### Request
+#### Request {#Sysconfig.Read_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Sysconfig.Read_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -978,13 +980,13 @@ read/write sysconfig-data channel.</p>
 
 <p>Wipe all data in the sub-partition (write 0 to all bytes).</p>
 
-#### Request
+#### Request {#Sysconfig.Wipe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Sysconfig.Wipe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -998,7 +1000,7 @@ read/write sysconfig-data channel.</p>
 
 <p>Writes to the sub-partition</p>
 
-#### Request
+#### Request {#Sysconfig.Write_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1009,7 +1011,7 @@ read/write sysconfig-data channel.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Sysconfig.Write_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1023,8 +1025,8 @@ read/write sysconfig-data channel.</p>
 
 ## **STRUCTS**
 
-### BootManager_QueryActiveConfiguration_Response {#BootManager_QueryActiveConfiguration_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=228)*
+### BootManager_QueryActiveConfiguration_Response  {#BootManager_QueryActiveConfiguration_Response data-text="BootManager_QueryActiveConfiguration_Response"}
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=276)*
 
 
 
@@ -1039,8 +1041,8 @@ read/write sysconfig-data channel.</p>
         </tr>
 </table>
 
-### BootManager_QueryConfigurationStatus_Response {#BootManager_QueryConfigurationStatus_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=234)*
+### BootManager_QueryConfigurationStatus_Response  {#BootManager_QueryConfigurationStatus_Response data-text="BootManager_QueryConfigurationStatus_Response"}
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=285)*
 
 
 
@@ -1055,8 +1057,8 @@ read/write sysconfig-data channel.</p>
         </tr>
 </table>
 
-### BootManager_QueryCurrentConfiguration_Response {#BootManager_QueryCurrentConfiguration_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=221)*
+### BootManager_QueryCurrentConfiguration_Response  {#BootManager_QueryCurrentConfiguration_Response data-text="BootManager_QueryCurrentConfiguration_Response"}
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=267)*
 
 
 
@@ -1071,8 +1073,8 @@ read/write sysconfig-data channel.</p>
         </tr>
 </table>
 
-### DataSink_ReadAsset_Response {#DataSink_ReadAsset_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=131)*
+### DataSink_ReadAsset_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DataSink_ReadAsset_Response data-text="DataSink_ReadAsset_Response"}
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=145)*
 
 
 
@@ -1087,8 +1089,8 @@ read/write sysconfig-data channel.</p>
         </tr>
 </table>
 
-### DataSink_WipeVolume_Response {#DataSink_WipeVolume_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=190)*
+### DataSink_WipeVolume_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DataSink_WipeVolume_Response data-text="DataSink_WipeVolume_Response"}
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=228)*
 
 
 
@@ -1103,8 +1105,8 @@ read/write sysconfig-data channel.</p>
         </tr>
 </table>
 
-### ReadInfo {#ReadInfo}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=40)*
+### ReadInfo  {#ReadInfo data-text="ReadInfo"}
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=38)*
 
 
 
@@ -1128,8 +1130,8 @@ read/write sysconfig-data channel.</p>
         </tr>
 </table>
 
-### Sysconfig_GetPartitionSize_Response {#Sysconfig_GetPartitionSize_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=294)*
+### Sysconfig_GetPartitionSize_Response  {#Sysconfig_GetPartitionSize_Response data-text="Sysconfig_GetPartitionSize_Response"}
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=367)*
 
 
 
@@ -1144,8 +1146,8 @@ read/write sysconfig-data channel.</p>
         </tr>
 </table>
 
-### Sysconfig_Read_Response {#Sysconfig_Read_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=288)*
+### Sysconfig_Read_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Sysconfig_Read_Response data-text="Sysconfig_Read_Response"}
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=355)*
 
 
 
@@ -1164,10 +1166,10 @@ read/write sysconfig-data channel.</p>
 
 ## **ENUMS**
 
-### Asset {#Asset}
+### Asset [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Asset}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=23)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=21)*
 
 <p>Describes assets which may be updated. Each asset has 3 versions, each tied to a particular
 configuration.</p>
@@ -1186,10 +1188,10 @@ configuration.</p>
 </td>
         </tr></table>
 
-### Configuration {#Configuration}
+### Configuration [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Configuration}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=15)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=13)*
 
 <p>Describes the version of an asset.</p>
 
@@ -1209,10 +1211,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ConfigurationStatus {#ConfigurationStatus}
+### ConfigurationStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ConfigurationStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=31)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=29)*
 
 <p>Set of states configuration may be in.</p>
 
@@ -1241,8 +1243,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### BootManager_QueryActiveConfiguration_Result {#BootManager_QueryActiveConfiguration_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=228)*
+### BootManager_QueryActiveConfiguration_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BootManager_QueryActiveConfiguration_Result data-text="BootManager_QueryActiveConfiguration_Result"}
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=276)*
 
 
 <table>
@@ -1260,8 +1262,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### BootManager_QueryConfigurationStatus_Result {#BootManager_QueryConfigurationStatus_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=234)*
+### BootManager_QueryConfigurationStatus_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BootManager_QueryConfigurationStatus_Result data-text="BootManager_QueryConfigurationStatus_Result"}
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=285)*
 
 
 <table>
@@ -1279,8 +1281,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### BootManager_QueryCurrentConfiguration_Result {#BootManager_QueryCurrentConfiguration_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=221)*
+### BootManager_QueryCurrentConfiguration_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BootManager_QueryCurrentConfiguration_Result data-text="BootManager_QueryCurrentConfiguration_Result"}
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=267)*
 
 
 <table>
@@ -1298,8 +1300,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### DataSink_ReadAsset_Result {#DataSink_ReadAsset_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=131)*
+### DataSink_ReadAsset_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DataSink_ReadAsset_Result data-text="DataSink_ReadAsset_Result"}
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=145)*
 
 
 <table>
@@ -1317,8 +1319,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### DataSink_WipeVolume_Result {#DataSink_WipeVolume_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=190)*
+### DataSink_WipeVolume_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DataSink_WipeVolume_Result data-text="DataSink_WipeVolume_Result"}
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=228)*
 
 
 <table>
@@ -1336,8 +1338,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ReadResult {#ReadResult}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=47)*
+### ReadResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ReadResult data-text="ReadResult"}
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=45)*
 
 
 <table>
@@ -1364,8 +1366,8 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Sysconfig_GetPartitionSize_Result {#Sysconfig_GetPartitionSize_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=294)*
+### Sysconfig_GetPartitionSize_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Sysconfig_GetPartitionSize_Result data-text="Sysconfig_GetPartitionSize_Result"}
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=367)*
 
 
 <table>
@@ -1383,8 +1385,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Sysconfig_Read_Result {#Sysconfig_Read_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=288)*
+### Sysconfig_Read_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Sysconfig_Read_Result data-text="Sysconfig_Read_Result"}
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=355)*
 
 
 <table>
@@ -1402,8 +1404,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### WriteFirmwareResult {#WriteFirmwareResult}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=56)*
+### WriteFirmwareResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#WriteFirmwareResult data-text="WriteFirmwareResult"}
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=54)*
 
 
 <table>

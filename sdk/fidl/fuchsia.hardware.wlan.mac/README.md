@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.wlan.mac
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## Wlanmac {#Wlanmac}
-*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=259)*
+*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=279)*
 
 
 ### ClearAssoc {#Wlanmac.ClearAssoc}
 
 <p>Notifies MAC and PHY that the peer has been de-associated.</p>
 
-#### Request
+#### Request {#Wlanmac.ClearAssoc_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -29,7 +31,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Wlanmac.ClearAssoc_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,7 +45,7 @@
 
 <p>Notifies MAC and PHY parameters negotiated through a successful association</p>
 
-#### Request
+#### Request {#Wlanmac.ConfigureAssoc_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -59,7 +61,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Wlanmac.ConfigureAssoc_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -77,7 +79,7 @@
 TODO(fxbug.dev/29298): Rename to update_beacon.</li>
 </ul>
 
-#### Request
+#### Request {#Wlanmac.ConfigureBeacon_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -93,7 +95,7 @@ TODO(fxbug.dev/29298): Rename to update_beacon.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Wlanmac.ConfigureBeacon_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -106,7 +108,7 @@ TODO(fxbug.dev/29298): Rename to update_beacon.</li>
 ### ConfigureBss {#Wlanmac.ConfigureBss}
 
 
-#### Request
+#### Request {#Wlanmac.ConfigureBss_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -117,12 +119,12 @@ TODO(fxbug.dev/29298): Rename to update_beacon.</li>
         </tr><tr>
             <td><code>config</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.hardware.wlan.info/'>fuchsia.hardware.wlan.info</a>/<a class='link' href='../fuchsia.hardware.wlan.info/#WlanBssConfig'>WlanBssConfig</a></code>
+                <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#BssConfig'>BssConfig</a></code>
             </td>
         </tr></table>
 
 
-#### Response
+#### Response {#Wlanmac.ConfigureBss_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -135,7 +137,7 @@ TODO(fxbug.dev/29298): Rename to update_beacon.</li>
 ### EnableBeaconing {#Wlanmac.EnableBeaconing}
 
 
-#### Request
+#### Request {#Wlanmac.EnableBeaconing_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -151,7 +153,7 @@ TODO(fxbug.dev/29298): Rename to update_beacon.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Wlanmac.EnableBeaconing_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -166,7 +168,7 @@ TODO(fxbug.dev/29298): Rename to update_beacon.</li>
 <p>Obtain information about the device and supported features
 Safe to call at any time.</p>
 
-#### Request
+#### Request {#Wlanmac.Query_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -177,7 +179,7 @@ Safe to call at any time.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Wlanmac.Query_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -205,7 +207,7 @@ queue_tx() implementation.</p>
 <p>queue_tx() may be called at any time after start() is called including from multiple threads
 simultaneously.</p>
 
-#### Request
+#### Request {#Wlanmac.QueueTx_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -221,7 +223,7 @@ simultaneously.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Wlanmac.QueueTx_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -234,7 +236,7 @@ simultaneously.</p>
 ### SetChannel {#Wlanmac.SetChannel}
 
 
-#### Request
+#### Request {#Wlanmac.SetChannel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -245,12 +247,12 @@ simultaneously.</p>
         </tr><tr>
             <td><code>chan</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.hardware.wlan.info/'>fuchsia.hardware.wlan.info</a>/<a class='link' href='../fuchsia.hardware.wlan.info/#WlanChannel'>WlanChannel</a></code>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanChannel'>WlanChannel</a></code>
             </td>
         </tr></table>
 
 
-#### Response
+#### Response {#Wlanmac.SetChannel_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -264,7 +266,7 @@ simultaneously.</p>
 
 <p>Specify a key for frame protection.</p>
 
-#### Request
+#### Request {#Wlanmac.SetKey_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -280,7 +282,7 @@ simultaneously.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Wlanmac.SetKey_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -295,7 +297,7 @@ simultaneously.</p>
 <p>Start wlanmac running with ifc_virt
 Callbacks on ifc may be invoked from now until stop() is called</p>
 
-#### Request
+#### Request {#Wlanmac.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -306,7 +308,7 @@ Callbacks on ifc may be invoked from now until stop() is called</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Wlanmac.Start_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -329,7 +331,7 @@ via the regular rx path.</p>
 <p>Unless an error is returned immediately, the driver will eventually
 call wlanmac_ifc-&gt;hw_scan_complete()</p>
 
-#### Request
+#### Request {#Wlanmac.StartHwScan_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -340,7 +342,7 @@ call wlanmac_ifc-&gt;hw_scan_complete()</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Wlanmac.StartHwScan_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -355,13 +357,13 @@ call wlanmac_ifc-&gt;hw_scan_complete()</p>
 <p>Shut down a running wlanmac
 Safe to call if the wlanmac is already stopped.</p>
 
-#### Request
+#### Request {#Wlanmac.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Wlanmac.Stop_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -370,7 +372,7 @@ Safe to call if the wlanmac is already stopped.</p>
 
 <p>Notifies change of WMM parameters for specified AC</p>
 
-#### Request
+#### Request {#Wlanmac.UpdateWmmParams_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -386,7 +388,7 @@ Safe to call if the wlanmac is already stopped.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Wlanmac.UpdateWmmParams_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -397,7 +399,7 @@ Safe to call if the wlanmac is already stopped.</p>
         </tr></table>
 
 ## WlanmacIfc {#WlanmacIfc}
-*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=231)*
+*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=233)*
 
 
 ### CompleteTx {#WlanmacIfc.CompleteTx}
@@ -409,7 +411,7 @@ Other: Packet could not be enqueued.</p>
 <p>Upon a return of ZX_OK, the packet has been enqueued, but no information is returned as to
 the completion state of the transmission itself.</p>
 
-#### Request
+#### Request {#WlanmacIfc.CompleteTx_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -425,7 +427,7 @@ the completion state of the transmission itself.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#WlanmacIfc.CompleteTx_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -434,7 +436,7 @@ the completion state of the transmission itself.</p>
 
 <p>Reports completion of a hardware scan</p>
 
-#### Request
+#### Request {#WlanmacIfc.HwScanComplete_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -450,7 +452,7 @@ the completion state of the transmission itself.</p>
 
 <p>Reports an indication of a status, state or action to the wlan driver.</p>
 
-#### Request
+#### Request {#WlanmacIfc.Indication_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -466,7 +468,7 @@ the completion state of the transmission itself.</p>
 
 <p>Submit received data to the next driver. info must not be NULL.</p>
 
-#### Request
+#### Request {#WlanmacIfc.Recv_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -493,7 +495,7 @@ the completion state of the transmission itself.</p>
 <p>Reports the status of an attempted transmission.
 |tx_status|: contains status info of one transmitted packet to one peer at one specific rate.</p>
 
-#### Request
+#### Request {#WlanmacIfc.ReportTxStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -509,7 +511,7 @@ the completion state of the transmission itself.</p>
 
 <p>Report the status of the wlanmac device.</p>
 
-#### Request
+#### Request {#WlanmacIfc.Status_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -520,7 +522,7 @@ the completion state of the transmission itself.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#WlanmacIfc.Status_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -529,8 +531,8 @@ the completion state of the transmission itself.</p>
 
 ## **STRUCTS**
 
-### WlanBcnConfig {#WlanBcnConfig}
-*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=215)*
+### WlanBcnConfig  {#WlanBcnConfig data-text="WlanBcnConfig"}
+*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=216)*
 
 <p>Includes the information about beacon template.</p>
 
@@ -567,8 +569,8 @@ which is the tag ID.</p>
         </tr>
 </table>
 
-### WlanHwScanConfig {#WlanHwScanConfig}
-*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=195)*
+### WlanHwScanConfig  {#WlanHwScanConfig data-text="WlanHwScanConfig"}
+*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=196)*
 
 
 
@@ -607,8 +609,8 @@ which is the tag ID.</p>
         </tr>
 </table>
 
-### WlanHwScanResult {#WlanHwScanResult}
-*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=210)*
+### WlanHwScanResult  {#WlanHwScanResult data-text="WlanHwScanResult"}
+*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=211)*
 
 
 
@@ -623,7 +625,7 @@ which is the tag ID.</p>
         </tr>
 </table>
 
-### WlanKeyConfig {#WlanKeyConfig}
+### WlanKeyConfig  {#WlanKeyConfig data-text="WlanKeyConfig"}
 *Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=143)*
 
 
@@ -713,7 +715,7 @@ In all other cases the RSC will be 0.</p>
         </tr>
 </table>
 
-### WlanRxInfo {#WlanRxInfo}
+### WlanRxInfo  {#WlanRxInfo data-text="WlanRxInfo"}
 *Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=50)*
 
 
@@ -753,10 +755,10 @@ must be zero.</p>
             <td><p>The data rate of the device, measured in units of 0.5 Mb/s.</p>
 </td>
             <td>No default</td>
-        </tr><tr id="WlanRxInfo.chan">
-            <td><code>chan</code></td>
+        </tr><tr id="WlanRxInfo.channel">
+            <td><code>channel</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.hardware.wlan.info/'>fuchsia.hardware.wlan.info</a>/<a class='link' href='../fuchsia.hardware.wlan.info/#WlanChannel'>WlanChannel</a></code>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanChannel'>WlanChannel</a></code>
             </td>
             <td><p>The channel of the device at the time of the operation. This field must be included.</p>
 </td>
@@ -789,7 +791,7 @@ on the PHY format and channel width.</p>
         </tr>
 </table>
 
-### WlanTxInfo {#WlanTxInfo}
+### WlanTxInfo  {#WlanTxInfo data-text="WlanTxInfo"}
 *Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=95)*
 
 
@@ -828,10 +830,10 @@ the wlanmac driver.</p>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="WlanTxInfo.cbw">
-            <td><code>cbw</code></td>
+        </tr><tr id="WlanTxInfo.channel_bandwidth">
+            <td><code>channel_bandwidth</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.hardware.wlan.info/'>fuchsia.hardware.wlan.info</a>/<a class='link' href='../fuchsia.hardware.wlan.info/#WlanChannelBandwidth'>WlanChannelBandwidth</a></code>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#ChannelBandwidth'>ChannelBandwidth</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -847,7 +849,7 @@ channel width.</p>
         </tr>
 </table>
 
-### WlanTxPacket {#WlanTxPacket}
+### WlanTxPacket  {#WlanTxPacket data-text="WlanTxPacket"}
 *Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=169)*
 
 
@@ -891,7 +893,7 @@ the offset.</p>
         </tr>
 </table>
 
-### WlanTxStatus {#WlanTxStatus}
+### WlanTxStatus  {#WlanTxStatus data-text="WlanTxStatus"}
 *Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=126)*
 
 
@@ -925,7 +927,7 @@ WLAN_TX_VECTOR_IDX_INVALID indicates no more entries.</p>
         </tr>
 </table>
 
-### WlanTxStatusEntry {#WlanTxStatusEntry}
+### WlanTxStatusEntry  {#WlanTxStatusEntry data-text="WlanTxStatusEntry"}
 *Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=119)*
 
 
@@ -950,7 +952,7 @@ DDK assumes the number of attempts per packet will not exceed 255. (usually &lt;
         </tr>
 </table>
 
-### WlanmacInfo {#WlanmacInfo}
+### WlanmacInfo  {#WlanmacInfo data-text="WlanmacInfo"}
 *Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=13)*
 
 
@@ -1018,10 +1020,10 @@ DDK assumes the number of attempts per packet will not exceed 255. (usually &lt;
 
 ## **ENUMS**
 
-### WlanHwScan {#WlanHwScan}
+### WlanHwScan [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanHwScan}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=205)*
+*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=206)*
 
 
 
@@ -1036,10 +1038,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### WlanHwScanType {#WlanHwScanType}
+### WlanHwScanType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanHwScanType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=190)*
+*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=191)*
 
 
 
@@ -1054,10 +1056,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### WlanIndication {#WlanIndication}
+### WlanIndication [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanIndication}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=183)*
+*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=184)*
 
 
 
@@ -1080,7 +1082,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### WlanProtection {#WlanProtection}
+### WlanProtection [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanProtection}
 Type: <code>uint8</code>
 
 *Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=136)*
@@ -1106,7 +1108,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### WlanRxInfoFlags {#WlanRxInfoFlags}
+### WlanRxInfoFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanRxInfoFlags}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=34)*
@@ -1126,7 +1128,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### WlanTxInfoFlags {#WlanTxInfoFlags}
+### WlanTxInfoFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanTxInfoFlags}
 Type: <code>uint8</code>
 
 *Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=74)*
@@ -1151,7 +1153,7 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
-### WlanTxInfoValid {#WlanTxInfoValid}
+### WlanTxInfoValid [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanTxInfoValid}
 Type: <code>uint8</code>
 
 *Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=84)*

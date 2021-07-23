@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.intelgpucore
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## IntelGpuCore {#IntelGpuCore}
-*Defined in [fuchsia.hardware.intelgpucore/intel-gpu-core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=20)*
+*Defined in [fuchsia.hardware.intelgpucore/intel-gpu-core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=23)*
 
 
 ### GetPciBti {#IntelGpuCore.GetPciBti}
 
 <p>Returns a bus transaction initiator.</p>
 
-#### Request
+#### Request {#IntelGpuCore.GetPciBti_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -24,7 +26,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#IntelGpuCore.GetPciBti_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -44,7 +46,7 @@
 <p>Allocates a region of the GTT of the given |page_count|, returning the page-aligned virtual
 address in |addr_out|.</p>
 
-#### Request
+#### Request {#IntelGpuCore.GttAlloc_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -55,7 +57,7 @@ address in |addr_out|.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#IntelGpuCore.GttAlloc_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -74,7 +76,7 @@ address in |addr_out|.</p>
 
 <p>Clears the page table entries for the GTT allocation given by |addr|.</p>
 
-#### Request
+#### Request {#IntelGpuCore.GttClear_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -85,7 +87,7 @@ address in |addr_out|.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#IntelGpuCore.GttClear_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -99,7 +101,7 @@ address in |addr_out|.</p>
 
 <p>Frees the GTT allocation given by |addr|.</p>
 
-#### Request
+#### Request {#IntelGpuCore.GttFree_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -110,7 +112,7 @@ address in |addr_out|.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#IntelGpuCore.GttFree_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -124,13 +126,13 @@ address in |addr_out|.</p>
 
 <p>Returns the size of the GTT (global translation table) in bytes.</p>
 
-#### Request
+#### Request {#IntelGpuCore.GttGetSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#IntelGpuCore.GttGetSize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -145,7 +147,7 @@ address in |addr_out|.</p>
 <p>Inserts page tables entries for the GTT allocation given by |addr| for the vmo represented by
 handle |buffer|, at the given |page_offset| and |page_count|. Takes ownership of |buffer|.</p>
 
-#### Request
+#### Request {#IntelGpuCore.GttInsert_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -171,7 +173,7 @@ handle |buffer|, at the given |page_offset| and |page_count|. Takes ownership of
         </tr></table>
 
 
-#### Response
+#### Response {#IntelGpuCore.GttInsert_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -186,7 +188,7 @@ handle |buffer|, at the given |page_offset| and |page_count|. Takes ownership of
 <p>Maps the given |pci_bar|; address returned in |addr_out|, size in bytes returned in
 |size_out|.</p>
 
-#### Request
+#### Request {#IntelGpuCore.MapPciMmio_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -197,7 +199,7 @@ handle |buffer|, at the given |page_offset| and |page_count|. Takes ownership of
         </tr></table>
 
 
-#### Response
+#### Response {#IntelGpuCore.MapPciMmio_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -216,7 +218,7 @@ handle |buffer|, at the given |page_offset| and |page_count|. Takes ownership of
 
 <p>Reads 16 bits from pci config space; returned in |value_out|.</p>
 
-#### Request
+#### Request {#IntelGpuCore.ReadPciConfig16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -227,7 +229,7 @@ handle |buffer|, at the given |page_offset| and |page_count|. Takes ownership of
         </tr></table>
 
 
-#### Response
+#### Response {#IntelGpuCore.ReadPciConfig16_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -247,7 +249,7 @@ handle |buffer|, at the given |page_offset| and |page_count|. Takes ownership of
 <p>Registers the given |callback| to be invoked with parameter |data| when an interrupt occurs
 matching |interrupt_mask|.</p>
 
-#### Request
+#### Request {#IntelGpuCore.RegisterInterruptCallback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -263,7 +265,7 @@ matching |interrupt_mask|.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#IntelGpuCore.RegisterInterruptCallback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -277,7 +279,7 @@ matching |interrupt_mask|.</p>
 
 <p>Unmaps the given |pci_bar|.</p>
 
-#### Request
+#### Request {#IntelGpuCore.UnmapPciMmio_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -288,7 +290,7 @@ matching |interrupt_mask|.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#IntelGpuCore.UnmapPciMmio_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -302,13 +304,13 @@ matching |interrupt_mask|.</p>
 
 <p>Un-registers a previously registered interrupt callback.</p>
 
-#### Request
+#### Request {#IntelGpuCore.UnregisterInterruptCallback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#IntelGpuCore.UnregisterInterruptCallback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -319,13 +321,13 @@ matching |interrupt_mask|.</p>
         </tr></table>
 
 ## IntelGpuCoreInterrupt {#IntelGpuCoreInterrupt}
-*Defined in [fuchsia.hardware.intelgpucore/intel-gpu-core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=15)*
+*Defined in [fuchsia.hardware.intelgpucore/intel-gpu-core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=14)*
 
 
 ### Callback {#IntelGpuCoreInterrupt.Callback}
 
 
-#### Request
+#### Request {#IntelGpuCoreInterrupt.Callback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -341,7 +343,7 @@ matching |interrupt_mask|.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#IntelGpuCoreInterrupt.Callback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -364,7 +366,7 @@ matching |interrupt_mask|.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="IMAGE_TYPE_X_TILED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=10">IMAGE_TYPE_X_TILED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=8">IMAGE_TYPE_X_TILED</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -372,7 +374,7 @@ matching |interrupt_mask|.</p>
             <td></td>
         </tr>
     <tr id="IMAGE_TYPE_YF_TILED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=12">IMAGE_TYPE_YF_TILED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=10">IMAGE_TYPE_YF_TILED</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -380,7 +382,7 @@ matching |interrupt_mask|.</p>
             <td></td>
         </tr>
     <tr id="IMAGE_TYPE_Y_LEGACY_TILED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=11">IMAGE_TYPE_Y_LEGACY_TILED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=9">IMAGE_TYPE_Y_LEGACY_TILED</a></td>
             <td>
                     <code>2</code>
                 </td>

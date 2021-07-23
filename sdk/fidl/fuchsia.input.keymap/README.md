@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.input.keymap
@@ -17,7 +19,7 @@ preferences related to keymap choice.</p>
 <p>Set a keymap by ID.
 If a keymap has never been set before, &quot;US_QWERTY&quot; is the assumed default.</p>
 
-#### Request
+#### Request {#Configuration.SetLayout_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -28,7 +30,7 @@ If a keymap has never been set before, &quot;US_QWERTY&quot; is the assumed defa
         </tr></table>
 
 
-#### Response
+#### Response {#Configuration.SetLayout_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -41,10 +43,10 @@ If a keymap has never been set before, &quot;US_QWERTY&quot; is the assumed defa
 
 ## **ENUMS**
 
-### Id {#Id}
+### Id [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Id}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.keymap/keymap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.keymap/keymap.fidl;l=13)*
+*Defined in [fuchsia.input.keymap/keymap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.keymap/keymap.fidl;l=11)*
 
 <p>Keymaps that should always be present and selectable.  The fallback keymaps
 may be useful on their own but are mainly here to ensure that at least some
@@ -62,6 +64,11 @@ ever applied.</p>
             <td><code>FR_AZERTY</code></td>
             <td><code>1</code></td>
             <td><p>The FR AZERTY keymap.</p>
+</td>
+        </tr><tr id="Id.US_DVORAK">
+            <td><code>US_DVORAK</code></td>
+            <td><code>2</code></td>
+            <td><p>The US Dvorak keymap.</p>
 </td>
         </tr></table>
 

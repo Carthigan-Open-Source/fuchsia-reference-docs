@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.powerimpl
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## PowerImpl {#PowerImpl}
-*Defined in [fuchsia.hardware.powerimpl/power-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.powerimpl/power-impl.fidl;l=12)*
+*Defined in [fuchsia.hardware.powerimpl/power-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.powerimpl/power-impl.fidl;l=11)*
 
 
 ### DisablePowerDomain {#PowerImpl.DisablePowerDomain}
 
 <p>Disable a power domain</p>
 
-#### Request
+#### Request {#PowerImpl.DisablePowerDomain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -24,7 +26,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#PowerImpl.DisablePowerDomain_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -38,7 +40,7 @@
 
 <p>Enable a power domain</p>
 
-#### Request
+#### Request {#PowerImpl.EnablePowerDomain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -49,7 +51,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#PowerImpl.EnablePowerDomain_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -63,7 +65,7 @@
 
 <p>Get current voltage in uV.</p>
 
-#### Request
+#### Request {#PowerImpl.GetCurrentVoltage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -74,7 +76,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#PowerImpl.GetCurrentVoltage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -93,7 +95,7 @@
 
 <p>Get status of a power domain</p>
 
-#### Request
+#### Request {#PowerImpl.GetPowerDomainStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -104,7 +106,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#PowerImpl.GetPowerDomainStatus_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -123,7 +125,7 @@
 
 <p>Get Supported Voltage Range. min and max are in uV.</p>
 
-#### Request
+#### Request {#PowerImpl.GetSupportedVoltageRange_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -134,7 +136,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#PowerImpl.GetSupportedVoltageRange_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -158,7 +160,7 @@
 
 <p>Read ctrl register of PMIC</p>
 
-#### Request
+#### Request {#PowerImpl.ReadPmicCtrlReg_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -174,7 +176,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#PowerImpl.ReadPmicCtrlReg_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -193,7 +195,7 @@
 
 <p>Request for a particular voltage. &quot;voltage&quot; and actual_voltage are in microvolts(uV)</p>
 
-#### Request
+#### Request {#PowerImpl.RequestVoltage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -209,7 +211,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#PowerImpl.RequestVoltage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -228,7 +230,7 @@
 
 <p>Write to ctrl register of PMIC</p>
 
-#### Request
+#### Request {#PowerImpl.WritePmicCtrlReg_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -249,7 +251,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#PowerImpl.WritePmicCtrlReg_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

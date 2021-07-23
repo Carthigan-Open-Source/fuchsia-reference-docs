@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.web
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Context {#Context}
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=207)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=208)*
 
 <p>Manages browsing state (e.g. LocalStorage, cookies, etc) associated with a set of <a class='link' href='#Frame'>Frame</a>.</p>
 
@@ -19,7 +21,7 @@ component but cannot be shared across multiple components.</p>
 <li><code>frame</code>: An interface request that will be bound to the created <a class='link' href='#Frame'>Frame</a>.</li>
 </ul>
 
-#### Request
+#### Request {#Context.CreateFrame_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -40,7 +42,7 @@ This method will fail with <code>ZX_ERR_INVALID_ARGS</code> if the table is not 
 <li><code>frame</code>: An interface request that will be bound to the created <a class='link' href='#Frame'>Frame</a>.</li>
 </ul>
 
-#### Request
+#### Request {#Context.CreateFrameWithParams_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -61,7 +63,7 @@ This method will fail with <code>ZX_ERR_INVALID_ARGS</code> if the table is not 
 
 <p>Used to observe cookies for sites hosted under this Context.</p>
 
-#### Request
+#### Request {#Context.GetCookieManager_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -83,13 +85,13 @@ number. Multiple calls may be queued to received the port number.</p>
 <a class='link' href='#CreateContextParams'>CreateContextParams</a> or the remote debugging service failed to start.</li>
 </ul>
 
-#### Request
+#### Request {#Context.GetRemoteDebuggingPort_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Context.GetRemoteDebuggingPort_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -100,7 +102,7 @@ number. Multiple calls may be queued to received the port number.</p>
         </tr></table>
 
 ## ContextProvider {#ContextProvider}
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=19)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=17)*
 
 <p>The top-level service interface which allows for the creation of Context resources.</p>
 
@@ -114,7 +116,7 @@ number. Multiple calls may be queued to received the port number.</p>
 service.</li>
 </ul>
 
-#### Request
+#### Request {#ContextProvider.Create_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -132,7 +134,7 @@ service.</li>
 
 
 ## CookieManager {#CookieManager}
-*Defined in [fuchsia.web/cookie.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/cookie.fidl;l=14)*
+*Defined in [fuchsia.web/cookie.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/cookie.fidl;l=12)*
 
 <p>Provides methods for monitoring and accessing browser cookie state.</p>
 
@@ -141,7 +143,7 @@ service.</li>
 <p>Returns a list of Cookies, optionally limited to those matching <code>url</code>, and optionally
 <code>name</code>. <code>cookies</code> iterates over the matching cookies, including their <code>value</code>s.</p>
 
-#### Request
+#### Request {#CookieManager.GetCookieList_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -172,7 +174,7 @@ fields are observed.</p>
 <p><code>changes</code> iterates over a stream of cookie changes. Additions or updates are expressed as
 complete cookies, while deletions are expressed as cookies with no <code>value</code> set.</p>
 
-#### Request
+#### Request {#CookieManager.ObserveCookieChanges_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -195,7 +197,7 @@ complete cookies, while deletions are expressed as cookies with no <code>value</
 
 
 ## CookiesIterator {#CookiesIterator}
-*Defined in [fuchsia.web/cookie.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/cookie.fidl;l=36)*
+*Defined in [fuchsia.web/cookie.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/cookie.fidl;l=37)*
 
 <p>Used to iterator over a set of cookies, or a stream of changes to cookies.</p>
 
@@ -205,13 +207,13 @@ complete cookies, while deletions are expressed as cookies with no <code>value</
 RFC6265 does not specify an upper-bound on the number of cookies which
 may be stored.</p>
 
-#### Request
+#### Request {#CookiesIterator.GetNext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#CookiesIterator.GetNext_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -222,7 +224,7 @@ may be stored.</p>
         </tr></table>
 
 ## Debug {#Debug}
-*Defined in [fuchsia.web/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/debug.fidl;l=10)*
+*Defined in [fuchsia.web/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/debug.fidl;l=8)*
 
 <p>The debug service which allows to enable the DevTools service on Contexts.</p>
 
@@ -233,7 +235,7 @@ subsequent DevTools events to the supplied <code>listener</code>. The callback i
 WebEngine is in a debuggable state. Events will be sent to every <code>listener</code> registered with
 this method.</p>
 
-#### Request
+#### Request {#Debug.EnableDevTools_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -244,7 +246,7 @@ this method.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Debug.EnableDevTools_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -262,7 +264,7 @@ this method.</p>
 be delivered. This channel will disconnect when the <a class='link' href='#Context'>Context</a> is destroyed.</li>
 </ul>
 
-#### Request
+#### Request {#DevToolsListener.OnContextDevToolsAvailable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -275,7 +277,7 @@ be delivered. This channel will disconnect when the <a class='link' href='#Conte
 
 
 ## DevToolsPerContextListener {#DevToolsPerContextListener}
-*Defined in [fuchsia.web/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/debug.fidl;l=28)*
+*Defined in [fuchsia.web/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/debug.fidl;l=30)*
 
 <p>Interface supplied by the debugging component to observe the DevTools service opening event.</p>
 
@@ -287,7 +289,7 @@ remain open until the <a class='link' href='#Context'>Context</a> is destroyed.<
 <li><code>port</code>: The port used by the service.</li>
 </ul>
 
-#### Request
+#### Request {#DevToolsPerContextListener.OnHttpPortOpen_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -300,7 +302,7 @@ remain open until the <a class='link' href='#Context'>Context</a> is destroyed.<
 
 
 ## Frame {#Frame}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=111)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=109)*
 
 
 ### AddBeforeLoadJavaScript {#Frame.AddBeforeLoadJavaScript}
@@ -321,7 +323,7 @@ bindings were added. If a script is added which clobbers an existing script of t
 <li><code>INVALID_ORIGIN</code>: <code>origins</code> is an empty vector.</li>
 </ul>
 
-#### Request
+#### Request {#Frame.AddBeforeLoadJavaScript_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -342,7 +344,7 @@ bindings were added. If a script is added which clobbers an existing script of t
         </tr></table>
 
 
-#### Response
+#### Response {#Frame.AddBeforeLoadJavaScript_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -358,7 +360,7 @@ bindings were added. If a script is added which clobbers an existing script of t
 <code>allow</code> specifies whether to enable or disable the specified <code>types</code>.
 All input types are enabled by default.</p>
 
-#### Request
+#### Request {#Frame.ConfigureInputTypes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -382,7 +384,7 @@ the token to <a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a cla
 <p>See the description of <a class='link' href='#CreateContextParams.service_directory'>CreateContextParams.service_directory</a> for additional services
 that must be present when using this method.</p>
 
-#### Request
+#### Request {#Frame.CreateView_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -405,7 +407,7 @@ and <code>view_token</code> will be closed.</p>
 <p>See the description of <a class='link' href='#CreateContextParams.service_directory'>CreateContextParams.service_directory</a> for additional services
 that must be present when using this method.</p>
 
-#### Request
+#### Request {#Frame.CreateViewWithViewRef_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -432,7 +434,7 @@ that must be present when using this method.</p>
 <p>Stops headless rendering of the Frame.</p>
 <p>May only be used on a Context created with the <code>HEADLESS</code> feature flag.</p>
 
-#### Request
+#### Request {#Frame.DisableHeadlessRendering_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -445,7 +447,7 @@ that must be present when using this method.</p>
 <p>This is used when content depends on layout and/or animation events firing normally.
 May only be used on a Context created with the <code>HEADLESS</code> feature flag.</p>
 
-#### Request
+#### Request {#Frame.EnableHeadlessRendering_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -469,7 +471,7 @@ the script in arbitrary or unpredictable ways.</p>
 <code>origins</code> or <code>origins</code> is an empty vector.</li>
 </ul>
 
-#### Request
+#### Request {#Frame.ExecuteJavaScript_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -485,7 +487,7 @@ the script in arbitrary or unpredictable ways.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Frame.ExecuteJavaScript_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -500,7 +502,7 @@ the script in arbitrary or unpredictable ways.</p>
 <p>Variant of <a class='link' href='#Frame.ExecuteJavaScript'>Frame.ExecuteJavaScript</a> which executes the supplied script without returning
 a result.</p>
 
-#### Request
+#### Request {#Frame.ExecuteJavaScriptNoResult_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -516,7 +518,7 @@ a result.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Frame.ExecuteJavaScriptNoResult_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -533,7 +535,7 @@ web content will be adjusted in response to changes in the pixel size of the Vie
 rather than changing the size reported to the content. Call with null <code>web_dips</code> to
 remove any prior forced content dimensions.</p>
 
-#### Request
+#### Request {#Frame.ForceContentDimensions_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -551,7 +553,7 @@ remove any prior forced content dimensions.</p>
 video/audio) playback in the frame may be observed, and/or controlled. Only one
 <a class='link' href='../fuchsia.media.sessions2/'>fuchsia.media.sessions2</a>/<a class='link' href='../fuchsia.media.sessions2/#Player'>Player</a> may be active at a time, for each <a class='link' href='#Frame'>Frame</a>.</p>
 
-#### Request
+#### Request {#Frame.GetMediaPlayer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -572,7 +574,7 @@ reloaded, etc.</p>
 <a class='link' href='#NavigationController'>NavigationController</a>.</li>
 </ul>
 
-#### Request
+#### Request {#Frame.GetNavigationController_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -589,13 +591,13 @@ reloaded, etc.</p>
 <p>Returns the amount of private (non-shared) physical memory used by the Frame's main
 document. The returned size might not reflect the memory usage of embedded iframes.</p>
 
-#### Request
+#### Request {#Frame.GetPrivateMemorySize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Frame.GetPrivateMemorySize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -621,7 +623,7 @@ section 9.4.3 for more details on how the target origin policy is applied.</p>
 <li><code>NO_DATA_IN_MESSAGE</code>: The <code>data</code> property is missing in <code>message</code>.</li>
 </ul>
 
-#### Request
+#### Request {#Frame.PostMessage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -637,7 +639,7 @@ section 9.4.3 for more details on how the target origin policy is applied.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Frame.PostMessage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -652,7 +654,7 @@ section 9.4.3 for more details on how the target origin policy is applied.</p>
 <p>Removes a previously added JavaScript snippet identified by <code>id</code>. This is a no-op if there
 is no JavaScript snippet identified by <code>id</code>.</p>
 
-#### Request
+#### Request {#Frame.RemoveBeforeLoadJavaScript_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -678,7 +680,7 @@ playing as appropriate.</p>
 before media loading was blocked will continue to fetch, load, and start playback as
 appropriate. This includes calls to <code>play()</code> even after media loading is blocked.</p>
 
-#### Request
+#### Request {#Frame.SetBlockMediaLoading_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -699,7 +701,7 @@ appropriate. This includes calls to <code>play()</code> even after media loading
 resets logging to use the default <a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a>.</li>
 </ul>
 
-#### Request
+#### Request {#Frame.SetConsoleLogSink_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -728,7 +730,7 @@ for this <a class='link' href='#Frame'>Frame</a>, with severities mapped as foll
 <li><code>error()</code> is logged at <code>ERROR</code> severity.</li>
 </ul>
 
-#### Request
+#### Request {#Frame.SetJavaScriptLogLevel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -747,7 +749,7 @@ specified value is not applied retroactively to audio streams that were started 
 message is processed. If the caller needs to ensure the value is applied to all streams it
 should call this method before <a class='link' href='#Frame.GetNavigationController'>Frame.GetNavigationController</a>.</p>
 
-#### Request
+#### Request {#Frame.SetMediaSessionId_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -766,7 +768,7 @@ should call this method before <a class='link' href='#Frame.GetNavigationControl
 <li><code>listener</code>: The observer to use. Unregisters any existing listener if null.</li>
 </ul>
 
-#### Request
+#### Request {#Frame.SetNavigationEventListener_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -786,7 +788,7 @@ should call this method before <a class='link' href='#Frame.GetNavigationControl
 <li><code>flags</code>: Flags for optional features that should be enabled for the listener.</li>
 </ul>
 
-#### Request
+#### Request {#Frame.SetNavigationEventListener2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -813,7 +815,7 @@ until it receives a response.</p>
 <p>Should be called before <code>GetNavigationController</code> to ensure that it is applied to all
 navigations including the first <a class='link' href='#NavigationController.LoadURL'>NavigationController.LoadURL</a> request.</p>
 
-#### Request
+#### Request {#Frame.SetNavigationPolicyProvider_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -844,7 +846,7 @@ resolution at which the view is rendered. Native (non-web) UI elements, such as 
 scroll bars and default mouse cursor, are not scaled. User may zoom the page further when
 pinch-zoom is enabled (see <a class='link' href='#InputTypes.GESTURE_PINCH'>InputTypes.GESTURE_PINCH</a>).</p>
 
-#### Request
+#### Request {#Frame.SetPageScale_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -861,7 +863,7 @@ pinch-zoom is enabled (see <a class='link' href='#InputTypes.GESTURE_PINCH'>Inpu
 <p>Sets the permission state for the specified <code>permission</code> and <code>web_origin</code>. By default, all
 permissions are denied.</p>
 
-#### Request
+#### Request {#Frame.SetPermissionState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -891,7 +893,7 @@ present, then any new popup frame will be blocked.</p>
 <li><code>listener</code>: The listener to use. Unregisters any existing listener if null.</li>
 </ul>
 
-#### Request
+#### Request {#Frame.SetPopupFrameCreationListener_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -913,7 +915,7 @@ service. If the service is not available, the <a class='link' href='#Frame'>Fram
 Valid themes are <code>LIGHT</code>, <code>DARK</code>, and <code>AUTO</code>. The default color scheme is <code>LIGHT</code>.
 If <code>DEFAULT</code> is specified, the <a class='link' href='#Frame'>Frame</a> will disconnect with <code>ZX_ERR_INVALID_ARGS</code>.</p>
 
-#### Request
+#### Request {#Frame.SetPreferredTheme_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -937,7 +939,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
 <code>ERR_BAD_STATE</code>.</li>
 </ul>
 
-#### Request
+#### Request {#Frame.SetUrlRequestRewriteRules_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -948,13 +950,13 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
         </tr></table>
 
 
-#### Response
+#### Response {#Frame.SetUrlRequestRewriteRules_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## FrameHost {#FrameHost}
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=268)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=278)*
 
 <p>Used by <a class='link' href='#Context'>Context</a> clients to delegate <a class='link' href='#Frame'>Frame</a> hosting capabilities to selected peers.</p>
 
@@ -962,7 +964,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
 
 <p>Behaves identically to <a class='link' href='#Context.CreateFrameWithParams'>Context.CreateFrameWithParams</a>.</p>
 
-#### Request
+#### Request {#FrameHost.CreateFrameWithParams_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -980,7 +982,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
 
 
 ## MessagePort {#MessagePort}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=380)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=423)*
 
 <p>Represents one end of an HTML5 MessageChannel. Can be used to send and exchange Messages with
 the peered MessagePort in the Frame's script context. The port is destroyed when either end of
@@ -997,7 +999,7 @@ time. It is not necessary for the caller to wait for the completion callback bef
 <li><code>NO_DATA_IN_MESSAGE</code>: The <code>data</code> property is missing in <code>message</code>.</li>
 </ul>
 
-#### Request
+#### Request {#MessagePort.PostMessage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1008,7 +1010,7 @@ time. It is not necessary for the caller to wait for the completion callback bef
         </tr></table>
 
 
-#### Response
+#### Response {#MessagePort.PostMessage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1024,13 +1026,13 @@ time. It is not necessary for the caller to wait for the completion callback bef
 callback when it is ready to process another message. Unreceived messages are buffered
 on the sender's side and bounded by its available resources.</p>
 
-#### Request
+#### Request {#MessagePort.ReceiveMessage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#MessagePort.ReceiveMessage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1041,7 +1043,7 @@ on the sender's side and bounded by its available resources.</p>
         </tr></table>
 
 ## NavigationController {#NavigationController}
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=41)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=44)*
 
 <p>Provides methods for controlling and querying the navigation state of a <a class='link' href='#Frame'>Frame</a>.</p>
 
@@ -1050,13 +1052,13 @@ on the sender's side and bounded by its available resources.</p>
 <p>Returns information for the currently visible content regardless of loading state, or an
 empty entry if no content is being displayed.</p>
 
-#### Request
+#### Request {#NavigationController.GetVisibleEntry_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NavigationController.GetVisibleEntry_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1070,7 +1072,7 @@ empty entry if no content is being displayed.</p>
 
 <p>Tells the <a class='link' href='#Frame'>Frame</a> to navigate to the previous page in its history, if any.</p>
 
-#### Request
+#### Request {#NavigationController.GoBack_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -1081,7 +1083,7 @@ empty entry if no content is being displayed.</p>
 
 <p>Tells the <a class='link' href='#Frame'>Frame</a> to navigate to the next page in its history, if any.</p>
 
-#### Request
+#### Request {#NavigationController.GoForward_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -1102,7 +1104,7 @@ cookies, HTTP headers, etc.)</li>
 <li><code>INVALID_HEADER</code>: At least one of the headers in <a class='link' href='#LoadUrlParams.headers'>LoadUrlParams.headers</a> is invalid.</li>
 </ul>
 
-#### Request
+#### Request {#NavigationController.LoadUrl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1118,7 +1120,7 @@ cookies, HTTP headers, etc.)</li>
         </tr></table>
 
 
-#### Response
+#### Response {#NavigationController.LoadUrl_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1132,7 +1134,7 @@ cookies, HTTP headers, etc.)</li>
 
 <p>Tells the <a class='link' href='#Frame'>Frame</a> to reload the current page.</p>
 
-#### Request
+#### Request {#NavigationController.Reload_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1148,7 +1150,7 @@ cookies, HTTP headers, etc.)</li>
 
 <p>Tells the <a class='link' href='#Frame'>Frame</a> to stop the current navigation if a navigation is ongoing.</p>
 
-#### Request
+#### Request {#NavigationController.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -1156,7 +1158,7 @@ cookies, HTTP headers, etc.)</li>
 
 
 ## NavigationEventListener {#NavigationEventListener}
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=13)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=11)*
 
 <p>Interface supplied by the embedder for receiving notifications about navigation events in a
 <a class='link' href='#Frame'>Frame</a>.</p>
@@ -1169,7 +1171,7 @@ differences in navigation state since the last acknowledgement. Any unchanged pr
 will be left unset in <code>change</code>.</p>
 <p>Implementer must call the acknowledgement callback to receive new navigation events.</p>
 
-#### Request
+#### Request {#NavigationEventListener.OnNavigationStateChanged_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1180,7 +1182,7 @@ will be left unset in <code>change</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#NavigationEventListener.OnNavigationStateChanged_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -1195,7 +1197,7 @@ will be left unset in <code>change</code>.</p>
 specified in <a class='link' href='#NavigationPolicyProviderParams'>NavigationPolicyProviderParams</a>. Navigation is paused until the result is
 received. The returned <a class='link' href='#NavigationDecision'>NavigationDecision</a> defines how the navigation should proceed.</p>
 
-#### Request
+#### Request {#NavigationPolicyProvider.EvaluateRequestedNavigation_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1206,7 +1208,7 @@ received. The returned <a class='link' href='#NavigationDecision'>NavigationDeci
         </tr></table>
 
 
-#### Response
+#### Response {#NavigationPolicyProvider.EvaluateRequestedNavigation_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1217,7 +1219,7 @@ received. The returned <a class='link' href='#NavigationDecision'>NavigationDeci
         </tr></table>
 
 ## PopupFrameCreationListener {#PopupFrameCreationListener}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=406)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=453)*
 
 
 ### OnPopupFrameCreated {#PopupFrameCreationListener.OnPopupFrameCreated}
@@ -1226,7 +1228,7 @@ received. The returned <a class='link' href='#NavigationDecision'>NavigationDeci
 and how it was created, is provided via <code>info</code>. Additional popup frames are delivered after
 the acknowledgement callback is invoked.</p>
 
-#### Request
+#### Request {#PopupFrameCreationListener.OnPopupFrameCreated_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1242,7 +1244,7 @@ the acknowledgement callback is invoked.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#PopupFrameCreationListener.OnPopupFrameCreated_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -1251,8 +1253,8 @@ the acknowledgement callback is invoked.</p>
 
 ## **STRUCTS**
 
-### Context_GetRemoteDebuggingPort_Response {#Context_GetRemoteDebuggingPort_Response}
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=233)*
+### Context_GetRemoteDebuggingPort_Response  {#Context_GetRemoteDebuggingPort_Response data-text="Context_GetRemoteDebuggingPort_Response"}
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=241)*
 
 
 
@@ -1267,8 +1269,8 @@ the acknowledgement callback is invoked.</p>
         </tr>
 </table>
 
-### Frame_AddBeforeLoadJavaScript_Response {#Frame_AddBeforeLoadJavaScript_Response}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=205)*
+### Frame_AddBeforeLoadJavaScript_Response  {#Frame_AddBeforeLoadJavaScript_Response data-text="Frame_AddBeforeLoadJavaScript_Response"}
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=213)*
 
 
 
@@ -1276,8 +1278,8 @@ the acknowledgement callback is invoked.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Frame_ExecuteJavaScriptNoResult_Response {#Frame_ExecuteJavaScriptNoResult_Response}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=182)*
+### Frame_ExecuteJavaScriptNoResult_Response  {#Frame_ExecuteJavaScriptNoResult_Response data-text="Frame_ExecuteJavaScriptNoResult_Response"}
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=190)*
 
 
 
@@ -1285,8 +1287,8 @@ the acknowledgement callback is invoked.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Frame_ExecuteJavaScript_Response {#Frame_ExecuteJavaScript_Response}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=175)*
+### Frame_ExecuteJavaScript_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Frame_ExecuteJavaScript_Response data-text="Frame_ExecuteJavaScript_Response"}
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=181)*
 
 
 
@@ -1301,8 +1303,8 @@ the acknowledgement callback is invoked.</p>
         </tr>
 </table>
 
-### Frame_PostMessage_Response {#Frame_PostMessage_Response}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=225)*
+### Frame_PostMessage_Response  {#Frame_PostMessage_Response data-text="Frame_PostMessage_Response"}
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=237)*
 
 
 
@@ -1310,8 +1312,8 @@ the acknowledgement callback is invoked.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### MessagePort_PostMessage_Response {#MessagePort_PostMessage_Response}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=388)*
+### MessagePort_PostMessage_Response  {#MessagePort_PostMessage_Response data-text="MessagePort_PostMessage_Response"}
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=433)*
 
 
 
@@ -1319,8 +1321,8 @@ the acknowledgement callback is invoked.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### NavigationController_LoadUrl_Response {#NavigationController_LoadUrl_Response}
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=52)*
+### NavigationController_LoadUrl_Response  {#NavigationController_LoadUrl_Response data-text="NavigationController_LoadUrl_Response"}
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=57)*
 
 
 
@@ -1328,8 +1330,8 @@ the acknowledgement callback is invoked.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### NoArgumentsAction {#NoArgumentsAction}
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=200)*
+### NoArgumentsAction  {#NoArgumentsAction data-text="NoArgumentsAction"}
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=209)*
 
 <p>Empty struct used in NavigationDecision for actions that don't hav any arguments.</p>
 
@@ -1342,10 +1344,10 @@ the acknowledgement callback is invoked.</p>
 
 ## **ENUMS**
 
-### AllowInputState {#AllowInputState}
+### AllowInputState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AllowInputState}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=62)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=60)*
 
 <p>Controls whether <a class='link' href='#Frame.ConfigureInputTypes()'>Frame.ConfigureInputTypes()</a> should allow or deny processing of the
 specified <a class='link' href='#InputTypes'>InputTypes</a>.</p>
@@ -1362,10 +1364,10 @@ specified <a class='link' href='#InputTypes'>InputTypes</a>.</p>
             <td></td>
         </tr></table>
 
-### AutoplayPolicy {#AutoplayPolicy}
+### AutoplayPolicy [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AutoplayPolicy}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=274)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=287)*
 
 <p>Specifies the policy for automatic (non user-initiated) playback of video and audio content.</p>
 
@@ -1384,10 +1386,10 @@ user action or <a class='link' href='#LoadUrlParams.was_user_activated'>LoadUrlP
 </td>
         </tr></table>
 
-### ConsoleLogLevel {#ConsoleLogLevel}
+### ConsoleLogLevel [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ConsoleLogLevel}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=16)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=14)*
 
 
 
@@ -1419,10 +1421,10 @@ Type: <code>int32</code>
 </td>
         </tr></table>
 
-### ContextError {#ContextError}
+### ContextError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ContextError}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=11)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=9)*
 
 
 
@@ -1434,10 +1436,10 @@ Type: <code>int32</code>
 </td>
         </tr></table>
 
-### FrameError {#FrameError}
+### FrameError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FrameError}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=68)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=66)*
 
 <p>Represents the return status of a <a class='link' href='#Frame'>Frame</a> method.</p>
 
@@ -1465,10 +1467,10 @@ Type: <code>int32</code>
 </td>
         </tr></table>
 
-### LoadUrlReason {#LoadUrlReason}
+### LoadUrlReason [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LoadUrlReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=125)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=134)*
 
 <p>Characterizes the origin of a <a class='link' href='#NavigationController.LoadUrl'>NavigationController.LoadUrl</a> request.</p>
 
@@ -1486,10 +1488,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### NavigationControllerError {#NavigationControllerError}
+### NavigationControllerError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#NavigationControllerError}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=32)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=35)*
 
 <p>Represents the return status of a <a class='link' href='#NavigationController'>NavigationController</a> method.</p>
 
@@ -1507,10 +1509,10 @@ Type: <code>int32</code>
 </td>
         </tr></table>
 
-### PageType {#PageType}
+### PageType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PageType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=134)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=143)*
 
 <p>Characterizes the page type in a <a class='link' href='#NavigationState'>NavigationState</a>.</p>
 
@@ -1528,10 +1530,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### PermissionState {#PermissionState}
+### PermissionState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PermissionState}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=103)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=101)*
 
 <p>A state for a web permission.</p>
 
@@ -1549,10 +1551,10 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
-### PermissionType {#PermissionType}
+### PermissionType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PermissionType}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=83)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=81)*
 
 <p>Identifies a type of permission that may be granted to a web origin.</p>
 
@@ -1580,10 +1582,10 @@ Type: <code>uint16</code>
 </td>
         </tr></table>
 
-### ReloadType {#ReloadType}
+### ReloadType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ReloadType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=116)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=125)*
 
 <p>Characterizes the type of reload.</p>
 
@@ -1601,10 +1603,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### UrlRequestAction {#UrlRequestAction}
+### UrlRequestAction [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#UrlRequestAction}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=27)*
+*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=25)*
 
 
 
@@ -1625,10 +1627,10 @@ Type: <code>int32</code>
 
 ## **TABLES**
 
-### ContentDirectoryProvider {#ContentDirectoryProvider}
+### ContentDirectoryProvider [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ContentDirectoryProvider data-text="ContentDirectoryProvider"}
 
 
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=49)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=50)*
 
 <p>Defines a provider which hosts resources from a <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>. Content can <code>GET</code>
 resource files via the provider, but not enumerate directories. Resources can be accessed by
@@ -1669,10 +1671,10 @@ dashes.</p>
 </td>
         </tr></table>
 
-### Cookie {#Cookie}
+### Cookie [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Cookie data-text="Cookie"}
 
 
-*Defined in [fuchsia.web/cookie.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/cookie.fidl;l=56)*
+*Defined in [fuchsia.web/cookie.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/cookie.fidl;l=59)*
 
 
 
@@ -1698,10 +1700,10 @@ that at least 4096 bytes are supported.</p>
 </td>
         </tr></table>
 
-### CookieId {#CookieId}
+### CookieId  {#CookieId data-text="CookieId"}
 
 
-*Defined in [fuchsia.web/cookie.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/cookie.fidl;l=43)*
+*Defined in [fuchsia.web/cookie.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/cookie.fidl;l=46)*
 
 
 
@@ -1735,10 +1737,10 @@ e.g. &quot;/&quot; allows access from all paths.</p>
 </td>
         </tr></table>
 
-### CreateContextParams {#CreateContextParams}
+### CreateContextParams [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateContextParams data-text="CreateContextParams"}
 
 
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=112)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=113)*
 
 <p>Parameters specifying the configuration for a new <a class='link' href='#Context'>Context</a>.</p>
 
@@ -1900,10 +1902,10 @@ not exceed the specified size.</p>
 </td>
         </tr></table>
 
-### CreateFrameParams {#CreateFrameParams}
+### CreateFrameParams [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateFrameParams data-text="CreateFrameParams"}
 
 
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=237)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=247)*
 
 <p>Parameters specifying the configuration for a new <a class='link' href='#Frame'>Frame</a>.</p>
 
@@ -1959,10 +1961,10 @@ If set and such filtering is not supported, the <a class='link' href='#Frame'>Fr
 </td>
         </tr></table>
 
-### Favicon {#Favicon}
+### Favicon [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Favicon data-text="Favicon"}
 
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=215)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=223)*
 
 <p>Used to represent a favicon for a page. An empty table (all fields are unset) is used to indicate
 that the page doesn't have a favicon.</p>
@@ -1998,10 +2000,10 @@ densely packed, so the stride is always <code>4 * width</code> and the total siz
 </td>
         </tr></table>
 
-### LoadUrlParams {#LoadUrlParams}
+### LoadUrlParams [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#LoadUrlParams data-text="LoadUrlParams"}
 
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=72)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=81)*
 
 <p>Additional parameters for modifying the behavior of <a class='link' href='#NavigationController.LoadUrl'>NavigationController.LoadUrl</a>.</p>
 
@@ -2045,10 +2047,10 @@ size of headers.</p>
 </td>
         </tr></table>
 
-### NavigationPolicyProviderParams {#NavigationPolicyProviderParams}
+### NavigationPolicyProviderParams  {#NavigationPolicyProviderParams data-text="NavigationPolicyProviderParams"}
 
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=163)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=172)*
 
 <p>Used to specify which navigation events should be delegated to <a class='link' href='#NavigationPolicyProvider'>NavigationPolicyProvider</a>.</p>
 
@@ -2073,10 +2075,10 @@ size of headers.</p>
 </td>
         </tr></table>
 
-### NavigationState {#NavigationState}
+### NavigationState [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NavigationState data-text="NavigationState"}
 
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=90)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=99)*
 
 <p>Contains information about the <a class='link' href='#Frame'>Frame</a>'s navigation state.</p>
 
@@ -2143,10 +2145,10 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 </td>
         </tr></table>
 
-### PermissionDescriptor {#PermissionDescriptor}
+### PermissionDescriptor  {#PermissionDescriptor data-text="PermissionDescriptor"}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=98)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=96)*
 
 <p>Describes a web permission. In the future, it may be extended with type-specific fields.</p>
 
@@ -2162,10 +2164,10 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
             <td></td>
         </tr></table>
 
-### PopupFrameCreationInfo {#PopupFrameCreationInfo}
+### PopupFrameCreationInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PopupFrameCreationInfo data-text="PopupFrameCreationInfo"}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=397)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=444)*
 
 <p>Specifies additional information about a newly created popup frame.</p>
 
@@ -2191,10 +2193,10 @@ link was clicked).</p>
 </td>
         </tr></table>
 
-### RequestedNavigation {#RequestedNavigation}
+### RequestedNavigation  {#RequestedNavigation data-text="RequestedNavigation"}
 
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=171)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=180)*
 
 
 
@@ -2267,10 +2269,10 @@ encountering a server redirect.</p>
 </td>
         </tr></table>
 
-### UrlRequestRewriteAddHeaders {#UrlRequestRewriteAddHeaders}
+### UrlRequestRewriteAddHeaders  {#UrlRequestRewriteAddHeaders data-text="UrlRequestRewriteAddHeaders"}
 
 
-*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=57)*
+*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=55)*
 
 <p>Adds <code>headers</code> to the URL request. If a header is already present in the original URL request,
 it will be overwritten.</p>
@@ -2292,10 +2294,10 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
             <td></td>
         </tr></table>
 
-### UrlRequestRewriteAppendToQuery {#UrlRequestRewriteAppendToQuery}
+### UrlRequestRewriteAppendToQuery  {#UrlRequestRewriteAppendToQuery data-text="UrlRequestRewriteAppendToQuery"}
 
 
-*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=94)*
+*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=92)*
 
 <p>Appends <code>query</code> to the URL query. If the URL request already has a query, <code>query</code> will be
 appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will be set to <code>query</code>.</p>
@@ -2316,10 +2318,10 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
             <td></td>
         </tr></table>
 
-### UrlRequestRewriteRemoveHeader {#UrlRequestRewriteRemoveHeader}
+### UrlRequestRewriteRemoveHeader  {#UrlRequestRewriteRemoveHeader data-text="UrlRequestRewriteRemoveHeader"}
 
 
-*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=66)*
+*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=64)*
 
 <p>If <code>query_pattern</code> in the URL query, removes <code>header_name</code> from the list of headers. If
 <code>query_pattern</code> is not set, removes <code>header_name</code> from the list of headers unconditionally.</p>
@@ -2348,10 +2350,10 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
             <td></td>
         </tr></table>
 
-### UrlRequestRewriteReplaceUrl {#UrlRequestRewriteReplaceUrl}
+### UrlRequestRewriteReplaceUrl  {#UrlRequestRewriteReplaceUrl data-text="UrlRequestRewriteReplaceUrl"}
 
 
-*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=85)*
+*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=83)*
 
 <p>If the URL in the URL request ends with <code>url_ends_with</code>, rewrites the URL to <code>new_url</code>.</p>
 <ul>
@@ -2380,10 +2382,10 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
             <td></td>
         </tr></table>
 
-### UrlRequestRewriteRule {#UrlRequestRewriteRule}
+### UrlRequestRewriteRule  {#UrlRequestRewriteRule data-text="UrlRequestRewriteRule"}
 
 
-*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=10)*
+*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=8)*
 
 
 
@@ -2426,10 +2428,10 @@ Requests are allowed by default.</p>
 </td>
         </tr></table>
 
-### UrlRequestRewriteSubstituteQueryPattern {#UrlRequestRewriteSubstituteQueryPattern}
+### UrlRequestRewriteSubstituteQueryPattern  {#UrlRequestRewriteSubstituteQueryPattern data-text="UrlRequestRewriteSubstituteQueryPattern"}
 
 
-*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=75)*
+*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=73)*
 
 <p>If <code>pattern</code> is found in the URL request query, replaces it with <code>substitution</code>.</p>
 <ul>
@@ -2457,10 +2459,10 @@ Requests are allowed by default.</p>
             <td></td>
         </tr></table>
 
-### WebMessage {#WebMessage}
+### WebMessage [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WebMessage data-text="WebMessage"}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=358)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=401)*
 
 
 
@@ -2496,8 +2498,8 @@ Requests are allowed by default.</p>
 
 ## **UNIONS**
 
-### Context_GetRemoteDebuggingPort_Result {#Context_GetRemoteDebuggingPort_Result}
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=233)*
+### Context_GetRemoteDebuggingPort_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Context_GetRemoteDebuggingPort_Result data-text="Context_GetRemoteDebuggingPort_Result"}
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=241)*
 
 
 <table>
@@ -2515,8 +2517,8 @@ Requests are allowed by default.</p>
             <td></td>
         </tr></table>
 
-### Frame_AddBeforeLoadJavaScript_Result {#Frame_AddBeforeLoadJavaScript_Result}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=205)*
+### Frame_AddBeforeLoadJavaScript_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Frame_AddBeforeLoadJavaScript_Result data-text="Frame_AddBeforeLoadJavaScript_Result"}
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=213)*
 
 
 <table>
@@ -2534,8 +2536,8 @@ Requests are allowed by default.</p>
             <td></td>
         </tr></table>
 
-### Frame_ExecuteJavaScriptNoResult_Result {#Frame_ExecuteJavaScriptNoResult_Result}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=182)*
+### Frame_ExecuteJavaScriptNoResult_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Frame_ExecuteJavaScriptNoResult_Result data-text="Frame_ExecuteJavaScriptNoResult_Result"}
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=190)*
 
 
 <table>
@@ -2553,8 +2555,8 @@ Requests are allowed by default.</p>
             <td></td>
         </tr></table>
 
-### Frame_ExecuteJavaScript_Result {#Frame_ExecuteJavaScript_Result}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=175)*
+### Frame_ExecuteJavaScript_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Frame_ExecuteJavaScript_Result data-text="Frame_ExecuteJavaScript_Result"}
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=181)*
 
 
 <table>
@@ -2572,8 +2574,8 @@ Requests are allowed by default.</p>
             <td></td>
         </tr></table>
 
-### Frame_PostMessage_Result {#Frame_PostMessage_Result}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=225)*
+### Frame_PostMessage_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Frame_PostMessage_Result data-text="Frame_PostMessage_Result"}
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=237)*
 
 
 <table>
@@ -2591,8 +2593,8 @@ Requests are allowed by default.</p>
             <td></td>
         </tr></table>
 
-### IncomingTransferable {#IncomingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=373)*
+### IncomingTransferable [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#IncomingTransferable data-text="IncomingTransferable"}
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=416)*
 
 
 <table>
@@ -2604,8 +2606,8 @@ Requests are allowed by default.</p>
             <td></td>
         </tr></table>
 
-### MessagePort_PostMessage_Result {#MessagePort_PostMessage_Result}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=388)*
+### MessagePort_PostMessage_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#MessagePort_PostMessage_Result data-text="MessagePort_PostMessage_Result"}
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=433)*
 
 
 <table>
@@ -2623,8 +2625,8 @@ Requests are allowed by default.</p>
             <td></td>
         </tr></table>
 
-### NavigationController_LoadUrl_Result {#NavigationController_LoadUrl_Result}
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=52)*
+### NavigationController_LoadUrl_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#NavigationController_LoadUrl_Result data-text="NavigationController_LoadUrl_Result"}
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=57)*
 
 
 <table>
@@ -2642,8 +2644,8 @@ Requests are allowed by default.</p>
             <td></td>
         </tr></table>
 
-### NavigationDecision {#NavigationDecision}
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=205)*
+### NavigationDecision [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NavigationDecision data-text="NavigationDecision"}
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=213)*
 
 <p>Navigation action that should be taken in response to a navigation request. Returned from
 <a class='link' href='#NavigationPolicyProvider.EvaluateRequestedNavigation'>NavigationPolicyProvider.EvaluateRequestedNavigation</a>.</p>
@@ -2665,8 +2667,8 @@ Requests are allowed by default.</p>
 </td>
         </tr></table>
 
-### OutgoingTransferable {#OutgoingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=369)*
+### OutgoingTransferable [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#OutgoingTransferable data-text="OutgoingTransferable"}
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=412)*
 
 
 <table>
@@ -2678,8 +2680,8 @@ Requests are allowed by default.</p>
             <td></td>
         </tr></table>
 
-### UrlRequestRewrite {#UrlRequestRewrite}
-*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=35)*
+### UrlRequestRewrite [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UrlRequestRewrite data-text="UrlRequestRewrite"}
+*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=33)*
 
 
 <table>
@@ -2724,10 +2726,10 @@ Requests are allowed by default.</p>
 
 ## **BITS**
 
-### ContextFeatureFlags {#ContextFeatureFlags}
+### ContextFeatureFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ContextFeatureFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=61)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=62)*
 
 <p>Feature flags that allow augmenting Context behavior. Some features require additional services
 in the service directory provided during context initialization. See
@@ -2740,7 +2742,7 @@ in the service directory provided during context initialization. See
             <td>1</td>
             <td><p>Enables network access. Requires the following services:</p>
 <ul>
-<li><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#NameLookup'>NameLookup</a></li>
+<li><a class='link' href='#fuchsia.net.name.Lookup'>fuchsia.net.name.Lookup</a></li>
 <li><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#State'>State</a></li>
 <li><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#Provider'>Provider</a></li>
 </ul>
@@ -2813,10 +2815,10 @@ Requires the <a class='link' href='../fuchsia.input.virtualkeyboard/'>fuchsia.in
 </td>
         </tr></table>
 
-### InputTypes {#InputTypes}
+### InputTypes [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#InputTypes}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=34)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=32)*
 
 <p>Identifies the types of input events which may be handled by a View.</p>
 
@@ -2864,10 +2866,10 @@ Type: <code>uint64</code>
 </td>
         </tr></table>
 
-### NavigationEventListenerFlags {#NavigationEventListenerFlags}
+### NavigationEventListenerFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#NavigationEventListenerFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=415)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=465)*
 
 <p>Flags clients can set when connecting a <a class='link' href='#NavigationEventListener'>NavigationEventListener</a> to indicates interest in
 optional features.</p>
@@ -2881,10 +2883,10 @@ optional features.</p>
 </td>
         </tr></table>
 
-### NavigationPhase {#NavigationPhase}
+### NavigationPhase [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#NavigationPhase}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=147)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=156)*
 
 <p>Identifies a navigation phase.</p>
 
@@ -2919,7 +2921,7 @@ yet, so it is not too late to cancel it.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_HEADERS_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=25">MAX_HEADERS_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=23">MAX_HEADERS_COUNT</a></td>
             <td>
                     <code>4096</code>
                 </td>
@@ -2927,7 +2929,7 @@ yet, so it is not too late to cancel it.</p>
             <td></td>
         </tr>
     <tr id="MAX_HOST_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=17">MAX_HOST_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=15">MAX_HOST_LENGTH</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -2935,7 +2937,7 @@ yet, so it is not too late to cancel it.</p>
             <td></td>
         </tr>
     <tr id="MAX_RULE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=28">MAX_RULE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=26">MAX_RULE_COUNT</a></td>
             <td>
                     <code>4096</code>
                 </td>
@@ -2943,7 +2945,7 @@ yet, so it is not too late to cancel it.</p>
             <td></td>
         </tr>
     <tr id="MAX_SCHEME_AND_HOST_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=21">MAX_SCHEME_AND_HOST_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=19">MAX_SCHEME_AND_HOST_LENGTH</a></td>
             <td>
                     <code>513</code>
                 </td>
@@ -2951,7 +2953,7 @@ yet, so it is not too late to cancel it.</p>
             <td></td>
         </tr>
     <tr id="MAX_URL_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=9">MAX_URL_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=7">MAX_URL_LENGTH</a></td>
             <td>
                     <code>65536</code>
                 </td>
@@ -2959,7 +2961,7 @@ yet, so it is not too late to cancel it.</p>
             <td></td>
         </tr>
     <tr id="MAX_URL_SCHEME_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=13">MAX_URL_SCHEME_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=11">MAX_URL_SCHEME_NAME_LENGTH</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -2975,34 +2977,34 @@ yet, so it is not too late to cancel it.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CookieName">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/cookie.fidl;l=11">CookieName</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/cookie.fidl;l=9">CookieName</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX'>MAX</a></code>]</td>
             <td></td>
         </tr><tr id="NavigationId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=144">NavigationId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=153">NavigationId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>Unique identifier of a navigation. Can be used to correlate different phases for the
 same navigation. Guaranteed to be unique for all navigations in the same <a class='link' href='#Context'>Context</a>.</p>
 </td>
         </tr><tr id="Url">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=10">Url</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=8">Url</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_URL_LENGTH'>MAX_URL_LENGTH</a></code>]</td>
             <td></td>
         </tr><tr id="UrlHostName">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=18">UrlHostName</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=16">UrlHostName</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_HOST_LENGTH'>MAX_HOST_LENGTH</a></code>]</td>
             <td></td>
         </tr><tr id="UrlSchemeAndHostName">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=22">UrlSchemeAndHostName</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=20">UrlSchemeAndHostName</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_SCHEME_AND_HOST_LENGTH'>MAX_SCHEME_AND_HOST_LENGTH</a></code>]</td>
             <td></td>
         </tr><tr id="UrlSchemeName">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=14">UrlSchemeName</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/constants.fidl;l=12">UrlSchemeName</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_URL_SCHEME_NAME_LENGTH'>MAX_URL_SCHEME_NAME_LENGTH</a></code>]</td>
             <td></td>

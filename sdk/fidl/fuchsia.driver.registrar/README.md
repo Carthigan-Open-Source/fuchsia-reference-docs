@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.driver.registrar
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## DriverRegistrar {#DriverRegistrar}
-*Defined in [fuchsia.driver.registrar/driver-registrar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.registrar/driver-registrar.fidl;l=13)*
+*Defined in [fuchsia.driver.registrar/driver-registrar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.registrar/driver-registrar.fidl;l=11)*
 
 <p>Protocol for registering additional driver packages with the driver manager.</p>
 
@@ -30,7 +32,7 @@ know about the repo.</li>
 </li>
 </ul>
 
-#### Request
+#### Request {#DriverRegistrar.Register_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -41,7 +43,7 @@ know about the repo.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#DriverRegistrar.Register_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -55,7 +57,7 @@ know about the repo.</li>
 
 ## **STRUCTS**
 
-### DriverRegistrar_Register_Response {#DriverRegistrar_Register_Response}
+### DriverRegistrar_Register_Response  {#DriverRegistrar_Register_Response data-text="DriverRegistrar_Register_Response"}
 *Defined in [fuchsia.driver.registrar/driver-registrar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.registrar/driver-registrar.fidl;l=26)*
 
 
@@ -72,7 +74,7 @@ know about the repo.</li>
 
 ## **UNIONS**
 
-### DriverRegistrar_Register_Result {#DriverRegistrar_Register_Result}
+### DriverRegistrar_Register_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DriverRegistrar_Register_Result data-text="DriverRegistrar_Register_Result"}
 *Defined in [fuchsia.driver.registrar/driver-registrar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.registrar/driver-registrar.fidl;l=26)*
 
 

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.blobfs
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## Blobfs {#Blobfs}
-*Defined in [fuchsia.blobfs/blobfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.blobfs/blobfs.fidl;l=18)*
+*Defined in [fuchsia.blobfs/blobfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.blobfs/blobfs.fidl;l=16)*
 
 
 ### GetAllocatedRegions {#Blobfs.GetAllocatedRegions}
 
 <p>Retrieve information about allocated regions on the filesystem.</p>
 
-#### Request
+#### Request {#Blobfs.GetAllocatedRegions_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Blobfs.GetAllocatedRegions_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -44,7 +46,7 @@
 <p>Assign the handler for blob corruption callbacks. Only one handler will receive callbacks at
 any given time.</p>
 
-#### Request
+#### Request {#Blobfs.SetCorruptBlobHandler_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -55,7 +57,7 @@ any given time.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Blobfs.SetCorruptBlobHandler_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -66,14 +68,14 @@ any given time.</p>
         </tr></table>
 
 ## CorruptBlobHandler {#CorruptBlobHandler}
-*Defined in [fuchsia.blobfs/blobfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.blobfs/blobfs.fidl;l=28)*
+*Defined in [fuchsia.blobfs/blobfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.blobfs/blobfs.fidl;l=34)*
 
 
 ### CorruptBlob {#CorruptBlobHandler.CorruptBlob}
 
 <p>Notify that a particular blob is corrupted to the CorruptBlobHandler service.</p>
 
-#### Request
+#### Request {#CorruptBlobHandler.CorruptBlob_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -89,8 +91,8 @@ any given time.</p>
 
 ## **STRUCTS**
 
-### BlockRegion {#BlockRegion}
-*Defined in [fuchsia.blobfs/blobfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.blobfs/blobfs.fidl;l=12)*
+### BlockRegion  {#BlockRegion data-text="BlockRegion"}
+*Defined in [fuchsia.blobfs/blobfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.blobfs/blobfs.fidl;l=10)*
 
 <p>Describes contiguous run of allocated blocks.</p>
 

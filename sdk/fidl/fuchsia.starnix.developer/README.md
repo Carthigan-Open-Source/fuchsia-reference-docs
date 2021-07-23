@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.starnix.developer
@@ -12,7 +14,7 @@
 ### Start {#Manager.Start}
 
 
-#### Request
+#### Request {#Manager.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Manager.Start_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -31,7 +33,7 @@
 ### StartShell {#Manager.StartShell}
 
 
-#### Request
+#### Request {#Manager.StartShell_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -49,7 +51,7 @@
 
 
 ## ShellController {#ShellController}
-*Defined in [fuchsia.starnix.developer/developer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.developer/developer.fidl;l=17)*
+*Defined in [fuchsia.starnix.developer/developer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.developer/developer.fidl;l=15)*
 
 
 ### OnTerminated {#ShellController.OnTerminated}
@@ -57,7 +59,7 @@
 
 
 
-#### Response
+#### Response {#ShellController.OnTerminated_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -77,10 +79,10 @@
 
 ## **TABLES**
 
-### ShellParams {#ShellParams}
+### ShellParams [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ShellParams data-text="ShellParams"}
 
 
-*Defined in [fuchsia.starnix.developer/developer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.developer/developer.fidl;l=11)*
+*Defined in [fuchsia.starnix.developer/developer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.developer/developer.fidl;l=9)*
 
 
 

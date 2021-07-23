@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.factory
@@ -12,7 +14,7 @@
 ### GetFactoryStore {#AlphaFactoryStoreProvider.GetFactoryStore}
 
 
-#### Request
+#### Request {#AlphaFactoryStoreProvider.GetFactoryStore_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,7 +36,7 @@ authentication with Cast servers.</p>
 ### GetFactoryStore {#CastCredentialsFactoryStoreProvider.GetFactoryStore}
 
 
-#### Request
+#### Request {#CastCredentialsFactoryStoreProvider.GetFactoryStore_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -47,7 +49,7 @@ authentication with Cast servers.</p>
 
 
 ## FactoryStoreProvider {#FactoryStoreProvider}
-*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory/factory.fidl;l=19)*
+*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory/factory.fidl;l=17)*
 
 <p>This protocol is a base protocol for all providers of factory store
 directories. It exposes a single method to allow clients to establish a
@@ -59,7 +61,7 @@ before being exposed to clients.</p>
 ### GetFactoryStore {#FactoryStoreProvider.GetFactoryStore}
 
 
-#### Request
+#### Request {#FactoryStoreProvider.GetFactoryStore_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -83,7 +85,7 @@ appear here.</p>
 ### GetFactoryStore {#MiscFactoryStoreProvider.GetFactoryStore}
 
 
-#### Request
+#### Request {#MiscFactoryStoreProvider.GetFactoryStore_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -105,7 +107,7 @@ authentication with PlayReady systems.</p>
 ### GetFactoryStore {#PlayReadyFactoryStoreProvider.GetFactoryStore}
 
 
-#### Request
+#### Request {#PlayReadyFactoryStoreProvider.GetFactoryStore_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -127,7 +129,7 @@ identity files for interoperation with a Weave-based home-area-network.</p>
 ### GetFactoryStore {#WeaveFactoryStoreProvider.GetFactoryStore}
 
 
-#### Request
+#### Request {#WeaveFactoryStoreProvider.GetFactoryStore_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -149,7 +151,7 @@ authentication with Widevine systems.</p>
 ### GetFactoryStore {#WidevineFactoryStoreProvider.GetFactoryStore}
 
 
-#### Request
+#### Request {#WidevineFactoryStoreProvider.GetFactoryStore_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

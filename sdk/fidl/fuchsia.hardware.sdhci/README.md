@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.sdhci
@@ -6,19 +8,19 @@
 ## **PROTOCOLS**
 
 ## Sdhci {#Sdhci}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdhci/sdhci.fidl;l=39)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdhci/sdhci.fidl;l=38)*
 
 
 ### GetBaseClock {#Sdhci.GetBaseClock}
 
 
-#### Request
+#### Request {#Sdhci.GetBaseClock_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Sdhci.GetBaseClock_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -33,7 +35,7 @@
 <p>Gets a handle to the bus transaction initiator for the device. The caller
 receives ownership of the handle.</p>
 
-#### Request
+#### Request {#Sdhci.GetBti_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -44,7 +46,7 @@ receives ownership of the handle.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Sdhci.GetBti_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -62,13 +64,13 @@ receives ownership of the handle.</p>
 ### GetInterrupt {#Sdhci.GetInterrupt}
 
 
-#### Request
+#### Request {#Sdhci.GetInterrupt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Sdhci.GetInterrupt_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -87,13 +89,13 @@ receives ownership of the handle.</p>
 
 <p>mmio size minus offset must be at least 512 bytes as per the SDHCI specification.</p>
 
-#### Request
+#### Request {#Sdhci.GetMmio_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Sdhci.GetMmio_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -117,13 +119,13 @@ receives ownership of the handle.</p>
 
 <p>returns device quirks</p>
 
-#### Request
+#### Request {#Sdhci.GetQuirks_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Sdhci.GetQuirks_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -142,13 +144,13 @@ receives ownership of the handle.</p>
 
 <p>platform specific HW reset</p>
 
-#### Request
+#### Request {#Sdhci.HwReset_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Sdhci.HwReset_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -161,10 +163,10 @@ receives ownership of the handle.</p>
 
 ## **ENUMS**
 
-### SdhciQuirk {#SdhciQuirk}
+### SdhciQuirk [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SdhciQuirk}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdhci/sdhci.fidl;l=10)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdhci/sdhci.fidl;l=8)*
 
 
 

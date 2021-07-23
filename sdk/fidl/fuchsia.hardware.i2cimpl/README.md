@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.i2cimpl
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## I2cImpl {#I2cImpl}
-*Defined in [fuchsia.hardware.i2cimpl/i2c-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2cimpl/i2c-impl.fidl;l=20)*
+*Defined in [fuchsia.hardware.i2cimpl/i2c-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2cimpl/i2c-impl.fidl;l=21)*
 
 <p>Low-level protocol for i2c drivers.</p>
 
@@ -14,13 +16,13 @@
 
 <p>First bus ID that this I2cImpl controls, zero-indexed.</p>
 
-#### Request
+#### Request {#I2cImpl.GetBusBase_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#I2cImpl.GetBusBase_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -34,13 +36,13 @@
 
 <p>Number of buses that this I2cImpl supports.</p>
 
-#### Request
+#### Request {#I2cImpl.GetBusCount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#I2cImpl.GetBusCount_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -53,7 +55,7 @@
 ### GetMaxTransferSize {#I2cImpl.GetMaxTransferSize}
 
 
-#### Request
+#### Request {#I2cImpl.GetMaxTransferSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -64,7 +66,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#I2cImpl.GetMaxTransferSize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -83,7 +85,7 @@
 
 <p>Sets the bitrate for the i2c bus in KHz units.</p>
 
-#### Request
+#### Request {#I2cImpl.SetBitrate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -99,7 +101,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#I2cImpl.SetBitrate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -115,7 +117,7 @@
 |Transact| assumes that all ops length are not zero.
 |Transact| assumes that at least the last op has stop set to true.</p>
 
-#### Request
+#### Request {#I2cImpl.Transact_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -131,7 +133,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#I2cImpl.Transact_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -145,8 +147,8 @@
 
 ## **STRUCTS**
 
-### I2cImplOp {#I2cImplOp}
-*Defined in [fuchsia.hardware.i2cimpl/i2c-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2cimpl/i2c-impl.fidl;l=11)*
+### I2cImplOp  {#I2cImplOp data-text="I2cImplOp"}
+*Defined in [fuchsia.hardware.i2cimpl/i2c-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2cimpl/i2c-impl.fidl;l=9)*
 
 <p>See <code>Transact</code> below for usage.</p>
 

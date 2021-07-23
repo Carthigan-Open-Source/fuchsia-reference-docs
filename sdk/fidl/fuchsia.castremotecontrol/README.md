@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.castremotecontrol
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.castremotecontrol/remote_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castremotecontrol/remote_control.fidl;l=19)*
+*Defined in [fuchsia.castremotecontrol/remote_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castremotecontrol/remote_control.fidl;l=17)*
 
 
 ### Launch {#Launcher.Launch}
@@ -14,7 +16,7 @@
 <p>Launches the Cast remote control application for the device
 identified by |device_id|.</p>
 
-#### Request
+#### Request {#Launcher.Launch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -25,7 +27,7 @@ identified by |device_id|.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Launcher.Launch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -39,7 +41,7 @@ identified by |device_id|.</p>
 
 ## **STRUCTS**
 
-### Launcher_Launch_Response {#Launcher_Launch_Response}
+### Launcher_Launch_Response  {#Launcher_Launch_Response data-text="Launcher_Launch_Response"}
 *Defined in [fuchsia.castremotecontrol/remote_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castremotecontrol/remote_control.fidl;l=22)*
 
 
@@ -52,10 +54,10 @@ identified by |device_id|.</p>
 
 ## **ENUMS**
 
-### LaunchError {#LaunchError}
+### LaunchError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LaunchError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castremotecontrol/remote_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castremotecontrol/remote_control.fidl;l=10)*
+*Defined in [fuchsia.castremotecontrol/remote_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castremotecontrol/remote_control.fidl;l=8)*
 
 
 
@@ -76,7 +78,7 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Launcher_Launch_Result {#Launcher_Launch_Result}
+### Launcher_Launch_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Launcher_Launch_Result data-text="Launcher_Launch_Result"}
 *Defined in [fuchsia.castremotecontrol/remote_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castremotecontrol/remote_control.fidl;l=22)*
 
 

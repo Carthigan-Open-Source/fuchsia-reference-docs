@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.time
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Maintenance {#Maintenance}
-*Defined in [fuchsia.time/maintenance.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time/maintenance.fidl;l=16)*
+*Defined in [fuchsia.time/maintenance.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time/maintenance.fidl;l=14)*
 
 <p>Provides access to a UTC clock for the purposes of
 keeping it up-to-date with external time sources.</p>
@@ -17,13 +19,13 @@ a lease in order to keep the time synchronized.</p>
 
 <p>Retrieve a UTC clock handle with write rights.</p>
 
-#### Request
+#### Request {#Maintenance.GetWritableUtcClock_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Maintenance.GetWritableUtcClock_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

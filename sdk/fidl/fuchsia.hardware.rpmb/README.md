@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.rpmb
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Rpmb {#Rpmb}
-*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.rpmb/rpmb.fidl;l=11)*
+*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.rpmb/rpmb.fidl;l=10)*
 
 
 ### ConnectServer {#Rpmb.ConnectServer}
@@ -14,7 +16,7 @@
 <p>Tells the RPMB driver to start listening for fuchsia.hardware.rpmb messages on server.
 See sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl.</p>
 
-#### Request
+#### Request {#Rpmb.ConnectServer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -25,25 +27,25 @@ See sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Rpmb.ConnectServer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## Rpmb {#Rpmb}
-*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl;l=49)*
+*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl;l=47)*
 
 
 ### GetDeviceInfo {#Rpmb.GetDeviceInfo}
 
 
-#### Request
+#### Request {#Rpmb.GetDeviceInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Rpmb.GetDeviceInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -56,7 +58,7 @@ See sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl.</p>
 ### Request {#Rpmb.Request}
 
 
-#### Request
+#### Request {#Rpmb.Request_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -67,7 +69,7 @@ See sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Rpmb.Request_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -81,8 +83,8 @@ See sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl.</p>
 
 ## **STRUCTS**
 
-### EmmcDeviceInfo {#EmmcDeviceInfo}
-*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl;l=18)*
+### EmmcDeviceInfo  {#EmmcDeviceInfo data-text="EmmcDeviceInfo"}
+*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl;l=16)*
 
 
 
@@ -114,8 +116,8 @@ See sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl.</p>
         </tr>
 </table>
 
-### Request {#Request}
-*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl;l=39)*
+### Request [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Request data-text="Request"}
+*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl;l=37)*
 
 <p>Represents an RPMB operation, which consists of sending one or more frames then receiving zero
 or more frames. The tx_frames and rx_frames VMOs will be transferred to the protocol
@@ -149,8 +151,8 @@ FRAME_SIZE if rx_frames is not null.</p>
         </tr>
 </table>
 
-### Rpmb_Request_Response {#Rpmb_Request_Response}
-*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl;l=51)*
+### Rpmb_Request_Response  {#Rpmb_Request_Response data-text="Rpmb_Request_Response"}
+*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl;l=53)*
 
 
 
@@ -166,8 +168,8 @@ FRAME_SIZE if rx_frames is not null.</p>
 
 ## **UNIONS**
 
-### DeviceInfo {#DeviceInfo}
-*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl;l=27)*
+### DeviceInfo [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DeviceInfo data-text="DeviceInfo"}
+*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl;l=25)*
 
 
 <table>
@@ -179,8 +181,8 @@ FRAME_SIZE if rx_frames is not null.</p>
             <td></td>
         </tr></table>
 
-### Rpmb_Request_Result {#Rpmb_Request_Result}
-*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl;l=51)*
+### Rpmb_Request_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Rpmb_Request_Result data-text="Rpmb_Request_Result"}
+*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl;l=53)*
 
 
 <table>
@@ -206,7 +208,7 @@ FRAME_SIZE if rx_frames is not null.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="FRAME_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl;l=16">FRAME_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl;l=14">FRAME_SIZE</a></td>
             <td>
                     <code>512</code>
                 </td>

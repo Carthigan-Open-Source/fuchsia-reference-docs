@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.input3
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## KeyEventInjector {#KeyEventInjector}
-*Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=60)*
+*Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=65)*
 
 <p>Provides the ability to inject <code>KeyEvent</code>s into the keyboard subsystem.</p>
 <h1>Roles</h1>
@@ -42,7 +44,7 @@ and the consumer reported that it <code>HANDLED</code> the event</li>
 any consumers, or no consumer reported that it <code>HANDLED</code> the event.</li>
 </ul>
 
-#### Request
+#### Request {#KeyEventInjector.Inject_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -53,7 +55,7 @@ any consumers, or no consumer reported that it <code>HANDLED</code> the event.</
         </tr></table>
 
 
-#### Response
+#### Response {#KeyEventInjector.Inject_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -64,7 +66,7 @@ any consumers, or no consumer reported that it <code>HANDLED</code> the event.</
         </tr></table>
 
 ## Keyboard {#Keyboard}
-*Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=13)*
+*Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=11)*
 
 <p>Components may request this service from their namespace to be notified of
 physical key events.</p>
@@ -78,7 +80,7 @@ should respond with a <code>Status</code>.</p>
 for as long as the events from <code>KeyboardListener</code> need to be received.  Dropping the
 connection to the <code>Keyboard</code> protocol will terminate <code>KeyboardListener</code> as well.</p>
 
-#### Request
+#### Request {#Keyboard.AddListener_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -94,13 +96,13 @@ connection to the <code>Keyboard</code> protocol will terminate <code>KeyboardLi
         </tr></table>
 
 
-#### Response
+#### Response {#Keyboard.AddListener_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## KeyboardListener {#KeyboardListener}
-*Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=25)*
+*Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=26)*
 
 <p>Client should implement this protocol to get notified of key events.</p>
 
@@ -116,7 +118,7 @@ Notification is only dispatched when the View is focused (ViewRef is on FocusCha
 Parent Views receive the notification first, child Views last.
 Returning <code>HANDLED</code> will stop event propagation to other clients and listeners.</p>
 
-#### Request
+#### Request {#KeyboardListener.OnKeyEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -127,7 +129,7 @@ Returning <code>HANDLED</code> will stop event propagation to other clients and 
         </tr></table>
 
 
-#### Response
+#### Response {#KeyboardListener.OnKeyEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -145,10 +147,10 @@ Returning <code>HANDLED</code> will stop event propagation to other clients and 
 
 ## **ENUMS**
 
-### KeyEventStatus {#KeyEventStatus}
+### KeyEventStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#KeyEventStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=72)*
+*Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=81)*
 
 <p>Return type for clients key events listener.</p>
 
@@ -166,10 +168,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### KeyEventType {#KeyEventType}
+### KeyEventType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#KeyEventType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=12)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=10)*
 
 <p>Type of the keyboard key input event.</p>
 
@@ -201,10 +203,10 @@ Client should not handle this as a key release.</p>
 </td>
         </tr></table>
 
-### NonPrintableKey {#NonPrintableKey}
+### NonPrintableKey [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#NonPrintableKey}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=34)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=32)*
 
 <p>NonPrintableKey represents the meaning of a non-symbolic key on a keyboard.</p>
 <p>The definition of each key is derived from W3C named values of a key attribute:
@@ -235,10 +237,10 @@ character to the left for LTR languages).</p>
 
 ## **TABLES**
 
-### KeyEvent {#KeyEvent}
+### KeyEvent  {#KeyEvent data-text="KeyEvent"}
 
 
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=69)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=67)*
 
 <p>A Keyboard event generated to reflect key input. <code>timestamp</code> and <code>type</code> are required.
 At least one of <code>key</code> and <code>key_meaning</code>  must be set for a valid event.</p>
@@ -310,8 +312,8 @@ Event sequence is as follows:</p>
 
 ## **UNIONS**
 
-### KeyMeaning {#KeyMeaning}
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=56)*
+### KeyMeaning [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#KeyMeaning data-text="KeyMeaning"}
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=54)*
 
 <p>The meaning of the key press. This is typically the Unicode codepoint inserted
 by this event, or an enum representing a key that corresponds to whitespace or
@@ -343,10 +345,10 @@ is otherwise unprintable.</p>
 
 ## **BITS**
 
-### Modifiers {#Modifiers}
+### Modifiers [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Modifiers}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.ui.input3/modifiers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/modifiers.fidl;l=10)*
+*Defined in [fuchsia.ui.input3/modifiers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/modifiers.fidl;l=8)*
 
 <p>Modifiers are special keys that modify the purpose or the function
 of other keys when used in combination with them.</p>

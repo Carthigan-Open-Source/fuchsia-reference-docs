@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.location.sensor
@@ -7,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## WlanBaseStationWatcher {#WlanBaseStationWatcher}
-*Defined in [fuchsia.location.sensor/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.sensor/sensor.fidl;l=13)*
+*Defined in [fuchsia.location.sensor/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.sensor/sensor.fidl;l=11)*
 
 <p>Passively accepts WLAN scan results.</p>
 
@@ -16,7 +18,7 @@
 <p>Provides a handle with which to enumerate the stations currently visible
 to the device.</p>
 
-#### Request
+#### Request {#WlanBaseStationWatcher.ReportCurrentStations_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

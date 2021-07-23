@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.device.fs
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Exporter {#Exporter}
-*Defined in [fuchsia.device.fs/exporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.fs/exporter.fidl;l=13)*
+*Defined in [fuchsia.device.fs/exporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.fs/exporter.fidl;l=12)*
 
 <p>Protocol through which a driver can export services to devfs.</p>
 
@@ -15,7 +17,7 @@
 <p>Export <code>service_node</code> to <code>devfs_path</code>. If <code>protocol_id</code> matches a known
 protocol, <code>service_node</code> will also be accessible through a class path.</p>
 
-#### Request
+#### Request {#Exporter.Export_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -36,7 +38,7 @@ protocol, <code>service_node</code> will also be accessible through a class path
         </tr></table>
 
 
-#### Response
+#### Response {#Exporter.Export_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -50,8 +52,8 @@ protocol, <code>service_node</code> will also be accessible through a class path
 
 ## **STRUCTS**
 
-### Exporter_Export_Response {#Exporter_Export_Response}
-*Defined in [fuchsia.device.fs/exporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.fs/exporter.fidl;l=17)*
+### Exporter_Export_Response  {#Exporter_Export_Response data-text="Exporter_Export_Response"}
+*Defined in [fuchsia.device.fs/exporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.fs/exporter.fidl;l=19)*
 
 
 
@@ -67,8 +69,8 @@ protocol, <code>service_node</code> will also be accessible through a class path
 
 ## **UNIONS**
 
-### Exporter_Export_Result {#Exporter_Export_Result}
-*Defined in [fuchsia.device.fs/exporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.fs/exporter.fidl;l=17)*
+### Exporter_Export_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Exporter_Export_Result data-text="Exporter_Export_Result"}
+*Defined in [fuchsia.device.fs/exporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.fs/exporter.fidl;l=19)*
 
 
 <table>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.display.clamprgb
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## DisplayClampRgbImpl {#DisplayClampRgbImpl}
-*Defined in [fuchsia.hardware.display.clamprgb/display-clamprgb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.clamprgb/display-clamprgb.fidl;l=15)*
+*Defined in [fuchsia.hardware.display.clamprgb/display-clamprgb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.clamprgb/display-clamprgb.fidl;l=14)*
 
 <p>This is an experimental API meant to address a hardware issue where RGB channels need to get
 clamped in order to reduce backlight bleeding. This API is not guaranteed to be stable
@@ -17,7 +19,7 @@ part of the SDK.</p>
 
 <p>Set the minimum value of rgb channels. Value range [0 255] inclusive</p>
 
-#### Request
+#### Request {#DisplayClampRgbImpl.SetMinimumRgb_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -28,7 +30,7 @@ part of the SDK.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DisplayClampRgbImpl.SetMinimumRgb_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

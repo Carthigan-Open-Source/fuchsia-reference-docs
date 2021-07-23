@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.syscalls.pci
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### PciBar {#PciBar}
-*Defined in [fuchsia.hardware.syscalls.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.syscalls.pci/pci.fidl;l=36)*
+### PciBar [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PciBar data-text="PciBar"}
+*Defined in [fuchsia.hardware.syscalls.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.syscalls.pci/pci.fidl;l=34)*
 
 
 
@@ -51,8 +53,8 @@
         </tr>
 </table>
 
-### PcieDeviceInfo {#PcieDeviceInfo}
-*Defined in [fuchsia.hardware.syscalls.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.syscalls.pci/pci.fidl;l=12)*
+### PcieDeviceInfo  {#PcieDeviceInfo data-text="PcieDeviceInfo"}
+*Defined in [fuchsia.hardware.syscalls.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.syscalls.pci/pci.fidl;l=10)*
 
 
 
@@ -134,10 +136,10 @@
 
 ## **ENUMS**
 
-### PciIrqMode {#PciIrqMode}
+### PciIrqMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PciIrqMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.syscalls.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.syscalls.pci/pci.fidl;l=28)*
+*Defined in [fuchsia.hardware.syscalls.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.syscalls.pci/pci.fidl;l=26)*
 
 
 

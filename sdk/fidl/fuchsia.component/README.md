@@ -1,7 +1,26 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.component
 
+
+## **PROTOCOLS**
+
+## Binder {#Binder}
+*Defined in [fuchsia.component/binder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/binder.fidl;l=21)*
+
+<p>A framework-provided protocol that allows components that use it to bind to
+the component that exposes it. The act of connecting to this protocol will
+trigger the bind. Thus, this protocol contains no methods. For more details
+on binding, see
+https://fuchsia.dev/fuchsia-src/concepts/components/v2/lifecycle?hl=en#binding.</p>
+<p>When a component connects to protocol, the component exposing this capability
+will be started if it's not already running. Upon a failure to start, the
+component framework will close the server end of the channel with a
+zx.status epitaph.</p>
+<p>Note: The component doesn't need to serve this protocol, it is implemented
+by the framework.</p>
 
 
 
@@ -9,10 +28,10 @@
 
 ## **ENUMS**
 
-### Error {#Error}
+### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component/error.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/error.fidl;l=9)*
+*Defined in [fuchsia.component/error.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/error.fidl;l=7)*
 
 <p>Standard error codes for component framework protocols.</p>
 
@@ -89,7 +108,7 @@ or one of the handles provided to the call had insufficient rights.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_MONIKER_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=10">MAX_MONIKER_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=8">MAX_MONIKER_LENGTH</a></td>
             <td>
                     <code>4096</code>
                 </td>
@@ -97,7 +116,7 @@ or one of the handles provided to the call had insufficient rights.</p>
             <td></td>
         </tr>
     <tr id="MAX_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=8">MAX_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=6">MAX_NAME_LENGTH</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -105,7 +124,7 @@ or one of the handles provided to the call had insufficient rights.</p>
             <td></td>
         </tr>
     <tr id="MAX_NUM_EVENTS_RECEIVED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=17">MAX_NUM_EVENTS_RECEIVED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=15">MAX_NUM_EVENTS_RECEIVED</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -114,7 +133,7 @@ or one of the handles provided to the call had insufficient rights.</p>
 </td>
         </tr>
     <tr id="MAX_PATH_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=9">MAX_PATH_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=7">MAX_PATH_LENGTH</a></td>
             <td>
                     <code>1024</code>
                 </td>
@@ -122,7 +141,7 @@ or one of the handles provided to the call had insufficient rights.</p>
             <td></td>
         </tr>
     <tr id="MAX_SUBSCRIPTION_REQUESTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=14">MAX_SUBSCRIPTION_REQUESTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=12">MAX_SUBSCRIPTION_REQUESTS</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -131,7 +150,7 @@ or one of the handles provided to the call had insufficient rights.</p>
 </td>
         </tr>
     <tr id="MAX_URL_SCHEME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=11">MAX_URL_SCHEME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/constants.fidl;l=9">MAX_URL_SCHEME_LENGTH</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -147,12 +166,12 @@ or one of the handles provided to the call had insufficient rights.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="name">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/types.fidl;l=7">name</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/types.fidl;l=5">name</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_NAME_LENGTH'>MAX_NAME_LENGTH</a></code>]</td>
             <td></td>
         </tr><tr id="url_scheme">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/types.fidl;l=8">url_scheme</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/types.fidl;l=6">url_scheme</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_URL_SCHEME_LENGTH'>MAX_URL_SCHEME_LENGTH</a></code>]</td>
             <td></td>

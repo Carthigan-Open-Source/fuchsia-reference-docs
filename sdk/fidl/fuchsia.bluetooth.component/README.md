@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.bluetooth.component
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Lifecycle {#Lifecycle}
-*Defined in [fuchsia.bluetooth.component/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/bluetooth/fidl/component.fidl;l=17)*
+*Defined in [fuchsia.bluetooth.component/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/bluetooth/fidl/component.fidl;l=15)*
 
 <p>Protocol for querying the lifecycle of a component beyond that which
 is provided by zircon primitives.</p>
@@ -15,13 +17,13 @@ is provided by zircon primitives.</p>
 
 <p>Hanging Get method for querying the <code>LifecycleState</code> of a component</p>
 
-#### Request
+#### Request {#Lifecycle.GetState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Lifecycle.GetState_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -39,10 +41,10 @@ is provided by zircon primitives.</p>
 
 ## **ENUMS**
 
-### LifecycleState {#LifecycleState}
+### LifecycleState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LifecycleState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.component/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/bluetooth/fidl/component.fidl;l=9)*
+*Defined in [fuchsia.bluetooth.component/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/bluetooth/fidl/component.fidl;l=7)*
 
 <p>States that a component can be in.</p>
 

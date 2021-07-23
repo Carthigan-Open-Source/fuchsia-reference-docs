@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.focus
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## FocusChainListener {#FocusChainListener}
-*Defined in [fuchsia.ui.focus/focus_chain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.focus/focus_chain.fidl;l=40)*
+*Defined in [fuchsia.ui.focus/focus_chain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.focus/focus_chain.fidl;l=38)*
 
 <p>A FocusChainListener receives an updated FocusChain when focus changes.</p>
 
@@ -16,7 +18,7 @@
 empty update, every handler MUST respond to the message even
 if its contents are not immediately useful.</p>
 
-#### Request
+#### Request {#FocusChainListener.OnFocusChange_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -27,7 +29,7 @@ if its contents are not immediately useful.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#FocusChainListener.OnFocusChange_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -40,7 +42,7 @@ if its contents are not immediately useful.</p>
 ### Register {#FocusChainListenerRegistry.Register}
 
 
-#### Request
+#### Request {#FocusChainListenerRegistry.Register_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -62,10 +64,10 @@ if its contents are not immediately useful.</p>
 
 ## **TABLES**
 
-### FocusChain {#FocusChain}
+### FocusChain [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FocusChain data-text="FocusChain"}
 
 
-*Defined in [fuchsia.ui.focus/focus_chain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.focus/focus_chain.fidl;l=14)*
+*Defined in [fuchsia.ui.focus/focus_chain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.focus/focus_chain.fidl;l=12)*
 
 <p>A FocusChain tracks the status of the View hierarchy as View focus changes.</p>
 <p>Reception. Only certain components may receive a FocusChain, as it

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.lowpan.thread
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## LegacyJoining {#LegacyJoining}
-*Defined in [fuchsia.lowpan.thread/legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/legacy.fidl;l=14)*
+*Defined in [fuchsia.lowpan.thread/legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/legacy.fidl;l=12)*
 
 <p>Protocol for supporting non-standard in-band commissioning protocols.
 Only one instance of this protocol may be valid at a time: after the
@@ -34,7 +36,7 @@ up to the nearest second.</p>
 <p><code>port</code> specifies the local port that TCP or UDP commissioning traffic
 will be directed to.</p>
 
-#### Request
+#### Request {#LegacyJoining.MakeJoinable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -50,7 +52,7 @@ will be directed to.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#LegacyJoining.MakeJoinable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>

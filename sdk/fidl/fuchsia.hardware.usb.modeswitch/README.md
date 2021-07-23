@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.usb.modeswitch
@@ -6,14 +8,14 @@
 ## **PROTOCOLS**
 
 ## UsbModeSwitch {#UsbModeSwitch}
-*Defined in [fuchsia.hardware.usb.modeswitch/usb-mode-switch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.modeswitch/usb-mode-switch.fidl;l=19)*
+*Defined in [fuchsia.hardware.usb.modeswitch/usb-mode-switch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.modeswitch/usb-mode-switch.fidl;l=18)*
 
 
 ### SetMode {#UsbModeSwitch.SetMode}
 
 <p>Sets the current USB mode.</p>
 
-#### Request
+#### Request {#UsbModeSwitch.SetMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -24,7 +26,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#UsbModeSwitch.SetMode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -42,10 +44,10 @@
 
 ## **ENUMS**
 
-### UsbMode {#UsbMode}
+### UsbMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#UsbMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.usb.modeswitch/usb-mode-switch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.modeswitch/usb-mode-switch.fidl;l=11)*
+*Defined in [fuchsia.hardware.usb.modeswitch/usb-mode-switch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.modeswitch/usb-mode-switch.fidl;l=9)*
 
 <p>Values for <code>SetMode</code>.</p>
 

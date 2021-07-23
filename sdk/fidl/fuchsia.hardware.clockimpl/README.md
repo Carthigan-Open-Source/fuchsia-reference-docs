@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.clockimpl
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ClockImpl {#ClockImpl}
-*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.clockimpl/clock-impl.fidl;l=18)*
+*Defined in [fuchsia.hardware.clockimpl/clock-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.clockimpl/clock-impl.fidl;l=17)*
 
 <p>Each method in this protocol has a corresponding method in clock.banjo
 with an additional ID parameter.
@@ -19,7 +21,7 @@ See clock.banjo for documentation for each method.</p>
 ### Disable {#ClockImpl.Disable}
 
 
-#### Request
+#### Request {#ClockImpl.Disable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -30,7 +32,7 @@ See clock.banjo for documentation for each method.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ClockImpl.Disable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -44,7 +46,7 @@ See clock.banjo for documentation for each method.</p>
 
 <p>Clock Gating Control.</p>
 
-#### Request
+#### Request {#ClockImpl.Enable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -55,7 +57,7 @@ See clock.banjo for documentation for each method.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ClockImpl.Enable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -68,7 +70,7 @@ See clock.banjo for documentation for each method.</p>
 ### GetInput {#ClockImpl.GetInput}
 
 
-#### Request
+#### Request {#ClockImpl.GetInput_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -79,7 +81,7 @@ See clock.banjo for documentation for each method.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ClockImpl.GetInput_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -97,7 +99,7 @@ See clock.banjo for documentation for each method.</p>
 ### GetNumInputs {#ClockImpl.GetNumInputs}
 
 
-#### Request
+#### Request {#ClockImpl.GetNumInputs_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -108,7 +110,7 @@ See clock.banjo for documentation for each method.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ClockImpl.GetNumInputs_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -126,7 +128,7 @@ See clock.banjo for documentation for each method.</p>
 ### GetRate {#ClockImpl.GetRate}
 
 
-#### Request
+#### Request {#ClockImpl.GetRate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -137,7 +139,7 @@ See clock.banjo for documentation for each method.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ClockImpl.GetRate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -155,7 +157,7 @@ See clock.banjo for documentation for each method.</p>
 ### IsEnabled {#ClockImpl.IsEnabled}
 
 
-#### Request
+#### Request {#ClockImpl.IsEnabled_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -166,7 +168,7 @@ See clock.banjo for documentation for each method.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ClockImpl.IsEnabled_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -184,7 +186,7 @@ See clock.banjo for documentation for each method.</p>
 ### QuerySupportedRate {#ClockImpl.QuerySupportedRate}
 
 
-#### Request
+#### Request {#ClockImpl.QuerySupportedRate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -200,7 +202,7 @@ See clock.banjo for documentation for each method.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ClockImpl.QuerySupportedRate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -219,7 +221,7 @@ See clock.banjo for documentation for each method.</p>
 
 <p>Clock input control.</p>
 
-#### Request
+#### Request {#ClockImpl.SetInput_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -235,7 +237,7 @@ See clock.banjo for documentation for each method.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ClockImpl.SetInput_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -249,7 +251,7 @@ See clock.banjo for documentation for each method.</p>
 
 <p>Clock Frequency Scaling Control.</p>
 
-#### Request
+#### Request {#ClockImpl.SetRate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -265,7 +267,7 @@ See clock.banjo for documentation for each method.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ClockImpl.SetRate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

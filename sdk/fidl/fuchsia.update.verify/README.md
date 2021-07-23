@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.update.verify
@@ -22,7 +24,7 @@ If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> sho
 <li>response a <a class='link' href='#VerifyError'>VerifyError</a> describing why the verification failed.</li>
 </ul>
 
-#### Request
+#### Request {#BlobfsVerifier.Verify_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -33,7 +35,7 @@ If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> sho
         </tr></table>
 
 
-#### Response
+#### Response {#BlobfsVerifier.Verify_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -44,7 +46,7 @@ If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> sho
         </tr></table>
 
 ## Verifier {#Verifier}
-*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=15)*
+*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=13)*
 
 <p>An abstract representation of an update verifier, to be used when
 verifying if an update should be committed. This is abstracted into a
@@ -64,7 +66,7 @@ If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> sho
 <li>response a <a class='link' href='#VerifyError'>VerifyError</a> describing why the verification failed.</li>
 </ul>
 
-#### Request
+#### Request {#Verifier.Verify_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -75,7 +77,7 @@ If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> sho
         </tr></table>
 
 
-#### Response
+#### Response {#Verifier.Verify_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -89,7 +91,7 @@ If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> sho
 
 ## **STRUCTS**
 
-### Verifier_Verify_Response {#Verifier_Verify_Response}
+### Verifier_Verify_Response  {#Verifier_Verify_Response data-text="Verifier_Verify_Response"}
 *Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=23)*
 
 
@@ -102,10 +104,10 @@ If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> sho
 
 ## **ENUMS**
 
-### VerifyError {#VerifyError}
+### VerifyError [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#VerifyError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=37)*
+*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=36)*
 
 <p>A problem occured when doing an update verification.</p>
 
@@ -121,7 +123,7 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### VerifyOptions {#VerifyOptions}
+### VerifyOptions  {#VerifyOptions data-text="VerifyOptions"}
 
 
 *Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=33)*
@@ -137,7 +139,7 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Verifier_Verify_Result {#Verifier_Verify_Result}
+### Verifier_Verify_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Verifier_Verify_Result data-text="Verifier_Verify_Result"}
 *Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=23)*
 
 

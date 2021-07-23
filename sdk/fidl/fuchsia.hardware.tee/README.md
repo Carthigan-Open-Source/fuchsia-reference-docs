@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.tee
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## DeviceConnector {#DeviceConnector}
-*Defined in [fuchsia.hardware.tee/device_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tee/device_connector.fidl;l=12)*
+*Defined in [fuchsia.hardware.tee/device_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tee/device_connector.fidl;l=10)*
 
 <p>Protocol used by the TEE Manager to proxy requests for TEE access to the driver.</p>
 
@@ -16,7 +18,7 @@
 channel end to a <code>Provider</code> server that supports the driver on any RPCs.</p>
 <p>The sole caller of this should be the TEE Manager.</p>
 
-#### Request
+#### Request {#DeviceConnector.ConnectToApplication_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,7 +45,7 @@ channel end to a <code>Provider</code> server that supports the driver on any RP
 <p>Requests a <code>DeviceInfo</code> connection to the TEE driver to enumerate device info.</p>
 <p>The sole caller of this should be the TEE Manager.</p>
 
-#### Request
+#### Request {#DeviceConnector.ConnectToDeviceInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -56,7 +58,7 @@ channel end to a <code>Provider</code> server that supports the driver on any RP
 
 
 ## Tee {#Tee}
-*Defined in [fuchsia.hardware.tee/tee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.tee/tee.fidl;l=18)*
+*Defined in [fuchsia.hardware.tee/tee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.tee/tee.fidl;l=17)*
 
 
 ### ConnectToApplication {#Tee.ConnectToApplication}
@@ -69,7 +71,7 @@ service_provider (if valid) will both be closed.</p>
 requests that'll result in filesystem requests from the TEE.  If not ZX_HANDLE_INVALID, the
 service provider will be used in serving filesystem requests from the TEE.</p>
 
-#### Request
+#### Request {#Tee.ConnectToApplication_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -90,7 +92,7 @@ service provider will be used in serving filesystem requests from the TEE.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Tee.ConnectToApplication_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -104,8 +106,8 @@ service provider will be used in serving filesystem requests from the TEE.</p>
 
 ## **STRUCTS**
 
-### Uuid {#Uuid}
-*Defined in [fuchsia.hardware.tee/tee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.tee/tee.fidl;l=10)*
+### Uuid  {#Uuid data-text="Uuid"}
+*Defined in [fuchsia.hardware.tee/tee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.tee/tee.fidl;l=8)*
 
 
 

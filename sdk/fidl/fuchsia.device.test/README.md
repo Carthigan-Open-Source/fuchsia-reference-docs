@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.device.test
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=34)*
+*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=35)*
 
 <p>Interface for controlling a device created via RootDevice.CreateDevice</p>
 
@@ -14,7 +16,7 @@
 
 <p>Unload this device.</p>
 
-#### Request
+#### Request {#Device.Destroy_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -27,13 +29,13 @@
 used as part of the Device protocol then Test output will be streamed to
 the socket set by SetOutputSocket().</p>
 
-#### Request
+#### Request {#Device.RunTests_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.RunTests_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -52,7 +54,7 @@ the socket set by SetOutputSocket().</p>
 
 <p>Set a channel for the test to use in a test-specific manner.</p>
 
-#### Request
+#### Request {#Device.SetChannel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -68,7 +70,7 @@ the socket set by SetOutputSocket().</p>
 
 <p>Set a socket to stream test output to.</p>
 
-#### Request
+#### Request {#Device.SetOutputSocket_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -81,7 +83,7 @@ the socket set by SetOutputSocket().</p>
 
 
 ## RootDevice {#RootDevice}
-*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=55)*
+*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=60)*
 
 <p>Interface for creating devices within a devhost.</p>
 
@@ -92,7 +94,7 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
 <p>If <code>device_request</code> is given, it is connected to the newly created device.</p>
 <p>On success, <code>path</code> will be the filesystem path of the new device.</p>
 
-#### Request
+#### Request {#RootDevice.CreateDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -108,7 +110,7 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
         </tr></table>
 
 
-#### Response
+#### Response {#RootDevice.CreateDevice_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -124,7 +126,7 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
         </tr></table>
 
 ## Test {#Test}
-*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=25)*
+*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=23)*
 
 
 ### RunTests {#Test.RunTests}
@@ -133,13 +135,13 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
 used as part of the Device protocol then Test output will be streamed to
 the socket set by SetOutputSocket().</p>
 
-#### Request
+#### Request {#Test.RunTests_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Test.RunTests_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -158,8 +160,8 @@ the socket set by SetOutputSocket().</p>
 
 ## **STRUCTS**
 
-### TestReport {#TestReport}
-*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=15)*
+### TestReport  {#TestReport data-text="TestReport"}
+*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=13)*
 
 <p>Returns the result summary of a test run</p>
 
@@ -206,14 +208,14 @@ the socket set by SetOutputSocket().</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CONTROL_DEVICE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=11">CONTROL_DEVICE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=9">CONTROL_DEVICE</a></td>
             <td><code>/dev/test/test</code></td>
                     <td><code>String</code></td>
             <td><p>The path which can be used to open the control device</p>
 </td>
         </tr>
     <tr id="MAX_DEVICE_NAME_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=48">MAX_DEVICE_NAME_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=53">MAX_DEVICE_NAME_LEN</a></td>
             <td>
                     <code>31</code>
                 </td>
@@ -222,7 +224,7 @@ the socket set by SetOutputSocket().</p>
 </td>
         </tr>
     <tr id="MAX_DEVICE_PATH_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=51">MAX_DEVICE_PATH_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=56">MAX_DEVICE_PATH_LEN</a></td>
             <td>
                     <code>1024</code>
                 </td>

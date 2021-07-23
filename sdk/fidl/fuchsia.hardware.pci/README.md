@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.pci
@@ -6,19 +8,19 @@
 ## **PROTOCOLS**
 
 ## Bus {#Bus}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=53)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=51)*
 
 
 ### GetDevices {#Bus.GetDevices}
 
 
-#### Request
+#### Request {#Bus.GetDevices_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Bus.GetDevices_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -31,13 +33,13 @@
 ### GetHostBridgeInfo {#Bus.GetHostBridgeInfo}
 
 
-#### Request
+#### Request {#Bus.GetHostBridgeInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Bus.GetHostBridgeInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -48,20 +50,20 @@
         </tr></table>
 
 ## Pci {#Pci}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pci/pci.fidl;l=120)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pci/pci.fidl;l=119)*
 
 <p>fxbug.dev/33713: Remove the zx_pcie types and implement them here</p>
 
 ### AckInterrupt {#Pci.AckInterrupt}
 
 
-#### Request
+#### Request {#Pci.AckInterrupt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Pci.AckInterrupt_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -74,7 +76,7 @@
 ### ConfigRead16 {#Pci.ConfigRead16}
 
 
-#### Request
+#### Request {#Pci.ConfigRead16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -85,7 +87,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Pci.ConfigRead16_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -103,7 +105,7 @@
 ### ConfigRead32 {#Pci.ConfigRead32}
 
 
-#### Request
+#### Request {#Pci.ConfigRead32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -114,7 +116,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Pci.ConfigRead32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -132,7 +134,7 @@
 ### ConfigRead8 {#Pci.ConfigRead8}
 
 
-#### Request
+#### Request {#Pci.ConfigRead8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -143,7 +145,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Pci.ConfigRead8_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -161,7 +163,7 @@
 ### ConfigWrite16 {#Pci.ConfigWrite16}
 
 
-#### Request
+#### Request {#Pci.ConfigWrite16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -177,7 +179,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Pci.ConfigWrite16_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -190,7 +192,7 @@
 ### ConfigWrite32 {#Pci.ConfigWrite32}
 
 
-#### Request
+#### Request {#Pci.ConfigWrite32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -206,7 +208,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Pci.ConfigWrite32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -219,7 +221,7 @@
 ### ConfigWrite8 {#Pci.ConfigWrite8}
 
 
-#### Request
+#### Request {#Pci.ConfigWrite8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -235,7 +237,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Pci.ConfigWrite8_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -248,7 +250,7 @@
 ### ConfigureIrqMode {#Pci.ConfigureIrqMode}
 
 
-#### Request
+#### Request {#Pci.ConfigureIrqMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -259,7 +261,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Pci.ConfigureIrqMode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -277,7 +279,7 @@
 ### EnableBusMaster {#Pci.EnableBusMaster}
 
 
-#### Request
+#### Request {#Pci.EnableBusMaster_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -288,7 +290,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Pci.EnableBusMaster_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -301,7 +303,7 @@
 ### GetBar {#Pci.GetBar}
 
 
-#### Request
+#### Request {#Pci.GetBar_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -312,7 +314,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Pci.GetBar_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -330,7 +332,7 @@
 ### GetBti {#Pci.GetBti}
 
 
-#### Request
+#### Request {#Pci.GetBti_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -341,7 +343,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Pci.GetBti_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -359,13 +361,13 @@
 ### GetDeviceInfo {#Pci.GetDeviceInfo}
 
 
-#### Request
+#### Request {#Pci.GetDeviceInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Pci.GetDeviceInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -383,7 +385,7 @@
 ### GetFirstCapability {#Pci.GetFirstCapability}
 
 
-#### Request
+#### Request {#Pci.GetFirstCapability_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -394,7 +396,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Pci.GetFirstCapability_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -412,7 +414,7 @@
 ### GetFirstExtendedCapability {#Pci.GetFirstExtendedCapability}
 
 
-#### Request
+#### Request {#Pci.GetFirstExtendedCapability_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -423,7 +425,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Pci.GetFirstExtendedCapability_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -441,7 +443,7 @@
 ### GetNextCapability {#Pci.GetNextCapability}
 
 
-#### Request
+#### Request {#Pci.GetNextCapability_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -457,7 +459,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Pci.GetNextCapability_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -475,7 +477,7 @@
 ### GetNextExtendedCapability {#Pci.GetNextExtendedCapability}
 
 
-#### Request
+#### Request {#Pci.GetNextExtendedCapability_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -491,7 +493,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Pci.GetNextExtendedCapability_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -509,7 +511,7 @@
 ### MapInterrupt {#Pci.MapInterrupt}
 
 
-#### Request
+#### Request {#Pci.MapInterrupt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -520,7 +522,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Pci.MapInterrupt_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -538,7 +540,7 @@
 ### QueryIrqMode {#Pci.QueryIrqMode}
 
 
-#### Request
+#### Request {#Pci.QueryIrqMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -549,7 +551,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Pci.QueryIrqMode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -567,13 +569,13 @@
 ### ResetDevice {#Pci.ResetDevice}
 
 
-#### Request
+#### Request {#Pci.ResetDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Pci.ResetDevice_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -586,7 +588,7 @@
 ### SetIrqMode {#Pci.SetIrqMode}
 
 
-#### Request
+#### Request {#Pci.SetIrqMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -602,7 +604,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Pci.SetIrqMode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -616,8 +618,8 @@
 
 ## **STRUCTS**
 
-### BaseAddress {#BaseAddress}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=23)*
+### BaseAddress  {#BaseAddress data-text="BaseAddress"}
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=21)*
 
 
 
@@ -667,8 +669,8 @@
         </tr>
 </table>
 
-### Capability {#Capability}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=32)*
+### Capability  {#Capability data-text="Capability"}
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=30)*
 
 
 
@@ -690,8 +692,8 @@
         </tr>
 </table>
 
-### Device {#Device}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=42)*
+### Device  {#Device data-text="Device"}
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=40)*
 
 
 
@@ -748,8 +750,8 @@
         </tr>
 </table>
 
-### ExtendedCapability {#ExtendedCapability}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=37)*
+### ExtendedCapability  {#ExtendedCapability data-text="ExtendedCapability"}
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=35)*
 
 
 
@@ -771,8 +773,8 @@
         </tr>
 </table>
 
-### HostBridgeInfo {#HostBridgeInfo}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=17)*
+### HostBridgeInfo  {#HostBridgeInfo data-text="HostBridgeInfo"}
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=15)*
 
 
 
@@ -805,10 +807,10 @@
 
 ## **ENUMS**
 
-### PciCapId {#PciCapId}
+### PciCapId [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PciCapId}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pci/pci.fidl;l=36)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pci/pci.fidl;l=34)*
 
 
 
@@ -903,10 +905,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### PciCfg {#PciCfg}
+### PciCfg [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PciCfg}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pci/pci.fidl;l=11)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pci/pci.fidl;l=9)*
 
 
 
@@ -1001,10 +1003,10 @@ Type: <code>uint16</code>
             <td></td>
         </tr></table>
 
-### PciExtCapId {#PciExtCapId}
+### PciExtCapId [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PciExtCapId}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pci/pci.fidl;l=61)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pci/pci.fidl;l=59)*
 
 
 
@@ -1191,10 +1193,10 @@ Type: <code>uint16</code>
             <td></td>
         </tr></table>
 
-### PciIrqMode {#PciIrqMode}
+### PciIrqMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PciIrqMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pci/pci.fidl;l=109)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pci/pci.fidl;l=107)*
 
 
 
@@ -1237,7 +1239,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="BASE_ADDRESS_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=15">BASE_ADDRESS_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=13">BASE_ADDRESS_COUNT</a></td>
             <td>
                     <code>6</code>
                 </td>
@@ -1245,7 +1247,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="BASE_CONFIG_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=14">BASE_CONFIG_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=12">BASE_CONFIG_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -1253,7 +1255,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="MAX_CAPABILITIES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=10">MAX_CAPABILITIES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=8">MAX_CAPABILITIES</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1261,7 +1263,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="MAX_DEVICES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=9">MAX_DEVICES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=7">MAX_DEVICES</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1269,7 +1271,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="MAX_EXT_CAPABILITIES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=11">MAX_EXT_CAPABILITIES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=9">MAX_EXT_CAPABILITIES</a></td>
             <td>
                     <code>32</code>
                 </td>

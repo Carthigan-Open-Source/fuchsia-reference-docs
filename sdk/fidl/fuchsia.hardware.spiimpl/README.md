@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.spiimpl
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## SpiImpl {#SpiImpl}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.spiimpl/spi-impl.fidl;l=18)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.spiimpl/spi-impl.fidl;l=17)*
 
 <p>Low-level protocol for spi drivers.</p>
 
@@ -16,7 +18,7 @@
 NULL, in which case the transaction will be half-duplex in the appropriate direction.
 Regardless, both vectors must have the same length.</p>
 
-#### Request
+#### Request {#SpiImpl.Exchange_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -32,7 +34,7 @@ Regardless, both vectors must have the same length.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SpiImpl.Exchange_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -50,7 +52,7 @@ Regardless, both vectors must have the same length.</p>
 ### ExchangeVmo {#SpiImpl.ExchangeVmo}
 
 
-#### Request
+#### Request {#SpiImpl.ExchangeVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -86,7 +88,7 @@ Regardless, both vectors must have the same length.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SpiImpl.ExchangeVmo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -102,13 +104,13 @@ Regardless, both vectors must have the same length.</p>
 To be used as a limit on the acceptable values for the `chip_select' field in the Exchange()
 and ExchangeVmo() methods.</p>
 
-#### Request
+#### Request {#SpiImpl.GetChipSelectCount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#SpiImpl.GetChipSelectCount_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -118,10 +120,35 @@ and ExchangeVmo() methods.</p>
             </td>
         </tr></table>
 
+### LockBus {#SpiImpl.LockBus}
+
+<p>Lock the bus.</p>
+
+#### Request {#SpiImpl.LockBus_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>chip_select</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#SpiImpl.LockBus_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 ### ReceiveVmo {#SpiImpl.ReceiveVmo}
 
 
-#### Request
+#### Request {#SpiImpl.ReceiveVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -147,7 +174,7 @@ and ExchangeVmo() methods.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SpiImpl.ReceiveVmo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -162,7 +189,7 @@ and ExchangeVmo() methods.</p>
 <p>rights is a bit field containing SpiVmoRight values, and determines the read/write
 permissions used by the implementation when pinning or mapping the VMO.</p>
 
-#### Request
+#### Request {#SpiImpl.RegisterVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -198,7 +225,7 @@ permissions used by the implementation when pinning or mapping the VMO.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SpiImpl.RegisterVmo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -211,7 +238,7 @@ permissions used by the implementation when pinning or mapping the VMO.</p>
 ### TransmitVmo {#SpiImpl.TransmitVmo}
 
 
-#### Request
+#### Request {#SpiImpl.TransmitVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -237,7 +264,32 @@ permissions used by the implementation when pinning or mapping the VMO.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SpiImpl.TransmitVmo_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### UnlockBus {#SpiImpl.UnlockBus}
+
+<p>Unlock the bus.</p>
+
+#### Request {#SpiImpl.UnlockBus_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>chip_select</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#SpiImpl.UnlockBus_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -250,7 +302,7 @@ permissions used by the implementation when pinning or mapping the VMO.</p>
 ### UnregisterVmo {#SpiImpl.UnregisterVmo}
 
 
-#### Request
+#### Request {#SpiImpl.UnregisterVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -266,7 +318,7 @@ permissions used by the implementation when pinning or mapping the VMO.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SpiImpl.UnregisterVmo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -289,10 +341,10 @@ permissions used by the implementation when pinning or mapping the VMO.</p>
 
 ## **ENUMS**
 
-### SpiVmoRight {#SpiVmoRight}
+### SpiVmoRight [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SpiVmoRight}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.spiimpl/spi-impl.fidl;l=11)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.spiimpl/spi-impl.fidl;l=9)*
 
 
 

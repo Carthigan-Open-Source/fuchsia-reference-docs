@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.display
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=249)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=258)*
 
 <p>Interface for accessing the display hardware.</p>
 <p>A display configuration can be separated into two parts: the layer layout and
@@ -24,7 +26,7 @@ being closed.</p>
 ### AcknowledgeVsync {#Controller.AcknowledgeVsync}
 
 
-#### Request
+#### Request {#Controller.AcknowledgeVsync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -39,7 +41,7 @@ being closed.</p>
 ### ApplyConfig {#Controller.ApplyConfig}
 
 
-#### Request
+#### Request {#Controller.ApplyConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -71,7 +73,7 @@ is applied and display scopes of each event. See the definition of
  valid with CheckConfig().
 </code></pre>
 
-#### Request
+#### Request {#Controller.ApplyConfig2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -91,7 +93,7 @@ is applied and display scopes of each event. See the definition of
 ### CheckConfig {#Controller.CheckConfig}
 
 
-#### Request
+#### Request {#Controller.CheckConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -102,7 +104,7 @@ is applied and display scopes of each event. See the definition of
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.CheckConfig_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -120,13 +122,13 @@ is applied and display scopes of each event. See the definition of
 ### CreateLayer {#Controller.CreateLayer}
 
 
-#### Request
+#### Request {#Controller.CreateLayer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.CreateLayer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -144,7 +146,7 @@ is applied and display scopes of each event. See the definition of
 ### DestroyLayer {#Controller.DestroyLayer}
 
 
-#### Request
+#### Request {#Controller.DestroyLayer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -159,7 +161,7 @@ is applied and display scopes of each event. See the definition of
 ### EnableVsync {#Controller.EnableVsync}
 
 
-#### Request
+#### Request {#Controller.EnableVsync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -174,13 +176,13 @@ is applied and display scopes of each event. See the definition of
 ### GetSingleBufferFramebuffer {#Controller.GetSingleBufferFramebuffer}
 
 
-#### Request
+#### Request {#Controller.GetSingleBufferFramebuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.GetSingleBufferFramebuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -203,7 +205,7 @@ is applied and display scopes of each event. See the definition of
 ### ImportBufferCollection {#Controller.ImportBufferCollection}
 
 
-#### Request
+#### Request {#Controller.ImportBufferCollection_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -219,7 +221,7 @@ is applied and display scopes of each event. See the definition of
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.ImportBufferCollection_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -238,7 +240,7 @@ with the same id (note that ids map well to koids).</p>
 <p>If a client is reusing events, they must clear the signal
 before referencing the id again.</p>
 
-#### Request
+#### Request {#Controller.ImportEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -268,7 +270,7 @@ the max output luminance.</p>
 drivers may either clamp such values or disconnect a client that
 provides invalid tables.</p>
 
-#### Request
+#### Request {#Controller.ImportGammaTable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -298,7 +300,7 @@ provides invalid tables.</p>
 ### ImportImage {#Controller.ImportImage}
 
 
-#### Request
+#### Request {#Controller.ImportImage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -319,7 +321,7 @@ provides invalid tables.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.ImportImage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -343,7 +345,7 @@ image_id must be used by the client to start capture and/or release
 resources allocated for capture.
 Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 
-#### Request
+#### Request {#Controller.ImportImageForCapture_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -364,7 +366,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.ImportImageForCapture_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -377,7 +379,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 ### ImportVmoImage {#Controller.ImportVmoImage}
 
 
-#### Request
+#### Request {#Controller.ImportVmoImage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -398,7 +400,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.ImportVmoImage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -417,13 +419,13 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 
 <p>Returns true if Capture is supported on the platform.</p>
 
-#### Request
+#### Request {#Controller.IsCaptureSupported_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.IsCaptureSupported_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -438,7 +440,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 
 
 
-#### Response
+#### Response {#Controller.OnClientOwnershipChange_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -453,7 +455,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 
 
 
-#### Response
+#### Response {#Controller.OnDisplaysChanged_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -473,7 +475,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 
 
 
-#### Response
+#### Response {#Controller.OnVsync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -501,7 +503,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 ### ReleaseBufferCollection {#Controller.ReleaseBufferCollection}
 
 
-#### Request
+#### Request {#Controller.ReleaseBufferCollection_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -518,7 +520,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 <p>Releases resources allocated for capture.
 Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 
-#### Request
+#### Request {#Controller.ReleaseCapture_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -529,7 +531,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.ReleaseCapture_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -547,7 +549,7 @@ will still be waited up or signaled as appropriate before its
 resources are released. It is an error to reuse an ID while the
 active config has references to it.</p>
 
-#### Request
+#### Request {#Controller.ReleaseEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -567,7 +569,7 @@ table. It is legal to re-use the gamma_table_id after making
 this call. Releasing a table while it is set on a display is
 safe, and will not modify the output of the display.</p>
 
-#### Request
+#### Request {#Controller.ReleaseGammaTable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -582,7 +584,7 @@ safe, and will not modify the output of the display.</p>
 ### ReleaseImage {#Controller.ReleaseImage}
 
 
-#### Request
+#### Request {#Controller.ReleaseImage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -597,7 +599,7 @@ safe, and will not modify the output of the display.</p>
 ### SetBufferCollectionConstraints {#Controller.SetBufferCollectionConstraints}
 
 
-#### Request
+#### Request {#Controller.SetBufferCollectionConstraints_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -613,7 +615,7 @@ safe, and will not modify the output of the display.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.SetBufferCollectionConstraints_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -626,7 +628,7 @@ safe, and will not modify the output of the display.</p>
 ### SetDisplayColorConversion {#Controller.SetDisplayColorConversion}
 
 
-#### Request
+#### Request {#Controller.SetDisplayColorConversion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -660,7 +662,7 @@ safe, and will not modify the output of the display.</p>
 safe to release a gamma table after using it here, and will not modify
 display output.</p>
 
-#### Request
+#### Request {#Controller.SetDisplayGammaTable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -680,7 +682,7 @@ display output.</p>
 ### SetDisplayLayers {#Controller.SetDisplayLayers}
 
 
-#### Request
+#### Request {#Controller.SetDisplayLayers_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -700,7 +702,7 @@ display output.</p>
 ### SetDisplayMode {#Controller.SetDisplayMode}
 
 
-#### Request
+#### Request {#Controller.SetDisplayMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -720,7 +722,7 @@ display output.</p>
 ### SetLayerColorConfig {#Controller.SetLayerColorConfig}
 
 
-#### Request
+#### Request {#Controller.SetLayerColorConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -745,7 +747,7 @@ display output.</p>
 ### SetLayerCursorConfig {#Controller.SetLayerCursorConfig}
 
 
-#### Request
+#### Request {#Controller.SetLayerCursorConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -765,7 +767,7 @@ display output.</p>
 ### SetLayerCursorPosition {#Controller.SetLayerCursorPosition}
 
 
-#### Request
+#### Request {#Controller.SetLayerCursorPosition_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -790,7 +792,7 @@ display output.</p>
 ### SetLayerImage {#Controller.SetLayerImage}
 
 
-#### Request
+#### Request {#Controller.SetLayerImage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -820,7 +822,7 @@ display output.</p>
 ### SetLayerPrimaryAlpha {#Controller.SetLayerPrimaryAlpha}
 
 
-#### Request
+#### Request {#Controller.SetLayerPrimaryAlpha_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -845,7 +847,7 @@ display output.</p>
 ### SetLayerPrimaryConfig {#Controller.SetLayerPrimaryConfig}
 
 
-#### Request
+#### Request {#Controller.SetLayerPrimaryConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -865,7 +867,7 @@ display output.</p>
 ### SetLayerPrimaryPosition {#Controller.SetLayerPrimaryPosition}
 
 
-#### Request
+#### Request {#Controller.SetLayerPrimaryPosition_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -902,7 +904,7 @@ API is highly hardware and product dependant and therefore as products evolve, t
 API may change or support for this API may become non-existent. Therefore, this
 API should be used with caution.</p>
 
-#### Request
+#### Request {#Controller.SetMinimumRgb_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -913,7 +915,7 @@ API should be used with caution.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.SetMinimumRgb_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -926,7 +928,7 @@ API should be used with caution.</p>
 ### SetVirtconMode {#Controller.SetVirtconMode}
 
 
-#### Request
+#### Request {#Controller.SetVirtconMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -946,7 +948,7 @@ using ImportEvent FIDL API. Image_id is the id from ImportImageForCapture.
 The client will get notified once capture is complete via signal_event_id.
 Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 
-#### Request
+#### Request {#Controller.StartCapture_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -962,7 +964,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.StartCapture_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -973,7 +975,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
         </tr></table>
 
 ## Provider {#Provider}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=211)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=210)*
 
 <p>Provider for display controllers.</p>
 <p>The driver supports two simultaneous clients - a primary client and a virtcon
@@ -991,7 +993,7 @@ connection to <code>device</code> will also close the <code>controller</code> in
 the display device already has a primary controller then this method
 will return <code>ZX_ERR_ALREADY_BOUND</code>.</p>
 
-#### Request
+#### Request {#Provider.OpenController_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1007,7 +1009,7 @@ will return <code>ZX_ERR_ALREADY_BOUND</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Provider.OpenController_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1027,7 +1029,7 @@ connection to <code>device</code> will also close the <code>controller</code> in
 the display device already has a virtcon controller then this method
 will return <code>ZX_ERR_ALREADY_BOUND</code>.</p>
 
-#### Request
+#### Request {#Provider.OpenVirtconController_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1043,7 +1045,7 @@ will return <code>ZX_ERR_ALREADY_BOUND</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Provider.OpenVirtconController_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1057,8 +1059,8 @@ will return <code>ZX_ERR_ALREADY_BOUND</code>.</p>
 
 ## **STRUCTS**
 
-### ClientCompositionOp {#ClientCompositionOp}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=178)*
+### ClientCompositionOp  {#ClientCompositionOp data-text="ClientCompositionOp"}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=176)*
 
 
 
@@ -1091,8 +1093,8 @@ conversion and gamma tables.</p>
         </tr>
 </table>
 
-### Controller_ImportImageForCapture_Response {#Controller_ImportImageForCapture_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=602)*
+### Controller_ImportImageForCapture_Response  {#Controller_ImportImageForCapture_Response data-text="Controller_ImportImageForCapture_Response"}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=720)*
 
 
 
@@ -1107,8 +1109,8 @@ conversion and gamma tables.</p>
         </tr>
 </table>
 
-### Controller_IsCaptureSupported_Response {#Controller_IsCaptureSupported_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=593)*
+### Controller_IsCaptureSupported_Response  {#Controller_IsCaptureSupported_Response data-text="Controller_IsCaptureSupported_Response"}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=706)*
 
 
 
@@ -1123,8 +1125,8 @@ conversion and gamma tables.</p>
         </tr>
 </table>
 
-### Controller_ReleaseCapture_Response {#Controller_ReleaseCapture_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=613)*
+### Controller_ReleaseCapture_Response  {#Controller_ReleaseCapture_Response data-text="Controller_ReleaseCapture_Response"}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=738)*
 
 
 
@@ -1132,8 +1134,8 @@ conversion and gamma tables.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Controller_SetMinimumRgb_Response {#Controller_SetMinimumRgb_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=622)*
+### Controller_SetMinimumRgb_Response  {#Controller_SetMinimumRgb_Response data-text="Controller_SetMinimumRgb_Response"}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=749)*
 
 
 
@@ -1141,8 +1143,8 @@ conversion and gamma tables.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Controller_StartCapture_Response {#Controller_StartCapture_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=609)*
+### Controller_StartCapture_Response  {#Controller_StartCapture_Response data-text="Controller_StartCapture_Response"}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=732)*
 
 
 
@@ -1150,8 +1152,8 @@ conversion and gamma tables.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### CursorInfo {#CursorInfo}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=38)*
+### CursorInfo  {#CursorInfo data-text="CursorInfo"}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=36)*
 
 
 
@@ -1180,8 +1182,8 @@ conversion and gamma tables.</p>
         </tr>
 </table>
 
-### DisplayFence {#DisplayFence}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=188)*
+### DisplayFence [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DisplayFence data-text="DisplayFence"}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=186)*
 
 
 
@@ -1207,8 +1209,8 @@ elsewhere (e.g. for ApplyConfig2(), the array is <code>display_ids</code>.)</p>
         </tr>
 </table>
 
-### Frame {#Frame}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=122)*
+### Frame  {#Frame data-text="Frame"}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=120)*
 
 
 
@@ -1244,8 +1246,8 @@ elsewhere (e.g. for ApplyConfig2(), the array is <code>display_ids</code>.)</p>
         </tr>
 </table>
 
-### ImageConfig {#ImageConfig}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=83)*
+### ImageConfig  {#ImageConfig data-text="ImageConfig"}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=81)*
 
 
 
@@ -1281,8 +1283,8 @@ elsewhere (e.g. for ApplyConfig2(), the array is <code>display_ids</code>.)</p>
         </tr>
 </table>
 
-### Info {#Info}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=49)*
+### Info  {#Info data-text="Info"}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=47)*
 
 
 
@@ -1366,8 +1368,8 @@ to actual values reported by the display.</p>
         </tr>
 </table>
 
-### Mode {#Mode}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=21)*
+### Mode  {#Mode data-text="Mode"}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=19)*
 
 
 
@@ -1407,10 +1409,10 @@ to actual values reported by the display.</p>
 
 ## **ENUMS**
 
-### AlphaMode {#AlphaMode}
+### AlphaMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AlphaMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=113)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=111)*
 
 
 
@@ -1429,10 +1431,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### ClientCompositionOpcode {#ClientCompositionOpcode}
+### ClientCompositionOpcode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ClientCompositionOpcode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=131)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=129)*
 
 
 
@@ -1475,10 +1477,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### ConfigResult {#ConfigResult}
+### ConfigResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ConfigResult}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=164)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=162)*
 
 
 
@@ -1505,10 +1507,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Transform {#Transform}
+### Transform [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Transform}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=102)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=100)*
 
 
 
@@ -1547,10 +1549,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### VirtconMode {#VirtconMode}
+### VirtconMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#VirtconMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=14)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=12)*
 
 
 
@@ -1575,8 +1577,8 @@ Type: <code>uint8</code>
 
 ## **UNIONS**
 
-### Controller_ImportImageForCapture_Result {#Controller_ImportImageForCapture_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=602)*
+### Controller_ImportImageForCapture_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_ImportImageForCapture_Result data-text="Controller_ImportImageForCapture_Result"}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=720)*
 
 
 <table>
@@ -1594,8 +1596,8 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### Controller_IsCaptureSupported_Result {#Controller_IsCaptureSupported_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=593)*
+### Controller_IsCaptureSupported_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_IsCaptureSupported_Result data-text="Controller_IsCaptureSupported_Result"}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=706)*
 
 
 <table>
@@ -1613,8 +1615,8 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### Controller_ReleaseCapture_Result {#Controller_ReleaseCapture_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=613)*
+### Controller_ReleaseCapture_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_ReleaseCapture_Result data-text="Controller_ReleaseCapture_Result"}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=738)*
 
 
 <table>
@@ -1632,8 +1634,8 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### Controller_SetMinimumRgb_Result {#Controller_SetMinimumRgb_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=622)*
+### Controller_SetMinimumRgb_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_SetMinimumRgb_Result data-text="Controller_SetMinimumRgb_Result"}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=749)*
 
 
 <table>
@@ -1651,8 +1653,8 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### Controller_StartCapture_Result {#Controller_StartCapture_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=609)*
+### Controller_StartCapture_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_StartCapture_Result data-text="Controller_StartCapture_Result"}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=732)*
 
 
 <table>
@@ -1678,7 +1680,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="APPLY_CONFIG_MAX_DISPLAYS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=199">APPLY_CONFIG_MAX_DISPLAYS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=197">APPLY_CONFIG_MAX_DISPLAYS</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1687,7 +1689,7 @@ Type: <code>uint8</code>
 </td>
         </tr>
     <tr id="APPLY_CONFIG_MAX_SIGNAL_FENCES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=202">APPLY_CONFIG_MAX_SIGNAL_FENCES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=200">APPLY_CONFIG_MAX_SIGNAL_FENCES</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1696,7 +1698,7 @@ Type: <code>uint8</code>
 </td>
         </tr>
     <tr id="IDENTIFIER_MAX_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=46">IDENTIFIER_MAX_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=44">IDENTIFIER_MAX_LEN</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -1704,7 +1706,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="INVALID_DISP_ID">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=12">INVALID_DISP_ID</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=10">INVALID_DISP_ID</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -1712,7 +1714,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="MODE_INTERLACED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=35">MODE_INTERLACED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=33">MODE_INTERLACED</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1720,7 +1722,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="TYPE_CAPTURE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=99">TYPE_CAPTURE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=97">TYPE_CAPTURE</a></td>
             <td>
                     <code>10</code>
                 </td>
@@ -1728,7 +1730,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="TYPE_SIMPLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=97">TYPE_SIMPLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=95">TYPE_SIMPLE</a></td>
             <td>
                     <code>0</code>
                 </td>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.camera.sensor
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## CameraSensor2 {#CameraSensor2}
-*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=111)*
+*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=110)*
 
 <p>Exposes a product-agnostic interface to the camera's sensor.
 Allows clients to get and set sensor constraints, sensor mode,
@@ -25,13 +27,13 @@ ZX_ERR_IO_NOT_PRESENT      - There is no sensor device present or bound.</p>
 
 <p>De-Initializes the sensor.</p>
 
-#### Request
+#### Request {#CameraSensor2.DeInit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#CameraSensor2.DeInit_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -40,13 +42,13 @@ ZX_ERR_IO_NOT_PRESENT      - There is no sensor device present or bound.</p>
 
 <p>Retrieve analog gain value.</p>
 
-#### Request
+#### Request {#CameraSensor2.GetAnalogGain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#CameraSensor2.GetAnalogGain_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -65,13 +67,13 @@ ZX_ERR_IO_NOT_PRESENT      - There is no sensor device present or bound.</p>
 
 <p>Retrieve a vector of available modes.</p>
 
-#### Request
+#### Request {#CameraSensor2.GetAvailableModes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#CameraSensor2.GetAvailableModes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -90,13 +92,13 @@ ZX_ERR_IO_NOT_PRESENT      - There is no sensor device present or bound.</p>
 
 <p>Retrieve digital gain value.</p>
 
-#### Request
+#### Request {#CameraSensor2.GetDigitalGain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#CameraSensor2.GetDigitalGain_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -117,7 +119,7 @@ ZX_ERR_IO_NOT_PRESENT      - There is no sensor device present or bound.</p>
 endpoints for elements not otherwise included.
 Retrieves the specified element. The caller must reference the implementer's ID list.</p>
 
-#### Request
+#### Request {#CameraSensor2.GetExtensionValue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -128,7 +130,7 @@ Retrieves the specified element. The caller must reference the implementer's ID 
         </tr></table>
 
 
-#### Response
+#### Response {#CameraSensor2.GetExtensionValue_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -147,13 +149,13 @@ Retrieves the specified element. The caller must reference the implementer's ID 
 
 <p>Retrieve integration time value.</p>
 
-#### Request
+#### Request {#CameraSensor2.GetIntegrationTime_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#CameraSensor2.GetIntegrationTime_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -173,7 +175,7 @@ Retrieves the specified element. The caller must reference the implementer's ID 
 <p>Retrieve the specified amount of OTP data at the offset and write them to
 the provided vmo.</p>
 
-#### Request
+#### Request {#CameraSensor2.GetOtpData_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -189,7 +191,7 @@ the provided vmo.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#CameraSensor2.GetOtpData_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -208,13 +210,13 @@ the provided vmo.</p>
 
 <p>Retrieve the total size of the data stored in the OTP module.</p>
 
-#### Request
+#### Request {#CameraSensor2.GetOtpSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#CameraSensor2.GetOtpSize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -233,13 +235,13 @@ the provided vmo.</p>
 
 <p>Retrieves the sensor's ID.</p>
 
-#### Request
+#### Request {#CameraSensor2.GetSensorId_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#CameraSensor2.GetSensorId_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -258,13 +260,13 @@ the provided vmo.</p>
 
 <p>Retrieves the test cursor data being used.</p>
 
-#### Request
+#### Request {#CameraSensor2.GetTestCursorData_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#CameraSensor2.GetTestCursorData_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -283,13 +285,13 @@ the provided vmo.</p>
 
 <p>Retrieves the test pattern data being used.</p>
 
-#### Request
+#### Request {#CameraSensor2.GetTestPatternData_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#CameraSensor2.GetTestPatternData_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -315,13 +317,13 @@ the provided vmo.</p>
 5-255        - Reserved
 256-65535    – Manufacturer specific</p>
 
-#### Request
+#### Request {#CameraSensor2.GetTestPatternMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#CameraSensor2.GetTestPatternMode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -340,13 +342,13 @@ the provided vmo.</p>
 
 <p>Initializes the sensor.</p>
 
-#### Request
+#### Request {#CameraSensor2.Init_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#CameraSensor2.Init_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -360,7 +362,7 @@ the provided vmo.</p>
 
 <p>Changes analog gain value.</p>
 
-#### Request
+#### Request {#CameraSensor2.SetAnalogGain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -371,7 +373,7 @@ the provided vmo.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#CameraSensor2.SetAnalogGain_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -390,7 +392,7 @@ the provided vmo.</p>
 
 <p>Changes digital gain value.</p>
 
-#### Request
+#### Request {#CameraSensor2.SetDigitalGain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -401,7 +403,7 @@ the provided vmo.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#CameraSensor2.SetDigitalGain_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -422,7 +424,7 @@ the provided vmo.</p>
 endpoints for elements not otherwise included.
 Changes the specified element. The caller must reference the implementer's ID list.</p>
 
-#### Request
+#### Request {#CameraSensor2.SetExtensionValue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -438,7 +440,7 @@ Changes the specified element. The caller must reference the implementer's ID li
         </tr></table>
 
 
-#### Response
+#### Response {#CameraSensor2.SetExtensionValue_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -457,7 +459,7 @@ Changes the specified element. The caller must reference the implementer's ID li
 
 <p>Changes Integration Time.</p>
 
-#### Request
+#### Request {#CameraSensor2.SetIntegrationTime_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -468,7 +470,7 @@ Changes the specified element. The caller must reference the implementer's ID li
         </tr></table>
 
 
-#### Response
+#### Response {#CameraSensor2.SetIntegrationTime_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -487,7 +489,7 @@ Changes the specified element. The caller must reference the implementer's ID li
 
 <p>Use a specific mode for the initialization sequence.</p>
 
-#### Request
+#### Request {#CameraSensor2.SetMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -498,7 +500,7 @@ Changes the specified element. The caller must reference the implementer's ID li
         </tr></table>
 
 
-#### Response
+#### Response {#CameraSensor2.SetMode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -512,7 +514,7 @@ Changes the specified element. The caller must reference the implementer's ID li
 
 <p>Changes the sensor's cursor-related parameters.</p>
 
-#### Request
+#### Request {#CameraSensor2.SetTestCursorData_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -523,7 +525,7 @@ Changes the specified element. The caller must reference the implementer's ID li
         </tr></table>
 
 
-#### Response
+#### Response {#CameraSensor2.SetTestCursorData_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -537,7 +539,7 @@ Changes the specified element. The caller must reference the implementer's ID li
 
 <p>Changes data used by the test pattern. Only used by certain modes.</p>
 
-#### Request
+#### Request {#CameraSensor2.SetTestPatternData_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -548,7 +550,7 @@ Changes the specified element. The caller must reference the implementer's ID li
         </tr></table>
 
 
-#### Response
+#### Response {#CameraSensor2.SetTestPatternData_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -562,7 +564,7 @@ Changes the specified element. The caller must reference the implementer's ID li
 
 <p>Changes the sensor's test pattern mode.</p>
 
-#### Request
+#### Request {#CameraSensor2.SetTestPatternMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -573,7 +575,7 @@ Changes the specified element. The caller must reference the implementer's ID li
         </tr></table>
 
 
-#### Response
+#### Response {#CameraSensor2.SetTestPatternMode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -588,13 +590,13 @@ Changes the specified element. The caller must reference the implementer's ID li
 <p>Start streaming.
 Is safe to call this if streaming is already started.</p>
 
-#### Request
+#### Request {#CameraSensor2.StartStreaming_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#CameraSensor2.StartStreaming_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -609,13 +611,13 @@ Is safe to call this if streaming is already started.</p>
 <p>Stop streaming.
 It is safe to call this if streaming is already stopped.</p>
 
-#### Request
+#### Request {#CameraSensor2.StopStreaming_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#CameraSensor2.StopStreaming_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -624,13 +626,13 @@ It is safe to call this if streaming is already stopped.</p>
 
 <p>Update the sensor with new parameters.</p>
 
-#### Request
+#### Request {#CameraSensor2.Update_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#CameraSensor2.Update_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -644,8 +646,8 @@ It is safe to call this if streaming is already stopped.</p>
 
 ## **STRUCTS**
 
-### FrameRateInfo {#FrameRateInfo}
-*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=89)*
+### FrameRateInfo  {#FrameRateInfo data-text="FrameRateInfo"}
+*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=87)*
 
 <p>This structure maps the sensor's frame rates to coarse max integration time.</p>
 
@@ -668,8 +670,8 @@ It is safe to call this if streaming is already stopped.</p>
         </tr>
 </table>
 
-### OperatingMode {#OperatingMode}
-*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=58)*
+### OperatingMode  {#OperatingMode data-text="OperatingMode"}
+*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=56)*
 
 <p>A sensor can support several different predefined modes.
 This structure keeps all necessary information about a mode.</p>
@@ -784,8 +786,8 @@ operations carried out on frame data.</p>
         </tr>
 </table>
 
-### ReadoutConfig {#ReadoutConfig}
-*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=46)*
+### ReadoutConfig  {#ReadoutConfig data-text="ReadoutConfig"}
+*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=44)*
 
 
 
@@ -817,8 +819,8 @@ operations carried out on frame data.</p>
         </tr>
 </table>
 
-### SamplingParams {#SamplingParams}
-*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=40)*
+### SamplingParams  {#SamplingParams data-text="SamplingParams"}
+*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=38)*
 
 
 
@@ -851,10 +853,10 @@ operations carried out on frame data.</p>
 
 ## **ENUMS**
 
-### BinningMode {#BinningMode}
+### BinningMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BinningMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=34)*
+*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=32)*
 
 
 
@@ -873,10 +875,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### DynamicRangeMode {#DynamicRangeMode}
+### DynamicRangeMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DynamicRangeMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=29)*
+*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=27)*
 
 
 
@@ -891,10 +893,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### PixelType {#PixelType}
+### PixelType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PixelType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=23)*
+*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=21)*
 
 
 
@@ -919,8 +921,8 @@ Type: <code>uint8</code>
 
 ## **UNIONS**
 
-### ExtensionValueDataType {#ExtensionValueDataType}
-*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=14)*
+### ExtensionValueDataType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ExtensionValueDataType data-text="ExtensionValueDataType"}
+*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=12)*
 
 <p>A type used to distinguish extension parameters.</p>
 
@@ -971,7 +973,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="EXTENSION_VALUE_ARRAY_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=11">EXTENSION_VALUE_ARRAY_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=9">EXTENSION_VALUE_ARRAY_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>

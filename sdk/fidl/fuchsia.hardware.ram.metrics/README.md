@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.ram.metrics
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=53)*
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=51)*
 
 <p>Interface to obtain memory bandwidth usage measurements from hardware
 cycle counters. The interface supports up to 6 hardware counters
@@ -27,13 +29,13 @@ The windowing tool runs in the bootloader and stores results in a sticky registe
 <p>The return on failure is ZX_ERR_NOT_SUPPORTED if the hardware does not support
 reading the sticky register.</p>
 
-#### Request
+#### Request {#Device.GetDdrWindowingResults_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetDdrWindowingResults_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -55,7 +57,7 @@ by the hardware.
 ZX_ERR_SHOULD_WAIT : Too many requests pending. A future request might succeed.
 Other errors indicate internal failure.</p>
 
-#### Request
+#### Request {#Device.MeasureBandwidth_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -66,7 +68,7 @@ Other errors indicate internal failure.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.MeasureBandwidth_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -80,8 +82,8 @@ Other errors indicate internal failure.</p>
 
 ## **STRUCTS**
 
-### BandwidthInfo {#BandwidthInfo}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=29)*
+### BandwidthInfo  {#BandwidthInfo data-text="BandwidthInfo"}
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=27)*
 
 
 
@@ -124,8 +126,8 @@ Other errors indicate internal failure.</p>
         </tr>
 </table>
 
-### BandwidthMeasurementConfig {#BandwidthMeasurementConfig}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=13)*
+### BandwidthMeasurementConfig  {#BandwidthMeasurementConfig data-text="BandwidthMeasurementConfig"}
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=11)*
 
 <p>Configures bus hardware to make one measurement.</p>
 
@@ -150,8 +152,8 @@ Other errors indicate internal failure.</p>
         </tr>
 </table>
 
-### Device_GetDdrWindowingResults_Response {#Device_GetDdrWindowingResults_Response}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=74)*
+### Device_GetDdrWindowingResults_Response  {#Device_GetDdrWindowingResults_Response data-text="Device_GetDdrWindowingResults_Response"}
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=76)*
 
 
 
@@ -166,7 +168,7 @@ Other errors indicate internal failure.</p>
         </tr>
 </table>
 
-### Device_MeasureBandwidth_Response {#Device_MeasureBandwidth_Response}
+### Device_MeasureBandwidth_Response  {#Device_MeasureBandwidth_Response data-text="Device_MeasureBandwidth_Response"}
 *Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=65)*
 
 
@@ -182,8 +184,8 @@ Other errors indicate internal failure.</p>
         </tr>
 </table>
 
-### GrantedCyclesResult {#GrantedCyclesResult}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=23)*
+### GrantedCyclesResult  {#GrantedCyclesResult data-text="GrantedCyclesResult"}
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=21)*
 
 <p>Contains the actual cycles granted to each channel. Not all hardware
 supports all 3 counters. If a counter is not supported the value
@@ -223,8 +225,8 @@ returned is zero.</p>
 
 ## **UNIONS**
 
-### Device_GetDdrWindowingResults_Result {#Device_GetDdrWindowingResults_Result}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=74)*
+### Device_GetDdrWindowingResults_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_GetDdrWindowingResults_Result data-text="Device_GetDdrWindowingResults_Result"}
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=76)*
 
 
 <table>
@@ -242,7 +244,7 @@ returned is zero.</p>
             <td></td>
         </tr></table>
 
-### Device_MeasureBandwidth_Result {#Device_MeasureBandwidth_Result}
+### Device_MeasureBandwidth_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_MeasureBandwidth_Result data-text="Device_MeasureBandwidth_Result"}
 *Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=65)*
 
 
@@ -269,7 +271,7 @@ returned is zero.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_COUNT_CHANNELS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=10">MAX_COUNT_CHANNELS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=8">MAX_COUNT_CHANNELS</a></td>
             <td>
                     <code>8</code>
                 </td>

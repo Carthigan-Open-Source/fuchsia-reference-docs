@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.temperature
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.temperature/temperature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.temperature/temperature.fidl;l=11)*
+*Defined in [fuchsia.hardware.temperature/temperature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.temperature/temperature.fidl;l=9)*
 
 
 ### GetTemperatureCelsius {#Device.GetTemperatureCelsius}
 
 <p>Get the current temperature in degrees Celsius.</p>
 
-#### Request
+#### Request {#Device.GetTemperatureCelsius_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetTemperatureCelsius_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.time.external
@@ -26,13 +28,13 @@ should use the standard libraries provided by their runtime.</p>
 another sample. If the PullSource is not rate limited it may return the
 current monotonic time or earlier.</p>
 
-#### Request
+#### Request {#PullSource.NextPossibleSampleTime_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#PullSource.NextPossibleSampleTime_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -50,13 +52,13 @@ another sample. For example, this can occur if a server requests that the
 source make less frequent requests. In this case, the client should call
 <code>NextSampleTime</code> to retrieve the next time it may request a sample.</p>
 
-#### Request
+#### Request {#PullSource.Sample_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#PullSource.Sample_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -71,7 +73,7 @@ source make less frequent requests. In this case, the client should call
 <p>Notifies the time source of changes to global properties of the device
 that it may use to increase accuracy of time measurements.</p>
 
-#### Request
+#### Request {#PullSource.UpdateDeviceProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -84,7 +86,7 @@ that it may use to increase accuracy of time measurements.</p>
 
 
 ## PushSource {#PushSource}
-*Defined in [fuchsia.time.external/external.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.external/external.fidl;l=54)*
+*Defined in [fuchsia.time.external/external.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.external/external.fidl;l=58)*
 
 <p>A protocol for time sources that produce time samples on a schedule that it
 dictates. A PushSource does not report errors to clients as it is responsible
@@ -97,7 +99,7 @@ expects to successfully produce time samples.</p>
 <p>Notifies the time source of changes to global properties of the device
 that it may use to increase accuracy of time measurements.</p>
 
-#### Request
+#### Request {#PushSource.UpdateDeviceProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -122,13 +124,13 @@ not necessarily trigger sample collection.</p>
 request is active, the channel is closed with a ZX_ERR_BAD_STATE
 epitaph.</p>
 
-#### Request
+#### Request {#PushSource.WatchSample_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#PushSource.WatchSample_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -147,13 +149,13 @@ the last status reported to the client.</p>
 request is active, the channel is closed with a ZX_ERR_BAD_STATE
 epitaph.</p>
 
-#### Request
+#### Request {#PushSource.WatchStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#PushSource.WatchStatus_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -164,7 +166,7 @@ epitaph.</p>
         </tr></table>
 
 ## TimeSource {#TimeSource}
-*Defined in [fuchsia.time.external/external.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.external/external.fidl;l=24)*
+*Defined in [fuchsia.time.external/external.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.external/external.fidl;l=22)*
 
 <p>A protocol which defines common methods for all time sources. Should not be
 implemented directly.</p>
@@ -174,7 +176,7 @@ implemented directly.</p>
 <p>Notifies the time source of changes to global properties of the device
 that it may use to increase accuracy of time measurements.</p>
 
-#### Request
+#### Request {#TimeSource.UpdateDeviceProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -190,7 +192,7 @@ that it may use to increase accuracy of time measurements.</p>
 
 ## **STRUCTS**
 
-### PullSource_Sample_Response {#PullSource_Sample_Response}
+### PullSource_Sample_Response  {#PullSource_Sample_Response data-text="PullSource_Sample_Response"}
 *Defined in [fuchsia.time.external/external.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.external/external.fidl;l=40)*
 
 
@@ -210,10 +212,10 @@ that it may use to increase accuracy of time measurements.</p>
 
 ## **ENUMS**
 
-### Error {#Error}
+### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.time.external/external.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.external/external.fidl;l=117)*
+*Defined in [fuchsia.time.external/external.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.external/external.fidl;l=125)*
 
 <p>Enum of reasons why producing a time sample failed.</p>
 
@@ -267,10 +269,10 @@ another request.</p>
 </td>
         </tr></table>
 
-### Status {#Status}
+### Status [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Status}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.time.external/external.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.external/external.fidl;l=94)*
+*Defined in [fuchsia.time.external/external.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.external/external.fidl;l=102)*
 
 <p>Enum of states a PullSource may be in.</p>
 
@@ -322,10 +324,10 @@ such as IO, FIDL, or memory allocation.</p>
 
 ## **TABLES**
 
-### Properties {#Properties}
+### Properties  {#Properties data-text="Properties"}
 
 
-*Defined in [fuchsia.time.external/external.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.external/external.fidl;l=143)*
+*Defined in [fuchsia.time.external/external.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.external/external.fidl;l=151)*
 
 <p>Device global properties a time source may use to help it sample time.</p>
 
@@ -334,10 +336,10 @@ such as IO, FIDL, or memory allocation.</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### TimeSample {#TimeSample}
+### TimeSample  {#TimeSample data-text="TimeSample"}
 
 
-*Defined in [fuchsia.time.external/external.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.external/external.fidl;l=83)*
+*Defined in [fuchsia.time.external/external.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.external/external.fidl;l=91)*
 
 <p>A correspondence pair that describes a UTC time and the monotonic time at
 which the time was measured.</p>
@@ -376,7 +378,7 @@ Must always be provided.</p>
 
 ## **UNIONS**
 
-### PullSource_Sample_Result {#PullSource_Sample_Result}
+### PullSource_Sample_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PullSource_Sample_Result data-text="PullSource_Sample_Result"}
 *Defined in [fuchsia.time.external/external.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.external/external.fidl;l=40)*
 
 

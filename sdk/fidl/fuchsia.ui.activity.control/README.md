@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.activity.control
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Control {#Control}
-*Defined in [fuchsia.ui.activity.control/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity.control/control.fidl;l=22)*
+*Defined in [fuchsia.ui.activity.control/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity.control/control.fidl;l=20)*
 
 <p>The Control protocol can be used to override the activity state of the
 Activity Service (fuchsia.ui.activity).</p>
@@ -25,7 +27,7 @@ be notified of the new state.</p>
 <p>Typically, state transitions should occur minutes apart (e.g.
 transition from ACTIVE to IDLE after 15 minutes of inactivity).</p>
 
-#### Request
+#### Request {#Control.SetState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

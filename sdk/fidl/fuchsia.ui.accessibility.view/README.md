@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ui.accessibility.view
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Registry {#Registry}
-*Defined in [fuchsia.ui.accessibility.view/accessibility_view_registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.accessibility.view/accessibility_view_registry.fidl;l=13)*
+*Defined in [fuchsia.ui.accessibility.view/accessibility_view_registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.accessibility.view/accessibility_view_registry.fidl;l=11)*
 
 <p>Registry allows a privileged client to create an accessibility ViewHolder
 as a child of the root view in the scene graph.</p>
@@ -36,7 +38,7 @@ Session.</p>
 <li>ZX_ERR_PEER_CLOSED, if Scenic fails creating the accessibility <code>ViewHolder</code>.</li>
 </ul>
 
-#### Request
+#### Request {#Registry.CreateAccessibilityViewHolder_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -52,7 +54,7 @@ Session.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Registry.CreateAccessibilityViewHolder_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

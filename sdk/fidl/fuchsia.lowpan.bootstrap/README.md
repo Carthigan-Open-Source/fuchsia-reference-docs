@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.lowpan.bootstrap
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Thread {#Thread}
-*Defined in [fuchsia.lowpan.bootstrap/thread.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.bootstrap/thread.fidl;l=14)*
+*Defined in [fuchsia.lowpan.bootstrap/thread.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.bootstrap/thread.fidl;l=12)*
 
 <p>Protocol to allow components to provide initial configuration data derived from
 an existing Thread implementation to ensure continuity of the Thread network and
@@ -43,7 +45,7 @@ Keys are simply decimal representation of uint16_t keys in double quotes.</p>
 completion of this call. The channel will be closed if importing
 settings fail.</p>
 
-#### Request
+#### Request {#Thread.ImportSettings_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -54,7 +56,7 @@ settings fail.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Thread.ImportSettings_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.bluetooth.snoop
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Snoop {#Snoop}
-*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl;l=50)*
+*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl;l=48)*
 
 <p>Interface to receive packets recorded as received or transmitted for a Bluetooth host.
 Packets are received by the client as datagrams through the fidl channel as <code>OnPacket</code>
@@ -19,7 +21,7 @@ events.</p>
 
 
 
-#### Response
+#### Response {#Snoop.OnPacket_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -48,7 +50,7 @@ If <code>host_device</code> is absent, the client is sent events from all host d
 always return an error.
 <code>host_device</code> values that are not recognized by the server return an error.</p>
 
-#### Request
+#### Request {#Snoop.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -64,7 +66,7 @@ always return an error.
         </tr></table>
 
 
-#### Response
+#### Response {#Snoop.Start_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -78,8 +80,8 @@ always return an error.
 
 ## **STRUCTS**
 
-### SnoopPacket {#SnoopPacket}
-*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl;l=33)*
+### SnoopPacket  {#SnoopPacket data-text="SnoopPacket"}
+*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl;l=31)*
 
 
 
@@ -127,8 +129,8 @@ by the host system.</p>
         </tr>
 </table>
 
-### Timestamp {#Timestamp}
-*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl;l=12)*
+### Timestamp  {#Timestamp data-text="Timestamp"}
+*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl;l=10)*
 
 <p>Timestamp represents the number of seconds and nanoseconds since the Unix epoch.</p>
 
@@ -160,10 +162,10 @@ A client or server should reject such data as malformed.</p>
 
 ## **ENUMS**
 
-### PacketType {#PacketType}
+### PacketType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PacketType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl;l=24)*
+*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl;l=22)*
 
 <p>Messages coming through the Host Controller Interface can be one of three types.</p>
 

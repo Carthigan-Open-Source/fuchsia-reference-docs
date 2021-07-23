@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.goldfish.pipe
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## GoldfishPipe {#GoldfishPipe}
-*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=68)*
+*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=67)*
 
 <p>This interface can be used to establish a goldfish pipe connection. The
 client is responsible for managing the command structure associated with
@@ -18,7 +20,7 @@ not cleaned up properly.</p>
 
 <p>Create a sysmem connection - used to implement fuchsia.hardware.sysmem.</p>
 
-#### Request
+#### Request {#GoldfishPipe.ConnectSysmem_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -29,7 +31,7 @@ not cleaned up properly.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#GoldfishPipe.ConnectSysmem_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -45,13 +47,13 @@ not cleaned up properly.</p>
 used for all subsequent commands. The memory that will be used as
 command structure is returned in |vmo|.</p>
 
-#### Request
+#### Request {#GoldfishPipe.Create_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#GoldfishPipe.Create_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -75,7 +77,7 @@ command structure is returned in |vmo|.</p>
 
 <p>Destroy a previously created pipe connection.</p>
 
-#### Request
+#### Request {#GoldfishPipe.Destroy_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -91,7 +93,7 @@ command structure is returned in |vmo|.</p>
 
 <p>Execute pipe command stored in associated command structure.</p>
 
-#### Request
+#### Request {#GoldfishPipe.Exec_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -107,13 +109,13 @@ command structure is returned in |vmo|.</p>
 
 <p>Get BTI that can be used create IO buffers for read/write commands.</p>
 
-#### Request
+#### Request {#GoldfishPipe.GetBti_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#GoldfishPipe.GetBti_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -136,7 +138,7 @@ command structure to be a associated with the pipe. The command
 structure must contain {.cmd = OPEN, .id = id} at the time this
 request is issued.</p>
 
-#### Request
+#### Request {#GoldfishPipe.Open_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -152,7 +154,7 @@ request is issued.</p>
 
 <p>Register a sysmem heap.</p>
 
-#### Request
+#### Request {#GoldfishPipe.RegisterSysmemHeap_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -168,7 +170,7 @@ request is issued.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#GoldfishPipe.RegisterSysmemHeap_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -187,7 +189,7 @@ exists.</p>
 if existing events on <code>pipe_event</code> cannot be transferred to the call.
 Otherwise returns <code>ZX_OK</code>.</p>
 
-#### Request
+#### Request {#GoldfishPipe.SetEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -203,7 +205,7 @@ Otherwise returns <code>ZX_OK</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#GoldfishPipe.SetEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -217,8 +219,8 @@ Otherwise returns <code>ZX_OK</code>.</p>
 
 ## **STRUCTS**
 
-### PipeCmdBuffer {#PipeCmdBuffer}
-*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=54)*
+### PipeCmdBuffer  {#PipeCmdBuffer data-text="PipeCmdBuffer"}
+*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=52)*
 
 <p>Pipe command structure used for all commands.
 Note: This structure is known to both the virtual device and driver.</p>
@@ -263,8 +265,8 @@ Note: This structure is known to both the virtual device and driver.</p>
         </tr>
 </table>
 
-### PipeCmdReadWriteParams {#PipeCmdReadWriteParams}
-*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=43)*
+### PipeCmdReadWriteParams  {#PipeCmdReadWriteParams data-text="PipeCmdReadWriteParams"}
+*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=41)*
 
 <p>Additional command parameters used for read/write commands.
 Note: This structure is known to both the virtual device and driver.</p>
@@ -313,10 +315,10 @@ Note: This structure is known to both the virtual device and driver.</p>
 
 ## **ENUMS**
 
-### PipeCmdCode {#PipeCmdCode}
+### PipeCmdCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PipeCmdCode}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=14)*
+*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=12)*
 
 <p>Codes for supported pipe commands.</p>
 
@@ -356,10 +358,10 @@ Type: <code>int32</code>
             <td></td>
         </tr></table>
 
-### PipeError {#PipeError}
+### PipeError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PipeError}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=33)*
+*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=31)*
 
 <p>Pipe command errors. 0 is success.</p>
 
@@ -383,10 +385,10 @@ Type: <code>int32</code>
             <td></td>
         </tr></table>
 
-### PipeWakeFlag {#PipeWakeFlag}
+### PipeWakeFlag [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PipeWakeFlag}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=26)*
+*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=24)*
 
 <p>Pipe device wake flags.</p>
 
@@ -418,7 +420,7 @@ Type: <code>int32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_BUFFERS_PER_COMMAND">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=11">MAX_BUFFERS_PER_COMMAND</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=9">MAX_BUFFERS_PER_COMMAND</a></td>
             <td>
                     <code>336</code>
                 </td>

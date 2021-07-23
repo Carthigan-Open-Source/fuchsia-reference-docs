@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.power.manager
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## DriverManagerRegistration {#DriverManagerRegistration}
-*Defined in [fuchsia.power.manager/register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.manager/register.fidl;l=23)*
+*Defined in [fuchsia.power.manager/register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.manager/register.fidl;l=21)*
 
 <p>Protocol for the Driver Manager to register the required protocol instances with the
 Power Manager.</p>
@@ -30,7 +32,7 @@ Driver Manager.</li>
 failed.</li>
 </ul>
 
-#### Request
+#### Request {#DriverManagerRegistration.Register_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -46,7 +48,7 @@ failed.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#DriverManagerRegistration.Register_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -60,7 +62,7 @@ failed.</li>
 
 ## **STRUCTS**
 
-### DriverManagerRegistration_Register_Response {#DriverManagerRegistration_Register_Response}
+### DriverManagerRegistration_Register_Response  {#DriverManagerRegistration_Register_Response data-text="DriverManagerRegistration_Register_Response"}
 *Defined in [fuchsia.power.manager/register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.manager/register.fidl;l=48)*
 
 
@@ -73,10 +75,10 @@ failed.</li>
 
 ## **ENUMS**
 
-### RegistrationError {#RegistrationError}
+### RegistrationError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RegistrationError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power.manager/register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.manager/register.fidl;l=12)*
+*Defined in [fuchsia.power.manager/register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.manager/register.fidl;l=10)*
 
 <p>Error codes for the DriverManagerRegistration protocol.</p>
 
@@ -100,7 +102,7 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### DriverManagerRegistration_Register_Result {#DriverManagerRegistration_Register_Result}
+### DriverManagerRegistration_Register_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DriverManagerRegistration_Register_Result data-text="DriverManagerRegistration_Register_Result"}
 *Defined in [fuchsia.power.manager/register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.manager/register.fidl;l=48)*
 
 

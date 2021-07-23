@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.mediacodec
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## CodecFactory {#CodecFactory}
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=286)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=284)*
 
 <p>CodecFactory</p>
 <p>The purpose of the media::CodecFactory interface is to create
@@ -58,7 +60,7 @@ bits on either end of the eventpair or its peer.</p>
 have ZX_RIGHT_DUPLICATE (and must have ZX_RIGHT_TRANSFER to transfer
 without causing CodecFactory channel failure).</p>
 
-#### Request
+#### Request {#CodecFactory.AttachLifetimeTracking_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -88,7 +90,7 @@ CreateDecoder_Params params;
 CreateDecoder(params, decoder_request);</p>
 <p>See use_media_decoder code for more detail.</p>
 
-#### Request
+#### Request {#CodecFactory.CreateDecoder_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -117,7 +119,7 @@ status here because finding the Codec is allowed to be fully async, so
 we don't necessarily yet know on return from this method which Codec
 will be selected, if any.</p>
 
-#### Request
+#### Request {#CodecFactory.CreateEncoder_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -144,7 +146,7 @@ main CodecFactory connects to the driver-local CodecFactory.</p>
 
 
 
-#### Response
+#### Response {#CodecFactory.OnCodecList_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -158,8 +160,8 @@ main CodecFactory connects to the driver-local CodecFactory.</p>
 
 ## **STRUCTS**
 
-### CodecDescription {#CodecDescription}
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=248)*
+### CodecDescription  {#CodecDescription data-text="CodecDescription"}
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=246)*
 
 
 
@@ -233,10 +235,10 @@ must override the default.</p>
 
 ## **ENUMS**
 
-### CodecType {#CodecType}
+### CodecType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CodecType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=240)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=238)*
 
 
 
@@ -251,10 +253,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SecureMemoryMode {#SecureMemoryMode}
+### SecureMemoryMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SecureMemoryMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=24)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=22)*
 
 <p>Whether buffers need to be secure.  If not specified, the default is OFF.</p>
 <p>This enum may have additional values added later; code handling this type
@@ -278,10 +280,10 @@ warnings/errors when a new value is added.</p>
 
 ## **TABLES**
 
-### CreateDecoder_Params {#CreateDecoder_Params}
+### CreateDecoder_Params  {#CreateDecoder_Params data-text="CreateDecoder_Params"}
 
 
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=31)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=29)*
 
 
 
@@ -491,10 +493,10 @@ builds may lack a SW-based decoder for some formats.  See also
 </td>
         </tr></table>
 
-### CreateEncoder_Params {#CreateEncoder_Params}
+### CreateEncoder_Params  {#CreateEncoder_Params data-text="CreateEncoder_Params"}
 
 
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=225)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=223)*
 
 <p>Parameters used to request an encoder.</p>
 
@@ -533,7 +535,7 @@ format details for the encoder to use when reading buffers.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CODEC_FACTORY_CODEC_LIST_SIZE_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=276">CODEC_FACTORY_CODEC_LIST_SIZE_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=274">CODEC_FACTORY_CODEC_LIST_SIZE_MAX</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -542,7 +544,7 @@ format details for the encoder to use when reading buffers.</p>
 </td>
         </tr>
     <tr id="CODEC_FACTORY_LIFETIME_TRACKING_EVENTPAIR_PER_CREATE_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=273">CODEC_FACTORY_LIFETIME_TRACKING_EVENTPAIR_PER_CREATE_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=271">CODEC_FACTORY_LIFETIME_TRACKING_EVENTPAIR_PER_CREATE_MAX</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -553,7 +555,7 @@ the server end.</p>
 </td>
         </tr>
     <tr id="CODEC_FACTORY_MAX_MIME_TYPE_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=246">CODEC_FACTORY_MAX_MIME_TYPE_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=244">CODEC_FACTORY_MAX_MIME_TYPE_LENGTH</a></td>
             <td>
                     <code>256</code>
                 </td>

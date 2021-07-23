@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.ultrasound
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Factory {#Factory}
-*Defined in [fuchsia.ultrasound/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ultrasound/factory.fidl;l=12)*
+*Defined in [fuchsia.ultrasound/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ultrasound/factory.fidl;l=10)*
 
 
 ### CreateCapturer {#Factory.CreateCapturer}
@@ -36,7 +38,7 @@ configurable, but instead returned from <code>CreateCapturer</code>.</p>
 </li>
 </ul>
 
-#### Request
+#### Request {#Factory.CreateCapturer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -47,7 +49,7 @@ configurable, but instead returned from <code>CreateCapturer</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Factory.CreateCapturer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -89,7 +91,7 @@ configurable, but instead returned from <code>CreateRenderer</code>.</p>
 </li>
 </ul>
 
-#### Request
+#### Request {#Factory.CreateRenderer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -100,7 +102,7 @@ configurable, but instead returned from <code>CreateRenderer</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Factory.CreateRenderer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.serial
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=59)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=57)*
 
 <p>Legacy synchronous device interface.
 New drivers should implement NewDevice instead.</p>
@@ -15,13 +17,13 @@ New drivers should implement NewDevice instead.</p>
 
 <p>Lookup what type of serial device this is.</p>
 
-#### Request
+#### Request {#Device.GetClass_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetClass_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -35,7 +37,7 @@ New drivers should implement NewDevice instead.</p>
 
 <p>Set the configuration of this serial device.</p>
 
-#### Request
+#### Request {#Device.SetConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -46,7 +48,7 @@ New drivers should implement NewDevice instead.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.SetConfig_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -57,7 +59,7 @@ New drivers should implement NewDevice instead.</p>
         </tr></table>
 
 ## NewDevice {#NewDevice}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=70)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=74)*
 
 <p>FIDL device utilizing the new asynchronous serial driver
 instead of the synchronous FDIO-backed read/write interface.
@@ -67,13 +69,13 @@ New drivers should implement this instead of the Device interface above.</p>
 
 <p>Lookup what type of serial device this is.</p>
 
-#### Request
+#### Request {#NewDevice.GetClass_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NewDevice.GetClass_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -87,13 +89,13 @@ New drivers should implement this instead of the Device interface above.</p>
 
 <p>Reads data from the serial port</p>
 
-#### Request
+#### Request {#NewDevice.Read_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NewDevice.Read_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -107,7 +109,7 @@ New drivers should implement this instead of the Device interface above.</p>
 
 <p>Set the configuration of this serial device.</p>
 
-#### Request
+#### Request {#NewDevice.SetConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -118,7 +120,7 @@ New drivers should implement this instead of the Device interface above.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#NewDevice.SetConfig_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -132,7 +134,7 @@ New drivers should implement this instead of the Device interface above.</p>
 
 <p>Writes data to the serial port</p>
 
-#### Request
+#### Request {#NewDevice.Write_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -143,7 +145,7 @@ New drivers should implement this instead of the Device interface above.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#NewDevice.Write_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -154,13 +156,13 @@ New drivers should implement this instead of the Device interface above.</p>
         </tr></table>
 
 ## NewDeviceProxy {#NewDeviceProxy}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=81)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=89)*
 
 
 ### GetChannel {#NewDeviceProxy.GetChannel}
 
 
-#### Request
+#### Request {#NewDeviceProxy.GetChannel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -173,7 +175,7 @@ New drivers should implement this instead of the Device interface above.</p>
 
 
 ## Serial {#Serial}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=52)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=51)*
 
 <p>High level serial protocol for use by client drivers.
 When used with the platform device protocol, &quot;port&quot; will be relative to
@@ -184,7 +186,7 @@ list of serial ports.</p>
 
 <p>Configures the given serial port.</p>
 
-#### Request
+#### Request {#Serial.Config_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -200,7 +202,7 @@ list of serial ports.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Serial.Config_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -213,13 +215,13 @@ list of serial ports.</p>
 ### GetInfo {#Serial.GetInfo}
 
 
-#### Request
+#### Request {#Serial.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Serial.GetInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -239,13 +241,13 @@ list of serial ports.</p>
 <p>Returns a socket that can be used for reading and writing data
 from the given serial port.</p>
 
-#### Request
+#### Request {#Serial.OpenSocket_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Serial.OpenSocket_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -264,8 +266,8 @@ from the given serial port.</p>
 
 ## **STRUCTS**
 
-### Config {#Config}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=49)*
+### Config  {#Config data-text="Config"}
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=47)*
 
 
 
@@ -308,8 +310,8 @@ from the given serial port.</p>
         </tr>
 </table>
 
-### NewDevice_Read_Response {#NewDevice_Read_Response}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=74)*
+### NewDevice_Read_Response  {#NewDevice_Read_Response data-text="NewDevice_Read_Response"}
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=78)*
 
 
 
@@ -324,8 +326,8 @@ from the given serial port.</p>
         </tr>
 </table>
 
-### NewDevice_Write_Response {#NewDevice_Write_Response}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=77)*
+### NewDevice_Write_Response  {#NewDevice_Write_Response data-text="NewDevice_Write_Response"}
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=85)*
 
 
 
@@ -333,8 +335,8 @@ from the given serial port.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SerialPortInfo {#SerialPortInfo}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=38)*
+### SerialPortInfo  {#SerialPortInfo data-text="SerialPortInfo"}
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=36)*
 
 
 
@@ -370,10 +372,10 @@ or zero if not applicable.</p>
 
 ## **ENUMS**
 
-### CharacterWidth {#CharacterWidth}
+### CharacterWidth [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CharacterWidth}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=22)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=20)*
 
 <p>Number of bits per character</p>
 
@@ -397,10 +399,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### Class {#Class}
+### Class [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Class}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=11)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=9)*
 
 <p>Description of what type of serial device this is</p>
 
@@ -427,10 +429,10 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
-### FlowControl {#FlowControl}
+### FlowControl [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlowControl}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=43)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=41)*
 
 <p>What flow control mechanism to use</p>
 
@@ -447,10 +449,10 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
-### Parity {#Parity}
+### Parity [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Parity}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=36)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=34)*
 
 <p>Which parity computation to use, if any.</p>
 
@@ -470,10 +472,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### StopWidth {#StopWidth}
+### StopWidth [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StopWidth}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=30)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=28)*
 
 <p>Number of stop bits</p>
 
@@ -495,8 +497,8 @@ Type: <code>uint8</code>
 
 ## **UNIONS**
 
-### NewDevice_Read_Result {#NewDevice_Read_Result}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=74)*
+### NewDevice_Read_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#NewDevice_Read_Result data-text="NewDevice_Read_Result"}
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=78)*
 
 
 <table>
@@ -514,8 +516,8 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### NewDevice_Write_Result {#NewDevice_Write_Result}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=77)*
+### NewDevice_Write_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#NewDevice_Write_Result data-text="NewDevice_Write_Result"}
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=85)*
 
 
 <table>
@@ -541,7 +543,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="SERIAL_DATA_BITS_5">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=13">SERIAL_DATA_BITS_5</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=11">SERIAL_DATA_BITS_5</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -549,7 +551,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_DATA_BITS_6">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=14">SERIAL_DATA_BITS_6</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=12">SERIAL_DATA_BITS_6</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -557,7 +559,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_DATA_BITS_7">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=15">SERIAL_DATA_BITS_7</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=13">SERIAL_DATA_BITS_7</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -565,7 +567,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_DATA_BITS_8">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=16">SERIAL_DATA_BITS_8</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=14">SERIAL_DATA_BITS_8</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -573,7 +575,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_DATA_BITS_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=17">SERIAL_DATA_BITS_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=15">SERIAL_DATA_BITS_MASK</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -581,7 +583,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_FLOW_CTRL_CTS_RTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=32">SERIAL_FLOW_CTRL_CTS_RTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=30">SERIAL_FLOW_CTRL_CTS_RTS</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -589,7 +591,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_FLOW_CTRL_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=33">SERIAL_FLOW_CTRL_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=31">SERIAL_FLOW_CTRL_MASK</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -597,7 +599,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_FLOW_CTRL_NONE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=31">SERIAL_FLOW_CTRL_NONE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=29">SERIAL_FLOW_CTRL_NONE</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -605,7 +607,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_PARITY_EVEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=26">SERIAL_PARITY_EVEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=24">SERIAL_PARITY_EVEN</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -613,7 +615,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_PARITY_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=28">SERIAL_PARITY_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=26">SERIAL_PARITY_MASK</a></td>
             <td>
                     <code>24</code>
                 </td>
@@ -621,7 +623,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_PARITY_NONE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=25">SERIAL_PARITY_NONE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=23">SERIAL_PARITY_NONE</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -629,7 +631,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_PARITY_ODD">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=27">SERIAL_PARITY_ODD</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=25">SERIAL_PARITY_ODD</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -637,7 +639,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_SET_BAUD_RATE_ONLY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=36">SERIAL_SET_BAUD_RATE_ONLY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=34">SERIAL_SET_BAUD_RATE_ONLY</a></td>
             <td>
                     <code>2147483648</code>
                 </td>
@@ -645,7 +647,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_STOP_BITS_1">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=20">SERIAL_STOP_BITS_1</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=18">SERIAL_STOP_BITS_1</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -653,7 +655,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_STOP_BITS_2">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=21">SERIAL_STOP_BITS_2</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=19">SERIAL_STOP_BITS_2</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -661,7 +663,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_STOP_BITS_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=22">SERIAL_STOP_BITS_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=20">SERIAL_STOP_BITS_MASK</a></td>
             <td>
                     <code>4</code>
                 </td>

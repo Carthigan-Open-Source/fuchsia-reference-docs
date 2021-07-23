@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.vreg
@@ -6,19 +8,19 @@
 ## **PROTOCOLS**
 
 ## Vreg {#Vreg}
-*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.vreg/vreg.fidl;l=29)*
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.vreg/vreg.fidl;l=28)*
 
 
 ### GetRegulatorParams {#Vreg.GetRegulatorParams}
 
 
-#### Request
+#### Request {#Vreg.GetRegulatorParams_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Vreg.GetRegulatorParams_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -31,13 +33,13 @@
 ### GetVoltageStep {#Vreg.GetVoltageStep}
 
 
-#### Request
+#### Request {#Vreg.GetVoltageStep_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Vreg.GetVoltageStep_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -50,7 +52,7 @@
 ### SetVoltageStep {#Vreg.SetVoltageStep}
 
 
-#### Request
+#### Request {#Vreg.SetVoltageStep_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -61,7 +63,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Vreg.SetVoltageStep_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -75,8 +77,8 @@
 
 ## **STRUCTS**
 
-### VregParams {#VregParams}
-*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.vreg/vreg.fidl;l=17)*
+### VregParams  {#VregParams data-text="VregParams"}
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.vreg/vreg.fidl;l=15)*
 
 
 

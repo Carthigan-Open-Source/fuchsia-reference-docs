@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.io2
@@ -7,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## AdvisoryLocking {#AdvisoryLocking}
-*Defined in [fuchsia.io2/locking.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/locking.fidl;l=22)*
+*Defined in [fuchsia.io2/locking.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/locking.fidl;l=20)*
 
 <p>Advisory locking protocol.</p>
 <p>This protocol is intended to be composed into the |File| protocol to
@@ -43,7 +45,7 @@ example, another connection might hold a conflicting lock type.</li>
 to acquire the given type of lock.</li>
 </ul>
 
-#### Request
+#### Request {#AdvisoryLocking.AdvisoryLock_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -54,7 +56,7 @@ to acquire the given type of lock.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#AdvisoryLocking.AdvisoryLock_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -65,7 +67,7 @@ to acquire the given type of lock.</li>
         </tr></table>
 
 ## Debuglog {#Debuglog}
-*Defined in [fuchsia.io2/debuglog.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/debuglog.fidl;l=13)*
+*Defined in [fuchsia.io2/debuglog.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/debuglog.fidl;l=11)*
 
 <p>A node for interacting with the kernel debug log.
 It may be manipulated via the debuglog object returned from
@@ -81,7 +83,7 @@ by the server upon processing this operation.</p>
 to calling <code>Close</code> without monitoring the status epitaph.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Debuglog.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -105,7 +107,7 @@ using <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlag
 associated error.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Debuglog.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -116,7 +118,7 @@ associated error.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Debuglog.Describe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -140,7 +142,7 @@ should not return more than necessary.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
 
-#### Request
+#### Request {#Debuglog.GetAttributes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -151,7 +153,7 @@ should not return more than necessary.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Debuglog.GetAttributes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -168,13 +170,13 @@ a later point in time.</p>
 <p>This method does not require any rights. Note that the token identifies
 the connection, hence carries the rights information on this connection.</p>
 
-#### Request
+#### Request {#Debuglog.GetToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Debuglog.GetToken_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -198,7 +200,7 @@ always manifested as an epitaph.</p>
 
 
 
-#### Response
+#### Response {#Debuglog.OnConnectionInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -222,7 +224,7 @@ corresponding client end right away.</li>
 <p>For files, the cloned connection and the original connection have
 independent seek offsets.</p>
 
-#### Request
+#### Request {#Debuglog.Reopen_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -249,13 +251,13 @@ is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
 between operations.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Debuglog.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Debuglog.Sync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -274,7 +276,7 @@ the intent to update the corresponding attribute.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
 
-#### Request
+#### Request {#Debuglog.UpdateAttributes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -285,7 +287,7 @@ the intent to update the corresponding attribute.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Debuglog.UpdateAttributes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -296,7 +298,7 @@ the intent to update the corresponding attribute.</li>
         </tr></table>
 
 ## Directory {#Directory}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=11)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=9)*
 
 <p>A <a class='link' href='#Node'>Node</a> that is capable of containing other nodes.</p>
 
@@ -338,7 +340,7 @@ what is allowed.</li>
 <li>error <code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid.</li>
 </ul>
 
-#### Request
+#### Request {#Directory.AddInotifyFilter_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -364,7 +366,7 @@ what is allowed.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Directory.AddInotifyFilter_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -379,7 +381,7 @@ by the server upon processing this operation.</p>
 to calling <code>Close</code> without monitoring the status epitaph.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Directory.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -403,7 +405,7 @@ using <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlag
 associated error.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Directory.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -414,7 +416,7 @@ associated error.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Directory.Describe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -431,7 +433,7 @@ starting at seek offset 0.</p>
 <p>This method requires the <a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a> right. If this right is
 absent, <code>iterator</code> will be closed with a <code>ZX_ERR_ACCESS_DENIED</code> epitaph.</p>
 
-#### Request
+#### Request {#Directory.Enumerate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -462,7 +464,7 @@ should not return more than necessary.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
 
-#### Request
+#### Request {#Directory.GetAttributes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -473,7 +475,7 @@ should not return more than necessary.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Directory.GetAttributes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -490,13 +492,13 @@ a later point in time.</p>
 <p>This method does not require any rights. Note that the token identifies
 the connection, hence carries the rights information on this connection.</p>
 
-#### Request
+#### Request {#Directory.GetToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Directory.GetToken_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -530,7 +532,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 </li>
 </ul>
 
-#### Request
+#### Request {#Directory.Link_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -551,7 +553,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Directory.Link_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -575,7 +577,7 @@ always manifested as an epitaph.</p>
 
 
 
-#### Response
+#### Response {#Directory.OnConnectionInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -616,7 +618,7 @@ what is allowed.</li>
 <li>error <code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid.</li>
 </ul>
 
-#### Request
+#### Request {#Directory.Open_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -663,7 +665,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 </li>
 </ul>
 
-#### Request
+#### Request {#Directory.Rename_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -684,7 +686,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Directory.Rename_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -708,7 +710,7 @@ corresponding client end right away.</li>
 <p>For files, the cloned connection and the original connection have
 independent seek offsets.</p>
 
-#### Request
+#### Request {#Directory.Reopen_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -735,13 +737,13 @@ is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
 between operations.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Directory.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Directory.Sync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -777,7 +779,7 @@ directory was found.</li>
 <li><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></li>
 </ul>
 
-#### Request
+#### Request {#Directory.Unlink_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -788,7 +790,7 @@ directory was found.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Directory.Unlink_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -801,7 +803,7 @@ directory was found.</li>
 ### Unlink2 {#Directory.Unlink2}
 
 
-#### Request
+#### Request {#Directory.Unlink2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -817,7 +819,7 @@ directory was found.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Directory.Unlink2_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -836,7 +838,7 @@ the intent to update the corresponding attribute.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
 
-#### Request
+#### Request {#Directory.UpdateAttributes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -847,7 +849,7 @@ the intent to update the corresponding attribute.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Directory.UpdateAttributes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -865,7 +867,7 @@ removed on the server end of the <code>watcher</code> channel.</p>
 <p>This method requires the <a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a> right. If this right is
 absent, <code>watcher</code> will be closed with a <code>ZX_ERR_ACCESS_DENIED</code> epitaph.</p>
 
-#### Request
+#### Request {#Directory.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -888,7 +890,7 @@ absent, <code>watcher</code> will be closed with a <code>ZX_ERR_ACCESS_DENIED</c
 
 
 ## DirectoryIterator {#DirectoryIterator}
-*Defined in [fuchsia.io2/directory-iterator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-iterator.fidl;l=10)*
+*Defined in [fuchsia.io2/directory-iterator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-iterator.fidl;l=8)*
 
 
 ### GetNext {#DirectoryIterator.GetNext}
@@ -904,13 +906,13 @@ will be empty.</p>
 <p>This method does not require any rights, as the rights are checked
 in the <a class='link' href='#Directory.Enumerate'>Directory.Enumerate</a> call.</p>
 
-#### Request
+#### Request {#DirectoryIterator.GetNext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DirectoryIterator.GetNext_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -921,7 +923,7 @@ in the <a class='link' href='#Directory.Enumerate'>Directory.Enumerate</a> call.
         </tr></table>
 
 ## DirectoryWatcher {#DirectoryWatcher}
-*Defined in [fuchsia.io2/directory-watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-watcher.fidl;l=12)*
+*Defined in [fuchsia.io2/directory-watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-watcher.fidl;l=10)*
 
 <p>DirectoryWatcher transmits messages from a filesystem server about
 events happening in the filesystem. Clients can register new watchers
@@ -943,13 +945,13 @@ with a <code>ZX_ERR_UNAVAILABLE</code> epitaph.
 When the filesystem server is dying, this connection will be closed
 with a <code>ZX_ERR_PEER_CLOSED</code> epitaph.</p>
 
-#### Request
+#### Request {#DirectoryWatcher.GetNext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DirectoryWatcher.GetNext_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -960,7 +962,7 @@ with a <code>ZX_ERR_PEER_CLOSED</code> epitaph.</p>
         </tr></table>
 
 ## File {#File}
-*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=22)*
+*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=20)*
 
 <p>A <a class='link' href='#Node'>Node</a> which contains a sequence of bytes of definite
 length.</p>
@@ -989,7 +991,7 @@ example, another connection might hold a conflicting lock type.</li>
 to acquire the given type of lock.</li>
 </ul>
 
-#### Request
+#### Request {#File.AdvisoryLock_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1000,7 +1002,7 @@ to acquire the given type of lock.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#File.AdvisoryLock_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1020,7 +1022,7 @@ by the server upon processing this operation.</p>
 to calling <code>Close</code> without monitoring the status epitaph.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#File.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -1044,7 +1046,7 @@ using <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlag
 associated error.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#File.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1055,7 +1057,7 @@ associated error.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#File.Describe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1079,7 +1081,7 @@ should not return more than necessary.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
 
-#### Request
+#### Request {#File.GetAttributes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1090,7 +1092,7 @@ should not return more than necessary.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#File.GetAttributes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1120,7 +1122,7 @@ there is one, with the requested access rights.</p>
 <li><a class='link' href='#Rights.EXECUTE'>Rights.EXECUTE</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.EXECUTE'>VmoFlags.EXECUTE</a>.</li>
 </ul>
 
-#### Request
+#### Request {#File.GetMemRange_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1131,7 +1133,7 @@ there is one, with the requested access rights.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#File.GetMemRange_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1148,13 +1150,13 @@ a later point in time.</p>
 <p>This method does not require any rights. Note that the token identifies
 the connection, hence carries the rights information on this connection.</p>
 
-#### Request
+#### Request {#File.GetToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#File.GetToken_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1178,7 +1180,7 @@ always manifested as an epitaph.</p>
 
 
 
-#### Response
+#### Response {#File.OnConnectionInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1206,7 +1208,7 @@ read access without actually read anything, and return an empty
 </ul>
 <p>This method requires the <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> right.</p>
 
-#### Request
+#### Request {#File.Read_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1217,7 +1219,7 @@ read access without actually read anything, and return an empty
         </tr></table>
 
 
-#### Response
+#### Response {#File.Read_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1244,7 +1246,7 @@ read access without actually reading anything, and return an empty
 </ul>
 <p>This method requires the <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> right.</p>
 
-#### Request
+#### Request {#File.ReadAt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1260,7 +1262,7 @@ read access without actually reading anything, and return an empty
         </tr></table>
 
 
-#### Response
+#### Response {#File.ReadAt_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1284,7 +1286,7 @@ corresponding client end right away.</li>
 <p>For files, the cloned connection and the original connection have
 independent seek offsets.</p>
 
-#### Request
+#### Request {#File.Reopen_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1310,7 +1312,7 @@ If file size is increased by this operation, the extended area appears
 as if it was zeroed.</p>
 <p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
 
-#### Request
+#### Request {#File.Resize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1321,7 +1323,7 @@ as if it was zeroed.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#File.Resize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1345,7 +1347,7 @@ of the file.</li>
 </ul>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#File.Seek_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1361,7 +1363,7 @@ of the file.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#File.Seek_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1381,13 +1383,13 @@ is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
 between operations.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#File.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#File.Sync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1406,7 +1408,7 @@ the intent to update the corresponding attribute.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
 
-#### Request
+#### Request {#File.UpdateAttributes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1417,7 +1419,7 @@ the intent to update the corresponding attribute.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#File.UpdateAttributes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1452,7 +1454,7 @@ is still updated if in append mode.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
 
-#### Request
+#### Request {#File.Write_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1463,7 +1465,7 @@ is still updated if in append mode.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#File.Write_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1496,7 +1498,7 @@ ensuring write access without mutating the file.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
 
-#### Request
+#### Request {#File.WriteAt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1512,7 +1514,7 @@ ensuring write access without mutating the file.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#File.WriteAt_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1523,7 +1525,7 @@ ensuring write access without mutating the file.</li>
         </tr></table>
 
 ## Inotifier {#Inotifier}
-*Defined in [fuchsia.io2/inotify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/inotify.fidl;l=14)*
+*Defined in [fuchsia.io2/inotify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/inotify.fidl;l=12)*
 
 <p>Inotifier implements the linux Inotify functionality.
 It provides a mechanism for monitoring filesystem
@@ -1533,7 +1535,7 @@ return events for the directory itself, and for files inside the
 directory.</p>
 
 ## Memory {#Memory}
-*Defined in [fuchsia.io2/memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/memory.fidl;l=14)*
+*Defined in [fuchsia.io2/memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/memory.fidl;l=12)*
 
 <p>A file-like node backed by a VMO.
 No memory-specific methods are provided by this protocol.
@@ -1550,7 +1552,7 @@ by the server upon processing this operation.</p>
 to calling <code>Close</code> without monitoring the status epitaph.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Memory.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -1574,7 +1576,7 @@ using <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlag
 associated error.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Memory.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1585,7 +1587,7 @@ associated error.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Memory.Describe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1609,7 +1611,7 @@ should not return more than necessary.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
 
-#### Request
+#### Request {#Memory.GetAttributes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1620,7 +1622,7 @@ should not return more than necessary.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Memory.GetAttributes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1637,13 +1639,13 @@ a later point in time.</p>
 <p>This method does not require any rights. Note that the token identifies
 the connection, hence carries the rights information on this connection.</p>
 
-#### Request
+#### Request {#Memory.GetToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Memory.GetToken_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1667,7 +1669,7 @@ always manifested as an epitaph.</p>
 
 
 
-#### Response
+#### Response {#Memory.OnConnectionInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1691,7 +1693,7 @@ corresponding client end right away.</li>
 <p>For files, the cloned connection and the original connection have
 independent seek offsets.</p>
 
-#### Request
+#### Request {#Memory.Reopen_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1718,13 +1720,13 @@ is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
 between operations.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Memory.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Memory.Sync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1743,7 +1745,7 @@ the intent to update the corresponding attribute.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
 
-#### Request
+#### Request {#Memory.UpdateAttributes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1754,7 +1756,7 @@ the intent to update the corresponding attribute.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Memory.UpdateAttributes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1765,7 +1767,7 @@ the intent to update the corresponding attribute.</li>
         </tr></table>
 
 ## Node {#Node}
-*Defined in [fuchsia.io2/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node.fidl;l=12)*
+*Defined in [fuchsia.io2/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node.fidl;l=10)*
 
 <p>Node defines the minimal protocol for entities which can be accessed
 in a filesystem.</p>
@@ -1780,7 +1782,7 @@ by the server upon processing this operation.</p>
 to calling <code>Close</code> without monitoring the status epitaph.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Node.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -1804,7 +1806,7 @@ using <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlag
 associated error.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Node.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1815,7 +1817,7 @@ associated error.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Node.Describe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1839,7 +1841,7 @@ should not return more than necessary.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
 
-#### Request
+#### Request {#Node.GetAttributes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1850,7 +1852,7 @@ should not return more than necessary.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Node.GetAttributes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1867,13 +1869,13 @@ a later point in time.</p>
 <p>This method does not require any rights. Note that the token identifies
 the connection, hence carries the rights information on this connection.</p>
 
-#### Request
+#### Request {#Node.GetToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Node.GetToken_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1897,7 +1899,7 @@ always manifested as an epitaph.</p>
 
 
 
-#### Response
+#### Response {#Node.OnConnectionInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1921,7 +1923,7 @@ corresponding client end right away.</li>
 <p>For files, the cloned connection and the original connection have
 independent seek offsets.</p>
 
-#### Request
+#### Request {#Node.Reopen_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1948,13 +1950,13 @@ is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
 between operations.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Node.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Node.Sync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1973,7 +1975,7 @@ the intent to update the corresponding attribute.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
 
-#### Request
+#### Request {#Node.UpdateAttributes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1984,7 +1986,7 @@ the intent to update the corresponding attribute.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Node.UpdateAttributes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1995,7 +1997,7 @@ the intent to update the corresponding attribute.</li>
         </tr></table>
 
 ## Pipe {#Pipe}
-*Defined in [fuchsia.io2/pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/pipe.fidl;l=14)*
+*Defined in [fuchsia.io2/pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/pipe.fidl;l=12)*
 
 <p>A node for streaming unstructured data.
 No pipe-specific methods are provided by this protocol. The client should
@@ -2012,7 +2014,7 @@ by the server upon processing this operation.</p>
 to calling <code>Close</code> without monitoring the status epitaph.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Pipe.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -2036,7 +2038,7 @@ using <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlag
 associated error.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Pipe.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2047,7 +2049,7 @@ associated error.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Pipe.Describe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2071,7 +2073,7 @@ should not return more than necessary.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
 
-#### Request
+#### Request {#Pipe.GetAttributes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2082,7 +2084,7 @@ should not return more than necessary.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Pipe.GetAttributes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2099,13 +2101,13 @@ a later point in time.</p>
 <p>This method does not require any rights. Note that the token identifies
 the connection, hence carries the rights information on this connection.</p>
 
-#### Request
+#### Request {#Pipe.GetToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Pipe.GetToken_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2129,7 +2131,7 @@ always manifested as an epitaph.</p>
 
 
 
-#### Response
+#### Response {#Pipe.OnConnectionInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2153,7 +2155,7 @@ corresponding client end right away.</li>
 <p>For files, the cloned connection and the original connection have
 independent seek offsets.</p>
 
-#### Request
+#### Request {#Pipe.Reopen_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2180,13 +2182,13 @@ is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
 between operations.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Pipe.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Pipe.Sync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2205,7 +2207,7 @@ the intent to update the corresponding attribute.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
 
-#### Request
+#### Request {#Pipe.UpdateAttributes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2216,7 +2218,7 @@ the intent to update the corresponding attribute.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Pipe.UpdateAttributes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2230,7 +2232,7 @@ the intent to update the corresponding attribute.</li>
 
 ## **STRUCTS**
 
-### AdvisoryLockRange {#AdvisoryLockRange}
+### AdvisoryLockRange  {#AdvisoryLockRange data-text="AdvisoryLockRange"}
 *Defined in [fuchsia.io2/locking.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/locking.fidl;l=70)*
 
 <p>A range within a file associated with an advisory lock.</p>
@@ -2272,7 +2274,7 @@ not extend beyond the beginning of the file.</p>
         </tr>
 </table>
 
-### AdvisoryLocking_AdvisoryLock_Response {#AdvisoryLocking_AdvisoryLock_Response}
+### AdvisoryLocking_AdvisoryLock_Response  {#AdvisoryLocking_AdvisoryLock_Response data-text="AdvisoryLocking_AdvisoryLock_Response"}
 *Defined in [fuchsia.io2/locking.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/locking.fidl;l=47)*
 
 
@@ -2281,8 +2283,8 @@ not extend beyond the beginning of the file.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### DirectoryIterator_GetNext_Response {#DirectoryIterator_GetNext_Response}
-*Defined in [fuchsia.io2/directory-iterator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-iterator.fidl;l=25)*
+### DirectoryIterator_GetNext_Response  {#DirectoryIterator_GetNext_Response data-text="DirectoryIterator_GetNext_Response"}
+*Defined in [fuchsia.io2/directory-iterator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-iterator.fidl;l=22)*
 
 
 
@@ -2297,8 +2299,8 @@ not extend beyond the beginning of the file.</p>
         </tr>
 </table>
 
-### Directory_Link_Response {#Directory_Link_Response}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=147)*
+### Directory_Link_Response  {#Directory_Link_Response data-text="Directory_Link_Response"}
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=162)*
 
 
 
@@ -2306,8 +2308,8 @@ not extend beyond the beginning of the file.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Directory_Rename_Response {#Directory_Rename_Response}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=127)*
+### Directory_Rename_Response  {#Directory_Rename_Response data-text="Directory_Rename_Response"}
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=140)*
 
 
 
@@ -2315,8 +2317,8 @@ not extend beyond the beginning of the file.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Directory_Unlink2_Response {#Directory_Unlink2_Response}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=102)*
+### Directory_Unlink2_Response  {#Directory_Unlink2_Response data-text="Directory_Unlink2_Response"}
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=111)*
 
 
 
@@ -2324,8 +2326,8 @@ not extend beyond the beginning of the file.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Directory_Unlink_Response {#Directory_Unlink_Response}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=100)*
+### Directory_Unlink_Response  {#Directory_Unlink_Response data-text="Directory_Unlink_Response"}
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=106)*
 
 
 
@@ -2333,8 +2335,8 @@ not extend beyond the beginning of the file.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### File_GetMemRange_Response {#File_GetMemRange_Response}
-*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=140)*
+### File_GetMemRange_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File_GetMemRange_Response data-text="File_GetMemRange_Response"}
+*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=163)*
 
 
 
@@ -2349,8 +2351,8 @@ not extend beyond the beginning of the file.</p>
         </tr>
 </table>
 
-### File_ReadAt_Response {#File_ReadAt_Response}
-*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=94)*
+### File_ReadAt_Response  {#File_ReadAt_Response data-text="File_ReadAt_Response"}
+*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=107)*
 
 
 
@@ -2365,8 +2367,8 @@ not extend beyond the beginning of the file.</p>
         </tr>
 </table>
 
-### File_Read_Response {#File_Read_Response}
-*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=54)*
+### File_Read_Response  {#File_Read_Response data-text="File_Read_Response"}
+*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=58)*
 
 
 
@@ -2381,8 +2383,8 @@ not extend beyond the beginning of the file.</p>
         </tr>
 </table>
 
-### File_Resize_Response {#File_Resize_Response}
-*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=126)*
+### File_Resize_Response  {#File_Resize_Response data-text="File_Resize_Response"}
+*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=147)*
 
 
 
@@ -2390,7 +2392,7 @@ not extend beyond the beginning of the file.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### File_Seek_Response {#File_Seek_Response}
+### File_Seek_Response  {#File_Seek_Response data-text="File_Seek_Response"}
 *Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=36)*
 
 
@@ -2406,8 +2408,8 @@ not extend beyond the beginning of the file.</p>
         </tr>
 </table>
 
-### File_WriteAt_Response {#File_WriteAt_Response}
-*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=116)*
+### File_WriteAt_Response  {#File_WriteAt_Response data-text="File_WriteAt_Response"}
+*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=133)*
 
 
 
@@ -2422,8 +2424,8 @@ not extend beyond the beginning of the file.</p>
         </tr>
 </table>
 
-### File_Write_Response {#File_Write_Response}
-*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=77)*
+### File_Write_Response  {#File_Write_Response data-text="File_Write_Response"}
+*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=85)*
 
 
 
@@ -2438,8 +2440,8 @@ not extend beyond the beginning of the file.</p>
         </tr>
 </table>
 
-### IdleEvent {#IdleEvent}
-*Defined in [fuchsia.io2/directory-watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-watcher.fidl;l=68)*
+### IdleEvent  {#IdleEvent data-text="IdleEvent"}
+*Defined in [fuchsia.io2/directory-watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-watcher.fidl;l=66)*
 
 
 
@@ -2447,8 +2449,8 @@ not extend beyond the beginning of the file.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### InotifyEvent {#InotifyEvent}
-*Defined in [fuchsia.io2/inotify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/inotify.fidl;l=53)*
+### InotifyEvent  {#InotifyEvent data-text="InotifyEvent"}
+*Defined in [fuchsia.io2/inotify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/inotify.fidl;l=50)*
 
 
 
@@ -2491,8 +2493,8 @@ not extend beyond the beginning of the file.</p>
         </tr>
 </table>
 
-### Node_GetAttributes_Response {#Node_GetAttributes_Response}
-*Defined in [fuchsia.io2/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node.fidl;l=84)*
+### Node_GetAttributes_Response  {#Node_GetAttributes_Response data-text="Node_GetAttributes_Response"}
+*Defined in [fuchsia.io2/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node.fidl;l=93)*
 
 
 
@@ -2507,8 +2509,8 @@ not extend beyond the beginning of the file.</p>
         </tr>
 </table>
 
-### Node_GetToken_Response {#Node_GetToken_Response}
-*Defined in [fuchsia.io2/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node.fidl;l=71)*
+### Node_GetToken_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Node_GetToken_Response data-text="Node_GetToken_Response"}
+*Defined in [fuchsia.io2/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node.fidl;l=77)*
 
 
 
@@ -2523,8 +2525,8 @@ not extend beyond the beginning of the file.</p>
         </tr>
 </table>
 
-### Node_Sync_Response {#Node_Sync_Response}
-*Defined in [fuchsia.io2/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node.fidl;l=103)*
+### Node_Sync_Response  {#Node_Sync_Response data-text="Node_Sync_Response"}
+*Defined in [fuchsia.io2/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node.fidl;l=116)*
 
 
 
@@ -2532,8 +2534,8 @@ not extend beyond the beginning of the file.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Node_UpdateAttributes_Response {#Node_UpdateAttributes_Response}
-*Defined in [fuchsia.io2/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node.fidl;l=92)*
+### Node_UpdateAttributes_Response  {#Node_UpdateAttributes_Response data-text="Node_UpdateAttributes_Response"}
+*Defined in [fuchsia.io2/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node.fidl;l=105)*
 
 
 
@@ -2541,8 +2543,8 @@ not extend beyond the beginning of the file.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### RightsRequest {#RightsRequest}
-*Defined in [fuchsia.io2/connection-options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connection-options.fidl;l=129)*
+### RightsRequest  {#RightsRequest data-text="RightsRequest"}
+*Defined in [fuchsia.io2/connection-options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connection-options.fidl;l=127)*
 
 <p>Options for requesting rights on the new connection. Because opening a
 new connection may involve multiple hops through directory proxies,
@@ -2626,7 +2628,7 @@ and empty set (<code>{}</code>) notations.</p>
 
 ## **ENUMS**
 
-### AdvisoryLockType {#AdvisoryLockType}
+### AdvisoryLockType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AdvisoryLockType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.io2/locking.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/locking.fidl;l=53)*
@@ -2655,10 +2657,10 @@ on that file.</p>
 </td>
         </tr></table>
 
-### OpenMode {#OpenMode}
+### OpenMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OpenMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=162)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=179)*
 
 <p>Options related to node creation during <a class='link' href='#Directory.Open'>Directory.Open</a>.</p>
 
@@ -2690,10 +2692,10 @@ instead of forwarding the request. The object must be a directory.</p>
 </td>
         </tr></table>
 
-### RightsResolution {#RightsResolution}
+### RightsResolution [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RightsResolution}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io2/connection-options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connection-options.fidl;l=176)*
+*Defined in [fuchsia.io2/connection-options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connection-options.fidl;l=174)*
 
 <p>When an <code>Open</code>/<code>Reopen</code> request reaches its final remote server, it should
 assign rights on the new connection based on one of these modes.</p>
@@ -2728,10 +2730,10 @@ connections to never exceed that of its containing directory connection.</p>
 </td>
         </tr></table>
 
-### SeekOrigin {#SeekOrigin}
+### SeekOrigin [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SeekOrigin}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=146)*
+*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=171)*
 
 <p>The reference point for updating the seek offset. See <a class='link' href='#File.Seek'>File.Seek</a>.</p>
 <p>This enum matches the <code>zx_stream_seek_origin_t</code> enum.</p>
@@ -2763,7 +2765,7 @@ The seek offset will be the file size plus <code>offset</code> bytes.</p>
 
 ## **TABLES**
 
-### AdvisoryLockRequest {#AdvisoryLockRequest}
+### AdvisoryLockRequest  {#AdvisoryLockRequest data-text="AdvisoryLockRequest"}
 
 
 *Defined in [fuchsia.io2/locking.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/locking.fidl;l=89)*
@@ -2804,10 +2806,10 @@ method until the requested lock can be acquired.</p>
 </td>
         </tr></table>
 
-### ConnectionInfo {#ConnectionInfo}
+### ConnectionInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ConnectionInfo data-text="ConnectionInfo"}
 
 
-*Defined in [fuchsia.io2/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connection-info.fidl;l=10)*
+*Defined in [fuchsia.io2/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connection-info.fidl;l=8)*
 
 <p>Returns run-time information about a node that is specific to the
 current connection.</p>
@@ -2852,10 +2854,10 @@ See <a class='link' href='#ConnectionOptions.rights'>ConnectionOptions.rights</a
 </td>
         </tr></table>
 
-### ConnectionOptions {#ConnectionOptions}
+### ConnectionOptions  {#ConnectionOptions data-text="ConnectionOptions"}
 
 
-*Defined in [fuchsia.io2/connection-options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connection-options.fidl;l=9)*
+*Defined in [fuchsia.io2/connection-options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connection-options.fidl;l=7)*
 
 <p>Options for <a class='link' href='#Directory.Open'>Directory.Open</a> and <a class='link' href='#Node.Reopen'>Node.Reopen</a>.</p>
 
@@ -2959,10 +2961,10 @@ should fill in this field with the following:</p>
 </td>
         </tr></table>
 
-### ConnectorInfo {#ConnectorInfo}
+### ConnectorInfo  {#ConnectorInfo data-text="ConnectorInfo"}
 
 
-*Defined in [fuchsia.io2/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connector.fidl;l=13)*
+*Defined in [fuchsia.io2/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connector.fidl;l=11)*
 
 <p>Auxiliary data for the connector representation of a node, used for
 protocol discovery and connection.</p>
@@ -2974,10 +2976,10 @@ server at a path, including ones that do not compose <a class='link' href='#Node
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### DebuglogInfo {#DebuglogInfo}
+### DebuglogInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DebuglogInfo data-text="DebuglogInfo"}
 
 
-*Defined in [fuchsia.io2/debuglog.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/debuglog.fidl;l=20)*
+*Defined in [fuchsia.io2/debuglog.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/debuglog.fidl;l=18)*
 
 <p>The debuglog representation of a node.
 The selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
@@ -2996,10 +2998,10 @@ connection speaks the <a class='link' href='#Debuglog'>Debuglog</a> protocol.</p
 </td>
         </tr></table>
 
-### DeviceInfo {#DeviceInfo}
+### DeviceInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceInfo data-text="DeviceInfo"}
 
 
-*Defined in [fuchsia.io2/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/deprecated.fidl;l=26)*
+*Defined in [fuchsia.io2/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/deprecated.fidl;l=24)*
 
 <p>The object may be cast to the shared interface of devices.</p>
 
@@ -3017,10 +3019,10 @@ connection speaks the <a class='link' href='#Debuglog'>Debuglog</a> protocol.</p
 </td>
         </tr></table>
 
-### DirectoryEntry {#DirectoryEntry}
+### DirectoryEntry  {#DirectoryEntry data-text="DirectoryEntry"}
 
 
-*Defined in [fuchsia.io2/directory-entry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-entry.fidl;l=12)*
+*Defined in [fuchsia.io2/directory-entry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-entry.fidl;l=10)*
 
 <p>Information about an immediate child node of a directory.</p>
 <p>If a particular attribute is not applicable or not supported,
@@ -3064,10 +3066,10 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 </td>
         </tr></table>
 
-### DirectoryEnumerateOptions {#DirectoryEnumerateOptions}
+### DirectoryEnumerateOptions  {#DirectoryEnumerateOptions data-text="DirectoryEnumerateOptions"}
 
 
-*Defined in [fuchsia.io2/directory-iterator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-iterator.fidl;l=34)*
+*Defined in [fuchsia.io2/directory-iterator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-iterator.fidl;l=32)*
 
 <p>Options to pass to <a class='link' href='#Directory.Enumerate'>Directory.Enumerate</a>.</p>
 
@@ -3076,10 +3078,10 @@ This <code>id</code> should be unique among all entries of a directory.</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### DirectoryInfo {#DirectoryInfo}
+### DirectoryInfo  {#DirectoryInfo data-text="DirectoryInfo"}
 
 
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=185)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=202)*
 
 <p>Auxiliary data for the directory representation of a node.
 The selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
@@ -3090,10 +3092,10 @@ connection speaks the <a class='link' href='#Directory'>Directory</a> protocol.<
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### DirectoryWatchOptions {#DirectoryWatchOptions}
+### DirectoryWatchOptions  {#DirectoryWatchOptions data-text="DirectoryWatchOptions"}
 
 
-*Defined in [fuchsia.io2/directory-watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-watcher.fidl;l=32)*
+*Defined in [fuchsia.io2/directory-watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-watcher.fidl;l=31)*
 
 
 
@@ -3101,10 +3103,10 @@ connection speaks the <a class='link' href='#Directory'>Directory</a> protocol.<
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### FileInfo {#FileInfo}
+### FileInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FileInfo data-text="FileInfo"}
 
 
-*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=186)*
+*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=211)*
 
 <p>Auxiliary data for the file representation of a node.
 The selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
@@ -3155,10 +3157,10 @@ operations in the <a class='link' href='#File'>File</a> protocol.</p>
 </td>
         </tr></table>
 
-### MemoryInfo {#MemoryInfo}
+### MemoryInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MemoryInfo data-text="MemoryInfo"}
 
 
-*Defined in [fuchsia.io2/memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/memory.fidl;l=22)*
+*Defined in [fuchsia.io2/memory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/memory.fidl;l=20)*
 
 <p>Auxiliary data for the memory object representation of a node.
 The node is a file which is represented as a VMO.
@@ -3186,10 +3188,10 @@ node connection.</p>
 </td>
         </tr></table>
 
-### NodeAttributes {#NodeAttributes}
+### NodeAttributes  {#NodeAttributes data-text="NodeAttributes"}
 
 
-*Defined in [fuchsia.io2/node-attributes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node-attributes.fidl;l=16)*
+*Defined in [fuchsia.io2/node-attributes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node-attributes.fidl;l=14)*
 
 <p>Objective information about a filesystem node.
 See <a class='link' href='#Node.GetAttributes'>Node.GetAttributes</a> and <a class='link' href='#Node.UpdateAttributes'>Node.UpdateAttributes</a>.</p>
@@ -3278,10 +3280,10 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 </td>
         </tr></table>
 
-### PipeInfo {#PipeInfo}
+### PipeInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PipeInfo data-text="PipeInfo"}
 
 
-*Defined in [fuchsia.io2/pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/pipe.fidl;l=23)*
+*Defined in [fuchsia.io2/pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/pipe.fidl;l=21)*
 
 <p>The pipe representation of a node.
 A pipe is a data streaming interface, commonly used for standard in/out.
@@ -3304,10 +3306,10 @@ node connection.</p>
 </td>
         </tr></table>
 
-### PosixSocketInfo {#PosixSocketInfo}
+### PosixSocketInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PosixSocketInfo data-text="PosixSocketInfo"}
 
 
-*Defined in [fuchsia.io2/posix-socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/posix-socket.fidl;l=13)*
+*Defined in [fuchsia.io2/posix-socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/posix-socket.fidl;l=11)*
 
 <p>Auxiliary data for the POSIX socket representation of a node.
 The selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
@@ -3328,10 +3330,10 @@ node connection.</p>
 </td>
         </tr></table>
 
-### TtyInfo {#TtyInfo}
+### TtyInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TtyInfo data-text="TtyInfo"}
 
 
-*Defined in [fuchsia.io2/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/deprecated.fidl;l=35)*
+*Defined in [fuchsia.io2/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/deprecated.fidl;l=33)*
 
 <p>The object may be cast to a Tty interface.</p>
 
@@ -3349,10 +3351,10 @@ node connection.</p>
 </td>
         </tr></table>
 
-### UnlinkOptions {#UnlinkOptions}
+### UnlinkOptions  {#UnlinkOptions data-text="UnlinkOptions"}
 
 
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=189)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=205)*
 
 <p>Options for <a class='link' href='#Directory.Unlink'>Directory.Unlink</a>.</p>
 
@@ -3372,7 +3374,7 @@ node connection.</p>
 
 ## **UNIONS**
 
-### AdvisoryLocking_AdvisoryLock_Result {#AdvisoryLocking_AdvisoryLock_Result}
+### AdvisoryLocking_AdvisoryLock_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AdvisoryLocking_AdvisoryLock_Result data-text="AdvisoryLocking_AdvisoryLock_Result"}
 *Defined in [fuchsia.io2/locking.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/locking.fidl;l=47)*
 
 
@@ -3391,8 +3393,8 @@ node connection.</p>
             <td></td>
         </tr></table>
 
-### DirectoryIterator_GetNext_Result {#DirectoryIterator_GetNext_Result}
-*Defined in [fuchsia.io2/directory-iterator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-iterator.fidl;l=25)*
+### DirectoryIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DirectoryIterator_GetNext_Result data-text="DirectoryIterator_GetNext_Result"}
+*Defined in [fuchsia.io2/directory-iterator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-iterator.fidl;l=22)*
 
 
 <table>
@@ -3410,8 +3412,8 @@ node connection.</p>
             <td></td>
         </tr></table>
 
-### DirectoryWatchedEvent {#DirectoryWatchedEvent}
-*Defined in [fuchsia.io2/directory-watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-watcher.fidl;l=36)*
+### DirectoryWatchedEvent [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DirectoryWatchedEvent data-text="DirectoryWatchedEvent"}
+*Defined in [fuchsia.io2/directory-watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-watcher.fidl;l=34)*
 
 <p>Events returned from <a class='link' href='#DirectoryWatcher.GetNext'>DirectoryWatcher.GetNext</a>.</p>
 
@@ -3448,8 +3450,8 @@ directory.</p>
 </td>
         </tr></table>
 
-### Directory_Link_Result {#Directory_Link_Result}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=147)*
+### Directory_Link_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Link_Result data-text="Directory_Link_Result"}
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=162)*
 
 
 <table>
@@ -3467,8 +3469,8 @@ directory.</p>
             <td></td>
         </tr></table>
 
-### Directory_Rename_Result {#Directory_Rename_Result}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=127)*
+### Directory_Rename_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Rename_Result data-text="Directory_Rename_Result"}
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=140)*
 
 
 <table>
@@ -3486,8 +3488,8 @@ directory.</p>
             <td></td>
         </tr></table>
 
-### Directory_Unlink2_Result {#Directory_Unlink2_Result}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=102)*
+### Directory_Unlink2_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Unlink2_Result data-text="Directory_Unlink2_Result"}
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=111)*
 
 
 <table>
@@ -3505,8 +3507,8 @@ directory.</p>
             <td></td>
         </tr></table>
 
-### Directory_Unlink_Result {#Directory_Unlink_Result}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=100)*
+### Directory_Unlink_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Unlink_Result data-text="Directory_Unlink_Result"}
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=106)*
 
 
 <table>
@@ -3524,8 +3526,8 @@ directory.</p>
             <td></td>
         </tr></table>
 
-### File_GetMemRange_Result {#File_GetMemRange_Result}
-*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=140)*
+### File_GetMemRange_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File_GetMemRange_Result data-text="File_GetMemRange_Result"}
+*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=163)*
 
 
 <table>
@@ -3543,8 +3545,8 @@ directory.</p>
             <td></td>
         </tr></table>
 
-### File_ReadAt_Result {#File_ReadAt_Result}
-*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=94)*
+### File_ReadAt_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#File_ReadAt_Result data-text="File_ReadAt_Result"}
+*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=107)*
 
 
 <table>
@@ -3562,8 +3564,8 @@ directory.</p>
             <td></td>
         </tr></table>
 
-### File_Read_Result {#File_Read_Result}
-*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=54)*
+### File_Read_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#File_Read_Result data-text="File_Read_Result"}
+*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=58)*
 
 
 <table>
@@ -3581,8 +3583,8 @@ directory.</p>
             <td></td>
         </tr></table>
 
-### File_Resize_Result {#File_Resize_Result}
-*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=126)*
+### File_Resize_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#File_Resize_Result data-text="File_Resize_Result"}
+*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=147)*
 
 
 <table>
@@ -3600,7 +3602,7 @@ directory.</p>
             <td></td>
         </tr></table>
 
-### File_Seek_Result {#File_Seek_Result}
+### File_Seek_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#File_Seek_Result data-text="File_Seek_Result"}
 *Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=36)*
 
 
@@ -3619,8 +3621,8 @@ directory.</p>
             <td></td>
         </tr></table>
 
-### File_WriteAt_Result {#File_WriteAt_Result}
-*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=116)*
+### File_WriteAt_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#File_WriteAt_Result data-text="File_WriteAt_Result"}
+*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=133)*
 
 
 <table>
@@ -3638,8 +3640,8 @@ directory.</p>
             <td></td>
         </tr></table>
 
-### File_Write_Result {#File_Write_Result}
-*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=77)*
+### File_Write_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#File_Write_Result data-text="File_Write_Result"}
+*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=85)*
 
 
 <table>
@@ -3657,8 +3659,8 @@ directory.</p>
             <td></td>
         </tr></table>
 
-### Node_GetAttributes_Result {#Node_GetAttributes_Result}
-*Defined in [fuchsia.io2/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node.fidl;l=84)*
+### Node_GetAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Node_GetAttributes_Result data-text="Node_GetAttributes_Result"}
+*Defined in [fuchsia.io2/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node.fidl;l=93)*
 
 
 <table>
@@ -3676,8 +3678,8 @@ directory.</p>
             <td></td>
         </tr></table>
 
-### Node_GetToken_Result {#Node_GetToken_Result}
-*Defined in [fuchsia.io2/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node.fidl;l=71)*
+### Node_GetToken_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Node_GetToken_Result data-text="Node_GetToken_Result"}
+*Defined in [fuchsia.io2/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node.fidl;l=77)*
 
 
 <table>
@@ -3695,8 +3697,8 @@ directory.</p>
             <td></td>
         </tr></table>
 
-### Node_Sync_Result {#Node_Sync_Result}
-*Defined in [fuchsia.io2/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node.fidl;l=103)*
+### Node_Sync_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Node_Sync_Result data-text="Node_Sync_Result"}
+*Defined in [fuchsia.io2/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node.fidl;l=116)*
 
 
 <table>
@@ -3714,8 +3716,8 @@ directory.</p>
             <td></td>
         </tr></table>
 
-### Node_UpdateAttributes_Result {#Node_UpdateAttributes_Result}
-*Defined in [fuchsia.io2/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node.fidl;l=92)*
+### Node_UpdateAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Node_UpdateAttributes_Result data-text="Node_UpdateAttributes_Result"}
+*Defined in [fuchsia.io2/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node.fidl;l=105)*
 
 
 <table>
@@ -3733,8 +3735,8 @@ directory.</p>
             <td></td>
         </tr></table>
 
-### Representation {#Representation}
-*Defined in [fuchsia.io2/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connection-info.fidl;l=58)*
+### Representation [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Representation data-text="Representation"}
+*Defined in [fuchsia.io2/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connection-info.fidl;l=56)*
 
 <p>Describes how the connection should be handled, and provides auxiliary
 handles and information for the connection where applicable.
@@ -3815,10 +3817,10 @@ additionally the result of the connection-time negotiation via its tag.</p>
 
 ## **BITS**
 
-### ConnectionFlags {#ConnectionFlags}
+### ConnectionFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ConnectionFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io2/connection-options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connection-options.fidl;l=201)*
+*Defined in [fuchsia.io2/connection-options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connection-options.fidl;l=199)*
 
 <p>Flags applicable to both <a class='link' href='#Directory.Open'>Directory.Open</a> and <a class='link' href='#Node.Reopen'>Node.Reopen</a>.</p>
 
@@ -3866,10 +3868,10 @@ Requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> r
 </td>
         </tr></table>
 
-### ConnectionInfoQuery {#ConnectionInfoQuery}
+### ConnectionInfoQuery [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ConnectionInfoQuery}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io2/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connection-info.fidl;l=34)*
+*Defined in [fuchsia.io2/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connection-info.fidl;l=32)*
 
 <p>Set the relevant bit to one to fetch the corresponding field
 during <a class='link' href='#Node.Describe'>Node.Describe</a>.</p>
@@ -3893,10 +3895,10 @@ during <a class='link' href='#Node.Describe'>Node.Describe</a>.</p>
 </td>
         </tr></table>
 
-### DeviceSignal {#DeviceSignal}
+### DeviceSignal [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DeviceSignal}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io2/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/deprecated.fidl;l=11)*
+*Defined in [fuchsia.io2/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/deprecated.fidl;l=9)*
 
 
 
@@ -3928,10 +3930,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### DirectoryWatchMask {#DirectoryWatchMask}
+### DirectoryWatchMask [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DirectoryWatchMask}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io2/directory-watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-watcher.fidl;l=54)*
+*Defined in [fuchsia.io2/directory-watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-watcher.fidl;l=52)*
 
 <p>Used by <a class='link' href='#Directory.Watch'>Directory.Watch</a> to indicate the types of events
 interested by a watcher.</p>
@@ -3960,10 +3962,10 @@ interested by a watcher.</p>
 </td>
         </tr></table>
 
-### FileSignal {#FileSignal}
+### FileSignal [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FileSignal}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=215)*
+*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=240)*
 
 
 
@@ -3980,10 +3982,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### InotifyWatchMask {#InotifyWatchMask}
+### InotifyWatchMask [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#InotifyWatchMask}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io2/inotify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/inotify.fidl;l=20)*
+*Defined in [fuchsia.io2/inotify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/inotify.fidl;l=17)*
 
 <p>Used by InotifyAddWatch to indicate the server the events to be watched on.
 Also used by <a class='link' href='#Node.Inotify'>Node.Inotify</a> to indicate the types of events
@@ -4081,10 +4083,10 @@ that occured on server side, to be notified to clients. See InotifyEvent.</p>
             <td></td>
         </tr></table>
 
-### NodeAttributesQuery {#NodeAttributesQuery}
+### NodeAttributesQuery [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#NodeAttributesQuery}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io2/node-attributes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node-attributes.fidl;l=62)*
+*Defined in [fuchsia.io2/node-attributes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node-attributes.fidl;l=60)*
 
 <p>When calling <a class='link' href='#Node.GetAttributes'>Node.GetAttributes</a>, set the corresponding bit to one
 to query that particular attribute.
@@ -4134,10 +4136,10 @@ The elements here correspond one-to-one with <a class='link' href='#NodeAttribut
 </td>
         </tr></table>
 
-### NodeProtocols {#NodeProtocols}
+### NodeProtocols [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#NodeProtocols}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io2/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connection-info.fidl;l=103)*
+*Defined in [fuchsia.io2/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connection-info.fidl;l=101)*
 
 <p>A node may have multiple supported representations when opening, even though
 it may have a fixed underlying identity.</p>
@@ -4211,10 +4213,10 @@ The connection will speak the <a class='link' href='#Debuglog'>Debuglog</a> prot
             <td></td>
         </tr></table>
 
-### Operations {#Operations}
+### Operations [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Operations}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io2/rights-abilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=12)*
+*Defined in [fuchsia.io2/rights-abilities.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=10)*
 
 <p>The common members definition behind <a class='link' href='#Rights'>Rights</a> and <a class='link' href='#Abilities'>Abilities</a>.
 Note that Directory operations are distinct from File operations, with the
@@ -4281,10 +4283,10 @@ contents by triggering name conflicts during node creation.</p>
             <td></td>
         </tr></table>
 
-### UnlinkFlags {#UnlinkFlags}
+### UnlinkFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#UnlinkFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=194)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=210)*
 
 <p>Flags for <a class='link' href='#Directory.Unlink'>Directory.Unlink</a>.</p>
 
@@ -4297,10 +4299,10 @@ Type: <code>uint64</code>
 </td>
         </tr></table>
 
-### VmoFlags {#VmoFlags}
+### VmoFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#VmoFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=161)*
+*Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=186)*
 
 
 
@@ -4343,12 +4345,12 @@ May not be supplied with <code>PRIVATE_CLONE</code>.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CLOSE_ALL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/inotify.fidl;l=49">CLOSE_ALL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/inotify.fidl;l=46">CLOSE_ALL</a></td>
             
             <td></td>
         </tr>
     <tr id="MAX_DIRECTORY_BATCH_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-iterator.fidl;l=31">MAX_DIRECTORY_BATCH_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-iterator.fidl;l=29">MAX_DIRECTORY_BATCH_SIZE</a></td>
             <td>
                     <code>8192</code>
                 </td>
@@ -4358,7 +4360,7 @@ in a batch by a hanging-get pattern.</p>
 </td>
         </tr>
     <tr id="MAX_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/io2.fidl;l=28">MAX_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/io2.fidl;l=26">MAX_NAME_LENGTH</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -4367,7 +4369,7 @@ in a batch by a hanging-get pattern.</p>
 </td>
         </tr>
     <tr id="MAX_PATH_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/io2.fidl;l=49">MAX_PATH_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/io2.fidl;l=47">MAX_PATH_LENGTH</a></td>
             <td>
                     <code>4095</code>
                 </td>
@@ -4376,7 +4378,7 @@ in a batch by a hanging-get pattern.</p>
 </td>
         </tr>
     <tr id="MAX_TRANSFER_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=15">MAX_TRANSFER_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=13">MAX_TRANSFER_SIZE</a></td>
             <td>
                     <code>8192</code>
                 </td>
@@ -4386,36 +4388,36 @@ byte vectors.</p>
 </td>
         </tr>
     <tr id="MOVE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/inotify.fidl;l=50">MOVE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/inotify.fidl;l=47">MOVE</a></td>
             
             <td></td>
         </tr>
     <tr id="RW_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=59">RW_STAR_DIR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=57">RW_STAR_DIR</a></td>
             
             <td><p>Alias for directory permission alias rw*</p>
 </td>
         </tr>
     <tr id="RX_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=65">RX_STAR_DIR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=61">RX_STAR_DIR</a></td>
             
             <td><p>Alias for directory permission alias rx*</p>
 </td>
         </tr>
     <tr id="R_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=55">R_STAR_DIR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=53">R_STAR_DIR</a></td>
             
             <td><p>Alias for directory permission alias r*</p>
 </td>
         </tr>
     <tr id="W_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=70">W_STAR_DIR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=65">W_STAR_DIR</a></td>
             
             <td><p>Alias for directory permission alias w*</p>
 </td>
         </tr>
     <tr id="X_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=75">X_STAR_DIR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=69">X_STAR_DIR</a></td>
             
             <td><p>Alias for directory permission alias x*</p>
 </td>
@@ -4429,7 +4431,7 @@ byte vectors.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Abilities">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=92">Abilities</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=86">Abilities</a></td>
             <td>
                 <code>fuchsia.io2/Operations</code></td>
             <td><p>Abilities are properties intrinsic to a node. They specify which operations
@@ -4440,7 +4442,7 @@ Note that if both the access denied and the not supported error conditions
 apply, the access denied case takes precedence.</p>
 </td>
         </tr><tr id="Id">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/io2.fidl;l=72">Id</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/io2.fidl;l=70">Id</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>The type to identify a node, if the implementation supports some notion of
@@ -4459,7 +4461,7 @@ used for debugging and informational purposes.</p>
 from different backing instances.</p>
 </td>
         </tr><tr id="Name">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/io2.fidl;l=25">Name</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/io2.fidl;l=23">Name</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_NAME_LENGTH'>MAX_NAME_LENGTH</a></code>]</td>
             <td><p>The type for the name of a node, i.e. a single path component.
@@ -4476,7 +4478,7 @@ E.g. <code>foo</code></p>
 </ul>
 </td>
         </tr><tr id="Path">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/io2.fidl;l=46">Path</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/io2.fidl;l=44">Path</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_PATH_LENGTH'>MAX_PATH_LENGTH</a></code>]</td>
             <td><p>A path is a string of one or more components, separated by &quot;/&quot;.
@@ -4495,7 +4497,7 @@ For example, a client should convert <code>&quot;foo/bar/.././baz/&quot;</code> 
 before using it as a path.</p>
 </td>
         </tr><tr id="Rights">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=83">Rights</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=77">Rights</a></td>
             <td>
                 <code>fuchsia.io2/Operations</code></td>
             <td><p>Rights are properties specific to a connection. They limit which operations
@@ -4504,14 +4506,14 @@ are allowed on a connection.</p>
 <code>ZX_ERR_ACCESS_DENIED</code> error.</p>
 </td>
         </tr><tr id="Token">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/io2.fidl;l=53">Token</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/io2.fidl;l=51">Token</a></td>
             <td>
                 <code>handle</code></td>
             <td><p>The type to identify a connection to a node.
 It represents a capability: a reference to a node with associated rights.</p>
 </td>
         </tr><tr id="Transfer">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=18">Transfer</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=16">Transfer</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_TRANSFER_SIZE'>MAX_TRANSFER_SIZE</a></code>]</td>
             <td><p>The byte vector type used for read/write operations.</p>

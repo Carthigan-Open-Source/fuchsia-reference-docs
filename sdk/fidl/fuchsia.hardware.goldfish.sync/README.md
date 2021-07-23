@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.goldfish.sync
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## GoldfishSync {#GoldfishSync}
-*Defined in [fuchsia.hardware.goldfish.sync/goldfish-sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.sync/goldfish-sync.fidl;l=11)*
+*Defined in [fuchsia.hardware.goldfish.sync/goldfish-sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.sync/goldfish-sync.fidl;l=10)*
 
 
 ### CreateTimeline {#GoldfishSync.CreateTimeline}
 
 
-#### Request
+#### Request {#GoldfishSync.CreateTimeline_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#GoldfishSync.CreateTimeline_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

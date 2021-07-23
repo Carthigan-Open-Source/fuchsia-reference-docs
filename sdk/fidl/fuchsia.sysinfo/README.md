@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.sysinfo
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## SysInfo {#SysInfo}
-*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=25)*
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=24)*
 
 
 ### GetBoardName {#SysInfo.GetBoardName}
 
 <p>Return the board name for the platform we are running on.</p>
 
-#### Request
+#### Request {#SysInfo.GetBoardName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#SysInfo.GetBoardName_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -38,13 +40,13 @@
 
 <p>Return the board revision for the board we are running on.</p>
 
-#### Request
+#### Request {#SysInfo.GetBoardRevision_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#SysInfo.GetBoardRevision_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -63,13 +65,13 @@
 
 <p>Return the bootloader vendor for the platform we are running on.</p>
 
-#### Request
+#### Request {#SysInfo.GetBootloaderVendor_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#SysInfo.GetBootloaderVendor_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -88,13 +90,13 @@
 
 <p>Return interrupt controller information.</p>
 
-#### Request
+#### Request {#SysInfo.GetInterruptControllerInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#SysInfo.GetInterruptControllerInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -113,8 +115,8 @@
 
 ## **STRUCTS**
 
-### InterruptControllerInfo {#InterruptControllerInfo}
-*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=20)*
+### InterruptControllerInfo  {#InterruptControllerInfo data-text="InterruptControllerInfo"}
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=18)*
 
 
 
@@ -133,10 +135,10 @@
 
 ## **ENUMS**
 
-### InterruptControllerType {#InterruptControllerType}
+### InterruptControllerType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#InterruptControllerType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=13)*
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=11)*
 
 
 
@@ -171,7 +173,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="BOARD_NAME_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=10">BOARD_NAME_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=8">BOARD_NAME_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -179,7 +181,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="BOOTLOADER_VENDOR_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=11">BOOTLOADER_VENDOR_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=9">BOOTLOADER_VENDOR_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>

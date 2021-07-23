@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.perfmon.cpu
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=135)*
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=133)*
 
 
 ### GetAllocation {#Controller.GetAllocation}
 
 <p>Return the trace allocation configuration, if there is one.</p>
 
-#### Request
+#### Request {#Controller.GetAllocation_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.GetAllocation_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -35,7 +37,7 @@
 is valid.
 <code>descriptor</code> is (0, 1, 2, ..., <code>num_buffers</code>-1)</p>
 
-#### Request
+#### Request {#Controller.GetBufferHandle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -46,7 +48,7 @@ is valid.
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.GetBufferHandle_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -61,13 +63,13 @@ is valid.
 <p>Fetch performance monitor specification for a cpu, if it exists.
 Must be called with data collection off and after <code>StageConfig()</code>.</p>
 
-#### Request
+#### Request {#Controller.GetConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.GetConfig_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -81,13 +83,13 @@ Must be called with data collection off and after <code>StageConfig()</code>.</p
 
 <p>Fetch the performance monitor properties of the system.</p>
 
-#### Request
+#### Request {#Controller.GetProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.GetProperties_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -104,7 +106,7 @@ Must be called with data collection off and after <code>StageConfig()</code>.</p
 be needed. This does not include reserving the events, that is done
 later by <code>StageConfig()</code>.</p>
 
-#### Request
+#### Request {#Controller.Initialize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -115,7 +117,7 @@ later by <code>StageConfig()</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.Initialize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -132,7 +134,7 @@ Must be called with data collection off and after <code>Initialize()</code>.
 Note: This doesn't actually configure the h/w, this just stages
 the values for subsequent use by <code>Start()</code>.</p>
 
-#### Request
+#### Request {#Controller.StageConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -143,7 +145,7 @@ the values for subsequent use by <code>Start()</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Controller.StageConfig_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -159,13 +161,13 @@ the values for subsequent use by <code>Start()</code>.</p>
 Must be called after <code>Initialize()</code> + <code>StageConfig()</code> and with data
 collection off.</p>
 
-#### Request
+#### Request {#Controller.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.Start_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -182,13 +184,13 @@ May be called any time after <code>Initialize()</code> has been called and befor
 <code>Terminate()</code>. If called at other times the call is ignored.
 May be called multiple times.</p>
 
-#### Request
+#### Request {#Controller.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.Stop_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -200,13 +202,13 @@ This is also done when the connection is closed.
 Tracing is first stopped if not already stopped.
 May be called multiple times.</p>
 
-#### Request
+#### Request {#Controller.Terminate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Controller.Terminate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -215,8 +217,8 @@ May be called multiple times.</p>
 
 ## **STRUCTS**
 
-### Allocation {#Allocation}
-*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=125)*
+### Allocation  {#Allocation data-text="Allocation"}
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=123)*
 
 <p>The allocation configuration for a data collection run.
 This is generally the first call to allocate resources for a trace,
@@ -245,8 +247,8 @@ Each cpu gets same buffer size.</p>
         </tr>
 </table>
 
-### Config {#Config}
-*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=117)*
+### Config  {#Config data-text="Config"}
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=115)*
 
 <p>Passed to <code>StageConfig()</code> to select the data to be collected.</p>
 
@@ -263,8 +265,8 @@ Each cpu gets same buffer size.</p>
         </tr>
 </table>
 
-### Controller_Initialize_Response {#Controller_Initialize_Response}
-*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=143)*
+### Controller_Initialize_Response  {#Controller_Initialize_Response data-text="Controller_Initialize_Response"}
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=145)*
 
 
 
@@ -272,8 +274,8 @@ Each cpu gets same buffer size.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Controller_StageConfig_Response {#Controller_StageConfig_Response}
-*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=158)*
+### Controller_StageConfig_Response  {#Controller_StageConfig_Response data-text="Controller_StageConfig_Response"}
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=164)*
 
 
 
@@ -281,8 +283,8 @@ Each cpu gets same buffer size.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Controller_Start_Response {#Controller_Start_Response}
-*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=172)*
+### Controller_Start_Response  {#Controller_Start_Response data-text="Controller_Start_Response"}
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=184)*
 
 
 
@@ -290,8 +292,8 @@ Each cpu gets same buffer size.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### EventConfig {#EventConfig}
-*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=96)*
+### EventConfig  {#EventConfig data-text="EventConfig"}
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=94)*
 
 
 
@@ -334,8 +336,8 @@ Otherwise data for the event is collected once, when tracing stops.</li>
         </tr>
 </table>
 
-### Properties {#Properties}
-*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=35)*
+### Properties  {#Properties data-text="Properties"}
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=33)*
 
 <p>The properties of this system.</p>
 
@@ -438,8 +440,8 @@ These values are for informational/display purposes.</p>
 
 ## **UNIONS**
 
-### Controller_Initialize_Result {#Controller_Initialize_Result}
-*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=143)*
+### Controller_Initialize_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_Initialize_Result data-text="Controller_Initialize_Result"}
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=145)*
 
 
 <table>
@@ -457,8 +459,8 @@ These values are for informational/display purposes.</p>
             <td></td>
         </tr></table>
 
-### Controller_StageConfig_Result {#Controller_StageConfig_Result}
-*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=158)*
+### Controller_StageConfig_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_StageConfig_Result data-text="Controller_StageConfig_Result"}
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=164)*
 
 
 <table>
@@ -476,8 +478,8 @@ These values are for informational/display purposes.</p>
             <td></td>
         </tr></table>
 
-### Controller_Start_Result {#Controller_Start_Result}
-*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=172)*
+### Controller_Start_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_Start_Result data-text="Controller_Start_Result"}
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=184)*
 
 
 <table>
@@ -499,10 +501,10 @@ These values are for informational/display purposes.</p>
 
 ## **BITS**
 
-### EventConfigFlags {#EventConfigFlags}
+### EventConfigFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EventConfigFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=72)*
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=70)*
 
 <p>Bits for EventConfig.flags field.</p>
 
@@ -541,10 +543,10 @@ This is only available when the underlying system supports it.</p>
 </td>
         </tr></table>
 
-### PropertyFlags {#PropertyFlags}
+### PropertyFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PropertyFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=29)*
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=27)*
 
 <p>Bits for Properties.flags field.</p>
 
@@ -563,7 +565,7 @@ Type: <code>uint64</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="API_VERSION">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=22">API_VERSION</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=20">API_VERSION</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -571,7 +573,7 @@ Type: <code>uint64</code>
             <td></td>
         </tr>
     <tr id="MAX_NUM_EVENTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=26">MAX_NUM_EVENTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=24">MAX_NUM_EVENTS</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -589,12 +591,12 @@ Typically the h/w supports less than this, e.g., 7 or so.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=20">EventId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=18">EventId</a></td>
             <td>
                 <code>uint16</code></td>
             <td></td>
         </tr><tr id="EventRate">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=11">EventRate</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=9">EventRate</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>

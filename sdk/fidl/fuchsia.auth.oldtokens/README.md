@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.auth.oldtokens
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## CredentialsProducer {#CredentialsProducer}
-*Defined in [fuchsia.auth.oldtokens/credentials_producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth.oldtokens/credentials_producer.fidl;l=26)*
+*Defined in [fuchsia.auth.oldtokens/credentials_producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth.oldtokens/credentials_producer.fidl;l=24)*
 
 <p>Clients can connect to this protocol to subscribe to changes in the set of
 users linked to this device, as well as the OAuth2 access token associated
@@ -23,13 +25,13 @@ time it was called by this client. In other words, if the client already
 has the most up-to-date credentials, the method acts as a hanging get and
 only returns when there's an update to report.</p>
 
-#### Request
+#### Request {#CredentialsProducer.GetUpdatedCredentials_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#CredentialsProducer.GetUpdatedCredentials_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -49,10 +51,10 @@ only returns when there's an update to report.</p>
 
 ## **TABLES**
 
-### Credential {#Credential}
+### Credential  {#Credential data-text="Credential"}
 
 
-*Defined in [fuchsia.auth.oldtokens/credentials_producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth.oldtokens/credentials_producer.fidl;l=10)*
+*Defined in [fuchsia.auth.oldtokens/credentials_producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth.oldtokens/credentials_producer.fidl;l=8)*
 
 <p>The id of a user linked to this device, alongside the current access token
 to make requests on the user's behalf.</p>

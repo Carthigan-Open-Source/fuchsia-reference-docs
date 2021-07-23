@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.media.sessions2
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ActiveSession {#ActiveSession}
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=161)*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=184)*
 
 <p>A protocol for watching the current active media session on the device.</p>
 <p>The currently active media session is the most recent existing media session
@@ -18,13 +20,13 @@ to announce a &quot;Playing&quot; state on the local device, even if it is now p
 with the current active session. Always leave a request hanging to receive
 a reply when the active session changes.</p>
 
-#### Request
+#### Request {#ActiveSession.WatchActiveSession_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#ActiveSession.WatchActiveSession_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -35,7 +37,7 @@ a reply when the active session changes.</p>
         </tr></table>
 
 ## Discovery {#Discovery}
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=130)*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=146)*
 
 <p><code>Discovery</code> observes the collection of published media sessions
 and connects clients to them.</p>
@@ -45,7 +47,7 @@ and connects clients to them.</p>
 <p>Connects to a <code>SessionControl</code> for <code>session_id</code> if present. Drops the
 given channel otherwise.</p>
 
-#### Request
+#### Request {#Discovery.ConnectToSession_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -66,7 +68,7 @@ given channel otherwise.</p>
 
 <p>Connects a session watcher configured with the given options.</p>
 
-#### Request
+#### Request {#Discovery.WatchSessions_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -84,7 +86,7 @@ given channel otherwise.</p>
 
 
 ## ObserverDiscovery {#ObserverDiscovery}
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=145)*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=164)*
 
 <p><code>ObserverDiscovery</code> observes the collection of published media sessions
 and connects clients to them for observation without playback controls.</p>
@@ -94,7 +96,7 @@ and connects clients to them for observation without playback controls.</p>
 <p>Connects to a <code>SessionObserver</code> for <code>session_id</code> if present. Drops the
 given channel otherwise.</p>
 
-#### Request
+#### Request {#ObserverDiscovery.ConnectToSession_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -115,7 +117,7 @@ given channel otherwise.</p>
 
 <p>Connects a session watcher configured with the given options.</p>
 
-#### Request
+#### Request {#ObserverDiscovery.WatchSessions_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -133,7 +135,7 @@ given channel otherwise.</p>
 
 
 ## Player {#Player}
-*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=300)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=307)*
 
 <p><code>Player</code> is a handle for a media player. Unsupported commands are
 no-ops.  Consult <code>PlaybackCapabilities</code>, sent by to learn which
@@ -146,7 +148,7 @@ supported as indicated by the absence of the <code>HAS_GAIN_CONTROL</code> flag 
 <code>PlayerCapabilities</code>, the channel handle passed as <code>volume_control_request</code> is closed
 by the service.</p>
 
-#### Request
+#### Request {#Player.BindVolumeControl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -164,7 +166,7 @@ by the service.</p>
 supported as indicated by the absence of the <code>CHANGE_TO_NEXT_ITEM</code> flag in
 <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-#### Request
+#### Request {#Player.NextItem_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -176,7 +178,7 @@ supported as indicated by the absence of the <code>CHANGE_TO_NEXT_ITEM</code> fl
 <p>Pauses playback and retains position in media. If this method is not supported as indicated
 by the absence of the <code>PAUSE</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-#### Request
+#### Request {#Player.Pause_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -188,7 +190,7 @@ by the absence of the <code>PAUSE</code> flag in <code>PlayerCapabilities</code>
 <p>Plays media. If this method is not supported as indicated by the absence of the <code>PLAY</code>
 flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-#### Request
+#### Request {#Player.Play_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -201,7 +203,7 @@ flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 supported as indicated by the absence of the <code>CHANGE_TO_PREV_ITEM</code> flag in
 <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-#### Request
+#### Request {#Player.PrevItem_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -215,7 +217,7 @@ enter an error state if the position is out of bounds. <code>position</code>
 is an offset from the beginning of the media. If this method is not supported as indicated
 by the absence of the <code>SEEK</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-#### Request
+#### Request {#Player.Seek_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -233,7 +235,7 @@ by the absence of the <code>SEEK</code> flag in <code>PlayerCapabilities</code>,
 is not supported as indicated by the absense of the <code>SET_PLAYBACK_RATE</code> flag in
 <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-#### Request
+#### Request {#Player.SetPlaybackRate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -255,7 +257,7 @@ Whether this method takes effect depends on the <code>PlayerCapabilities</code> 
 <li><a class='link' href='#SINGLE'>SINGLE</a> requires the <code>REPEAT_SINGLE</code> capability, and is otherwise ignored.</li>
 </ul>
 
-#### Request
+#### Request {#Player.SetRepeatMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -272,7 +274,7 @@ Whether this method takes effect depends on the <code>PlayerCapabilities</code> 
 <p>Sets shuffle mode. If this method is not supported as indicated by the absence of the
 <code>SHUFFLE</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-#### Request
+#### Request {#Player.SetShuffleMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -290,7 +292,7 @@ Whether this method takes effect depends on the <code>PlayerCapabilities</code> 
 as indicated by the absence of the <code>SKIP_FORWARD</code> flag in <code>PlayerCapabilities</code>, this method
 does nothing.</p>
 
-#### Request
+#### Request {#Player.SkipForward_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -303,7 +305,7 @@ does nothing.</p>
 supported as indicated by the absence of the <code>SKIP_REVERSE</code> flag in <code>PlayerCapabilities</code>,
 this method does nothing.</p>
 
-#### Request
+#### Request {#Player.SkipReverse_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -314,7 +316,7 @@ this method does nothing.</p>
 
 <p>Stops playback. The session should close.</p>
 
-#### Request
+#### Request {#Player.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -325,13 +327,13 @@ this method does nothing.</p>
 
 <p>Gets the net player info change using the hanging get pattern.</p>
 
-#### Request
+#### Request {#Player.WatchInfoChange_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Player.WatchInfoChange_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -342,7 +344,7 @@ this method does nothing.</p>
         </tr></table>
 
 ## PlayerControl {#PlayerControl}
-*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=26)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=24)*
 
 <p>Controls for a media player. <code>PlayerCapabilities</code> expresses which of the methods in this
 protocol are supported by the player. Because capabilties are dynamic, and a client cannot
@@ -357,7 +359,7 @@ supported as indicated by the absence of the <code>HAS_GAIN_CONTROL</code> flag 
 <code>PlayerCapabilities</code>, the channel handle passed as <code>volume_control_request</code> is closed
 by the service.</p>
 
-#### Request
+#### Request {#PlayerControl.BindVolumeControl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -375,7 +377,7 @@ by the service.</p>
 supported as indicated by the absence of the <code>CHANGE_TO_NEXT_ITEM</code> flag in
 <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-#### Request
+#### Request {#PlayerControl.NextItem_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -387,7 +389,7 @@ supported as indicated by the absence of the <code>CHANGE_TO_NEXT_ITEM</code> fl
 <p>Pauses playback and retains position in media. If this method is not supported as indicated
 by the absence of the <code>PAUSE</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-#### Request
+#### Request {#PlayerControl.Pause_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -399,7 +401,7 @@ by the absence of the <code>PAUSE</code> flag in <code>PlayerCapabilities</code>
 <p>Plays media. If this method is not supported as indicated by the absence of the <code>PLAY</code>
 flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-#### Request
+#### Request {#PlayerControl.Play_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -412,7 +414,7 @@ flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 supported as indicated by the absence of the <code>CHANGE_TO_PREV_ITEM</code> flag in
 <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-#### Request
+#### Request {#PlayerControl.PrevItem_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -426,7 +428,7 @@ enter an error state if the position is out of bounds. <code>position</code>
 is an offset from the beginning of the media. If this method is not supported as indicated
 by the absence of the <code>SEEK</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-#### Request
+#### Request {#PlayerControl.Seek_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -444,7 +446,7 @@ by the absence of the <code>SEEK</code> flag in <code>PlayerCapabilities</code>,
 is not supported as indicated by the absense of the <code>SET_PLAYBACK_RATE</code> flag in
 <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-#### Request
+#### Request {#PlayerControl.SetPlaybackRate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -466,7 +468,7 @@ Whether this method takes effect depends on the <code>PlayerCapabilities</code> 
 <li><a class='link' href='#SINGLE'>SINGLE</a> requires the <code>REPEAT_SINGLE</code> capability, and is otherwise ignored.</li>
 </ul>
 
-#### Request
+#### Request {#PlayerControl.SetRepeatMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -483,7 +485,7 @@ Whether this method takes effect depends on the <code>PlayerCapabilities</code> 
 <p>Sets shuffle mode. If this method is not supported as indicated by the absence of the
 <code>SHUFFLE</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-#### Request
+#### Request {#PlayerControl.SetShuffleMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -501,7 +503,7 @@ Whether this method takes effect depends on the <code>PlayerCapabilities</code> 
 as indicated by the absence of the <code>SKIP_FORWARD</code> flag in <code>PlayerCapabilities</code>, this method
 does nothing.</p>
 
-#### Request
+#### Request {#PlayerControl.SkipForward_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -514,7 +516,7 @@ does nothing.</p>
 supported as indicated by the absence of the <code>SKIP_REVERSE</code> flag in <code>PlayerCapabilities</code>,
 this method does nothing.</p>
 
-#### Request
+#### Request {#PlayerControl.SkipReverse_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -525,7 +527,7 @@ this method does nothing.</p>
 
 <p>Stops playback. The session should close.</p>
 
-#### Request
+#### Request {#PlayerControl.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -533,7 +535,7 @@ this method does nothing.</p>
 
 
 ## Publisher {#Publisher}
-*Defined in [fuchsia.media.sessions2/publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/publisher.fidl;l=25)*
+*Defined in [fuchsia.media.sessions2/publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/publisher.fidl;l=23)*
 
 <p><code>Publisher</code> publishes media players so they may be discovered and
 controlled by clients who have permission to do so.</p>
@@ -541,7 +543,7 @@ controlled by clients who have permission to do so.</p>
 ### Publish {#Publisher.Publish}
 
 
-#### Request
+#### Request {#Publisher.Publish_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -557,7 +559,7 @@ controlled by clients who have permission to do so.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Publisher.Publish_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -568,7 +570,7 @@ controlled by clients who have permission to do so.</p>
         </tr></table>
 
 ## SessionControl {#SessionControl}
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=54)*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=52)*
 
 <p>Controls a media session and views its status.</p>
 <p>The channel will close if the media session is stopped.</p>
@@ -577,7 +579,7 @@ controlled by clients who have permission to do so.</p>
 
 <p>Binds to the session's volume control for control and notifications.</p>
 
-#### Request
+#### Request {#SessionControl.BindVolumeControl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -593,7 +595,7 @@ controlled by clients who have permission to do so.</p>
 
 <p>Changes media to the next item (e.g. next song in playlist).</p>
 
-#### Request
+#### Request {#SessionControl.NextItem_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -604,7 +606,7 @@ controlled by clients who have permission to do so.</p>
 
 <p>Pauses playback and retains position in media</p>
 
-#### Request
+#### Request {#SessionControl.Pause_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -615,7 +617,7 @@ controlled by clients who have permission to do so.</p>
 
 <p>Plays media.</p>
 
-#### Request
+#### Request {#SessionControl.Play_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -626,7 +628,7 @@ controlled by clients who have permission to do so.</p>
 
 <p>Changes media to the previous item.</p>
 
-#### Request
+#### Request {#SessionControl.PrevItem_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -639,7 +641,7 @@ controlled by clients who have permission to do so.</p>
 enter an error state if the position is out of bounds. <code>position</code>
 is an offset from the beginning of the media.</p>
 
-#### Request
+#### Request {#SessionControl.Seek_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -656,7 +658,7 @@ is an offset from the beginning of the media.</p>
 <p>Sets the playback rate of the media. This will not change the
 playback mode.</p>
 
-#### Request
+#### Request {#SessionControl.SetPlaybackRate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -672,7 +674,7 @@ playback mode.</p>
 
 <p>Sets repeat mode to any of the supported repeat modes.</p>
 
-#### Request
+#### Request {#SessionControl.SetRepeatMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -688,7 +690,7 @@ playback mode.</p>
 
 <p>Sets shuffle mode.</p>
 
-#### Request
+#### Request {#SessionControl.SetShuffleMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -704,7 +706,7 @@ playback mode.</p>
 
 <p>Skips forward in media by the player's default skip amount.</p>
 
-#### Request
+#### Request {#SessionControl.SkipForward_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -715,7 +717,7 @@ playback mode.</p>
 
 <p>Skips in reverse in media by the player's default skip amount.</p>
 
-#### Request
+#### Request {#SessionControl.SkipReverse_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -726,7 +728,7 @@ playback mode.</p>
 
 <p>Stops playback. The session should close.</p>
 
-#### Request
+#### Request {#SessionControl.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -739,13 +741,13 @@ playback mode.</p>
 the session status changes. The first request will be answered immediately with
 the current state.</p>
 
-#### Request
+#### Request {#SessionControl.WatchStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#SessionControl.WatchStatus_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -756,7 +758,7 @@ the current state.</p>
         </tr></table>
 
 ## SessionObserver {#SessionObserver}
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=92)*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=101)*
 
 <p>Views a media session's status.</p>
 <p>The channel will close if the media session is stopped.</p>
@@ -767,13 +769,13 @@ the current state.</p>
 the session status changes. The first request will be answered immediately with
 the current state.</p>
 
-#### Request
+#### Request {#SessionObserver.WatchStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#SessionObserver.WatchStatus_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -784,7 +786,7 @@ the current state.</p>
         </tr></table>
 
 ## SessionsWatcher {#SessionsWatcher}
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=110)*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=121)*
 
 <p><code>SessionsWatcher</code> watches the collection of published sessions.</p>
 
@@ -795,7 +797,7 @@ collection.</p>
 <p><code>SessionsWatcher</code> must reply to acknlowledge receipt of the session removal.
 Delinquent watchers who do not reply will eventually be disconnected.</p>
 
-#### Request
+#### Request {#SessionsWatcher.SessionRemoved_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -806,7 +808,7 @@ Delinquent watchers who do not reply will eventually be disconnected.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SessionsWatcher.SessionRemoved_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -819,7 +821,7 @@ world.</p>
 <p><code>SessionsWatcher</code> must reply to acknowledge receipt of the session info delta.
 Delinquent watchers who do not reply will eventually be disconnected.</p>
 
-#### Request
+#### Request {#SessionsWatcher.SessionUpdated_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -835,7 +837,7 @@ Delinquent watchers who do not reply will eventually be disconnected.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#SessionsWatcher.SessionUpdated_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -844,8 +846,8 @@ Delinquent watchers who do not reply will eventually be disconnected.</p>
 
 ## **STRUCTS**
 
-### ImageSizeVariant {#ImageSizeVariant}
-*Defined in [fuchsia.media.sessions2/images.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/images.fidl;l=19)*
+### ImageSizeVariant  {#ImageSizeVariant data-text="ImageSizeVariant"}
+*Defined in [fuchsia.media.sessions2/images.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/images.fidl;l=17)*
 
 <p>A variant of an image at a specific size.</p>
 
@@ -879,10 +881,10 @@ Delinquent watchers who do not reply will eventually be disconnected.</p>
 
 ## **ENUMS**
 
-### ContentType {#ContentType}
+### ContentType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ContentType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=90)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=97)*
 
 <p>The type of content playing back, which should be set to the largest
 applicable value.</p>
@@ -921,10 +923,10 @@ applicable value.</p>
 </td>
         </tr></table>
 
-### Error {#Error}
+### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=177)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=184)*
 
 
 
@@ -935,10 +937,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### InterruptionBehavior {#InterruptionBehavior}
+### InterruptionBehavior [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#InterruptionBehavior}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=244)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=251)*
 
 <p>The behavior enforced on the player when it is
 interrupted, such as by an alarm.</p>
@@ -962,10 +964,10 @@ does not miss any content.</p>
 </td>
         </tr></table>
 
-### MediaImageType {#MediaImageType}
+### MediaImageType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MediaImageType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/images.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/images.fidl;l=10)*
+*Defined in [fuchsia.media.sessions2/images.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/images.fidl;l=8)*
 
 
 
@@ -983,10 +985,10 @@ streaming service).</p>
 </td>
         </tr></table>
 
-### PlayerState {#PlayerState}
+### PlayerState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PlayerState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=159)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=166)*
 
 <p>State of a media player.</p>
 
@@ -1019,10 +1021,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### RepeatMode {#RepeatMode}
+### RepeatMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RepeatMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=182)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=189)*
 
 <p>Modes of repeating playback of the current media.</p>
 
@@ -1049,10 +1051,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### MediaImage {#MediaImage}
+### MediaImage  {#MediaImage data-text="MediaImage"}
 
 
-*Defined in [fuchsia.media.sessions2/images.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/images.fidl;l=26)*
+*Defined in [fuchsia.media.sessions2/images.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/images.fidl;l=24)*
 
 <p>An image for playing media.</p>
 
@@ -1076,10 +1078,10 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### PlayerCapabilities {#PlayerCapabilities}
+### PlayerCapabilities  {#PlayerCapabilities data-text="PlayerCapabilities"}
 
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=232)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=239)*
 
 <p>Describes the capabilities of a player.</p>
 
@@ -1097,10 +1099,10 @@ details.</p>
 </td>
         </tr></table>
 
-### PlayerInfoDelta {#PlayerInfoDelta}
+### PlayerInfoDelta  {#PlayerInfoDelta data-text="PlayerInfoDelta"}
 
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=257)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=264)*
 
 <p>When emitted, fields that have changed should be set.
 The first emission to a new client should be a snapshot.</p>
@@ -1172,10 +1174,10 @@ by something, such as an alarm.</p>
 </td>
         </tr></table>
 
-### PlayerRegistration {#PlayerRegistration}
+### PlayerRegistration  {#PlayerRegistration data-text="PlayerRegistration"}
 
 
-*Defined in [fuchsia.media.sessions2/publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/publisher.fidl;l=13)*
+*Defined in [fuchsia.media.sessions2/publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/publisher.fidl;l=11)*
 
 <p>All information required by the media session registry service to
 register a player so that clients may observe its status and control
@@ -1204,10 +1206,10 @@ to be MEDIA.</p>
 </td>
         </tr></table>
 
-### PlayerStatus {#PlayerStatus}
+### PlayerStatus  {#PlayerStatus data-text="PlayerStatus"}
 
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=112)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=119)*
 
 <p>Status of a media player.</p>
 
@@ -1292,10 +1294,10 @@ be rescinded.</p>
 </td>
         </tr></table>
 
-### SessionInfoDelta {#SessionInfoDelta}
+### SessionInfoDelta  {#SessionInfoDelta data-text="SessionInfoDelta"}
 
 
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=15)*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=13)*
 
 <p>SessionInfoDelta holds a description of a media session.</p>
 
@@ -1372,10 +1374,10 @@ session is not active.</p>
 </td>
         </tr></table>
 
-### WatchOptions {#WatchOptions}
+### WatchOptions  {#WatchOptions data-text="WatchOptions"}
 
 
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=102)*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=113)*
 
 <p>Options that specify which sessions are watched when watching the collection.</p>
 <p>The watched set is the set of sessions which satisfies all options.</p>
@@ -1407,10 +1409,10 @@ session is not active.</p>
 
 ## **BITS**
 
-### PlayerCapabilityFlags {#PlayerCapabilityFlags}
+### PlayerCapabilityFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PlayerCapabilityFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=193)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=200)*
 
 
 
@@ -1483,7 +1485,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Domain">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=19">Domain</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=17">Domain</a></td>
             <td>
                 <code>string</code>[<code>1000</code>]</td>
             <td><p>A domain identifies the ecosystem in which the session takes place.</p>
@@ -1493,7 +1495,7 @@ Type: <code>uint32</code>
 <p>The <code>|</code> symbol is reserved and should not be used in a domain string.</p>
 </td>
         </tr><tr id="SessionId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=12">SessionId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=10">SessionId</a></td>
             <td>
                 <code>uint64</code></td>
             <td></td>

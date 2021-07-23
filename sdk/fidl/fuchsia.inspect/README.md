@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.inspect
@@ -28,13 +30,13 @@ shared buffers.</p>
 <p>Serving components may return different buffers to GetContent
 requests for the same Tree.</p>
 
-#### Request
+#### Request {#Tree.GetContent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Tree.GetContent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -50,7 +52,7 @@ requests for the same Tree.</p>
 <p>The underlying list of children may change in between calls to
 ListChildNames and OpenChild.</p>
 
-#### Request
+#### Request {#Tree.ListChildNames_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -67,7 +69,7 @@ ListChildNames and OpenChild.</p>
 <p>Open a child Tree by name.</p>
 <p>If the child cannot be opened, the given request is closed.</p>
 
-#### Request
+#### Request {#Tree.OpenChild_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -85,7 +87,7 @@ ListChildNames and OpenChild.</p>
 
 
 ## TreeNameIterator {#TreeNameIterator}
-*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=24)*
+*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=22)*
 
 <p>Iterator protocol for listing the names of children of a particular Tree.</p>
 
@@ -95,13 +97,13 @@ ListChildNames and OpenChild.</p>
 <p>Returns an empty vector and closes the channel when no more names are present.
 Implementors may eagerly close the channel after sending the last batch.</p>
 
-#### Request
+#### Request {#TreeNameIterator.GetNext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TreeNameIterator.GetNext_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -121,10 +123,10 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 
 ## **TABLES**
 
-### TreeContent {#TreeContent}
+### TreeContent [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TreeContent data-text="TreeContent"}
 
 
-*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=18)*
+*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=16)*
 
 <p>The content of a specific Inspect Tree.</p>
 
@@ -151,7 +153,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_TREE_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=10">MAX_TREE_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=8">MAX_TREE_NAME_LENGTH</a></td>
             <td>
                     <code>2040</code>
                 </td>
@@ -160,7 +162,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 </td>
         </tr>
     <tr id="MAX_TREE_NAME_LIST_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=13">MAX_TREE_NAME_LIST_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=11">MAX_TREE_NAME_LIST_SIZE</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -177,7 +179,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TreeName">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=15">TreeName</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=13">TreeName</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_TREE_NAME_LENGTH'>MAX_TREE_NAME_LENGTH</a></code>]</td>
             <td></td>

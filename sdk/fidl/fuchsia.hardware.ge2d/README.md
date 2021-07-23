@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.ge2d
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Ge2d {#Ge2d}
-*Defined in [fuchsia.hardware.ge2d/ge2d.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ge2d/ge2d.fidl;l=41)*
+*Defined in [fuchsia.hardware.ge2d/ge2d.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ge2d/ge2d.fidl;l=40)*
 
 
 ### InitTaskInPlaceWaterMark {#Ge2d.InitTaskInPlaceWaterMark}
 
 
-#### Request
+#### Request {#Ge2d.InitTaskInPlaceWaterMark_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -53,7 +55,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Ge2d.InitTaskInPlaceWaterMark_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -71,7 +73,7 @@
 ### InitTaskResize {#Ge2d.InitTaskResize}
 
 
-#### Request
+#### Request {#Ge2d.InitTaskResize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -122,7 +124,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Ge2d.InitTaskResize_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -140,7 +142,7 @@
 ### InitTaskWaterMark {#Ge2d.InitTaskWaterMark}
 
 
-#### Request
+#### Request {#Ge2d.InitTaskWaterMark_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -186,7 +188,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Ge2d.InitTaskWaterMark_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -204,7 +206,7 @@
 ### ProcessFrame {#Ge2d.ProcessFrame}
 
 
-#### Request
+#### Request {#Ge2d.ProcessFrame_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -225,7 +227,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Ge2d.ProcessFrame_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -238,7 +240,7 @@
 ### ReleaseFrame {#Ge2d.ReleaseFrame}
 
 
-#### Request
+#### Request {#Ge2d.ReleaseFrame_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -258,7 +260,7 @@
 ### RemoveTask {#Ge2d.RemoveTask}
 
 
-#### Request
+#### Request {#Ge2d.RemoveTask_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -273,7 +275,7 @@
 ### SetCropRect {#Ge2d.SetCropRect}
 
 
-#### Request
+#### Request {#Ge2d.SetCropRect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -293,7 +295,7 @@
 ### SetInputAndOutputResolution {#Ge2d.SetInputAndOutputResolution}
 
 
-#### Request
+#### Request {#Ge2d.SetInputAndOutputResolution_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -309,7 +311,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Ge2d.SetInputAndOutputResolution_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -322,7 +324,7 @@
 ### SetOutputResolution {#Ge2d.SetOutputResolution}
 
 
-#### Request
+#### Request {#Ge2d.SetOutputResolution_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -338,7 +340,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Ge2d.SetOutputResolution_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -352,8 +354,8 @@
 
 ## **STRUCTS**
 
-### ResizeInfo {#ResizeInfo}
-*Defined in [fuchsia.hardware.ge2d/ge2d.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ge2d/ge2d.fidl;l=20)*
+### ResizeInfo  {#ResizeInfo data-text="ResizeInfo"}
+*Defined in [fuchsia.hardware.ge2d/ge2d.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ge2d/ge2d.fidl;l=18)*
 
 
 
@@ -375,8 +377,8 @@
         </tr>
 </table>
 
-### WaterMarkInfo {#WaterMarkInfo}
-*Defined in [fuchsia.hardware.ge2d/ge2d.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ge2d/ge2d.fidl;l=27)*
+### WaterMarkInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WaterMarkInfo data-text="WaterMarkInfo"}
+*Defined in [fuchsia.hardware.ge2d/ge2d.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ge2d/ge2d.fidl;l=25)*
 
 
 
@@ -423,10 +425,10 @@
 
 ## **ENUMS**
 
-### Ge2dRotation {#Ge2dRotation}
+### Ge2dRotation [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Ge2dRotation}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.ge2d/ge2d.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ge2d/ge2d.fidl;l=12)*
+*Defined in [fuchsia.hardware.ge2d/ge2d.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ge2d/ge2d.fidl;l=10)*
 
 
 

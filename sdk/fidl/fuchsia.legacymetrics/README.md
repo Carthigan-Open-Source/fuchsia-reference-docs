@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.legacymetrics
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## MetricsRecorder {#MetricsRecorder}
-*Defined in [fuchsia.legacymetrics/metrics_recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.legacymetrics/metrics_recorder.fidl;l=14)*
+*Defined in [fuchsia.legacymetrics/metrics_recorder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.legacymetrics/metrics_recorder.fidl;l=12)*
 
 <p>Accepts metrics events and uploads them to UMA servers for analysis. Metrics
 events are batched and uploaded at a regular interval. If this service is
@@ -24,7 +26,7 @@ timeout starting from the moment it broadcasts this event.</p>
 
 
 
-#### Response
+#### Response {#MetricsRecorder.OnCloseSoon_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -36,7 +38,7 @@ provided metrics are successfully processed by the service. Clients
 should wait for a completion callback before sending subsequent Record()
 requests.</p>
 
-#### Request
+#### Request {#MetricsRecorder.Record_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -47,7 +49,7 @@ requests.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#MetricsRecorder.Record_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -56,8 +58,8 @@ requests.</p>
 
 ## **STRUCTS**
 
-### HistogramBucket {#HistogramBucket}
-*Defined in [fuchsia.legacymetrics/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.legacymetrics/event.fidl;l=41)*
+### HistogramBucket  {#HistogramBucket data-text="HistogramBucket"}
+*Defined in [fuchsia.legacymetrics/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.legacymetrics/event.fidl;l=39)*
 
 
 
@@ -92,10 +94,10 @@ requests.</p>
 
 ## **TABLES**
 
-### Histogram {#Histogram}
+### Histogram  {#Histogram data-text="Histogram"}
 
 
-*Defined in [fuchsia.legacymetrics/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.legacymetrics/event.fidl;l=27)*
+*Defined in [fuchsia.legacymetrics/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.legacymetrics/event.fidl;l=25)*
 
 
 
@@ -126,10 +128,10 @@ https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histogra
             <td></td>
         </tr></table>
 
-### ImplementationDefinedEvent {#ImplementationDefinedEvent}
+### ImplementationDefinedEvent  {#ImplementationDefinedEvent data-text="ImplementationDefinedEvent"}
 
 
-*Defined in [fuchsia.legacymetrics/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.legacymetrics/event.fidl;l=52)*
+*Defined in [fuchsia.legacymetrics/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.legacymetrics/event.fidl;l=50)*
 
 <p>A custom event defined by the MetricsRecorder service. Refer to your
 MetricsRecorder implementation for more details on the payload structure.</p>
@@ -159,10 +161,10 @@ This field takes precedence over any equivalent name included in binary
 </td>
         </tr></table>
 
-### UserActionEvent {#UserActionEvent}
+### UserActionEvent  {#UserActionEvent data-text="UserActionEvent"}
 
 
-*Defined in [fuchsia.legacymetrics/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.legacymetrics/event.fidl;l=19)*
+*Defined in [fuchsia.legacymetrics/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.legacymetrics/event.fidl;l=17)*
 
 <p>Event that occurs in response to a user action. See
 https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/actions/README.md</p>
@@ -192,8 +194,8 @@ https://cs.chromium.org/chromium/src/base/time/time.h</p>
 
 ## **UNIONS**
 
-### Event {#Event}
-*Defined in [fuchsia.legacymetrics/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.legacymetrics/event.fidl;l=11)*
+### Event [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Event data-text="Event"}
+*Defined in [fuchsia.legacymetrics/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.legacymetrics/event.fidl;l=9)*
 
 <p>A single metric event to be recorded and sent to the UMA backend.</p>
 

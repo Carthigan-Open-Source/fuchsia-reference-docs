@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.hiddevice
@@ -6,19 +8,19 @@
 ## **PROTOCOLS**
 
 ## HidDevice {#HidDevice}
-*Defined in [fuchsia.hardware.hiddevice/hiddevice.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=34)*
+*Defined in [fuchsia.hardware.hiddevice/hiddevice.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=37)*
 
 
 ### GetDescriptor {#HidDevice.GetDescriptor}
 
 
-#### Request
+#### Request {#HidDevice.GetDescriptor_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HidDevice.GetDescriptor_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -36,13 +38,13 @@
 ### GetHidDeviceInfo {#HidDevice.GetHidDeviceInfo}
 
 
-#### Request
+#### Request {#HidDevice.GetHidDeviceInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#HidDevice.GetHidDeviceInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -58,7 +60,7 @@
 report is an error. This should be used most frequently to get FEATURE reports,
 since most devices will send normal INPUT reports through the Listener API.</p>
 
-#### Request
+#### Request {#HidDevice.GetReport_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -74,7 +76,7 @@ since most devices will send normal INPUT reports through the Listener API.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#HidDevice.GetReport_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -94,7 +96,7 @@ since most devices will send normal INPUT reports through the Listener API.</p>
 <p>Register a listener to begin receiving HID Reports. At the moment only a single listener
 is supported. It is an error to call this without unregistering.</p>
 
-#### Request
+#### Request {#HidDevice.RegisterListener_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -105,7 +107,7 @@ is supported. It is an error to call this without unregistering.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#HidDevice.RegisterListener_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -120,7 +122,7 @@ is supported. It is an error to call this without unregistering.</p>
 <p>Set a given report. Only FEATURE and OUTPUT type reports can be set. Setting an INPUT
 report is an error.</p>
 
-#### Request
+#### Request {#HidDevice.SetReport_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -141,7 +143,7 @@ report is an error.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#HidDevice.SetReport_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -155,7 +157,7 @@ report is an error.</p>
 
 <p>Unregister the listener.</p>
 
-#### Request
+#### Request {#HidDevice.UnregisterListener_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -163,7 +165,7 @@ report is an error.</p>
 
 
 ## HidReportListener {#HidReportListener}
-*Defined in [fuchsia.hardware.hiddevice/hiddevice.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=21)*
+*Defined in [fuchsia.hardware.hiddevice/hiddevice.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=20)*
 
 
 ### ReceiveReport {#HidReportListener.ReceiveReport}
@@ -171,7 +173,7 @@ report is an error.</p>
 <p>Sends a single report to the listener. This comes with a timestamp that was gotten
 from the computer's monotonic clock.</p>
 
-#### Request
+#### Request {#HidReportListener.ReceiveReport_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -192,8 +194,8 @@ from the computer's monotonic clock.</p>
 
 ## **STRUCTS**
 
-### HidDeviceInfo {#HidDeviceInfo}
-*Defined in [fuchsia.hardware.hiddevice/hiddevice.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=27)*
+### HidDeviceInfo  {#HidDeviceInfo data-text="HidDeviceInfo"}
+*Defined in [fuchsia.hardware.hiddevice/hiddevice.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=29)*
 
 
 
@@ -226,10 +228,10 @@ from the computer's monotonic clock.</p>
 
 ## **ENUMS**
 
-### HidReportType {#HidReportType}
+### HidReportType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#HidReportType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.hiddevice/hiddevice.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=10)*
+*Defined in [fuchsia.hardware.hiddevice/hiddevice.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=8)*
 
 
 
@@ -260,7 +262,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="HID_MAX_DESC_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=16">HID_MAX_DESC_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=14">HID_MAX_DESC_LEN</a></td>
             <td>
                     <code>8192</code>
                 </td>
@@ -268,7 +270,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="HID_MAX_REPORT_IDS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=18">HID_MAX_REPORT_IDS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=16">HID_MAX_REPORT_IDS</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -276,7 +278,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="HID_MAX_REPORT_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=17">HID_MAX_REPORT_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=15">HID_MAX_REPORT_LEN</a></td>
             <td>
                     <code>8192</code>
                 </td>

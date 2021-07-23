@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.scenic.scheduling
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### FramePresentedInfo {#FramePresentedInfo}
-*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl;l=56)*
+### FramePresentedInfo  {#FramePresentedInfo data-text="FramePresentedInfo"}
+*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl;l=54)*
 
 
 
@@ -43,8 +45,8 @@ content of this frame. These are ordered by present submission order.</p>
         </tr>
 </table>
 
-### FuturePresentationTimes {#FuturePresentationTimes}
-*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl;l=38)*
+### FuturePresentationTimes  {#FuturePresentationTimes data-text="FuturePresentationTimes"}
+*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl;l=36)*
 
 <p>The data type returned in <code>fuchsia.ui.scenic::RequestPresentationTimes</code>. See
 that method description for more information.</p>
@@ -84,10 +86,10 @@ OnFramePresented() event.</p>
 
 ## **TABLES**
 
-### PresentReceivedInfo {#PresentReceivedInfo}
+### PresentReceivedInfo  {#PresentReceivedInfo data-text="PresentReceivedInfo"}
 
 
-*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl;l=27)*
+*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl;l=25)*
 
 <p>The times we record for each Present2, expressed in nanoseconds in the
 <code>CLOCK_MONOTONIC</code> timebase.</p>
@@ -114,10 +116,10 @@ greater than the <code>present_received_time</code>.</p>
 </td>
         </tr></table>
 
-### PresentationInfo {#PresentationInfo}
+### PresentationInfo  {#PresentationInfo data-text="PresentationInfo"}
 
 
-*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl;l=12)*
+*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl;l=10)*
 
 <p>The times we predict for a future presentation, expressed in nanoseconds in
 the <code>CLOCK_MONOTONIC</code> timebase.</p>

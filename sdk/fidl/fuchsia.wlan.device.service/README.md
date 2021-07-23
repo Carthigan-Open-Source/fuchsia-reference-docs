@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.wlan.device.service
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## DeviceMonitor {#DeviceMonitor}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=117)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=163)*
 
 
 ### ClearCountry {#DeviceMonitor.ClearCountry}
 
 
-#### Request
+#### Request {#DeviceMonitor.ClearCountry_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceMonitor.ClearCountry_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -36,7 +38,7 @@
 ### CreateIface {#DeviceMonitor.CreateIface}
 
 
-#### Request
+#### Request {#DeviceMonitor.CreateIface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -47,7 +49,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceMonitor.CreateIface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -65,7 +67,7 @@
 ### DestroyIface {#DeviceMonitor.DestroyIface}
 
 
-#### Request
+#### Request {#DeviceMonitor.DestroyIface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -76,7 +78,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceMonitor.DestroyIface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -89,7 +91,7 @@
 ### GetCountry {#DeviceMonitor.GetCountry}
 
 
-#### Request
+#### Request {#DeviceMonitor.GetCountry_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -100,7 +102,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceMonitor.GetCountry_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -113,7 +115,7 @@
 ### GetDevPath {#DeviceMonitor.GetDevPath}
 
 
-#### Request
+#### Request {#DeviceMonitor.GetDevPath_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -124,7 +126,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceMonitor.GetDevPath_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -137,7 +139,7 @@
 ### GetSupportedMacRoles {#DeviceMonitor.GetSupportedMacRoles}
 
 
-#### Request
+#### Request {#DeviceMonitor.GetSupportedMacRoles_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -148,7 +150,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceMonitor.GetSupportedMacRoles_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -161,13 +163,13 @@
 ### ListPhys {#DeviceMonitor.ListPhys}
 
 
-#### Request
+#### Request {#DeviceMonitor.ListPhys_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceMonitor.ListPhys_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -180,7 +182,7 @@
 ### SetCountry {#DeviceMonitor.SetCountry}
 
 
-#### Request
+#### Request {#DeviceMonitor.SetCountry_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -191,7 +193,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceMonitor.SetCountry_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -204,7 +206,7 @@
 ### WatchDevices {#DeviceMonitor.WatchDevices}
 
 
-#### Request
+#### Request {#DeviceMonitor.WatchDevices_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -217,48 +219,24 @@
 
 
 ## DeviceService {#DeviceService}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=89)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=106)*
 
 
-### ClearCountry {#DeviceService.ClearCountry}
+### AddIface {#DeviceService.AddIface}
 
 
-#### Request
+#### Request {#DeviceService.AddIface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>req</code></td>
             <td>
-                <code><a class='link' href='#ClearCountryRequest'>ClearCountryRequest</a></code>
+                <code><a class='link' href='#AddIfaceRequest'>AddIfaceRequest</a></code>
             </td>
         </tr></table>
 
 
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-        </tr></table>
-
-### CreateIface {#DeviceService.CreateIface}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>req</code></td>
-            <td>
-                <code><a class='link' href='#CreateIfaceRequest'>CreateIfaceRequest</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
+#### Response {#DeviceService.AddIface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -267,40 +245,16 @@
                 <code>int32</code>
             </td>
         </tr><tr>
-            <td><code>resp</code></td>
+            <td><code>iface_id</code></td>
             <td>
-                <code><a class='link' href='#CreateIfaceResponse'>CreateIfaceResponse</a>?</code>
-            </td>
-        </tr></table>
-
-### DestroyIface {#DeviceService.DestroyIface}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>req</code></td>
-            <td>
-                <code><a class='link' href='#DestroyIfaceRequest'>DestroyIfaceRequest</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code>int32</code>
+                <code><a class='link' href='#AddIfaceResponse'>AddIfaceResponse</a>?</code>
             </td>
         </tr></table>
 
 ### GetApSme {#DeviceService.GetApSme}
 
 
-#### Request
+#### Request {#DeviceService.GetApSme_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -316,7 +270,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceService.GetApSme_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -329,7 +283,7 @@
 ### GetClientSme {#DeviceService.GetClientSme}
 
 
-#### Request
+#### Request {#DeviceService.GetClientSme_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -345,7 +299,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceService.GetClientSme_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -355,34 +309,10 @@
             </td>
         </tr></table>
 
-### GetCountry {#DeviceService.GetCountry}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>phy_id</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#DeviceService_GetCountry_Result'>DeviceService_GetCountry_Result</a></code>
-            </td>
-        </tr></table>
-
 ### GetIfaceStats {#DeviceService.GetIfaceStats}
 
 
-#### Request
+#### Request {#DeviceService.GetIfaceStats_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -393,7 +323,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceService.GetIfaceStats_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -411,7 +341,7 @@
 ### GetMeshSme {#DeviceService.GetMeshSme}
 
 
-#### Request
+#### Request {#DeviceService.GetMeshSme_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -427,7 +357,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceService.GetMeshSme_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -440,7 +370,7 @@
 ### GetMinstrelList {#DeviceService.GetMinstrelList}
 
 
-#### Request
+#### Request {#DeviceService.GetMinstrelList_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -451,7 +381,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceService.GetMinstrelList_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -469,7 +399,7 @@
 ### GetMinstrelStats {#DeviceService.GetMinstrelStats}
 
 
-#### Request
+#### Request {#DeviceService.GetMinstrelStats_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -485,7 +415,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceService.GetMinstrelStats_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -503,13 +433,13 @@
 ### ListIfaces {#DeviceService.ListIfaces}
 
 
-#### Request
+#### Request {#DeviceService.ListIfaces_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DeviceService.ListIfaces_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -519,29 +449,10 @@
             </td>
         </tr></table>
 
-### ListPhys {#DeviceService.ListPhys}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>resp</code></td>
-            <td>
-                <code><a class='link' href='#ListPhysResponse'>ListPhysResponse</a></code>
-            </td>
-        </tr></table>
-
 ### QueryIface {#DeviceService.QueryIface}
 
 
-#### Request
+#### Request {#DeviceService.QueryIface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -552,7 +463,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#DeviceService.QueryIface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -567,76 +478,8 @@
             </td>
         </tr></table>
 
-### QueryPhy {#DeviceService.QueryPhy}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>req</code></td>
-            <td>
-                <code><a class='link' href='#QueryPhyRequest'>QueryPhyRequest</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-        </tr><tr>
-            <td><code>resp</code></td>
-            <td>
-                <code><a class='link' href='#QueryPhyResponse'>QueryPhyResponse</a>?</code>
-            </td>
-        </tr></table>
-
-### SetCountry {#DeviceService.SetCountry}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>req</code></td>
-            <td>
-                <code><a class='link' href='#SetCountryRequest'>SetCountryRequest</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-        </tr></table>
-
-### WatchDevices {#DeviceService.WatchDevices}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>watcher</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#DeviceWatcher'>DeviceWatcher</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ## DeviceWatcher {#DeviceWatcher}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=81)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=90)*
 
 
 ### OnIfaceAdded {#DeviceWatcher.OnIfaceAdded}
@@ -644,7 +487,7 @@
 
 
 
-#### Response
+#### Response {#DeviceWatcher.OnIfaceAdded_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -659,7 +502,7 @@
 
 
 
-#### Response
+#### Response {#DeviceWatcher.OnIfaceRemoved_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -674,7 +517,7 @@
 
 
 
-#### Response
+#### Response {#DeviceWatcher.OnPhyAdded_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -689,7 +532,7 @@
 
 
 
-#### Response
+#### Response {#DeviceWatcher.OnPhyRemoved_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -703,8 +546,54 @@
 
 ## **STRUCTS**
 
-### ClearCountryRequest {#ClearCountryRequest}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=77)*
+### AddIfaceRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AddIfaceRequest data-text="AddIfaceRequest"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=80)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddIfaceRequest.phy_id">
+            <td><code>phy_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="AddIfaceRequest.assigned_iface_id">
+            <td><code>assigned_iface_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="AddIfaceRequest.iface">
+            <td><code>iface</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.mlme/'>fuchsia.wlan.mlme</a>/<a class='link' href='../fuchsia.wlan.mlme/#MLME'>MLME</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### AddIfaceResponse  {#AddIfaceResponse data-text="AddIfaceResponse"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=86)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddIfaceResponse.iface_id">
+            <td><code>iface_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ClearCountryRequest  {#ClearCountryRequest data-text="ClearCountryRequest"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=76)*
 
 
 
@@ -719,8 +608,8 @@
         </tr>
 </table>
 
-### CreateIfaceRequest {#CreateIfaceRequest}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=54)*
+### CreateIfaceRequest  {#CreateIfaceRequest data-text="CreateIfaceRequest"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=53)*
 
 
 
@@ -749,8 +638,8 @@
         </tr>
 </table>
 
-### CreateIfaceResponse {#CreateIfaceResponse}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=60)*
+### CreateIfaceResponse  {#CreateIfaceResponse data-text="CreateIfaceResponse"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=59)*
 
 
 
@@ -765,8 +654,8 @@
         </tr>
 </table>
 
-### DestroyIfaceRequest {#DestroyIfaceRequest}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=64)*
+### DestroyIfaceRequest  {#DestroyIfaceRequest data-text="DestroyIfaceRequest"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=63)*
 
 
 
@@ -781,8 +670,8 @@
         </tr>
 </table>
 
-### DeviceMonitor_GetCountry_Response {#DeviceMonitor_GetCountry_Response}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=124)*
+### DeviceMonitor_GetCountry_Response  {#DeviceMonitor_GetCountry_Response data-text="DeviceMonitor_GetCountry_Response"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=183)*
 
 
 
@@ -797,24 +686,8 @@
         </tr>
 </table>
 
-### DeviceService_GetCountry_Response {#DeviceService_GetCountry_Response}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=111)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceService_GetCountry_Response.resp">
-            <td><code>resp</code></td>
-            <td>
-                <code><a class='link' href='#GetCountryResponse'>GetCountryResponse</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### GetCountryResponse {#GetCountryResponse}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=68)*
+### GetCountryResponse  {#GetCountryResponse data-text="GetCountryResponse"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=67)*
 
 
 
@@ -829,8 +702,8 @@
         </tr>
 </table>
 
-### IfaceListItem {#IfaceListItem}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=31)*
+### IfaceListItem  {#IfaceListItem data-text="IfaceListItem"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=30)*
 
 
 
@@ -845,8 +718,8 @@
         </tr>
 </table>
 
-### ListIfacesResponse {#ListIfacesResponse}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=50)*
+### ListIfacesResponse  {#ListIfacesResponse data-text="ListIfacesResponse"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=49)*
 
 
 
@@ -861,8 +734,8 @@
         </tr>
 </table>
 
-### ListPhysResponse {#ListPhysResponse}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=19)*
+### ListPhysResponse  {#ListPhysResponse data-text="ListPhysResponse"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=18)*
 
 
 
@@ -877,8 +750,8 @@
         </tr>
 </table>
 
-### PhyListItem {#PhyListItem}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=14)*
+### PhyListItem  {#PhyListItem data-text="PhyListItem"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=13)*
 
 
 
@@ -900,8 +773,8 @@
         </tr>
 </table>
 
-### QueryIfaceResponse {#QueryIfaceResponse}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=35)*
+### QueryIfaceResponse  {#QueryIfaceResponse data-text="QueryIfaceResponse"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=34)*
 
 
 
@@ -957,8 +830,8 @@
         </tr>
 </table>
 
-### QueryPhyRequest {#QueryPhyRequest}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=23)*
+### QueryPhyRequest  {#QueryPhyRequest data-text="QueryPhyRequest"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=22)*
 
 
 
@@ -973,8 +846,8 @@
         </tr>
 </table>
 
-### QueryPhyResponse {#QueryPhyResponse}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=27)*
+### QueryPhyResponse  {#QueryPhyResponse data-text="QueryPhyResponse"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=26)*
 
 
 
@@ -989,8 +862,8 @@
         </tr>
 </table>
 
-### SetCountryRequest {#SetCountryRequest}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=72)*
+### SetCountryRequest  {#SetCountryRequest data-text="SetCountryRequest"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=71)*
 
 
 
@@ -1020,8 +893,8 @@
 
 ## **UNIONS**
 
-### DeviceMonitor_GetCountry_Result {#DeviceMonitor_GetCountry_Result}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=124)*
+### DeviceMonitor_GetCountry_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DeviceMonitor_GetCountry_Result data-text="DeviceMonitor_GetCountry_Result"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=183)*
 
 
 <table>
@@ -1032,25 +905,6 @@
             </td>
             <td></td>
         </tr><tr id="DeviceMonitor_GetCountry_Result.err">
-            <td><code>err</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### DeviceService_GetCountry_Result {#DeviceService_GetCountry_Result}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=111)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceService_GetCountry_Result.response">
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#DeviceService_GetCountry_Response'>DeviceService_GetCountry_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr id="DeviceService_GetCountry_Result.err">
             <td><code>err</code></td>
             <td>
                 <code>int32</code>

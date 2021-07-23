@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.cpu.ctrl
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=25)*
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=23)*
 
 
 ### GetLogicalCoreId {#Device.GetLogicalCoreId}
@@ -15,7 +17,7 @@
 performance domain. <code>index</code> must be a value in the range [0, n) where
 n is the value returned by GetNumLogicalCores().</p>
 
-#### Request
+#### Request {#Device.GetLogicalCoreId_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -26,7 +28,7 @@ n is the value returned by GetNumLogicalCores().</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.GetLogicalCoreId_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -41,13 +43,13 @@ n is the value returned by GetNumLogicalCores().</p>
 <p>Returns the number of logical cores contained within this performance
 domain.</p>
 
-#### Request
+#### Request {#Device.GetNumLogicalCores_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Device.GetNumLogicalCores_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -62,7 +64,7 @@ domain.</p>
 <p>Returns information about a given performance state for this performance
 domain.</p>
 
-#### Request
+#### Request {#Device.GetPerformanceStateInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -73,7 +75,7 @@ domain.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.GetPerformanceStateInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -87,8 +89,8 @@ domain.</p>
 
 ## **STRUCTS**
 
-### CpuPerformanceStateInfo {#CpuPerformanceStateInfo}
-*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=17)*
+### CpuPerformanceStateInfo  {#CpuPerformanceStateInfo data-text="CpuPerformanceStateInfo"}
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=15)*
 
 <p>A collection of some basic information for a given performance state.</p>
 
@@ -112,7 +114,7 @@ domain.</p>
         </tr>
 </table>
 
-### Device_GetPerformanceStateInfo_Response {#Device_GetPerformanceStateInfo_Response}
+### Device_GetPerformanceStateInfo_Response  {#Device_GetPerformanceStateInfo_Response data-text="Device_GetPerformanceStateInfo_Response"}
 *Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=28)*
 
 
@@ -136,7 +138,7 @@ domain.</p>
 
 ## **UNIONS**
 
-### Device_GetPerformanceStateInfo_Result {#Device_GetPerformanceStateInfo_Result}
+### Device_GetPerformanceStateInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_GetPerformanceStateInfo_Result data-text="Device_GetPerformanceStateInfo_Result"}
 *Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=28)*
 
 
@@ -163,7 +165,7 @@ domain.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="FREQUENCY_UNKNOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=13">FREQUENCY_UNKNOWN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=11">FREQUENCY_UNKNOWN</a></td>
             <td>
                     <code>-1</code>
                 </td>
@@ -174,7 +176,7 @@ are unknown respectively.</p>
 </td>
         </tr>
     <tr id="VOLTAGE_UNKNOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=14">VOLTAGE_UNKNOWN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=12">VOLTAGE_UNKNOWN</a></td>
             <td>
                     <code>-1</code>
                 </td>

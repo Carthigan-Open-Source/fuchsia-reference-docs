@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.display.capture
@@ -17,7 +19,7 @@ controller hardware registers with the physical address of the VMO to be
 used for capture. Returns out_capture_handle which maps to the allocated
 resource</p>
 
-#### Request
+#### Request {#DisplayCaptureImpl.ImportImageForCapture_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -33,7 +35,7 @@ resource</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DisplayCaptureImpl.ImportImageForCapture_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -52,13 +54,13 @@ resource</p>
 
 <p>Returns true if capture is completed. False otherwise.</p>
 
-#### Request
+#### Request {#DisplayCaptureImpl.IsCaptureCompleted_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DisplayCaptureImpl.IsCaptureCompleted_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -74,7 +76,7 @@ resource</p>
 Releasing resources from an active capture is not allowed and will cause
 unexpected behavior.</p>
 
-#### Request
+#### Request {#DisplayCaptureImpl.ReleaseCapture_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -85,7 +87,7 @@ unexpected behavior.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DisplayCaptureImpl.ReleaseCapture_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -100,7 +102,7 @@ unexpected behavior.</p>
 <p>The function will only be called once, and it will be called before any other
 functions are called.</p>
 
-#### Request
+#### Request {#DisplayCaptureImpl.SetDisplayCaptureInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -111,7 +113,7 @@ functions are called.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DisplayCaptureImpl.SetDisplayCaptureInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -126,7 +128,7 @@ Drivers should not leave display hardware in this unexpected state.
 Drivers are expected to stop and/or abort capture if no valid
 image is being displayed.</p>
 
-#### Request
+#### Request {#DisplayCaptureImpl.StartCapture_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -137,7 +139,7 @@ image is being displayed.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DisplayCaptureImpl.StartCapture_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -148,19 +150,19 @@ image is being displayed.</p>
         </tr></table>
 
 ## DisplayCaptureInterface {#DisplayCaptureInterface}
-*Defined in [fuchsia.hardware.display.capture/display-capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.capture/display-capture.fidl;l=13)*
+*Defined in [fuchsia.hardware.display.capture/display-capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.capture/display-capture.fidl;l=12)*
 
 
 ### OnCaptureComplete {#DisplayCaptureInterface.OnCaptureComplete}
 
 
-#### Request
+#### Request {#DisplayCaptureInterface.OnCaptureComplete_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DisplayCaptureInterface.OnCaptureComplete_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -185,7 +187,7 @@ image is being displayed.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ZxUnownedHandle">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.capture/display-capture.fidl;l=10">ZxUnownedHandle</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.capture/display-capture.fidl;l=8">ZxUnownedHandle</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>

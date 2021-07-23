@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.usb.descriptor
@@ -7,8 +9,8 @@
 
 ## **STRUCTS**
 
-### UsbDeviceDescriptor {#UsbDeviceDescriptor}
-*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.fidl;l=27)*
+### UsbDeviceDescriptor  {#UsbDeviceDescriptor data-text="UsbDeviceDescriptor"}
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.fidl;l=25)*
 
 
 
@@ -114,8 +116,8 @@
         </tr>
 </table>
 
-### UsbEndpointDescriptor {#UsbEndpointDescriptor}
-*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.fidl;l=54)*
+### UsbEndpointDescriptor  {#UsbEndpointDescriptor data-text="UsbEndpointDescriptor"}
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.fidl;l=52)*
 
 
 
@@ -165,8 +167,8 @@
         </tr>
 </table>
 
-### UsbInterfaceDescriptor {#UsbInterfaceDescriptor}
-*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.fidl;l=64)*
+### UsbInterfaceDescriptor  {#UsbInterfaceDescriptor data-text="UsbInterfaceDescriptor"}
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.fidl;l=62)*
 
 
 
@@ -237,8 +239,8 @@
         </tr>
 </table>
 
-### UsbSetup {#UsbSetup}
-*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.fidl;l=18)*
+### UsbSetup  {#UsbSetup data-text="UsbSetup"}
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.fidl;l=16)*
 
 
 
@@ -281,8 +283,8 @@
         </tr>
 </table>
 
-### UsbSsEpCompDescriptor {#UsbSsEpCompDescriptor}
-*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.fidl;l=45)*
+### UsbSsEpCompDescriptor  {#UsbSsEpCompDescriptor data-text="UsbSsEpCompDescriptor"}
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.fidl;l=43)*
 
 
 
@@ -329,10 +331,10 @@
 
 ## **ENUMS**
 
-### UsbSpeed {#UsbSpeed}
+### UsbSpeed [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#UsbSpeed}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.fidl;l=9)*
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.fidl;l=7)*
 
 
 

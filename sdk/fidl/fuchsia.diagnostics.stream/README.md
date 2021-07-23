@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.diagnostics.stream
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Source {#Source}
-*Defined in [fuchsia.diagnostics.stream/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.stream/source.fidl;l=30)*
+*Defined in [fuchsia.diagnostics.stream/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.stream/source.fidl;l=28)*
 
 <p>A component with records for the Diagnostics system to retrieve.</p>
 <p>To record diagnostics, a component allocates a VMO and begins writing records into the buffer,
@@ -31,7 +33,7 @@ does not intend to write further records.</p>
 
 
 
-#### Response
+#### Response {#Source.OnBufferDone_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -49,7 +51,7 @@ buffer is (re)initialized.</p>
 
 
 
-#### Response
+#### Response {#Source.OnBufferInit_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -65,7 +67,7 @@ buffer is (re)initialized.</p>
 wishes it should zero the buffer's contents and recycle it for future records. Buffers must
 be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 
-#### Request
+#### Request {#Source.RetireBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -81,8 +83,8 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 
 ## **STRUCTS**
 
-### Argument {#Argument}
-*Defined in [fuchsia.diagnostics.stream/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.stream/record.fidl;l=35)*
+### Argument  {#Argument data-text="Argument"}
+*Defined in [fuchsia.diagnostics.stream/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.stream/record.fidl;l=33)*
 
 <p>A named key-value pair in the diagnostic record.</p>
 
@@ -107,8 +109,8 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
         </tr>
 </table>
 
-### Record {#Record}
-*Defined in [fuchsia.diagnostics.stream/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.stream/record.fidl;l=24)*
+### Record  {#Record data-text="Record"}
+*Defined in [fuchsia.diagnostics.stream/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.stream/record.fidl;l=22)*
 
 <p>A record in the diagnostic stream.</p>
 
@@ -149,8 +151,8 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 
 ## **UNIONS**
 
-### Value {#Value}
-*Defined in [fuchsia.diagnostics.stream/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.stream/record.fidl;l=44)*
+### Value [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
+*Defined in [fuchsia.diagnostics.stream/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.stream/record.fidl;l=42)*
 
 <p>An argument value which can be one of several types.</p>
 
@@ -193,7 +195,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ARGS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.stream/record.fidl;l=13">MAX_ARGS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.stream/record.fidl;l=11">MAX_ARGS</a></td>
             <td>
                     <code>15</code>
                 </td>
@@ -203,7 +205,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 </td>
         </tr>
     <tr id="MAX_ARG_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.stream/record.fidl;l=17">MAX_ARG_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.stream/record.fidl;l=15">MAX_ARG_NAME_LENGTH</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -213,7 +215,7 @@ to be used repeatedly, many times.</p>
 </td>
         </tr>
     <tr id="MAX_TEXT_ARG_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.stream/record.fidl;l=20">MAX_TEXT_ARG_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.stream/record.fidl;l=18">MAX_TEXT_ARG_LENGTH</a></td>
             <td>
                     <code>32768</code>
                 </td>

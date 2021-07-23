@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.accessibility.gesture
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Listener {#Listener}
-*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=39)*
+*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=37)*
 
 <p>An interface to listen for accessibility gestures.</p>
 <p>Accessibility services offer a set of gestures defined in Type above, which
@@ -32,7 +34,7 @@ same locale that the UI component is displaying its content.
 If the utterance is empty, it is assumed that no spoken output is
 necessary to describe the result of the action.</p>
 
-#### Request
+#### Request {#Listener.OnGesture_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -43,7 +45,7 @@ necessary to describe the result of the action.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Listener.OnGesture_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -59,7 +61,7 @@ necessary to describe the result of the action.</p>
         </tr></table>
 
 ## ListenerRegistry {#ListenerRegistry}
-*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=53)*
+*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=56)*
 
 <p>An interface for registering a listener of accessibility gestures.</p>
 
@@ -73,7 +75,7 @@ is closed.
 In case of any failure, the channel of the listener is closed with an
 epitaph.</p>
 
-#### Request
+#### Request {#ListenerRegistry.Register_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -84,7 +86,7 @@ epitaph.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#ListenerRegistry.Register_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -97,10 +99,10 @@ epitaph.</p>
 
 ## **ENUMS**
 
-### Type {#Type}
+### Type [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Type}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=15)*
+*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=13)*
 
 <p>Gestures types that accessibility offers to a UI component for listening.</p>
 
@@ -140,7 +142,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_UTTERANCE_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=12">MAX_UTTERANCE_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=10">MAX_UTTERANCE_SIZE</a></td>
             <td>
                     <code>16384</code>
                 </td>

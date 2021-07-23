@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.io
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Directory {#Directory}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=472)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=542)*
 
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
@@ -35,7 +37,7 @@ have a different server end of the socket and there will be a single client end 
 inotify instance on inotify init.</li>
 </ul>
 
-#### Request
+#### Request {#Directory.AddInotifyFilter_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -61,7 +63,7 @@ inotify instance on inotify init.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Directory.AddInotifyFilter_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -90,7 +92,7 @@ example, another connection might hold a conflicting lock type.</li>
 to acquire the given type of lock.</li>
 </ul>
 
-#### Request
+#### Request {#Directory.AdvisoryLock_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -101,7 +103,7 @@ to acquire the given type of lock.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Directory.AdvisoryLock_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -131,7 +133,7 @@ Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
 
-#### Request
+#### Request {#Directory.Clone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -153,13 +155,13 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Directory.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Directory.Close_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -175,13 +177,13 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Directory.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Directory.Describe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -196,13 +198,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Directory.GetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Directory.GetAttr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -224,13 +226,13 @@ access to it at a later point in time.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#Directory.GetToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Directory.GetToken_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -256,7 +258,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#Directory.Link_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -277,7 +279,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Directory.Link_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -294,13 +296,13 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 This method has the same functionality as GetFlags for File and is
 meant as an in-progress replacement.</p>
 
-#### Request
+#### Request {#Directory.NodeGetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Directory.NodeGetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -326,7 +328,7 @@ Supported flags which can be turned on / off:</p>
 This method has the same functionality as SetFlags for File and is
 meant as an in-progress replacement.</p>
 
-#### Request
+#### Request {#Directory.NodeSetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -337,7 +339,7 @@ meant as an in-progress replacement.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Directory.NodeSetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -356,7 +358,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-#### Response
+#### Response {#Directory.OnOpen_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -374,14 +376,15 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 ### Open {#Directory.Open}
 
 <p>Opens a new object relative to this directory object.</p>
-<p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters,
-and should never be empty; i.e., &quot;&quot; is an invalid path. Paths should not contain
-a leading &quot;/&quot;.</p>
+<p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters, and should never be
+empty; i.e. &quot;&quot; is an invalid path. A trailing slash implies OPEN_FLAG_DIRECTORY. Components
+must not be empty (i.e. &quot;foo//bar&quot; is invalid). &quot;..&quot; is disallowed anywhere in the path. &quot;.&quot;
+is only allowed if the path is exactly &quot;.&quot;, but not otherwise. A leading '/' is allowed (and
+is treated the same way as if not present, i.e. &quot;/foo/bar' and &quot;foo/bar&quot; are the same).</p>
 <p><code>flags</code> may be any of the <code>OPEN_FLAG_*</code> and <code>OPEN_RIGHT_*</code> values, bitwise ORed together.
 The <code>OPEN_FLAG_DESCRIBE</code> flag may cause an <code>OnOpen</code> event to be transmitted
 on the <code>object</code> handle, indicating the type of object opened.</p>
-<p>If an unknown value is sent for either flags or mode, the connection should
-be closed.</p>
+<p>If an unknown value is sent for flags the connection should be closed.</p>
 <p><code>OPEN_RIGHT_*</code> flags provided in <code>flags</code> will restrict access rights on
 the <code>object</code> channel which will be connected to the opened entity.</p>
 <p>Rights are never increased. When you open a nested entity within a directory, you may only
@@ -390,8 +393,15 @@ Exceeding those rights causes an access denied error to be transmitted in the
 <code>OnOpen</code> event if applicable, and the <code>object</code> connection closed.</p>
 <p>The caller must specify either one or more of the <code>OPEN_RIGHT_*</code> flags, or
 the <code>OPEN_FLAG_NODE_REFERENCE</code> flag.</p>
+<p><code>mode</code> is only used if an object is created and indicates the type of object to be
+created. An unsupported mode will cause the connection to be closed.
+The mode type, if set, must always be consistent with the OPEN_FLAG_DIRECTORY and
+OPEN_FLAG_NOT_DIRECTORY flags, even if an object is not being created. If an object is not
+being created, <code>mode</code> is otherwise ignored. If an object is being created and the mode
+type is not set, a directory will be created if OPEN_FLAG_DIRECTORY is set (explicitly or
+implicitly), or otherwise a server chosen object type.</p>
 
-#### Request
+#### Request {#Directory.Open_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -440,7 +450,7 @@ offset which is updated on subsequent calls to ReadDirents.</p>
 <p>This method does not require any rights, since one could always probe for
 directory contents by triggering name conflicts during file creation.</p>
 
-#### Request
+#### Request {#Directory.ReadDirents_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -451,7 +461,7 @@ directory contents by triggering name conflicts during file creation.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Directory.ReadDirents_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -476,7 +486,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#Directory.Rename_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -497,7 +507,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Directory.Rename_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -527,7 +537,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 </li>
 </ul>
 
-#### Request
+#### Request {#Directory.Rename2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -548,7 +558,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Directory.Rename2_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -563,13 +573,13 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <p>Resets the directory seek offset.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
 
-#### Request
+#### Request {#Directory.Rewind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Directory.Rewind_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -586,7 +596,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#Directory.SetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -602,7 +612,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Directory.SetAttr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -617,13 +627,13 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Directory.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Directory.Sync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -658,7 +668,7 @@ allow writable access.
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#Directory.Unlink_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -669,7 +679,7 @@ allow writable access.
         </tr></table>
 
 
-#### Response
+#### Response {#Directory.Unlink_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -705,7 +715,7 @@ directory was found.</li>
 <li><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></li>
 </ul>
 
-#### Request
+#### Request {#Directory.Unlink2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -721,7 +731,7 @@ directory was found.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#Directory.Unlink2_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -748,7 +758,7 @@ watcher request channel.</p>
 Options must be zero; it is reserved.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
 
-#### Request
+#### Request {#Directory.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -769,7 +779,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Directory.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -780,7 +790,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 ## DirectoryAdmin {#DirectoryAdmin}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=721)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=846)*
 
 <p>DirectoryAdmin defines a directory which is capable of handling
 administrator tasks within the filesystem.</p>
@@ -810,7 +820,7 @@ have a different server end of the socket and there will be a single client end 
 inotify instance on inotify init.</li>
 </ul>
 
-#### Request
+#### Request {#DirectoryAdmin.AddInotifyFilter_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -836,7 +846,7 @@ inotify instance on inotify init.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.AddInotifyFilter_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -865,7 +875,7 @@ example, another connection might hold a conflicting lock type.</li>
 to acquire the given type of lock.</li>
 </ul>
 
-#### Request
+#### Request {#DirectoryAdmin.AdvisoryLock_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -876,7 +886,7 @@ to acquire the given type of lock.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.AdvisoryLock_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -906,7 +916,7 @@ Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.Clone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -928,13 +938,13 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.Close_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -950,13 +960,13 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.Describe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -971,13 +981,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.GetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.GetAttr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -996,13 +1006,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Acquire the path to the device backing this filesystem, if there is one.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.GetDevicePath_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.GetDevicePath_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1024,13 +1034,13 @@ access to it at a later point in time.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.GetToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.GetToken_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1056,7 +1066,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.Link_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1077,7 +1087,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.Link_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1094,7 +1104,7 @@ All future requests to this node will be forwarded to the remote filesystem.
 To re-open a node without forwarding to the remote target, the node
 should be opened with <code>OPEN_FLAG_NO_REMOTE</code>.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.Mount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1105,7 +1115,7 @@ should be opened with <code>OPEN_FLAG_NO_REMOTE</code>.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.Mount_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1120,7 +1130,7 @@ should be opened with <code>OPEN_FLAG_NO_REMOTE</code>.</p>
 <p>Atomically create a directory with a provided path, and mount the
 remote handle to the newly created directory.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.MountAndCreate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1141,7 +1151,7 @@ remote handle to the newly created directory.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.MountAndCreate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1158,13 +1168,13 @@ remote handle to the newly created directory.</p>
 This method has the same functionality as GetFlags for File and is
 meant as an in-progress replacement.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.NodeGetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.NodeGetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1190,7 +1200,7 @@ Supported flags which can be turned on / off:</p>
 This method has the same functionality as SetFlags for File and is
 meant as an in-progress replacement.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.NodeSetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1201,7 +1211,7 @@ meant as an in-progress replacement.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.NodeSetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1220,7 +1230,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-#### Response
+#### Response {#DirectoryAdmin.OnOpen_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1238,14 +1248,15 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 ### Open {#DirectoryAdmin.Open}
 
 <p>Opens a new object relative to this directory object.</p>
-<p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters,
-and should never be empty; i.e., &quot;&quot; is an invalid path. Paths should not contain
-a leading &quot;/&quot;.</p>
+<p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters, and should never be
+empty; i.e. &quot;&quot; is an invalid path. A trailing slash implies OPEN_FLAG_DIRECTORY. Components
+must not be empty (i.e. &quot;foo//bar&quot; is invalid). &quot;..&quot; is disallowed anywhere in the path. &quot;.&quot;
+is only allowed if the path is exactly &quot;.&quot;, but not otherwise. A leading '/' is allowed (and
+is treated the same way as if not present, i.e. &quot;/foo/bar' and &quot;foo/bar&quot; are the same).</p>
 <p><code>flags</code> may be any of the <code>OPEN_FLAG_*</code> and <code>OPEN_RIGHT_*</code> values, bitwise ORed together.
 The <code>OPEN_FLAG_DESCRIBE</code> flag may cause an <code>OnOpen</code> event to be transmitted
 on the <code>object</code> handle, indicating the type of object opened.</p>
-<p>If an unknown value is sent for either flags or mode, the connection should
-be closed.</p>
+<p>If an unknown value is sent for flags the connection should be closed.</p>
 <p><code>OPEN_RIGHT_*</code> flags provided in <code>flags</code> will restrict access rights on
 the <code>object</code> channel which will be connected to the opened entity.</p>
 <p>Rights are never increased. When you open a nested entity within a directory, you may only
@@ -1254,8 +1265,15 @@ Exceeding those rights causes an access denied error to be transmitted in the
 <code>OnOpen</code> event if applicable, and the <code>object</code> connection closed.</p>
 <p>The caller must specify either one or more of the <code>OPEN_RIGHT_*</code> flags, or
 the <code>OPEN_FLAG_NODE_REFERENCE</code> flag.</p>
+<p><code>mode</code> is only used if an object is created and indicates the type of object to be
+created. An unsupported mode will cause the connection to be closed.
+The mode type, if set, must always be consistent with the OPEN_FLAG_DIRECTORY and
+OPEN_FLAG_NOT_DIRECTORY flags, even if an object is not being created. If an object is not
+being created, <code>mode</code> is otherwise ignored. If an object is being created and the mode
+type is not set, a directory will be created if OPEN_FLAG_DIRECTORY is set (explicitly or
+implicitly), or otherwise a server chosen object type.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.Open_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1286,13 +1304,13 @@ the <code>OPEN_FLAG_NODE_REFERENCE</code> flag.</p>
 
 <p>Query the filesystem for filesystem-specific information.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.QueryFilesystem_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.QueryFilesystem_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1329,7 +1347,7 @@ offset which is updated on subsequent calls to ReadDirents.</p>
 <p>This method does not require any rights, since one could always probe for
 directory contents by triggering name conflicts during file creation.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.ReadDirents_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1340,7 +1358,7 @@ directory contents by triggering name conflicts during file creation.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.ReadDirents_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1365,7 +1383,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.Rename_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1386,7 +1404,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.Rename_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1416,7 +1434,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 </li>
 </ul>
 
-#### Request
+#### Request {#DirectoryAdmin.Rename2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1437,7 +1455,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.Rename2_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1452,13 +1470,13 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <p>Resets the directory seek offset.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.Rewind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.Rewind_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1475,7 +1493,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.SetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1491,7 +1509,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.SetAttr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1506,13 +1524,13 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.Sync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1547,7 +1565,7 @@ allow writable access.
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.Unlink_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1558,7 +1576,7 @@ allow writable access.
         </tr></table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.Unlink_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1594,7 +1612,7 @@ directory was found.</li>
 <li><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></li>
 </ul>
 
-#### Request
+#### Request {#DirectoryAdmin.Unlink2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1610,7 +1628,7 @@ directory was found.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.Unlink2_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1625,13 +1643,13 @@ directory was found.</li>
 <p>Unmount this filesystem. After this function returns successfully,
 all connections to the filesystem will be terminated.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.Unmount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.Unmount_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1646,13 +1664,13 @@ all connections to the filesystem will be terminated.</p>
 <p>Detach a node which was previously attached to this directory
 with Mount.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.UnmountNode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.UnmountNode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1684,7 +1702,7 @@ watcher request channel.</p>
 Options must be zero; it is reserved.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
 
-#### Request
+#### Request {#DirectoryAdmin.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1705,7 +1723,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#DirectoryAdmin.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1716,7 +1734,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 ## DirectoryWatcher {#DirectoryWatcher}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=466)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=534)*
 
 <p>DirectoryWatcher transmits messages from a filesystem server
 about events happening in the filesystem. Clients can register
@@ -1726,7 +1744,7 @@ filter which events they want to receive notifications for.</p>
 ### OnEvent {#DirectoryWatcher.OnEvent}
 
 
-#### Request
+#### Request {#DirectoryWatcher.OnEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1739,7 +1757,7 @@ filter which events they want to receive notifications for.</p>
 
 
 ## File {#File}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=341)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=365)*
 
 <p>File defines the interface of a node which contains a flat layout of data.</p>
 
@@ -1767,7 +1785,7 @@ example, another connection might hold a conflicting lock type.</li>
 to acquire the given type of lock.</li>
 </ul>
 
-#### Request
+#### Request {#File.AdvisoryLock_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1778,7 +1796,7 @@ to acquire the given type of lock.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#File.AdvisoryLock_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1808,7 +1826,7 @@ Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
 
-#### Request
+#### Request {#File.Clone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1830,13 +1848,13 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#File.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#File.Close_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1852,13 +1870,13 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#File.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#File.Describe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1873,13 +1891,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#File.GetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#File.GetAttr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1905,7 +1923,7 @@ requested access rights.</p>
 <li><code>OPEN_RIGHT_READABLE</code> if <code>flags</code> includes <code>VMO_FLAG_READ</code> or <code>VMO_FLAG_EXEC</code>.</li>
 </ul>
 
-#### Request
+#### Request {#File.GetBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1916,7 +1934,7 @@ requested access rights.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#File.GetBuffer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1936,13 +1954,13 @@ requested access rights.</p>
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#File.GetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#File.GetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1964,13 +1982,13 @@ requested access rights.</p>
 This method has the same functionality as GetFlags for File and is
 meant as an in-progress replacement.</p>
 
-#### Request
+#### Request {#File.NodeGetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#File.NodeGetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1996,7 +2014,7 @@ Supported flags which can be turned on / off:</p>
 This method has the same functionality as SetFlags for File and is
 meant as an in-progress replacement.</p>
 
-#### Request
+#### Request {#File.NodeSetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2007,7 +2025,7 @@ meant as an in-progress replacement.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#File.NodeSetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2026,7 +2044,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-#### Response
+#### Response {#File.OnOpen_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2048,7 +2066,7 @@ The seek offset is moved forward by the number of bytes read.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#File.Read_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2059,7 +2077,7 @@ The seek offset is moved forward by the number of bytes read.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#File.Read_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2081,7 +2099,7 @@ Does not affect the seek offset.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#File.ReadAt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2097,7 +2115,7 @@ Does not affect the seek offset.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#File.ReadAt_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2118,7 +2136,7 @@ Does not affect the seek offset.</p>
 occur.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#File.Seek_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2134,7 +2152,7 @@ occur.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#File.Seek_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2156,7 +2174,7 @@ occur.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#File.SetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2172,7 +2190,7 @@ occur.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#File.SetAttr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2191,7 +2209,7 @@ Supported flags which can be turned on / off:</p>
 </ul>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#File.SetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2202,7 +2220,7 @@ Supported flags which can be turned on / off:</p>
         </tr></table>
 
 
-#### Response
+#### Response {#File.SetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2217,13 +2235,13 @@ Supported flags which can be turned on / off:</p>
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#File.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#File.Sync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2239,7 +2257,7 @@ Supported flags which can be turned on / off:</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#File.Truncate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2250,7 +2268,7 @@ Supported flags which can be turned on / off:</p>
         </tr></table>
 
 
-#### Response
+#### Response {#File.Truncate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2267,7 +2285,7 @@ The seek offset is moved forward by the number of bytes written.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#File.Write_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2278,7 +2296,7 @@ The seek offset is moved forward by the number of bytes written.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#File.Write_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2300,7 +2318,7 @@ Does not affect the seek offset.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#File.WriteAt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2316,7 +2334,7 @@ Does not affect the seek offset.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#File.WriteAt_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2332,7 +2350,7 @@ Does not affect the seek offset.</p>
         </tr></table>
 
 ## Node {#Node}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=187)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=184)*
 
 <p>Node defines the minimal interface for entities which can be accessed in a filesystem.</p>
 
@@ -2356,7 +2374,7 @@ Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
 
-#### Request
+#### Request {#Node.Clone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2378,13 +2396,13 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Node.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Node.Close_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2400,13 +2418,13 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Node.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Node.Describe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2421,13 +2439,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Node.GetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Node.GetAttr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2449,13 +2467,13 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 This method has the same functionality as GetFlags for File and is
 meant as an in-progress replacement.</p>
 
-#### Request
+#### Request {#Node.NodeGetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Node.NodeGetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2481,7 +2499,7 @@ Supported flags which can be turned on / off:</p>
 This method has the same functionality as SetFlags for File and is
 meant as an in-progress replacement.</p>
 
-#### Request
+#### Request {#Node.NodeSetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2492,7 +2510,7 @@ meant as an in-progress replacement.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Node.NodeSetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2511,7 +2529,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-#### Response
+#### Response {#Node.OnOpen_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2533,7 +2551,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
-#### Request
+#### Request {#Node.SetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2549,7 +2567,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 
-#### Response
+#### Response {#Node.SetAttr_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2564,13 +2582,13 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
 
-#### Request
+#### Request {#Node.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Node.Sync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2584,8 +2602,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 ## **STRUCTS**
 
-### DatagramSocket {#DatagramSocket}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=110)*
+### DatagramSocket [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DatagramSocket data-text="DatagramSocket"}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=107)*
 
 <p>A <a class='link' href='#NodeInfo'>NodeInfo</a> variant.</p>
 
@@ -2602,8 +2620,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### Device {#Device}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=95)*
+### Device [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device data-text="Device"}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=92)*
 
 <p>A <a class='link' href='#NodeInfo'>NodeInfo</a> variant.</p>
 
@@ -2621,8 +2639,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### DirectoryObject {#DirectoryObject}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=62)*
+### DirectoryObject  {#DirectoryObject data-text="DirectoryObject"}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=60)*
 
 <p>A <a class='link' href='#NodeInfo'>NodeInfo</a> variant.</p>
 
@@ -2631,8 +2649,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Directory_Rename2_Response {#Directory_Rename2_Response}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=649)*
+### Directory_Rename2_Response  {#Directory_Rename2_Response data-text="Directory_Rename2_Response"}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=762)*
 
 
 
@@ -2640,8 +2658,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Directory_Unlink2_Response {#Directory_Unlink2_Response}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=579)*
+### Directory_Unlink2_Response  {#Directory_Unlink2_Response data-text="Directory_Unlink2_Response"}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=674)*
 
 
 
@@ -2649,8 +2667,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### FileObject {#FileObject}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=45)*
+### FileObject [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FileObject data-text="FileObject"}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=43)*
 
 <p>A <a class='link' href='#NodeInfo'>NodeInfo</a> variant.</p>
 
@@ -2680,8 +2698,8 @@ connection that does not have the capability to read.</p>
         </tr>
 </table>
 
-### FilesystemInfo {#FilesystemInfo}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=691)*
+### FilesystemInfo  {#FilesystemInfo data-text="FilesystemInfo"}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=816)*
 
 
 
@@ -2777,8 +2795,8 @@ across reboots.</p>
         </tr>
 </table>
 
-### NodeAttributes {#NodeAttributes}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=279)*
+### NodeAttributes  {#NodeAttributes data-text="NodeAttributes"}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=303)*
 
 <p>NodeAttributes defines generic information about a filesystem node.</p>
 
@@ -2843,8 +2861,8 @@ across reboots.</p>
         </tr>
 </table>
 
-### Pipe {#Pipe}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=67)*
+### Pipe [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Pipe data-text="Pipe"}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=64)*
 
 <p>A <a class='link' href='#NodeInfo'>NodeInfo</a> variant.</p>
 
@@ -2860,8 +2878,8 @@ across reboots.</p>
         </tr>
 </table>
 
-### Service {#Service}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=35)*
+### Service  {#Service data-text="Service"}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=34)*
 
 <p>A <a class='link' href='#NodeInfo'>NodeInfo</a> variant.</p>
 
@@ -2870,8 +2888,8 @@ across reboots.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### StreamSocket {#StreamSocket}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=117)*
+### StreamSocket [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StreamSocket data-text="StreamSocket"}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=114)*
 
 <p>A <a class='link' href='#NodeInfo'>NodeInfo</a> variant.</p>
 
@@ -2887,8 +2905,8 @@ across reboots.</p>
         </tr>
 </table>
 
-### Tty {#Tty}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=104)*
+### Tty [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Tty data-text="Tty"}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=101)*
 
 <p>A <a class='link' href='#NodeInfo'>NodeInfo</a> variant.</p>
 
@@ -2904,8 +2922,8 @@ across reboots.</p>
         </tr>
 </table>
 
-### Vmofile {#Vmofile}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=73)*
+### Vmofile [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Vmofile data-text="Vmofile"}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=70)*
 
 <p>A <a class='link' href='#NodeInfo'>NodeInfo</a> variant.</p>
 
@@ -2938,8 +2956,8 @@ across reboots.</p>
         </tr>
 </table>
 
-### WatchedEvent {#WatchedEvent}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=455)*
+### WatchedEvent  {#WatchedEvent data-text="WatchedEvent"}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=523)*
 
 <p>WatchedEvent describes events returned from a DirectoryWatcher.</p>
 
@@ -2973,10 +2991,10 @@ across reboots.</p>
 
 ## **ENUMS**
 
-### SeekOrigin {#SeekOrigin}
+### SeekOrigin [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SeekOrigin}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=312)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=336)*
 
 <p>Update the Seek offset.</p>
 
@@ -3005,8 +3023,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Directory_Rename2_Result {#Directory_Rename2_Result}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=649)*
+### Directory_Rename2_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Rename2_Result data-text="Directory_Rename2_Result"}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=762)*
 
 
 <table>
@@ -3024,8 +3042,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Directory_Unlink2_Result {#Directory_Unlink2_Result}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=579)*
+### Directory_Unlink2_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Unlink2_Result data-text="Directory_Unlink2_Result"}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=674)*
 
 
 <table>
@@ -3043,8 +3061,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### NodeInfo {#NodeInfo}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=14)*
+### NodeInfo [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeInfo data-text="NodeInfo"}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=13)*
 
 <p>Connection information.</p>
 <p>Refer to <a class='link' href='#Node.Describe'>Node.Describe</a> and <a class='link' href='#Node.OnOpen'>Node.OnOpen</a> for usage.</p>
@@ -3126,7 +3144,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CLONE_FLAG_SAME_RIGHTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=184">CLONE_FLAG_SAME_RIGHTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=181">CLONE_FLAG_SAME_RIGHTS</a></td>
             <td>
                     <code>67108864</code>
                 </td>
@@ -3137,7 +3155,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_ERROR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=89">DEVICE_SIGNAL_ERROR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=86">DEVICE_SIGNAL_ERROR</a></td>
             <td>
                     <code>134217728</code>
                 </td>
@@ -3146,7 +3164,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_HANGUP">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=91">DEVICE_SIGNAL_HANGUP</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=88">DEVICE_SIGNAL_HANGUP</a></td>
             <td>
                     <code>268435456</code>
                 </td>
@@ -3155,7 +3173,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_OOB">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=85">DEVICE_SIGNAL_OOB</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=82">DEVICE_SIGNAL_OOB</a></td>
             <td>
                     <code>33554432</code>
                 </td>
@@ -3164,7 +3182,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_READABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=83">DEVICE_SIGNAL_READABLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=80">DEVICE_SIGNAL_READABLE</a></td>
             <td>
                     <code>16777216</code>
                 </td>
@@ -3173,7 +3191,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_WRITABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=87">DEVICE_SIGNAL_WRITABLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=84">DEVICE_SIGNAL_WRITABLE</a></td>
             <td>
                     <code>67108864</code>
                 </td>
@@ -3182,7 +3200,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="DIRENT_TYPE_BLOCK_DEVICE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=417">DIRENT_TYPE_BLOCK_DEVICE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=485">DIRENT_TYPE_BLOCK_DEVICE</a></td>
             <td>
                     <code>6</code>
                 </td>
@@ -3191,7 +3209,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="DIRENT_TYPE_DIRECTORY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=415">DIRENT_TYPE_DIRECTORY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=483">DIRENT_TYPE_DIRECTORY</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -3200,7 +3218,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="DIRENT_TYPE_FILE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=419">DIRENT_TYPE_FILE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=487">DIRENT_TYPE_FILE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -3209,7 +3227,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="DIRENT_TYPE_SERVICE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=423">DIRENT_TYPE_SERVICE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=491">DIRENT_TYPE_SERVICE</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -3218,7 +3236,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="DIRENT_TYPE_SOCKET">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=421">DIRENT_TYPE_SOCKET</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=489">DIRENT_TYPE_SOCKET</a></td>
             <td>
                     <code>12</code>
                 </td>
@@ -3227,7 +3245,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="DIRENT_TYPE_UNKNOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=413">DIRENT_TYPE_UNKNOWN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=481">DIRENT_TYPE_UNKNOWN</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -3236,7 +3254,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="FILE_SIGNAL_READABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=39">FILE_SIGNAL_READABLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=37">FILE_SIGNAL_READABLE</a></td>
             <td>
                     <code>16777216</code>
                 </td>
@@ -3245,7 +3263,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="FILE_SIGNAL_WRITABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=41">FILE_SIGNAL_WRITABLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=39">FILE_SIGNAL_WRITABLE</a></td>
             <td>
                     <code>33554432</code>
                 </td>
@@ -3254,7 +3272,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="INO_UNKNOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=427">INO_UNKNOWN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=495">INO_UNKNOWN</a></td>
             <td>
                     <code>18446744073709551615</code>
                 </td>
@@ -3264,7 +3282,7 @@ from Readdir and GetAttr.</p>
 </td>
         </tr>
     <tr id="MAX_BUF">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=298">MAX_BUF</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=322">MAX_BUF</a></td>
             <td>
                     <code>8192</code>
                 </td>
@@ -3274,7 +3292,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_FILENAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=304">MAX_FILENAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=328">MAX_FILENAME</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -3283,7 +3301,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_FS_NAME_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=689">MAX_FS_NAME_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=814">MAX_FS_NAME_BUFFER</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -3291,7 +3309,7 @@ This capacity is currently set somewhat arbitrarily.</p>
             <td></td>
         </tr>
     <tr id="MAX_PATH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=302">MAX_PATH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=326">MAX_PATH</a></td>
             <td>
                     <code>4096</code>
                 </td>
@@ -3300,7 +3318,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MODE_PROTECTION_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=267">MODE_PROTECTION_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=291">MODE_PROTECTION_MASK</a></td>
             <td>
                     <code>4095</code>
                 </td>
@@ -3312,7 +3330,7 @@ definitions.</p>
 </td>
         </tr>
     <tr id="MODE_TYPE_BLOCK_DEVICE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=273">MODE_TYPE_BLOCK_DEVICE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=297">MODE_TYPE_BLOCK_DEVICE</a></td>
             <td>
                     <code>24576</code>
                 </td>
@@ -3320,7 +3338,7 @@ definitions.</p>
             <td></td>
         </tr>
     <tr id="MODE_TYPE_DIRECTORY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=272">MODE_TYPE_DIRECTORY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=296">MODE_TYPE_DIRECTORY</a></td>
             <td>
                     <code>16384</code>
                 </td>
@@ -3328,7 +3346,7 @@ definitions.</p>
             <td></td>
         </tr>
     <tr id="MODE_TYPE_FILE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=274">MODE_TYPE_FILE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=298">MODE_TYPE_FILE</a></td>
             <td>
                     <code>32768</code>
                 </td>
@@ -3336,7 +3354,7 @@ definitions.</p>
             <td></td>
         </tr>
     <tr id="MODE_TYPE_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=271">MODE_TYPE_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=295">MODE_TYPE_MASK</a></td>
             <td>
                     <code>1044480</code>
                 </td>
@@ -3347,7 +3365,7 @@ for a node type is to take 'mode', bitwise AND it with the
 </td>
         </tr>
     <tr id="MODE_TYPE_SERVICE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=276">MODE_TYPE_SERVICE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=300">MODE_TYPE_SERVICE</a></td>
             <td>
                     <code>65536</code>
                 </td>
@@ -3355,7 +3373,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
     <tr id="MODE_TYPE_SOCKET">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=275">MODE_TYPE_SOCKET</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=299">MODE_TYPE_SOCKET</a></td>
             <td>
                     <code>49152</code>
                 </td>
@@ -3363,7 +3381,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
     <tr id="MOUNT_CREATE_FLAG_REPLACE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=687">MOUNT_CREATE_FLAG_REPLACE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=812">MOUNT_CREATE_FLAG_REPLACE</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3371,7 +3389,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
     <tr id="NODE_ATTRIBUTE_FLAG_CREATION_TIME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=308">NODE_ATTRIBUTE_FLAG_CREATION_TIME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=332">NODE_ATTRIBUTE_FLAG_CREATION_TIME</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3381,7 +3399,7 @@ by the 'flags' argument.</p>
 </td>
         </tr>
     <tr id="NODE_ATTRIBUTE_FLAG_MODIFICATION_TIME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=309">NODE_ATTRIBUTE_FLAG_MODIFICATION_TIME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=333">NODE_ATTRIBUTE_FLAG_MODIFICATION_TIME</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -3389,7 +3407,7 @@ by the 'flags' argument.</p>
             <td></td>
         </tr>
     <tr id="OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=156">OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=153">OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE</a></td>
             <td>
                     <code>46661632</code>
                 </td>
@@ -3399,7 +3417,7 @@ by the 'flags' argument.</p>
 </td>
         </tr>
     <tr id="OPEN_FLAG_APPEND">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=140">OPEN_FLAG_APPEND</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=137">OPEN_FLAG_APPEND</a></td>
             <td>
                     <code>1048576</code>
                 </td>
@@ -3408,7 +3426,7 @@ by the 'flags' argument.</p>
 </td>
         </tr>
     <tr id="OPEN_FLAG_CREATE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=131">OPEN_FLAG_CREATE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=128">OPEN_FLAG_CREATE</a></td>
             <td>
                     <code>65536</code>
                 </td>
@@ -3417,7 +3435,7 @@ by the 'flags' argument.</p>
 </td>
         </tr>
     <tr id="OPEN_FLAG_CREATE_IF_ABSENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=133">OPEN_FLAG_CREATE_IF_ABSENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=130">OPEN_FLAG_CREATE_IF_ABSENT</a></td>
             <td>
                     <code>131072</code>
                 </td>
@@ -3426,7 +3444,7 @@ by the 'flags' argument.</p>
 </td>
         </tr>
     <tr id="OPEN_FLAG_DESCRIBE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=159">OPEN_FLAG_DESCRIBE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=156">OPEN_FLAG_DESCRIBE</a></td>
             <td>
                     <code>8388608</code>
                 </td>
@@ -3436,7 +3454,7 @@ The event will contain a non-null NodeInfo if the open/clone is successful.</p>
 </td>
         </tr>
     <tr id="OPEN_FLAG_DIRECTORY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=138">OPEN_FLAG_DIRECTORY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=135">OPEN_FLAG_DIRECTORY</a></td>
             <td>
                     <code>524288</code>
                 </td>
@@ -3446,7 +3464,7 @@ Return an error if the target object is not a directory.</p>
 </td>
         </tr>
     <tr id="OPEN_FLAG_NODE_REFERENCE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=153">OPEN_FLAG_NODE_REFERENCE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=150">OPEN_FLAG_NODE_REFERENCE</a></td>
             <td>
                     <code>4194304</code>
                 </td>
@@ -3466,7 +3484,7 @@ and, if the node is a file, these extra operations: <code>GetFlags</code>, <code
 </td>
         </tr>
     <tr id="OPEN_FLAG_NOT_DIRECTORY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=180">OPEN_FLAG_NOT_DIRECTORY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=177">OPEN_FLAG_NOT_DIRECTORY</a></td>
             <td>
                     <code>33554432</code>
                 </td>
@@ -3476,7 +3494,7 @@ Return an error if the target object is a directory.</p>
 </td>
         </tr>
     <tr id="OPEN_FLAG_NO_REMOTE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=142">OPEN_FLAG_NO_REMOTE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=139">OPEN_FLAG_NO_REMOTE</a></td>
             <td>
                     <code>2097152</code>
                 </td>
@@ -3485,7 +3503,7 @@ Return an error if the target object is a directory.</p>
 </td>
         </tr>
     <tr id="OPEN_FLAG_POSIX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=177">OPEN_FLAG_POSIX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=174">OPEN_FLAG_POSIX</a></td>
             <td>
                     <code>16777216</code>
                 </td>
@@ -3510,7 +3528,7 @@ on the expected behavior for clients.</p>
 </td>
         </tr>
     <tr id="OPEN_FLAG_TRUNCATE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=135">OPEN_FLAG_TRUNCATE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=132">OPEN_FLAG_TRUNCATE</a></td>
             <td>
                     <code>262144</code>
                 </td>
@@ -3519,7 +3537,7 @@ on the expected behavior for clients.</p>
 </td>
         </tr>
     <tr id="OPEN_RIGHT_ADMIN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=126">OPEN_RIGHT_ADMIN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=123">OPEN_RIGHT_ADMIN</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -3528,7 +3546,7 @@ on the expected behavior for clients.</p>
 </td>
         </tr>
     <tr id="OPEN_RIGHT_EXECUTABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=128">OPEN_RIGHT_EXECUTABLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=125">OPEN_RIGHT_EXECUTABLE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -3537,7 +3555,7 @@ on the expected behavior for clients.</p>
 </td>
         </tr>
     <tr id="OPEN_RIGHT_READABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=122">OPEN_RIGHT_READABLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=119">OPEN_RIGHT_READABLE</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3546,7 +3564,7 @@ on the expected behavior for clients.</p>
 </td>
         </tr>
     <tr id="OPEN_RIGHT_WRITABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=124">OPEN_RIGHT_WRITABLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=121">OPEN_RIGHT_WRITABLE</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -3555,7 +3573,7 @@ on the expected behavior for clients.</p>
 </td>
         </tr>
     <tr id="VMO_FLAG_EXACT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=338">VMO_FLAG_EXACT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=362">VMO_FLAG_EXACT</a></td>
             <td>
                     <code>131072</code>
                 </td>
@@ -3566,7 +3584,7 @@ May not be supplied with <code>VMO_FLAG_PRIVATE</code>.</p>
 </td>
         </tr>
     <tr id="VMO_FLAG_EXEC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=328">VMO_FLAG_EXEC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=352">VMO_FLAG_EXEC</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -3575,7 +3593,7 @@ May not be supplied with <code>VMO_FLAG_PRIVATE</code>.</p>
 </td>
         </tr>
     <tr id="VMO_FLAG_PRIVATE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=333">VMO_FLAG_PRIVATE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=357">VMO_FLAG_PRIVATE</a></td>
             <td>
                     <code>65536</code>
                 </td>
@@ -3586,7 +3604,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="VMO_FLAG_READ">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=322">VMO_FLAG_READ</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=346">VMO_FLAG_READ</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3595,7 +3613,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="VMO_FLAG_WRITE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=325">VMO_FLAG_WRITE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=349">VMO_FLAG_WRITE</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -3604,7 +3622,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_EVENT_ADDED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=432">WATCH_EVENT_ADDED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=500">WATCH_EVENT_ADDED</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3613,7 +3631,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_EVENT_DELETED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=430">WATCH_EVENT_DELETED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=498">WATCH_EVENT_DELETED</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -3622,7 +3640,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_EVENT_EXISTING">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=436">WATCH_EVENT_EXISTING</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=504">WATCH_EVENT_EXISTING</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -3631,7 +3649,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_EVENT_IDLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=438">WATCH_EVENT_IDLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=506">WATCH_EVENT_IDLE</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -3640,7 +3658,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_EVENT_REMOVED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=434">WATCH_EVENT_REMOVED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=502">WATCH_EVENT_REMOVED</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -3649,7 +3667,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_MASK_ADDED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=443">WATCH_MASK_ADDED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=511">WATCH_MASK_ADDED</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -3658,7 +3676,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_MASK_ALL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=451">WATCH_MASK_ALL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=519">WATCH_MASK_ALL</a></td>
             <td>
                     <code>31</code>
                 </td>
@@ -3667,7 +3685,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_MASK_DELETED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=441">WATCH_MASK_DELETED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=509">WATCH_MASK_DELETED</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3676,7 +3694,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_MASK_EXISTING">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=447">WATCH_MASK_EXISTING</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=515">WATCH_MASK_EXISTING</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -3685,7 +3703,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_MASK_IDLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=449">WATCH_MASK_IDLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=517">WATCH_MASK_IDLE</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -3694,7 +3712,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_MASK_REMOVED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=445">WATCH_MASK_REMOVED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=513">WATCH_MASK_REMOVED</a></td>
             <td>
                     <code>4</code>
                 </td>

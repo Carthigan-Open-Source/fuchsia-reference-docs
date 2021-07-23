@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.wlanphyimpl
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## WlanphyImpl {#WlanphyImpl}
-*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=47)*
+*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=46)*
 
 
 ### ClearCountry {#WlanphyImpl.ClearCountry}
 
 <p>Set device to a world-safe country</p>
 
-#### Request
+#### Request {#WlanphyImpl.ClearCountry_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#WlanphyImpl.ClearCountry_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -36,7 +38,7 @@ Some common error codes are:
 ZX_ERR_NO_RESOURCES: maximum number of interfaces have already been created
 ZX_ERR_NOT_SUPPORTED: device does not support the specified role</p>
 
-#### Request
+#### Request {#WlanphyImpl.CreateIface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -47,7 +49,7 @@ ZX_ERR_NOT_SUPPORTED: device does not support the specified role</p>
         </tr></table>
 
 
-#### Response
+#### Response {#WlanphyImpl.CreateIface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -66,7 +68,7 @@ ZX_ERR_NOT_SUPPORTED: device does not support the specified role</p>
 
 <p>Destroy the interface with the matching id.</p>
 
-#### Request
+#### Request {#WlanphyImpl.DestroyIface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -77,7 +79,7 @@ ZX_ERR_NOT_SUPPORTED: device does not support the specified role</p>
         </tr></table>
 
 
-#### Response
+#### Response {#WlanphyImpl.DestroyIface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -92,13 +94,13 @@ ZX_ERR_NOT_SUPPORTED: device does not support the specified role</p>
 <p>Read currently configured country. Implementations are advised to read the
 country directly from the firmware, where possible.</p>
 
-#### Request
+#### Request {#WlanphyImpl.GetCountry_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#WlanphyImpl.GetCountry_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -117,13 +119,13 @@ country directly from the firmware, where possible.</p>
 
 <p>Get information about the capabilities of the physical device.</p>
 
-#### Request
+#### Request {#WlanphyImpl.Query_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#WlanphyImpl.Query_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -142,7 +144,7 @@ country directly from the firmware, where possible.</p>
 
 <p>Set country with a WlanphyCountry</p>
 
-#### Request
+#### Request {#WlanphyImpl.SetCountry_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -153,7 +155,7 @@ country directly from the firmware, where possible.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#WlanphyImpl.SetCountry_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -167,8 +169,8 @@ country directly from the firmware, where possible.</p>
 
 ## **STRUCTS**
 
-### WlanphyImplCreateIfaceReq {#WlanphyImplCreateIfaceReq}
-*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=13)*
+### WlanphyImplCreateIfaceReq [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WlanphyImplCreateIfaceReq data-text="WlanphyImplCreateIfaceReq"}
+*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=11)*
 
 <p>Parameters to create an interface.</p>
 
@@ -210,8 +212,8 @@ but an interface is instantiated with a single role.</p>
         </tr>
 </table>
 
-### WlanphyImplInfo {#WlanphyImplInfo}
-*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=29)*
+### WlanphyImplInfo  {#WlanphyImplInfo data-text="WlanphyImplInfo"}
+*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=27)*
 
 <p>Info about this WLAN PHY.</p>
 
@@ -237,8 +239,8 @@ value.</p>
 
 ## **UNIONS**
 
-### WlanphyCountry {#WlanphyCountry}
-*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=38)*
+### WlanphyCountry [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#WlanphyCountry data-text="WlanphyCountry"}
+*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=36)*
 
 
 <table>
@@ -267,7 +269,7 @@ requires more than two octets.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="WLANPHY_ALPHA2_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=35">WLANPHY_ALPHA2_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=33">WLANPHY_ALPHA2_LEN</a></td>
             <td>
                     <code>2</code>
                 </td>

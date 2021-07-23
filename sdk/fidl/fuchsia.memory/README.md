@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.memory
@@ -6,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Debugger {#Debugger}
-*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory/monitor.fidl;l=56)*
+*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory/monitor.fidl;l=59)*
 
 <p>Interface used to debug the singleton memory_monitor instance.</p>
 
@@ -17,7 +19,7 @@ the specified memory pressure level. Intended for debugging only. Does
 not affect the real memory pressure level on the system, or trigger any
 kernel memory reclamation tasks.</p>
 
-#### Request
+#### Request {#Debugger.SignalMemoryPressure_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -30,14 +32,14 @@ kernel memory reclamation tasks.</p>
 
 
 ## Monitor {#Monitor}
-*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory/monitor.fidl;l=11)*
+*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory/monitor.fidl;l=10)*
 
 <p>Interface used to register for memory notifications.</p>
 
 ### Watch {#Monitor.Watch}
 
 
-#### Request
+#### Request {#Monitor.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -50,14 +52,14 @@ kernel memory reclamation tasks.</p>
 
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory/monitor.fidl;l=50)*
+*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory/monitor.fidl;l=51)*
 
 <p>A watcher for memory changes</p>
 
 ### OnChange {#Watcher.OnChange}
 
 
-#### Request
+#### Request {#Watcher.OnChange_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -73,8 +75,8 @@ kernel memory reclamation tasks.</p>
 
 ## **STRUCTS**
 
-### Stats {#Stats}
-*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory/monitor.fidl;l=15)*
+### Stats  {#Stats data-text="Stats"}
+*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory/monitor.fidl;l=16)*
 
 
 

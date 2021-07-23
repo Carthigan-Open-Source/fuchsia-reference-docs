@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.iommu
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Iommu {#Iommu}
-*Defined in [fuchsia.hardware.iommu/iommu.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.iommu/iommu.fidl;l=11)*
+*Defined in [fuchsia.hardware.iommu/iommu.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.iommu/iommu.fidl;l=10)*
 
 
 ### GetBti {#Iommu.GetBti}
 
 
-#### Request
+#### Request {#Iommu.GetBti_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -28,7 +30,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Iommu.GetBti_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

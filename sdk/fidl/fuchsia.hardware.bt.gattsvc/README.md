@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.bt.gattsvc
@@ -13,7 +15,7 @@
 ### Callback {#BtGattNotificationValue.Callback}
 
 
-#### Request
+#### Request {#BtGattNotificationValue.Callback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -29,13 +31,13 @@
         </tr></table>
 
 
-#### Response
+#### Response {#BtGattNotificationValue.Callback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## BtGattSvc {#BtGattSvc}
-*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=93)*
+*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=98)*
 
 
 ### Connect {#BtGattSvc.Connect}
@@ -45,13 +47,13 @@
 initiated by |connect|. The service will be ready to receive further requests once this
 has been called successfully and the |status| callback has been called with success.</p>
 
-#### Request
+#### Request {#BtGattSvc.Connect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BtGattSvc.Connect_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -74,7 +76,7 @@ has been called successfully and the |status| callback has been called with succ
 <p>The async callback will be called to asynchronously report the result
 of this operation.</p>
 
-#### Request
+#### Request {#BtGattSvc.EnableNotifications_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -90,7 +92,7 @@ of this operation.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#BtGattSvc.EnableNotifications_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -109,7 +111,7 @@ of this operation.</p>
 
 <p>Reads the value of the characteristic with the given ID.</p>
 
-#### Request
+#### Request {#BtGattSvc.ReadCharacteristic_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -120,7 +122,7 @@ of this operation.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#BtGattSvc.ReadCharacteristic_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -144,7 +146,7 @@ of this operation.</p>
 
 <p>Reads the long value of the characteristic with the given ID.</p>
 
-#### Request
+#### Request {#BtGattSvc.ReadLongCharacteristic_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -165,7 +167,7 @@ of this operation.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#BtGattSvc.ReadLongCharacteristic_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -189,13 +191,13 @@ of this operation.</p>
 
 <p>Stops this service and unregisters previously registered callbacks.</p>
 
-#### Request
+#### Request {#BtGattSvc.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#BtGattSvc.Stop_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -205,7 +207,7 @@ of this operation.</p>
 <p>Writes a characteristic with the given ID. Automatically handles long writes
 if required by the mtu size.</p>
 
-#### Request
+#### Request {#BtGattSvc.WriteCharacteristic_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -221,7 +223,7 @@ if required by the mtu size.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#BtGattSvc.WriteCharacteristic_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -240,8 +242,8 @@ if required by the mtu size.</p>
 
 ## **STRUCTS**
 
-### BtGattChr {#BtGattChr}
-*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=71)*
+### BtGattChr  {#BtGattChr data-text="BtGattChr"}
+*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=69)*
 
 <p>Represents a GATT characteristic.</p>
 
@@ -289,8 +291,8 @@ present.</p>
         </tr>
 </table>
 
-### BtGattDescriptor {#BtGattDescriptor}
-*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=65)*
+### BtGattDescriptor  {#BtGattDescriptor data-text="BtGattDescriptor"}
+*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=63)*
 
 <p>Represents a GATT characteristic descriptor.</p>
 
@@ -313,8 +315,8 @@ present.</p>
         </tr>
 </table>
 
-### BtGattStatus {#BtGattStatus}
-*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=39)*
+### BtGattStatus  {#BtGattStatus data-text="BtGattStatus"}
+*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=37)*
 
 <p>Represents the status of a GATT operation.</p>
 
@@ -339,8 +341,8 @@ present.</p>
         </tr>
 </table>
 
-### BtGattUuid {#BtGattUuid}
-*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=12)*
+### BtGattUuid  {#BtGattUuid data-text="BtGattUuid"}
+*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=10)*
 
 
 
@@ -359,10 +361,10 @@ present.</p>
 
 ## **ENUMS**
 
-### BtGattChrExtProp {#BtGattChrExtProp}
+### BtGattChrExtProp [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BtGattChrExtProp}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=59)*
+*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=57)*
 
 
 
@@ -377,10 +379,10 @@ Type: <code>uint16</code>
             <td></td>
         </tr></table>
 
-### BtGattChrPropr {#BtGattChrPropr}
+### BtGattChrPropr [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BtGattChrPropr}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=48)*
+*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=46)*
 
 <p>Possible values for the characteristic properties bitfield.</p>
 
@@ -420,10 +422,10 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### BtGattErr {#BtGattErr}
+### BtGattErr [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BtGattErr}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=17)*
+*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=15)*
 
 <p>ATT protocol error codes.</p>
 
@@ -517,7 +519,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BtGattId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=10">BtGattId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=8">BtGattId</a></td>
             <td>
                 <code>uint64</code></td>
             <td></td>

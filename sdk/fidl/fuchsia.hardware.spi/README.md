@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.spi
@@ -6,15 +8,78 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=52)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=49)*
 
+
+### AssertCs {#Device.AssertCs}
+
+<p>Assert CS for this device.
+Returns ZX_ERR_NOT_SUPPORTED if there is more than one device on the bus.</p>
+
+#### Request {#Device.AssertCs_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response {#Device.AssertCs_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### CanAssertCs {#Device.CanAssertCs}
+
+<p>Returns true if the device can call |AssertCs()| and |DeassertCs()|.</p>
+
+#### Request {#Device.CanAssertCs_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response {#Device.CanAssertCs_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>can</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+### DeassertCs {#Device.DeassertCs}
+
+<p>Deassert CS for this device.
+Returns ZX_ERR_BAD_STATE if CS is already deasserted.
+Returns ZX_ERR_NOT_SUPPORTED if there is more than one device on the bus.</p>
+
+#### Request {#Device.DeassertCs_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response {#Device.DeassertCs_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
 
 ### Exchange {#Device.Exchange}
 
 <p>Simultaneously transmits and receives data. The size fields of tx_buffer and rx_buffer must
 be the same.</p>
 
-#### Request
+#### Request {#Device.Exchange_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -30,7 +95,7 @@ be the same.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.Exchange_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -45,7 +110,7 @@ be the same.</p>
 <p>Full-duplex SPI transaction. Received data will exactly equal the length of the transmit
 buffer.</p>
 
-#### Request
+#### Request {#Device.ExchangeVector_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -56,7 +121,7 @@ buffer.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.ExchangeVector_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -75,7 +140,7 @@ buffer.</p>
 
 <p>Receives data from the device into buffer.</p>
 
-#### Request
+#### Request {#Device.Receive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -86,7 +151,7 @@ buffer.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.Receive_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -100,7 +165,7 @@ buffer.</p>
 
 <p>Half-duplex receive data from a SPI device; always reads the full size requested.</p>
 
-#### Request
+#### Request {#Device.ReceiveVector_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -111,7 +176,7 @@ buffer.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Device.ReceiveVector_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -135,7 +200,7 @@ the offset and size specified here.
 rights: A bit field of SharedVmoRight values indicating how this VMO may be used. Callers
 should assume that the driver will map and/or pin the VMO using these rights.</p>
 
-#### Request
+#### Request {#Device.RegisterVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -156,7 +221,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
         </tr></table>
 
 
-#### Response
+#### Response {#Device.RegisterVmo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -170,7 +235,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 
 <p>Sends the data in buffer to the device.</p>
 
-#### Request
+#### Request {#Device.Transmit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -181,7 +246,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
         </tr></table>
 
 
-#### Response
+#### Response {#Device.Transmit_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -195,7 +260,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 
 <p>Half-duplex transmit data to a SPI device; always transmits the entire buffer on success.</p>
 
-#### Request
+#### Request {#Device.TransmitVector_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -206,7 +271,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
         </tr></table>
 
 
-#### Response
+#### Response {#Device.TransmitVector_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -220,7 +285,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 
 <p>Unmaps and/or unpins the VMO and returns the handle to the caller.</p>
 
-#### Request
+#### Request {#Device.UnregisterVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -231,7 +296,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
         </tr></table>
 
 
-#### Response
+#### Response {#Device.UnregisterVmo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -242,7 +307,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
         </tr></table>
 
 ## Spi {#Spi}
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.spi/spi.fidl;l=11)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.spi/spi.fidl;l=10)*
 
 
 ### ConnectServer {#Spi.ConnectServer}
@@ -250,7 +315,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 <p>Tells the SPI driver to start listening for fuchsia.hardware.spi messages on server.
 See sdk/fidl/fuchsia.hardware.spi/spi.fidl.</p>
 
-#### Request
+#### Request {#Spi.ConnectServer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -261,7 +326,7 @@ See sdk/fidl/fuchsia.hardware.spi/spi.fidl.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Spi.ConnectServer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -271,7 +336,7 @@ See sdk/fidl/fuchsia.hardware.spi/spi.fidl.</p>
 <p>Full-duplex SPI transaction. Received data will exactly equal the length of the transmit
 buffer.</p>
 
-#### Request
+#### Request {#Spi.Exchange_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -282,7 +347,7 @@ buffer.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Spi.Exchange_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -301,7 +366,7 @@ buffer.</p>
 
 <p>Half-duplex receive data from a SPI device; always reads the full size requested.</p>
 
-#### Request
+#### Request {#Spi.Receive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -312,7 +377,7 @@ buffer.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Spi.Receive_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -331,7 +396,7 @@ buffer.</p>
 
 <p>Half-duplex transmit data to a SPI device; always transmits the entire buffer on success.</p>
 
-#### Request
+#### Request {#Spi.Transmit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -342,7 +407,7 @@ buffer.</p>
         </tr></table>
 
 
-#### Response
+#### Response {#Spi.Transmit_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -360,10 +425,10 @@ buffer.</p>
 
 ## **ENUMS**
 
-### SpiClockPhase {#SpiClockPhase}
+### SpiClockPhase [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SpiClockPhase}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=14)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=11)*
 
 
 
@@ -382,10 +447,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### SpiBusMetadata {#SpiBusMetadata}
+### SpiBusMetadata  {#SpiBusMetadata data-text="SpiBusMetadata"}
 
 
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=48)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=45)*
 
 <p>Passed to the spi driver in metadata as DEVICE_METADATA_SPI_CHANNELS.</p>
 
@@ -401,10 +466,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SpiChannel {#SpiChannel}
+### SpiChannel  {#SpiChannel data-text="SpiChannel"}
 
 
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=20)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=17)*
 
 <p>Represents a single device on a SPI bus.</p>
 
@@ -503,7 +568,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_SPI_CHANNEL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=12">MAX_SPI_CHANNEL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=10">MAX_SPI_CHANNEL</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -511,7 +576,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAX_TRANSFER_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=11">MAX_TRANSFER_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=9">MAX_TRANSFER_SIZE</a></td>
             <td>
                     <code>8196</code>
                 </td>

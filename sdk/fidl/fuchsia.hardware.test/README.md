@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.test
@@ -6,20 +8,20 @@
 ## **PROTOCOLS**
 
 ## Test {#Test}
-*Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.test/test.fidl;l=22)*
+*Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.test/test.fidl;l=25)*
 
 
 ### Destroy {#Test.Destroy}
 
 <p>Calls <code>device_remove()</code>.</p>
 
-#### Request
+#### Request {#Test.Destroy_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Test.Destroy_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -28,13 +30,13 @@
 
 <p>Gets test channel.  This has per-test meaning.</p>
 
-#### Request
+#### Request {#Test.GetChannel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Test.GetChannel_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -48,13 +50,13 @@
 
 <p>Gets test output socket.</p>
 
-#### Request
+#### Request {#Test.GetOutputSocket_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Test.GetOutputSocket_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -68,13 +70,13 @@
 
 <p>Run tests, calls the function set in |SetTestFunc|.</p>
 
-#### Request
+#### Request {#Test.RunTests_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#Test.RunTests_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -93,7 +95,7 @@
 
 <p>Sets test output socket.</p>
 
-#### Request
+#### Request {#Test.SetOutputSocket_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -104,7 +106,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Test.SetOutputSocket_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -113,7 +115,7 @@
 
 <p>Sets test function.</p>
 
-#### Request
+#### Request {#Test.SetTestFunc_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -124,25 +126,25 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Test.SetTestFunc_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## TestFuncCallback {#TestFuncCallback}
-*Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.test/test.fidl;l=17)*
+*Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.test/test.fidl;l=16)*
 
 
 ### Callback {#TestFuncCallback.Callback}
 
 
-#### Request
+#### Request {#TestFuncCallback.Callback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#TestFuncCallback.Callback_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -161,8 +163,8 @@
 
 ## **STRUCTS**
 
-### TestReport {#TestReport}
-*Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.test/test.fidl;l=10)*
+### TestReport  {#TestReport data-text="TestReport"}
+*Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.test/test.fidl;l=8)*
 
 
 

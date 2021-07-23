@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.scpi
@@ -6,13 +8,13 @@
 ## **PROTOCOLS**
 
 ## Scpi {#Scpi}
-*Defined in [fuchsia.hardware.scpi/scpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.scpi/scpi.fidl;l=29)*
+*Defined in [fuchsia.hardware.scpi/scpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.scpi/scpi.fidl;l=28)*
 
 
 ### GetDvfsIdx {#Scpi.GetDvfsIdx}
 
 
-#### Request
+#### Request {#Scpi.GetDvfsIdx_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -23,7 +25,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Scpi.GetDvfsIdx_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -41,7 +43,7 @@
 ### GetDvfsInfo {#Scpi.GetDvfsInfo}
 
 
-#### Request
+#### Request {#Scpi.GetDvfsInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -52,7 +54,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Scpi.GetDvfsInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -70,7 +72,7 @@
 ### GetSensor {#Scpi.GetSensor}
 
 
-#### Request
+#### Request {#Scpi.GetSensor_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -81,7 +83,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Scpi.GetSensor_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -99,7 +101,7 @@
 ### GetSensorValue {#Scpi.GetSensorValue}
 
 
-#### Request
+#### Request {#Scpi.GetSensorValue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -110,7 +112,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Scpi.GetSensorValue_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -128,7 +130,7 @@
 ### SetDvfsIdx {#Scpi.SetDvfsIdx}
 
 
-#### Request
+#### Request {#Scpi.SetDvfsIdx_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -144,7 +146,7 @@
         </tr></table>
 
 
-#### Response
+#### Response {#Scpi.SetDvfsIdx_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -158,8 +160,8 @@
 
 ## **STRUCTS**
 
-### ScpiOpp {#ScpiOpp}
-*Defined in [fuchsia.hardware.scpi/scpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.scpi/scpi.fidl;l=19)*
+### ScpiOpp  {#ScpiOpp data-text="ScpiOpp"}
+*Defined in [fuchsia.hardware.scpi/scpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.scpi/scpi.fidl;l=17)*
 
 
 
@@ -191,8 +193,8 @@
         </tr>
 </table>
 
-### ScpiOppEntry {#ScpiOppEntry}
-*Defined in [fuchsia.hardware.scpi/scpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.scpi/scpi.fidl;l=12)*
+### ScpiOppEntry  {#ScpiOppEntry data-text="ScpiOppEntry"}
+*Defined in [fuchsia.hardware.scpi/scpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.scpi/scpi.fidl;l=10)*
 
 
 
@@ -230,7 +232,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_DVFS_OPPS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.scpi/scpi.fidl;l=10">MAX_DVFS_OPPS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.scpi/scpi.fidl;l=8">MAX_DVFS_OPPS</a></td>
             <td>
                     <code>16</code>
                 </td>

@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="../style.css" />
+
 [TOC]
 
 # fuchsia.hardware.network.device
@@ -64,7 +66,7 @@ complete referencing the buffer's identifier to <a class='link' href='#NetworkDe
 ## **PROTOCOLS**
 
 ## NetworkDeviceIfc {#NetworkDeviceIfc}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=274)*
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=282)*
 
 
 ### AddPort {#NetworkDeviceIfc.AddPort}
@@ -79,7 +81,7 @@ don't need to be allocated in any specific order as long as <a class='link' href
 <li>request <code>port</code> handle to network port implementation.</li>
 </ul>
 
-#### Request
+#### Request {#NetworkDeviceIfc.AddPort_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -111,7 +113,7 @@ marked as complete.</p>
 <li>request <code>rx</code> buffers containing incoming data.</li>
 </ul>
 
-#### Request
+#### Request {#NetworkDeviceIfc.CompleteRx_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -135,7 +137,7 @@ returned.</p>
 <li>request <code>tx</code> transmit results.</li>
 </ul>
 
-#### Request
+#### Request {#NetworkDeviceIfc.CompleteTx_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -157,7 +159,7 @@ poll ports for status via <a class='link' href='#NetworkPort.GetStatus'>NetworkP
 <li>request <code>new_status</code> new port's status.</li>
 </ul>
 
-#### Request
+#### Request {#NetworkDeviceIfc.PortStatusChanged_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -183,7 +185,7 @@ called.</p>
 <li>request <code>id</code> removed port identifier.</li>
 </ul>
 
-#### Request
+#### Request {#NetworkDeviceIfc.RemovePort_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -209,7 +211,7 @@ traffic snooping. Device implementations need to call <a class='link' href='#Net
 <li>request <code>rx</code> snooped transmit frames to be looped back as incoming data.</li>
 </ul>
 
-#### Request
+#### Request {#NetworkDeviceIfc.Snoop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -222,7 +224,7 @@ traffic snooping. Device implementations need to call <a class='link' href='#Net
 
 
 ## NetworkDeviceImpl {#NetworkDeviceImpl}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=450)*
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=473)*
 
 
 ### GetInfo {#NetworkDeviceImpl.GetInfo}
@@ -233,13 +235,13 @@ traffic snooping. Device implementations need to call <a class='link' href='#Net
 <li>response <code>info</code> device information.</li>
 </ul>
 
-#### Request
+#### Request {#NetworkDeviceImpl.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NetworkDeviceImpl.GetInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -264,7 +266,7 @@ will be called once the data path needs to be opened.</p>
 to unbind.</li>
 </ul>
 
-#### Request
+#### Request {#NetworkDeviceImpl.Init_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -275,7 +277,7 @@ to unbind.</li>
         </tr></table>
 
 
-#### Response
+#### Response {#NetworkDeviceImpl.Init_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -295,7 +297,7 @@ to unbind.</li>
 <li>request <code>vmo</code> VMO where frame data will be stored.</li>
 </ul>
 
-#### Request
+#### Request {#NetworkDeviceImpl.PrepareVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -326,7 +328,7 @@ length.</p>
 <li>request <code>buffers</code> rx space buffers to be filled with network data when it arrives.</li>
 </ul>
 
-#### Request
+#### Request {#NetworkDeviceImpl.QueueRxSpace_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -354,7 +356,7 @@ error codes.</p>
 <li>request <code>buffers</code> tx buffers to enqueue for sending.</li>
 </ul>
 
-#### Request
+#### Request {#NetworkDeviceImpl.QueueTx_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -376,7 +378,7 @@ reference that <code>id</code>.</p>
 <li>request <code>id</code> VMO identifier.</li>
 </ul>
 
-#### Request
+#### Request {#NetworkDeviceImpl.ReleaseVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -397,7 +399,7 @@ reference that <code>id</code>.</p>
 should stop reporting snooped frames. Upon initialization, device assumes <code>snop</code> is <code>false</code>.</li>
 </ul>
 
-#### Request
+#### Request {#NetworkDeviceImpl.SetSnoop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -419,13 +421,13 @@ guarantees that no other data-path calls will be made to the device (<code>Queue
 <code>RxAvailable</code>, <code>Stop</code>), implementers can safely assume or assert that this contract is
 upheld.</p>
 
-#### Request
+#### Request {#NetworkDeviceImpl.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NetworkDeviceImpl.Start_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -439,19 +441,19 @@ error (tx) or unfulfilled (rx). See <a class='link' href='#NetworkDeviceIfc.Comp
 <a class='link' href='#NetworkDeviceIfc.CompleteRx'>NetworkDeviceIfc.CompleteRx</a> for details.</p>
 <p>The device implementation may perform any power saving measures after observing stop.</p>
 
-#### Request
+#### Request {#NetworkDeviceImpl.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NetworkDeviceImpl.Stop_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ## NetworkPort {#NetworkPort}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=235)*
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=234)*
 
 
 ### GetInfo {#NetworkPort.GetInfo}
@@ -462,13 +464,13 @@ error (tx) or unfulfilled (rx). See <a class='link' href='#NetworkDeviceIfc.Comp
 <li>response <code>info</code> port information.</li>
 </ul>
 
-#### Request
+#### Request {#NetworkPort.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NetworkPort.GetInfo_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -487,13 +489,13 @@ generated-banjo bindings <code>ctx</code> and <code>ops</code> fields must both 
 <li>response <code>mac_ifc</code> mac addressing handle.</li>
 </ul>
 
-#### Request
+#### Request {#NetworkPort.GetMac_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NetworkPort.GetMac_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -511,13 +513,13 @@ generated-banjo bindings <code>ctx</code> and <code>ops</code> fields must both 
 <li>response <code>status</code> snapshot of port's operational status.</li>
 </ul>
 
-#### Request
+#### Request {#NetworkPort.GetStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response
+#### Response {#NetworkPort.GetStatus_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -532,7 +534,7 @@ generated-banjo bindings <code>ctx</code> and <code>ops</code> fields must both 
 <p>Notifies this port has been removed from the interface.</p>
 <p>Resources associated with the port must only be freed upon receiving the <code>Removed</code> call.</p>
 
-#### Request
+#### Request {#NetworkPort.Removed_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -553,7 +555,7 @@ strategies on disabled ports. Implementations that do employ such strategies:</p
 <li>request <code>active</code> <code>true</code> if port has sessions attached to it, <code>false</code> otherwise.</li>
 </ul>
 
-#### Request
+#### Request {#NetworkPort.SetActive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -569,8 +571,8 @@ strategies on disabled ports. Implementations that do employ such strategies:</p
 
 ## **STRUCTS**
 
-### BufferMetadata {#BufferMetadata}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=147)*
+### BufferMetadata  {#BufferMetadata data-text="BufferMetadata"}
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=145)*
 
 <p>Metadata associated with a <a class='link' href='#TxBuffer'>TxBuffer</a> or an <a class='link' href='#RxBuffer'>RxBuffer</a>.</p>
 
@@ -622,8 +624,8 @@ strategies on disabled ports. Implementations that do employ such strategies:</p
         </tr>
 </table>
 
-### BufferRegion {#BufferRegion}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=123)*
+### BufferRegion  {#BufferRegion data-text="BufferRegion"}
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=121)*
 
 <p>A contiguous memory region in a VMO.</p>
 <p>Note that a <code>BufferRegion</code> is only contiguous in terms of the VMO it references, it does not
@@ -658,8 +660,8 @@ necessarily translate into contiguous physical memory.</p>
         </tr>
 </table>
 
-### DeviceInfo {#DeviceInfo}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=368)*
+### DeviceInfo  {#DeviceInfo data-text="DeviceInfo"}
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=390)*
 
 <p>Static device information.
 <code>DeviceInfo</code> must not change for the entire lifetime of a device.</p>
@@ -800,8 +802,8 @@ the <code>TX_ACCEL_n</code> flag.</p>
         </tr>
 </table>
 
-### NoInfo {#NoInfo}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=134)*
+### NoInfo  {#NoInfo data-text="NoInfo"}
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=132)*
 
 <p>No extra frame metadata, <a class='link' href='#FrameInfo.info_type'>FrameInfo.info_type</a> must be
 <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#InfoType.NO_INFO'>InfoType.NO_INFO</a>.</p>
@@ -818,8 +820,8 @@ the <code>TX_ACCEL_n</code> flag.</p>
         </tr>
 </table>
 
-### PortInfo {#PortInfo}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=357)*
+### PortInfo  {#PortInfo data-text="PortInfo"}
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=379)*
 
 <p>Static port information.</p>
 
@@ -852,8 +854,8 @@ the <code>TX_ACCEL_n</code> flag.</p>
         </tr>
 </table>
 
-### PortStatus {#PortStatus}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=440)*
+### PortStatus  {#PortStatus data-text="PortStatus"}
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=462)*
 
 <p>Dynamic port information.</p>
 <p><code>PortStatus</code> reflects the operational status of a port, changes to status are reported through
@@ -881,8 +883,8 @@ the <code>TX_ACCEL_n</code> flag.</p>
         </tr>
 </table>
 
-### RxBuffer {#RxBuffer}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=205)*
+### RxBuffer  {#RxBuffer data-text="RxBuffer"}
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=203)*
 
 <p>A buffer containing a single frame received by the device.</p>
 
@@ -908,8 +910,8 @@ the <code>TX_ACCEL_n</code> flag.</p>
         </tr>
 </table>
 
-### RxBufferPart {#RxBufferPart}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=191)*
+### RxBufferPart  {#RxBufferPart data-text="RxBufferPart"}
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=189)*
 
 <p>A single contiguous part of an <a class='link' href='#RxBuffer'>RxBuffer</a>, created from an <a class='link' href='#RxSpaceBuffer'>RxSpaceBuffer</a>.</p>
 
@@ -945,8 +947,8 @@ absolute offset in the space's VMO.</p>
         </tr>
 </table>
 
-### RxSpaceBuffer {#RxSpaceBuffer}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=183)*
+### RxSpaceBuffer  {#RxSpaceBuffer data-text="RxSpaceBuffer"}
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=181)*
 
 <p>A buffer with allocated space to receive frames in. An <code>RxSpaceBuffer</code> must always be returned
 as an <a class='link' href='#RxBufferPart'>RxBufferPart</a> within an <a class='link' href='#RxBuffer'>RxBuffer</a>.</p>
@@ -972,8 +974,8 @@ as an <a class='link' href='#RxBufferPart'>RxBufferPart</a> within an <a class='
         </tr>
 </table>
 
-### TxBuffer {#TxBuffer}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=164)*
+### TxBuffer  {#TxBuffer data-text="TxBuffer"}
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=162)*
 
 <p>A transmit buffer containing a single frame.</p>
 
@@ -1026,8 +1028,8 @@ buffer.</p>
         </tr>
 </table>
 
-### TxResult {#TxResult}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=216)*
+### TxResult  {#TxResult data-text="TxResult"}
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=214)*
 
 <p>The result of a tx operation, reported to <a class='link' href='#NetworkDeviceIfc'>NetworkDeviceIfc</a> through
 <a class='link' href='#NetworkDeviceIfc.CompleteTx'>NetworkDeviceIfc.CompleteTx</a>.</p>
@@ -1064,8 +1066,8 @@ confirmation that the frame was sent) or stopped.</li>
         </tr>
 </table>
 
-### TxSupport {#TxSupport}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=347)*
+### TxSupport  {#TxSupport data-text="TxSupport"}
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=369)*
 
 <p>Supported tx frame types.</p>
 
@@ -1106,8 +1108,8 @@ confirmation that the frame was sent) or stopped.</li>
 
 ## **UNIONS**
 
-### FrameInfo {#FrameInfo}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=141)*
+### FrameInfo [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FrameInfo data-text="FrameInfo"}
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=139)*
 
 <p>Extra frame sidecar metadata stored in <a class='link' href='#BufferMetadata'>BufferMetadata</a>.</p>
 
@@ -1129,7 +1131,7 @@ confirmation that the frame was sent) or stopped.</li>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="FEATURE_NO_AUTO_SNOOP">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=81">FEATURE_NO_AUTO_SNOOP</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=79">FEATURE_NO_AUTO_SNOOP</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1142,7 +1144,7 @@ expose any tx frames they receive.</p>
 </td>
         </tr>
     <tr id="MAX_BUFFER_PARTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=87">MAX_BUFFER_PARTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=85">MAX_BUFFER_PARTS</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -1151,7 +1153,7 @@ expose any tx frames they receive.</p>
 </td>
         </tr>
     <tr id="MAX_PORTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=99">MAX_PORTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=97">MAX_PORTS</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1160,7 +1162,7 @@ expose any tx frames they receive.</p>
 </td>
         </tr>
     <tr id="MAX_VMOS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=94">MAX_VMOS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=92">MAX_VMOS</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1177,7 +1179,7 @@ expose any tx frames they receive.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="buffer_id">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=112">buffer_id</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=110">buffer_id</a></td>
             <td>
                 <code>uint32</code></td>
             <td><p>Buffer identifier.</p>
@@ -1185,14 +1187,14 @@ expose any tx frames they receive.</p>
 implementation.</p>
 </td>
         </tr><tr id="port_id">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=117">port_id</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=115">port_id</a></td>
             <td>
                 <code>uint8</code></td>
             <td><p>Port identifier.</p>
 <p>Port identifiers are always in the range [0, <a class='link' href='#MAX_PORTS'>MAX_PORTS</a>).</p>
 </td>
         </tr><tr id="vmo_id">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=106">vmo_id</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=104">vmo_id</a></td>
             <td>
                 <code>uint8</code></td>
             <td><p>VMO identifier.</p>
