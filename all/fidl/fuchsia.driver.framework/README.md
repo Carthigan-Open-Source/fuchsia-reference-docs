@@ -211,8 +211,8 @@ appropriate driver to bind the child to.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverIndex_MatchDriversV1_Response.driver">
-            <td><code>driver</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverIndex_MatchDriversV1_Response.drivers">
+            <td><code>drivers</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#MatchedDriver'>MatchedDriver</a>&gt;</code>
             </td>
