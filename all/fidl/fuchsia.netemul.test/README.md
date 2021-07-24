@@ -36,7 +36,10 @@
 ### ConnectToServiceAt {#Counter.ConnectToServiceAt}
 
 <p>Connects <code>request</code> to a service found at <code>path</code>.</p>
-<p><code>path</code> is the absolute path from the server's namespace.</p>
+<ul>
+<li>request <code>path</code> is the absolute path from the server's namespace.</li>
+<li>request <code>request</code> is the server end channel to the service.</li>
+</ul>
 
 #### Request {#Counter.ConnectToServiceAt_Request}
 <table>
@@ -75,15 +78,77 @@
             </td>
         </tr></table>
 
+### OpenStorageAt {#Counter.OpenStorageAt}
+
+<p>Opens the directory found at <code>path</code>.</p>
+<ul>
+<li>request <code>path</code> is the absolute path from the server's namespace.</li>
+</ul>
+<ul>
+<li>error <code>ZX_ERR_NOT_FOUND</code> if the directory at <code>path</code> is not in the server's namespace.</li>
+<li>error <code>ZX_ERR_IO</code> if there is some other unspecified error during I/O.</li>
+</ul>
+
+#### Request {#Counter.OpenStorageAt_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>path</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Counter.OpenStorageAt_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Counter_OpenStorageAt_Result'>Counter_OpenStorageAt_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
+### Counter_OpenStorageAt_Response  {#Counter_OpenStorageAt_Response data-text="Counter_OpenStorageAt_Response"}
+*Defined in [fuchsia.netemul.test/counter.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/test-support/counter.test.fidl;l=36)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
 
 
 
 
 
+
+
+## **UNIONS**
+
+### Counter_OpenStorageAt_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Counter_OpenStorageAt_Result data-text="Counter_OpenStorageAt_Result"}
+*Defined in [fuchsia.netemul.test/counter.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/test-support/counter.test.fidl;l=36)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Counter_OpenStorageAt_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Counter_OpenStorageAt_Response'>Counter_OpenStorageAt_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Counter_OpenStorageAt_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 
 
