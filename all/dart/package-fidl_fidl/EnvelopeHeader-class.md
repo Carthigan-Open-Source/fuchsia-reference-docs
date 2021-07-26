@@ -16,14 +16,14 @@
 
 ## Constructors
 
-[EnvelopeHeader](../package-fidl_fidl/EnvelopeHeader/EnvelopeHeader.md) (int numBytes, int numHandles, int fieldPresent)
+[EnvelopeHeader](../package-fidl_fidl/EnvelopeHeader/EnvelopeHeader.md) (int numBytes, int numHandles, [EnvelopePresence](../package-fidl_fidl/EnvelopePresence-class.md) presence, [EnvelopeContentLocation](../package-fidl_fidl/EnvelopeContentLocation-class.md) contentLocation)
 
     
 
 
 ## Properties
 
-##### [fieldPresent](../package-fidl_fidl/EnvelopeHeader/fieldPresent.md) &#8596; int
+##### [contentLocation](../package-fidl_fidl/EnvelopeHeader/contentLocation.md) &#8596; [EnvelopeContentLocation](../package-fidl_fidl/EnvelopeContentLocation-class.md)
 
 
 
@@ -51,6 +51,15 @@ _read / write_
 
 
 ##### [numHandles](../package-fidl_fidl/EnvelopeHeader/numHandles.md) &#8596; int
+
+
+
+   
+_read / write_
+
+
+
+##### [presence](../package-fidl_fidl/EnvelopeHeader/presence.md) &#8596; [EnvelopePresence](../package-fidl_fidl/EnvelopePresence-class.md)
 
 
 

@@ -46,8 +46,8 @@ T decode(Decoder decoder, int offset, int depth) {
   }
 
   // Offsets.
-  int envelopeOffset =
-      decoder.claimMemory(maxOrdinal * _kEnvelopeSize, depth);
+  int envelopeOffset = decoder.claimMemory(
+      maxOrdinal * envelopeSize(decoder.wireFormat), depth);
 
   // Envelopes, and fields.
   final Map<int, dynamic> argv = {};
@@ -64,6 +64,7 @@ T decode(Decoder decoder, int offset, int depth) {
     final field = _decodeEnvelopeContent(
         decoder,
         header,
+        envelopeOffset,
         fieldType ??
             UnknownRawDataType(
                 numBytes: header.numBytes, numHandles: header.numHandles),
@@ -77,7 +78,7 @@ T decode(Decoder decoder, int offset, int depth) {
         unknownData[ordinal] = field;
       }
     }
-    envelopeOffset += _kEnvelopeSize;
+    envelopeOffset += envelopeSize(decoder.wireFormat);
   }
 
   return ctor(argv, unknownData);

@@ -442,14 +442,16 @@ toc:
     - title: toString
       path: /reference/dart/package-fidl_fidl/EnvelopeHeader/toString.md
     - heading: Properties
-    - title: fieldPresent
-      path: /reference/dart/package-fidl_fidl/EnvelopeHeader/fieldPresent.md
+    - title: contentLocation
+      path: /reference/dart/package-fidl_fidl/EnvelopeHeader/contentLocation.md
     - title: hashCode
       path: /reference/dart/package-fidl_fidl/EnvelopeHeader/hashCode.md
     - title: numBytes
       path: /reference/dart/package-fidl_fidl/EnvelopeHeader/numBytes.md
     - title: numHandles
       path: /reference/dart/package-fidl_fidl/EnvelopeHeader/numHandles.md
+    - title: presence
+      path: /reference/dart/package-fidl_fidl/EnvelopeHeader/presence.md
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/EnvelopeHeader/runtimeType.md
   - title: EventPairType
@@ -1457,6 +1459,36 @@ toc:
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/XUnion/runtimeType.md
   - heading: Enums
+  - title: EnvelopeContentLocation
+    path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation-class.md
+    section:
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation/runtimeType.md
+  - title: EnvelopePresence
+    path: /reference/dart/package-fidl_fidl/EnvelopePresence-class.md
+    section:
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/EnvelopePresence/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/EnvelopePresence/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/EnvelopePresence/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/EnvelopePresence/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/EnvelopePresence/runtimeType.md
   - title: FidlErrorCode
     path: /reference/dart/package-fidl_fidl/FidlErrorCode-class.md
     section:
@@ -1511,6 +1543,8 @@ toc:
     path: /reference/dart/package-fidl_fidl/encodeMessage.md
   - title: encodeMessageWithCallback
     path: /reference/dart/package-fidl_fidl/encodeMessageWithCallback.md
+  - title: envelopeSize
+    path: /reference/dart/package-fidl_fidl/envelopeSize.md
   - title: handleCtrlError
     path: /reference/dart/package-fidl_fidl/handleCtrlError.md
   - title: handleException

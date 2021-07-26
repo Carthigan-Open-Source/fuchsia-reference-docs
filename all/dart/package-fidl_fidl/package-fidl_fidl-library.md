@@ -634,6 +634,15 @@ popped from a List<fidltype>.</fidltype>
 
 
 
+##### [envelopeSize](../package-fidl_fidl/envelopeSize.md)([WireFormat](../package-fidl_fidl/WireFormat-class.md) wireFormat) int
+
+
+
+   
+
+
+
+
 ##### [handleCtrlError](../package-fidl_fidl/handleCtrlError.md)(dynamic ctrl, String message) void
 
 
@@ -672,6 +681,20 @@ Wraps work with common try/catch behaviour and timeline events.
 
 
 ## Enums
+
+##### [EnvelopeContentLocation](../package-fidl_fidl/EnvelopeContentLocation-class.md)
+
+
+
+ 
+
+
+##### [EnvelopePresence](../package-fidl_fidl/EnvelopePresence-class.md)
+
+
+
+ 
+
 
 ##### [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
 
