@@ -2193,10 +2193,10 @@ if multiple EAPoL handshakes are ongoing.</p>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="ScanRequest.bss_type">
-            <td><code>bss_type</code></td>
+        </tr><tr id="ScanRequest.bss_type_selector">
+            <td><code>bss_type_selector</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#BssType'>BssType</a></code>
+                <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#BssTypeSelector'>BssTypeSelector</a></code>
             </td>
             <td></td>
             <td>No default</td>
