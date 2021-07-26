@@ -2421,6 +2421,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.tpmimpl/index">fuchsia.hardware.tpmimpl</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.usb/index">fuchsia.hardware.usb</a></td>
     <td></td>
 </tr>
