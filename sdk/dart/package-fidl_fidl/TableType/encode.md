@@ -49,7 +49,8 @@ void encode(Encoder encoder, T value, int offset, int depth) {
     ..encodeUint64(kAllocPresent, offset + 8);
 
   // Sizing
-  int envelopeOffset = encoder.alloc(maxOrdinal * _kEnvelopeSize, depth);
+  int envelopeOffset =
+      encoder.alloc(maxOrdinal * envelopeSize(encoder.wireFormat), depth);
 
   // Envelopes, and fields.
   for (int i = 0; i <= maxIndex; i++) {
@@ -77,7 +78,7 @@ void encode(Encoder encoder, T value, int offset, int depth) {
     } else {
       _encodeEnvelopeAbsent(encoder, envelopeOffset);
     }
-    envelopeOffset += _kEnvelopeSize;
+    envelopeOffset += envelopeSize(encoder.wireFormat);
   }
 }
 ```

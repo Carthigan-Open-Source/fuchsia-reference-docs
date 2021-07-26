@@ -9,7 +9,7 @@
 
 
 
-EnvelopeHeader(int numBytes, int numHandles, int fieldPresent)
+EnvelopeHeader(int numBytes, int numHandles, [EnvelopePresence](../../package-fidl_fidl/EnvelopePresence-class.md) presence, [EnvelopeContentLocation](../../package-fidl_fidl/EnvelopeContentLocation-class.md) contentLocation)
 
 
 
@@ -18,7 +18,8 @@ EnvelopeHeader(int numBytes, int numHandles, int fieldPresent)
 ## Implementation
 
 ```dart
-EnvelopeHeader(this.numBytes, this.numHandles, this.fieldPresent);
+EnvelopeHeader(
+    this.numBytes, this.numHandles, this.presence, this.contentLocation);
 ```
 
 
