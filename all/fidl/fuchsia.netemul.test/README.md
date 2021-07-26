@@ -12,17 +12,18 @@
 
 <p>Sample interface that keeps a stateful integer counter starting at zero.</p>
 
-### ConnectToService {#Counter.ConnectToService}
+### ConnectToProtocol {#Counter.ConnectToProtocol}
 
-<p>Connects <code>request</code> to a service named <code>service_name</code>.</p>
+<p>Connects <code>request</code> to a protocol in the <code>/svc</code> directory named
+<code>protocol_name</code>.</p>
 
-#### Request {#Counter.ConnectToService_Request}
+#### Request {#Counter.ConnectToProtocol_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>service_name</code></td>
+            <td><code>protocol_name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
         </tr><tr>
             <td><code>request</code></td>
@@ -33,15 +34,15 @@
 
 
 
-### ConnectToServiceAt {#Counter.ConnectToServiceAt}
+### ConnectToProtocolAt {#Counter.ConnectToProtocolAt}
 
-<p>Connects <code>request</code> to a service found at <code>path</code>.</p>
+<p>Connects <code>request</code> to a protocol found at <code>path</code>.</p>
 <ul>
 <li>request <code>path</code> is the absolute path from the server's namespace.</li>
-<li>request <code>request</code> is the server end channel to the service.</li>
+<li>request <code>request</code> is the server end channel to the protocol.</li>
 </ul>
 
-#### Request {#Counter.ConnectToServiceAt_Request}
+#### Request {#Counter.ConnectToProtocolAt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -115,7 +116,7 @@
 ## **STRUCTS**
 
 ### Counter_OpenStorageAt_Response  {#Counter_OpenStorageAt_Response data-text="Counter_OpenStorageAt_Response"}
-*Defined in [fuchsia.netemul.test/counter.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/test-support/counter.test.fidl;l=36)*
+*Defined in [fuchsia.netemul.test/counter.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/test-support/counter.test.fidl;l=37)*
 
 
 
@@ -132,7 +133,7 @@
 ## **UNIONS**
 
 ### Counter_OpenStorageAt_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Counter_OpenStorageAt_Result data-text="Counter_OpenStorageAt_Result"}
-*Defined in [fuchsia.netemul.test/counter.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/test-support/counter.test.fidl;l=36)*
+*Defined in [fuchsia.netemul.test/counter.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/test-support/counter.test.fidl;l=37)*
 
 
 <table>

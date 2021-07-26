@@ -8,12 +8,12 @@
 ## **PROTOCOLS**
 
 ## ManagedRealm {#ManagedRealm}
-*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=146)*
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=145)*
 
 <p><code>ManagedRealm</code> is a netemul-managed realm.</p>
 <p>A <code>ManagedRealm</code> is hermetic with respect to capabilities except for</p>
 <ul>
-<li>netemul-defined services to allow networking and synchronization</li>
+<li>netemul-provided capabilities to allow networking and synchronization</li>
 <li>logging</li>
 </ul>
 <p><code>ManagedRealm</code> also provides a <code>devfs</code> instance: a directory standing for a
@@ -64,27 +64,27 @@ to be added to the realm.</li>
             </td>
         </tr></table>
 
-### ConnectToService {#ManagedRealm.ConnectToService}
+### ConnectToProtocol {#ManagedRealm.ConnectToProtocol}
 
-<p>Connects to a service named <code>service_name</code> provided by a child in this
+<p>Connects to a protocol named <code>protocol_name</code> provided by a child in this
 realm.</p>
 <p>If <code>child_name</code> is not provided, connects to the first child offering
-<code>service_name</code>.</p>
+<code>protocol_name</code>.</p>
 <ul>
-<li>request <code>service_name</code> the name of the service to connect to.</li>
+<li>request <code>protocol_name</code> the name of the protocol to connect to.</li>
 <li>request <code>child_name</code> the name of the child component that is exposing
-the requested service.</li>
+the requested protocol.</li>
 <li>request <code>req</code> a channel to be bound to an implementation of the
-service.</li>
+protocol.</li>
 </ul>
 
-#### Request {#ManagedRealm.ConnectToService_Request}
+#### Request {#ManagedRealm.ConnectToProtocol_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>service_name</code></td>
+            <td><code>protocol_name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
         </tr><tr>
             <td><code>child_name</code></td>
@@ -186,7 +186,7 @@ realm, relative to <code>devfs</code> root.</li>
 <a class='link' href='../fuchsia.netemul.sync/'>fuchsia.netemul.sync</a>/<a class='link' href='../fuchsia.netemul.sync/#SyncManager'>SyncManager</a> instances offered by it are the same
 that are exposed to any <code>ManagedRealm</code>s created by the <code>Sandbox</code>.</p>
 <p>The lifetime of the created realms (and the context services) is bound to
-the connection to the <code>Sandbox</code> service. If the channel is closed, all the
+the connection to the <code>Sandbox</code> protocol. If the channel is closed, all the
 realms and the components created within them will be terminated.</p>
 
 ### CreateRealm {#Sandbox.CreateRealm}
@@ -273,7 +273,7 @@ build the requested component topology.</li>
 </table>
 
 ### ManagedRealm_AddDevice_Response  {#ManagedRealm_AddDevice_Response data-text="ManagedRealm_AddDevice_Response"}
-*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=185)*
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=184)*
 
 
 
@@ -282,7 +282,7 @@ build the requested component topology.</li>
 </table>
 
 ### ManagedRealm_RemoveDevice_Response  {#ManagedRealm_RemoveDevice_Response data-text="ManagedRealm_RemoveDevice_Response"}
-*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=195)*
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=194)*
 
 
 
@@ -349,7 +349,7 @@ has access to.</p>
             <td>
                 <code>vector&lt;string&gt;</code>
             </td>
-            <td><p>Services that this child exposes to the realm.</p>
+            <td><p>Protocols that this child exposes to the realm.</p>
 <p>If not set, interpreted as an empty vector.</p>
 </td>
         </tr><tr id="ChildDef.uses">
@@ -358,7 +358,7 @@ has access to.</p>
             <td>
                 <code><a class='link' href='#ChildUses'>ChildUses</a></code>
             </td>
-            <td><p>Services that this child uses.</p>
+            <td><p>Capabilities that this child uses.</p>
 <p>If not set, interpreted as <a class='link' href='#ChildUses.all'>ChildUses.all</a>.</p>
 </td>
         </tr><tr id="ChildDef.program_args">
@@ -442,8 +442,7 @@ used to decorate logs that come from its constituent child components.</p>
                 <code>vector&lt;<a class='link' href='#ChildDef'>ChildDef</a>&gt;</code>
             </td>
             <td><p>Child components to dynamically create in this realm.</p>
-<p>If not set, interpreted as an empty vector (no additional services will
-be registered).</p>
+<p>If not set, interpreted as an empty vector.</p>
 </td>
         </tr></table>
 
@@ -569,17 +568,17 @@ capabilities offered by other child components in the same realm.</p>
 <p>A capability exposed by a component in a <a class='link' href='#ManagedRealm'>ManagedRealm</a>.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ExposedCapability.service">
-            <td><code>service</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ExposedCapability.protocol">
+            <td><code>protocol</code></td>
             <td>
-                <code>string[1024]</code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>The name of the exposed service.</p>
+            <td><p>The name of the exposed protocol.</p>
 </td>
         </tr></table>
 
 ### ManagedRealm_AddDevice_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ManagedRealm_AddDevice_Result data-text="ManagedRealm_AddDevice_Result"}
-*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=185)*
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=184)*
 
 
 <table>
@@ -598,7 +597,7 @@ capabilities offered by other child components in the same realm.</p>
         </tr></table>
 
 ### ManagedRealm_RemoveDevice_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ManagedRealm_RemoveDevice_Result data-text="ManagedRealm_RemoveDevice_Result"}
-*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=195)*
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=194)*
 
 
 <table>
