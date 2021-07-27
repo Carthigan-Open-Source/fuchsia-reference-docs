@@ -1554,6 +1554,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.archivist.tests/index">fuchsia.archivist.tests</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.auth/index">fuchsia.auth</a></td>
     <td></td>
 </tr>
@@ -3612,10 +3616,6 @@
 </tr>
 <tr>
     <td><a href="test.log.stdio/index">test.log.stdio</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="test.logs.budget/index">test.logs.budget</a></td>
     <td></td>
 </tr>
 <tr>

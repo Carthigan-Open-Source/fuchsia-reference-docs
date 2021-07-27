@@ -2,13 +2,13 @@
 
 [TOC]
 
-# test.logs.budget
+# fuchsia.archivist.tests
 
 
 ## **PROTOCOLS**
 
 ## SocketPuppet {#SocketPuppet}
-*Defined in [test.logs.budget/socket_puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/archivist/tests/logs-budget/fidl/socket_puppet.test.fidl;l=14)*
+*Defined in [fuchsia.archivist.tests/socket_puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/archivist/tests/v2/components/fidl/socket_puppet.test.fidl;l=14)*
 
 
 ### ConnectToLogSink {#SocketPuppet.ConnectToLogSink}
@@ -45,7 +45,7 @@
     </table>
 
 ## SocketPuppetController {#SocketPuppetController}
-*Defined in [test.logs.budget/socket_puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/archivist/tests/logs-budget/fidl/socket_puppet.test.fidl;l=7)*
+*Defined in [fuchsia.archivist.tests/socket_puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/archivist/tests/v2/components/fidl/socket_puppet.test.fidl;l=7)*
 
 
 ### ControlPuppet {#SocketPuppetController.ControlPuppet}

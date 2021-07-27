@@ -773,6 +773,8 @@ toc:
     path: /reference/fidl/fuchsia.accessibility.virtualkeyboard
   - title: fuchsia.appmgr
     path: /reference/fidl/fuchsia.appmgr
+  - title: fuchsia.archivist.tests
+    path: /reference/fidl/fuchsia.archivist.tests
   - title: fuchsia.auth
     path: /reference/fidl/fuchsia.auth
   - title: fuchsia.auth.oldtokens
@@ -1767,8 +1769,6 @@ toc:
     path: /reference/fidl/test.inspect.validate
   - title: test.log.stdio
     path: /reference/fidl/test.log.stdio
-  - title: test.logs.budget
-    path: /reference/fidl/test.logs.budget
   - title: test.mixer
     path: /reference/fidl/test.mixer
   - title: test.modular.agent

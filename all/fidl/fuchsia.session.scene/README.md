@@ -8,30 +8,12 @@
 ## **PROTOCOLS**
 
 ## Manager {#Manager}
-*Defined in [fuchsia.session.scene/scene_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.scene/scene_manager.fidl;l=16)*
+*Defined in [fuchsia.session.scene/scene_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.scene/scene_manager.fidl;l=15)*
 
 <p>A protocol used to manage the scene graph of the session.</p>
 <p>This protocol is exposed by the <code>scene_manager</code> component. The <code>scene_manager</code>
 component configures and constructs a scene graph in Scenic. A product may
 use the <code>scene_manager</code> to reduce Scenic-related configuration code in their session.</p>
-
-### CapturePointerEvents {#Manager.CapturePointerEvents}
-
-<p>Adds a listener for &quot;raw&quot; pointer events.</p>
-<p>This exists to support legacy clients, and new uses are discouraged. This method
-will be removed prior to the inclusion of <code>Manager</code> in the SDK.</p>
-
-#### Request {#Manager.CapturePointerEvents_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>listener</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.policy/'>fuchsia.ui.policy</a>/<a class='link' href='../fuchsia.ui.policy/#PointerCaptureListenerHACK'>PointerCaptureListenerHACK</a></code>
-            </td>
-        </tr></table>
-
-
 
 ### RequestFocus {#Manager.RequestFocus}
 
@@ -94,7 +76,7 @@ of <code>Manager</code>.</p>
 ## **STRUCTS**
 
 ### Manager_RequestFocus_Response  {#Manager_RequestFocus_Response data-text="Manager_RequestFocus_Response"}
-*Defined in [fuchsia.session.scene/scene_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.scene/scene_manager.fidl;l=36)*
+*Defined in [fuchsia.session.scene/scene_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.scene/scene_manager.fidl;l=35)*
 
 
 
@@ -111,7 +93,7 @@ of <code>Manager</code>.</p>
 ## **UNIONS**
 
 ### Manager_RequestFocus_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Manager_RequestFocus_Result data-text="Manager_RequestFocus_Result"}
-*Defined in [fuchsia.session.scene/scene_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.scene/scene_manager.fidl;l=36)*
+*Defined in [fuchsia.session.scene/scene_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.scene/scene_manager.fidl;l=35)*
 
 
 <table>
