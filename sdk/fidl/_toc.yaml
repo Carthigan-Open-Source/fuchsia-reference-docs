@@ -359,6 +359,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.test
   - title: fuchsia.hardware.thermal
     path: /reference/fidl/fuchsia.hardware.thermal
+  - title: fuchsia.hardware.tpmimpl
+    path: /reference/fidl/fuchsia.hardware.tpmimpl
   - title: fuchsia.hardware.usb
     path: /reference/fidl/fuchsia.hardware.usb
   - title: fuchsia.hardware.usb.bus
