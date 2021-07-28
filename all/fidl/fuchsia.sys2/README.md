@@ -76,6 +76,43 @@ that was resolved.</p>
             </td>
         </tr></table>
 
+## CrashIntrospect {#CrashIntrospect}
+*Defined in [fuchsia.sys2/crash_records.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/crash_records.fidl;l=20)*
+
+<p>When a thread from a component using the ELF runner crashes, the thread
+koid along with other information is stored. This protocol can be used to
+retrieve that stored information.</p>
+
+### FindComponentByThreadKoid {#CrashIntrospect.FindComponentByThreadKoid}
+
+<p>Given a thread koid, returns the information that was stored when the
+ELF runner observed a crash from that thread.</p>
+<p>The information for a crash is deleted when it is accessed or when 10
+minutes have passed, whichever comes first.</p>
+<p>If there is no information available on the given thread koid,
+<code>zx::Status::NOT_FOUND</code> is returned.</p>
+
+#### Request {#CrashIntrospect.FindComponentByThreadKoid_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>thread_koid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#CrashIntrospect.FindComponentByThreadKoid_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#CrashIntrospect_FindComponentByThreadKoid_Result'>CrashIntrospect_FindComponentByThreadKoid_Result</a></code>
+            </td>
+        </tr></table>
+
 ## EventSource {#EventSource}
 *Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=299)*
 
@@ -845,6 +882,22 @@ a component declaration. Optional.</p>
             <td><code>component</code></td>
             <td>
                 <code><a class='link' href='#Component'>Component</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### CrashIntrospect_FindComponentByThreadKoid_Response  {#CrashIntrospect_FindComponentByThreadKoid_Response data-text="CrashIntrospect_FindComponentByThreadKoid_Response"}
+*Defined in [fuchsia.sys2/crash_records.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/crash_records.fidl;l=31)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CrashIntrospect_FindComponentByThreadKoid_Response.info">
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#ComponentCrashInfo'>ComponentCrashInfo</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1653,6 +1706,25 @@ applications.</p>
 require the package's directory connection to have OPEN_RIGHT_EXECUTABLE
 rights in order to run the resolved component.</p>
 </td>
+        </tr></table>
+
+### ComponentCrashInfo  {#ComponentCrashInfo data-text="ComponentCrashInfo"}
+
+
+*Defined in [fuchsia.sys2/crash_records.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/crash_records.fidl;l=12)*
+
+<p>Information stored when a thread crashes.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="ComponentCrashInfo.url">
+            <td>1</td>
+            <td><code>url</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### ComponentDecl  {#ComponentDecl data-text="ComponentDecl"}
@@ -3678,6 +3750,25 @@ until it is canceled.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ResolverError'>ResolverError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### CrashIntrospect_FindComponentByThreadKoid_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#CrashIntrospect_FindComponentByThreadKoid_Result data-text="CrashIntrospect_FindComponentByThreadKoid_Result"}
+*Defined in [fuchsia.sys2/crash_records.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/crash_records.fidl;l=31)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CrashIntrospect_FindComponentByThreadKoid_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#CrashIntrospect_FindComponentByThreadKoid_Response'>CrashIntrospect_FindComponentByThreadKoid_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="CrashIntrospect_FindComponentByThreadKoid_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
             <td></td>
         </tr></table>
