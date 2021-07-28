@@ -94,6 +94,11 @@ or one of the handles provided to the call had insufficient rights.</p>
             <td><code>11</code></td>
             <td><p>The component instance died unexpectedly.</p>
 </td>
+        </tr><tr id="Error.RESOURCE_NOT_FOUND">
+            <td><code>RESOURCE_NOT_FOUND</code></td>
+            <td><code>12</code></td>
+            <td><p>The requested resource does not exist.</p>
+</td>
         </tr></table>
 
 
