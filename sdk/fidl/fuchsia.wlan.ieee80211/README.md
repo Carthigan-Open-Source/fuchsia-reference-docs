@@ -707,7 +707,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_MESH_ID_BYTE_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=15">MAX_MESH_ID_BYTE_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=16">MAX_MESH_ID_BYTE_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -733,4 +733,14 @@ to the length of a UTF-8 encoded string.</p>
 </table>
 
 
+
+## **TYPE ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Ssid">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=13">Ssid</a></td>
+            <td>
+                <code>vector</code>[<code><a class='link' href='#MAX_SSID_BYTE_LEN'>MAX_SSID_BYTE_LEN</a></code>]</td>
+            <td></td>
+        </tr></table>
 
