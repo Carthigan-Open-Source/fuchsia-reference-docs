@@ -543,7 +543,7 @@ to distinguish between different network protection (or lack thereof) types.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetworkIdentifier.ssid">
             <td><code>ssid</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
             </td>
             <td><p>Network name, often used by users to choose between networks in the UI.</p>
 </td>

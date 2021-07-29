@@ -958,7 +958,7 @@
         </tr><tr id="AssociateIndication.ssid">
             <td><code>ssid</code></td>
             <td>
-                <code>vector&lt;uint8&gt;?</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2210,7 +2210,7 @@ if multiple EAPoL handshakes are ongoing.</p>
         </tr><tr id="ScanRequest.ssid">
             <td><code>ssid</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2466,7 +2466,7 @@ if multiple EAPoL handshakes are ongoing.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartRequest.ssid">
             <td><code>ssid</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2591,7 +2591,7 @@ if multiple EAPoL handshakes are ongoing.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StopRequest.ssid">
             <td><code>ssid</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
             </td>
             <td></td>
             <td>No default</td>

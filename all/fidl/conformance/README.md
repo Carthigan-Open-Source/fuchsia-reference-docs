@@ -4858,6 +4858,22 @@
         </tr>
 </table>
 
+### TableWithReservedFieldThenUnionStruct  {#TableWithReservedFieldThenUnionStruct data-text="TableWithReservedFieldThenUnionStruct"}
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=627)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableWithReservedFieldThenUnionStruct.t">
+            <td><code>t</code></td>
+            <td>
+                <code><a class='link' href='#TableWithReservedFieldThenUnion'>TableWithReservedFieldThenUnion</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Table_StructWithReservedSandwichStruct  {#Table_StructWithReservedSandwichStruct data-text="Table_StructWithReservedSandwichStruct"}
 *Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=190)*
 
@@ -6604,6 +6620,31 @@ Type: <code>uint32</code>
             <td><code>fourth</code></td>
             <td>
                 <code>int32</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### TableWithReservedFieldThenUnion  {#TableWithReservedFieldThenUnion data-text="TableWithReservedFieldThenUnion"}
+
+
+*Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=622)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="TableWithReservedFieldThenUnion.">
+            <td>1</td>
+            <td><code>RESERVED</code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TableWithReservedFieldThenUnion.uv">
+            <td>2</td>
+            <td><code>uv</code></td>
+            <td>
+                <code><a class='link' href='#UnionSize8Align4'>UnionSize8Align4</a></code>
             </td>
             <td></td>
         </tr></table>

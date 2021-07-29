@@ -8,8 +8,9 @@
 ## **PROTOCOLS**
 
 ## UsbHci {#UsbHci}
-*Defined in [fuchsia.hardware.usb.hci/usb-hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.hci/usb-hci.fidl;l=14)*
+*Defined in [fuchsia.hardware.usb.hci/usb-hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.hci/usb-hci.fidl;l=15)*
 
+<p>The UsbHci protocol is implemented by a USB Host Controller driver.</p>
 
 ### CancelAll {#UsbHci.CancelAll}
 
@@ -43,7 +44,7 @@
 
 ### ConfigureHub {#UsbHci.ConfigureHub}
 
-<p>Used by the USB hub driver to configure a newly enumerated USB hub.</p>
+<p>Called by the USB hub driver to configure a newly enumerated USB hub.</p>
 
 #### Request {#UsbHci.ConfigureHub_Request}
 <table>
@@ -214,7 +215,7 @@ HCI driver.</p>
 
 ### HubDeviceAdded {#UsbHci.HubDeviceAdded}
 
-<p>Used by the USB hub driver to notify the HCI driver when a new device is attached.</p>
+<p>Called by the USB hub driver when a new device is attached.</p>
 
 #### Request {#UsbHci.HubDeviceAdded_Request}
 <table>
@@ -249,7 +250,7 @@ HCI driver.</p>
 
 ### HubDeviceRemoved {#UsbHci.HubDeviceRemoved}
 
-<p>Used by the USB hub driver to notify the HCI driver when a device has been removed.</p>
+<p>Called by the USB hub driver when a device has been removed.</p>
 
 #### Request {#UsbHci.HubDeviceRemoved_Request}
 <table>
@@ -279,7 +280,7 @@ HCI driver.</p>
 
 ### HubDeviceReset {#UsbHci.HubDeviceReset}
 
-<p>Used by the USB hub driver to notify the HCI driver when a device has been reset.</p>
+<p>Called by the USB hub driver when a device has been reset.</p>
 
 #### Request {#UsbHci.HubDeviceReset_Request}
 <table>
@@ -309,7 +310,10 @@ HCI driver.</p>
 
 ### RequestQueue {#UsbHci.RequestQueue}
 
-<p>Queues a USB request with the HCI driver.</p>
+<p>Queues a USB request with the HCI driver.
+The client must allocate sufficient space in the request object
+by using the GetRequestSize() method.
+Once the request is queued, the HCI driver owns it until the callback is invoked.</p>
 
 #### Request {#UsbHci.RequestQueue_Request}
 <table>
