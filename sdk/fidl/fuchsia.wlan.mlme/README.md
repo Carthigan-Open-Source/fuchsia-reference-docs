@@ -958,7 +958,7 @@
         </tr><tr id="AssociateIndication.ssid">
             <td><code>ssid</code></td>
             <td>
-                <code>vector&lt;uint8&gt;?</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
             </td>
             <td></td>
             <td>No default</td>
