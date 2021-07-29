@@ -59,6 +59,15 @@
 
 
 
+##### fidlInvalidInlineBitInEnvelope const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
+
+
+
+   
+
+
+
+
 ##### fidlInvalidInlineMarkerInEnvelope const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
 
 
