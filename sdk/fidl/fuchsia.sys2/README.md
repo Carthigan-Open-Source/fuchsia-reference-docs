@@ -342,8 +342,8 @@ component's manifest).</p>
 <p><code>exposed_dir</code> is a valid channel as long as <code>child</code> is running. <code>child</code>
 will remain running until it either stops on its own, or <code>DestroyChild</code>
 causes the child instance to be destroyed.</p>
-<p>For example, if the child exposes a service <code>/svc/example.Echo</code> then
-<code>exposed_dir</code> will contain that service at that path.</p>
+<p>For example, if the child exposes a protocol named <code>example.Echo</code> then
+<code>exposed_dir</code> will contain that protocol at <code>/example.Echo</code>.</p>
 <p>NOTE: <code>BindChild</code> does not support pipelining with <code>CreateChild</code>. If
 <code>BindChild</code> is called on an instance before <code>CreateChild</code> successfully
 returns, it may return <code>INSTANCE_NOT_FOUND</code>.</p>

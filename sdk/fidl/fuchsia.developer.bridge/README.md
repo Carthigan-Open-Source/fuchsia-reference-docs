@@ -1779,6 +1779,11 @@ errors from the underlying API.</p>
             <td><code>9</code></td>
             <td><p>Some unspecified internal error occurred.</p>
 </td>
+        </tr><tr id="RepositoryError.EXPIRED_REPOSITORY_METADATA">
+            <td><code>EXPIRED_REPOSITORY_METADATA</code></td>
+            <td><code>10</code></td>
+            <td><p>Repository metadata is expired.</p>
+</td>
         </tr></table>
 
 ### RepositoryStorageType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RepositoryStorageType}
