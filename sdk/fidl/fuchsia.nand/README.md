@@ -24,7 +24,7 @@ present.</p>
     <tr>
             <td><code>request</code></td>
             <td>
-                <code><a class='link' href='#BrokerRequest'>BrokerRequest</a></code>
+                <code><a class='link' href='#BrokerRequestData'>BrokerRequestData</a></code>
             </td>
         </tr></table>
 
@@ -72,7 +72,7 @@ present.</p>
     <tr>
             <td><code>request</code></td>
             <td>
-                <code><a class='link' href='#BrokerRequest'>BrokerRequest</a></code>
+                <code><a class='link' href='#BrokerRequestData'>BrokerRequestData</a></code>
             </td>
         </tr></table>
 
@@ -101,7 +101,7 @@ present.</p>
     <tr>
             <td><code>request</code></td>
             <td>
-                <code><a class='link' href='#BrokerRequest'>BrokerRequest</a></code>
+                <code><a class='link' href='#BrokerRequestData'>BrokerRequestData</a></code>
             </td>
         </tr></table>
 
@@ -120,55 +120,55 @@ present.</p>
 
 ## **STRUCTS**
 
-### BrokerRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BrokerRequest data-text="BrokerRequest"}
+### BrokerRequestData [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BrokerRequestData data-text="BrokerRequestData"}
 *Defined in [fuchsia.nand/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.nand/broker.fidl;l=10)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BrokerRequest.vmo">
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BrokerRequestData.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="BrokerRequest.length">
+        </tr><tr id="BrokerRequestData.length">
             <td><code>length</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="BrokerRequest.offset_nand">
+        </tr><tr id="BrokerRequestData.offset_nand">
             <td><code>offset_nand</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="BrokerRequest.offset_data_vmo">
+        </tr><tr id="BrokerRequestData.offset_data_vmo">
             <td><code>offset_data_vmo</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="BrokerRequest.offset_oob_vmo">
+        </tr><tr id="BrokerRequestData.offset_oob_vmo">
             <td><code>offset_oob_vmo</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="BrokerRequest.data_vmo">
+        </tr><tr id="BrokerRequestData.data_vmo">
             <td><code>data_vmo</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="BrokerRequest.oob_vmo">
+        </tr><tr id="BrokerRequestData.oob_vmo">
             <td><code>oob_vmo</code></td>
             <td>
                 <code>bool</code>
