@@ -151,7 +151,7 @@ Type: <code>uint32</code>
 ### DispatchPolicy [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DispatchPolicy}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=161)*
+*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=163)*
 
 <p>A specification of the UI clients that may have injected events dispatched
 to them in an |Target|. One is specified in |Config|.</p>
@@ -456,7 +456,7 @@ It is unique only to a specific pointer device.</p>
 ### Viewport  {#Viewport data-text="Viewport"}
 
 
-*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=127)*
+*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=129)*
 
 <p>A rectangular region that directs injected events into a target.</p>
 <p>The viewport relates a pointer's position across multiple independent
@@ -485,6 +485,7 @@ below).</li>
 coordinate system, along with a matrix to convert coordinates from the
 viewport coordinate system to the dispatch client's coordinate system.</p>
 <p>All fields required.</p>
+<p>TODO(fxbug.dev/81800): Rename Viewport, it is used in Flatland.</p>
 
 
 <table>

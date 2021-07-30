@@ -317,7 +317,7 @@ from server to client.</p>
 </table>
 
 ### ViewParameters  {#ViewParameters data-text="ViewParameters"}
-*Defined in [fuchsia.ui.pointer/view.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/view.fidl;l=38)*
+*Defined in [fuchsia.ui.pointer/view.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/view.fidl;l=40)*
 
 <p>The parameters of the associated view and viewport, sufficient to correctly
 interpret the position and scale of pointer events dispatched to this view.</p>
@@ -327,6 +327,7 @@ events in the view's local coordinate system.</p>
 <p>Inter-protocol redundancy. Some of these parameters may also be sent over an
 independent channel dedicated to view control; the client is responsible for
 correct use of asynchronously received parameters.</p>
+<p>TODO(fxbug.dev/81798): Rename viewport, it is used in Flatland.</p>
 
 
 <table>
