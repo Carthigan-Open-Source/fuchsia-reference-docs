@@ -176,6 +176,42 @@ realm, relative to <code>devfs</code> root.</li>
             </td>
         </tr></table>
 
+### StopChildComponent {#ManagedRealm.StopChildComponent}
+
+<p>Stops the specified child component in this realm. Stopping an already
+stopped child component is a no-op and returns success.</p>
+<ul>
+<li>request <code>child_name</code> the name of the child component to be stopped.</li>
+</ul>
+<ul>
+<li>error <code>ZX_ERR_NOT_FOUND</code> if <code>child_name</code> is not a child component in
+this realm.</li>
+<li>error <code>ZX_ERR_INVALID_ARGS</code> if <code>child_name</code> cannot be composed into a
+well-formed moniker.</li>
+<li>error <code>ZX_ERR_INTERNAL</code> if the call to the service dependency fails.</li>
+</ul>
+
+#### Request {#ManagedRealm.StopChildComponent_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>child_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#ManagedRealm.StopChildComponent_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ManagedRealm_StopChildComponent_Result'>ManagedRealm_StopChildComponent_Result</a></code>
+            </td>
+        </tr></table>
+
 ## Sandbox {#Sandbox}
 *Defined in [fuchsia.netemul/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/sandbox.fidl;l=21)*
 
@@ -283,6 +319,15 @@ build the requested component topology.</li>
 
 ### ManagedRealm_RemoveDevice_Response  {#ManagedRealm_RemoveDevice_Response data-text="ManagedRealm_RemoveDevice_Response"}
 *Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=194)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### ManagedRealm_StopChildComponent_Response  {#ManagedRealm_StopChildComponent_Response data-text="ManagedRealm_StopChildComponent_Response"}
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=212)*
 
 
 
@@ -608,6 +653,25 @@ capabilities offered by other child components in the same realm.</p>
             </td>
             <td></td>
         </tr><tr id="ManagedRealm_RemoveDevice_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### ManagedRealm_StopChildComponent_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ManagedRealm_StopChildComponent_Result data-text="ManagedRealm_StopChildComponent_Result"}
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=212)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ManagedRealm_StopChildComponent_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ManagedRealm_StopChildComponent_Response'>ManagedRealm_StopChildComponent_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="ManagedRealm_StopChildComponent_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
