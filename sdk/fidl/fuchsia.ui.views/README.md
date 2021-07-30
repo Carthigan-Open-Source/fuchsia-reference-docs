@@ -292,6 +292,43 @@ a <code>View</code> resource using the corresponding <code>ViewToken</code>.</p>
         </tr>
 </table>
 
+### ViewIdentityOnCreation [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ViewIdentityOnCreation data-text="ViewIdentityOnCreation"}
+*Defined in [fuchsia.ui.views/view_ref.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/view_ref.fidl;l=66)*
+
+<p>Convenience data type to self-identify the view, during view creation.</p>
+<p>A ViewRef is used to identify the view, and can be freely cloned and
+distributed to other components.</p>
+<p>A ViewRefControl is used to implement lifecycle notification, and must not
+be cloned, and cannot be distributed to other components. Scenic binds the
+ViewRefControl object to the view, so when the view is destroyed, the
+destruction of the ViewRefControl triggers a <code>ZX_EVENTPAIR_PEER_CLOSED</code>
+signal to all ViewRef holders, thus notifying view death.</p>
+<p>Usage: When creating a view, place a ViewRef and ViewRefControl together in
+this struct, so that they travel as a unit to the destination component.
+This convenience struct allows a protocol author to describe this traveling
+pair as one argument. It improves readability and reduces mishandling.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewIdentityOnCreation.view_ref">
+            <td><code>view_ref</code></td>
+            <td>
+                <code><a class='link' href='#ViewRef'>ViewRef</a></code>
+            </td>
+            <td><p>Stable identifier for the view to be created.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="ViewIdentityOnCreation.view_ref_control">
+            <td><code>view_ref_control</code></td>
+            <td>
+                <code><a class='link' href='#ViewRefControl'>ViewRefControl</a></code>
+            </td>
+            <td><p>A mechanism for lifecycle notification.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ViewRef [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ViewRef data-text="ViewRef"}
 *Defined in [fuchsia.ui.views/view_ref.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/view_ref.fidl;l=29)*
 
