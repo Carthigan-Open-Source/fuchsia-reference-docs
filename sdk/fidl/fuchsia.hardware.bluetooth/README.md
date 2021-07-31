@@ -8,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Emulator {#Emulator}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=11)*
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=21)*
 
 <p>Represents the bt-emulator device protocol. A bt-emulator device is used for configuring and
 publishing fake bt-hci devices.</p>
@@ -31,6 +31,31 @@ device.</p>
         </tr></table>
 
 
+
+## EmulatorController {#EmulatorController}
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=11)*
+
+<p>Used for spawning bluetooth emulator devices.</p>
+
+### Create {#EmulatorController.Create}
+
+<p>Creates a child device, and returns the name of the child created.</p>
+
+#### Request {#EmulatorController.Create_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response {#EmulatorController.Create_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#EmulatorController_Create_Result'>EmulatorController_Create_Result</a></code>
+            </td>
+        </tr></table>
 
 ## Hci {#Hci}
 *Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=9)*
@@ -117,6 +142,21 @@ protocol.</p>
 
 ## **STRUCTS**
 
+### EmulatorController_Create_Response  {#EmulatorController_Create_Response data-text="EmulatorController_Create_Response"}
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=13)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EmulatorController_Create_Response.name">
+            <td><code>name</code></td>
+            <td>
+                <code>string[32]?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 
 
@@ -124,8 +164,44 @@ protocol.</p>
 
 
 
+## **UNIONS**
+
+### EmulatorController_Create_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#EmulatorController_Create_Result data-text="EmulatorController_Create_Result"}
+*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=13)*
 
 
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EmulatorController_Create_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#EmulatorController_Create_Response'>EmulatorController_Create_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="EmulatorController_Create_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NAME_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=8">MAX_NAME_LENGTH</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    
+</table>
 
 
 
