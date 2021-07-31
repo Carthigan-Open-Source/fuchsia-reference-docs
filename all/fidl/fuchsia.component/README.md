@@ -8,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Binder {#Binder}
-*Defined in [fuchsia.component/binder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/binder.fidl;l=21)*
+*Defined in [fuchsia.component/binder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/binder.fidl;l=20)*
 
 <p>A framework-provided protocol that allows components that use it to bind to
 the component that exposes it. The act of connecting to this protocol will
