@@ -88,42 +88,6 @@ non-zero DST offset when appropriate.</p>
             </td>
         </tr></table>
 
-### Watch {#Timezone.Watch}
-
-<p>Watches for updates to the timezone ID.</p>
-
-#### Request {#Timezone.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>watcher</code></td>
-            <td>
-                <code><a class='link' href='#TimezoneWatcher'>TimezoneWatcher</a></code>
-            </td>
-        </tr></table>
-
-
-
-## TimezoneWatcher {#TimezoneWatcher}
-*Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl;l=51)*
-
-
-### OnTimezoneOffsetChange {#TimezoneWatcher.OnTimezoneOffsetChange}
-
-<p>When the timezone changes, returns the new timezone ID.</p>
-
-#### Request {#TimezoneWatcher.OnTimezoneOffsetChange_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>timezone_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-
 
 
 ## **STRUCTS**
