@@ -105,7 +105,7 @@ non-zero DST offset when appropriate.</p>
 
 
 ## TimezoneWatcher {#TimezoneWatcher}
-*Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl;l=46)*
+*Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl;l=51)*
 
 
 ### OnTimezoneOffsetChange {#TimezoneWatcher.OnTimezoneOffsetChange}
