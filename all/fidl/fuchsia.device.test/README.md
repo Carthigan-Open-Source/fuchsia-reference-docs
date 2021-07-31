@@ -209,7 +209,7 @@ the socket set by SetOutputSocket().</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CONTROL_DEVICE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=9">CONTROL_DEVICE</a></td>
-            <td><code>/dev/test/test</code></td>
+            <td><code>/dev/sys/test/test</code></td>
                     <td><code>String</code></td>
             <td><p>The path which can be used to open the control device</p>
 </td>
