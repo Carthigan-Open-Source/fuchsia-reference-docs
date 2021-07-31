@@ -18,9 +18,9 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>graph_link_token</code></td>
+            <td><code>view_creation_token</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#GraphLinkToken'>GraphLinkToken</a></code>
+                <code><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#ViewCreationToken'>ViewCreationToken</a></code>
             </td>
         </tr><tr>
             <td><code>view_ref_control</code></td>

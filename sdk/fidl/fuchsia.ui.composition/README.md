@@ -39,47 +39,48 @@ BufferCollection as their backing memory.</p>
             </td>
         </tr></table>
 
-## ContentLink {#ContentLink}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=97)*
+## ChildViewWatcher {#ChildViewWatcher}
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=99)*
 
-<p>A protocol that provides information about a particular Link to the parent client. Flatland
-instances may contain any number of ContentLinks, each of which may or may not be attached to
-the Root Transform. Each ContentLink has its own protocol instance.</p>
+<p>A protocol that provides information about a particular View to the parent client. Flatland
+instances may contain any number of ChildViewWatchers, each of which may or may not be attached
+to a transform. Each ChildViewWatcher has its own protocol instance.</p>
 
-### GetStatus {#ContentLink.GetStatus}
+### GetStatus {#ChildViewWatcher.GetStatus}
 
-<p>A hanging get for receiving the status of a Link. This provides information to the parent,
-such as whether or not the child has successfully presented content through this Link.</p>
-<p>This hanging get will only fire when the ContentLinkStatus is different than the previously
-returned ContentLinkStatus.</p>
+<p>A hanging get for receiving the status of a View. This provides information to the parent,
+such as whether or not the child has successfully presented content through this View.</p>
+<p>This hanging get will only fire when the ChildViewStatus is different than the previously
+returned ChildViewStatus.</p>
 <p>It is invalid to call <code>GetStatus</code> while a previous call is still pending. Doing so will
-cause both this channel and the Flatland channel that handed out ContentLink to be closed.</p>
+cause both this channel and the Flatland channel that handed out ChildViewWatcher to be
+closed.</p>
 
-#### Request {#ContentLink.GetStatus_Request}
+#### Request {#ChildViewWatcher.GetStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response {#ContentLink.GetStatus_Response}
+#### Response {#ChildViewWatcher.GetStatus_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='#ContentLinkStatus'>ContentLinkStatus</a></code>
+                <code><a class='link' href='#ChildViewStatus'>ChildViewStatus</a></code>
             </td>
         </tr></table>
 
 ## Flatland {#Flatland}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=230)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=235)*
 
 <p>Each Flatland instance contains a Graph, which consists of a set of objects, and the
 relationships between those objects. The client can specify a subset of those objects
 (specifically, the directed acyclic graph starting at the root transform) to be presented as
 content to some kind of output -- usually, a display.</p>
 <p>Flatland Graphs are both hierarchical, and distributed. Graphs from different Flatland instances
-may be linked together, allowing multiple processes to be involved in authoring content for a
+may be connected together, allowing multiple processes to be involved in authoring content for a
 particular output.</p>
 <p>All functions in this protocol are feed-forward. The operations they represent are not fully
 executed until <a class='link' href='#Present'>Present</a> is called.</p>
@@ -107,12 +108,12 @@ any previously added children.</p>
 
 
 
-### ClearGraph {#Flatland.ClearGraph}
+### Clear {#Flatland.Clear}
 
 <p>This function will reset all state on this interface. This includes destroying all existing
-Links without returning the associated Token to the caller.</p>
+View and Viewports without returning the associated Token to the caller.</p>
 
-#### Request {#Flatland.ClearGraph_Request}
+#### Request {#Flatland.Clear_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
@@ -158,49 +159,6 @@ use for another piece of Content (see <a class='link' href='#ReleaseImage'>Relea
 
 
 
-### CreateLink {#Flatland.CreateLink}
-
-<p>A Link is a connection between the objects authored in this Graph, and the objects in
-another process. The parent process has control over how the linked Content is integrated
-into their Graph through this Link object, and the object's associated Link properties.</p>
-<p>Any illegal operations on ContentLink will cause both ContentLink channel and this Flatland
-channel to be torn down.</p>
-<p><code>LinkProperties</code> must have logical_size set. This is the initial size that will drive the
-layout of the child. The logical_size is also used as the default Content size, but
-subsequent changes to the logical_size will have no effect on the Content size.</p>
-<p>The logical_size must have positive X and Y components.</p>
-<p>Zero is not a valid Link id. All other values are valid, assuming they are not already
-in use for another piece of Content (see <a class='link' href='#ReleaseLink'>ReleaseLink</a> for more details).</p>
-<p>Lifecycle note. The lifetime of the ContentLink channel is bound by the peer GraphLinkToken.
-When the GraphLinkToken dies, this ContentLink channel is destroyed.</p>
-
-#### Request {#Flatland.CreateLink_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>link_id</code></td>
-            <td>
-                <code><a class='link' href='#ContentId'>ContentId</a></code>
-            </td>
-        </tr><tr>
-            <td><code>token</code></td>
-            <td>
-                <code><a class='link' href='#ContentLinkToken'>ContentLinkToken</a></code>
-            </td>
-        </tr><tr>
-            <td><code>properties</code></td>
-            <td>
-                <code><a class='link' href='#LinkProperties'>LinkProperties</a></code>
-            </td>
-        </tr><tr>
-            <td><code>content_link</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ContentLink'>ContentLink</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ### CreateTransform {#Flatland.CreateTransform}
 
 <p>Creates a new Transform node. Transforms are a hierarchical piece of a Flatland graph. They
@@ -209,7 +167,8 @@ descendants can be rendered to a display.</p>
 <p>Transforms are kept alive, even when released, as long as they are children of either an
 unreleased Transform, or the Root Transform.</p>
 <p>Each Transform can have a single piece of attached Content. Common types of Content include
-bitmaps, asynchronous streams of images, and links to Transforms in other processes.</p>
+bitmaps, asynchronous streams of images, and Viewports to Views hosted in other Flatland
+instances.</p>
 <p>Transforms have attributes. Child Transforms inherit the combined attributes of their
 parents. Content attached to a Transform is also affected by that Transform's attributes.</p>
 <p>When a sub-graph of Transforms is rendered, Content will be rendered back-to-front, starting
@@ -230,40 +189,88 @@ in use (see <a class='link' href='#ReleaseTransform'>ReleaseTransform</a> for mo
 
 
 
-### LinkToParent {#Flatland.LinkToParent}
+### CreateView {#Flatland.CreateView}
 
-<p>A Link is a connection between the objects authored in this Graph, and the objects in
-the Graph of another process. The parent process has control over how the linked content is
-integrated into their Graph.</p>
-<p>A link starts with two endpoints of channel objects: a ContentLinkToken and GraphLinkToken.
-Out-of-band protocols pass the ContentLinkToken to the parent, which calls <a class='link' href='#CreateLink'>CreateLink</a>, and
-the GraphLinkToken to the child, which calls <a class='link' href='#LinkToParent'>LinkToParent</a>.</p>
-<p>Only nodes connected to the Root Transform in this Flatland instance will be rendered as
-part of the parent's Graph.</p>
-<p>Calling <a class='link' href='#LinkToParent'>LinkToParent</a> a second time will disconnect the Root Transform from the existing
-parent's Graph, and attach it to a new parent's Graph. Each Graph can only have one parent.</p>
+<p>Two Flatland instances may be connected in a parent-child relationship. The parent endpoint
+is held in a Viewport, and the child endpoint is held in a View. The parent Flatland
+instance that creates a Viewport has control over how the child's View is integrated into
+its own View.</p>
+<p>The lifecycle of a parent-child connection starts with two endpoints of a channel object:
+a ViewportCreationToken and a ViewCreationToken. Out-of-band protocols pass the
+ViewportCreationToken to the parent, which calls <a class='link' href='#CreateViewport'>CreateViewport</a>, and the
+ViewCreationToken to the child, which calls <a class='link' href='#CreateView'>CreateView</a>.</p>
+<p>Only nodes connected to the Root Transform in this Flatland instance will be rendered into
+the parent's Viewport.</p>
+<p>Calling <a class='link' href='#CreateView'>CreateView</a> a second time will disconnect the Root Transform from the existing
+parent's Viewport, and attach it to a new parent's Viewport. In other words, each View can
+only have one parent.</p>
 <p>This function is queued, meaning that the Root Transform will not be attached to the
-parent Graph until <a class='link' href='#Present'>Present</a> is called. However, clients will receive information through
-their GraphLink (e.g., LayoutInfo) immediately after calling this function, even if they
-have not called <a class='link' href='#Present'>Present</a> or <a class='link' href='#SetRootTransform'>SetRootTransform</a>. This allows clients to wait for layout
-information from their parent before calling <a class='link' href='#Present'>Present</a>.</p>
-<p>Any illegal operations on GraphLink will cause both GraphLink channel and this Flatland
-channel to be torn down.</p>
-<p>Lifecycle note. The lifetime of the GraphLink channel is bound by the peer ContentLinkToken.
-When the ContentLinkToken dies, this GraphLink channel is destroyed.</p>
+parent Viewport until <a class='link' href='#Present'>Present</a> is called. However, clients will receive information
+through their ParentViewportWatcher (e.g., LayoutInfo) immediately after calling this
+function, even if they have not called <a class='link' href='#Present'>Present</a> or <a class='link' href='#SetRootTransform'>SetRootTransform</a>. This allows
+clients to wait for layout information from their parent before calling <a class='link' href='#Present'>Present</a>.</p>
+<p>Any illegal operations on ParentViewportWatcher will cause both ParentViewportWatcher
+channel and this Flatland channel to be torn down.</p>
+<p>Lifecycle note. The lifetime of the ParentViewportWatcher channel is bound by the peer
+ViewportCreationToken. When the ViewportCreationToken dies, this ParentViewportWatcher
+channel is destroyed.</p>
 
-#### Request {#Flatland.LinkToParent_Request}
+#### Request {#Flatland.CreateView_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>token</code></td>
             <td>
-                <code><a class='link' href='#GraphLinkToken'>GraphLinkToken</a></code>
+                <code><a class='link' href='#ViewCreationToken'>ViewCreationToken</a></code>
             </td>
         </tr><tr>
-            <td><code>graph_link</code></td>
+            <td><code>parent_viewport_watcher</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#GraphLink'>GraphLink</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#ParentViewportWatcher'>ParentViewportWatcher</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### CreateViewport {#Flatland.CreateViewport}
+
+<p>The Viewport and View pair, together, represent the connection between two Flatland
+instances. The Viewport is created in the parent, and the View is created in the child. The
+parent has control over how the child's View is integrated into its own View.</p>
+<p>Any illegal operations on ChildViewWatcher will cause both ChildViewWatcher channel and this
+Flatland channel to be torn down.</p>
+<p><code>ViewportProperties</code> must have logical_size set. This is the initial size that will drive
+the layout of the child. The logical_size is also used as the default Content size, but
+subsequent changes to the logical_size will have no effect on the Content size.</p>
+<p>The logical_size must have positive X and Y components.</p>
+<p>Zero is not a valid ContentId. All other values are valid, assuming they are not already
+in use for another piece of Content (see <a class='link' href='#RemoveViewport'>RemoveViewport</a> for more details).</p>
+<p>Lifecycle note. The lifetime of the ChildViewWatcher channel is bound by the peer
+ViewCreationToken. When the ViewCreationToken dies, this ChildViewWatcher channel is
+destroyed.</p>
+
+#### Request {#Flatland.CreateViewport_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>viewport_id</code></td>
+            <td>
+                <code><a class='link' href='#ContentId'>ContentId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='#ViewportCreationToken'>ViewportCreationToken</a></code>
+            </td>
+        </tr><tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#ViewportProperties'>ViewportProperties</a></code>
+            </td>
+        </tr><tr>
+            <td><code>child_view_watcher</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#ChildViewWatcher'>ChildViewWatcher</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -271,12 +278,11 @@ When the ContentLinkToken dies, this GraphLink channel is destroyed.</p>
 
 ### OnError {#Flatland.OnError}
 
-<p>If an error occurrs after a <a class='link' href='#Present'>Present</a>, an <code>OnError</code> event will fire
-with associated information.</p>
+<p>If an error occurrs after a <a class='link' href='#Present'>Present</a>, an <code>OnError</code> event will fire with associated
+information.</p>
 <p>FlatlandErrors will close the connection with the client.</p>
 <ul>
-<li>response <code>error</code> the error a client may receive after performing some
-invalid operations.</li>
+<li>response <code>error</code> the error a client may receive after performing some invalid operations.</li>
 </ul>
 
 
@@ -293,14 +299,13 @@ invalid operations.</li>
 
 ### OnFramePresented {#Flatland.OnFramePresented}
 
-<p>This event is fired whenever a set of one or more <a class='link' href='#Present'>Present</a>s are
-presented simultaneously, and are therefore no longer in flight.</p>
-<p>This event signifies that the commands enqueued before the <a class='link' href='#Present'>Present</a>
-have taken effect in the scene graph, and are globally visible.</p>
-<p>Clients do NOT have to implement a handler for this event for basic
-frame scheduling, unless they explicitly want feedback on prior frame
-presentation. All future frame information is given in the <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a>
-event.</p>
+<p>This event is fired whenever a set of one or more <a class='link' href='#Present'>Present</a>s are presented simultaneously,
+and are therefore no longer in flight.</p>
+<p>This event signifies that the commands enqueued before the <a class='link' href='#Present'>Present</a> have taken effect in
+the scene graph, and are globally visible.</p>
+<p>Clients do NOT have to implement a handler for this event for basic frame scheduling, unless
+they explicitly want feedback on prior frame presentation. All future frame information is
+given in the <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a> event.</p>
 <p>TODO(fxbug.dev/63305): remove <code>num_presents_allowed</code> from this event.</p>
 
 
@@ -317,16 +322,15 @@ event.</p>
 
 ### OnNextFrameBegin {#Flatland.OnNextFrameBegin}
 
-<p>This event is fired when clients should expect minimal resource
-contention. Clients may use the timing of this event to begin their
-rendering work, using the information returned to inform their
-scheduling decisions.</p>
-<p>Importantly, OnNextFrameBegin is only fired when the client has one or
-more present credits, including what is returned in this event. It is
-therefore safe to present once every time this event fires.</p>
+<p>This event is fired when clients should expect minimal resource contention. Clients may use
+the timing of this event to begin their rendering work, using the information returned to
+inform their scheduling decisions.</p>
+<p>Importantly, OnNextFrameBegin is only fired when the client has one or more present credits,
+including what is returned in this event. It is therefore safe to present once every time
+this event fires.</p>
 <ul>
-<li>response <code>values</code> the table of information a client needs to produce
-its next frame. See <a class='link' href='#OnNextFrameBeginValues'>OnNextFrameBeginValues</a> for more information.</li>
+<li>response <code>values</code> the table of information a client needs to produce its next frame. See
+<a class='link' href='#OnNextFrameBeginValues'>OnNextFrameBeginValues</a> for more information.</li>
 </ul>
 
 
@@ -344,29 +348,25 @@ its next frame. See <a class='link' href='#OnNextFrameBeginValues'>OnNextFrameBe
 ### Present {#Flatland.Present}
 
 <p>Complete execution of all feed-forward operations.</p>
-<p>If executing an operation produces an error (e.g., CreateTransform(0)),
-an <a class='link' href='#OnError'>OnError</a> event is emitted. Operations that produce errors are ignored and
-the channel is closed.</p>
+<p>If executing an operation produces an error (e.g., CreateTransform(0)), an <a class='link' href='#OnError'>OnError</a> event
+is emitted. Operations that produce errors are ignored and the channel is closed.</p>
 <p>If the execution is completed successfully, <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a> emits NO_ERROR along
 with other valid fields.</p>
-<p>The client may only call <a class='link' href='#Present'>Present</a> when they have a non-zero number
-of present credits, which are tracked by the server. The server may
-increment the number of credits when it fires the <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a> event, which
-informs the client when it receives additional present credits. Each <a class='link' href='#Present'>Present</a>
-call uses one present credit and decrements the server count by one. If
-the client calls <a class='link' href='#Present'>Present</a> with no present credits, the server will return a
-<code>NO_PRESENTS_REMAINING</code> error.</p>
-<p>The client should assume that prior to receiving any <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a>
-events, they have one present credit.</p>
+<p>The client may only call <a class='link' href='#Present'>Present</a> when they have a non-zero number of present credits,
+which are tracked by the server. The server may increment the number of credits when it
+fires the <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a> event, which informs the client when it receives additional
+present credits. Each <a class='link' href='#Present'>Present</a> call uses one present credit and decrements the server
+count by one. If the client calls <a class='link' href='#Present'>Present</a> with no present credits, the server will
+return a <code>NO_PRESENTS_REMAINING</code> error.</p>
+<p>The client should assume that prior to receiving any <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a> events, they have
+one present credit.</p>
 <p>Every <a class='link' href='#Present'>Present</a> call results in one <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a> event, and one
 <a class='link' href='#OnFramePresented'>OnFramePresented</a> event, typically in that order.</p>
-<p>When the commands flushed by <a class='link' href='#Present'>Present</a> make it to display, an
-<a class='link' href='#OnFramePresented'>OnFramePresented</a> event is fired. This event includes information
-pertaining to all <a class='link' href='#Present'>Present</a>s that had content that were part of that
-frame.</p>
-<p>See <a class='link' href='#PresentArgs'>PresentArgs</a> documentation above for
-more detailed information on what arguments are passed in and their
-role.</p>
+<p>When the commands flushed by <a class='link' href='#Present'>Present</a> make it to display, an <a class='link' href='#OnFramePresented'>OnFramePresented</a> event
+is fired. This event includes information pertaining to all <a class='link' href='#Present'>Present</a>s that had content
+that were part of that frame.</p>
+<p>See <a class='link' href='#PresentArgs'>PresentArgs</a> documentation above for more detailed information
+on what arguments are passed in and their role.</p>
 
 #### Request {#Flatland.Present_Request}
 <table>
@@ -403,38 +403,6 @@ construct a new Image).</p>
 
 
 
-### ReleaseLink {#Flatland.ReleaseLink}
-
-<p>Releasing a Link removes the attached sub-Graph from the scene, even if the Link is still
-connected to a Transform. Unlike other resources, Links are garbage collected by the system
-during the next <a class='link' href='#Present'>Present</a> because a released Link is guaranteed to provide no renderable
-content.</p>
-<p>Use SetContent(transform_id, 0) to clean up references to deleted Links.</p>
-<p>Despite having a return type, this function is still feed-forward like <a class='link' href='#LinkToParent'>LinkToParent</a> and
-requires a call to <a class='link' href='#Present'>Present</a> to be executed. The ContentLinkToken will be returned after the
-presented operations have been executed.</p>
-
-#### Request {#Flatland.ReleaseLink_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>link_id</code></td>
-            <td>
-                <code><a class='link' href='#ContentId'>ContentId</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Flatland.ReleaseLink_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>tokid</code></td>
-            <td>
-                <code><a class='link' href='#ContentLinkToken'>ContentLinkToken</a></code>
-            </td>
-        </tr></table>
-
 ### ReleaseTransform {#Flatland.ReleaseTransform}
 
 <p>Released Transforms will be garbage collected by the system once they are no longer
@@ -456,6 +424,64 @@ construct a new Transform).</p>
         </tr></table>
 
 
+
+### ReleaseView {#Flatland.ReleaseView}
+
+<p>Releases the View, which disconnects this Flatland instance from its parent Flatland
+instance. It also returns the ViewCreationToken used to establish the View. This token can
+then be used to establish a new View with the Parent Viewport.</p>
+<p>To clear the existing content from the screen without releasing the current View, use
+SetRootTransform(0) instead.</p>
+<p>Despite having a return type, this function is still feed-forward Like <a class='link' href='#CreateView'>CreateView</a> and
+requires a call to <a class='link' href='#Present'>Present</a> to be executed. The ViewCreationToken will be returned after
+the presented operations have been executed.</p>
+
+#### Request {#Flatland.ReleaseView_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response {#Flatland.ReleaseView_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='#ViewCreationToken'>ViewCreationToken</a></code>
+            </td>
+        </tr></table>
+
+### ReleaseViewport {#Flatland.ReleaseViewport}
+
+<p>Releases a Viewport from the scene, even if the Viewport is still connected to a Transform.
+Unlike other resources, Viewports are garbage collected by the system during the next
+<a class='link' href='#Present'>Present</a> because a removed Viewport is guaranteed to provide no renderable content.</p>
+<p>Use SetContent(transform_id, 0) to clean up references to released Viewports.</p>
+<p>Despite having a return type, this function is still feed-forward like <a class='link' href='#CreateView'>CreateView</a> and
+requires a call to <a class='link' href='#Present'>Present</a> to be executed. The ViewportCreationToken will be returned
+after the presented operations have been executed.</p>
+
+#### Request {#Flatland.ReleaseViewport_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>viewport_id</code></td>
+            <td>
+                <code><a class='link' href='#ContentId'>ContentId</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Flatland.ReleaseViewport_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='#ViewportCreationToken'>ViewportCreationToken</a></code>
+            </td>
+        </tr></table>
 
 ### RemoveChild {#Flatland.RemoveChild}
 
@@ -576,30 +602,6 @@ result in an error.</p>
 
 
 
-### SetLinkProperties {#Flatland.SetLinkProperties}
-
-<p>Transforms are usually sufficient to change how Content is presented. Links, however, have
-special properties that are not part of the Transform hierarchy. Those properties can be set
-using this function.</p>
-<p>The logical_size must have positive X and Y components.</p>
-
-#### Request {#Flatland.SetLinkProperties_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>link_id</code></td>
-            <td>
-                <code><a class='link' href='#ContentId'>ContentId</a></code>
-            </td>
-        </tr><tr>
-            <td><code>properties</code></td>
-            <td>
-                <code><a class='link' href='#LinkProperties'>LinkProperties</a></code>
-            </td>
-        </tr></table>
-
-
-
 ### SetOpacity {#Flatland.SetOpacity}
 
 <p>Sets an opacity in linear space to be applied to a transform and its descendents,
@@ -653,9 +655,9 @@ addressed in the documentation for <a class='link' href='#SetTranslation'>SetTra
 ### SetRootTransform {#Flatland.SetRootTransform}
 
 <p>Sets the Root Transform for the graph.</p>
-<p>The sub-graph defined by the Root Transform and its children will be rendered as Content
-in the linked parent Graph (see <a class='link' href='#LinkToParent'>LinkToParent</a>). Any parents of the Root Transform in this
-Graph will be ignored.</p>
+<p>The sub-graph defined by the Root Transform and its children will be rendered as View
+in the connected parent's Viewport (see <a class='link' href='#CreateView'>CreateView</a>). Any parents of the Root Transform
+in this Graph will be ignored.</p>
 <p>The Root Transform, and all children of the Root Transform, are kept alive if they are
 released (see <a class='link' href='#ReleaseTransform'>ReleaseTransform</a> for more details).</p>
 <p>There is only ever one Root. Since 0 is not a valid transform id (see <a class='link' href='#CreateTransform'>CreateTransform</a>),
@@ -702,35 +704,32 @@ addressed above.</p>
 
 
 
-### UnlinkFromParent {#Flatland.UnlinkFromParent}
+### SetViewportProperties {#Flatland.SetViewportProperties}
 
-<p>Disconnects this Graph from its parent Graph and returns the GraphLinkToken used to
-establish the link. This token can then be used to establish a new link with the Parent
-graph.</p>
-<p>To clear the existing content from the screen without unlinking the current Graph, use
-SetRootTransform(0) instead.</p>
-<p>Despite having a return type, this function is still feed-forward Like <a class='link' href='#LinkToParent'>LinkToParent</a> and
-requires a call to <a class='link' href='#Present'>Present</a> to be executed. The GraphLinkToken will be returned after the
-presented operations have been executed.</p>
+<p>Transforms are usually sufficient to change how Content is presented. Viewports, however,
+have special properties that are not part of the Transform hierarchy. Those properties can
+be set using this function.</p>
+<p>The logical_size must have positive X and Y components.</p>
 
-#### Request {#Flatland.UnlinkFromParent_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response {#Flatland.UnlinkFromParent_Response}
+#### Request {#Flatland.SetViewportProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>token</code></td>
+            <td><code>viewport_id</code></td>
             <td>
-                <code><a class='link' href='#GraphLinkToken'>GraphLinkToken</a></code>
+                <code><a class='link' href='#ContentId'>ContentId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#ViewportProperties'>ViewportProperties</a></code>
             </td>
         </tr></table>
 
+
+
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=617)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=620)*
 
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
@@ -744,47 +743,48 @@ be attached underneath.  Only one FlatlandDisplay client connection is allowed a
     <tr>
             <td><code>token</code></td>
             <td>
-                <code><a class='link' href='#ContentLinkToken'>ContentLinkToken</a></code>
+                <code><a class='link' href='#ViewportCreationToken'>ViewportCreationToken</a></code>
             </td>
         </tr><tr>
-            <td><code>content_link</code></td>
+            <td><code>child_view_watcher</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ContentLink'>ContentLink</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#ChildViewWatcher'>ChildViewWatcher</a>&gt;</code>
             </td>
         </tr></table>
 
 
 
-## GraphLink {#GraphLink}
+## ParentViewportWatcher {#ParentViewportWatcher}
 *Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=57)*
 
-<p>A protocol that provides information about a particular Link to the child client. Each Flatland
-instance may only specify a single root transform, so other objects in the graph can only be
-children of a single GraphLink. However, more than one GraphLink protocol may be active at a
-time for a particular Flatland instance. Specifically, when a Flatland instance is transitioning
-from using one Link to another, each Link will have a separate protocol instance, and more than
-one protocol may receive certain updates.</p>
+<p>A protocol that provides information about a particular Viewport to the child client. Each
+Flatland instance may only specify a single root transform, so each object in this scene graph
+can only be the child of at most one Viewport. However, more than one ParentViewportWatcher
+protocol may be active at a time for a particular Flatland instance. Specifically, when a
+Flatland instance is transitioning from using one Viewport to another, each Viewport will have a
+separate protocol instance, and more than one protocol may receive certain updates.</p>
 
-### GetLayout {#GraphLink.GetLayout}
+### GetLayout {#ParentViewportWatcher.GetLayout}
 
 <p>A hanging get for receiving layout information. Clients may receive layout information
-before the GraphLink operation has been presented. This allows children to layout their
-content before their first call to <a class='link' href='#Present'>Present</a>. In transition cases where two GraphLink
-channels exist at the same time, both protocol instances will be receiving different layout
-information.</p>
+before the ParentViewportWatcher operation has been presented. This allows children to
+layout their content before their first call to <a class='link' href='#Present'>Present</a>. In transition cases where two
+ParentViewportWatcher channels exist at the same time, both protocol instances will be
+receiving different layout information.</p>
 <p>This hanging get will only fire when the LayoutInfo is different than the previously
 returned LayoutInfo. Note that, since LayoutInfo is a table, only some fields may have
 changed.</p>
 <p>It is invalid to call <code>GetLayout</code> while a previous call is still pending. Doing so will
-cause both this channel and the Flatland channel that handed out GraphLink to be closed.</p>
+cause both this channel and the Flatland channel that handed out ParentViewportWatcher to be
+closed.</p>
 
-#### Request {#GraphLink.GetLayout_Request}
+#### Request {#ParentViewportWatcher.GetLayout_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response {#GraphLink.GetLayout_Response}
+#### Response {#ParentViewportWatcher.GetLayout_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -794,28 +794,29 @@ cause both this channel and the Flatland channel that handed out GraphLink to be
             </td>
         </tr></table>
 
-### GetStatus {#GraphLink.GetStatus}
+### GetStatus {#ParentViewportWatcher.GetStatus}
 
-<p>A hanging get for receiving the status of the Link. This provides global connectivity
-information to the child.</p>
-<p>This hanging get will only fire when the GraphLinkStatus is different than the previously
-returned GraphLinkStatus.</p>
+<p>A hanging get for receiving the status of the parent Viewport. This provides global
+connectivity information to the child.</p>
+<p>This hanging get will only fire when the ParentViewportStatus is different than the
+previously returned ParentViewportStatus.</p>
 <p>It is invalid to call <code>GetStatus</code> while a previous call is still pending. Doing so will
-cause both this channel and the Flatland channel that handed out GraphLink to be closed.</p>
+cause both this channel and the Flatland channel that handed out ParentViewportWatcher to be
+closed.</p>
 
-#### Request {#GraphLink.GetStatus_Request}
+#### Request {#ParentViewportWatcher.GetStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 
-#### Response {#GraphLink.GetStatus_Response}
+#### Response {#ParentViewportWatcher.GetStatus_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='#GraphLinkStatus'>GraphLinkStatus</a></code>
+                <code><a class='link' href='#ParentViewportStatus'>ParentViewportStatus</a></code>
             </td>
         </tr></table>
 
@@ -905,10 +906,10 @@ collection.</p>
 </table>
 
 ### ContentId  {#ContentId data-text="ContentId"}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=146)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=151)*
 
 <p>A user-defined identifier for a particular piece of Content. See Content creation functions
-(e.g. <a class='link' href='#CreateLink'>CreateLink</a>, <a class='link' href='#CreateImage'>CreateImage</a>) for more information.</p>
+(e.g. <a class='link' href='#CreateViewport'>CreateViewport</a>, <a class='link' href='#CreateImage'>CreateImage</a>) for more information.</p>
 
 
 <table>
@@ -916,42 +917,6 @@ collection.</p>
             <td><code>value</code></td>
             <td>
                 <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ContentLinkToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ContentLinkToken data-text="ContentLinkToken"}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=119)*
-
-<p>A typed wrapper for a channel, representing the parent endpoint of a Link. No messages will be
-sent over this channel, because it is only used as an unclonable object with peer.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ContentLinkToken.value">
-            <td><code>value</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### GraphLinkToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#GraphLinkToken data-text="GraphLinkToken"}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=113)*
-
-<p>A typed wrapper for a channel, representing the child endpoint of a Link. No messages will be
-sent over this channel, because it is only used as an unclonable object with peer.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GraphLinkToken.value">
-            <td><code>value</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -968,7 +933,7 @@ sent over this channel, because it is only used as an unclonable object with pee
 </table>
 
 ### TransformId  {#TransformId data-text="TransformId"}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=140)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=145)*
 
 <p>A user-defined identifier for a particular transform. See <a class='link' href='#CreateTransform'>CreateTransform</a> and
 <a class='link' href='#ReleaseTransform'>ReleaseTransform</a> for more information.</p>
@@ -985,24 +950,62 @@ sent over this channel, because it is only used as an unclonable object with pee
         </tr>
 </table>
 
+### ViewCreationToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ViewCreationToken data-text="ViewCreationToken"}
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=117)*
+
+<p>A typed wrapper for a channel, representing the child endpoint of the connection between two
+Flatland instances. No messages will be sent over this channel, because it is only used as an
+unclonable object with peer.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewCreationToken.value">
+            <td><code>value</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ViewportCreationToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ViewportCreationToken data-text="ViewportCreationToken"}
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=124)*
+
+<p>A typed wrapper for a channel, representing the parent endpoint of the connection between two
+Flatlands. No messages will be sent over this channel, because it is only used as an unclonable
+object with peer.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewportCreationToken.value">
+            <td><code>value</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**
 
-### ContentLinkStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ContentLinkStatus}
+### ChildViewStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ChildViewStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=87)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=89)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ContentLinkStatus.CONTENT_HAS_PRESENTED">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ChildViewStatus.CONTENT_HAS_PRESENTED">
             <td><code>CONTENT_HAS_PRESENTED</code></td>
             <td><code>1</code></td>
-            <td><p>The underlying Graph has connected its Link, called <a class='link' href='#Present'>Present</a>, and the acquisition fences
-of the <a class='link' href='#Present'>Present</a> call have all be reached, indicating that it has some content ready to be
-displayed.</p>
+            <td><p>The underlying Flatland instance has connected its View, called <a class='link' href='#Present'>Present</a>, and the
+acquisition fences of the <a class='link' href='#Present'>Present</a> call have all be reached, indicating that it has some
+content ready to be displayed.</p>
 </td>
         </tr></table>
 
@@ -1055,27 +1058,6 @@ queued more <a class='link' href='#Present'>Present</a>s than allowed.</p>
 </td>
         </tr></table>
 
-### GraphLinkStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#GraphLinkStatus}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=46)*
-
-<p>GraphLinks will be informed when they are actively attached to a output display (either
-directly, or through a chain of parent links) and when they are not. Until they are connected to
-a display, some pieces of information (such as pixel scale) may be unavailable.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GraphLinkStatus.CONNECTED_TO_DISPLAY">
-            <td><code>CONNECTED_TO_DISPLAY</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr id="GraphLinkStatus.DISCONNECTED_FROM_DISPLAY">
-            <td><code>DISCONNECTED_FROM_DISPLAY</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr></table>
-
 ### Orientation [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Orientation}
 Type: <code>uint32</code>
 
@@ -1099,6 +1081,27 @@ Type: <code>uint32</code>
         </tr><tr id="Orientation.CCW_270_DEGREES">
             <td><code>CCW_270_DEGREES</code></td>
             <td><code>4</code></td>
+            <td></td>
+        </tr></table>
+
+### ParentViewportStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ParentViewportStatus}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=46)*
+
+<p>ParentViewportWatchers will be informed when they are actively attached to a output display
+(either directly, or through a chain of parent Viewports) and when they are not. Until they are
+connected to a display, some pieces of information (such as pixel scale) may be unavailable.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ParentViewportStatus.CONNECTED_TO_DISPLAY">
+            <td><code>CONNECTED_TO_DISPLAY</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="ParentViewportStatus.DISCONNECTED_FROM_DISPLAY">
+            <td><code>DISCONNECTED_FROM_DISPLAY</code></td>
+            <td><code>2</code></td>
             <td></td>
         </tr></table>
 
@@ -1207,7 +1210,7 @@ BufferCollection.</p>
 ### ImageProperties  {#ImageProperties data-text="ImageProperties"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=133)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=138)*
 
 <p>The properties of an Image as defined by the client. These properties determine how an Image
 uses the backing BufferCollection. See <a class='link' href='#CreateImage'>CreateImage</a> for more information.</p>
@@ -1232,8 +1235,8 @@ uses the backing BufferCollection. See <a class='link' href='#CreateImage'>Creat
 
 <p>The return type of <a class='link' href='#GetLayout'>GetLayout</a>. This table contains most of the information necessary
 for a client to decide how to layout their content in a Flatland instance. This data may be
-provided to the client before the command that creates the Link is presented, so that the client
-may lay out content properly before their first call to <a class='link' href='#Present'>Present</a>.</p>
+provided to the client before the command that creates the View is presented, so that the
+client may lay out content properly before their first call to <a class='link' href='#Present'>Present</a>.</p>
 
 
 <table>
@@ -1244,8 +1247,8 @@ may lay out content properly before their first call to <a class='link' href='#P
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
             </td>
-            <td><p>The layout size of a Graph in logical pixels, defined by the parent's call to
-<a class='link' href='#SetLinkProperties'>SetLinkProperties</a>. Clients should re-layout their content when this value changes.</p>
+            <td><p>The layout size of a View in logical pixels, defined by the parent's call to
+<a class='link' href='#SetViewportProperties'>SetViewportProperties</a>. Clients should re-layout their content when this value changes.</p>
 </td>
         </tr><tr id="LayoutInfo.pixel_scale">
             <td>2</td>
@@ -1259,32 +1262,10 @@ value changes.</p>
 </td>
         </tr></table>
 
-### LinkProperties  {#LinkProperties data-text="LinkProperties"}
-
-
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=125)*
-
-<p>The properties of a Link as defined by the parent. This data, along with the set of attached
-Transforms, will be used to compute the LayoutInfo for the child of the Link.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="LinkProperties.logical_size">
-            <td>1</td>
-            <td><code>logical_size</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
-            </td>
-            <td><p>The size of the Link in logical pixels. This maps directly to the logical_size field in
-LayoutInfo.</p>
-</td>
-        </tr></table>
-
 ### OnNextFrameBeginValues  {#OnNextFrameBeginValues data-text="OnNextFrameBeginValues"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=208)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=213)*
 
 <p>Fields that a client needs in order to produce its next frame, returned in
 <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a>. Each field is guaranteed to be  set and contain valid information.</p>
@@ -1316,7 +1297,7 @@ precise scheduling behavior.</p>
 ### PresentArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PresentArgs data-text="PresentArgs"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=155)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=160)*
 
 <p>Arguments passed into <a class='link' href='#Present'>Present</a>. All arguments are optional, and if an
 argument is omitted Flatland will use a reasonable default, specified below.</p>
@@ -1349,9 +1330,9 @@ enqueued operations associated with all squashable calls to <a class='link' href
             <td>
                 <code>vector&lt;event&gt;[16]</code>
             </td>
-            <td><p>Flatland will wait until all of a session's <code>acquire_fences</code> are ready before it will
-execute the presented commands. Not signaling <code>acquire_fences</code> will block the current <a class='link' href='#Present'>Present</a>
-as well as the following ones even if their <code>acquire_fences</code> are signaled.</p>
+            <td><p>Flatland will wait until all of a Flatland instance's <code>acquire_fences</code> are ready before it
+will execute the presented commands. Not signaling <code>acquire_fences</code> will block the current
+<a class='link' href='#Present'>Present</a> as well as the following ones even if their <code>acquire_fences</code> are signaled.</p>
 <p>The default <code>acquire_fences</code> value is the empty vector.</p>
 </td>
         </tr><tr id="PresentArgs.release_fences">
@@ -1435,6 +1416,28 @@ it has the DEFAULT option.</p>
 </td>
         </tr></table>
 
+### ViewportProperties  {#ViewportProperties data-text="ViewportProperties"}
+
+
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=130)*
+
+<p>The properties of a Viewport as defined by the parent. This data, along with the set of attached
+Transforms, will be used to compute the LayoutInfo for the View of the Viewport.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="ViewportProperties.logical_size">
+            <td>1</td>
+            <td><code>logical_size</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
+            </td>
+            <td><p>The size of the Viewport in logical pixels. This maps directly to the logical_size field in
+LayoutInfo.</p>
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
@@ -1485,7 +1488,7 @@ it has the DEFAULT option.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ACQUIRE_RELEASE_FENCE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=151">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=156">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -1501,7 +1504,7 @@ it has the DEFAULT option.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FuturePresentationInfos">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=204">FuturePresentationInfos</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=209">FuturePresentationInfos</a></td>
             <td>
                 <code>vector</code>[<code>8</code>]</td>
             <td><p>A user-defined identifier for future presentation info. A maximum of 8
