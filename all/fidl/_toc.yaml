@@ -985,6 +985,8 @@ toc:
     path: /reference/fidl/fuchsia.fshost
   - title: fuchsia.fuzzer
     path: /reference/fidl/fuchsia.fuzzer
+  - title: fuchsia.fxfs
+    path: /reference/fidl/fuchsia.fxfs
   - title: fuchsia.game.tennis
     path: /reference/fidl/fuchsia.game.tennis
   - title: fuchsia.gpu.magma
