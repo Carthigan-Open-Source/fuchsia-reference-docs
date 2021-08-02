@@ -344,6 +344,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.fxfs/index">fuchsia.fxfs</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.gpu.magma/index">fuchsia.gpu.magma</a></td>
     <td></td>
 </tr>
