@@ -515,7 +515,7 @@ protocol channel and retry.</p>
         </tr></table>
 
 ## RingBuffer {#RingBuffer}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=84)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=88)*
 
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a></p>
@@ -576,11 +576,64 @@ for clock recovery.</p>
             </td>
         </tr></table>
 
+### SetActiveChannels {#RingBuffer.SetActiveChannels}
+
+<p>Sets which channels are active via a bitmask.
+The least significant bit corresponds to channel index 0.
+Channels not set (bits are 0) in the bitmask are inactive.
+Inactive channels indicate to the driver that it may turn off hardware associated with the
+inactive channels. A subsequent <code>SetActiveChannels</code> setting an inactive channel to active
+may incur in a <code>turn_on_delay</code> to actually restart playback/capture of the channels.
+The total number of channels is the <code>number_of_channels</code> in <code>Format</code>, specifically in
+<code>PcmFormat</code>, i.e. this bitmask has up to <code>number_of_channels</code> bits set (maximum 64).
+Deactivating one, several, or all channels does not <code>Stop</code> the ring buffer.
+<code>SetActiveChannels</code> does not change the ring buffer's behavior with regard to
+<code>Start</code>/<code>Stop</code>, specifically position.  Once <code>Start</code> is called, a ring buffer's position
+advances (and position notifications sent as needed) regardless of the number of active
+channels, including if no channels are active. This means that the format in the
+ring buffer is not changed.
+By default all channels are active. Note that a ring buffer may be configured to only use
+a subset of the channels via <code>PcmFormat</code>'s <code>channels_to_use_bitmask</code> which is independent
+of this setting. Hence, if this ring buffer is only using a subset of channels per
+<code>channels_to_use_bitmask</code>, activating via this bitmask won't override that setting.
+If the driver does not support deactivating channels it must return <code>ZX_ERR_NOT_SUPPORTED</code>.
+If the mask is incorrect, i.e. enables channels outside the number of bits
+to use for a given <code>number_of_channels</code>, then the driver may return <code>ZX_ERR_INVALID_ARGS</code>.
+The <code>set_time</code> value (in the CLOCK_MONOTONIC timeline) indicates when configuring
+the hardware to activate or deactivate channels is completed. <code>set_time</code> does not include
+the potential <code>turn_on_delay</code>, the driver does not delay the reply waiting for the
+hardware to actually turn on, the driver replies with a <code>set_time</code> indicating when the
+hardware configuration was completed.
+For input channels, it is not required that the driver zero-out inactive channels.</p>
+
+#### Request {#RingBuffer.SetActiveChannels_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>active_channels_bitmask</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#RingBuffer.SetActiveChannels_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#RingBuffer_SetActiveChannels_Result'>RingBuffer_SetActiveChannels_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Start {#RingBuffer.Start}
 
 <p>Start the ring buffer. The <code>start_time</code> value (in the CLOCK_MONOTONIC timeline) indicates
 when position began moving, starting at the beginning of the ring buffer.
-external_delay impact should not be incorporated into 'start_time'.</p>
+external_delay impact should not be incorporated into 'start_time'.
+If <code>SetActiveChannels</code> is not called before <code>Start</code>, then by default all channels will be
+active.</p>
 
 #### Request {#RingBuffer.Start_Request}
 <table>
@@ -1188,7 +1241,7 @@ additional bits will be ignored.</p>
 </table>
 
 ### RingBufferPositionInfo  {#RingBufferPositionInfo data-text="RingBufferPositionInfo"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=62)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=66)*
 
 
 
@@ -1217,7 +1270,7 @@ turn_on_delay impact should not be incorporated into 'timestamp'.</p>
 </table>
 
 ### RingBuffer_GetVmo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Response data-text="RingBuffer_GetVmo_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=117)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=121)*
 
 
 
@@ -1233,6 +1286,22 @@ turn_on_delay impact should not be incorporated into 'timestamp'.</p>
             <td><code>ring_buffer</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RingBuffer_SetActiveChannels_Response  {#RingBuffer_SetActiveChannels_Response data-text="RingBuffer_SetActiveChannels_Response"}
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=169)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RingBuffer_SetActiveChannels_Response.set_time">
+            <td><code>set_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1340,7 +1409,7 @@ Type: <code>uint8</code>
 ### GetVmoError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#GetVmoError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=74)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=78)*
 
 
 
@@ -1691,13 +1760,19 @@ buffer will need to be invalidated before read (in the case of capture).</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
             <td><p>The driver's best estimate of the amount of time it takes the hardware to actually start
-playback/capture after a <code>Start</code> command is completed as defined by the returned
-<code>start_time</code>.
+playback/capture after:</p>
+<ol>
+<li>A <code>Start</code> command is completed as defined by the returned <code>start_time</code>, or</li>
+<li>A channel is moved from the inactive to the active state using the <code>SetActiveChannels</code>
+command and is completed as defined by the returned <code>set_time</code> making a channel active to
+actually playback/capture some time after the same channel was made inactive by a previous
+<code>SetActiveChannels</code> command.
 It may take some time for the hardware to get into fully operational mode, for example due
 a power state change or communication delays within the driver's multiple hardware entities
 as in a Bluetooth driver. This delay must be taken into account if not getting the initial
 audio samples played or captured is not acceptable. If not included, turn_on_delay is
-considered 0.</p>
+considered 0.</li>
+</ol>
 </td>
         </tr></table>
 
@@ -1934,7 +2009,7 @@ system wide entity. Must be included.</p>
         </tr></table>
 
 ### RingBuffer_GetVmo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Result data-text="RingBuffer_GetVmo_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=117)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=121)*
 
 
 <table>
@@ -1948,6 +2023,25 @@ system wide entity. Must be included.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#GetVmoError'>GetVmoError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### RingBuffer_SetActiveChannels_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_SetActiveChannels_Result data-text="RingBuffer_SetActiveChannels_Result"}
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=169)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RingBuffer_SetActiveChannels_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RingBuffer_SetActiveChannels_Response'>RingBuffer_SetActiveChannels_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="RingBuffer_SetActiveChannels_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
             <td></td>
         </tr></table>

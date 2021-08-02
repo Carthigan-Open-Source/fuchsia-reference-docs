@@ -5448,6 +5448,22 @@
         </tr>
 </table>
 
+### UnionInlinePaddingStruct  {#UnionInlinePaddingStruct data-text="UnionInlinePaddingStruct"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=225)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UnionInlinePaddingStruct.u">
+            <td><code>u</code></td>
+            <td>
+                <code><a class='link' href='#UnionInlinePadding'>UnionInlinePadding</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### UnionWithBoundStringStruct  {#UnionWithBoundStringStruct data-text="UnionWithBoundStringStruct"}
 *Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=10)*
 
@@ -7513,6 +7529,31 @@ Type: <code>uint32</code>
             <td><code>tiny</code></td>
             <td>
                 <code>uint8</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### UnionInlinePadding [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionInlinePadding data-text="UnionInlinePadding"}
+*Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=219)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UnionInlinePadding.three_padding_bytes">
+            <td><code>three_padding_bytes</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+        </tr><tr id="UnionInlinePadding.two_padding_bytes">
+            <td><code>two_padding_bytes</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+        </tr><tr id="UnionInlinePadding.one_padding_byte">
+            <td><code>one_padding_byte</code></td>
+            <td>
+                <code>uint8[3]</code>
             </td>
             <td></td>
         </tr></table>
