@@ -12,7 +12,7 @@
 
 
 ## Frobinator {#Frobinator}
-*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/frobinator.test.fidl;l=10)*
+*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/frobinator.test.fidl;l=14)*
 
 
 ### Fail {#Frobinator.Fail}
@@ -141,6 +141,21 @@
             </td>
         </tr></table>
 
+### SendBasicUnion {#Frobinator.SendBasicUnion}
+
+
+#### Request {#Frobinator.SendBasicUnion_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>union</code></td>
+            <td>
+                <code><a class='link' href='#BasicUnion'>BasicUnion</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### SendEventHandle {#Frobinator.SendEventHandle}
 
 
@@ -176,7 +191,7 @@
 ## **STRUCTS**
 
 ### Frobinator_FailHard_Response  {#Frobinator_FailHard_Response data-text="Frobinator_FailHard_Response"}
-*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/frobinator.test.fidl;l=27)*
+*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/frobinator.test.fidl;l=31)*
 
 
 
@@ -192,7 +207,7 @@
 </table>
 
 ### Frobinator_FailHardest_Response  {#Frobinator_FailHardest_Response data-text="Frobinator_FailHardest_Response"}
-*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/frobinator.test.fidl;l=32)*
+*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/frobinator.test.fidl;l=36)*
 
 
 
@@ -215,7 +230,7 @@
 </table>
 
 ### Frobinator_Fail_Response  {#Frobinator_Fail_Response data-text="Frobinator_Fail_Response"}
-*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/frobinator.test.fidl;l=24)*
+*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/frobinator.test.fidl;l=28)*
 
 
 
@@ -231,8 +246,21 @@
 
 ## **UNIONS**
 
+### BasicUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BasicUnion data-text="BasicUnion"}
+*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/frobinator.test.fidl;l=10)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BasicUnion.v">
+            <td><code>v</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Frobinator_FailHard_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Frobinator_FailHard_Result data-text="Frobinator_FailHard_Result"}
-*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/frobinator.test.fidl;l=27)*
+*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/frobinator.test.fidl;l=31)*
 
 
 <table>
@@ -251,7 +279,7 @@
         </tr></table>
 
 ### Frobinator_FailHardest_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Frobinator_FailHardest_Result data-text="Frobinator_FailHardest_Result"}
-*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/frobinator.test.fidl;l=32)*
+*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/frobinator.test.fidl;l=36)*
 
 
 <table>
@@ -270,7 +298,7 @@
         </tr></table>
 
 ### Frobinator_Fail_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Frobinator_Fail_Result data-text="Frobinator_Fail_Result"}
-*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/frobinator.test.fidl;l=24)*
+*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/frobinator.test.fidl;l=28)*
 
 
 <table>
