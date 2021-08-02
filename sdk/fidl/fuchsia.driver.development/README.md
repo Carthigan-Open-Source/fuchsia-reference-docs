@@ -8,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## DriverDevelopment {#DriverDevelopment}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=102)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=120)*
 
 <p>Interface for developing and debugging drivers.
 This interface should only be used for development and disabled in release builds.</p>
@@ -72,7 +72,7 @@ maximum number of instructions (BIND_PROGRAM_INSTRUCTIONS_MAX).</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#DriverDevelopment_GetDriverInfo_Result'>DriverDevelopment_GetDriverInfo_Result</a></code>
+                <code><a class='link' href='#DriverIndex_GetDriverInfo_Result'>DriverIndex_GetDriverInfo_Result</a></code>
             </td>
         </tr></table>
 
@@ -102,12 +102,49 @@ ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path.</p>
             </td>
         </tr></table>
 
+## DriverIndex {#DriverIndex}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=102)*
+
+<p>Interface for developing and debugging drivers.
+This interface should only be used for development and disabled in release builds.</p>
+
+### GetDriverInfo {#DriverIndex.GetDriverInfo}
+
+<p>Returns a list of all drivers that are known to the system.
+If a |driver_filter| is provided, the returned list will be filtered to
+only include drivers specified in the filter.
+ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path for at least
+one driver in |driver_filter|.
+ZX_ERR_BUFFER_TOO_SMALL indicates that the driver's bind program is longer than the
+maximum number of instructions (BIND_PROGRAM_INSTRUCTIONS_MAX).</p>
+
+#### Request {#DriverIndex.GetDriverInfo_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>driver_filter</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#DriverIndex.GetDriverInfo_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#DriverIndex_GetDriverInfo_Result'>DriverIndex_GetDriverInfo_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
 ### DriverDevelopment_GetDeviceInfo_Response  {#DriverDevelopment_GetDeviceInfo_Response data-text="DriverDevelopment_GetDeviceInfo_Response"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=132)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=139)*
 
 
 
@@ -122,13 +159,22 @@ ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path.</p>
         </tr>
 </table>
 
-### DriverDevelopment_GetDriverInfo_Response  {#DriverDevelopment_GetDriverInfo_Response data-text="DriverDevelopment_GetDriverInfo_Response"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=118)*
+### DriverDevelopment_RestartDriverHosts_Response  {#DriverDevelopment_RestartDriverHosts_Response data-text="DriverDevelopment_RestartDriverHosts_Response"}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=127)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverDevelopment_GetDriverInfo_Response.drivers">
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### DriverIndex_GetDriverInfo_Response  {#DriverIndex_GetDriverInfo_Response data-text="DriverIndex_GetDriverInfo_Response"}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=112)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverIndex_GetDriverInfo_Response.drivers">
             <td><code>drivers</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DriverInfo'>DriverInfo</a>&gt;</code>
@@ -136,15 +182,6 @@ ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path.</p>
             <td></td>
             <td>No default</td>
         </tr>
-</table>
-
-### DriverDevelopment_RestartDriverHosts_Response  {#DriverDevelopment_RestartDriverHosts_Response data-text="DriverDevelopment_RestartDriverHosts_Response"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=107)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 
@@ -308,7 +345,7 @@ device.</p>
         </tr></table>
 
 ### DriverDevelopment_GetDeviceInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DriverDevelopment_GetDeviceInfo_Result data-text="DriverDevelopment_GetDeviceInfo_Result"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=132)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=139)*
 
 
 <table>
@@ -326,27 +363,8 @@ device.</p>
             <td></td>
         </tr></table>
 
-### DriverDevelopment_GetDriverInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DriverDevelopment_GetDriverInfo_Result data-text="DriverDevelopment_GetDriverInfo_Result"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=118)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DriverDevelopment_GetDriverInfo_Result.response">
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#DriverDevelopment_GetDriverInfo_Response'>DriverDevelopment_GetDriverInfo_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr id="DriverDevelopment_GetDriverInfo_Result.err">
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### DriverDevelopment_RestartDriverHosts_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DriverDevelopment_RestartDriverHosts_Result data-text="DriverDevelopment_RestartDriverHosts_Result"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=107)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=127)*
 
 
 <table>
@@ -357,6 +375,25 @@ device.</p>
             </td>
             <td></td>
         </tr><tr id="DriverDevelopment_RestartDriverHosts_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### DriverIndex_GetDriverInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DriverIndex_GetDriverInfo_Result data-text="DriverIndex_GetDriverInfo_Result"}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=112)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DriverIndex_GetDriverInfo_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#DriverIndex_GetDriverInfo_Response'>DriverIndex_GetDriverInfo_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="DriverIndex_GetDriverInfo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
