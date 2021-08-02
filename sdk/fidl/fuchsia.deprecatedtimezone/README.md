@@ -11,26 +11,6 @@
 *Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl;l=17)*
 
 
-### GetTimezoneId {#Timezone.GetTimezoneId}
-
-<p>Gets the timezone ID string.</p>
-
-#### Request {#Timezone.GetTimezoneId_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response {#Timezone.GetTimezoneId_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>timezone_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
 ### GetTimezoneOffsetMinutes {#Timezone.GetTimezoneOffsetMinutes}
 
 <p>Returns local timezone offset (in minutes from UTC. Can be negative) for
@@ -66,6 +46,8 @@ non-zero DST offset when appropriate.</p>
 ### SetTimezone {#Timezone.SetTimezone}
 
 <p>Sets the timezone for the machine based on an ICU ID.</p>
+<p>Do not introduce new uses: SetTimezone today exists only so it can
+support the one remaining use of <code>GetTimezoneOffsetMinutes</code>.  Use</p>
 
 #### Request {#Timezone.SetTimezone_Request}
 <table>
