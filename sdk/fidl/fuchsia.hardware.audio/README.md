@@ -734,7 +734,7 @@ Must be delivered with timestamps that are monotonically increasing.</p>
         </tr></table>
 
 ## StreamConfig {#StreamConfig}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=177)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=217)*
 
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a></p>
@@ -1193,7 +1193,7 @@ For more detailed information see
 </table>
 
 ### PcmFormat  {#PcmFormat data-text="PcmFormat"}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=73)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=114)*
 
 <p>Format supporting non-compressed PCM audio. Frames are made up of <code>number_of_channels</code> samples
 which have <code>valid_bits_per_sample</code> bits of left-justified data within <code>bytes_per_channel</code>.
@@ -1265,15 +1265,9 @@ receiver.</p>
 </table>
 
 ### PcmSupportedFormats  {#PcmSupportedFormats data-text="PcmSupportedFormats"}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=44)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=67)*
 
-<p>Format supporting non-compressed PCM audio. Frames are made up of <code>number_of_channels</code> samples
-which have <code>valid_bits_per_sample</code> bits of left-justified data within <code>bytes_per_sample</code>
-bytes. All values listed in each vector are supported. When not all combinations supported by
-the driver can be described with one <code>SupportedFormats</code> (and hence one <code>PcmSupportedFormats</code>),
-<code>GetSupportedFormats</code> returns more than one <code>SupportedFormats</code> in the returned vector.
-For more detailed information see <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a>.</p>
-
+<p><b>DEPRECATED </b>- Use &#x60;PcmSupportedFormats2&#x60; instead</p>
 
 
 <table>
@@ -1282,8 +1276,7 @@ For more detailed information see <a href="https://fuchsia.dev/fuchsia-src/conce
             <td>
                 <code>vector&lt;uint8&gt;[64]</code>
             </td>
-            <td><p>Vector of possible number of channels supported in ascending order.</p>
-
+            <td>
 </td>
             <td>No default</td>
         </tr><tr id="PcmSupportedFormats.sample_formats">
@@ -1291,8 +1284,7 @@ For more detailed information see <a href="https://fuchsia.dev/fuchsia-src/conce
             <td>
                 <code>vector&lt;<a class='link' href='#SampleFormat'>SampleFormat</a>&gt;[3]</code>
             </td>
-            <td><p>Vector of possible <code>SampleFormat</code>s supported.</p>
-
+            <td>
 </td>
             <td>No default</td>
         </tr><tr id="PcmSupportedFormats.bytes_per_sample">
@@ -1300,9 +1292,7 @@ For more detailed information see <a href="https://fuchsia.dev/fuchsia-src/conce
             <td>
                 <code>vector&lt;uint8&gt;[8]</code>
             </td>
-            <td><p>Vector of possible number of bits allocated to hold a sample,
-equal or bigger than the actual sample size in <code>valid_bits_per_sample</code> in ascending order.</p>
-
+            <td>
 </td>
             <td>No default</td>
         </tr><tr id="PcmSupportedFormats.valid_bits_per_sample">
@@ -1310,10 +1300,7 @@ equal or bigger than the actual sample size in <code>valid_bits_per_sample</code
             <td>
                 <code>vector&lt;uint8&gt;[8]</code>
             </td>
-            <td><p>Vector of possible number of bits in a sample in ascending order, must be equal or smaller
-than <code>bytes_per_channel</code> for samples to fit. If smaller, bits are left justified, and any
-additional bits will be ignored.</p>
-
+            <td>
 </td>
             <td>No default</td>
         </tr><tr id="PcmSupportedFormats.frame_rates">
@@ -1321,8 +1308,7 @@ additional bits will be ignored.</p>
             <td>
                 <code>vector&lt;uint32&gt;[64]</code>
             </td>
-            <td><p>Vector of possible frame rates supported in ascending order.</p>
-
+            <td>
 </td>
             <td>No default</td>
         </tr>
@@ -1542,7 +1528,7 @@ Type: <code>uint32</code>
 ### PlugDetectCapabilities [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PlugDetectCapabilities}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=119)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=159)*
 
 
 
@@ -1565,7 +1551,7 @@ Type: <code>uint32</code>
 ### SampleFormat [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SampleFormat}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=22)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=24)*
 
 
 
@@ -1594,6 +1580,67 @@ Type: <code>uint8</code>
 
 
 ## **TABLES**
+
+### ChannelAttributes  {#ChannelAttributes data-text="ChannelAttributes"}
+
+
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=35)*
+
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="ChannelAttributes.min_frequency">
+            <td>1</td>
+            <td><code>min_frequency</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Minimum frequency guaranteed to be emitted by (or captured in) this channel, in Hz. Optional.
+If both <code>min_frequency</code> and <code>max_frequency</code> are not included, then this channel is assumed
+to cover the full frequency range of this device.
+TODO(fxbug.dev/81743): Define expectations beyond these min/max limits and enable drivers
+to express tolerances related to this.</p>
+
+</td>
+        </tr><tr id="ChannelAttributes.max_frequency">
+            <td>2</td>
+            <td><code>max_frequency</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Maximum frequency guaranteed to be emitted by (or captured in) this channel, in Hz. Optional.
+If both <code>min_frequency</code> and <code>max_frequency</code> are not included, then this channel is assumed
+to cover the full frequency range of this device.
+TODO(fxbug.dev/81743): Define expectations beyond these min/max limits and enable drivers
+to express tolerances related to this.</p>
+
+</td>
+        </tr></table>
+
+### ChannelSet  {#ChannelSet data-text="ChannelSet"}
+
+
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=51)*
+
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="ChannelSet.attributes">
+            <td>1</td>
+            <td><code>attributes</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ChannelAttributes'>ChannelAttributes</a>&gt;[64]</code>
+            </td>
+            <td><p>Describes attributes for this channel set. Required.
+The size of this vector defines the number of channels supported by this <code>ChannelSet</code>.
+Each element of the vector defines attributes of a single channel.</p>
+
+</td>
+        </tr></table>
 
 ### CodecFormatInfo  {#CodecFormatInfo data-text="CodecFormatInfo"}
 
@@ -1674,7 +1721,7 @@ samples played or captured is not acceptable. Optional.</p>
 ### Format  {#Format data-text="Format"}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=64)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=105)*
 
 
 
@@ -1687,7 +1734,7 @@ samples played or captured is not acceptable. Optional.</p>
             <td>
                 <code><a class='link' href='#PcmFormat'>PcmFormat</a></code>
             </td>
-            <td><p>Format supporting non-compressed PCM samples.</p>
+            <td><p>Format supporting non-compressed PCM samples. Required.</p>
 
 </td>
         </tr></table>
@@ -1718,7 +1765,7 @@ samples played or captured is not acceptable. Optional.</p>
             <td>
                 <code>float32</code>
             </td>
-            <td><p>Minimum gain. Must be included.</p>
+            <td><p>Minimum gain. Required.</p>
 
 </td>
         </tr><tr id="GainFormat.max_gain">
@@ -1727,7 +1774,7 @@ samples played or captured is not acceptable. Optional.</p>
             <td>
                 <code>float32</code>
             </td>
-            <td><p>Maximum gain. Must be included.</p>
+            <td><p>Maximum gain. Required.</p>
 
 </td>
         </tr><tr id="GainFormat.gain_step">
@@ -1738,7 +1785,7 @@ samples played or captured is not acceptable. Optional.</p>
             </td>
             <td><p>Gain step in decibels, this value must not be negative, but may be zero to convey an
 effectively continuous range of values. Must not exceed <code>max_gain_db</code> - <code>min_gain_db</code>.
-Must be included.</p>
+Required.</p>
 
 </td>
         </tr><tr id="GainFormat.can_mute">
@@ -1764,7 +1811,7 @@ Must be included.</p>
 ### GainState  {#GainState data-text="GainState"}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=98)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=139)*
 
 <p>Gain state requested by the client or returned by the driver.</p>
 
@@ -1796,7 +1843,77 @@ Must be included.</p>
             <td>
                 <code>float32</code>
             </td>
-            <td><p>Current gain in decibels. Must be included.</p>
+            <td><p>Current gain in decibels. Required.</p>
+
+</td>
+        </tr></table>
+
+### PcmSupportedFormats2  {#PcmSupportedFormats2 data-text="PcmSupportedFormats2"}
+
+
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=81)*
+
+<p>Format supporting non-compressed PCM audio. Frames are made up of number of channels samples
+which have <code>valid_bits_per_sample</code> bits of left-justified data within <code>bytes_per_sample</code>
+bytes. All values listed in each vector are supported. When not all combinations supported by
+the driver can be described with one <code>SupportedFormats</code> (and hence one <code>PcmSupportedFormats</code>),
+<code>GetSupportedFormats</code> returns more than one <code>SupportedFormats</code> in the returned vector.
+For more detailed information see <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a>.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="PcmSupportedFormats2.channel_sets">
+            <td>1</td>
+            <td><code>channel_sets</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ChannelSet'>ChannelSet</a>&gt;[64]</code>
+            </td>
+            <td><p>Vector of possible <code>ChannelSets</code> supported. Required.
+A <code>ChannelSet</code> defines a number of channels supported plus a number of optional
+attributes for these channels.
+Only one <code>ChannelSet</code> is allowed for each unique number of channels.</p>
+
+</td>
+        </tr><tr id="PcmSupportedFormats2.sample_formats">
+            <td>2</td>
+            <td><code>sample_formats</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SampleFormat'>SampleFormat</a>&gt;[3]</code>
+            </td>
+            <td><p>Vector of possible <code>SampleFormat</code>s supported. Required.</p>
+
+</td>
+        </tr><tr id="PcmSupportedFormats2.bytes_per_sample">
+            <td>3</td>
+            <td><code>bytes_per_sample</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8]</code>
+            </td>
+            <td><p>Vector of possible number of bits allocated to hold a sample,
+equal or bigger than the actual sample size in <code>valid_bits_per_sample</code> in ascending order.
+Required.</p>
+
+</td>
+        </tr><tr id="PcmSupportedFormats2.valid_bits_per_sample">
+            <td>4</td>
+            <td><code>valid_bits_per_sample</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8]</code>
+            </td>
+            <td><p>Vector of possible number of bits in a sample in ascending order, must be equal or smaller
+than <code>bytes_per_channel</code> for samples to fit. If smaller, bits are left justified, and any
+additional bits will be ignored. Required.</p>
+
+</td>
+        </tr><tr id="PcmSupportedFormats2.frame_rates">
+            <td>5</td>
+            <td><code>frame_rates</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;[64]</code>
+            </td>
+            <td><p>Vector of possible frame rates supported in ascending order. Required.</p>
 
 </td>
         </tr></table>
@@ -1804,7 +1921,7 @@ Must be included.</p>
 ### PlugState  {#PlugState data-text="PlugState"}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=110)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=151)*
 
 <p>Plug state as returned by the driver.</p>
 
@@ -1818,7 +1935,7 @@ Must be included.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Stream is currently plugged in. Must be included.</p>
+            <td><p>Stream is currently plugged in. Required</p>
 
 </td>
         </tr><tr id="PlugState.plug_state_time">
@@ -1827,8 +1944,7 @@ Must be included.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
-            <td><p>Timestamps the information provided in the rest of the fields of this struct.
-Must be included.</p>
+            <td><p>Timestamps the information provided in the rest of the fields of this struct. Required.</p>
 
 </td>
         </tr></table>
@@ -1927,7 +2043,7 @@ considered 0.</li>
 ### StreamProperties  {#StreamProperties data-text="StreamProperties"}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=127)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=167)*
 
 
 
@@ -1949,7 +2065,7 @@ considered 0.</li>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Stream type is input or output. Must be included.</p>
+            <td><p>Stream type is input or output. Required.</p>
 
 </td>
         </tr><tr id="StreamProperties.can_mute">
@@ -1976,7 +2092,7 @@ considered 0.</li>
             <td>
                 <code>float32</code>
             </td>
-            <td><p>Minimum gain in decibels. Must be included.</p>
+            <td><p>Minimum gain in decibels. Required.</p>
 
 </td>
         </tr><tr id="StreamProperties.max_gain_db">
@@ -1985,7 +2101,7 @@ considered 0.</li>
             <td>
                 <code>float32</code>
             </td>
-            <td><p>Maximum gain in decibels. Must be included.</p>
+            <td><p>Maximum gain in decibels. Required.</p>
 
 </td>
         </tr><tr id="StreamProperties.gain_step_db">
@@ -1996,7 +2112,7 @@ considered 0.</li>
             </td>
             <td><p>Gain step in decibels, this value must not be negative, but may be zero to convey an
 effectively continuous range of values. Must not exceed <code>max_gain_db</code> - <code>min_gain_db</code>.
-Must be included.</p>
+Required.</p>
 
 </td>
         </tr><tr id="StreamProperties.plug_detect_capabilities">
@@ -2005,7 +2121,7 @@ Must be included.</p>
             <td>
                 <code><a class='link' href='#PlugDetectCapabilities'>PlugDetectCapabilities</a></code>
             </td>
-            <td><p>Plug Detect Capabilities. Must be included.</p>
+            <td><p>Plug Detect Capabilities. Required.</p>
 
 </td>
         </tr><tr id="StreamProperties.manufacturer">
@@ -2042,7 +2158,7 @@ at its own rate depending on a number of factors. Client will need to make use o
 timing information present in the position notification updates in order to recover the
 clock of the audio stream. The clock_domain comes from an system wide entity (or instance a
 platform bus or clock tree/global driver). Audio drivers retrieve clock_domain from such
-system wide entity. Must be included.</p>
+system wide entity. Required.</p>
 
 </td>
         </tr></table>
@@ -2050,7 +2166,7 @@ system wide entity. Must be included.</p>
 ### SupportedFormats  {#SupportedFormats data-text="SupportedFormats"}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=33)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=58)*
 
 
 
@@ -2063,7 +2179,15 @@ system wide entity. Must be included.</p>
             <td>
                 <code><a class='link' href='#PcmSupportedFormats'>PcmSupportedFormats</a></code>
             </td>
-            <td><p>Supported formats for non-compressed PCM samples.</p>
+            <td><p><b>DEPRECATED </b>- Use &#x60;pcm_supported_formats2&#x60; instead</p>
+</td>
+        </tr><tr id="SupportedFormats.pcm_supported_formats2">
+            <td>2</td>
+            <td><code>pcm_supported_formats2</code></td>
+            <td>
+                <code><a class='link' href='#PcmSupportedFormats2'>PcmSupportedFormats2</a></code>
+            </td>
+            <td><p>Supported formats for non-compressed PCM samples with attributes. Required.</p>
 
 </td>
         </tr></table>
@@ -2237,7 +2361,7 @@ system wide entity. Must be included.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CLOCK_DOMAIN_EXTERNAL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=20">CLOCK_DOMAIN_EXTERNAL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=22">CLOCK_DOMAIN_EXTERNAL</a></td>
             <td>
                     <code>4294967295</code>
                 </td>
@@ -2246,7 +2370,7 @@ system wide entity. Must be included.</p>
 </td>
         </tr>
     <tr id="CLOCK_DOMAIN_MONOTONIC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=19">CLOCK_DOMAIN_MONOTONIC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=21">CLOCK_DOMAIN_MONOTONIC</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -2254,8 +2378,26 @@ system wide entity. Must be included.</p>
             <td>
 </td>
         </tr>
+    <tr id="MAX_COUNT_CHANNELS_IN_RING_BUFFER">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=10">MAX_COUNT_CHANNELS_IN_RING_BUFFER</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td>
+</td>
+        </tr>
     <tr id="MAX_COUNT_CHANNELS_TO_USE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=10">MAX_COUNT_CHANNELS_TO_USE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=11">MAX_COUNT_CHANNELS_TO_USE</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td>
+</td>
+        </tr>
+    <tr id="MAX_COUNT_CHANNEL_SETS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=13">MAX_COUNT_CHANNEL_SETS</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -2327,7 +2469,7 @@ system wide entity. Must be included.</p>
 </td>
         </tr>
     <tr id="MAX_COUNT_FORMATS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=16">MAX_COUNT_FORMATS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=18">MAX_COUNT_FORMATS</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -2336,7 +2478,7 @@ system wide entity. Must be included.</p>
 </td>
         </tr>
     <tr id="MAX_COUNT_SUPPORTED_BYTES_PER_SAMPLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=14">MAX_COUNT_SUPPORTED_BYTES_PER_SAMPLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=16">MAX_COUNT_SUPPORTED_BYTES_PER_SAMPLE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -2345,7 +2487,7 @@ system wide entity. Must be included.</p>
 </td>
         </tr>
     <tr id="MAX_COUNT_SUPPORTED_NUMBER_OF_CHANNELS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=11">MAX_COUNT_SUPPORTED_NUMBER_OF_CHANNELS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=12">MAX_COUNT_SUPPORTED_NUMBER_OF_CHANNELS</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -2354,7 +2496,7 @@ system wide entity. Must be included.</p>
 </td>
         </tr>
     <tr id="MAX_COUNT_SUPPORTED_RATES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=13">MAX_COUNT_SUPPORTED_RATES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=15">MAX_COUNT_SUPPORTED_RATES</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -2363,7 +2505,7 @@ system wide entity. Must be included.</p>
 </td>
         </tr>
     <tr id="MAX_COUNT_SUPPORTED_SAMPLE_FORMATS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=12">MAX_COUNT_SUPPORTED_SAMPLE_FORMATS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=14">MAX_COUNT_SUPPORTED_SAMPLE_FORMATS</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -2372,7 +2514,7 @@ system wide entity. Must be included.</p>
 </td>
         </tr>
     <tr id="MAX_COUNT_SUPPORTED_VALID_BITS_PER_SAMPLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=15">MAX_COUNT_SUPPORTED_VALID_BITS_PER_SAMPLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=17">MAX_COUNT_SUPPORTED_VALID_BITS_PER_SAMPLE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -2416,7 +2558,7 @@ system wide entity. Must be included.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="clock_domain">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=18">clock_domain</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=20">clock_domain</a></td>
             <td>
                 <code>uint32</code></td>
             <td>
