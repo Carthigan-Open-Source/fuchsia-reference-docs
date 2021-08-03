@@ -1521,8 +1521,8 @@ it has the DEFAULT option.</p>
 
 *Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=227)*
 
-<p>The protocol endpoints bound to a Flatland GraphLink. These protocols operate on the view
-(GraphLink) created in the Flatland session.</p>
+<p>The protocol endpoints bound to a Flatland ViewCreationToken. These protocols operate on the
+view that ViewCreationToken created in the Flatland session.</p>
 
 
 
