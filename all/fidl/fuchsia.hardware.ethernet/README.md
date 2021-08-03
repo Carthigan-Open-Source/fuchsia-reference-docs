@@ -5,6 +5,7 @@
 # fuchsia.hardware.ethernet
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
@@ -29,7 +30,9 @@ are returned along with the fifo handles from GetFifos().</p>
 <p>See //zircon/system/public/zircon/device/ethernet.h for fifo entry layout
 and request / response message bits.</p>
 
+
 ### ConfigMulticastAddMac {#Device.ConfigMulticastAddMac}
+
 
 
 #### Request {#Device.ConfigMulticastAddMac_Request}
@@ -56,6 +59,7 @@ and request / response message bits.</p>
 ### ConfigMulticastDeleteMac {#Device.ConfigMulticastDeleteMac}
 
 
+
 #### Request {#Device.ConfigMulticastDeleteMac_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -78,6 +82,7 @@ and request / response message bits.</p>
         </tr></table>
 
 ### ConfigMulticastSetPromiscuousMode {#Device.ConfigMulticastSetPromiscuousMode}
+
 
 
 #### Request {#Device.ConfigMulticastSetPromiscuousMode_Request}
@@ -104,6 +109,7 @@ and request / response message bits.</p>
 ### ConfigMulticastTestFilter {#Device.ConfigMulticastTestFilter}
 
 
+
 #### Request {#Device.ConfigMulticastTestFilter_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -121,6 +127,7 @@ and request / response message bits.</p>
         </tr></table>
 
 ### DumpRegisters {#Device.DumpRegisters}
+
 
 
 #### Request {#Device.DumpRegisters_Request}
@@ -142,6 +149,7 @@ and request / response message bits.</p>
 ### GetFifos {#Device.GetFifos}
 
 <p>Obtain a pair of fifos for queueing tx and rx operations</p>
+
 
 #### Request {#Device.GetFifos_Request}
 <table>
@@ -168,6 +176,7 @@ and request / response message bits.</p>
 
 <p>Obtain information about device</p>
 
+
 #### Request {#Device.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -190,6 +199,7 @@ and request / response message bits.</p>
 When these change, the signal SIGNAL_STATUS is asserted on the rx fifo.
 When these are read, the signal is deasserted.</p>
 
+
 #### Request {#Device.GetStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -211,6 +221,7 @@ When these are read, the signal is deasserted.</p>
 <p>Start listening to the packets that we're transmitting
 as well as the packets we're receiving.</p>
 
+
 #### Request {#Device.ListenStart_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -231,6 +242,7 @@ as well as the packets we're receiving.</p>
 
 <p>Stop listening to the packets that we're transmitting.</p>
 
+
 #### Request {#Device.ListenStop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -243,6 +255,7 @@ as well as the packets we're receiving.</p>
     </table>
 
 ### SetClientName {#Device.SetClientName}
+
 
 
 #### Request {#Device.SetClientName_Request}
@@ -270,6 +283,7 @@ as well as the packets we're receiving.</p>
 
 <p>Set the IO Buffer that will provide the data buffers for tx and rx operations</p>
 
+
 #### Request {#Device.SetIOBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -292,6 +306,7 @@ as well as the packets we're receiving.</p>
         </tr></table>
 
 ### SetPromiscuousMode {#Device.SetPromiscuousMode}
+
 
 
 #### Request {#Device.SetPromiscuousMode_Request}
@@ -321,6 +336,7 @@ as well as the packets we're receiving.</p>
 Start will not succeed (ZX_ERR_BAD_STATE) until the fifos have been
 obtained and an io buffer vmo has been registered.</p>
 
+
 #### Request {#Device.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -341,6 +357,7 @@ obtained and an io buffer vmo has been registered.</p>
 
 <p>Stop transferring packets</p>
 
+
 #### Request {#Device.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -356,7 +373,9 @@ obtained and an io buffer vmo has been registered.</p>
 *Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=57)*
 
 
+
 ### Recv {#EthernetIfc.Recv}
+
 
 
 #### Request {#EthernetIfc.Recv_Request}
@@ -384,6 +403,7 @@ obtained and an io buffer vmo has been registered.</p>
 
 <p>Value with bits set from the |ETHERNET_STATUS_*| flags</p>
 
+
 #### Request {#EthernetIfc.Status_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -408,11 +428,13 @@ methods from multiple threads simultaneously, but it
 can call send() methods at the same time as non-send
 methods.</p>
 
+
 ### GetBti {#EthernetImpl.GetBti}
 
 <p>Get the BTI handle (needed to pin DMA memory) for this device.
 This method is only valid on devices that advertise ETHERNET_FEATURE_DMA
 The caller takes ownership of the BTI handle.</p>
+
 
 #### Request {#EthernetImpl.GetBti_Request}
 <table>
@@ -434,6 +456,7 @@ The caller takes ownership of the BTI handle.</p>
 
 <p>Obtain information about the ethermac device and supported features
 Safe to call at any time.</p>
+
 
 #### Request {#EthernetImpl.Query_Request}
 <table>
@@ -474,6 +497,7 @@ ZX_OK: Packet has been enqueued.
 Other: Packet could not be enqueued.
 Upon a return of ZX_OK, the packet has been enqueued, but no information is returned as to
 the completion state of the transmission itself.</p>
+
 
 #### Request {#EthernetImpl.QueueTx_Request}
 <table>
@@ -516,6 +540,7 @@ Other: Error trying to support this request.</p>
 <p>set_param() may be called at any time after start() is called including from multiple threads
 simultaneously.</p>
 
+
 #### Request {#EthernetImpl.SetParam_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -552,6 +577,7 @@ simultaneously.</p>
 <p>Start ethermac running with ifc_virt
 Callbacks on ifc may be invoked from now until stop() is called</p>
 
+
 #### Request {#EthernetImpl.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -578,6 +604,7 @@ Callbacks on ifc may be invoked from now until stop() is called</p>
 <p>Shut down a running ethermac
 Safe to call if the ethermac is already stopped.</p>
 
+
 #### Request {#EthernetImpl.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -598,27 +625,31 @@ Safe to call if the ethermac is already stopped.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EthDevMetadata.vid">
             <td><code>vid</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="EthDevMetadata.pid">
             <td><code>pid</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="EthDevMetadata.did">
             <td><code>did</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -628,48 +659,55 @@ Safe to call if the ethermac is already stopped.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EthernetInfo.features">
             <td><code>features</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="EthernetInfo.mtu">
             <td><code>mtu</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="EthernetInfo.mac">
             <td><code>mac</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="EthernetInfo.reserved0">
             <td><code>reserved0</code></td>
             <td>
                 <code>uint8[2]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="EthernetInfo.netbuf_size">
             <td><code>netbuf_size</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="EthernetInfo.reserved1">
             <td><code>reserved1</code></td>
             <td>
                 <code>uint32[2]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -681,6 +719,7 @@ Safe to call if the ethermac is already stopped.</p>
 device's |Query| to get the correct size.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EthernetNetbuf.data">
             <td><code>data</code></td>
@@ -688,6 +727,7 @@ device's |Query| to get the correct size.</p>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td><p>Provided by the generic ethernet driver.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="EthernetNetbuf.phys">
@@ -696,6 +736,7 @@ device's |Query| to get the correct size.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#paddr'>paddr</a></code>
             </td>
             <td><p>Only used if ETHERNET_FEATURE_DMA is available.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="EthernetNetbuf.reserved">
@@ -703,14 +744,16 @@ device's |Query| to get the correct size.</p>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="EthernetNetbuf.flags">
             <td><code>flags</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -720,34 +763,39 @@ device's |Query| to get the correct size.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Fifos.rx">
             <td><code>rx</code></td>
             <td>
                 <code>handle&lt;fifo&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Fifos.tx">
             <td><code>tx</code></td>
             <td>
                 <code>handle&lt;fifo&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Fifos.rx_depth">
             <td><code>rx_depth</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Fifos.tx_depth">
             <td><code>tx_depth</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -757,27 +805,31 @@ device's |Query| to get the correct size.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Info.features">
             <td><code>features</code></td>
             <td>
                 <code><a class='link' href='#Features'>Features</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Info.mtu">
             <td><code>mtu</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Info.mac">
             <td><code>mac</code></td>
             <td>
                 <code><a class='link' href='#MacAddress'>MacAddress</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -787,13 +839,15 @@ device's |Query| to get the correct size.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MacAddress.octets">
             <td><code>octets</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -816,19 +870,23 @@ proto-&gt;queue_tx() and ifc-&gt;complete_tx() methods.</p>
 that physical addresses are provided in netbufs.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EthernetFeature.WLAN">
             <td><code>WLAN</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="EthernetFeature.SYNTH">
             <td><code>SYNTH</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="EthernetFeature.DMA">
             <td><code>DMA</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -846,11 +904,13 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceStatus.ONLINE">
             <td>ONLINE</td>
             <td>1</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Features [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Features}
@@ -861,19 +921,23 @@ Type: <code>uint32</code>
 <p>Features distinguishes between NICs with different features.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Features.WLAN">
             <td>WLAN</td>
             <td>1</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Features.SYNTHETIC">
             <td>SYNTHETIC</td>
             <td>2</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Features.LOOPBACK">
             <td>LOOPBACK</td>
             <td>4</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -887,7 +951,8 @@ Type: <code>uint32</code>
                     <code>-1</code>
                 </td>
                 <td><code>int32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="ETHERNET_SETPARAM_DUMP_REGS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=97">ETHERNET_SETPARAM_DUMP_REGS</a></td>
@@ -895,7 +960,8 @@ Type: <code>uint32</code>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="ETHERNET_SETPARAM_MULTICAST_FILTER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=95">ETHERNET_SETPARAM_MULTICAST_FILTER</a></td>
@@ -906,6 +972,7 @@ Type: <code>uint32</code>
             <td><p>|value| is number of addresses, or ETHERNET_MULTICAST_FILTER_OVERFLOW for &quot;too many to count.&quot;
 |data| is |value|*6 bytes of MAC addresses. Caller retains ownership.
 If |value| is _OVERFLOW, |data| is ignored.</p>
+
 </td>
         </tr>
     <tr id="ETHERNET_SETPARAM_MULTICAST_PROMISC">
@@ -915,6 +982,7 @@ If |value| is _OVERFLOW, |data| is ignored.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>|value| is bool. |data| is unused.</p>
+
 </td>
         </tr>
     <tr id="ETHERNET_SETPARAM_PROMISC">
@@ -927,6 +995,7 @@ If |value| is _OVERFLOW, |data| is ignored.</p>
 takes an int32_t |value| and uint8_t* |data| which have meaning specific to
 the parameter being set.</p>
 <p>|value| is bool. |data| is unused.</p>
+
 </td>
         </tr>
     <tr id="ETHERNET_STATUS_ONLINE">
@@ -935,7 +1004,8 @@ the parameter being set.</p>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="ETHERNET_TX_OPT_MORE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=78">ETHERNET_TX_OPT_MORE</a></td>
@@ -945,6 +1015,7 @@ the parameter being set.</p>
                 <td><code>uint32</code></td>
             <td><p>Indicates that additional data is available to be sent after this call finishes. Allows an ethernet
 driver to batch tx to hardware if possible.</p>
+
 </td>
         </tr>
     <tr id="ETH_FRAME_MAX_HDR_SIZE">
@@ -953,7 +1024,8 @@ driver to batch tx to hardware if possible.</p>
                     <code>18</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="ETH_FRAME_MAX_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=11">ETH_FRAME_MAX_SIZE</a></td>
@@ -961,7 +1033,8 @@ driver to batch tx to hardware if possible.</p>
                     <code>1518</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="ETH_MAC_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=8">ETH_MAC_SIZE</a></td>
@@ -969,7 +1042,8 @@ driver to batch tx to hardware if possible.</p>
                     <code>6</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="ETH_MTU_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=9">ETH_MTU_SIZE</a></td>
@@ -977,7 +1051,8 @@ driver to batch tx to hardware if possible.</p>
                     <code>1500</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_CLIENT_NAME_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=48">MAX_CLIENT_NAME_LEN</a></td>
@@ -986,6 +1061,7 @@ driver to batch tx to hardware if possible.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Max client name length</p>
+
 </td>
         </tr>
     <tr id="SET_CLIENT_NAME_MAX_LEN">
@@ -996,6 +1072,7 @@ driver to batch tx to hardware if possible.</p>
                 <td><code>uint32</code></td>
             <td><p>For compatibility with a past revision, allow one extra byte for an optional
 null-terminator.</p>
+
 </td>
         </tr>
     <tr id="SIGNAL_STATUS">
@@ -1006,6 +1083,7 @@ null-terminator.</p>
                 <td><code>uint32</code></td>
             <td><p>Signal that is asserted on the RX fifo whenever the Device has a status
 change.  This is ZX_USER_SIGNAL_0.</p>
+
 </td>
         </tr>
     

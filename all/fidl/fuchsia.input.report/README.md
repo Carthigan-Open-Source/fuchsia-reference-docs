@@ -5,6 +5,7 @@
 # fuchsia.input.report
 
 
+
 ## **PROTOCOLS**
 
 ## InputDevice {#InputDevice}
@@ -16,9 +17,11 @@ reports for each client that connects. Reports are removed from the FIFO
 once they are read by the client. If the FIFO is full, it will drop the
 oldest report to make room for an incoming report.</p>
 
+
 ### GetDescriptor {#InputDevice.GetDescriptor}
 
 <p>Gets the device descriptor for this device.</p>
+
 
 #### Request {#InputDevice.GetDescriptor_Request}
 <table>
@@ -41,6 +44,7 @@ oldest report to make room for an incoming report.</p>
 <p>Get the feature report for a given device. This requests the state of
 the device's features.</p>
 
+
 #### Request {#InputDevice.GetFeatureReport_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -62,6 +66,7 @@ the device's features.</p>
 <p>Open a new InputReportsReader on this device. Each reader receives
 their own reports.</p>
 
+
 #### Request {#InputDevice.GetInputReportsReader_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -78,6 +83,7 @@ their own reports.</p>
 
 <p>Send a single output report to the device. This will throw an error
 if the output report does not follow the OutputDescriptor.</p>
+
 
 #### Request {#InputDevice.SendOutputReport_Request}
 <table>
@@ -104,6 +110,7 @@ if the output report does not follow the OutputDescriptor.</p>
 
 <p>Set the feature report for a given device. This sets the state of
 the device's features.</p>
+
 
 #### Request {#InputDevice.SetFeatureReport_Request}
 <table>
@@ -134,6 +141,7 @@ When ReadInputReports is called it drains the InputReports FIFO.
 If too many InputReports are created before the FIFO is drained, then
 the oldest InputReport will be silently discarded.</p>
 
+
 ### ReadInputReports {#InputReportsReader.ReadInputReports}
 
 <p>This is a Hanging-Get function to read the reports in the
@@ -141,6 +149,7 @@ InputReport FIFO. This will not reply until there is at least one
 report available.
 If there is already one outstanding Hanging-Get, calling this
 again will return ZX_ERR_ALREADY_BOUND.</p>
+
 
 #### Request {#InputReportsReader.ReadInputReports_Request}
 <table>
@@ -168,20 +177,23 @@ again will return ZX_ERR_ALREADY_BOUND.</p>
 <p>An <code>Axis</code> is defined as a <code>range</code> and a <code>unit</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Axis.range">
             <td><code>range</code></td>
             <td>
                 <code><a class='link' href='#Range'>Range</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Axis.unit">
             <td><code>unit</code></td>
             <td>
                 <code><a class='link' href='#Unit'>Unit</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -197,27 +209,31 @@ ids in the driver, so it will be the driver author's responsibility to
 assign sensible ids.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceInfo.vendor_id">
             <td><code>vendor_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.product_id">
             <td><code>product_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.version">
             <td><code>version</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -227,19 +243,22 @@ assign sensible ids.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InputDevice_GetFeatureReport_Response.report">
             <td><code>report</code></td>
             <td>
                 <code><a class='link' href='#FeatureReport'>FeatureReport</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### InputDevice_SendOutputReport_Response  {#InputDevice_SendOutputReport_Response data-text="InputDevice_SendOutputReport_Response"}
 *Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=46)*
+
 
 
 
@@ -252,6 +271,7 @@ assign sensible ids.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -261,13 +281,15 @@ assign sensible ids.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InputReportsReader_ReadInputReports_Response.reports">
             <td><code>reports</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#InputReport'>InputReport</a>&gt;[50]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -278,20 +300,23 @@ assign sensible ids.</p>
 <p>Describe a <code>Range</code> of values.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Range.min">
             <td><code>min</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Range.max">
             <td><code>max</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -303,20 +328,23 @@ assign sensible ids.</p>
 axis is measuring.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SensorAxis.axis">
             <td><code>axis</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SensorAxis.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#SensorType'>SensorType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -328,20 +356,23 @@ axis is measuring.</p>
 E.g: Nanometers would have type METERS and exponent -9.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Unit.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#UnitType'>UnitType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Unit.exponent">
             <td><code>exponent</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -359,41 +390,49 @@ Type: <code>uint32</code>
 the host's configuration.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConsumerControlButton.VOLUME_UP">
             <td><code>VOLUME_UP</code></td>
             <td><code>1</code></td>
             <td><p>This button represents increasing volume.</p>
+
 </td>
         </tr><tr id="ConsumerControlButton.VOLUME_DOWN">
             <td><code>VOLUME_DOWN</code></td>
             <td><code>2</code></td>
             <td><p>This button represents decreasing volume.</p>
+
 </td>
         </tr><tr id="ConsumerControlButton.PAUSE">
             <td><code>PAUSE</code></td>
             <td><code>3</code></td>
             <td><p>This button represents pausing.</p>
+
 </td>
         </tr><tr id="ConsumerControlButton.FACTORY_RESET">
             <td><code>FACTORY_RESET</code></td>
             <td><code>4</code></td>
             <td><p>This button represents factory resetting the host.</p>
+
 </td>
         </tr><tr id="ConsumerControlButton.MIC_MUTE">
             <td><code>MIC_MUTE</code></td>
             <td><code>5</code></td>
             <td><p>This button represents muting the microphone on the host.</p>
+
 </td>
         </tr><tr id="ConsumerControlButton.REBOOT">
             <td><code>REBOOT</code></td>
             <td><code>6</code></td>
             <td><p>This button represents rebooting the host.</p>
+
 </td>
         </tr><tr id="ConsumerControlButton.CAMERA_DISABLE">
             <td><code>CAMERA_DISABLE</code></td>
             <td><code>7</code></td>
             <td><p>This button represents disabling the camera on the host.</p>
+
 </td>
         </tr></table>
 
@@ -410,36 +449,42 @@ following sources albeit with a Fuchsia-specific numeric value:</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LedType.NUM_LOCK">
             <td><code>NUM_LOCK</code></td>
             <td><code>1</code></td>
             <td><p>LED to indicate a Keyboard's number lock is enabled.
 Corresponds to USB HID page 0x0008 usage 0x0001</p>
+
 </td>
         </tr><tr id="LedType.CAPS_LOCK">
             <td><code>CAPS_LOCK</code></td>
             <td><code>2</code></td>
             <td><p>LED to indicate a Keyboard's capital lock is enabled.
 Corresponds to USB HID page 0x0008 usage 0x0002</p>
+
 </td>
         </tr><tr id="LedType.SCROLL_LOCK">
             <td><code>SCROLL_LOCK</code></td>
             <td><code>3</code></td>
             <td><p>LED to indicate a Keyboard's scroll lock is enabled.
 Corresponds to USB HID page 0x0008 usage 0x0003</p>
+
 </td>
         </tr><tr id="LedType.COMPOSE">
             <td><code>COMPOSE</code></td>
             <td><code>4</code></td>
             <td><p>LED to indicate a Keyboard's composition mode is enabled.
 Corresponds to USB HID page 0x0008 usage 0x0004</p>
+
 </td>
         </tr><tr id="LedType.KANA">
             <td><code>KANA</code></td>
             <td><code>5</code></td>
             <td><p>LED to indicate a Keyboard's Kana mode is enabled.
 Corresponds to USB HID page 0x0008 usage 0x0005</p>
+
 </td>
         </tr></table>
 
@@ -451,22 +496,26 @@ Type: <code>uint32</code>
 <p><code>SensorReportingState</code> determines when a sensor will send reports.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SensorReportingState.REPORT_NO_EVENTS">
             <td><code>REPORT_NO_EVENTS</code></td>
             <td><code>1</code></td>
             <td><p>No events will be sent from the sensor.</p>
+
 </td>
         </tr><tr id="SensorReportingState.REPORT_ALL_EVENTS">
             <td><code>REPORT_ALL_EVENTS</code></td>
             <td><code>2</code></td>
             <td><p>All events will be sent from the sensor. For most sensors, this
 frequency can be set by <code>report_interval</code>.</p>
+
 </td>
         </tr><tr id="SensorReportingState.REPORT_THRESHOLD_EVENTS">
             <td><code>REPORT_THRESHOLD_EVENTS</code></td>
             <td><code>3</code></td>
             <td><p>Only events that cross a threshold will be reported.</p>
+
 </td>
         </tr></table>
 
@@ -479,71 +528,85 @@ Type: <code>uint32</code>
 value is measuring in the world.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SensorType.ACCELEROMETER_X">
             <td><code>ACCELEROMETER_X</code></td>
             <td><code>1</code></td>
             <td><p>Acceleration on the X axis.</p>
+
 </td>
         </tr><tr id="SensorType.ACCELEROMETER_Y">
             <td><code>ACCELEROMETER_Y</code></td>
             <td><code>2</code></td>
             <td><p>Acceleration on the Y axis.</p>
+
 </td>
         </tr><tr id="SensorType.ACCELEROMETER_Z">
             <td><code>ACCELEROMETER_Z</code></td>
             <td><code>3</code></td>
             <td><p>Acceleration on the Z axis.</p>
+
 </td>
         </tr><tr id="SensorType.MAGNETOMETER_X">
             <td><code>MAGNETOMETER_X</code></td>
             <td><code>4</code></td>
             <td><p>Strength of the Magnetic Field in the X axis.</p>
+
 </td>
         </tr><tr id="SensorType.MAGNETOMETER_Y">
             <td><code>MAGNETOMETER_Y</code></td>
             <td><code>5</code></td>
             <td><p>Strength of the Magnetic Field in the Y axis.</p>
+
 </td>
         </tr><tr id="SensorType.MAGNETOMETER_Z">
             <td><code>MAGNETOMETER_Z</code></td>
             <td><code>6</code></td>
             <td><p>Strength of the Magnetic Field in the Z axis.</p>
+
 </td>
         </tr><tr id="SensorType.GYROSCOPE_X">
             <td><code>GYROSCOPE_X</code></td>
             <td><code>7</code></td>
             <td><p>Angular Velocity in the X direction moving counter-clockwise.</p>
+
 </td>
         </tr><tr id="SensorType.GYROSCOPE_Y">
             <td><code>GYROSCOPE_Y</code></td>
             <td><code>8</code></td>
             <td><p>Angular Velocity in the Y direction moving counter-clockwise.</p>
+
 </td>
         </tr><tr id="SensorType.GYROSCOPE_Z">
             <td><code>GYROSCOPE_Z</code></td>
             <td><code>9</code></td>
             <td><p>Angular Velocity in the Z direction moving counter-clockwise.</p>
+
 </td>
         </tr><tr id="SensorType.LIGHT_ILLUMINANCE">
             <td><code>LIGHT_ILLUMINANCE</code></td>
             <td><code>10</code></td>
             <td><p>Ambient level of Light.</p>
+
 </td>
         </tr><tr id="SensorType.LIGHT_RED">
             <td><code>LIGHT_RED</code></td>
             <td><code>11</code></td>
             <td><p>Ambient level of Red Light.</p>
+
 </td>
         </tr><tr id="SensorType.LIGHT_GREEN">
             <td><code>LIGHT_GREEN</code></td>
             <td><code>12</code></td>
             <td><p>Ambient level of Green Light.</p>
+
 </td>
         </tr><tr id="SensorType.LIGHT_BLUE">
             <td><code>LIGHT_BLUE</code></td>
             <td><code>13</code></td>
             <td><p>Ambient level of Blue Light.</p>
+
 </td>
         </tr></table>
 
@@ -555,16 +618,19 @@ Type: <code>uint32</code>
 <p>The device type from which the touch originated.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TouchType.TOUCHSCREEN">
             <td><code>TOUCHSCREEN</code></td>
             <td><code>1</code></td>
             <td><p>A touch screen has direct finger input associated with a display.</p>
+
 </td>
         </tr><tr id="TouchType.TOUCHPAD">
             <td><code>TOUCHPAD</code></td>
             <td><code>2</code></td>
             <td><p>A touch pad is a pointer device that tracks finger positions.</p>
+
 </td>
         </tr></table>
 
@@ -581,70 +647,84 @@ begin with SI_ (for Internation System of Units) or ENGLISH_ (for English
 System of Units).</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UnitType.NONE">
             <td><code>NONE</code></td>
             <td><code>0</code></td>
             <td><p>The device did not specify units.</p>
+
 </td>
         </tr><tr id="UnitType.OTHER">
             <td><code>OTHER</code></td>
             <td><code>1</code></td>
             <td><p>The device specified units that are not convertible to any of the other units.</p>
+
 </td>
         </tr><tr id="UnitType.METERS">
             <td><code>METERS</code></td>
             <td><code>2</code></td>
             <td><p>A measurement of distance in meters.</p>
+
 </td>
         </tr><tr id="UnitType.GRAMS">
             <td><code>GRAMS</code></td>
             <td><code>3</code></td>
             <td><p>A measurement of mass in grams.</p>
+
 </td>
         </tr><tr id="UnitType.DEGREES">
             <td><code>DEGREES</code></td>
             <td><code>4</code></td>
             <td><p>A measurement of rotation in degrees.</p>
+
 </td>
         </tr><tr id="UnitType.ENGLISH_ANGULAR_VELOCITY">
             <td><code>ENGLISH_ANGULAR_VELOCITY</code></td>
             <td><code>5</code></td>
             <td><p>A measurement of angular velocity in degrees per second.</p>
+
 </td>
         </tr><tr id="UnitType.SI_LINEAR_VELOCITY">
             <td><code>SI_LINEAR_VELOCITY</code></td>
             <td><code>6</code></td>
             <td><p>A measurement of linear velocity in meters per second.</p>
+
 </td>
         </tr><tr id="UnitType.SI_LINEAR_ACCELERATION">
             <td><code>SI_LINEAR_ACCELERATION</code></td>
             <td><code>7</code></td>
             <td><p>A measurement of acceleration in meters per second squared.</p>
+
 </td>
         </tr><tr id="UnitType.WEBERS">
             <td><code>WEBERS</code></td>
             <td><code>8</code></td>
             <td><p>A measure of magnetic flux in webers.</p>
+
 </td>
         </tr><tr id="UnitType.CANDELAS">
             <td><code>CANDELAS</code></td>
             <td><code>9</code></td>
             <td><p>A measurement of luminous intensity in candelas.</p>
+
 </td>
         </tr><tr id="UnitType.PASCALS">
             <td><code>PASCALS</code></td>
             <td><code>10</code></td>
             <td><p>A measurement of pressure in pascals.</p>
+
 </td>
         </tr><tr id="UnitType.LUX">
             <td><code>LUX</code></td>
             <td><code>11</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="UnitType.SECONDS">
             <td><code>SECONDS</code></td>
             <td><code>12</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### VendorGoogleProductId [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#VendorGoogleProductId}
@@ -658,24 +738,29 @@ ProductId. If the Input device is not a HID device, then the ProductId
 will be greater than 0xFFFF, which is the max HID ProductId.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="VendorGoogleProductId.FOCALTECH_TOUCHSCREEN">
             <td><code>FOCALTECH_TOUCHSCREEN</code></td>
             <td><code>65537</code></td>
             <td><p>Below are the non-HID VendorIds</p>
+
 </td>
         </tr><tr id="VendorGoogleProductId.AMS_LIGHT_SENSOR">
             <td><code>AMS_LIGHT_SENSOR</code></td>
             <td><code>65538</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="VendorGoogleProductId.GOLDFISH_ACCELERATION_SENSOR">
             <td><code>GOLDFISH_ACCELERATION_SENSOR</code></td>
             <td><code>2417819649</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="VendorGoogleProductId.GOLDFISH_GYROSCOPE_SENSOR">
             <td><code>GOLDFISH_GYROSCOPE_SENSOR</code></td>
             <td><code>2417819650</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### VendorId [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#VendorId}
@@ -689,11 +774,13 @@ VendorId. If the Input device is not a HID device, then the VendorId
 will be greater than 0xFFFF, which is the max HID VendorId.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="VendorId.GOOGLE">
             <td><code>GOOGLE</code></td>
             <td><code>6353</code></td>
             <td><p>Below are the HID VendorIds, range 0x0000 - 0xFFFF.</p>
+
 </td>
         </tr></table>
 
@@ -711,6 +798,7 @@ values on the host. Typical controls are Volume, Power, Media Playback.
 (Consider a TV remote to be a typical ConsumerControl).</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ConsumerControlDescriptor.input">
@@ -719,7 +807,8 @@ values on the host. Typical controls are Volume, Power, Media Playback.
             <td>
                 <code><a class='link' href='#ConsumerControlInputDescriptor'>ConsumerControlInputDescriptor</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ConsumerControlInputDescriptor  {#ConsumerControlInputDescriptor data-text="ConsumerControlInputDescriptor"}
@@ -731,6 +820,7 @@ values on the host. Typical controls are Volume, Power, Media Playback.
 ConsumerControl device to the host.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ConsumerControlInputDescriptor.buttons">
@@ -740,6 +830,7 @@ ConsumerControl device to the host.</p>
                 <code>vector&lt;<a class='link' href='#ConsumerControlButton'>ConsumerControlButton</a>&gt;[255]</code>
             </td>
             <td><p>The list of buttons that this device contains.</p>
+
 </td>
         </tr></table>
 
@@ -751,6 +842,7 @@ ConsumerControl device to the host.</p>
 <p>A single report created by a ConsumerControl device.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ConsumerControlInputReport.pressed_buttons">
@@ -760,6 +852,7 @@ ConsumerControl device to the host.</p>
                 <code>vector&lt;<a class='link' href='#ConsumerControlButton'>ConsumerControlButton</a>&gt;[255]</code>
             </td>
             <td><p>The list of buttons that are currently pressed down.</p>
+
 </td>
         </tr></table>
 
@@ -771,6 +864,7 @@ ConsumerControl device to the host.</p>
 <p><code>ContactInputDescriptor</code> describes the fields associated with a touch on a touch device.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ContactInputDescriptor.position_x">
@@ -780,6 +874,7 @@ ConsumerControl device to the host.</p>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
             <td><p>Describes the reporting of the x-axis.</p>
+
 </td>
         </tr><tr id="ContactInputDescriptor.position_y">
             <td>2</td>
@@ -788,6 +883,7 @@ ConsumerControl device to the host.</p>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
             <td><p>Describes the reporting of the y-axis.</p>
+
 </td>
         </tr><tr id="ContactInputDescriptor.pressure">
             <td>3</td>
@@ -796,6 +892,7 @@ ConsumerControl device to the host.</p>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
             <td><p>Pressure of the contact.</p>
+
 </td>
         </tr><tr id="ContactInputDescriptor.contact_width">
             <td>4</td>
@@ -804,6 +901,7 @@ ConsumerControl device to the host.</p>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
             <td><p>Width of the area of contact.</p>
+
 </td>
         </tr><tr id="ContactInputDescriptor.contact_height">
             <td>5</td>
@@ -812,6 +910,7 @@ ConsumerControl device to the host.</p>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
             <td><p>Height of the area of contact.</p>
+
 </td>
         </tr></table>
 
@@ -823,6 +922,7 @@ ConsumerControl device to the host.</p>
 <p><code>ContactInputReport</code> describes one touch on a touch device.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ContactInputReport.contact_id">
@@ -832,6 +932,7 @@ ConsumerControl device to the host.</p>
                 <code>uint32</code>
             </td>
             <td><p>Identifier for this contact.</p>
+
 </td>
         </tr><tr id="ContactInputReport.position_x">
             <td>2</td>
@@ -840,6 +941,7 @@ ConsumerControl device to the host.</p>
                 <code>int64</code>
             </td>
             <td><p>A contact's position on the x axis.</p>
+
 </td>
         </tr><tr id="ContactInputReport.position_y">
             <td>3</td>
@@ -848,6 +950,7 @@ ConsumerControl device to the host.</p>
                 <code>int64</code>
             </td>
             <td><p>A contact's position on the y axis.</p>
+
 </td>
         </tr><tr id="ContactInputReport.pressure">
             <td>4</td>
@@ -856,6 +959,7 @@ ConsumerControl device to the host.</p>
                 <code>int64</code>
             </td>
             <td><p>Pressure of the contact.</p>
+
 </td>
         </tr><tr id="ContactInputReport.contact_width">
             <td>5</td>
@@ -867,6 +971,7 @@ ConsumerControl device to the host.</p>
 <code>contact_height</code>, this describes the area of the touch contact.
 <code>contact_width</code> and <code>contact_height</code> should both have units of distance,
 and they should be in the same units as <code>position_x</code> and <code>position_y</code>.</p>
+
 </td>
         </tr><tr id="ContactInputReport.contact_height">
             <td>6</td>
@@ -878,6 +983,7 @@ and they should be in the same units as <code>position_x</code> and <code>positi
 <code>contact_width</code>, this describes the area of the touch contact.
 <code>contact_width</code> and <code>contact_height</code> should both have units of distance,
 and they should be in the same units as <code>position_x</code> and <code>position_y</code>.</p>
+
 </td>
         </tr></table>
 
@@ -891,6 +997,7 @@ send multiple types of reports (E.g: a physical touchscreen can send touch and
 stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="DeviceDescriptor.device_info">
@@ -900,6 +1007,7 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
                 <code><a class='link' href='#DeviceInfo'>DeviceInfo</a></code>
             </td>
             <td><p><code>device_info</code> should always be present to help distinguish between physical devices.</p>
+
 </td>
         </tr><tr id="DeviceDescriptor.mouse">
             <td>2</td>
@@ -908,6 +1016,7 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
                 <code><a class='link' href='#MouseDescriptor'>MouseDescriptor</a></code>
             </td>
             <td><p>When <code>mouse</code> is present the device has a mouse.</p>
+
 </td>
         </tr><tr id="DeviceDescriptor.sensor">
             <td>3</td>
@@ -916,6 +1025,7 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
                 <code><a class='link' href='#SensorDescriptor'>SensorDescriptor</a></code>
             </td>
             <td><p>When <code>sensor</code> is present the device has a sensor.</p>
+
 </td>
         </tr><tr id="DeviceDescriptor.touch">
             <td>4</td>
@@ -925,6 +1035,7 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
             </td>
             <td><p>When <code>touch</code> is present the device has a touch device.
 (E.g: Touchscreen, touchpad).</p>
+
 </td>
         </tr><tr id="DeviceDescriptor.keyboard">
             <td>5</td>
@@ -933,6 +1044,7 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
                 <code><a class='link' href='#KeyboardDescriptor'>KeyboardDescriptor</a></code>
             </td>
             <td><p>When <code>keyboard</code> is present the device has a keyboard.</p>
+
 </td>
         </tr><tr id="DeviceDescriptor.consumer_control">
             <td>6</td>
@@ -942,6 +1054,7 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
             </td>
             <td><p>When <code>consumer_control</code> is present the device has a ConsumerControl
 device.</p>
+
 </td>
         </tr></table>
 
@@ -956,6 +1069,7 @@ device. Sending a feature report to the device sets the device in that
 state.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="FeatureReport.sensor">
@@ -964,7 +1078,8 @@ state.</p>
             <td>
                 <code><a class='link' href='#SensorFeatureReport'>SensorFeatureReport</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### InputReport  {#InputReport data-text="InputReport"}
@@ -973,6 +1088,7 @@ state.</p>
 *Defined in [fuchsia.input.report/report.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/report.fidl;l=9)*
 
 <p><code>InputReport</code> is a single report that is created by an input device.</p>
+
 
 
 <table>
@@ -984,6 +1100,7 @@ state.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p><code>event_time</code> is in nanoseconds when the event was recorded.</p>
+
 </td>
         </tr><tr id="InputReport.mouse">
             <td>2</td>
@@ -992,6 +1109,7 @@ state.</p>
                 <code><a class='link' href='#MouseInputReport'>MouseInputReport</a></code>
             </td>
             <td><p><code>mouse</code> is the report generated if the device contains a mouse.</p>
+
 </td>
         </tr><tr id="InputReport.sensor">
             <td>4</td>
@@ -1000,6 +1118,7 @@ state.</p>
                 <code><a class='link' href='#SensorInputReport'>SensorInputReport</a></code>
             </td>
             <td><p><code>sensor</code> is the report generated if the device contains a sensor.</p>
+
 </td>
         </tr><tr id="InputReport.touch">
             <td>5</td>
@@ -1008,6 +1127,7 @@ state.</p>
                 <code><a class='link' href='#TouchInputReport'>TouchInputReport</a></code>
             </td>
             <td><p><code>touch</code> is the report generated if the device contains a touch device.</p>
+
 </td>
         </tr><tr id="InputReport.keyboard">
             <td>6</td>
@@ -1016,6 +1136,7 @@ state.</p>
                 <code><a class='link' href='#KeyboardInputReport'>KeyboardInputReport</a></code>
             </td>
             <td><p><code>keyboard</code> is the report generated if the device contains a keyboard.</p>
+
 </td>
         </tr><tr id="InputReport.consumer_control">
             <td>7</td>
@@ -1025,6 +1146,7 @@ state.</p>
             </td>
             <td><p><code>consumer_controls</code> is the report generated if the device contains a
 ConsumerControl device.</p>
+
 </td>
         </tr><tr id="InputReport.trace_id">
             <td>3</td>
@@ -1033,6 +1155,7 @@ ConsumerControl device.</p>
                 <code>uint64</code>
             </td>
             <td><p>Unique ID to connect trace async begin/end events.</p>
+
 </td>
         </tr></table>
 
@@ -1044,6 +1167,7 @@ ConsumerControl device.</p>
 <p>The capabilities of a keyboard device.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyboardDescriptor.input">
@@ -1052,14 +1176,16 @@ ConsumerControl device.</p>
             <td>
                 <code><a class='link' href='#KeyboardInputDescriptor'>KeyboardInputDescriptor</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="KeyboardDescriptor.output">
             <td>2</td>
             <td><code>output</code></td>
             <td>
                 <code><a class='link' href='#KeyboardOutputDescriptor'>KeyboardOutputDescriptor</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### KeyboardInputDescriptor  {#KeyboardInputDescriptor data-text="KeyboardInputDescriptor"}
@@ -1071,6 +1197,7 @@ ConsumerControl device.</p>
 to the device.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyboardInputDescriptor.">
@@ -1079,7 +1206,8 @@ to the device.</p>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="KeyboardInputDescriptor.keys3">
             <td>2</td>
             <td><code>keys3</code></td>
@@ -1087,6 +1215,7 @@ to the device.</p>
                 <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a>&gt;[256]</code>
             </td>
             <td><p>The list of keys that this keyboard contains.</p>
+
 </td>
         </tr></table>
 
@@ -1098,6 +1227,7 @@ to the device.</p>
 <p>A single report created by a keyboard device.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyboardInputReport.">
@@ -1106,7 +1236,8 @@ to the device.</p>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="KeyboardInputReport.pressed_keys3">
             <td>2</td>
             <td><code>pressed_keys3</code></td>
@@ -1114,6 +1245,7 @@ to the device.</p>
                 <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a>&gt;[256]</code>
             </td>
             <td><p>The list of keys that are currently pressed down.</p>
+
 </td>
         </tr></table>
 
@@ -1125,6 +1257,7 @@ to the device.</p>
 <p>Describes the format of the output report that can be sent to the keyboard..</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyboardOutputDescriptor.leds">
@@ -1134,6 +1267,7 @@ to the device.</p>
                 <code>vector&lt;<a class='link' href='#LedType'>LedType</a>&gt;[256]</code>
             </td>
             <td><p>The list of keyboard LEDs that can be toggled.</p>
+
 </td>
         </tr></table>
 
@@ -1143,6 +1277,7 @@ to the device.</p>
 *Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=46)*
 
 <p>A single report containing output information for a keyboard.</p>
+
 
 
 <table>
@@ -1155,6 +1290,7 @@ to the device.</p>
             </td>
             <td><p>Each LED in this list will be turned on. Any LED not in this list will be
 turned off.</p>
+
 </td>
         </tr></table>
 
@@ -1166,6 +1302,7 @@ turned off.</p>
 <p>The capabilities of a mouse device.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="MouseDescriptor.input">
@@ -1174,7 +1311,8 @@ turned off.</p>
             <td>
                 <code><a class='link' href='#MouseInputDescriptor'>MouseInputDescriptor</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### MouseInputDescriptor  {#MouseInputDescriptor data-text="MouseInputDescriptor"}
@@ -1186,6 +1324,7 @@ turned off.</p>
 to the device.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="MouseInputDescriptor.movement_x">
@@ -1195,6 +1334,7 @@ to the device.</p>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
             <td><p>The range of relative X movement.</p>
+
 </td>
         </tr><tr id="MouseInputDescriptor.movement_y">
             <td>2</td>
@@ -1203,6 +1343,7 @@ to the device.</p>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
             <td><p>The range of relative Y movement.</p>
+
 </td>
         </tr><tr id="MouseInputDescriptor.position_x">
             <td>6</td>
@@ -1212,6 +1353,7 @@ to the device.</p>
             </td>
             <td><p>The range of the position of X.
 The main use of position is from virtual mice like over VNC.</p>
+
 </td>
         </tr><tr id="MouseInputDescriptor.position_y">
             <td>7</td>
@@ -1221,6 +1363,7 @@ The main use of position is from virtual mice like over VNC.</p>
             </td>
             <td><p>The range of the position of Y.
 The main use of position is from virtual mice like over VNC.</p>
+
 </td>
         </tr><tr id="MouseInputDescriptor.scroll_v">
             <td>3</td>
@@ -1229,6 +1372,7 @@ The main use of position is from virtual mice like over VNC.</p>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
             <td><p>The range of relative vertical scroll.</p>
+
 </td>
         </tr><tr id="MouseInputDescriptor.scroll_h">
             <td>4</td>
@@ -1237,6 +1381,7 @@ The main use of position is from virtual mice like over VNC.</p>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
             <td><p>The range of relative horizontal scroll.</p>
+
 </td>
         </tr><tr id="MouseInputDescriptor.buttons">
             <td>5</td>
@@ -1245,6 +1390,7 @@ The main use of position is from virtual mice like over VNC.</p>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
             <td><p>This is a vector of id's for the mouse buttons.</p>
+
 </td>
         </tr></table>
 
@@ -1259,6 +1405,7 @@ report and this report. The client is responsible for tracking this and
 converting it to absolute movement.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="MouseInputReport.movement_x">
@@ -1268,6 +1415,7 @@ converting it to absolute movement.</p>
                 <code>int64</code>
             </td>
             <td><p>Relative X positional displacement.</p>
+
 </td>
         </tr><tr id="MouseInputReport.movement_y">
             <td>2</td>
@@ -1276,6 +1424,7 @@ converting it to absolute movement.</p>
                 <code>int64</code>
             </td>
             <td><p>Relative Y positional displacement.</p>
+
 </td>
         </tr><tr id="MouseInputReport.position_x">
             <td>6</td>
@@ -1285,6 +1434,7 @@ converting it to absolute movement.</p>
             </td>
             <td><p>The position of X.
 The main use of position is from virtual mice like over VNC.</p>
+
 </td>
         </tr><tr id="MouseInputReport.position_y">
             <td>7</td>
@@ -1294,6 +1444,7 @@ The main use of position is from virtual mice like over VNC.</p>
             </td>
             <td><p>The position of Y.
 The main use of position is from virtual mice like over VNC.</p>
+
 </td>
         </tr><tr id="MouseInputReport.scroll_v">
             <td>3</td>
@@ -1302,6 +1453,7 @@ The main use of position is from virtual mice like over VNC.</p>
                 <code>int64</code>
             </td>
             <td><p>Relative vertical scrolling displacement.</p>
+
 </td>
         </tr><tr id="MouseInputReport.scroll_h">
             <td>4</td>
@@ -1310,6 +1462,7 @@ The main use of position is from virtual mice like over VNC.</p>
                 <code>int64</code>
             </td>
             <td><p>Relative horizontal scrolling displacement.</p>
+
 </td>
         </tr><tr id="MouseInputReport.pressed_buttons">
             <td>5</td>
@@ -1318,6 +1471,7 @@ The main use of position is from virtual mice like over VNC.</p>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
             <td><p>A list of currently pressed buttons.</p>
+
 </td>
         </tr></table>
 
@@ -1331,6 +1485,7 @@ Output information typically represents device output to the user
 (E.g: LEDs, tactile feedback, etc).</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="OutputDescriptor.keyboard">
@@ -1339,7 +1494,8 @@ Output information typically represents device output to the user
             <td>
                 <code><a class='link' href='#KeyboardOutputDescriptor'>KeyboardOutputDescriptor</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### OutputReport  {#OutputReport data-text="OutputReport"}
@@ -1352,6 +1508,7 @@ Output information typically represents device output to the user
 (E.g: LEDs, tactile feedback, etc).</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="OutputReport.keyboard">
@@ -1360,7 +1517,8 @@ Output information typically represents device output to the user
             <td>
                 <code><a class='link' href='#KeyboardOutputReport'>KeyboardOutputReport</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SensorDescriptor  {#SensorDescriptor data-text="SensorDescriptor"}
@@ -1371,6 +1529,7 @@ Output information typically represents device output to the user
 <p>The capabilities of a sensor device.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="SensorDescriptor.input">
@@ -1379,14 +1538,16 @@ Output information typically represents device output to the user
             <td>
                 <code><a class='link' href='#SensorInputDescriptor'>SensorInputDescriptor</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SensorDescriptor.feature">
             <td>2</td>
             <td><code>feature</code></td>
             <td>
                 <code><a class='link' href='#SensorFeatureDescriptor'>SensorFeatureDescriptor</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SensorFeatureDescriptor  {#SensorFeatureDescriptor data-text="SensorFeatureDescriptor"}
@@ -1396,6 +1557,7 @@ Output information typically represents device output to the user
 
 <p>Describes the format of the sensor's feature report. Feature reports can be
 requested from the sensor, or sent to the sensor.</p>
+
 
 
 <table>
@@ -1408,6 +1570,7 @@ requested from the sensor, or sent to the sensor.</p>
             </td>
             <td><p>Describes the minimum and maximum reporting interval this sensor
 supports.</p>
+
 </td>
         </tr><tr id="SensorFeatureDescriptor.supports_reporting_state">
             <td>3</td>
@@ -1417,6 +1580,7 @@ supports.</p>
             </td>
             <td><p>If this is true then SensorFeatureReport supports setting a
 SensorReportingState.</p>
+
 </td>
         </tr><tr id="SensorFeatureDescriptor.sensitivity">
             <td>2</td>
@@ -1425,6 +1589,7 @@ SensorReportingState.</p>
                 <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;[100]</code>
             </td>
             <td><p>Sets the sensitivity for the given <code>SensorType</code>.</p>
+
 </td>
         </tr><tr id="SensorFeatureDescriptor.threshold_high">
             <td>4</td>
@@ -1433,6 +1598,7 @@ SensorReportingState.</p>
                 <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;[100]</code>
             </td>
             <td><p>Sets the high threshold values for the given <code>SensorType</code>.</p>
+
 </td>
         </tr><tr id="SensorFeatureDescriptor.threshold_low">
             <td>5</td>
@@ -1441,6 +1607,7 @@ SensorReportingState.</p>
                 <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;[100]</code>
             </td>
             <td><p>Sets the low threshold values for the given <code>SensorType</code>.</p>
+
 </td>
         </tr></table>
 
@@ -1455,6 +1622,7 @@ If a FeatureReport is requested from the Input Device it shows the device's
 current configuration.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="SensorFeatureReport.report_interval">
@@ -1464,6 +1632,7 @@ current configuration.</p>
                 <code>int64</code>
             </td>
             <td><p>The time between reports sent by the sensor.</p>
+
 </td>
         </tr><tr id="SensorFeatureReport.reporting_state">
             <td>3</td>
@@ -1472,6 +1641,7 @@ current configuration.</p>
                 <code><a class='link' href='#SensorReportingState'>SensorReportingState</a></code>
             </td>
             <td><p>This determines when the sensor will send reports.</p>
+
 </td>
         </tr><tr id="SensorFeatureReport.sensitivity">
             <td>2</td>
@@ -1481,6 +1651,7 @@ current configuration.</p>
             </td>
             <td><p>The sensitivity for various <code>SensorType</code>. This vector must be given in
 the order of the descriptor's <code>sensitivity</code> vector.</p>
+
 </td>
         </tr><tr id="SensorFeatureReport.threshold_high">
             <td>4</td>
@@ -1490,6 +1661,7 @@ the order of the descriptor's <code>sensitivity</code> vector.</p>
             </td>
             <td><p>The high thresholds for various <code>SensorType</code>. This vector must be given in
 the order of the descriptor's <code>threshold_high</code> vector.</p>
+
 </td>
         </tr><tr id="SensorFeatureReport.threshold_low">
             <td>5</td>
@@ -1499,6 +1671,7 @@ the order of the descriptor's <code>threshold_high</code> vector.</p>
             </td>
             <td><p>The low thresholds for various <code>SensorType</code>. This vector must be given in
 the order of the descriptor's <code>threshold_low</code> vector.</p>
+
 </td>
         </tr></table>
 
@@ -1511,6 +1684,7 @@ the order of the descriptor's <code>threshold_low</code> vector.</p>
 to the device.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="SensorInputDescriptor.values">
@@ -1521,6 +1695,7 @@ to the device.</p>
             </td>
             <td><p>Each <code>SensorAxis</code> in <code>values</code> describes what a sensor is measuring and its range.
 These will directly correspond to the values in <code>SensorReport</code>.</p>
+
 </td>
         </tr></table>
 
@@ -1530,6 +1705,7 @@ These will directly correspond to the values in <code>SensorReport</code>.</p>
 *Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=91)*
 
 <p><code>SensorReport</code> gives the values measured by a sensor at a given point in time.</p>
+
 
 
 <table>
@@ -1542,6 +1718,7 @@ These will directly correspond to the values in <code>SensorReport</code>.</p>
             </td>
             <td><p>The ordering of <code>values</code> will always directly correspond to the ordering of
 the values in <code>SensorDescriptor</code>.</p>
+
 </td>
         </tr></table>
 
@@ -1553,6 +1730,7 @@ the values in <code>SensorDescriptor</code>.</p>
 <p>The capabilities of a touch device.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchDescriptor.input">
@@ -1561,7 +1739,8 @@ the values in <code>SensorDescriptor</code>.</p>
             <td>
                 <code><a class='link' href='#TouchInputDescriptor'>TouchInputDescriptor</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TouchInputDescriptor  {#TouchInputDescriptor data-text="TouchInputDescriptor"}
@@ -1573,6 +1752,7 @@ the values in <code>SensorDescriptor</code>.</p>
 to the device.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchInputDescriptor.contacts">
@@ -1582,6 +1762,7 @@ to the device.</p>
                 <code>vector&lt;<a class='link' href='#ContactInputDescriptor'>ContactInputDescriptor</a>&gt;[10]</code>
             </td>
             <td><p>The contact descriptors associated with this touch descriptor.</p>
+
 </td>
         </tr><tr id="TouchInputDescriptor.max_contacts">
             <td>2</td>
@@ -1590,6 +1771,7 @@ to the device.</p>
                 <code>uint32</code>
             </td>
             <td><p>The max number of contacts that this touch device can report at once.</p>
+
 </td>
         </tr><tr id="TouchInputDescriptor.touch_type">
             <td>3</td>
@@ -1598,6 +1780,7 @@ to the device.</p>
                 <code><a class='link' href='#TouchType'>TouchType</a></code>
             </td>
             <td><p>The type of touch device being used.</p>
+
 </td>
         </tr><tr id="TouchInputDescriptor.buttons">
             <td>4</td>
@@ -1606,6 +1789,7 @@ to the device.</p>
                 <code>vector&lt;uint8&gt;[10]</code>
             </td>
             <td><p>Identifiers for the physical buttons on a touch device.</p>
+
 </td>
         </tr></table>
 
@@ -1617,6 +1801,7 @@ to the device.</p>
 <p><code>TouchInputReport</code> describes the current contacts recorded by the touchscreen.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchInputReport.contacts">
@@ -1626,6 +1811,7 @@ to the device.</p>
                 <code>vector&lt;<a class='link' href='#ContactInputReport'>ContactInputReport</a>&gt;[10]</code>
             </td>
             <td><p>The contacts currently being reported by the device.</p>
+
 </td>
         </tr><tr id="TouchInputReport.pressed_buttons">
             <td>2</td>
@@ -1634,6 +1820,7 @@ to the device.</p>
                 <code>vector&lt;uint8&gt;[10]</code>
             </td>
             <td><p>Identifiers for currently pressed buttons.</p>
+
 </td>
         </tr></table>
 
@@ -1645,23 +1832,27 @@ to the device.</p>
 *Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=50)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="InputDevice_GetFeatureReport_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#InputDevice_GetFeatureReport_Response'>InputDevice_GetFeatureReport_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InputDevice_GetFeatureReport_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### InputDevice_SendOutputReport_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#InputDevice_SendOutputReport_Result data-text="InputDevice_SendOutputReport_Result"}
 *Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=46)*
+
 
 
 <table>
@@ -1670,17 +1861,20 @@ to the device.</p>
             <td>
                 <code><a class='link' href='#InputDevice_SendOutputReport_Response'>InputDevice_SendOutputReport_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InputDevice_SendOutputReport_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### InputDevice_SetFeatureReport_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#InputDevice_SetFeatureReport_Result data-text="InputDevice_SetFeatureReport_Result"}
 *Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=58)*
+
 
 
 <table>
@@ -1689,17 +1883,20 @@ to the device.</p>
             <td>
                 <code><a class='link' href='#InputDevice_SetFeatureReport_Response'>InputDevice_SetFeatureReport_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InputDevice_SetFeatureReport_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### InputReportsReader_ReadInputReports_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#InputReportsReader_ReadInputReports_Result data-text="InputReportsReader_ReadInputReports_Result"}
 *Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=20)*
+
 
 
 <table>
@@ -1708,13 +1905,15 @@ to the device.</p>
             <td>
                 <code><a class='link' href='#InputReportsReader_ReadInputReports_Response'>InputReportsReader_ReadInputReports_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InputReportsReader_ReadInputReports_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1732,6 +1931,7 @@ to the device.</p>
                 <td><code>uint32</code></td>
             <td><p>Hardcoded max sizes for ConsumerControl vectors. These sizes should be increased
 if we ever see a device with more objects than can be represented.</p>
+
 </td>
         </tr>
     <tr id="KEYBOARD_MAX_NUM_KEYS">
@@ -1742,6 +1942,7 @@ if we ever see a device with more objects than can be represented.</p>
                 <td><code>uint32</code></td>
             <td><p>Hardcoded max sizes for keyboard vectors. These sizes should be increased
 if we ever see keyboards with more objects than can be represented.</p>
+
 </td>
         </tr>
     <tr id="KEYBOARD_MAX_NUM_LEDS">
@@ -1750,7 +1951,8 @@ if we ever see keyboards with more objects than can be represented.</p>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="KEYBOARD_MAX_PRESSED_KEYS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=12">KEYBOARD_MAX_PRESSED_KEYS</a></td>
@@ -1758,7 +1960,8 @@ if we ever see keyboards with more objects than can be represented.</p>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_DEVICE_REPORT_COUNT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=8">MAX_DEVICE_REPORT_COUNT</a></td>
@@ -1766,7 +1969,8 @@ if we ever see keyboards with more objects than can be represented.</p>
                     <code>50</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MOUSE_MAX_NUM_BUTTONS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=8">MOUSE_MAX_NUM_BUTTONS</a></td>
@@ -1776,6 +1980,7 @@ if we ever see keyboards with more objects than can be represented.</p>
                 <td><code>uint32</code></td>
             <td><p>A hardcoded number of max mouse buttons. This should be increased in the future
 if we ever see mice with more buttons.</p>
+
 </td>
         </tr>
     <tr id="SENSOR_MAX_VALUES">
@@ -1786,6 +1991,7 @@ if we ever see mice with more buttons.</p>
                 <td><code>uint32</code></td>
             <td><p>A hardcoded number of max sensor values. This should be increased in the future
 if we ever see a sensor with more values.</p>
+
 </td>
         </tr>
     <tr id="TOUCH_MAX_CONTACTS">
@@ -1796,6 +2002,7 @@ if we ever see a sensor with more values.</p>
                 <td><code>uint32</code></td>
             <td><p>A hardcoded number of max contacts per report. This should be increased in the future if
 we see devices with more than the max amount.</p>
+
 </td>
         </tr>
     <tr id="TOUCH_MAX_NUM_BUTTONS">
@@ -1804,7 +2011,8 @@ we see devices with more than the max amount.</p>
                     <code>10</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

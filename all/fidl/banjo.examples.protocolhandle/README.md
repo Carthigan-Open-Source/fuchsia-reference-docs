@@ -5,13 +5,16 @@
 # banjo.examples.protocolhandle
 
 
+
 ## **PROTOCOLS**
 
 ## AnotherSynchronousHandle {#AnotherSynchronousHandle}
 *Defined in [banjo.examples.protocolhandle/protocolhandle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolhandle.test.fidl;l=119)*
 
 
+
 ### Handle {#AnotherSynchronousHandle.Handle}
+
 
 
 #### Request {#AnotherSynchronousHandle.Handle_Request}
@@ -44,7 +47,9 @@
 *Defined in [banjo.examples.protocolhandle/protocolhandle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolhandle.test.fidl;l=130)*
 
 
+
 ### Channel {#AsyncHandle.Channel}
+
 
 
 #### Request {#AsyncHandle.Channel_Request}
@@ -76,6 +81,7 @@
 ### Event {#AsyncHandle.Event}
 
 
+
 #### Request {#AsyncHandle.Event_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -103,6 +109,7 @@
         </tr></table>
 
 ### EventPair {#AsyncHandle.EventPair}
+
 
 
 #### Request {#AsyncHandle.EventPair_Request}
@@ -134,6 +141,7 @@
 ### Fifo {#AsyncHandle.Fifo}
 
 
+
 #### Request {#AsyncHandle.Fifo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -161,6 +169,7 @@
         </tr></table>
 
 ### Guest {#AsyncHandle.Guest}
+
 
 
 #### Request {#AsyncHandle.Guest_Request}
@@ -192,6 +201,7 @@
 ### Handle {#AsyncHandle.Handle}
 
 
+
 #### Request {#AsyncHandle.Handle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -219,6 +229,7 @@
         </tr></table>
 
 ### Interrupt {#AsyncHandle.Interrupt}
+
 
 
 #### Request {#AsyncHandle.Interrupt_Request}
@@ -250,6 +261,7 @@
 ### Job {#AsyncHandle.Job}
 
 
+
 #### Request {#AsyncHandle.Job_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -277,6 +289,7 @@
         </tr></table>
 
 ### Port {#AsyncHandle.Port}
+
 
 
 #### Request {#AsyncHandle.Port_Request}
@@ -308,6 +321,7 @@
 ### Process {#AsyncHandle.Process}
 
 
+
 #### Request {#AsyncHandle.Process_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -335,6 +349,7 @@
         </tr></table>
 
 ### Profile {#AsyncHandle.Profile}
+
 
 
 #### Request {#AsyncHandle.Profile_Request}
@@ -366,6 +381,7 @@
 ### Resource {#AsyncHandle.Resource}
 
 
+
 #### Request {#AsyncHandle.Resource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -393,6 +409,7 @@
         </tr></table>
 
 ### Socket {#AsyncHandle.Socket}
+
 
 
 #### Request {#AsyncHandle.Socket_Request}
@@ -424,6 +441,7 @@
 ### Thread {#AsyncHandle.Thread}
 
 
+
 #### Request {#AsyncHandle.Thread_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -451,6 +469,7 @@
         </tr></table>
 
 ### Timer {#AsyncHandle.Timer}
+
 
 
 #### Request {#AsyncHandle.Timer_Request}
@@ -482,6 +501,7 @@
 ### Vmar {#AsyncHandle.Vmar}
 
 
+
 #### Request {#AsyncHandle.Vmar_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -509,6 +529,7 @@
         </tr></table>
 
 ### Vmo {#AsyncHandle.Vmo}
+
 
 
 #### Request {#AsyncHandle.Vmo_Request}
@@ -541,7 +562,9 @@
 *Defined in [banjo.examples.protocolhandle/protocolhandle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolhandle.test.fidl;l=12)*
 
 
+
 ### Channel {#SynchronousHandle.Channel}
+
 
 
 #### Request {#SynchronousHandle.Channel_Request}
@@ -573,6 +596,7 @@
 ### Event {#SynchronousHandle.Event}
 
 
+
 #### Request {#SynchronousHandle.Event_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -600,6 +624,7 @@
         </tr></table>
 
 ### EventPair {#SynchronousHandle.EventPair}
+
 
 
 #### Request {#SynchronousHandle.EventPair_Request}
@@ -631,6 +656,7 @@
 ### Fifo {#SynchronousHandle.Fifo}
 
 
+
 #### Request {#SynchronousHandle.Fifo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -658,6 +684,7 @@
         </tr></table>
 
 ### Guest {#SynchronousHandle.Guest}
+
 
 
 #### Request {#SynchronousHandle.Guest_Request}
@@ -689,6 +716,7 @@
 ### Handle {#SynchronousHandle.Handle}
 
 
+
 #### Request {#SynchronousHandle.Handle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -716,6 +744,7 @@
         </tr></table>
 
 ### Interrupt {#SynchronousHandle.Interrupt}
+
 
 
 #### Request {#SynchronousHandle.Interrupt_Request}
@@ -747,6 +776,7 @@
 ### Job {#SynchronousHandle.Job}
 
 
+
 #### Request {#SynchronousHandle.Job_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -774,6 +804,7 @@
         </tr></table>
 
 ### Port {#SynchronousHandle.Port}
+
 
 
 #### Request {#SynchronousHandle.Port_Request}
@@ -805,6 +836,7 @@
 ### Process {#SynchronousHandle.Process}
 
 
+
 #### Request {#SynchronousHandle.Process_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -832,6 +864,7 @@
         </tr></table>
 
 ### Profile {#SynchronousHandle.Profile}
+
 
 
 #### Request {#SynchronousHandle.Profile_Request}
@@ -863,6 +896,7 @@
 ### Resource {#SynchronousHandle.Resource}
 
 
+
 #### Request {#SynchronousHandle.Resource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -890,6 +924,7 @@
         </tr></table>
 
 ### Socket {#SynchronousHandle.Socket}
+
 
 
 #### Request {#SynchronousHandle.Socket_Request}
@@ -921,6 +956,7 @@
 ### Thread {#SynchronousHandle.Thread}
 
 
+
 #### Request {#SynchronousHandle.Thread_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -948,6 +984,7 @@
         </tr></table>
 
 ### Timer {#SynchronousHandle.Timer}
+
 
 
 #### Request {#SynchronousHandle.Timer_Request}
@@ -979,6 +1016,7 @@
 ### Vmar {#SynchronousHandle.Vmar}
 
 
+
 #### Request {#SynchronousHandle.Vmar_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1006,6 +1044,7 @@
         </tr></table>
 
 ### Vmo {#SynchronousHandle.Vmo}
+
 
 
 #### Request {#SynchronousHandle.Vmo_Request}

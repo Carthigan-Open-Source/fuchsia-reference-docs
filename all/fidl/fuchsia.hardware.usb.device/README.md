@@ -5,15 +5,18 @@
 # fuchsia.hardware.usb.device
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
 *Defined in [fuchsia.hardware.usb.device/usb-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl;l=18)*
 
 
+
 ### GetConfiguration {#Device.GetConfiguration}
 
 <p>Returns the device's current configuration.</p>
+
 
 #### Request {#Device.GetConfiguration_Request}
 <table>
@@ -34,6 +37,7 @@
 ### GetConfigurationDescriptor {#Device.GetConfigurationDescriptor}
 
 <p>Returns the device's USB configuration descriptor for the given configuration.</p>
+
 
 #### Request {#Device.GetConfigurationDescriptor_Request}
 <table>
@@ -65,6 +69,7 @@
 
 <p>Returns the total size of the USB configuration descriptor for the given configuration.</p>
 
+
 #### Request {#Device.GetConfigurationDescriptorSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -95,6 +100,7 @@
 
 <p>Returns the device's USB device descriptor.</p>
 
+
 #### Request {#Device.GetDeviceDescriptor_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -116,6 +122,7 @@
 <p>Returns an implementation specific device ID for a USB device.
 For informational purposes only.</p>
 
+
 #### Request {#Device.GetDeviceId_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -135,6 +142,7 @@ For informational purposes only.</p>
 ### GetDeviceSpeed {#Device.GetDeviceSpeed}
 
 <p>Returns the speed of the USB device as a usb_speed_t value.</p>
+
 
 #### Request {#Device.GetDeviceSpeed_Request}
 <table>
@@ -156,6 +164,7 @@ For informational purposes only.</p>
 
 <p>Returns the implementation specific device ID for the hub that a USB device is connected to.
 For informational purposes only.</p>
+
 
 #### Request {#Device.GetHubDeviceId_Request}
 <table>
@@ -189,6 +198,7 @@ bytes, meaning that a 256 byte buffer should always be enough to hold any
 language ID table.</p>
 <p>The worst case size for a UTF-8 encoded string descriptor payload should be
 378 bytes (126 UTF-16 code units with a worst case expansion factor of 3)</p>
+
 
 #### Request {#Device.GetStringDescriptor_Request}
 <table>
@@ -230,6 +240,7 @@ language ID table.</p>
 
 <p>Sets the device's current configuration.</p>
 
+
 #### Request {#Device.SetConfiguration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -254,6 +265,7 @@ language ID table.</p>
 ### SetInterface {#Device.SetInterface}
 
 <p>Selects an alternate setting for an interface on a USB device.</p>
+
 
 #### Request {#Device.SetInterface_Request}
 <table>
@@ -305,6 +317,7 @@ language ID table.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>sizeof(usb_device_descriptor_t)</p>
+
 </td>
         </tr>
     <tr id="MAX_CONFIG_DESC_SIZE">
@@ -314,6 +327,7 @@ language ID table.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>UINT16_MAX</p>
+
 </td>
         </tr>
     <tr id="MAX_STRING_DESC_SIZE">
@@ -323,6 +337,7 @@ language ID table.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>See GetStringDescriptor description below</p>
+
 </td>
         </tr>
     

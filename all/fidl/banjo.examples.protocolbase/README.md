@@ -5,13 +5,16 @@
 # banjo.examples.protocolbase
 
 
+
 ## **PROTOCOLS**
 
 ## AsyncBase {#AsyncBase}
 *Defined in [banjo.examples.protocolbase/protocolbase.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolbase.test.fidl;l=69)*
 
 
+
 ### Duration {#AsyncBase.Duration}
+
 
 
 #### Request {#AsyncBase.Duration_Request}
@@ -43,6 +46,7 @@
 ### Gpaddr {#AsyncBase.Gpaddr}
 
 
+
 #### Request {#AsyncBase.Gpaddr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -70,6 +74,7 @@
         </tr></table>
 
 ### Koid {#AsyncBase.Koid}
+
 
 
 #### Request {#AsyncBase.Koid_Request}
@@ -101,6 +106,7 @@
 ### Off {#AsyncBase.Off}
 
 
+
 #### Request {#AsyncBase.Off_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -128,6 +134,7 @@
         </tr></table>
 
 ### Paddr {#AsyncBase.Paddr}
+
 
 
 #### Request {#AsyncBase.Paddr_Request}
@@ -159,6 +166,7 @@
 ### Paddr32 {#AsyncBase.Paddr32}
 
 
+
 #### Request {#AsyncBase.Paddr32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -186,6 +194,7 @@
         </tr></table>
 
 ### Status {#AsyncBase.Status}
+
 
 
 #### Request {#AsyncBase.Status_Request}
@@ -217,6 +226,7 @@
 ### Time {#AsyncBase.Time}
 
 
+
 #### Request {#AsyncBase.Time_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -244,6 +254,7 @@
         </tr></table>
 
 ### Vaddr {#AsyncBase.Vaddr}
+
 
 
 #### Request {#AsyncBase.Vaddr_Request}
@@ -276,7 +287,9 @@
 *Defined in [banjo.examples.protocolbase/protocolbase.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolbase.test.fidl;l=10)*
 
 
+
 ### Duration {#SynchronousBase.Duration}
+
 
 
 #### Request {#SynchronousBase.Duration_Request}
@@ -308,6 +321,7 @@
 ### Gpaddr {#SynchronousBase.Gpaddr}
 
 
+
 #### Request {#SynchronousBase.Gpaddr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -335,6 +349,7 @@
         </tr></table>
 
 ### Koid {#SynchronousBase.Koid}
+
 
 
 #### Request {#SynchronousBase.Koid_Request}
@@ -366,6 +381,7 @@
 ### Off {#SynchronousBase.Off}
 
 
+
 #### Request {#SynchronousBase.Off_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -393,6 +409,7 @@
         </tr></table>
 
 ### Paddr {#SynchronousBase.Paddr}
+
 
 
 #### Request {#SynchronousBase.Paddr_Request}
@@ -424,6 +441,7 @@
 ### Paddr32 {#SynchronousBase.Paddr32}
 
 
+
 #### Request {#SynchronousBase.Paddr32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -451,6 +469,7 @@
         </tr></table>
 
 ### Status {#SynchronousBase.Status}
+
 
 
 #### Request {#SynchronousBase.Status_Request}
@@ -482,6 +501,7 @@
 ### Time {#SynchronousBase.Time}
 
 
+
 #### Request {#SynchronousBase.Time_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -509,6 +529,7 @@
         </tr></table>
 
 ### Vaddr {#SynchronousBase.Vaddr}
+
 
 
 #### Request {#SynchronousBase.Vaddr_Request}
@@ -541,7 +562,9 @@
 *Defined in [banjo.examples.protocolbase/protocolbase.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolbase.test.fidl;l=135)*
 
 
+
 ### Duration {#WrongTransport.Duration}
+
 
 
 #### Request {#WrongTransport.Duration_Request}
@@ -573,6 +596,7 @@
 ### Gpaddr {#WrongTransport.Gpaddr}
 
 
+
 #### Request {#WrongTransport.Gpaddr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -600,6 +624,7 @@
         </tr></table>
 
 ### Koid {#WrongTransport.Koid}
+
 
 
 #### Request {#WrongTransport.Koid_Request}
@@ -631,6 +656,7 @@
 ### Off {#WrongTransport.Off}
 
 
+
 #### Request {#WrongTransport.Off_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -658,6 +684,7 @@
         </tr></table>
 
 ### Paddr {#WrongTransport.Paddr}
+
 
 
 #### Request {#WrongTransport.Paddr_Request}
@@ -689,6 +716,7 @@
 ### Paddr32 {#WrongTransport.Paddr32}
 
 
+
 #### Request {#WrongTransport.Paddr32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -716,6 +744,7 @@
         </tr></table>
 
 ### Status {#WrongTransport.Status}
+
 
 
 #### Request {#WrongTransport.Status_Request}
@@ -747,6 +776,7 @@
 ### Time {#WrongTransport.Time}
 
 
+
 #### Request {#WrongTransport.Time_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -774,6 +804,7 @@
         </tr></table>
 
 ### Vaddr {#WrongTransport.Vaddr}
+
 
 
 #### Request {#WrongTransport.Vaddr_Request}

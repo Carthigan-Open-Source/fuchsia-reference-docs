@@ -5,12 +5,14 @@
 # fuchsia.sysmem
 
 
+
 ## **PROTOCOLS**
 
 ## Allocator {#Allocator}
 *Defined in [fuchsia.sysmem/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/allocator.fidl;l=13)*
 
 <p>Allocates system memory buffers.</p>
+
 
 ### AllocateNonSharedCollection {#Allocator.AllocateNonSharedCollection}
 
@@ -31,6 +33,7 @@ keep the client end of this channel open while using the
 BufferCollection, and should notice when this channel closes and stop
 using the BufferCollection ASAP.</p>
 
+
 #### Request {#Allocator.AllocateNonSharedCollection_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -50,6 +53,7 @@ participants (using BufferCollectionToken.Duplicate()), and then
 converted into a BufferCollection using BindSharedCollection().</p>
 <p>Success/failure to populate the BufferCollection with buffers is
 determined via the BufferCollection interface.</p>
+
 
 #### Request {#Allocator.AllocateSharedCollection_Request}
 <table>
@@ -83,6 +87,7 @@ BufferCollection channel is a single participant's connection to the
 logical BufferCollection.  There typically will be other participants
 with their own BufferCollection channel to the logical BufferCollection.</p>
 
+
 #### Request {#Allocator.BindSharedCollection_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -112,6 +117,7 @@ This information is propagated to all BufferCollections created using
 BindSharedCollection() or AllocateNonSharedCollection() from this
 allocator. It does not affect BufferCollectionTokens, since they are
 often passed cross-process and should have their names managed manually.</p>
+
 
 #### Request {#Allocator.SetDebugClientInfo_Request}
 <table>
@@ -168,6 +174,7 @@ be a zx_status_t from the FIDL layer.</p>
 be a BufferCollectionToken channel.  This can be obtained from
 zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
 
+
 #### Request {#Allocator.ValidateBufferCollectionToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -215,6 +222,7 @@ memory fragmentation and avoid overlap of buffer allocation lifetimes for
 the old and new collections. Collections can be large enough that it's worth
 avoiding allocation overlap (in time).</p>
 
+
 ### AllocateSingleBuffer {#BufferCollection.AllocateSingleBuffer}
 
 <p>This allocates a new buffer that is consistent with the most recent call
@@ -224,6 +232,7 @@ failure via OnNewBufferAllocated().</p>
 participants with write is outside the scope of this interface.</p>
 <p>The participant is (intentionally) never informed of other participant's
 constraints.</p>
+
 
 #### Request {#BufferCollection.AllocateSingleBuffer_Request}
 <table>
@@ -293,6 +302,7 @@ signal bits on either end of the eventpair or its peer.</p>
 <p>The server_end may lack ZX_RIGHT_SIGNAL or ZX_RIGHT_SIGNAL_PEER, but
 must have ZX_RIGHT_DUPLICATE (and must have ZX_RIGHT_TRANSFER to
 transfer without causing CodecFactory channel failure).</p>
+
 
 #### Request {#BufferCollection.AttachLifetimeTracking_Request}
 <table>
@@ -371,6 +381,7 @@ to help diagnose the bug in client code):</p>
 <li>0xFFFFFFFF (this is reasonable when an attenuation mask is computed)</li>
 </ul>
 
+
 #### Request {#BufferCollection.AttachToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -393,6 +404,7 @@ to help diagnose the bug in client code):</p>
 <p>This returns the same result code as WaitForBuffersAllocated if the
 buffer collection has been allocated or failed, or <code>ZX_ERR_UNAVAILABLE</code>
 if WaitForBuffersAllocated would block.</p>
+
 
 #### Request {#BufferCollection.CheckBuffersAllocated_Request}
 <table>
@@ -424,6 +436,7 @@ buffer_index that the participant doesn't yet know about, to ensure that
 the participant won't be waiting forever for the
 OnAllocateSingleBufferDone() message regarding this buffer_index.</p>
 
+
 #### Request {#BufferCollection.CheckSingleBufferAllocated_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -446,6 +459,7 @@ the participant can send Close() before closing the client end of the
 BufferCollection channel.  If this is the last BufferCollection view, the
 logical buffer collection will still go away.</p>
 
+
 #### Request {#BufferCollection.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -463,6 +477,7 @@ each participant that's listening may close their handle to the buffer.</p>
 participants with write is outside of the scope of this interface.</p>
 <p><code>buffer_index</code> indicates which buffer to close.  If the buffer is already
 closed this has no effect (idempotent).</p>
+
 
 #### Request {#BufferCollection.CloseSingleBuffer_Request}
 <table>
@@ -495,6 +510,7 @@ filled out to match the main buffer_count.</p>
 <p>It's legal for a participant that set
 &quot;allow_clear_aux_buffers_for_secure&quot; false to call GetAuxBuffers(), in
 which case buffer[0].vmo will not be set.</p>
+
 
 #### Request {#BufferCollection.GetAuxBuffers_Request}
 <table>
@@ -543,6 +559,7 @@ buffers were allocated and can still refer to buffers by their
 buffer_index.</p>
 <p><code>constraints</code> are constraints on the buffer collection.</p>
 
+
 #### Request {#BufferCollection.SetConstraints_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -568,6 +585,7 @@ is only valid when sent before SetConstraints().  Invalid settings may
 not result in channel closure until SetConstraints() is received by
 sysmem.</p>
 
+
 #### Request {#BufferCollection.SetConstraintsAuxBuffers_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -583,6 +601,7 @@ sysmem.</p>
 ### SetDebugClientInfo {#BufferCollection.SetDebugClientInfo}
 
 <p>See BufferCollectionToken.SetClientDebugInfo.</p>
+
 
 #### Request {#BufferCollection.SetDebugClientInfo_Request}
 <table>
@@ -607,6 +626,7 @@ sysmem.</p>
 only affects VMOs allocated after it's set - this call does not rename existing VMOs. If
 multiple clients set different names then the larger priority value will win.</p>
 
+
 #### Request {#BufferCollection.SetName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -627,6 +647,7 @@ multiple clients set different names then the larger priority value will win.</p
 ### Sync {#BufferCollection.Sync}
 
 <p>See comments on BufferCollectionToken::Sync().</p>
+
 
 #### Request {#BufferCollection.Sync_Request}
 <table>
@@ -660,6 +681,7 @@ Returns <code>ZX_ERR_NOT_SUPPORTED</code> if request is valid but cannot be
 satisfied, perhaps due to hardware limitations.</p>
 <p><code>buffer_collection_info</code> has the VMO handles and other related info.</p>
 
+
 #### Request {#BufferCollection.WaitForBuffersAllocated_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -686,6 +708,7 @@ satisfied, perhaps due to hardware limitations.</p>
 <p>Completes when AllocateBuffer is done.  Callers who wish to avoid
 blocking a thread while waiting can use OnAllocateSingleBufferDone()
 instead.</p>
+
 
 #### Request {#BufferCollection.WaitForSingleBufferAllocated_Request}
 <table>
@@ -723,6 +746,7 @@ being allocated.</p>
 (pair) because this way we can detect error conditions like a participant
 dying mid-create.</p>
 
+
 ### Close {#BufferCollectionToken.Close}
 
 <p>Normally a participant will convert the token into a BufferCollection
@@ -731,6 +755,7 @@ the channel immediately or shortly later in response to server closing
 its end), which avoids causing logical buffer collection failure.
 Normally an unexpected token channel close will cause
 logical buffer collection failure.</p>
+
 
 #### Request {#BufferCollectionToken.Close_Request}
 <table>
@@ -779,6 +804,7 @@ attenuation should be applied.</p>
 The client end of this channel acts as another participant in creating the
 shared BufferCollection.</p>
 
+
 #### Request {#BufferCollectionToken.Duplicate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -814,6 +840,7 @@ participant to gain rights that the participant doesn't already have.
 The value ZX_RIGHT_SAME_RIGHTS can be used to specify that no
 attenuation should be applied.</p>
 
+
 #### Request {#BufferCollectionToken.DuplicateSync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -844,6 +871,7 @@ fsl::GetCurrentProcessName()) is a good default. |id| can be an arbitrary
 id, but the current process ID (see fsl::GetCurrentProcessKoid()) is a
 good default.</p>
 
+
 #### Request {#BufferCollectionToken.SetDebugClientInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -867,6 +895,7 @@ good default.</p>
 after creating a collection. Clients can call this method to change
 when the log is printed. If multiple client set the deadline, it's
 unspecified which deadline will take effect.</p>
+
 
 #### Request {#BufferCollectionToken.SetDebugTimeoutLogDeadline_Request}
 <table>
@@ -916,6 +945,7 @@ to another process.  For this reason, the client should take extra care
 to notice failure of that other process via other means.</p>
 <p>SetDispensable() on an already-dispensable token is idempotent.</p>
 
+
 #### Request {#BufferCollectionToken.SetDispensable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -928,6 +958,7 @@ to notice failure of that other process via other means.</p>
 <p>Set a name for VMOs in this buffer collection. The name may be truncated shorter. The name
 only affects VMOs allocated after it's set - this call does not rename existing VMOs. If
 multiple clients set different names then the larger priority value will win.</p>
+
 
 #### Request {#BufferCollectionToken.SetName_Request}
 <table>
@@ -973,6 +1004,7 @@ know that this token is/was valid, or BufferCollectionToken.Sync() may
 hang forever.  See ValidateBufferCollectionToken() to check token
 validity first if the token isn't already known to be (is/was) valid.</p>
 
+
 #### Request {#BufferCollectionToken.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1002,11 +1034,13 @@ for proper functioning of at least the BufferCollection interface since
 that interface has requests that don't complete until the devhost has
 constraints from other participants.</p>
 
+
 ### Connect {#DriverConnector.Connect}
 
 <p>This one-way message sends in the server end of an Allocator channel.</p>
 <p><code>allocator_request</code> will be served by the sysmem driver (or the channel
 will close).</p>
+
 
 #### Request {#DriverConnector.Connect_Request}
 <table>
@@ -1037,6 +1071,7 @@ TEE, as the plumbing goes from the bootloader to the TEE.  However, this
 protocol intentionally doesn't care which heaps are dynamically-allocated
 and which are fixed-location.</p>
 
+
 ### GetPhysicalSecureHeaps {#SecureMem.GetPhysicalSecureHeaps}
 
 <p>Gets the physical address and length of any secure heap whose physical
@@ -1057,6 +1092,7 @@ with TEE which doesn't generate zx_status_t errors).</li>
 <li>other errors are possible, such as from communication failures or
 server propagation of zx_status_t failures</li>
 </ul>
+
 
 #### Request {#SecureMem.GetPhysicalSecureHeaps_Request}
 <table>
@@ -1106,6 +1142,7 @@ with TEE which doesn't generate zx_status_t errors).</li>
 server propagation of zx_status_t failures</li>
 </ul>
 
+
 #### Request {#SecureMem.SetPhysicalSecureHeaps_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1139,6 +1176,7 @@ specified per-participant.  The sysmem service implements aggregation of
 constraints from multiple participants.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionConstraints.usage">
             <td><code>usage</code></td>
@@ -1150,6 +1188,7 @@ PixelFormat or similar when multiple compatible options exist.</p>
 <p>When aggregating BufferCollectionConstraints, these values bitwise-OR.</p>
 <p>At least one usage bit must be specified unless the whole
 BufferCollectionConstraints is logically null due to !has_constraints.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraints.min_buffer_count_for_camping">
@@ -1170,6 +1209,7 @@ very transiently) else processing may get stuck.</p>
 significant duration may (ideally will) be flagged as a failure.  In
 testing scenarios, the participant may not be provided with more buffers
 than this concurrently.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraints.min_buffer_count_for_dedicated_slack">
@@ -1190,6 +1230,7 @@ for min-camping reasons gives enough slack to stay busy 100% of the time
 participants are expected to continue to work without getting stuck.  If
 a buffer is needed for forward progress reasons, that buffer should be
 accounted for in min_buffer_count_for_camping.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraints.min_buffer_count_for_shared_slack">
@@ -1209,6 +1250,7 @@ degree to which the extra slack improves performance.</p>
 participants are expected to continue to work without getting stuck.  If
 a buffer is needed for forward progress reasons, that buffer should be
 accounted for in min_buffer_count_for_camping.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraints.min_buffer_count">
@@ -1222,6 +1264,7 @@ field should remain 0 unless a participant really must set this field to
 constrain the overall BufferCollectionInfo_2.buffer_count.  Any such
 participant should still fill out the min_buffer_count_for_* fields
 above.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraints.max_buffer_count">
@@ -1230,6 +1273,7 @@ above.</p>
                 <code>uint32</code>
             </td>
             <td><p>0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraints.has_buffer_memory_constraints">
@@ -1242,6 +1286,7 @@ above.</p>
 will typically specify the minimum buffer size implicitly via
 image_format_constraints, and possibly specify only the max buffer size
 via buffer_memory_constraints.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraints.buffer_memory_constraints">
@@ -1249,7 +1294,8 @@ via buffer_memory_constraints.</p>
             <td>
                 <code><a class='link' href='#BufferMemoryConstraints'>BufferMemoryConstraints</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraints.image_format_constraints_count">
             <td><code>image_format_constraints_count</code></td>
@@ -1263,6 +1309,7 @@ is permitted. Entries in the list must have unique pixel_formats.</p>
 <p>When aggregating, only pixel formats that are specified by all
 particpants with non-zero image_format_constraints_count (and non-Null)
 BufferCollectionConstraints) are retained.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraints.image_format_constraints">
@@ -1270,7 +1317,8 @@ BufferCollectionConstraints) are retained.</p>
             <td>
                 <code>[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1283,6 +1331,7 @@ specified per-participant.  The sysmem service implements aggregation of
 constraints from multiple participants.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionConstraints.usage">
             <td><code>usage</code></td>
@@ -1294,6 +1343,7 @@ PixelFormat or similar when multiple compatible options exist.</p>
 <p>When aggregating BufferCollectionConstraints, these values bitwise-OR.</p>
 <p>At least one usage bit must be specified unless the whole
 BufferCollectionConstraints is logically null due to !has_constraints.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraints.min_buffer_count_for_camping">
@@ -1314,6 +1364,7 @@ very transiently) else processing may get stuck.</p>
 significant duration may (ideally will) be flagged as a failure.  In
 testing scenarios, the participant may not be provided with more buffers
 than this concurrently.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraints.min_buffer_count_for_dedicated_slack">
@@ -1334,6 +1385,7 @@ for min-camping reasons gives enough slack to stay busy 100% of the time
 participants are expected to continue to work without getting stuck.  If
 a buffer is needed for forward progress reasons, that buffer should be
 accounted for in min_buffer_count_for_camping.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraints.min_buffer_count_for_shared_slack">
@@ -1353,6 +1405,7 @@ degree to which the extra slack improves performance.</p>
 participants are expected to continue to work without getting stuck.  If
 a buffer is needed for forward progress reasons, that buffer should be
 accounted for in min_buffer_count_for_camping.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraints.min_buffer_count">
@@ -1366,6 +1419,7 @@ field should remain 0 unless a participant really must set this field to
 constrain the overall BufferCollectionInfo_2.buffer_count.  Any such
 participant should still fill out the min_buffer_count_for_* fields
 above.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraints.max_buffer_count">
@@ -1374,6 +1428,7 @@ above.</p>
                 <code>uint32</code>
             </td>
             <td><p>0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraints.has_buffer_memory_constraints">
@@ -1386,6 +1441,7 @@ above.</p>
 will typically specify the minimum buffer size implicitly via
 image_format_constraints, and possibly specify only the max buffer size
 via buffer_memory_constraints.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraints.buffer_memory_constraints">
@@ -1393,7 +1449,8 @@ via buffer_memory_constraints.</p>
             <td>
                 <code><a class='link' href='#BufferMemoryConstraints'>BufferMemoryConstraints</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraints.image_format_constraints_count">
             <td><code>image_format_constraints_count</code></td>
@@ -1407,6 +1464,7 @@ is permitted. Entries in the list must have unique pixel_formats.</p>
 <p>When aggregating, only pixel formats that are specified by all
 particpants with non-zero image_format_constraints_count (and non-Null)
 BufferCollectionConstraints) are retained.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraints.image_format_constraints">
@@ -1414,13 +1472,15 @@ BufferCollectionConstraints) are retained.</p>
             <td>
                 <code>[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### BufferCollectionConstraintsAuxBuffers  {#BufferCollectionConstraintsAuxBuffers data-text="BufferCollectionConstraintsAuxBuffers"}
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/constraints.fidl;l=115)*
+
 
 
 
@@ -1435,6 +1495,7 @@ BufferMemoryConstraints specify allow_clear_aux_buffers_for_secure.  If
 &quot;need&quot; is true, &quot;allow&quot; must also be true.</p>
 <p>If false, the participant can still work, potentially even with secure
 memory (depending on supported heaps), without clear aux buffers.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraintsAuxBuffers.allow_clear_aux_buffers_for_secure">
@@ -1454,6 +1515,7 @@ which is read only.</p>
 <p>If unspecified by a participant with write usage, or false, the
 buffer collection won't be able to allocate if any participant specifies
 need_clear_aux_buffers_for_secure true.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1464,6 +1526,7 @@ need_clear_aux_buffers_for_secure true.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionConstraintsAuxBuffers.need_clear_aux_buffers_for_secure">
             <td><code>need_clear_aux_buffers_for_secure</code></td>
@@ -1475,6 +1538,7 @@ BufferMemoryConstraints specify allow_clear_aux_buffers_for_secure.  If
 &quot;need&quot; is true, &quot;allow&quot; must also be true.</p>
 <p>If false, the participant can still work, potentially even with secure
 memory (depending on supported heaps), without clear aux buffers.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionConstraintsAuxBuffers.allow_clear_aux_buffers_for_secure">
@@ -1494,6 +1558,7 @@ which is read only.</p>
 <p>If unspecified by a participant with write usage, or false, the
 buffer collection won't be able to allocate if any participant specifies
 need_clear_aux_buffers_for_secure true.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1505,6 +1570,7 @@ need_clear_aux_buffers_for_secure true.</p>
 <p>Information about a buffer collection and its buffers.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionInfo.buffer_count">
             <td><code>buffer_count</code></td>
@@ -1512,6 +1578,7 @@ need_clear_aux_buffers_for_secure true.</p>
                 <code>uint32</code>
             </td>
             <td><p>The number of buffers in the collection.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionInfo.format">
@@ -1521,6 +1588,7 @@ need_clear_aux_buffers_for_secure true.</p>
             </td>
             <td><p>Describes how the contents of buffers are represented.
 All buffers within the collection have the same format.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionInfo.vmos">
@@ -1536,6 +1604,7 @@ The VMO access rights are determined based on the usages which the
 client specified when allocating the buffer collection.  For example,
 a client which expressed a read-only usage will receive VMOs without
 write rights.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionInfo.vmo_size">
@@ -1545,6 +1614,7 @@ write rights.</p>
             </td>
             <td><p>The size of each VMO provided.
 This property is only present when the buffers are backed by VMOs.</p>
+
 </td>
             <td>0</td>
         </tr>
@@ -1556,6 +1626,7 @@ This property is only present when the buffers are backed by VMOs.</p>
 <p>Information about a buffer collection and its buffers.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionInfo_2.buffer_count">
             <td><code>buffer_count</code></td>
@@ -1563,6 +1634,7 @@ This property is only present when the buffers are backed by VMOs.</p>
                 <code>uint32</code>
             </td>
             <td><p>The total number of buffers.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionInfo_2.settings">
@@ -1571,6 +1643,7 @@ This property is only present when the buffers are backed by VMOs.</p>
                 <code><a class='link' href='#SingleBufferSettings'>SingleBufferSettings</a></code>
             </td>
             <td><p>These settings apply to all the buffers in the inital buffer allocation.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionInfo_2.buffers">
@@ -1589,6 +1662,7 @@ client specified when allocating the buffer collection.  For example,
 a client which expressed a read-only usage will receive VMOs without
 write rights.  In addition, the rights can be attenuated by the
 parameter to BufferCollectionToken.Duplicate() calls.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1600,6 +1674,7 @@ parameter to BufferCollectionToken.Duplicate() calls.</p>
 <p>Information about a buffer collection and its buffers.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionInfo_2.buffer_count">
             <td><code>buffer_count</code></td>
@@ -1607,6 +1682,7 @@ parameter to BufferCollectionToken.Duplicate() calls.</p>
                 <code>uint32</code>
             </td>
             <td><p>The total number of buffers.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionInfo_2.settings">
@@ -1615,6 +1691,7 @@ parameter to BufferCollectionToken.Duplicate() calls.</p>
                 <code><a class='link' href='#SingleBufferSettings'>SingleBufferSettings</a></code>
             </td>
             <td><p>These settings apply to all the buffers in the inital buffer allocation.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferCollectionInfo_2.buffers">
@@ -1633,6 +1710,7 @@ client specified when allocating the buffer collection.  For example,
 a client which expressed a read-only usage will receive VMOs without
 write rights.  In addition, the rights can be attenuated by the
 parameter to BufferCollectionToken.Duplicate() calls.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1645,6 +1723,7 @@ parameter to BufferCollectionToken.Duplicate() calls.</p>
 Buffers of each type are described by their own tables.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferFormat.tag">
             <td><code>tag</code></td>
@@ -1654,6 +1733,7 @@ Buffers of each type are described by their own tables.</p>
             <td><p>Since this struct used to be a single member union, we kept the tag
 to avoid any wire format changes. The tag must be set to <code>0</code>,
 no other value is correct.</p>
+
 </td>
             <td>0</td>
         </tr><tr id="BufferFormat.image">
@@ -1661,7 +1741,8 @@ no other value is correct.</p>
             <td>
                 <code><a class='link' href='#ImageFormat'>ImageFormat</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1671,13 +1752,15 @@ no other value is correct.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferMemoryConstraints.min_size_bytes">
             <td><code>min_size_bytes</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
         </tr><tr id="BufferMemoryConstraints.max_size_bytes">
             <td><code>max_size_bytes</code></td>
@@ -1685,6 +1768,7 @@ no other value is correct.</p>
                 <code>uint32</code>
             </td>
             <td><p>0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>4294967295</td>
         </tr><tr id="BufferMemoryConstraints.physically_contiguous_required">
@@ -1692,7 +1776,8 @@ no other value is correct.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>false</td>
         </tr><tr id="BufferMemoryConstraints.secure_required">
             <td><code>secure_required</code></td>
@@ -1701,6 +1786,7 @@ no other value is correct.</p>
             </td>
             <td><p>If true, at least one participant requires secure memory.</p>
 <p>When aggregating BufferCollectionConstraints, these values boolean-OR.</p>
+
 </td>
             <td>false</td>
         </tr><tr id="BufferMemoryConstraints.ram_domain_supported">
@@ -1715,6 +1801,7 @@ the RAM data won't get corrupted by a dirty CPU cache line writing
 incorrect data to RAM), and a consumer reading using the CPU must
 invalidate CPU cache before reading (the producer doesn't guarantee
 zero stale &quot;clean&quot; cache lines)</p>
+
 </td>
             <td>false</td>
         </tr><tr id="BufferMemoryConstraints.cpu_domain_supported">
@@ -1722,14 +1809,16 @@ zero stale &quot;clean&quot; cache lines)</p>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>true</td>
         </tr><tr id="BufferMemoryConstraints.inaccessible_domain_supported">
             <td><code>inaccessible_domain_supported</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>false</td>
         </tr><tr id="BufferMemoryConstraints.heap_permitted_count">
             <td><code>heap_permitted_count</code></td>
@@ -1738,6 +1827,7 @@ zero stale &quot;clean&quot; cache lines)</p>
             </td>
             <td><p>Optional heap constraints. Participants that don't care which heap
 memory is allocated on should leave this field 0.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferMemoryConstraints.heap_permitted">
@@ -1745,7 +1835,8 @@ memory is allocated on should leave this field 0.</p>
             <td>
                 <code>[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1755,13 +1846,15 @@ memory is allocated on should leave this field 0.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferMemoryConstraints.min_size_bytes">
             <td><code>min_size_bytes</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
         </tr><tr id="BufferMemoryConstraints.max_size_bytes">
             <td><code>max_size_bytes</code></td>
@@ -1769,6 +1862,7 @@ memory is allocated on should leave this field 0.</p>
                 <code>uint32</code>
             </td>
             <td><p>0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>4294967295</td>
         </tr><tr id="BufferMemoryConstraints.physically_contiguous_required">
@@ -1776,7 +1870,8 @@ memory is allocated on should leave this field 0.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>false</td>
         </tr><tr id="BufferMemoryConstraints.secure_required">
             <td><code>secure_required</code></td>
@@ -1785,6 +1880,7 @@ memory is allocated on should leave this field 0.</p>
             </td>
             <td><p>If true, at least one participant requires secure memory.</p>
 <p>When aggregating BufferCollectionConstraints, these values boolean-OR.</p>
+
 </td>
             <td>false</td>
         </tr><tr id="BufferMemoryConstraints.ram_domain_supported">
@@ -1799,6 +1895,7 @@ the RAM data won't get corrupted by a dirty CPU cache line writing
 incorrect data to RAM), and a consumer reading using the CPU must
 invalidate CPU cache before reading (the producer doesn't guarantee
 zero stale &quot;clean&quot; cache lines)</p>
+
 </td>
             <td>false</td>
         </tr><tr id="BufferMemoryConstraints.cpu_domain_supported">
@@ -1806,14 +1903,16 @@ zero stale &quot;clean&quot; cache lines)</p>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>true</td>
         </tr><tr id="BufferMemoryConstraints.inaccessible_domain_supported">
             <td><code>inaccessible_domain_supported</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>false</td>
         </tr><tr id="BufferMemoryConstraints.heap_permitted_count">
             <td><code>heap_permitted_count</code></td>
@@ -1822,6 +1921,7 @@ zero stale &quot;clean&quot; cache lines)</p>
             </td>
             <td><p>Optional heap constraints. Participants that don't care which heap
 memory is allocated on should leave this field 0.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferMemoryConstraints.heap_permitted">
@@ -1829,7 +1929,8 @@ memory is allocated on should leave this field 0.</p>
             <td>
                 <code>[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1839,34 +1940,39 @@ memory is allocated on should leave this field 0.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferMemorySettings.size_bytes">
             <td><code>size_bytes</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferMemorySettings.is_physically_contiguous">
             <td><code>is_physically_contiguous</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferMemorySettings.is_secure">
             <td><code>is_secure</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferMemorySettings.coherency_domain">
             <td><code>coherency_domain</code></td>
             <td>
                 <code><a class='link' href='#CoherencyDomain'>CoherencyDomain</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferMemorySettings.heap">
             <td><code>heap</code></td>
@@ -1875,6 +1981,7 @@ memory is allocated on should leave this field 0.</p>
             </td>
             <td><p>The specific heap from which buffers are allocated.
 See above in this file for heap identifier values.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1885,34 +1992,39 @@ See above in this file for heap identifier values.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferMemorySettings.size_bytes">
             <td><code>size_bytes</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferMemorySettings.is_physically_contiguous">
             <td><code>is_physically_contiguous</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferMemorySettings.is_secure">
             <td><code>is_secure</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferMemorySettings.coherency_domain">
             <td><code>coherency_domain</code></td>
             <td>
                 <code><a class='link' href='#CoherencyDomain'>CoherencyDomain</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferMemorySettings.heap">
             <td><code>heap</code></td>
@@ -1921,6 +2033,7 @@ See above in this file for heap identifier values.</p>
             </td>
             <td><p>The specific heap from which buffers are allocated.
 See above in this file for heap identifier values.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1931,41 +2044,47 @@ See above in this file for heap identifier values.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferUsage.none">
             <td><code>none</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferUsage.cpu">
             <td><code>cpu</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferUsage.vulkan">
             <td><code>vulkan</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferUsage.display">
             <td><code>display</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferUsage.video">
             <td><code>video</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1975,41 +2094,47 @@ See above in this file for heap identifier values.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferUsage.none">
             <td><code>none</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferUsage.cpu">
             <td><code>cpu</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferUsage.vulkan">
             <td><code>vulkan</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferUsage.display">
             <td><code>display</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferUsage.video">
             <td><code>video</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2022,13 +2147,15 @@ Simple color spaces need only a type.
 Parametric color spaces may require additional properties.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorSpace.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#ColorSpaceType'>ColorSpaceType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2041,19 +2168,22 @@ Simple color spaces need only a type.
 Parametric color spaces may require additional properties.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorSpace.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#ColorSpaceType'>ColorSpaceType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### FormatModifier  {#FormatModifier data-text="FormatModifier"}
 *Defined in [fuchsia.sysmem/format_modifier.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=7)*
+
 
 
 
@@ -2067,6 +2197,7 @@ Parametric color spaces may require additional properties.</p>
 enum.  The lower 56 bits are vendor-defined.</p>
 <p>This field and the values that go in this field are defined this way for
 compatibility reasons.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -2077,6 +2208,7 @@ compatibility reasons.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FormatModifier.value">
             <td><code>value</code></td>
@@ -2087,6 +2219,7 @@ compatibility reasons.</p>
 enum.  The lower 56 bits are vendor-defined.</p>
 <p>This field and the values that go in this field are defined this way for
 compatibility reasons.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -2098,6 +2231,7 @@ compatibility reasons.</p>
 <p>Describes how an image is represented.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormat.width">
             <td><code>width</code></td>
@@ -2105,6 +2239,7 @@ compatibility reasons.</p>
                 <code>uint32</code>
             </td>
             <td><p>Row width in pixels.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat.height">
@@ -2113,6 +2248,7 @@ compatibility reasons.</p>
                 <code>uint32</code>
             </td>
             <td><p>Number of rows.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat.layers">
@@ -2122,6 +2258,7 @@ compatibility reasons.</p>
             </td>
             <td><p>Number of layers within a multi-layered image.
 Defaults to 1 if not specified.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageFormat.pixel_format">
@@ -2130,6 +2267,7 @@ Defaults to 1 if not specified.</p>
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
             </td>
             <td><p>Pixel format.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat.color_space">
@@ -2138,6 +2276,7 @@ Defaults to 1 if not specified.</p>
                 <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
             </td>
             <td><p>Color space.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat.planes">
@@ -2145,7 +2284,8 @@ Defaults to 1 if not specified.</p>
             <td>
                 <code>[4]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2156,6 +2296,7 @@ Defaults to 1 if not specified.</p>
 <p>Describes how an image is represented.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormat.width">
             <td><code>width</code></td>
@@ -2163,6 +2304,7 @@ Defaults to 1 if not specified.</p>
                 <code>uint32</code>
             </td>
             <td><p>Row width in pixels.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat.height">
@@ -2171,6 +2313,7 @@ Defaults to 1 if not specified.</p>
                 <code>uint32</code>
             </td>
             <td><p>Number of rows.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat.layers">
@@ -2180,6 +2323,7 @@ Defaults to 1 if not specified.</p>
             </td>
             <td><p>Number of layers within a multi-layered image.
 Defaults to 1 if not specified.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageFormat.pixel_format">
@@ -2188,6 +2332,7 @@ Defaults to 1 if not specified.</p>
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
             </td>
             <td><p>Pixel format.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat.color_space">
@@ -2196,6 +2341,7 @@ Defaults to 1 if not specified.</p>
                 <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
             </td>
             <td><p>Color space.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat.planes">
@@ -2203,7 +2349,8 @@ Defaults to 1 if not specified.</p>
             <td>
                 <code>[4]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2214,6 +2361,7 @@ Defaults to 1 if not specified.</p>
 <p>Describes constraints on layout of image data in buffers.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormatConstraints.pixel_format">
             <td><code>pixel_format</code></td>
@@ -2226,6 +2374,7 @@ which case that participant can use a list of ImageFormatConstraints
 with an entry per PixelFormat.  It's not uncommon for the other fields
 of ImageFormatConstraints to vary by PixelFormat - for example for a
 linear format to support smaller max size than a tiled format.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.color_spaces_count">
@@ -2235,6 +2384,7 @@ linear format to support smaller max size than a tiled format.</p>
             </td>
             <td><p>Empty is an error.  Redundant entries are an error.  Arbitrary ordering
 is not an error.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.color_space">
@@ -2242,7 +2392,8 @@ is not an error.</p>
             <td>
                 <code>[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.min_coded_width">
             <td><code>min_coded_width</code></td>
@@ -2257,6 +2408,7 @@ coded_width specified by the stream.  While min_coded_width aggregates
 by taking the max, required_min_coded_width aggregates by taking the
 min.</p>
 <p>See also required_min_coded_width.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.max_coded_width">
@@ -2268,6 +2420,7 @@ min.</p>
 (directly or via sub-participants) to the maximum width that can be
 composited.
 0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.min_coded_height">
@@ -2277,6 +2430,7 @@ composited.
             </td>
             <td><p>Minimum height in pixels.  For example a video decoder participant may
 set this field to the coded_height specified by a stream.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.max_coded_height">
@@ -2288,6 +2442,7 @@ set this field to the coded_height specified by a stream.</p>
 (directly or via sub-participants) to the maximum height that can be
 composited.
 0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.min_bytes_per_row">
@@ -2296,6 +2451,7 @@ composited.
                 <code>uint32</code>
             </td>
             <td><p>Must be &gt;= the value implied by min_coded_width for plane 0.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.max_bytes_per_row">
@@ -2305,6 +2461,7 @@ composited.
             </td>
             <td><p>Must be &gt;= the value implied by max_coded_width for plane 0.
 0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.max_coded_width_times_coded_height">
@@ -2316,6 +2473,7 @@ composited.
 BufferSettings.size_bytes, and can also be enforced directly via this
 field.
 0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>4294967295</td>
         </tr><tr id="ImageFormatConstraints.layers">
@@ -2325,6 +2483,7 @@ field.
             </td>
             <td><p>Number of layers within a multi-layered image.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageFormatConstraints.coded_width_divisor">
@@ -2334,6 +2493,7 @@ field.
             </td>
             <td><p>coded_width % width_divisor must be 0.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageFormatConstraints.coded_height_divisor">
@@ -2343,6 +2503,7 @@ field.
             </td>
             <td><p>coded_height % height_divisor must be 0.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageFormatConstraints.bytes_per_row_divisor">
@@ -2352,6 +2513,7 @@ field.
             </td>
             <td><p>bytes_per_row % bytes_per_row_divisor must be 0.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageFormatConstraints.start_offset_divisor">
@@ -2361,6 +2523,7 @@ field.
             </td>
             <td><p>vmo_usable_start % start_offset_divisor must be 0.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageFormatConstraints.display_width_divisor">
@@ -2370,6 +2533,7 @@ field.
             </td>
             <td><p>display_width % display_width_divisor must be 0.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageFormatConstraints.display_height_divisor">
@@ -2379,6 +2543,7 @@ field.
             </td>
             <td><p>display_height % display_height_divisor must be 0.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageFormatConstraints.required_min_coded_width">
@@ -2414,6 +2579,7 @@ required_max_coded_width * required_max_coded_height.</p>
 that can (optionally) also handle 90 degree rotated version of the max
 dimensions / alternate required bounds for another main aspect ratio.
 0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.required_max_coded_width">
@@ -2421,7 +2587,8 @@ dimensions / alternate required bounds for another main aspect ratio.
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.required_min_coded_height">
             <td><code>required_min_coded_height</code></td>
@@ -2429,6 +2596,7 @@ dimensions / alternate required bounds for another main aspect ratio.
                 <code>uint32</code>
             </td>
             <td><p>0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.required_max_coded_height">
@@ -2436,7 +2604,8 @@ dimensions / alternate required bounds for another main aspect ratio.
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.required_min_bytes_per_row">
             <td><code>required_min_bytes_per_row</code></td>
@@ -2444,6 +2613,7 @@ dimensions / alternate required bounds for another main aspect ratio.
                 <code>uint32</code>
             </td>
             <td><p>0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.required_max_bytes_per_row">
@@ -2451,7 +2621,8 @@ dimensions / alternate required bounds for another main aspect ratio.
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2462,6 +2633,7 @@ dimensions / alternate required bounds for another main aspect ratio.
 <p>Describes constraints on layout of image data in buffers.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormatConstraints.pixel_format">
             <td><code>pixel_format</code></td>
@@ -2474,6 +2646,7 @@ which case that participant can use a list of ImageFormatConstraints
 with an entry per PixelFormat.  It's not uncommon for the other fields
 of ImageFormatConstraints to vary by PixelFormat - for example for a
 linear format to support smaller max size than a tiled format.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.color_spaces_count">
@@ -2483,6 +2656,7 @@ linear format to support smaller max size than a tiled format.</p>
             </td>
             <td><p>Empty is an error.  Redundant entries are an error.  Arbitrary ordering
 is not an error.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.color_space">
@@ -2490,7 +2664,8 @@ is not an error.</p>
             <td>
                 <code>[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.min_coded_width">
             <td><code>min_coded_width</code></td>
@@ -2505,6 +2680,7 @@ coded_width specified by the stream.  While min_coded_width aggregates
 by taking the max, required_min_coded_width aggregates by taking the
 min.</p>
 <p>See also required_min_coded_width.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.max_coded_width">
@@ -2516,6 +2692,7 @@ min.</p>
 (directly or via sub-participants) to the maximum width that can be
 composited.
 0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.min_coded_height">
@@ -2525,6 +2702,7 @@ composited.
             </td>
             <td><p>Minimum height in pixels.  For example a video decoder participant may
 set this field to the coded_height specified by a stream.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.max_coded_height">
@@ -2536,6 +2714,7 @@ set this field to the coded_height specified by a stream.</p>
 (directly or via sub-participants) to the maximum height that can be
 composited.
 0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.min_bytes_per_row">
@@ -2544,6 +2723,7 @@ composited.
                 <code>uint32</code>
             </td>
             <td><p>Must be &gt;= the value implied by min_coded_width for plane 0.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.max_bytes_per_row">
@@ -2553,6 +2733,7 @@ composited.
             </td>
             <td><p>Must be &gt;= the value implied by max_coded_width for plane 0.
 0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.max_coded_width_times_coded_height">
@@ -2564,6 +2745,7 @@ composited.
 BufferSettings.size_bytes, and can also be enforced directly via this
 field.
 0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>4294967295</td>
         </tr><tr id="ImageFormatConstraints.layers">
@@ -2573,6 +2755,7 @@ field.
             </td>
             <td><p>Number of layers within a multi-layered image.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageFormatConstraints.coded_width_divisor">
@@ -2582,6 +2765,7 @@ field.
             </td>
             <td><p>coded_width % width_divisor must be 0.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageFormatConstraints.coded_height_divisor">
@@ -2591,6 +2775,7 @@ field.
             </td>
             <td><p>coded_height % height_divisor must be 0.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageFormatConstraints.bytes_per_row_divisor">
@@ -2600,6 +2785,7 @@ field.
             </td>
             <td><p>bytes_per_row % bytes_per_row_divisor must be 0.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageFormatConstraints.start_offset_divisor">
@@ -2609,6 +2795,7 @@ field.
             </td>
             <td><p>vmo_usable_start % start_offset_divisor must be 0.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageFormatConstraints.display_width_divisor">
@@ -2618,6 +2805,7 @@ field.
             </td>
             <td><p>display_width % display_width_divisor must be 0.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageFormatConstraints.display_height_divisor">
@@ -2627,6 +2815,7 @@ field.
             </td>
             <td><p>display_height % display_height_divisor must be 0.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageFormatConstraints.required_min_coded_width">
@@ -2662,6 +2851,7 @@ required_max_coded_width * required_max_coded_height.</p>
 that can (optionally) also handle 90 degree rotated version of the max
 dimensions / alternate required bounds for another main aspect ratio.
 0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.required_max_coded_width">
@@ -2669,7 +2859,8 @@ dimensions / alternate required bounds for another main aspect ratio.
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.required_min_coded_height">
             <td><code>required_min_coded_height</code></td>
@@ -2677,6 +2868,7 @@ dimensions / alternate required bounds for another main aspect ratio.
                 <code>uint32</code>
             </td>
             <td><p>0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.required_max_coded_height">
@@ -2684,7 +2876,8 @@ dimensions / alternate required bounds for another main aspect ratio.
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.required_min_bytes_per_row">
             <td><code>required_min_bytes_per_row</code></td>
@@ -2692,6 +2885,7 @@ dimensions / alternate required bounds for another main aspect ratio.
                 <code>uint32</code>
             </td>
             <td><p>0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormatConstraints.required_max_bytes_per_row">
@@ -2699,7 +2893,8 @@ dimensions / alternate required bounds for another main aspect ratio.
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2710,6 +2905,7 @@ dimensions / alternate required bounds for another main aspect ratio.
 <p>Describes how an image is represented.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormat_2.pixel_format">
             <td><code>pixel_format</code></td>
@@ -2717,6 +2913,7 @@ dimensions / alternate required bounds for another main aspect ratio.
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
             </td>
             <td><p>Pixel format.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat_2.coded_width">
@@ -2726,6 +2923,7 @@ dimensions / alternate required bounds for another main aspect ratio.
             </td>
             <td><p>Row width in pixels that exist in the buffer.  Must be &gt;= display_width.
 Can be &lt; the width implied by stride_bytes.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat_2.coded_height">
@@ -2734,6 +2932,7 @@ Can be &lt; the width implied by stride_bytes.</p>
                 <code>uint32</code>
             </td>
             <td><p>Number of rows.  Must be &gt;= display_height.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat_2.bytes_per_row">
@@ -2741,7 +2940,8 @@ Can be &lt; the width implied by stride_bytes.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ImageFormat_2.display_width">
             <td><code>display_width</code></td>
@@ -2750,6 +2950,7 @@ Can be &lt; the width implied by stride_bytes.</p>
             </td>
             <td><p>Row width in pixels that are to be displayed.  This can be &lt;=
 coded_width.  Any cropping occurs on the right of the image (not left).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat_2.display_height">
@@ -2759,6 +2960,7 @@ coded_width.  Any cropping occurs on the right of the image (not left).</p>
             </td>
             <td><p>Number of rows to be displayed.  This can be &lt;= coded_height, with any
 cropping on the bottom (not top).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat_2.layers">
@@ -2767,6 +2969,7 @@ cropping on the bottom (not top).</p>
                 <code>uint32</code>
             </td>
             <td><p>Number of layers within a multi-layered image.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageFormat_2.color_space">
@@ -2775,6 +2978,7 @@ cropping on the bottom (not top).</p>
                 <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
             </td>
             <td><p>Color space.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat_2.has_pixel_aspect_ratio">
@@ -2792,6 +2996,7 @@ both by GCF) if necessary.</p>
 <p>When has_pixel_aspect_ratio == false, the pixel_aspect_ratio is unknown.
 A default of 1:1 can be appropriate in some cases, but as always, a
 consumer may determine the actual pixel_aspect_ratio by OOB means.</p>
+
 </td>
             <td>false</td>
         </tr><tr id="ImageFormat_2.pixel_aspect_ratio_width">
@@ -2799,14 +3004,16 @@ consumer may determine the actual pixel_aspect_ratio by OOB means.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>1</td>
         </tr><tr id="ImageFormat_2.pixel_aspect_ratio_height">
             <td><code>pixel_aspect_ratio_height</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>1</td>
         </tr>
 </table>
@@ -2817,6 +3024,7 @@ consumer may determine the actual pixel_aspect_ratio by OOB means.</p>
 <p>Describes how an image is represented.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormat_2.pixel_format">
             <td><code>pixel_format</code></td>
@@ -2824,6 +3032,7 @@ consumer may determine the actual pixel_aspect_ratio by OOB means.</p>
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
             </td>
             <td><p>Pixel format.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat_2.coded_width">
@@ -2833,6 +3042,7 @@ consumer may determine the actual pixel_aspect_ratio by OOB means.</p>
             </td>
             <td><p>Row width in pixels that exist in the buffer.  Must be &gt;= display_width.
 Can be &lt; the width implied by stride_bytes.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat_2.coded_height">
@@ -2841,6 +3051,7 @@ Can be &lt; the width implied by stride_bytes.</p>
                 <code>uint32</code>
             </td>
             <td><p>Number of rows.  Must be &gt;= display_height.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat_2.bytes_per_row">
@@ -2848,7 +3059,8 @@ Can be &lt; the width implied by stride_bytes.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ImageFormat_2.display_width">
             <td><code>display_width</code></td>
@@ -2857,6 +3069,7 @@ Can be &lt; the width implied by stride_bytes.</p>
             </td>
             <td><p>Row width in pixels that are to be displayed.  This can be &lt;=
 coded_width.  Any cropping occurs on the right of the image (not left).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat_2.display_height">
@@ -2866,6 +3079,7 @@ coded_width.  Any cropping occurs on the right of the image (not left).</p>
             </td>
             <td><p>Number of rows to be displayed.  This can be &lt;= coded_height, with any
 cropping on the bottom (not top).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat_2.layers">
@@ -2874,6 +3088,7 @@ cropping on the bottom (not top).</p>
                 <code>uint32</code>
             </td>
             <td><p>Number of layers within a multi-layered image.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageFormat_2.color_space">
@@ -2882,6 +3097,7 @@ cropping on the bottom (not top).</p>
                 <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
             </td>
             <td><p>Color space.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageFormat_2.has_pixel_aspect_ratio">
@@ -2899,6 +3115,7 @@ both by GCF) if necessary.</p>
 <p>When has_pixel_aspect_ratio == false, the pixel_aspect_ratio is unknown.
 A default of 1:1 can be appropriate in some cases, but as always, a
 consumer may determine the actual pixel_aspect_ratio by OOB means.</p>
+
 </td>
             <td>false</td>
         </tr><tr id="ImageFormat_2.pixel_aspect_ratio_width">
@@ -2906,20 +3123,23 @@ consumer may determine the actual pixel_aspect_ratio by OOB means.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>1</td>
         </tr><tr id="ImageFormat_2.pixel_aspect_ratio_height">
             <td><code>pixel_aspect_ratio_height</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>1</td>
         </tr>
 </table>
 
 ### ImagePlane  {#ImagePlane data-text="ImagePlane"}
 *Defined in [fuchsia.sysmem/image_formats_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/image_formats_deprecated.fidl;l=30)*
+
 
 
 
@@ -2930,6 +3150,7 @@ consumer may determine the actual pixel_aspect_ratio by OOB means.</p>
                 <code>uint32</code>
             </td>
             <td><p>Byte offset of the start of the plane from the beginning of the image.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImagePlane.bytes_per_row">
@@ -2939,6 +3160,7 @@ consumer may determine the actual pixel_aspect_ratio by OOB means.</p>
             </td>
             <td><p>Stride in bytes per row.
 Only meaningful for linear buffer formats.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -2949,6 +3171,7 @@ Only meaningful for linear buffer formats.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImagePlane.byte_offset">
             <td><code>byte_offset</code></td>
@@ -2956,6 +3179,7 @@ Only meaningful for linear buffer formats.</p>
                 <code>uint32</code>
             </td>
             <td><p>Byte offset of the start of the plane from the beginning of the image.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImagePlane.bytes_per_row">
@@ -2965,6 +3189,7 @@ Only meaningful for linear buffer formats.</p>
             </td>
             <td><p>Stride in bytes per row.
 Only meaningful for linear buffer formats.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -2976,6 +3201,7 @@ Only meaningful for linear buffer formats.</p>
 <p>Describes constraints for allocating images of some desired form.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageSpec.min_width">
             <td><code>min_width</code></td>
@@ -2983,6 +3209,7 @@ Only meaningful for linear buffer formats.</p>
                 <code>uint32</code>
             </td>
             <td><p>Minimum width in pixels.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageSpec.min_height">
@@ -2991,6 +3218,7 @@ Only meaningful for linear buffer formats.</p>
                 <code>uint32</code>
             </td>
             <td><p>Minimum height in pixels.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageSpec.layers">
@@ -3000,6 +3228,7 @@ Only meaningful for linear buffer formats.</p>
             </td>
             <td><p>Number of layers within a multi-layered image.
 Defaults to 1 if not specified.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageSpec.pixel_format">
@@ -3008,6 +3237,7 @@ Defaults to 1 if not specified.</p>
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
             </td>
             <td><p>Pixel format.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageSpec.color_space">
@@ -3016,6 +3246,7 @@ Defaults to 1 if not specified.</p>
                 <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
             </td>
             <td><p>Color space.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -3027,6 +3258,7 @@ Defaults to 1 if not specified.</p>
 <p>Describes constraints for allocating images of some desired form.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageSpec.min_width">
             <td><code>min_width</code></td>
@@ -3034,6 +3266,7 @@ Defaults to 1 if not specified.</p>
                 <code>uint32</code>
             </td>
             <td><p>Minimum width in pixels.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageSpec.min_height">
@@ -3042,6 +3275,7 @@ Defaults to 1 if not specified.</p>
                 <code>uint32</code>
             </td>
             <td><p>Minimum height in pixels.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageSpec.layers">
@@ -3051,6 +3285,7 @@ Defaults to 1 if not specified.</p>
             </td>
             <td><p>Number of layers within a multi-layered image.
 Defaults to 1 if not specified.</p>
+
 </td>
             <td>1</td>
         </tr><tr id="ImageSpec.pixel_format">
@@ -3059,6 +3294,7 @@ Defaults to 1 if not specified.</p>
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
             </td>
             <td><p>Pixel format.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageSpec.color_space">
@@ -3067,6 +3303,7 @@ Defaults to 1 if not specified.</p>
                 <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
             </td>
             <td><p>Color space.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -3077,6 +3314,7 @@ Defaults to 1 if not specified.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PhysicalSecureHeap.heap">
             <td><code>heap</code></td>
@@ -3084,6 +3322,7 @@ Defaults to 1 if not specified.</p>
                 <code><a class='link' href='#HeapType'>HeapType</a></code>
             </td>
             <td><p>This must be a HeapType that is secure/protected.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PhysicalSecureHeap.physical_address">
@@ -3092,6 +3331,7 @@ Defaults to 1 if not specified.</p>
                 <code>uint64</code>
             </td>
             <td><p>Must be at least PAGE_SIZE aligned.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PhysicalSecureHeap.size_bytes">
@@ -3100,6 +3340,7 @@ Defaults to 1 if not specified.</p>
                 <code>uint64</code>
             </td>
             <td><p>Must be at least PAGE_SIZE aligned.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -3110,6 +3351,7 @@ Defaults to 1 if not specified.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PhysicalSecureHeaps.heaps_count">
             <td><code>heaps_count</code></td>
@@ -3117,6 +3359,7 @@ Defaults to 1 if not specified.</p>
                 <code>uint32</code>
             </td>
             <td><p>Must be &lt;= MAX_HEAPS_COUNT.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PhysicalSecureHeaps.heaps">
@@ -3125,6 +3368,7 @@ Defaults to 1 if not specified.</p>
                 <code>[32]</code>
             </td>
             <td><p>Only the first heaps_count are meaningful.  The rest are ignored.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -3138,13 +3382,15 @@ Simple formats need only a type.
 Parametric pixel formats may require additional properties.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PixelFormat.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#PixelFormatType'>PixelFormatType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PixelFormat.has_format_modifier">
             <td><code>has_format_modifier</code></td>
@@ -3153,6 +3399,7 @@ Parametric pixel formats may require additional properties.</p>
             </td>
             <td><p>This bool effectively makes format_modifier optional, to satisfy
 'ForDeprecatedCBindings', to satisfy &quot;FIDL Simple C Bindings&quot;.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PixelFormat.format_modifier">
@@ -3160,7 +3407,8 @@ Parametric pixel formats may require additional properties.</p>
             <td>
                 <code><a class='link' href='#FormatModifier'>FormatModifier</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3173,13 +3421,15 @@ Simple formats need only a type.
 Parametric pixel formats may require additional properties.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PixelFormat.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#PixelFormatType'>PixelFormatType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PixelFormat.has_format_modifier">
             <td><code>has_format_modifier</code></td>
@@ -3188,6 +3438,7 @@ Parametric pixel formats may require additional properties.</p>
             </td>
             <td><p>This bool effectively makes format_modifier optional, to satisfy
 'ForDeprecatedCBindings', to satisify &quot;FIDL Simple C Bindings&quot;.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PixelFormat.format_modifier">
@@ -3195,7 +3446,8 @@ Parametric pixel formats may require additional properties.</p>
             <td>
                 <code><a class='link' href='#FormatModifier'>FormatModifier</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3205,19 +3457,22 @@ Parametric pixel formats may require additional properties.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SecureMem_GetPhysicalSecureHeaps_Response.heaps">
             <td><code>heaps</code></td>
             <td>
                 <code><a class='link' href='#PhysicalSecureHeaps'>PhysicalSecureHeaps</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### SecureMem_SetPhysicalSecureHeaps_Response  {#SecureMem_SetPhysicalSecureHeaps_Response data-text="SecureMem_SetPhysicalSecureHeaps_Response"}
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=88)*
+
 
 
 
@@ -3230,20 +3485,23 @@ Parametric pixel formats may require additional properties.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleBufferInfo.settings">
             <td><code>settings</code></td>
             <td>
                 <code><a class='link' href='#SingleBufferSettings'>SingleBufferSettings</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SingleBufferInfo.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='#VmoBuffer'>VmoBuffer</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3253,20 +3511,23 @@ Parametric pixel formats may require additional properties.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleBufferInfo.settings">
             <td><code>settings</code></td>
             <td>
                 <code><a class='link' href='#SingleBufferSettings'>SingleBufferSettings</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SingleBufferInfo.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='#VmoBuffer'>VmoBuffer</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3281,13 +3542,15 @@ buffer's settings are delivered via OnSingleBufferAllocated() using this
 struct:</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleBufferSettings.buffer_settings">
             <td><code>buffer_settings</code></td>
             <td>
                 <code><a class='link' href='#BufferMemorySettings'>BufferMemorySettings</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SingleBufferSettings.has_image_format_constraints">
             <td><code>has_image_format_constraints</code></td>
@@ -3299,6 +3562,7 @@ this field set.  Buffers holding data that is uncompressed image data
 <em>may</em> have this field set.</p>
 <p>At least for now, changing the PixelFormat requires re-allocating
 buffers.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SingleBufferSettings.image_format_constraints">
@@ -3306,7 +3570,8 @@ buffers.</p>
             <td>
                 <code><a class='link' href='#ImageFormatConstraints'>ImageFormatConstraints</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3321,13 +3586,15 @@ buffer's settings are delivered via OnSingleBufferAllocated() using this
 struct:</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleBufferSettings.buffer_settings">
             <td><code>buffer_settings</code></td>
             <td>
                 <code><a class='link' href='#BufferMemorySettings'>BufferMemorySettings</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SingleBufferSettings.has_image_format_constraints">
             <td><code>has_image_format_constraints</code></td>
@@ -3339,6 +3606,7 @@ this field set.  Buffers holding data that is uncompressed image data
 <em>may</em> have this field set.</p>
 <p>At least for now, changing the PixelFormat requires re-allocating
 buffers.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SingleBufferSettings.image_format_constraints">
@@ -3346,7 +3614,8 @@ buffers.</p>
             <td>
                 <code><a class='link' href='#ImageFormatConstraints'>ImageFormatConstraints</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3356,40 +3625,46 @@ buffers.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SysmemMetadata.vid">
             <td><code>vid</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SysmemMetadata.pid">
             <td><code>pid</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SysmemMetadata.protected_memory_size">
             <td><code>protected_memory_size</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SysmemMetadata.contiguous_memory_size">
             <td><code>contiguous_memory_size</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### VmoBuffer [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VmoBuffer data-text="VmoBuffer"}
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=147)*
+
 
 
 
@@ -3403,6 +3678,7 @@ buffers.</p>
 buffer_lifetime_ordinal), but each vmo handle must be a separate handle.</p>
 <p>The vmo field can be 0 if this is a VmoBuffer in BufferCollectionInfo_2
 that's at or beyond BufferCollectionInfo_2.buffer_count.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="VmoBuffer.vmo_usable_start">
@@ -3413,6 +3689,7 @@ that's at or beyond BufferCollectionInfo_2.buffer_count.</p>
             <td><p>Offset within the VMO of the first usable byte.  Must be &lt; the VMO's
 size in bytes, and leave sufficient room for
 BufferMemorySettings.size_bytes before the end of the VMO.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -3423,6 +3700,7 @@ BufferMemorySettings.size_bytes before the end of the VMO.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VmoBuffer.vmo">
             <td><code>vmo</code></td>
@@ -3433,6 +3711,7 @@ BufferMemorySettings.size_bytes before the end of the VMO.</p>
 buffer_lifetime_ordinal), but each vmo handle must be a separate handle.</p>
 <p>The vmo field can be 0 if this is a VmoBuffer in BufferCollectionInfo_2
 that's at or beyond BufferCollectionInfo_2.buffer_count.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="VmoBuffer.vmo_usable_start">
@@ -3443,6 +3722,7 @@ that's at or beyond BufferCollectionInfo_2.buffer_count.</p>
             <td><p>Offset within the VMO of the first usable byte.  Must be &lt; the VMO's
 size in bytes, and leave sufficient room for
 BufferMemorySettings.size_bytes before the end of the VMO.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -3466,19 +3746,23 @@ even if it's possible to cause a device (physical or virtual) to copy the
 data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CoherencyDomain.CPU">
             <td><code>CPU</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CoherencyDomain.RAM">
             <td><code>RAM</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CoherencyDomain.INACCESSIBLE">
             <td><code>INACCESSIBLE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### CoherencyDomain [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CoherencyDomain}
@@ -3495,19 +3779,23 @@ even if it's possible to cause a device (physical or virtual) to copy the
 data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CoherencyDomain.CPU">
             <td><code>CPU</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CoherencyDomain.RAM">
             <td><code>RAM</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CoherencyDomain.INACCESSIBLE">
             <td><code>INACCESSIBLE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ColorSpaceType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ColorSpaceType}
@@ -3539,51 +3827,61 @@ allocate (intentionally, to strongly discourage specifying
 insufficiently-defined combos).</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorSpaceType.INVALID">
             <td><code>INVALID</code></td>
             <td><code>0</code></td>
             <td><p>Not a valid color space type.</p>
+
 </td>
         </tr><tr id="ColorSpaceType.SRGB">
             <td><code>SRGB</code></td>
             <td><code>1</code></td>
             <td><p>sRGB</p>
+
 </td>
         </tr><tr id="ColorSpaceType.REC601_NTSC">
             <td><code>REC601_NTSC</code></td>
             <td><code>2</code></td>
             <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, narrow</p>
+
 </td>
         </tr><tr id="ColorSpaceType.REC601_NTSC_FULL_RANGE">
             <td><code>REC601_NTSC_FULL_RANGE</code></td>
             <td><code>3</code></td>
             <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, wide</p>
+
 </td>
         </tr><tr id="ColorSpaceType.REC601_PAL">
             <td><code>REC601_PAL</code></td>
             <td><code>4</code></td>
             <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, narrow</p>
+
 </td>
         </tr><tr id="ColorSpaceType.REC601_PAL_FULL_RANGE">
             <td><code>REC601_PAL_FULL_RANGE</code></td>
             <td><code>5</code></td>
             <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, wide</p>
+
 </td>
         </tr><tr id="ColorSpaceType.REC709">
             <td><code>REC709</code></td>
             <td><code>6</code></td>
             <td><p>709 YCbCr (not RGB)</p>
+
 </td>
         </tr><tr id="ColorSpaceType.REC2020">
             <td><code>REC2020</code></td>
             <td><code>7</code></td>
             <td><p>2020 YCbCr (not RGB, not YcCbcCrc)</p>
+
 </td>
         </tr><tr id="ColorSpaceType.REC2100">
             <td><code>REC2100</code></td>
             <td><code>8</code></td>
             <td><p>2100 YCbCr (not RGB, not ICtCp)</p>
+
 </td>
         </tr></table>
 
@@ -3616,51 +3914,61 @@ allocate (intentionally, to strongly discourage specifying
 insufficiently-defined combos).</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorSpaceType.INVALID">
             <td><code>INVALID</code></td>
             <td><code>0</code></td>
             <td><p>Not a valid color space type.</p>
+
 </td>
         </tr><tr id="ColorSpaceType.SRGB">
             <td><code>SRGB</code></td>
             <td><code>1</code></td>
             <td><p>sRGB</p>
+
 </td>
         </tr><tr id="ColorSpaceType.REC601_NTSC">
             <td><code>REC601_NTSC</code></td>
             <td><code>2</code></td>
             <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, narrow</p>
+
 </td>
         </tr><tr id="ColorSpaceType.REC601_NTSC_FULL_RANGE">
             <td><code>REC601_NTSC_FULL_RANGE</code></td>
             <td><code>3</code></td>
             <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, wide</p>
+
 </td>
         </tr><tr id="ColorSpaceType.REC601_PAL">
             <td><code>REC601_PAL</code></td>
             <td><code>4</code></td>
             <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, narrow</p>
+
 </td>
         </tr><tr id="ColorSpaceType.REC601_PAL_FULL_RANGE">
             <td><code>REC601_PAL_FULL_RANGE</code></td>
             <td><code>5</code></td>
             <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, wide</p>
+
 </td>
         </tr><tr id="ColorSpaceType.REC709">
             <td><code>REC709</code></td>
             <td><code>6</code></td>
             <td><p>709 YCbCr (not RGB)</p>
+
 </td>
         </tr><tr id="ColorSpaceType.REC2020">
             <td><code>REC2020</code></td>
             <td><code>7</code></td>
             <td><p>2020 YCbCr (not RGB, not YcCbcCrc)</p>
+
 </td>
         </tr><tr id="ColorSpaceType.REC2100">
             <td><code>REC2100</code></td>
             <td><code>8</code></td>
             <td><p>2100 YCbCr (not RGB, not ICtCp)</p>
+
 </td>
         </tr></table>
 
@@ -3674,30 +3982,36 @@ Device specific types should have bit 60 set. Top order bit is reserved
 and should not be set.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HeapType.SYSTEM_RAM">
             <td><code>SYSTEM_RAM</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="HeapType.AMLOGIC_SECURE">
             <td><code>AMLOGIC_SECURE</code></td>
             <td><code>1152921504606912512</code></td>
             <td><p>Heap used for amlogic protected memory.</p>
+
 </td>
         </tr><tr id="HeapType.AMLOGIC_SECURE_VDEC">
             <td><code>AMLOGIC_SECURE_VDEC</code></td>
             <td><code>1152921504606912513</code></td>
             <td><p>Heap used for amlogic protected memory between decrypt and video decode.</p>
+
 </td>
         </tr><tr id="HeapType.GOLDFISH_DEVICE_LOCAL">
             <td><code>GOLDFISH_DEVICE_LOCAL</code></td>
             <td><code>1152921504606978048</code></td>
             <td><p>Heap used by goldfish vulkan for device-local memory.</p>
+
 </td>
         </tr><tr id="HeapType.GOLDFISH_HOST_VISIBLE">
             <td><code>GOLDFISH_HOST_VISIBLE</code></td>
             <td><code>1152921504606978049</code></td>
             <td><p>Heap used by goldfish vulkan for host-visible memory.</p>
+
 </td>
         </tr></table>
 
@@ -3711,30 +4025,36 @@ Device specific types should have bit 60 set. Top order bit is reserved
 and should not be set.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HeapType.SYSTEM_RAM">
             <td><code>SYSTEM_RAM</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="HeapType.AMLOGIC_SECURE">
             <td><code>AMLOGIC_SECURE</code></td>
             <td><code>1152921504606912512</code></td>
             <td><p>Heap used for amlogic protected memory.</p>
+
 </td>
         </tr><tr id="HeapType.AMLOGIC_SECURE_VDEC">
             <td><code>AMLOGIC_SECURE_VDEC</code></td>
             <td><code>1152921504606912513</code></td>
             <td><p>Heap used for amlogic protected memory between decrypt and video decode.</p>
+
 </td>
         </tr><tr id="HeapType.GOLDFISH_DEVICE_LOCAL">
             <td><code>GOLDFISH_DEVICE_LOCAL</code></td>
             <td><code>1152921504606978048</code></td>
             <td><p>Heap used by goldfish vulkan for device-local memory.</p>
+
 </td>
         </tr><tr id="HeapType.GOLDFISH_HOST_VISIBLE">
             <td><code>GOLDFISH_HOST_VISIBLE</code></td>
             <td><code>1152921504606978049</code></td>
             <td><p>Heap used by goldfish vulkan for host-visible memory.</p>
+
 </td>
         </tr></table>
 
@@ -3750,17 +4070,20 @@ contained within (in contrast with Vulkan).</p>
 <p>This should be kept in sync with fuchsia.sysmem2.PixelFormatType.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PixelFormatType.INVALID">
             <td><code>INVALID</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PixelFormatType.R8G8B8A8">
             <td><code>R8G8B8A8</code></td>
             <td><code>1</code></td>
             <td><p>RGB only, 8 bits per each of R/G/B/A sample
 Compatible with VK_FORMAT_R8G8B8A8_UNORM.
 Compatible with ZX_PIXEL_FORMAT_ABGR_8888 and ZX_PIXEL_FORMAT_BGR_x8888.</p>
+
 </td>
         </tr><tr id="PixelFormatType.BGRA32">
             <td><code>BGRA32</code></td>
@@ -3768,18 +4091,21 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_8888 and ZX_PIXEL_FORMAT_BGR_x8888.</p>
             <td><p>32bpp BGRA, 1 plane.  RGB only, 8 bits per each of B/G/R/A sample.
 Compatible with VK_FORMAT_B8G8R8A8_UNORM.
 Compatible with ZX_PIXEL_FORMAT_RGB_x888 and ZX_PIXEL_FORMAT_ARGB_8888.</p>
+
 </td>
         </tr><tr id="PixelFormatType.I420">
             <td><code>I420</code></td>
             <td><code>102</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8_B8_R8_3PLANE_420_UNORM.</p>
+
 </td>
         </tr><tr id="PixelFormatType.M420">
             <td><code>M420</code></td>
             <td><code>103</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Not compatible with any vulkan format.</p>
+
 </td>
         </tr><tr id="PixelFormatType.NV12">
             <td><code>NV12</code></td>
@@ -3787,22 +4113,26 @@ Not compatible with any vulkan format.</p>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8_B8R8_2PLANE_420_UNORM.
 Compatible with ZX_PIXEL_FORMAT_NV12.</p>
+
 </td>
         </tr><tr id="PixelFormatType.YUY2">
             <td><code>YUY2</code></td>
             <td><code>105</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8B8G8R8_422_UNORM.</p>
+
 </td>
         </tr><tr id="PixelFormatType.MJPEG">
             <td><code>MJPEG</code></td>
             <td><code>106</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PixelFormatType.YV12">
             <td><code>YV12</code></td>
             <td><code>107</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8_B8_R8_3PLANE_420_UNORM with B and R swizzled.</p>
+
 </td>
         </tr><tr id="PixelFormatType.BGR24">
             <td><code>BGR24</code></td>
@@ -3810,6 +4140,7 @@ Compatible with VK_FORMAT_G8_B8_R8_3PLANE_420_UNORM with B and R swizzled.</p>
             <td><p>24bpp BGR, 1 plane. RGB only, 8 bits per each of B/G/R sample
 Compatible with VK_FORMAT_B8G8R8_UNORM.
 Compatible with ZX_PIXEL_FORMAT_RGB_888.</p>
+
 </td>
         </tr><tr id="PixelFormatType.RGB565">
             <td><code>RGB565</code></td>
@@ -3817,6 +4148,7 @@ Compatible with ZX_PIXEL_FORMAT_RGB_888.</p>
             <td><p>16bpp RGB, 1 plane. 5 bits R, 6 bits G, 5 bits B
 Compatible with VK_FORMAT_R5G6B5_UNORM_PACK16.
 Compatible with ZX_PIXEL_FORMAT_RGB_565.</p>
+
 </td>
         </tr><tr id="PixelFormatType.RGB332">
             <td><code>RGB332</code></td>
@@ -3824,6 +4156,7 @@ Compatible with ZX_PIXEL_FORMAT_RGB_565.</p>
             <td><p>8bpp RGB, 1 plane. 3 bits R, 3 bits G, 2 bits B
 Not compatible with any vulkan format.
 Compatible with ZX_PIXEL_FORMAT_RGB_332.</p>
+
 </td>
         </tr><tr id="PixelFormatType.RGB2220">
             <td><code>RGB2220</code></td>
@@ -3831,6 +4164,7 @@ Compatible with ZX_PIXEL_FORMAT_RGB_332.</p>
             <td><p>8bpp RGB, 1 plane. 2 bits R, 2 bits G, 2 bits B
 Not compatible with any vulkan format.
 Compatible with ZX_PIXEL_FORMAT_RGB_2220.</p>
+
 </td>
         </tr><tr id="PixelFormatType.L8">
             <td><code>L8</code></td>
@@ -3838,18 +4172,21 @@ Compatible with ZX_PIXEL_FORMAT_RGB_2220.</p>
             <td><p>8bpp, Luminance-only (red, green and blue have identical values.)
 Compatible with VK_FORMAT_R8_UNORM.
 Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
+
 </td>
         </tr><tr id="PixelFormatType.R8">
             <td><code>R8</code></td>
             <td><code>113</code></td>
             <td><p>8bpp, Red-only (Green and Blue are to be interpreted as 0).
 Compatible with VK_FORMAT_R8_UNORM.</p>
+
 </td>
         </tr><tr id="PixelFormatType.R8G8">
             <td><code>R8G8</code></td>
             <td><code>114</code></td>
             <td><p>16bpp RG, 1 plane. 8 bits R, 8 bits G.
 Compatible with VK_FORMAT_R8G8_UNORM.</p>
+
 </td>
         </tr></table>
 
@@ -3865,17 +4202,20 @@ contained within (in contrast with Vulkan).</p>
 <p>This should be kept in sync with fuchsia.sysmem2.PixelFormatType.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PixelFormatType.INVALID">
             <td><code>INVALID</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PixelFormatType.R8G8B8A8">
             <td><code>R8G8B8A8</code></td>
             <td><code>1</code></td>
             <td><p>RGB only, 8 bits per each of R/G/B/A sample
 Compatible with VK_FORMAT_R8G8B8A8_UNORM.
 Compatible with ZX_PIXEL_FORMAT_ABGR_8888 and ZX_PIXEL_FORMAT_BGR_x8888.</p>
+
 </td>
         </tr><tr id="PixelFormatType.BGRA32">
             <td><code>BGRA32</code></td>
@@ -3883,18 +4223,21 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_8888 and ZX_PIXEL_FORMAT_BGR_x8888.</p>
             <td><p>32bpp BGRA, 1 plane.  RGB only, 8 bits per each of B/G/R/A sample.
 Compatible with VK_FORMAT_B8G8R8A8_UNORM.
 Compatible with ZX_PIXEL_FORMAT_RGB_x888 and ZX_PIXEL_FORMAT_ARGB_8888.</p>
+
 </td>
         </tr><tr id="PixelFormatType.I420">
             <td><code>I420</code></td>
             <td><code>102</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8_B8_R8_3PLANE_420_UNORM.</p>
+
 </td>
         </tr><tr id="PixelFormatType.M420">
             <td><code>M420</code></td>
             <td><code>103</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Not compatible with any vulkan format.</p>
+
 </td>
         </tr><tr id="PixelFormatType.NV12">
             <td><code>NV12</code></td>
@@ -3902,22 +4245,26 @@ Not compatible with any vulkan format.</p>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8_B8R8_2PLANE_420_UNORM.
 Compatible with ZX_PIXEL_FORMAT_NV12.</p>
+
 </td>
         </tr><tr id="PixelFormatType.YUY2">
             <td><code>YUY2</code></td>
             <td><code>105</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8B8G8R8_422_UNORM.</p>
+
 </td>
         </tr><tr id="PixelFormatType.MJPEG">
             <td><code>MJPEG</code></td>
             <td><code>106</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PixelFormatType.YV12">
             <td><code>YV12</code></td>
             <td><code>107</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8_B8_R8_3PLANE_420_UNORM with B and R swizzled.</p>
+
 </td>
         </tr><tr id="PixelFormatType.BGR24">
             <td><code>BGR24</code></td>
@@ -3925,6 +4272,7 @@ Compatible with VK_FORMAT_G8_B8_R8_3PLANE_420_UNORM with B and R swizzled.</p>
             <td><p>24bpp BGR, 1 plane. RGB only, 8 bits per each of B/G/R sample
 Compatible with VK_FORMAT_B8G8R8_UNORM.
 Compatible with ZX_PIXEL_FORMAT_RGB_888.</p>
+
 </td>
         </tr><tr id="PixelFormatType.RGB565">
             <td><code>RGB565</code></td>
@@ -3932,6 +4280,7 @@ Compatible with ZX_PIXEL_FORMAT_RGB_888.</p>
             <td><p>16bpp RGB, 1 plane. 5 bits R, 6 bits G, 5 bits B
 Compatible with VK_FORMAT_R5G6B5_UNORM_PACK16.
 Compatible with ZX_PIXEL_FORMAT_RGB_565.</p>
+
 </td>
         </tr><tr id="PixelFormatType.RGB332">
             <td><code>RGB332</code></td>
@@ -3939,6 +4288,7 @@ Compatible with ZX_PIXEL_FORMAT_RGB_565.</p>
             <td><p>8bpp RGB, 1 plane. 3 bits R, 3 bits G, 2 bits B
 Not compatible with any vulkan format.
 Compatible with ZX_PIXEL_FORMAT_RGB_332.</p>
+
 </td>
         </tr><tr id="PixelFormatType.RGB2220">
             <td><code>RGB2220</code></td>
@@ -3946,6 +4296,7 @@ Compatible with ZX_PIXEL_FORMAT_RGB_332.</p>
             <td><p>8bpp RGB, 1 plane. 2 bits R, 2 bits G, 2 bits B
 Not compatible with any vulkan format.
 Compatible with ZX_PIXEL_FORMAT_RGB_2220.</p>
+
 </td>
         </tr><tr id="PixelFormatType.L8">
             <td><code>L8</code></td>
@@ -3953,18 +4304,21 @@ Compatible with ZX_PIXEL_FORMAT_RGB_2220.</p>
             <td><p>8bpp, Luminance-only (red, green and blue have identical values.)
 Compatible with VK_FORMAT_R8_UNORM.
 Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
+
 </td>
         </tr><tr id="PixelFormatType.R8">
             <td><code>R8</code></td>
             <td><code>113</code></td>
             <td><p>8bpp, Red-only (Green and Blue are to be interpreted as 0).
 Compatible with VK_FORMAT_R8_UNORM.</p>
+
 </td>
         </tr><tr id="PixelFormatType.R8G8">
             <td><code>R8G8</code></td>
             <td><code>114</code></td>
             <td><p>16bpp RG, 1 plane. 8 bits R, 8 bits G.
 Compatible with VK_FORMAT_R8G8_UNORM.</p>
+
 </td>
         </tr><tr id="PixelFormatType.A2R10G10B10">
             <td><code>A2R10G10B10</code></td>
@@ -3972,6 +4326,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td><p>32bpp RGBA, 1 plane. 2 bits A, 10 bits R/G/B.
 Compatible with VK_FORMAT_A2R10G10B10_UNORM_PACK32.
 Compatible with ZX_PIXEL_FORMAT_ARGB_2_10_10_10.</p>
+
 </td>
         </tr><tr id="PixelFormatType.A2B10G10R10">
             <td><code>A2B10G10R10</code></td>
@@ -3979,6 +4334,7 @@ Compatible with ZX_PIXEL_FORMAT_ARGB_2_10_10_10.</p>
             <td><p>32bpp BGRA, 1 plane. 2 bits A, 10 bits R/G/B.
 Compatible with VK_FORMAT_A2B10G10R10_UNORM_PACK32.
 Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
+
 </td>
         </tr></table>
 
@@ -3992,23 +4348,27 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=48)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SecureMem_GetPhysicalSecureHeaps_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#SecureMem_GetPhysicalSecureHeaps_Response'>SecureMem_GetPhysicalSecureHeaps_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SecureMem_GetPhysicalSecureHeaps_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SecureMem_SetPhysicalSecureHeaps_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_SetPhysicalSecureHeaps_Result data-text="SecureMem_SetPhysicalSecureHeaps_Result"}
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=88)*
+
 
 
 <table>
@@ -4017,13 +4377,15 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
             <td>
                 <code><a class='link' href='#SecureMem_SetPhysicalSecureHeaps_Response'>SecureMem_SetPhysicalSecureHeaps_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SecureMem_SetPhysicalSecureHeaps_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -4039,7 +4401,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>576460752303423489</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=82">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
@@ -4047,7 +4410,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>576460752303423601</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=83">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
@@ -4055,7 +4419,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>576460752303427697</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=87">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER</a></td>
@@ -4063,7 +4428,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>576460752303435889</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=85">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER</a></td>
@@ -4071,7 +4437,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>576460752303431793</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_TE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=77">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
@@ -4079,7 +4446,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>576460752303427585</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=80">FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER</a></td>
@@ -4087,7 +4455,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>576460752303431697</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=74">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
@@ -4095,7 +4464,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>576460752303423490</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8_TE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=78">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
@@ -4103,7 +4473,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>576460752303427586</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_BCH_BIT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=65">FORMAT_MODIFIER_ARM_BCH_BIT</a></td>
@@ -4111,7 +4482,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>2048</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_LINEAR_TE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=76">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
@@ -4119,7 +4491,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>576460752303427584</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_SPARSE_BIT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=63">FORMAT_MODIFIER_ARM_SPARSE_BIT</a></td>
@@ -4127,7 +4500,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>64</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=61">FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT</a></td>
@@ -4135,7 +4509,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_TE_BIT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=67">FORMAT_MODIFIER_ARM_TE_BIT</a></td>
@@ -4143,7 +4518,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>4096</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_TILED_HEADER_BIT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=69">FORMAT_MODIFIER_ARM_TILED_HEADER_BIT</a></td>
@@ -4151,7 +4527,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>8192</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_YUV_BIT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=59">FORMAT_MODIFIER_ARM_YUV_BIT</a></td>
@@ -4159,7 +4536,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>16</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_GOOGLE_GOLDFISH_OPTIMAL">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=91">FORMAT_MODIFIER_GOOGLE_GOLDFISH_OPTIMAL</a></td>
@@ -4167,7 +4545,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>648518346341351425</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_INTEL_I915_X_TILED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=40">FORMAT_MODIFIER_INTEL_I915_X_TILED</a></td>
@@ -4175,7 +4554,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>72057594037927937</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_INTEL_I915_YF_TILED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=42">FORMAT_MODIFIER_INTEL_I915_YF_TILED</a></td>
@@ -4183,7 +4563,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>72057594037927939</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_INTEL_I915_Y_TILED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=41">FORMAT_MODIFIER_INTEL_I915_Y_TILED</a></td>
@@ -4191,7 +4572,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>72057594037927938</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_INVALID">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=31">FORMAT_MODIFIER_INVALID</a></td>
@@ -4199,7 +4581,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code><a class='link' href='#FORMAT_MODIFIER_VALUE_RESERVED'>FORMAT_MODIFIER_VALUE_RESERVED</a></code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_LINEAR">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=33">FORMAT_MODIFIER_LINEAR</a></td>
@@ -4207,7 +4590,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>0</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_NONE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=16">FORMAT_MODIFIER_NONE</a></td>
@@ -4215,7 +4599,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>0</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_VALUE_RESERVED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=29">FORMAT_MODIFIER_VALUE_RESERVED</a></td>
@@ -4223,7 +4608,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>72057594037927935</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_AMD">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=20">FORMAT_MODIFIER_VENDOR_AMD</a></td>
@@ -4231,7 +4617,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>144115188075855872</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_ARM">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=26">FORMAT_MODIFIER_VENDOR_ARM</a></td>
@@ -4239,7 +4626,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>576460752303423488</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_BROADCOM">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=25">FORMAT_MODIFIER_VENDOR_BROADCOM</a></td>
@@ -4247,7 +4635,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>504403158265495552</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_GOOGLE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=27">FORMAT_MODIFIER_VENDOR_GOOGLE</a></td>
@@ -4255,7 +4644,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>648518346341351424</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_INTEL">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=19">FORMAT_MODIFIER_VENDOR_INTEL</a></td>
@@ -4263,7 +4653,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>72057594037927936</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_NONE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=18">FORMAT_MODIFIER_VENDOR_NONE</a></td>
@@ -4271,7 +4662,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>0</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_NVIDIA">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=21">FORMAT_MODIFIER_VENDOR_NVIDIA</a></td>
@@ -4279,7 +4671,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>216172782113783808</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_QCOM">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=23">FORMAT_MODIFIER_VENDOR_QCOM</a></td>
@@ -4287,7 +4680,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>360287970189639680</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_SAMSUNG">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=22">FORMAT_MODIFIER_VENDOR_SAMSUNG</a></td>
@@ -4295,7 +4689,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>288230376151711744</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_VIVANTE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=24">FORMAT_MODIFIER_VENDOR_VIVANTE</a></td>
@@ -4303,7 +4698,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>432345564227567616</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=8">MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS</a></td>
@@ -4311,7 +4707,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=11">MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS</a></td>
@@ -4319,7 +4716,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=9">MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED</a></td>
@@ -4327,7 +4725,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_COUNT_DUPLICATES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=8">MAX_COUNT_DUPLICATES</a></td>
@@ -4335,7 +4734,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=10">MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES</a></td>
@@ -4343,7 +4743,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_HEAPS_COUNT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=104">MAX_HEAPS_COUNT</a></td>
@@ -4351,7 +4752,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="SYSMEM_METADATA_TYPE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/metadata.fidl;l=7">SYSMEM_METADATA_TYPE</a></td>
@@ -4360,6 +4762,7 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>&quot;SyM&quot;</p>
+
 </td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_INDEX_BUFFER">
@@ -4368,7 +4771,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>4194304</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_INDIRECT_BUFFER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=66">VULKAN_BUFFER_USAGE_INDIRECT_BUFFER</a></td>
@@ -4376,7 +4780,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>16777216</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_STORAGE_BUFFER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=63">VULKAN_BUFFER_USAGE_STORAGE_BUFFER</a></td>
@@ -4384,7 +4789,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>2097152</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=61">VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER</a></td>
@@ -4392,7 +4798,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>524288</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_TRANSFER_DST">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=59">VULKAN_BUFFER_USAGE_TRANSFER_DST</a></td>
@@ -4400,7 +4807,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>131072</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_TRANSFER_SRC">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=58">VULKAN_BUFFER_USAGE_TRANSFER_SRC</a></td>
@@ -4408,7 +4816,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>65536</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_UNIFORM_BUFFER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=62">VULKAN_BUFFER_USAGE_UNIFORM_BUFFER</a></td>
@@ -4416,7 +4825,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>1048576</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=60">VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER</a></td>
@@ -4424,7 +4834,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>262144</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_VERTEX_BUFFER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=65">VULKAN_BUFFER_USAGE_VERTEX_BUFFER</a></td>
@@ -4432,7 +4843,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>8388608</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=41">VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT</a></td>
@@ -4440,7 +4852,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=44">VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT</a></td>
@@ -4448,7 +4861,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_SAMPLED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=39">VULKAN_IMAGE_USAGE_SAMPLED</a></td>
@@ -4456,7 +4870,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=42">VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT</a></td>
@@ -4464,7 +4879,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_STORAGE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=40">VULKAN_IMAGE_USAGE_STORAGE</a></td>
@@ -4472,7 +4888,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_TRANSFER_DST">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=38">VULKAN_IMAGE_USAGE_TRANSFER_DST</a></td>
@@ -4480,7 +4897,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_TRANSFER_SRC">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=37">VULKAN_IMAGE_USAGE_TRANSFER_SRC</a></td>
@@ -4488,7 +4906,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=43">VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT</a></td>
@@ -4496,7 +4915,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="cpuUsageRead">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=28">cpuUsageRead</a></td>
@@ -4504,7 +4924,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="cpuUsageReadOften">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=29">cpuUsageReadOften</a></td>
@@ -4512,7 +4933,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="cpuUsageWrite">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=30">cpuUsageWrite</a></td>
@@ -4520,7 +4942,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="cpuUsageWriteOften">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=31">cpuUsageWriteOften</a></td>
@@ -4528,7 +4951,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="displayUsageCursor">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=70">displayUsageCursor</a></td>
@@ -4536,7 +4960,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="displayUsageLayer">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=69">displayUsageLayer</a></td>
@@ -4544,7 +4969,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="noneUsage">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=24">noneUsage</a></td>
@@ -4552,7 +4978,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="videoUsageCapture">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=79">videoUsageCapture</a></td>
@@ -4560,7 +4987,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="videoUsageDecryptorOutput">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=92">videoUsageDecryptorOutput</a></td>
@@ -4568,7 +4996,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="videoUsageHwDecoder">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=74">videoUsageHwDecoder</a></td>
@@ -4576,7 +5005,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="videoUsageHwDecoderInternal">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=96">videoUsageHwDecoderInternal</a></td>
@@ -4584,7 +5014,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="videoUsageHwEncoder">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=75">videoUsageHwEncoder</a></td>
@@ -4592,7 +5023,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="videoUsageHwProtected">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=78">videoUsageHwProtected</a></td>
@@ -4600,7 +5032,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="vulkanUsageColorAttachment">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=51">vulkanUsageColorAttachment</a></td>
@@ -4608,7 +5041,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="vulkanUsageInputAttachment">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=54">vulkanUsageInputAttachment</a></td>
@@ -4616,7 +5050,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="vulkanUsageSampled">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=49">vulkanUsageSampled</a></td>
@@ -4624,7 +5059,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="vulkanUsageStencilAttachment">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=52">vulkanUsageStencilAttachment</a></td>
@@ -4632,7 +5068,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="vulkanUsageStorage">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=50">vulkanUsageStorage</a></td>
@@ -4640,7 +5077,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="vulkanUsageTransferDst">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=48">vulkanUsageTransferDst</a></td>
@@ -4648,7 +5086,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="vulkanUsageTransferSrc">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=47">vulkanUsageTransferSrc</a></td>
@@ -4656,7 +5095,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="vulkanUsageTransientAttachment">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=53">vulkanUsageTransientAttachment</a></td>
@@ -4664,7 +5104,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

@@ -5,13 +5,16 @@
 # banjo.examples.protocolprimitive
 
 
+
 ## **PROTOCOLS**
 
 ## AsyncPrimitive {#AsyncPrimitive}
 *Defined in [banjo.examples.protocolprimitive/protocolprimitive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolprimitive.test.fidl;l=79)*
 
 
+
 ### Bool {#AsyncPrimitive.Bool}
+
 
 
 #### Request {#AsyncPrimitive.Bool_Request}
@@ -43,6 +46,7 @@
 ### Float32 {#AsyncPrimitive.Float32}
 
 
+
 #### Request {#AsyncPrimitive.Float32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -70,6 +74,7 @@
         </tr></table>
 
 ### Float64 {#AsyncPrimitive.Float64}
+
 
 
 #### Request {#AsyncPrimitive.Float64_Request}
@@ -101,6 +106,7 @@
 ### Int16 {#AsyncPrimitive.Int16}
 
 
+
 #### Request {#AsyncPrimitive.Int16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -128,6 +134,7 @@
         </tr></table>
 
 ### Int32 {#AsyncPrimitive.Int32}
+
 
 
 #### Request {#AsyncPrimitive.Int32_Request}
@@ -159,6 +166,7 @@
 ### Int64 {#AsyncPrimitive.Int64}
 
 
+
 #### Request {#AsyncPrimitive.Int64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -186,6 +194,7 @@
         </tr></table>
 
 ### Int8 {#AsyncPrimitive.Int8}
+
 
 
 #### Request {#AsyncPrimitive.Int8_Request}
@@ -217,6 +226,7 @@
 ### Uint16 {#AsyncPrimitive.Uint16}
 
 
+
 #### Request {#AsyncPrimitive.Uint16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -244,6 +254,7 @@
         </tr></table>
 
 ### Uint32 {#AsyncPrimitive.Uint32}
+
 
 
 #### Request {#AsyncPrimitive.Uint32_Request}
@@ -275,6 +286,7 @@
 ### Uint64 {#AsyncPrimitive.Uint64}
 
 
+
 #### Request {#AsyncPrimitive.Uint64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -302,6 +314,7 @@
         </tr></table>
 
 ### Uint8 {#AsyncPrimitive.Uint8}
+
 
 
 #### Request {#AsyncPrimitive.Uint8_Request}
@@ -334,7 +347,9 @@
 *Defined in [banjo.examples.protocolprimitive/protocolprimitive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolprimitive.test.fidl;l=8)*
 
 
+
 ### Bool {#SynchronousPrimitive.Bool}
+
 
 
 #### Request {#SynchronousPrimitive.Bool_Request}
@@ -366,6 +381,7 @@
 ### Float32 {#SynchronousPrimitive.Float32}
 
 
+
 #### Request {#SynchronousPrimitive.Float32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -393,6 +409,7 @@
         </tr></table>
 
 ### Float64 {#SynchronousPrimitive.Float64}
+
 
 
 #### Request {#SynchronousPrimitive.Float64_Request}
@@ -424,6 +441,7 @@
 ### Int16 {#SynchronousPrimitive.Int16}
 
 
+
 #### Request {#SynchronousPrimitive.Int16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -451,6 +469,7 @@
         </tr></table>
 
 ### Int32 {#SynchronousPrimitive.Int32}
+
 
 
 #### Request {#SynchronousPrimitive.Int32_Request}
@@ -482,6 +501,7 @@
 ### Int64 {#SynchronousPrimitive.Int64}
 
 
+
 #### Request {#SynchronousPrimitive.Int64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -509,6 +529,7 @@
         </tr></table>
 
 ### Int8 {#SynchronousPrimitive.Int8}
+
 
 
 #### Request {#SynchronousPrimitive.Int8_Request}
@@ -540,6 +561,7 @@
 ### Uint16 {#SynchronousPrimitive.Uint16}
 
 
+
 #### Request {#SynchronousPrimitive.Uint16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -567,6 +589,7 @@
         </tr></table>
 
 ### Uint32 {#SynchronousPrimitive.Uint32}
+
 
 
 #### Request {#SynchronousPrimitive.Uint32_Request}
@@ -598,6 +621,7 @@
 ### Uint64 {#SynchronousPrimitive.Uint64}
 
 
+
 #### Request {#SynchronousPrimitive.Uint64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -625,6 +649,7 @@
         </tr></table>
 
 ### Uint8 {#SynchronousPrimitive.Uint8}
+
 
 
 #### Request {#SynchronousPrimitive.Uint8_Request}

@@ -5,13 +5,16 @@
 # fuchsia.hardware.scpi
 
 
+
 ## **PROTOCOLS**
 
 ## Scpi {#Scpi}
 *Defined in [fuchsia.hardware.scpi/scpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.scpi/scpi.fidl;l=28)*
 
 
+
 ### GetDvfsIdx {#Scpi.GetDvfsIdx}
+
 
 
 #### Request {#Scpi.GetDvfsIdx_Request}
@@ -43,6 +46,7 @@
 ### GetDvfsInfo {#Scpi.GetDvfsInfo}
 
 
+
 #### Request {#Scpi.GetDvfsInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -70,6 +74,7 @@
         </tr></table>
 
 ### GetSensor {#Scpi.GetSensor}
+
 
 
 #### Request {#Scpi.GetSensor_Request}
@@ -101,6 +106,7 @@
 ### GetSensorValue {#Scpi.GetSensorValue}
 
 
+
 #### Request {#Scpi.GetSensorValue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -128,6 +134,7 @@
         </tr></table>
 
 ### SetDvfsIdx {#Scpi.SetDvfsIdx}
+
 
 
 #### Request {#Scpi.SetDvfsIdx_Request}
@@ -165,6 +172,7 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScpiOpp.opp">
             <td><code>opp</code></td>
@@ -172,6 +180,7 @@
                 <code>[16]</code>
             </td>
             <td><p>The device's operating points.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ScpiOpp.latency">
@@ -180,6 +189,7 @@
                 <code>uint32</code>
             </td>
             <td><p>In microseconds.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ScpiOpp.count">
@@ -188,6 +198,7 @@
                 <code>uint32</code>
             </td>
             <td><p>The number of operating points in opp.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -198,6 +209,7 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScpiOppEntry.freq_hz">
             <td><code>freq_hz</code></td>
@@ -205,6 +217,7 @@
                 <code>uint32</code>
             </td>
             <td><p>The operating point frequency in Hz.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ScpiOppEntry.volt_uv">
@@ -213,6 +226,7 @@
                 <code>uint32</code>
             </td>
             <td><p>The operating point voltage in microvolts.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -237,7 +251,8 @@
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

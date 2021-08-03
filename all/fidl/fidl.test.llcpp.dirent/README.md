@@ -5,6 +5,7 @@
 # fidl.test.llcpp.dirent
 
 
+
 ## **PROTOCOLS**
 
 ## DirEntTestInterface {#DirEntTestInterface}
@@ -13,9 +14,11 @@
 <p>Test interface implemented by LLCPP, with a manually written server,
 since types with more than one level of indirections are not handled by the C binding.</p>
 
+
 ### ConsumeDirectories {#DirEntTestInterface.ConsumeDirectories}
 
 <p>Consume dirents. Empty response. Request may stack-allocate.</p>
+
 
 #### Request {#DirEntTestInterface.ConsumeDirectories_Request}
 <table>
@@ -36,6 +39,7 @@ since types with more than one level of indirections are not handled by the C bi
 ### CountNumDirectories {#DirEntTestInterface.CountNumDirectories}
 
 <p>Iterate over the dirents and return the number of directories within them.</p>
+
 
 #### Request {#DirEntTestInterface.CountNumDirectories_Request}
 <table>
@@ -64,6 +68,7 @@ since types with more than one level of indirections are not handled by the C bi
 
 
 
+
 #### Response {#DirEntTestInterface.OnDirents_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -78,6 +83,7 @@ since types with more than one level of indirections are not handled by the C bi
 
 <p>Binding will not wait for response.
 But here we send an eventpair which the server will signal upon receipt of message.</p>
+
 
 #### Request {#DirEntTestInterface.OneWayDirents_Request}
 <table>
@@ -99,6 +105,7 @@ But here we send an eventpair which the server will signal upon receipt of messa
 ### ReadDir {#DirEntTestInterface.ReadDir}
 
 <p>Return a vector of dirents. Empty request. Response may stack-allocate.</p>
+
 
 #### Request {#DirEntTestInterface.ReadDir_Request}
 <table>
@@ -126,27 +133,31 @@ But here we send an eventpair which the server will signal upon receipt of messa
 <p>Fake dirent structure to exercise linearization codepaths.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DirEnt.is_dir">
             <td><code>is_dir</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DirEnt.name">
             <td><code>name</code></td>
             <td>
                 <code>string[10]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DirEnt.some_flags">
             <td><code>some_flags</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -170,7 +181,8 @@ But here we send an eventpair which the server will signal upon receipt of messa
                     <code>3</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="TEST_MAX_PATH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/llcpp_interop_tests/dirent.test.fidl;l=8">TEST_MAX_PATH</a></td>
@@ -178,7 +190,8 @@ But here we send an eventpair which the server will signal upon receipt of messa
                     <code>10</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

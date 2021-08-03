@@ -5,6 +5,7 @@
 # test.touch
 
 
+
 ## **PROTOCOLS**
 
 ## ResponseListener {#ResponseListener}
@@ -12,9 +13,11 @@
 
 <p>A test-specific scheme to gather signal from the client-under-test.</p>
 
+
 ### Respond {#ResponseListener.Respond}
 
 <p>Notify the test that client-under-test has received expected input.</p>
+
 
 #### Request {#ResponseListener.Respond_Request}
 <table>
@@ -46,6 +49,7 @@
 <p>A set of pointer event-related data that is returned to the test for verification.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="PointerData.local_x">
@@ -55,6 +59,7 @@
                 <code>float64</code>
             </td>
             <td><p>The horizontal coordinate reported in the client's coordinate system.</p>
+
 </td>
         </tr><tr id="PointerData.local_y">
             <td>2</td>
@@ -63,6 +68,7 @@
                 <code>float64</code>
             </td>
             <td><p>The vertical coordinate reported in the client's coordinate system.</p>
+
 </td>
         </tr><tr id="PointerData.time_received">
             <td>3</td>
@@ -71,6 +77,7 @@
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>The monotonic time (ns) the pointer data was received by the client.</p>
+
 </td>
         </tr><tr id="PointerData.device_pixel_ratio">
             <td>4</td>
@@ -79,6 +86,7 @@
                 <code>float64</code>
             </td>
             <td><p>The number of physical pixels, per logical pixel, as reported by the client.</p>
+
 </td>
         </tr></table>
 

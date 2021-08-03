@@ -5,6 +5,7 @@
 # fuchsia.telephony.manager
 
 
+
 ## **PROTOCOLS**
 
 ## Manager {#Manager}
@@ -12,9 +13,11 @@
 
 <p>Primary Telephony management interface</p>
 
+
 ### GetRilHandle {#Manager.GetRilHandle}
 
 <p>Get access to a RIL</p>
+
 
 #### Request {#Manager.GetRilHandle_Request}
 <table>
@@ -40,6 +43,7 @@
 ### IsAvailable {#Manager.IsAvailable}
 
 <p>Returns whether or not a modem is currently available on the system.</p>
+
 
 #### Request {#Manager.IsAvailable_Request}
 <table>

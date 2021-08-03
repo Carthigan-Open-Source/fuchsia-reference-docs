@@ -5,6 +5,7 @@
 # fuchsia.virtualization
 
 
+
 ## **PROTOCOLS**
 
 ## BalloonController {#BalloonController}
@@ -12,9 +13,11 @@
 
 <p>A <code>BalloonController</code> controls a guest instance's memory balloon.</p>
 
+
 ### GetMemStats {#BalloonController.GetMemStats}
 
 <p>Get memory statistics of the guest instance.</p>
+
 
 #### Request {#BalloonController.GetMemStats_Request}
 <table>
@@ -41,6 +44,7 @@
 
 <p>Get the number of pages in the memory balloon.</p>
 
+
 #### Request {#BalloonController.GetNumPages_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -65,6 +69,7 @@ provide additional pages to the memory balloon. If <code>num_pages</code> is les
 than the current value, the guest instance is free to reclaim pages from
 the memory balloon.</p>
 
+
 #### Request {#BalloonController.RequestNumPages_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -82,6 +87,7 @@ the memory balloon.</p>
 
 <p>A <code>Guest</code> provides access to services of a guest instance.</p>
 
+
 ### GetConsole {#Guest.GetConsole}
 
 <p>Get a guest console.</p>
@@ -89,6 +95,7 @@ the memory balloon.</p>
 are determined by each guest, but will typically be a read/write socket
 with a shell.</p>
 <p>Returns ZX_ERR_UNAVAILABLE if the guest has no configured console.</p>
+
 
 #### Request {#Guest.GetConsole_Request}
 <table>
@@ -113,6 +120,7 @@ with a shell.</p>
 are determined by each guest, but will typically be a read-only socket
 with the guest kernel's serial logs.</p>
 
+
 #### Request {#Guest.GetSerial_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -134,9 +142,11 @@ with the guest kernel's serial logs.</p>
 
 <p>Protocol to provide a guest's configuration.</p>
 
+
 ### Get {#GuestConfigProvider.Get}
 
 <p>Get the |guest_config|.</p>
+
 
 #### Request {#GuestConfigProvider.Get_Request}
 <table>
@@ -162,7 +172,9 @@ a connection, the <code>Accept</code> method will be called. If the port is open
 accepting connections, the implementation should return <code>ZX_OK</code>.</p>
 <p>Also see <code>GuestVsockEndpoint</code>.</p>
 
+
 ### Accept {#GuestVsockAcceptor.Accept}
+
 
 
 #### Request {#GuestVsockAcceptor.Accept_Request}
@@ -210,7 +222,9 @@ provide a <code>HostVsockConnector</code> that can be used to establish outbound
 connections. The implementation should provide a <code>GuestVsockAcceptor</code>
 implementation that can handle any inbound connection requests.</p>
 
+
 ### OnShutdown {#GuestVsockEndpoint.OnShutdown}
+
 
 
 
@@ -243,6 +257,7 @@ implementation that can handle any inbound connection requests.</p>
 ### SetContextId {#GuestVsockEndpoint.SetContextId}
 
 
+
 #### Request {#GuestVsockEndpoint.SetContextId_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -273,7 +288,9 @@ implementation that can handle any inbound connection requests.</p>
 to communicate. The <code>handle</code> will be either a socket or a channel, depending
 on the current configuration.</p>
 
+
 ### Accept {#HostVsockAcceptor.Accept}
+
 
 
 #### Request {#HostVsockAcceptor.Accept_Request}
@@ -321,7 +338,9 @@ identify itself via {src_cid, src_port}, and request to connect to
 to communicate. The <code>handle</code> will be either a socket or a channel, depending
 on the current configuration.</p>
 
+
 ### Connect {#HostVsockConnector.Connect}
+
 
 
 #### Request {#HostVsockConnector.Connect_Request}
@@ -371,10 +390,12 @@ on the current configuration.</p>
 <p>Exposed by a host to provide the ability for listeners to be multiplexed by
 port and to manage dynamic port allocation for outbound connections.</p>
 
+
 ### Connect {#HostVsockEndpoint.Connect}
 
 <p>Similar to <code>HostVsockConnector.Connect</code> except the <code>src_cid</code> is
 <code>HOST_CID</code> and <code>src_port</code> is generated automatically.</p>
+
 
 #### Request {#HostVsockEndpoint.Connect_Request}
 <table>
@@ -411,6 +432,7 @@ port and to manage dynamic port allocation for outbound connections.</p>
 
 <p>Register <code>acceptor</code> to be invoked for any connection requests to <code>port</code>.</p>
 
+
 #### Request {#HostVsockEndpoint.Listen_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -441,11 +463,13 @@ port and to manage dynamic port allocation for outbound connections.</p>
 *Defined in [fuchsia.virtualization/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/manager.fidl;l=28)*
 
 
+
 ### Connect {#Manager.Connect}
 
 <p>Connect to a currently running guest environment identified by <code>id</code>. The
 <code>id</code> can be found via a call to <code>List</code>.</p>
 <p>This is intended for diagnostic purposes only.</p>
+
 
 #### Request {#Manager.Connect_Request}
 <table>
@@ -470,6 +494,7 @@ port and to manage dynamic port allocation for outbound connections.</p>
 <p>The <code>label</code> is a string that is used for diagnostic purposes, such as
 naming resources and dumping debug info.</p>
 
+
 #### Request {#Manager.Create_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -492,6 +517,7 @@ naming resources and dumping debug info.</p>
 <p>Query for existing guest environments.</p>
 <p>This is intended for diagnostic purposes only.</p>
 
+
 #### Request {#Manager.List_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -512,10 +538,12 @@ naming resources and dumping debug info.</p>
 *Defined in [fuchsia.virtualization/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/realm.fidl;l=8)*
 
 
+
 ### ConnectToBalloon {#Realm.ConnectToBalloon}
 
 <p>Connect to the memory balloon of a currently running guest instance
 identified by <code>cid</code>.</p>
+
 
 #### Request {#Realm.ConnectToBalloon_Request}
 <table>
@@ -540,6 +568,7 @@ identified by <code>cid</code>.</p>
 <code>cid</code> can be found via the return value of <code>LaunchInstance</code> or a call to
 <code>ListInstances</code>.</p>
 
+
 #### Request {#Realm.ConnectToInstance_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -561,6 +590,7 @@ identified by <code>cid</code>.</p>
 
 <p>Returns an interface that can be used to access the host vsock endpoint.</p>
 
+
 #### Request {#Realm.GetHostVsockEndpoint_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -577,6 +607,7 @@ identified by <code>cid</code>.</p>
 
 <p>Launch a new guest instance into this environment. The <code>cid</code> of the
 instance is returned so that it can be uniquely identified.</p>
+
 
 #### Request {#Realm.LaunchInstance_Request}
 <table>
@@ -618,6 +649,7 @@ instance is returned so that it can be uniquely identified.</p>
 
 <p>Query for guests running in this environment.</p>
 
+
 #### Request {#Realm.ListInstances_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -639,6 +671,7 @@ instance is returned so that it can be uniquely identified.</p>
 
 <p>Protocol to receive channels for Wayland connections.</p>
 
+
 ### OnNewConnection {#WaylandDispatcher.OnNewConnection}
 
 <p>Inform dispatcher of new connection.</p>
@@ -648,6 +681,7 @@ will retain one endpoint of that channel and the other endpoint will be
 provided to this method. The messages on the channel will be Wayland
 protocol messages as sent by the client. Each channel datagram will
 contain 1 or more complete Wayland messages.</p>
+
 
 #### Request {#WaylandDispatcher.OnNewConnection_Request}
 <table>
@@ -671,6 +705,7 @@ contain 1 or more complete Wayland messages.</p>
 <p>Properties describing a block device.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockSpec.id">
             <td><code>id</code></td>
@@ -678,6 +713,7 @@ contain 1 or more complete Wayland messages.</p>
                 <code>string[20]</code>
             </td>
             <td><p>A label used to identify the block device.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockSpec.mode">
@@ -686,6 +722,7 @@ contain 1 or more complete Wayland messages.</p>
                 <code><a class='link' href='#BlockMode'>BlockMode</a></code>
             </td>
             <td><p>The access mode for the block backing file.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockSpec.format">
@@ -694,6 +731,7 @@ contain 1 or more complete Wayland messages.</p>
                 <code><a class='link' href='#BlockFormat'>BlockFormat</a></code>
             </td>
             <td><p>The data format of the backing file.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockSpec.file">
@@ -702,6 +740,7 @@ contain 1 or more complete Wayland messages.</p>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a></code>
             </td>
             <td><p>The underlying file that stores the drive contents.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -712,6 +751,7 @@ contain 1 or more complete Wayland messages.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnvironmentInfo.id">
             <td><code>id</code></td>
@@ -719,6 +759,7 @@ contain 1 or more complete Wayland messages.</p>
                 <code>uint32</code>
             </td>
             <td><p>A globally unique identifier for this environment.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="EnvironmentInfo.label">
@@ -727,6 +768,7 @@ contain 1 or more complete Wayland messages.</p>
                 <code>string</code>
             </td>
             <td><p>The string provided to <code>Manager.Create</code>.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="EnvironmentInfo.instances">
@@ -735,6 +777,7 @@ contain 1 or more complete Wayland messages.</p>
                 <code>vector&lt;<a class='link' href='#InstanceInfo'>InstanceInfo</a>&gt;</code>
             </td>
             <td><p>List of guests running in this environment.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -745,19 +788,22 @@ contain 1 or more complete Wayland messages.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Guest_GetConsole_Response.socket">
             <td><code>socket</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### InstanceInfo  {#InstanceInfo data-text="InstanceInfo"}
 *Defined in [fuchsia.virtualization/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/manager.fidl;l=17)*
+
 
 
 
@@ -769,6 +815,7 @@ contain 1 or more complete Wayland messages.</p>
             </td>
             <td><p>Context ID to use to address this guest for vsocket communications. This
 can also be used to uniquely identify a guest within an environment.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="InstanceInfo.label">
@@ -778,6 +825,7 @@ can also be used to uniquely identify a guest within an environment.</p>
             </td>
             <td><p>The <code>label</code> string originally provided in the <code>LaunchInfo</code> structure
 or, if it was the null, the <code>url</code></p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -789,6 +837,7 @@ or, if it was the null, the <code>url</code></p>
 <p>Properties describing a virtio_magma device.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MagmaDevice.memory">
             <td><code>memory</code></td>
@@ -798,6 +847,7 @@ or, if it was the null, the <code>url</code></p>
             <td><p>The amount of guest-physical address space to allocate for virtio_magma
 buffers.</p>
 <p>Default to a 16GiB allocation.</p>
+
 </td>
             <td>17179869184</td>
         </tr>
@@ -809,20 +859,23 @@ buffers.</p>
 <p>Contains a memory statistic for the balloon device.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MemStat.tag">
             <td><code>tag</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MemStat.val">
             <td><code>val</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -833,6 +886,7 @@ buffers.</p>
 <p>Properties describing a region of guest physical address space.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MemorySpec.base">
             <td><code>base</code></td>
@@ -840,6 +894,7 @@ buffers.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#gpaddr'>gpaddr</a></code>
             </td>
             <td><p>Base address of a region of guest physical address space.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="MemorySpec.size">
@@ -848,6 +903,7 @@ buffers.</p>
                 <code>uint64</code>
             </td>
             <td><p>Size of a region of guest physical address space.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="MemorySpec.policy">
@@ -856,6 +912,7 @@ buffers.</p>
                 <code><a class='link' href='#MemoryPolicy'>MemoryPolicy</a></code>
             </td>
             <td><p>Memory policy of a region of guest physical address space.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -867,6 +924,7 @@ buffers.</p>
 <p>Properites describing a network device.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetSpec.mac_address">
             <td><code>mac_address</code></td>
@@ -874,6 +932,7 @@ buffers.</p>
                 <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#MacAddress'>MacAddress</a></code>
             </td>
             <td><p>MAC address for the network device.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="NetSpec.enable_bridge">
@@ -882,6 +941,7 @@ buffers.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether to bridge the network device with the host network device.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -893,6 +953,7 @@ buffers.</p>
 <p>Properties describing a virtio_wl device.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WaylandDevice.memory">
             <td><code>memory</code></td>
@@ -902,6 +963,7 @@ buffers.</p>
             <td><p>The amount of guest-physical address space to allocate for virtio_wl
 buffers.</p>
 <p>Default to a 1GiB allocation.</p>
+
 </td>
             <td>1073741824</td>
         </tr><tr id="WaylandDevice.dispatcher">
@@ -910,6 +972,7 @@ buffers.</p>
                 <code><a class='link' href='#WaylandDispatcher'>WaylandDispatcher</a></code>
             </td>
             <td><p>The dispatcher for new virtio_wl connections.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -927,16 +990,19 @@ Type: <code>uint32</code>
 <p>Data format of the file backing a block device.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BlockFormat.RAW">
             <td><code>RAW</code></td>
             <td><code>0</code></td>
             <td><p>Raw IO. All reads and writes go directly to disk as a flat file.</p>
+
 </td>
         </tr><tr id="BlockFormat.QCOW">
             <td><code>QCOW</code></td>
             <td><code>1</code></td>
             <td><p>QCOW image. All reads and writes go to a QCOW image.</p>
+
 </td>
         </tr></table>
 
@@ -948,21 +1014,25 @@ Type: <code>uint32</code>
 <p>Mode of the file backing a block device.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BlockMode.READ_WRITE">
             <td><code>READ_WRITE</code></td>
             <td><code>0</code></td>
             <td><p>Reads and writes are allowed.</p>
+
 </td>
         </tr><tr id="BlockMode.READ_ONLY">
             <td><code>READ_ONLY</code></td>
             <td><code>1</code></td>
             <td><p>Only reads are allowed.</p>
+
 </td>
         </tr><tr id="BlockMode.VOLATILE_WRITE">
             <td><code>VOLATILE_WRITE</code></td>
             <td><code>2</code></td>
             <td><p>Writes are allowed, but are stored in memory, not to disk.</p>
+
 </td>
         </tr></table>
 
@@ -974,15 +1044,18 @@ Type: <code>uint32</code>
 <p>Type of kernel used by a guest.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KernelType.ZIRCON">
             <td><code>ZIRCON</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="KernelType.LINUX">
             <td><code>LINUX</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### MemoryPolicy [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MemoryPolicy}
@@ -993,23 +1066,27 @@ Type: <code>uint32</code>
 <p>Memory policy for a MemorySpec.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MemoryPolicy.GUEST_CACHED">
             <td><code>GUEST_CACHED</code></td>
             <td><code>0</code></td>
             <td><p>Map a VMO as cached memory into a guest physical address space.</p>
+
 </td>
         </tr><tr id="MemoryPolicy.HOST_CACHED">
             <td><code>HOST_CACHED</code></td>
             <td><code>1</code></td>
             <td><p>Map a VMO with 1:1 correspondence with host memory as cached memory into
 a guest physical address space.</p>
+
 </td>
         </tr><tr id="MemoryPolicy.HOST_DEVICE">
             <td><code>HOST_DEVICE</code></td>
             <td><code>2</code></td>
             <td><p>Map a VMO with 1:1 correspondence with host memory as device memory into
 a guest physical address space.</p>
+
 </td>
         </tr></table>
 
@@ -1025,6 +1102,7 @@ a guest physical address space.</p>
 <p>The configuration required to start up a guest.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="GuestConfig.kernel_type">
@@ -1034,6 +1112,7 @@ a guest physical address space.</p>
                 <code><a class='link' href='#KernelType'>KernelType</a></code>
             </td>
             <td><p>Type of kernel to load. Cannot be changed from the command-line.</p>
+
 </td>
         </tr><tr id="GuestConfig.kernel">
             <td>2</td>
@@ -1042,6 +1121,7 @@ a guest physical address space.</p>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a></code>
             </td>
             <td><p>File to load the kernel from. Cannot be changed from the command-line.</p>
+
 </td>
         </tr><tr id="GuestConfig.ramdisk">
             <td>3</td>
@@ -1051,6 +1131,7 @@ a guest physical address space.</p>
             </td>
             <td><p>File to load the initial RAM disk from. Cannot be changed from the
 command-line.</p>
+
 </td>
         </tr><tr id="GuestConfig.dtb_overlay">
             <td>4</td>
@@ -1060,6 +1141,7 @@ command-line.</p>
             </td>
             <td><p>File to load the dtb overlay for a Linux kernel from. Cannot be changed
 from the command-line.</p>
+
 </td>
         </tr><tr id="GuestConfig.cmdline">
             <td>5</td>
@@ -1068,6 +1150,7 @@ from the command-line.</p>
                 <code>string</code>
             </td>
             <td><p>Kernel command-line to use. Cannot be changed from the command-line.</p>
+
 </td>
         </tr><tr id="GuestConfig.cmdline_add">
             <td>6</td>
@@ -1076,6 +1159,7 @@ from the command-line.</p>
                 <code>vector&lt;string&gt;</code>
             </td>
             <td><p>Additional kernel command-lines to append to the main command-line.</p>
+
 </td>
         </tr><tr id="GuestConfig.cpus">
             <td>7</td>
@@ -1084,6 +1168,7 @@ from the command-line.</p>
                 <code>uint8</code>
             </td>
             <td><p>The number of CPUs to provide to a guest.</p>
+
 </td>
         </tr><tr id="GuestConfig.memory">
             <td>8</td>
@@ -1092,6 +1177,7 @@ from the command-line.</p>
                 <code>vector&lt;<a class='link' href='#MemorySpec'>MemorySpec</a>&gt;[32]</code>
             </td>
             <td><p>The layout of memory to be mapped into a guest.</p>
+
 </td>
         </tr><tr id="GuestConfig.interrupts">
             <td>9</td>
@@ -1100,6 +1186,7 @@ from the command-line.</p>
                 <code>vector&lt;uint32&gt;[128]</code>
             </td>
             <td><p>A list of physical interrupts to bind to.</p>
+
 </td>
         </tr><tr id="GuestConfig.block_devices">
             <td>10</td>
@@ -1109,6 +1196,7 @@ from the command-line.</p>
             </td>
             <td><p>A list of block devices to give a guest. Cannot be changed from the
 command-line.</p>
+
 </td>
         </tr><tr id="GuestConfig.net_devices">
             <td>11</td>
@@ -1117,6 +1205,7 @@ command-line.</p>
                 <code>vector&lt;<a class='link' href='#NetSpec'>NetSpec</a>&gt;[32]</code>
             </td>
             <td><p>A list of specifications for network devices.</p>
+
 </td>
         </tr><tr id="GuestConfig.wayland_device">
             <td>12</td>
@@ -1125,6 +1214,7 @@ command-line.</p>
                 <code><a class='link' href='#WaylandDevice'>WaylandDevice</a></code>
             </td>
             <td><p>Optional virtio-wl device.</p>
+
 </td>
         </tr><tr id="GuestConfig.magma_device">
             <td>13</td>
@@ -1133,6 +1223,7 @@ command-line.</p>
                 <code><a class='link' href='#MagmaDevice'>MagmaDevice</a></code>
             </td>
             <td><p>Optional virtio-magma device.</p>
+
 </td>
         </tr><tr id="GuestConfig.default_net">
             <td>14</td>
@@ -1141,6 +1232,7 @@ command-line.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether to add a default network device (assumed if absent).</p>
+
 </td>
         </tr><tr id="GuestConfig.virtio_balloon">
             <td>15</td>
@@ -1149,6 +1241,7 @@ command-line.</p>
                 <code>bool</code>
             </td>
             <td><p>Enable virtio-balloon (assumed if absent).</p>
+
 </td>
         </tr><tr id="GuestConfig.virtio_console">
             <td>16</td>
@@ -1157,6 +1250,7 @@ command-line.</p>
                 <code>bool</code>
             </td>
             <td><p>Enable virtio-console (assumed if absent).</p>
+
 </td>
         </tr><tr id="GuestConfig.virtio_gpu">
             <td>17</td>
@@ -1165,6 +1259,7 @@ command-line.</p>
                 <code>bool</code>
             </td>
             <td><p>Enable virtio-gpu (assumed if absent).</p>
+
 </td>
         </tr><tr id="GuestConfig.virtio_rng">
             <td>18</td>
@@ -1173,6 +1268,7 @@ command-line.</p>
                 <code>bool</code>
             </td>
             <td><p>Enable virtio-rng (assumed if absent).</p>
+
 </td>
         </tr><tr id="GuestConfig.virtio_vsock">
             <td>19</td>
@@ -1181,6 +1277,7 @@ command-line.</p>
                 <code>bool</code>
             </td>
             <td><p>Enable virtio-vsock (assumed if absent).</p>
+
 </td>
         </tr></table>
 
@@ -1192,19 +1289,22 @@ command-line.</p>
 *Defined in [fuchsia.virtualization/guest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest.fidl;l=18)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Guest_GetConsole_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Guest_GetConsole_Response'>Guest_GetConsole_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Guest_GetConsole_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1223,6 +1323,7 @@ command-line.</p>
             <td><p><code>HOST_CID</code> is the reserved context ID (CID) of the host.</p>
 <p>CIDs for guests are assigned by the Manager and can be found in the
 corresponding <code>InstanceInfo</code> structure.</p>
+
 </td>
         </tr>
     <tr id="MAX_BLOCK_DEVICES">
@@ -1231,7 +1332,8 @@ corresponding <code>InstanceInfo</code> structure.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_BLOCK_DEVICE_ID">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=10">MAX_BLOCK_DEVICE_ID</a></td>
@@ -1239,7 +1341,8 @@ corresponding <code>InstanceInfo</code> structure.</p>
                     <code>20</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_INTERRUPTS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=14">MAX_INTERRUPTS</a></td>
@@ -1247,7 +1350,8 @@ corresponding <code>InstanceInfo</code> structure.</p>
                     <code>128</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_MEMORY">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=11">MAX_MEMORY</a></td>
@@ -1255,7 +1359,8 @@ corresponding <code>InstanceInfo</code> structure.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_NET_DEVICES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/guest_config.fidl;l=13">MAX_NET_DEVICES</a></td>
@@ -1263,7 +1368,8 @@ corresponding <code>InstanceInfo</code> structure.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

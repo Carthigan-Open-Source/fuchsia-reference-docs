@@ -5,13 +5,16 @@
 # fuchsia.migration
 
 
+
 ## **PROTOCOLS**
 
 ## CastProvider {#CastProvider}
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=28)*
 
 
+
 ### Get {#CastProvider.Get}
+
 
 
 #### Request {#CastProvider.Get_Request}
@@ -29,6 +32,7 @@
 ### Processed {#CastProvider.Processed}
 
 
+
 #### Request {#CastProvider.Processed_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -40,7 +44,9 @@
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=33)*
 
 
+
 ### Get {#DisplayProvider.Get}
+
 
 
 #### Request {#DisplayProvider.Get_Request}
@@ -58,6 +64,7 @@
 ### Processed {#DisplayProvider.Processed}
 
 
+
 #### Request {#DisplayProvider.Processed_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -69,7 +76,9 @@
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=38)*
 
 
+
 ### Get {#KronkProvider.Get}
+
 
 
 #### Request {#KronkProvider.Get_Request}
@@ -87,6 +96,7 @@
 ### Processed {#KronkProvider.Processed}
 
 
+
 #### Request {#KronkProvider.Processed_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -98,7 +108,9 @@
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=20)*
 
 
+
 ### Get {#Provider.Get}
+
 
 
 #### Request {#Provider.Get_Request}
@@ -116,6 +128,7 @@
 ### Processed {#Provider.Processed}
 
 
+
 #### Request {#Provider.Processed_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -128,10 +141,12 @@
 
 <p>Protocol to watch for changes when a migration of system data is started.</p>
 
+
 ### Watch {#State.Watch}
 
 <p>Hanging get. Will return immediatedly on first call per connection
 and then on change after that.</p>
+
 
 #### Request {#State.Watch_Request}
 <table>
@@ -153,7 +168,9 @@ and then on change after that.</p>
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=43)*
 
 
+
 ### Get {#UltrasoundProvider.Get}
+
 
 
 #### Request {#UltrasoundProvider.Get_Request}
@@ -169,6 +186,7 @@ and then on change after that.</p>
 
 
 ### Processed {#UltrasoundProvider.Processed}
+
 
 
 #### Request {#UltrasoundProvider.Processed_Request}
@@ -193,23 +211,28 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MigrationStatus.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MigrationStatus.IN_PROGRESS">
             <td><code>IN_PROGRESS</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MigrationStatus.COMPLETE">
             <td><code>COMPLETE</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MigrationStatus.ENCOUNTERED_ERROR">
             <td><code>ENCOUNTERED_ERROR</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -224,6 +247,7 @@ Type: <code>uint32</code>
 <p>Table for state of migration operations.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="MigrationState.status">
@@ -232,14 +256,16 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#MigrationStatus'>MigrationStatus</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MigrationState.progress_percentage">
             <td>2</td>
             <td><code>progress_percentage</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

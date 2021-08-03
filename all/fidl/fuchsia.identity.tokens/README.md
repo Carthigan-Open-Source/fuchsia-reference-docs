@@ -10,6 +10,7 @@ providers.</p>
 <p>The actual interaction with these providers is through lower level protocols
 defined in <code>fuchsia.id.external</code>.</p>
 
+
 ## **PROTOCOLS**
 
 ## TokenManager {#TokenManager}
@@ -21,6 +22,7 @@ these credentials (such as OAuth2 access tokens and OpenID Connect ID
 tokens). This provides a &quot;single sign-on&quot; experience for these services on
 Fuchsia, where multiple components can use a service without requiring that
 the user signs in multiple times.</p>
+
 
 ### AddAccount {#TokenManager.AddAccount}
 
@@ -46,6 +48,7 @@ newly authorized account.</li>
 <li>error <code>SERVICE_PROVIDER_DENIED</code> The service provider refused to grant
 the requested token.</li>
 </ul>
+
 
 #### Request {#TokenManager.AddAccount_Request}
 <table>
@@ -96,6 +99,7 @@ this <code>ServiceProvider</code>.</li>
 <li><code>force</code> Whether to force local deletion even when the remote
 revocation cannot be completed.</li>
 </ul>
+
 
 #### Request {#TokenManager.DeleteAccount_Request}
 <table>
@@ -165,6 +169,7 @@ token. The client should call the <code>ReauthorizeAccount</code> method
 before retrying the request.</li>
 </ul>
 
+
 #### Request {#TokenManager.GetOauthAccessToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -229,6 +234,7 @@ that the user reauthenticate before supplying the user info.</li>
 OpenID Connect.</li>
 </ul>
 
+
 #### Request {#TokenManager.GetOpenIdToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -281,6 +287,7 @@ that the user reauthenticate before supplying the user info.</li>
 OpenID Connect.</li>
 </ul>
 
+
 #### Request {#TokenManager.GetOpenIdUserInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -318,6 +325,7 @@ service provider.</p>
 <li><code>account_ids</code> a vector of authorized accounts for <code>service_provider</code>.</li>
 </ul>
 
+
 #### Request {#TokenManager.ListAccounts_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -346,6 +354,7 @@ service provider.</p>
 <ul>
 <li><code>service_providers</code> a vector of available service providers.</li>
 </ul>
+
 
 #### Request {#TokenManager.ListServiceProviders_Request}
 <table>
@@ -384,6 +393,7 @@ default or threshold scopes.</li>
 <li>error <code>SERVICE_PROVIDER_DENIED</code> The service provider refused to grant
 the requested token.</li>
 </ul>
+
 
 #### Request {#TokenManager.ReauthorizeAccount_Request}
 <table>
@@ -424,6 +434,7 @@ that do not include an <code>AccountManager</code>.</p>
 <p>On systems that do include <code>AccountManager</code>, that API should be used to
 acquire a separate <code>TokenManager</code> instance for each system account.</p>
 
+
 ### GetTokenManager {#TokenManagerFactory.GetTokenManager}
 
 <p>Connects a new <code>TokenManager</code> channel.</p>
@@ -434,6 +445,7 @@ channels used to display interactive
 authentication and authorization flows.</li>
 <li><code>token_manager</code> The server end of a <code>TokenManager</code> channel.</li>
 </ul>
+
 
 #### Request {#TokenManagerFactory.GetTokenManager_Request}
 <table>
@@ -461,19 +473,22 @@ authentication and authorization flows.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_AddAccount_Response.account_id">
             <td><code>account_id</code></td>
             <td>
                 <code><a class='link' href='#AccountId'>AccountId</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### TokenManager_DeleteAccount_Response  {#TokenManager_DeleteAccount_Response data-text="TokenManager_DeleteAccount_Response"}
 *Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=208)*
+
 
 
 
@@ -486,13 +501,15 @@ authentication and authorization flows.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_GetOauthAccessToken_Response.access_token">
             <td><code>access_token</code></td>
             <td>
                 <code><a class='link' href='#OauthAccessToken'>OauthAccessToken</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -502,13 +519,15 @@ authentication and authorization flows.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_GetOpenIdToken_Response.id_token">
             <td><code>id_token</code></td>
             <td>
                 <code><a class='link' href='#OpenIdToken'>OpenIdToken</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -518,13 +537,15 @@ authentication and authorization flows.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_GetOpenIdUserInfo_Response.user_info">
             <td><code>user_info</code></td>
             <td>
                 <code><a class='link' href='#OpenIdUserInfo'>OpenIdUserInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -534,13 +555,15 @@ authentication and authorization flows.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_ListAccounts_Response.account_ids">
             <td><code>account_ids</code></td>
             <td>
                 <code>vector&lt;string&gt;[128]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -550,19 +573,22 @@ authentication and authorization flows.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_ListServiceProviders_Response.service_providers">
             <td><code>service_providers</code></td>
             <td>
                 <code>vector&lt;string&gt;[128]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### TokenManager_ReauthorizeAccount_Response  {#TokenManager_ReauthorizeAccount_Response data-text="TokenManager_ReauthorizeAccount_Response"}
 *Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=92)*
+
 
 
 
@@ -582,18 +608,21 @@ Type: <code>uint32</code>
 <p>Specifies the reason that a fuchsia.identity.tokens method failed.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>1</code></td>
             <td><p>Some other problem occurred that cannot be classified using one of the
 more specific statuses. Retry is optional.</p>
+
 </td>
         </tr><tr id="Error.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>2</code></td>
             <td><p>An internal error occurred. This usually indicates a bug within the
 Token Manager itself. Retry is optional.</p>
+
 </td>
         </tr><tr id="Error.UNSUPPORTED_OPERATION">
             <td><code>UNSUPPORTED_OPERATION</code></td>
@@ -601,48 +630,56 @@ Token Manager itself. Retry is optional.</p>
             <td><p>The requested operation is not supported for the requested entity. For
 example, some service providers may not support some types of token.
 The request should not be retried.</p>
+
 </td>
         </tr><tr id="Error.INVALID_REQUEST">
             <td><code>INVALID_REQUEST</code></td>
             <td><code>4</code></td>
             <td><p>The request was malformed in some way, such as using an empty string for
 service provider. The request should not be retried.</p>
+
 </td>
         </tr><tr id="Error.RESOURCE">
             <td><code>RESOURCE</code></td>
             <td><code>5</code></td>
             <td><p>A local resource error occurred such as I/O, FIDL, or memory allocation
 failure. Retry, after a delay, is recommended.</p>
+
 </td>
         </tr><tr id="Error.NETWORK">
             <td><code>NETWORK</code></td>
             <td><code>6</code></td>
             <td><p>A network error occurred while communicating with a server or the server
 was unreachable.  Retry, after a delay, is recommended.</p>
+
 </td>
         </tr><tr id="Error.INVALID_SERVICE_PROVIDER">
             <td><code>INVALID_SERVICE_PROVIDER</code></td>
             <td><code>7</code></td>
             <td><p>The request referred to a missing service provider or one where the auth
 provider component is misconfigured or failed.</p>
+
 </td>
         </tr><tr id="Error.INVALID_ACCOUNT">
             <td><code>INVALID_ACCOUNT</code></td>
             <td><code>8</code></td>
             <td><p>The request referred to an account that is not found for the specified
 service provider. The request should not be retried.</p>
+
 </td>
         </tr><tr id="Error.SERVICE_PROVIDER_ERROR">
             <td><code>SERVICE_PROVIDER_ERROR</code></td>
             <td><code>10</code></td>
             <td><p>The service provider returned a error that indicates a failure within
 the service provider itself. Retry, after a delay, is recommended.</p>
+
 </td>
         </tr><tr id="Error.SERVICE_PROVIDER_DENIED">
             <td><code>SERVICE_PROVIDER_DENIED</code></td>
             <td><code>11</code></td>
             <td><p>The service provider refused to grant the requested token. The request
 should not be retried.</p>
+
 </td>
         </tr><tr id="Error.SERVICE_PROVIDER_REAUTHORIZE">
             <td><code>SERVICE_PROVIDER_REAUTHORIZE</code></td>
@@ -650,12 +687,14 @@ should not be retried.</p>
             <td><p>The service provider requires that the user reauthenticate before
 supplying the requested token. The client should call the
 <code>ReauthorizeAccount</code> method before retrying the request.</p>
+
 </td>
         </tr><tr id="Error.ABORTED">
             <td><code>ABORTED</code></td>
             <td><code>13</code></td>
             <td><p>The user cancelled or failed an interactive flow. The caller should
 gather user consent before any retry of the request.</p>
+
 </td>
         </tr></table>
 
@@ -671,6 +710,7 @@ gather user consent before any retry of the request.</p>
 <p>An OAuth 2.0 Access Token.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="OauthAccessToken.content">
@@ -680,6 +720,7 @@ gather user consent before any retry of the request.</p>
                 <code>string</code>
             </td>
             <td><p>The content of the token.</p>
+
 </td>
         </tr><tr id="OauthAccessToken.expiry_time">
             <td>2</td>
@@ -689,6 +730,7 @@ gather user consent before any retry of the request.</p>
             </td>
             <td><p>The UTC time at which the token will expire. If the field is absent the
 token does not have a fixed expiry time.</p>
+
 </td>
         </tr></table>
 
@@ -700,6 +742,7 @@ token does not have a fixed expiry time.</p>
 <p>A long-lived OAuth 2.0 Refresh Token.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="OauthRefreshToken.content">
@@ -709,6 +752,7 @@ token does not have a fixed expiry time.</p>
                 <code>string</code>
             </td>
             <td><p>The content of the token.</p>
+
 </td>
         </tr><tr id="OauthRefreshToken.account_id">
             <td>2</td>
@@ -718,6 +762,7 @@ token does not have a fixed expiry time.</p>
             </td>
             <td><p>A unique identifier for the account that the token refers to, as
 specified by the authorization server.</p>
+
 </td>
         </tr></table>
 
@@ -729,6 +774,7 @@ specified by the authorization server.</p>
 <p>An OpenID Connect ID Token.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="OpenIdToken.content">
@@ -738,6 +784,7 @@ specified by the authorization server.</p>
                 <code>string</code>
             </td>
             <td><p>The content of the JSON Web Token.</p>
+
 </td>
         </tr><tr id="OpenIdToken.expiry_time">
             <td>2</td>
@@ -747,6 +794,7 @@ specified by the authorization server.</p>
             </td>
             <td><p>The UTC time at which the token will expire. If the field is absent the
 token does not have a fixed expiry time.</p>
+
 </td>
         </tr></table>
 
@@ -758,6 +806,7 @@ token does not have a fixed expiry time.</p>
 <p>The reponse from an OpenID Connect UserInfo endpoint.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="OpenIdUserInfo.subject">
@@ -767,6 +816,7 @@ token does not have a fixed expiry time.</p>
                 <code>string[255]</code>
             </td>
             <td><p>The subject to which this info applies.</p>
+
 </td>
         </tr><tr id="OpenIdUserInfo.name">
             <td>2</td>
@@ -775,6 +825,7 @@ token does not have a fixed expiry time.</p>
                 <code>string</code>
             </td>
             <td><p>The user's full name.</p>
+
 </td>
         </tr><tr id="OpenIdUserInfo.email">
             <td>3</td>
@@ -783,6 +834,7 @@ token does not have a fixed expiry time.</p>
                 <code>string</code>
             </td>
             <td><p>The user's email address.</p>
+
 </td>
         </tr><tr id="OpenIdUserInfo.picture">
             <td>4</td>
@@ -791,6 +843,7 @@ token does not have a fixed expiry time.</p>
                 <code>string</code>
             </td>
             <td><p>A URL to a profile picture for the user.</p>
+
 </td>
         </tr></table>
 
@@ -802,23 +855,27 @@ token does not have a fixed expiry time.</p>
 *Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=67)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_AddAccount_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TokenManager_AddAccount_Response'>TokenManager_AddAccount_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TokenManager_AddAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TokenManager_DeleteAccount_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TokenManager_DeleteAccount_Result data-text="TokenManager_DeleteAccount_Result"}
 *Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=208)*
+
 
 
 <table>
@@ -827,17 +884,20 @@ token does not have a fixed expiry time.</p>
             <td>
                 <code><a class='link' href='#TokenManager_DeleteAccount_Response'>TokenManager_DeleteAccount_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TokenManager_DeleteAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TokenManager_GetOauthAccessToken_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TokenManager_GetOauthAccessToken_Result data-text="TokenManager_GetOauthAccessToken_Result"}
 *Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=130)*
+
 
 
 <table>
@@ -846,17 +906,20 @@ token does not have a fixed expiry time.</p>
             <td>
                 <code><a class='link' href='#TokenManager_GetOauthAccessToken_Response'>TokenManager_GetOauthAccessToken_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TokenManager_GetOauthAccessToken_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TokenManager_GetOpenIdToken_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TokenManager_GetOpenIdToken_Result data-text="TokenManager_GetOpenIdToken_Result"}
 *Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=179)*
+
 
 
 <table>
@@ -865,17 +928,20 @@ token does not have a fixed expiry time.</p>
             <td>
                 <code><a class='link' href='#TokenManager_GetOpenIdToken_Response'>TokenManager_GetOpenIdToken_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TokenManager_GetOpenIdToken_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TokenManager_GetOpenIdUserInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TokenManager_GetOpenIdUserInfo_Result data-text="TokenManager_GetOpenIdUserInfo_Result"}
 *Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=150)*
+
 
 
 <table>
@@ -884,17 +950,20 @@ token does not have a fixed expiry time.</p>
             <td>
                 <code><a class='link' href='#TokenManager_GetOpenIdUserInfo_Response'>TokenManager_GetOpenIdUserInfo_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TokenManager_GetOpenIdUserInfo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TokenManager_ListAccounts_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TokenManager_ListAccounts_Result data-text="TokenManager_ListAccounts_Result"}
 *Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=41)*
+
 
 
 <table>
@@ -903,17 +972,20 @@ token does not have a fixed expiry time.</p>
             <td>
                 <code><a class='link' href='#TokenManager_ListAccounts_Response'>TokenManager_ListAccounts_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TokenManager_ListAccounts_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TokenManager_ListServiceProviders_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TokenManager_ListServiceProviders_Result data-text="TokenManager_ListServiceProviders_Result"}
 *Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=30)*
+
 
 
 <table>
@@ -922,17 +994,20 @@ token does not have a fixed expiry time.</p>
             <td>
                 <code><a class='link' href='#TokenManager_ListServiceProviders_Response'>TokenManager_ListServiceProviders_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TokenManager_ListServiceProviders_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TokenManager_ReauthorizeAccount_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TokenManager_ReauthorizeAccount_Result data-text="TokenManager_ReauthorizeAccount_Result"}
 *Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=92)*
+
 
 
 <table>
@@ -941,13 +1016,15 @@ token does not have a fixed expiry time.</p>
             <td>
                 <code><a class='link' href='#TokenManager_ReauthorizeAccount_Response'>TokenManager_ReauthorizeAccount_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TokenManager_ReauthorizeAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -965,6 +1042,7 @@ token does not have a fixed expiry time.</p>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of Accounts that can be authorized within a service
 provider for a single instance of TokenManager.</p>
+
 </td>
         </tr>
     <tr id="MAX_ACCOUNT_ID_SIZE">
@@ -974,6 +1052,7 @@ provider for a single instance of TokenManager.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum length of an account ID string, in bytes.</p>
+
 </td>
         </tr>
     <tr id="MAX_AUDIENCE_COUNT">
@@ -983,6 +1062,7 @@ provider for a single instance of TokenManager.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of audiences that may be requested for a single ID token.</p>
+
 </td>
         </tr>
     <tr id="MAX_AUDIENCE_SIZE">
@@ -992,6 +1072,7 @@ provider for a single instance of TokenManager.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum length of an OpenID audience string, in bytes.</p>
+
 </td>
         </tr>
     <tr id="MAX_CLIENT_ID_SIZE">
@@ -1001,6 +1082,7 @@ provider for a single instance of TokenManager.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum length of an OAuth client ID, in bytes.</p>
+
 </td>
         </tr>
     <tr id="MAX_SCOPE_COUNT">
@@ -1010,6 +1092,7 @@ provider for a single instance of TokenManager.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of OAuth scopes that may be requested for a single token.</p>
+
 </td>
         </tr>
     <tr id="MAX_SCOPE_SIZE">
@@ -1019,6 +1102,7 @@ provider for a single instance of TokenManager.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum length of an OAuth scope, in bytes.</p>
+
 </td>
         </tr>
     <tr id="MAX_SERVICE_PROVIDER_COUNT">
@@ -1029,6 +1113,7 @@ provider for a single instance of TokenManager.</p>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of service providers for which <code>AuthProvider</code> components
 can be simultaneously installed.</p>
+
 </td>
         </tr>
     
@@ -1046,24 +1131,28 @@ can be simultaneously installed.</p>
             <td><p>An identifier for the account that a token is issued against, as specified
 by the authorization server. Account identifiers are guaranteed to be unique
 within an auth provider type.</p>
+
 </td>
         </tr><tr id="Audience">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=33">Audience</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_AUDIENCE_SIZE'>MAX_AUDIENCE_SIZE</a></code>]</td>
             <td><p>An OpenID audience string.</p>
+
 </td>
         </tr><tr id="ClientId">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=18">ClientId</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_CLIENT_ID_SIZE'>MAX_CLIENT_ID_SIZE</a></code>]</td>
             <td><p>An OAuth client ID string.</p>
+
 </td>
         </tr><tr id="Scope">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/common.fidl;l=24">Scope</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_SCOPE_SIZE'>MAX_SCOPE_SIZE</a></code>]</td>
             <td><p>An OAuth scope string.</p>
+
 </td>
         </tr><tr id="ServiceProvider">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=17">ServiceProvider</a></td>
@@ -1072,6 +1161,7 @@ within an auth provider type.</p>
             <td><p>The primary domain name of the service provider used to authorize accounts.
 Only one <code>AuthProvider</code> component can be installed for each service provider
 at a time.</p>
+
 </td>
         </tr></table>
 

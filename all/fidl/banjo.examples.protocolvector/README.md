@@ -5,13 +5,16 @@
 # banjo.examples.protocolvector
 
 
+
 ## **PROTOCOLS**
 
 ## Vector {#Vector}
 *Defined in [banjo.examples.protocolvector/protocolvector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolvector.test.fidl;l=12)*
 
 
+
 ### Bool {#Vector.Bool}
+
 
 
 #### Request {#Vector.Bool_Request}
@@ -38,6 +41,7 @@
 ### Float32 {#Vector.Float32}
 
 
+
 #### Request {#Vector.Float32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -60,6 +64,7 @@
         </tr></table>
 
 ### Float64 {#Vector.Float64}
+
 
 
 #### Request {#Vector.Float64_Request}
@@ -86,6 +91,7 @@
 ### Handle {#Vector.Handle}
 
 
+
 #### Request {#Vector.Handle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -108,6 +114,7 @@
         </tr></table>
 
 ### Int16 {#Vector.Int16}
+
 
 
 #### Request {#Vector.Int16_Request}
@@ -134,6 +141,7 @@
 ### Int32 {#Vector.Int32}
 
 
+
 #### Request {#Vector.Int32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -156,6 +164,7 @@
         </tr></table>
 
 ### Int64 {#Vector.Int64}
+
 
 
 #### Request {#Vector.Int64_Request}
@@ -182,6 +191,7 @@
 ### Int8 {#Vector.Int8}
 
 
+
 #### Request {#Vector.Int8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -204,6 +214,7 @@
         </tr></table>
 
 ### Uint16 {#Vector.Uint16}
+
 
 
 #### Request {#Vector.Uint16_Request}
@@ -230,6 +241,7 @@
 ### Uint32 {#Vector.Uint32}
 
 
+
 #### Request {#Vector.Uint32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -254,6 +266,7 @@
 ### Uint64 {#Vector.Uint64}
 
 
+
 #### Request {#Vector.Uint64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -276,6 +289,7 @@
         </tr></table>
 
 ### Uint8 {#Vector.Uint8}
+
 
 
 #### Request {#Vector.Uint8_Request}
@@ -303,7 +317,9 @@
 *Defined in [banjo.examples.protocolvector/protocolvector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolvector.test.fidl;l=79)*
 
 
+
 ### Bool {#Vector2.Bool}
+
 
 
 #### Request {#Vector2.Bool_Request}
@@ -330,6 +346,7 @@
 ### Float32 {#Vector2.Float32}
 
 
+
 #### Request {#Vector2.Float32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -352,6 +369,7 @@
         </tr></table>
 
 ### Float64 {#Vector2.Float64}
+
 
 
 #### Request {#Vector2.Float64_Request}
@@ -378,6 +396,7 @@
 ### Handle {#Vector2.Handle}
 
 
+
 #### Request {#Vector2.Handle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -400,6 +419,7 @@
         </tr></table>
 
 ### Int16 {#Vector2.Int16}
+
 
 
 #### Request {#Vector2.Int16_Request}
@@ -426,6 +446,7 @@
 ### Int32 {#Vector2.Int32}
 
 
+
 #### Request {#Vector2.Int32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -448,6 +469,7 @@
         </tr></table>
 
 ### Int64 {#Vector2.Int64}
+
 
 
 #### Request {#Vector2.Int64_Request}
@@ -474,6 +496,7 @@
 ### Int8 {#Vector2.Int8}
 
 
+
 #### Request {#Vector2.Int8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -496,6 +519,7 @@
         </tr></table>
 
 ### Uint16 {#Vector2.Uint16}
+
 
 
 #### Request {#Vector2.Uint16_Request}
@@ -522,6 +546,7 @@
 ### Uint32 {#Vector2.Uint32}
 
 
+
 #### Request {#Vector2.Uint32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -546,6 +571,7 @@
 ### Uint64 {#Vector2.Uint64}
 
 
+
 #### Request {#Vector2.Uint64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -568,6 +594,7 @@
         </tr></table>
 
 ### Uint8 {#Vector2.Uint8}
+
 
 
 #### Request {#Vector2.Uint8_Request}
@@ -595,7 +622,9 @@
 *Defined in [banjo.examples.protocolvector/protocolvector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolvector.test.fidl;l=144)*
 
 
+
 ### Bool {#VectorOfVectors.Bool}
+
 
 
 #### Request {#VectorOfVectors.Bool_Request}
@@ -622,6 +651,7 @@
 ### Float32 {#VectorOfVectors.Float32}
 
 
+
 #### Request {#VectorOfVectors.Float32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -644,6 +674,7 @@
         </tr></table>
 
 ### Float64 {#VectorOfVectors.Float64}
+
 
 
 #### Request {#VectorOfVectors.Float64_Request}
@@ -670,6 +701,7 @@
 ### Handle {#VectorOfVectors.Handle}
 
 
+
 #### Request {#VectorOfVectors.Handle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -692,6 +724,7 @@
         </tr></table>
 
 ### Int16 {#VectorOfVectors.Int16}
+
 
 
 #### Request {#VectorOfVectors.Int16_Request}
@@ -718,6 +751,7 @@
 ### Int32 {#VectorOfVectors.Int32}
 
 
+
 #### Request {#VectorOfVectors.Int32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -740,6 +774,7 @@
         </tr></table>
 
 ### Int64 {#VectorOfVectors.Int64}
+
 
 
 #### Request {#VectorOfVectors.Int64_Request}
@@ -766,6 +801,7 @@
 ### Int8 {#VectorOfVectors.Int8}
 
 
+
 #### Request {#VectorOfVectors.Int8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -788,6 +824,7 @@
         </tr></table>
 
 ### Uint16 {#VectorOfVectors.Uint16}
+
 
 
 #### Request {#VectorOfVectors.Uint16_Request}
@@ -814,6 +851,7 @@
 ### Uint32 {#VectorOfVectors.Uint32}
 
 
+
 #### Request {#VectorOfVectors.Uint32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -838,6 +876,7 @@
 ### Uint64 {#VectorOfVectors.Uint64}
 
 
+
 #### Request {#VectorOfVectors.Uint64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -860,6 +899,7 @@
         </tr></table>
 
 ### Uint8 {#VectorOfVectors.Uint8}
+
 
 
 #### Request {#VectorOfVectors.Uint8_Request}
@@ -906,7 +946,8 @@
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

@@ -5,13 +5,16 @@
 # fidl.llcpp.types.test
 
 
+
 ## **PROTOCOLS**
 
 ## Baz {#Baz}
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=91)*
 
 
+
 ### Foo {#Baz.Foo}
+
 
 
 #### Request {#Baz.Foo_Request}
@@ -52,7 +55,9 @@ do:</li>
 <li>write tests in C++ using MsgWrapper::MyUnionResponse</li>
 </ul>
 
+
 ### TestNonResourceXUnion {#MsgWrapper.TestNonResourceXUnion}
+
 
 
 #### Request {#MsgWrapper.TestNonResourceXUnion_Request}
@@ -74,6 +79,7 @@ do:</li>
 ### TestResourceTable {#MsgWrapper.TestResourceTable}
 
 
+
 #### Request {#MsgWrapper.TestResourceTable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -93,6 +99,7 @@ do:</li>
 ### TestTable {#MsgWrapper.TestTable}
 
 
+
 #### Request {#MsgWrapper.TestTable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -110,6 +117,7 @@ do:</li>
         </tr></table>
 
 ### TestXUnion {#MsgWrapper.TestXUnion}
+
 
 
 #### Request {#MsgWrapper.TestXUnion_Request}
@@ -132,7 +140,9 @@ do:</li>
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=74)*
 
 
+
 ### TestMethod {#TestInterface.TestMethod}
+
 
 
 #### Request {#TestInterface.TestMethod_Request}
@@ -160,7 +170,9 @@ do:</li>
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=156)*
 
 
+
 ### NonNullableChannel {#TypesTest.NonNullableChannel}
+
 
 
 #### Request {#TypesTest.NonNullableChannel_Request}
@@ -178,6 +190,7 @@ do:</li>
 ### RequestOf512Bytes {#TypesTest.RequestOf512Bytes}
 
 
+
 #### Request {#TypesTest.RequestOf512Bytes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -191,6 +204,7 @@ do:</li>
 
 
 ### RequestOf513Bytes {#TypesTest.RequestOf513Bytes}
+
 
 
 #### Request {#TypesTest.RequestOf513Bytes_Request}
@@ -214,19 +228,22 @@ do:</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CopyableStruct.x">
             <td><code>x</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### EmptyStruct  {#EmptyStruct data-text="EmptyStruct"}
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=119)*
+
 
 
 
@@ -240,13 +257,15 @@ do:</li>
 <p>Verifies that method argument types don't conflict with user-defined types.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FooRequest.bar">
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -256,13 +275,15 @@ do:</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FooResponse.bar">
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -272,13 +293,15 @@ do:</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MoveOnlyStruct.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -288,13 +311,15 @@ do:</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestStrictXUnionInStruct.xu">
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#TestStrictXUnion'>TestStrictXUnion</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -304,13 +329,15 @@ do:</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>vector&lt;uint32&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -326,23 +353,28 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlexibleEnum.B">
             <td><code>B</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleEnum.D">
             <td><code>D</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleEnum.E">
             <td><code>E</code></td>
             <td><code>8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleEnum.CUSTOM">
             <td><code>CUSTOM</code></td>
             <td><code>56</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### StrictEnum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictEnum}
@@ -352,19 +384,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StrictEnum.B">
             <td><code>B</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StrictEnum.D">
             <td><code>D</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StrictEnum.E">
             <td><code>E</code></td>
             <td><code>8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -379,6 +415,7 @@ Type: <code>uint32</code>
 <p>Verifies that an empty table compiles.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
@@ -391,6 +428,7 @@ Type: <code>uint32</code>
 <p>Verifies that user code can build and access tables.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="SampleTable.x">
@@ -399,27 +437,31 @@ Type: <code>uint32</code>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SampleTable.y">
             <td>2</td>
             <td><code>y</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SampleTable.vector_of_struct">
             <td>3</td>
             <td><code>vector_of_struct</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#CopyableStruct'>CopyableStruct</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TableWithSubTables  {#TableWithSubTables data-text="TableWithSubTables"}
 
 
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=99)*
+
 
 
 
@@ -431,27 +473,31 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#SampleTable'>SampleTable</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TableWithSubTables.vt">
             <td>2</td>
             <td><code>vt</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SampleTable'>SampleTable</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TableWithSubTables.at">
             <td>3</td>
             <td><code>at</code></td>
             <td>
                 <code>[3]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TestResourceTable [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TestResourceTable data-text="TestResourceTable"}
 
 
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=125)*
+
 
 
 
@@ -463,13 +509,15 @@ Type: <code>uint32</code>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TestTable  {#TestTable data-text="TestTable"}
 
 
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=121)*
+
 
 
 
@@ -481,7 +529,8 @@ Type: <code>uint32</code>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -492,17 +541,20 @@ Type: <code>uint32</code>
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=42)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestNonResourceXUnion.primitive">
             <td><code>primitive</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TestStrictXUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestStrictXUnion data-text="TestStrictXUnion"}
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=33)*
+
 
 
 <table>
@@ -511,13 +563,15 @@ Type: <code>uint32</code>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TestStrictXUnion.copyable">
             <td><code>copyable</code></td>
             <td>
                 <code><a class='link' href='#CopyableStruct'>CopyableStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TestUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TestUnion data-text="TestUnion"}
@@ -525,29 +579,34 @@ Type: <code>uint32</code>
 
 <p>Verifies that user code can manipulate these union payloads.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestUnion.primitive">
             <td><code>primitive</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TestUnion.copyable">
             <td><code>copyable</code></td>
             <td>
                 <code><a class='link' href='#CopyableStruct'>CopyableStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TestUnion.move_only">
             <td><code>move_only</code></td>
             <td>
                 <code><a class='link' href='#MoveOnlyStruct'>MoveOnlyStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TestXUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TestXUnion data-text="TestXUnion"}
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=27)*
+
 
 
 <table>
@@ -556,19 +615,22 @@ Type: <code>uint32</code>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TestXUnion.copyable">
             <td><code>copyable</code></td>
             <td>
                 <code><a class='link' href='#CopyableStruct'>CopyableStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TestXUnion.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -584,19 +646,23 @@ Type: <code>uint8</code>
 tests parameterized on both bits types.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlexibleBits.B">
             <td>B</td>
             <td>2</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleBits.D">
             <td>D</td>
             <td>4</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleBits.E">
             <td>E</td>
             <td>8</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### StrictBits [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictBits}
@@ -609,19 +675,23 @@ Type: <code>uint8</code>
 int, and therefore special casting is required to properly compile.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StrictBits.B">
             <td>B</td>
             <td>2</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StrictBits.D">
             <td>D</td>
             <td>4</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StrictBits.E">
             <td>E</td>
             <td>8</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

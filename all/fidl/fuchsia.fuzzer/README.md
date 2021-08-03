@@ -32,6 +32,7 @@ a compatible Fuchsia transport library for libFuzzer using FIDL and Zircon objec
 <p>See also:
 https://github.com/llvm/llvm-project/blob/main/compiler-rt/lib/fuzzer/FuzzerRemoteInterface.h</p>
 
+
 ## **PROTOCOLS**
 
 ## DataProvider {#DataProvider}
@@ -49,6 +50,7 @@ can consume a portion of the test input using this protocol.</p>
 is &quot;fuzzer-stable&quot;, i.e. most mutations such as adding or removing bytes shouldn't radically
 alter what data the consumers receive.</p>
 
+
 ### Register {#DataProvider.Register}
 
 <p>Associates a shared VMO with a partition label.</p>
@@ -59,6 +61,7 @@ DataProvider to be able to partition the test input in the same manner regardles
 a data consumer connects. The provided eventpair should be used to signal when test input
 data is available.</p>
 <p>The channel is closed on error. Clients should not attempt to reconnect.</p>
+
 
 #### Request {#DataProvider.Register_Request}
 <table>
@@ -96,6 +99,7 @@ only be used during set-up (Connect, AddCoverage) or tear-down (HandleError). Al
 coordination between processes during fuzzing should use the objects shared during set-up, e.g.
 the eventpair and VMOs.</p>
 
+
 ### AddCoverage {#Proxy.AddCoverage}
 
 <p>Registers the provided VMOs to be used for inline 8-bit edge counters and PC tables.</p>
@@ -106,6 +110,7 @@ setting up the shared coverage.</p>
 <p>See also:
 https://clang.llvm.org/docs/SanitizerCoverage.html#inline-8bit-counters
 https://clang.llvm.org/docs/SanitizerCoverage.html#pc-table</p>
+
 
 #### Request {#Proxy.AddCoverage_Request}
 <table>
@@ -136,6 +141,7 @@ as used by the libFuzzer interfaces, and an eventpair by which the engine and re
 processes can signal each other. The engine returns the subset of the fuzzing options that
 are needed by the remote process.</p>
 <p>The channel is closed on error. Clients should not attempt to reconnect.</p>
+
 
 #### Request {#Proxy.Connect_Request}
 <table>
@@ -176,6 +182,7 @@ process.</p>
 <p>See also:
 https://github.com/llvm/llvm-project/blob/main/compiler-rt/lib/fuzzer/FuzzerMonitor.h</p>
 
+
 #### Request {#Proxy.HandleError_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -208,10 +215,12 @@ the engine process a means to send these requests back to the remote process.</p
 <p>Implementations should take care to track the thread and/or other execution context that
 instantiates the service, as requests should be satisfied from the same context.</p>
 
+
 ### PrintMemoryProfile {#RemoteDiagnostics.PrintMemoryProfile}
 
 <p>Prints the memory statistics from the thread that invoked Proxy.HandleError to the remote
 process's standard output, which is either the engine process's stdout or logfile.</p>
+
 
 #### Request {#RemoteDiagnostics.PrintMemoryProfile_Request}
 <table>
@@ -228,6 +237,7 @@ process's standard output, which is either the engine process's stdout or logfil
 
 <p>Prints the call stack from the thread that invoked Proxy.HandleError to the remote process's
 standard output, which is either the engine process's stdout or logfile.</p>
+
 
 #### Request {#RemoteDiagnostics.PrintStackTrace_Request}
 <table>
@@ -255,31 +265,38 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FuzzerError.CRASH">
             <td><code>CRASH</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FuzzerError.DEATH">
             <td><code>DEATH</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FuzzerError.EXIT">
             <td><code>EXIT</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FuzzerError.LEAK">
             <td><code>LEAK</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FuzzerError.MALLOC_LIMIT">
             <td><code>MALLOC_LIMIT</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FuzzerError.RSS_LIMIT">
             <td><code>RSS_LIMIT</code></td>
             <td><code>6</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -299,7 +316,8 @@ Type: <code>uint8</code>
                     <code>128</code>
                 </td>
                 <td><code>int32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_OPTIONS_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=42">MAX_OPTIONS_SIZE</a></td>
@@ -311,6 +329,7 @@ Type: <code>uint8</code>
 sequence of bytes.</p>
 <p>See also:
 https://github.com/llvm/llvm-project/blob/main/compiler-rt/lib/fuzzer/FuzzerRemoteInterface.h</p>
+
 </td>
         </tr>
     
@@ -325,6 +344,7 @@ https://github.com/llvm/llvm-project/blob/main/compiler-rt/lib/fuzzer/FuzzerRemo
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=43">FuzzerProxiedOptions</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_OPTIONS_SIZE'>MAX_OPTIONS_SIZE</a></code>]</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

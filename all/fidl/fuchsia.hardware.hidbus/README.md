@@ -5,13 +5,16 @@
 # fuchsia.hardware.hidbus
 
 
+
 ## **PROTOCOLS**
 
 ## Hidbus {#Hidbus}
 *Defined in [fuchsia.hardware.hidbus/hidbus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=61)*
 
 
+
 ### GetDescriptor {#Hidbus.GetDescriptor}
+
 
 
 #### Request {#Hidbus.GetDescriptor_Request}
@@ -43,6 +46,7 @@
 ### GetIdle {#Hidbus.GetIdle}
 
 
+
 #### Request {#Hidbus.GetIdle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -72,6 +76,7 @@
 ### GetProtocol {#Hidbus.GetProtocol}
 
 
+
 #### Request {#Hidbus.GetProtocol_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -94,6 +99,7 @@
         </tr></table>
 
 ### GetReport {#Hidbus.GetReport}
+
 
 
 #### Request {#Hidbus.GetReport_Request}
@@ -132,6 +138,7 @@
 <p>Obtain information about the hidbus device and supported features.
 Safe to call at any time.</p>
 
+
 #### Request {#Hidbus.Query_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -159,6 +166,7 @@ Safe to call at any time.</p>
         </tr></table>
 
 ### SetIdle {#Hidbus.SetIdle}
+
 
 
 #### Request {#Hidbus.SetIdle_Request}
@@ -190,6 +198,7 @@ Safe to call at any time.</p>
 ### SetProtocol {#Hidbus.SetProtocol}
 
 
+
 #### Request {#Hidbus.SetProtocol_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -212,6 +221,7 @@ Safe to call at any time.</p>
         </tr></table>
 
 ### SetReport {#Hidbus.SetReport}
+
 
 
 #### Request {#Hidbus.SetReport_Request}
@@ -251,6 +261,7 @@ Safe to call at any time.</p>
 ifc-&gt;io_queue before this function returns. It is an error to start an
 already-started hidbus device.</p>
 
+
 #### Request {#Hidbus.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -276,6 +287,7 @@ already-started hidbus device.</p>
 
 <p>Stop the hidbus device. Safe to call if the hidbus is already stopped.</p>
 
+
 #### Request {#Hidbus.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -291,12 +303,14 @@ already-started hidbus device.</p>
 *Defined in [fuchsia.hardware.hidbus/hidbus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=47)*
 
 
+
 ### IoQueue {#HidbusIfc.IoQueue}
 
 <p>Queues a report received by the hidbus device.
 Timestamp should be whenever the report was created. Ideally it should
 come from the driver's IRQ callback. If the driver doesn't have
 something like that it should fill this with <code>zx_clock_get_monotonic()</code></p>
+
 
 #### Request {#HidbusIfc.IoQueue_Request}
 <table>
@@ -328,48 +342,55 @@ something like that it should fill this with <code>zx_clock_get_monotonic()</cod
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HidInfo.dev_num">
             <td><code>dev_num</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="HidInfo.device_class">
             <td><code>device_class</code></td>
             <td>
                 <code><a class='link' href='#HidDeviceClass'>HidDeviceClass</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="HidInfo.boot_device">
             <td><code>boot_device</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="HidInfo.vendor_id">
             <td><code>vendor_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="HidInfo.product_id">
             <td><code>product_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="HidInfo.version">
             <td><code>version</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -385,11 +406,13 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HidDescriptionType.REPORT">
             <td><code>REPORT</code></td>
             <td><code>34</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### HidDeviceClass [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#HidDeviceClass}
@@ -399,23 +422,28 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HidDeviceClass.OTHER">
             <td><code>OTHER</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="HidDeviceClass.KBD">
             <td><code>KBD</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="HidDeviceClass.POINTER">
             <td><code>POINTER</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="HidDeviceClass.KBD_POINTER">
             <td><code>KBD_POINTER</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### HidProtocol [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#HidProtocol}
@@ -425,15 +453,18 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HidProtocol.BOOT">
             <td><code>BOOT</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="HidProtocol.REPORT">
             <td><code>REPORT</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### HidReportType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#HidReportType}
@@ -443,19 +474,23 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HidReportType.INPUT">
             <td><code>INPUT</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="HidReportType.OUTPUT">
             <td><code>OUTPUT</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="HidReportType.FEATURE">
             <td><code>FEATURE</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -475,7 +510,8 @@ Type: <code>uint8</code>
                     <code>0</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="HID_DEVICE_CLASS_LAS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=33">HID_DEVICE_CLASS_LAS</a></td>
@@ -483,7 +519,8 @@ Type: <code>uint8</code>
                     <code>3</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="HID_MAX_DESC_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=8">HID_MAX_DESC_LEN</a></td>
@@ -491,7 +528,8 @@ Type: <code>uint8</code>
                     <code>8192</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

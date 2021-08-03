@@ -5,10 +5,12 @@
 # fuchsia.ui.policy.accessibility
 
 
+
 ## **PROTOCOLS**
 
 ## PointerEventRegistry {#PointerEventRegistry}
 *Defined in [fuchsia.ui.policy.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy.accessibility/accessibility.fidl;l=9)*
+
 
 
 ### Register {#PointerEventRegistry.Register}
@@ -18,6 +20,7 @@ pointer events. These events will be handled by the accessibility
 listener, which will have the chance to either consume or reject them.
 If rejected, they will continue their normal flow. Only one listener can
 be registered.</p>
+
 
 #### Request {#PointerEventRegistry.Register_Request}
 <table>

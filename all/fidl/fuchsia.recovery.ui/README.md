@@ -5,6 +5,7 @@
 # fuchsia.recovery.ui
 
 
+
 ## **PROTOCOLS**
 
 ## FactoryResetCountdown {#FactoryResetCountdown}
@@ -13,11 +14,13 @@
 <p>Protocol to watch for changes when a factory reset countdown is started or
 cancelled. An immediate factory reset does not start a countdown.</p>
 
+
 ### Watch {#FactoryResetCountdown.Watch}
 
 <p>Hanging get that returns when a factory reset is scheduled or a
 scheduled factory reset is cancelled. Will return immediately on first
 call per connection and then on change after that.</p>
+
 
 #### Request {#FactoryResetCountdown.Watch_Request}
 <table>
@@ -54,6 +57,7 @@ call per connection and then on change after that.</p>
 current factory reset state.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="FactoryResetCountdownState.scheduled_reset_time">
@@ -65,6 +69,7 @@ current factory reset state.</p>
             <td><p>The time of when factory reset is scheduled to be triggered when a
 countdown for factory reset is in progress with respect to the monotonic
 clock. This field is left unpopulated if no reset is scheduled.</p>
+
 </td>
         </tr></table>
 

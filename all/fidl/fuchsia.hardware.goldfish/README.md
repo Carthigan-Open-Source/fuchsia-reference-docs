@@ -5,15 +5,18 @@
 # fuchsia.hardware.goldfish
 
 
+
 ## **PROTOCOLS**
 
 ## AddressSpaceChildDriver {#AddressSpaceChildDriver}
 *Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl;l=74)*
 
 
+
 ### AllocateBlock {#AddressSpaceChildDriver.AllocateBlock}
 
 <p>Allocates goldfish address space of given size.</p>
+
 
 #### Request {#AddressSpaceChildDriver.AllocateBlock_Request}
 <table>
@@ -54,6 +57,7 @@ regions across different connections, but within a connection, we
 require the claimed regions to be disjoint. Otherwise,
 <code>ZX_ERROR_INVALID_ARGS1</code> is returned.</p>
 
+
 #### Request {#AddressSpaceChildDriver.ClaimSharedBlock_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -89,6 +93,7 @@ require the claimed regions to be disjoint. Otherwise,
 
 <p>Free goldfish address space associated with given ID.</p>
 
+
 #### Request {#AddressSpaceChildDriver.DeallocateBlock_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -113,6 +118,7 @@ require the claimed regions to be disjoint. Otherwise,
 ### Ping {#AddressSpaceChildDriver.Ping}
 
 <p>Ping (General notification for child drivers)</p>
+
 
 #### Request {#AddressSpaceChildDriver.Ping_Request}
 <table>
@@ -145,6 +151,7 @@ require the claimed regions to be disjoint. Otherwise,
 <p>Unclaim a hardware-shared region. This must correspond to an existing 
 claimed region in the current connection. Otherwise,
 <code>ZX_ERROR_INVALID_ARGS</code> is returned.</p>
+
 
 #### Request {#AddressSpaceChildDriver.UnclaimSharedBlock_Request}
 <table>
@@ -196,7 +203,9 @@ with a particular type of child driver, discussed next.</p>
 </li>
 </ol>
 
+
 ### OpenChildDriver {#AddressSpaceDevice.OpenChildDriver}
+
 
 
 #### Request {#AddressSpaceDevice.OpenChildDriver_Request}
@@ -222,6 +231,7 @@ with a particular type of child driver, discussed next.</p>
 <p>Interface for the Goldfish control driver providing color buffers and
 data buffers.</p>
 
+
 ### CreateBuffer2 {#ControlDevice.CreateBuffer2}
 
 <p>Create shared data buffer. Buffer is automatically freed when
@@ -241,6 +251,7 @@ already been created for this VMO.
      value is a non-negative integer in [0, 4095]. For
      non-HOST_VISIBLE memory, this value is negative.
 </code></pre>
+
 
 #### Request {#ControlDevice.CreateBuffer2_Request}
 <table>
@@ -287,6 +298,7 @@ memory property bits, this value is a non-negative
 integer in [0, 4095]. For non-HOST_VISIBLE memory or
 failed allocation, this value is negative.</p>
 
+
 #### Request {#ControlDevice.CreateColorBuffer2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -328,6 +340,7 @@ the control device when it is created has finished.</p>
 - ZX_ERR_INTERNAL if device fail to create the fence or fail to
 trigger the wait.</p>
 
+
 #### Request {#ControlDevice.CreateSyncFence_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -354,6 +367,7 @@ trigger the wait.</p>
 <p>Get a buffer handle for VMO and the type of the handle.
 Fails if VMO is not associated with neither a color buffer nor a buffer.</p>
 <p>Deprecated. Use <code>GetBufferHandleInfo()</code> instead.</p>
+<p><b>DEPRECATED </b></p>
 
 #### Request {#ControlDevice.GetBufferHandle_Request}
 <table>
@@ -398,6 +412,7 @@ goldfish Buffer or ColorBuffer.</p>
          and memory information.
 </code></pre>
 
+
 #### Request {#ControlDevice.GetBufferHandleInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -423,6 +438,7 @@ goldfish Buffer or ColorBuffer.</p>
 *Defined in [fuchsia.hardware.goldfish/goldfish_pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_pipe.fidl;l=31)*
 
 
+
 ### DoCall {#Pipe.DoCall}
 
 <p>Writes <code>count</code> bytes from the IO buffer at specified write
@@ -435,6 +451,7 @@ the IO buffer.</p>
 <p>The name &quot;DoCall&quot; (instead of &quot;Call&quot;) is to avoid collision with LLCPP
 generated code &quot;class Call&quot; (generated per protocol).  We don't want
 this method attempting to compile as if it were a constructor.</p>
+
 
 #### Request {#Pipe.DoCall_Request}
 <table>
@@ -482,6 +499,7 @@ this method attempting to compile as if it were a constructor.</p>
 <p>Acquire VMO for IO buffer. Can be called multiple times. Each call
 returns a new handle to the VMO.</p>
 
+
 #### Request {#Pipe.GetBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -507,6 +525,7 @@ returns a new handle to the VMO.</p>
 
 <p>Attempt to read up to count bytes into IO buffer at specified offset.
 Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not readable.</p>
+
 
 #### Request {#Pipe.Read_Request}
 <table>
@@ -545,6 +564,7 @@ Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not readable.</p>
 contents of existing buffer on success. Leaves existing buffer
 intact on failure.</p>
 
+
 #### Request {#Pipe.SetBufferSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -571,6 +591,7 @@ intact on failure.</p>
 <p>Set event used to signal device state. Discards existing event
 after having transferred device state to the new event.</p>
 
+
 #### Request {#Pipe.SetEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -587,6 +608,7 @@ after having transferred device state to the new event.</p>
 
 <p>Writes up to count bytes from the IO buffer at specified offset.
 Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not writable.</p>
+
 
 #### Request {#Pipe.Write_Request}
 <table>
@@ -624,12 +646,14 @@ Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not writable.</p>
 
 <p>Interface for the Goldfish pipe driver.</p>
 
+
 ### OpenPipe {#PipeDevice.OpenPipe}
 
 <p>Open pipe. A protocol request <code>pipe_request</code> provides an interface
 to the pipe. Multiple pipes can be opened for a single device.
 Closing the device connection will also close all pipe connections.
 TODO(fxbug.dev/6547): Unify <code>device</code> and <code>pipe</code>.</p>
+
 
 #### Request {#PipeDevice.OpenPipe_Request}
 <table>
@@ -654,12 +678,14 @@ notify Fuchsia once the command finishes.</p>
 multiple commands (i.e. &quot;guest-&gt;host&quot; commands) and signal specific Fuchsia
 events once a command finishes executing on device.</p>
 
+
 ### CreateTimeline {#SyncDevice.CreateTimeline}
 
 <p>Create a new sync timeline.</p>
 <p>A protocol request <code>timeline_req</code> provides an interface to the
 <code>SyncTimeline</code>. Each device can have multiple timelines at the same
 time.</p>
+
 
 #### Request {#SyncDevice.CreateTimeline_Request}
 <table>
@@ -685,11 +711,13 @@ command finishes executing.</p>
 <p>The SyncTimeline should be kept alive until both the timeline connection
 and all events returned from SyncTimeline are closed by clients.</p>
 
+
 ### TriggerHostWait {#SyncTimeline.TriggerHostWait}
 
 <p>Runs <code>CMD_TRIGGER_HOST_WAIT</code> command: Starts a wait on the sync device
 (&quot;host&quot;) with the given GlSync object and sync thread handles.
 Once the command ends, <code>event</code> will signal its peer.</p>
+
 
 #### Request {#SyncTimeline.TriggerHostWait_Request}
 <table>
@@ -740,55 +768,63 @@ We also provide extra data fields for other use cases in particular child
 drivers.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddressSpaceChildDriverPingMessage.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AddressSpaceChildDriverPingMessage.size">
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AddressSpaceChildDriverPingMessage.metadata">
             <td><code>metadata</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AddressSpaceChildDriverPingMessage.data0">
             <td><code>data0</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AddressSpaceChildDriverPingMessage.data1">
             <td><code>data1</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AddressSpaceChildDriverPingMessage.data2">
             <td><code>data2</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AddressSpaceChildDriverPingMessage.data3">
             <td><code>data3</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -798,19 +834,22 @@ drivers.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ControlDevice_CreateBuffer2_Response.hw_address_page_offset">
             <td><code>hw_address_page_offset</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### ControlDevice_CreateSyncFence_Response  {#ControlDevice_CreateSyncFence_Response data-text="ControlDevice_CreateSyncFence_Response"}
 *Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl;l=227)*
+
 
 
 
@@ -823,13 +862,15 @@ drivers.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ControlDevice_GetBufferHandleInfo_Response.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#BufferHandleInfo'>BufferHandleInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -846,11 +887,13 @@ Type: <code>uint32</code>
 <p>Interface for the Goldfish address space driver.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AddressSpaceChildDriverType.DEFAULT">
             <td><code>DEFAULT</code></td>
             <td><code>0</code></td>
             <td><p>The <code>DEFAULT</code> child driver type is for graphics.</p>
+
 </td>
         </tr></table>
 
@@ -861,19 +904,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BufferHandleType.INVALID">
             <td><code>INVALID</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="BufferHandleType.BUFFER">
             <td><code>BUFFER</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="BufferHandleType.COLOR_BUFFER">
             <td><code>COLOR_BUFFER</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ColorBufferFormatType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ColorBufferFormatType}
@@ -887,23 +934,28 @@ argument when creating color buffers. All format types should be
 defined using their format definitions in GL headers.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorBufferFormatType.LUMINANCE">
             <td><code>LUMINANCE</code></td>
             <td><code>6409</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ColorBufferFormatType.RG">
             <td><code>RG</code></td>
             <td><code>33319</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ColorBufferFormatType.RGBA">
             <td><code>RGBA</code></td>
             <td><code>6408</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ColorBufferFormatType.BGRA">
             <td><code>BGRA</code></td>
             <td><code>32993</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -918,6 +970,7 @@ defined using their format definitions in GL headers.</p>
 <p>Basic info of a control device buffer handle.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="BufferHandleInfo.id">
@@ -926,21 +979,24 @@ defined using their format definitions in GL headers.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="BufferHandleInfo.type">
             <td>2</td>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#BufferHandleType'>BufferHandleType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="BufferHandleInfo.memory_property">
             <td>3</td>
             <td><code>memory_property</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### CreateBuffer2Params  {#CreateBuffer2Params data-text="CreateBuffer2Params"}
@@ -950,6 +1006,7 @@ defined using their format definitions in GL headers.</p>
 
 <p>Input arguments of <code>ControlDevice.CreateBuffer2()</code> method.
 Includes necessary properties of a Vulkan-backed data buffer.</p>
+
 
 
 <table>
@@ -963,6 +1020,7 @@ Includes necessary properties of a Vulkan-backed data buffer.</p>
             <td><p>Size of the buffer (unit: byte).</p>
 <p>This argument is mandatory. <code>CreateBuffer2()</code> method returns
 <code>ZX_ERR_INVALID_ARGS</code> if <code>size</code> is missing.</p>
+
 </td>
         </tr><tr id="CreateBuffer2Params.memory_property">
             <td>2</td>
@@ -974,6 +1032,7 @@ Includes necessary properties of a Vulkan-backed data buffer.</p>
 from <code>fuchsia.hardware.goldfish.MEMORY_PROPERTY_*</code> are allowed.</p>
 <p>This argument is mandatory. <code>CreateBuffer2()</code> method returns
 <code>ZX_ERR_INVALID_ARGS</code> if <code>memory_property</code> is missing.</p>
+
 </td>
         </tr><tr id="CreateBuffer2Params.physical_address">
             <td>3</td>
@@ -992,6 +1051,7 @@ this argument is mandatory. If <code>physical_address</code> is missing,
 <code>CreateBuffer2()</code> returns <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p>If <code>memory_property</code> doesn't have the <code>MEMORY_PROPERTY_HOST_VISIBLE</code>
 bit, this argument is ignored.</p>
+
 </td>
         </tr></table>
 
@@ -1002,6 +1062,7 @@ bit, this argument is ignored.</p>
 
 <p>Input arguments of <code>ControlDevice.CreateColorBuffer2()</code> method.
 Includes necessary properties of a Vulkan-backed color buffer.</p>
+
 
 
 <table>
@@ -1015,6 +1076,7 @@ Includes necessary properties of a Vulkan-backed color buffer.</p>
             <td><p>Width of the color buffer (unit: pixel).</p>
 <p>This argument is mandatory. <code>CreateColorBuffer2()</code> method returns
 <code>ZX_ERR_INVALID_ARGS</code> if <code>width</code> is missing.</p>
+
 </td>
         </tr><tr id="CreateColorBuffer2Params.height">
             <td>2</td>
@@ -1025,6 +1087,7 @@ Includes necessary properties of a Vulkan-backed color buffer.</p>
             <td><p>Height of the color buffer (unit: pixel).</p>
 <p>This argument is mandatory. <code>CreateColorBuffer2()</code> method returns
 <code>ZX_ERR_INVALID_ARGS</code> if <code>height</code> is missing.</p>
+
 </td>
         </tr><tr id="CreateColorBuffer2Params.format">
             <td>3</td>
@@ -1035,6 +1098,7 @@ Includes necessary properties of a Vulkan-backed color buffer.</p>
             <td><p>Color format type of the color buffer.</p>
 <p>This argument is mandatory. <code>CreateColorBuffer2()</code> method returns
 <code>ZX_ERR_INVALID_ARGS</code> if <code>format</code> is missing.</p>
+
 </td>
         </tr><tr id="CreateColorBuffer2Params.memory_property">
             <td>4</td>
@@ -1046,6 +1110,7 @@ Includes necessary properties of a Vulkan-backed color buffer.</p>
 from <code>fuchsia.hardware.goldfish.MEMORY_PROPERTY_*</code> are allowed.</p>
 <p>This argument is mandatory. <code>CreateColorBuffer2()</code> method returns
 <code>ZX_ERR_INVALID_ARGS</code> if <code>memory_property</code> is missing.</p>
+
 </td>
         </tr><tr id="CreateColorBuffer2Params.physical_address">
             <td>5</td>
@@ -1065,6 +1130,7 @@ this argument is mandatory. If <code>physical_address</code> is missing,
 <code>CreateColorBuffer2()</code> returns <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p>If <code>memory_property</code> doesn't have the <code>MEMORY_PROPERTY_HOST_VISIBLE</code>
 bit, this argument is ignored.</p>
+
 </td>
         </tr></table>
 
@@ -1076,23 +1142,27 @@ bit, this argument is ignored.</p>
 *Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl;l=184)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ControlDevice_CreateBuffer2_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ControlDevice_CreateBuffer2_Response'>ControlDevice_CreateBuffer2_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ControlDevice_CreateBuffer2_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ControlDevice_CreateSyncFence_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ControlDevice_CreateSyncFence_Result data-text="ControlDevice_CreateSyncFence_Result"}
 *Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl;l=227)*
+
 
 
 <table>
@@ -1101,17 +1171,20 @@ bit, this argument is ignored.</p>
             <td>
                 <code><a class='link' href='#ControlDevice_CreateSyncFence_Response'>ControlDevice_CreateSyncFence_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ControlDevice_CreateSyncFence_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ControlDevice_GetBufferHandleInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ControlDevice_GetBufferHandleInfo_Result data-text="ControlDevice_GetBufferHandleInfo_Result"}
 *Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl;l=213)*
+
 
 
 <table>
@@ -1120,13 +1193,15 @@ bit, this argument is ignored.</p>
             <td>
                 <code><a class='link' href='#ControlDevice_GetBufferHandleInfo_Response'>ControlDevice_GetBufferHandleInfo_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ControlDevice_GetBufferHandleInfo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1146,6 +1221,7 @@ bit, this argument is ignored.</p>
 <p><code>MEMORY_PROPERTY_DEVICE_LOCAL</code> corresponds to Vulkan's memory property
 <code>VK_MEMORY_PROPERTY_DEVICE_LOCAL_BIT</code>. Memory allocated with this type
 is the most efficient for device access.</p>
+
 </td>
         </tr>
     <tr id="MEMORY_PROPERTY_HOST_VISIBLE">
@@ -1157,6 +1233,7 @@ is the most efficient for device access.</p>
             <td><p><code>MEMORY_PROPERTY_HOST_VISIBLE</code> corresponds to Vulkan's memory property
 <code>VK_MEMORY_PROPERTY_HOST_VISIBLE_BIT</code>. Memory allocated with this type
 can be mapped for host access using <code>vkMapMemory()</code>.</p>
+
 </td>
         </tr>
     <tr id="SIGNAL_HANGUP">
@@ -1167,6 +1244,7 @@ can be mapped for host access using <code>vkMapMemory()</code>.</p>
                 <td><code>uint32</code></td>
             <td><p>Signal that will be active on event handle if the device has been
 disconnected.</p>
+
 </td>
         </tr>
     <tr id="SIGNAL_READABLE">
@@ -1177,6 +1255,7 @@ disconnected.</p>
                 <td><code>uint32</code></td>
             <td><p>Signal that will be active on event handle if the Read() method
 will return data.</p>
+
 </td>
         </tr>
     <tr id="SIGNAL_WRITABLE">
@@ -1187,6 +1266,7 @@ will return data.</p>
                 <td><code>uint32</code></td>
             <td><p>Signal that will be active on event handle if the Write() method
 will accept data.</p>
+
 </td>
         </tr>
     

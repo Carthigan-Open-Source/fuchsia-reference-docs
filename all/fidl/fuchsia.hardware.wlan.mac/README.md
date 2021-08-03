@@ -5,15 +5,18 @@
 # fuchsia.hardware.wlan.mac
 
 
+
 ## **PROTOCOLS**
 
 ## Wlanmac {#Wlanmac}
 *Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=280)*
 
 
+
 ### ClearAssoc {#Wlanmac.ClearAssoc}
 
 <p>Notifies MAC and PHY that the peer has been de-associated.</p>
+
 
 #### Request {#Wlanmac.ClearAssoc_Request}
 <table>
@@ -44,6 +47,7 @@
 ### ConfigureAssoc {#Wlanmac.ConfigureAssoc}
 
 <p>Notifies MAC and PHY parameters negotiated through a successful association</p>
+
 
 #### Request {#Wlanmac.ConfigureAssoc_Request}
 <table>
@@ -79,6 +83,7 @@
 TODO(fxbug.dev/29298): Rename to update_beacon.</li>
 </ul>
 
+
 #### Request {#Wlanmac.ConfigureBeacon_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -108,6 +113,7 @@ TODO(fxbug.dev/29298): Rename to update_beacon.</li>
 ### ConfigureBss {#Wlanmac.ConfigureBss}
 
 
+
 #### Request {#Wlanmac.ConfigureBss_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -135,6 +141,7 @@ TODO(fxbug.dev/29298): Rename to update_beacon.</li>
         </tr></table>
 
 ### EnableBeaconing {#Wlanmac.EnableBeaconing}
+
 
 
 #### Request {#Wlanmac.EnableBeaconing_Request}
@@ -167,6 +174,7 @@ TODO(fxbug.dev/29298): Rename to update_beacon.</li>
 
 <p>Obtain information about the device and supported features
 Safe to call at any time.</p>
+
 
 #### Request {#Wlanmac.Query_Request}
 <table>
@@ -207,6 +215,7 @@ queue_tx() implementation.</p>
 <p>queue_tx() may be called at any time after start() is called including from multiple threads
 simultaneously.</p>
 
+
 #### Request {#Wlanmac.QueueTx_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -234,6 +243,7 @@ simultaneously.</p>
         </tr></table>
 
 ### SetChannel {#Wlanmac.SetChannel}
+
 
 
 #### Request {#Wlanmac.SetChannel_Request}
@@ -266,6 +276,7 @@ simultaneously.</p>
 
 <p>Specify a key for frame protection.</p>
 
+
 #### Request {#Wlanmac.SetKey_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -296,6 +307,7 @@ simultaneously.</p>
 
 <p>Start wlanmac running with ifc_virt
 Callbacks on ifc may be invoked from now until stop() is called</p>
+
 
 #### Request {#Wlanmac.Start_Request}
 <table>
@@ -331,6 +343,7 @@ via the regular rx path.</p>
 <p>Unless an error is returned immediately, the driver will eventually
 call wlanmac_ifc-&gt;hw_scan_complete()</p>
 
+
 #### Request {#Wlanmac.StartHwScan_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -357,6 +370,7 @@ call wlanmac_ifc-&gt;hw_scan_complete()</p>
 <p>Shut down a running wlanmac
 Safe to call if the wlanmac is already stopped.</p>
 
+
 #### Request {#Wlanmac.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -371,6 +385,7 @@ Safe to call if the wlanmac is already stopped.</p>
 ### UpdateWmmParams {#Wlanmac.UpdateWmmParams}
 
 <p>Notifies change of WMM parameters for specified AC</p>
+
 
 #### Request {#Wlanmac.UpdateWmmParams_Request}
 <table>
@@ -402,6 +417,7 @@ Safe to call if the wlanmac is already stopped.</p>
 *Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=234)*
 
 
+
 ### CompleteTx {#WlanmacIfc.CompleteTx}
 
 <p>complete_tx() is called to return ownership of a packet to the wlan driver.
@@ -410,6 +426,7 @@ ZX_OK: Packet has been enqueued.
 Other: Packet could not be enqueued.</p>
 <p>Upon a return of ZX_OK, the packet has been enqueued, but no information is returned as to
 the completion state of the transmission itself.</p>
+
 
 #### Request {#WlanmacIfc.CompleteTx_Request}
 <table>
@@ -436,6 +453,7 @@ the completion state of the transmission itself.</p>
 
 <p>Reports completion of a hardware scan</p>
 
+
 #### Request {#WlanmacIfc.HwScanComplete_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -452,6 +470,7 @@ the completion state of the transmission itself.</p>
 
 <p>Reports an indication of a status, state or action to the wlan driver.</p>
 
+
 #### Request {#WlanmacIfc.Indication_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -467,6 +486,7 @@ the completion state of the transmission itself.</p>
 ### Recv {#WlanmacIfc.Recv}
 
 <p>Submit received data to the next driver. info must not be NULL.</p>
+
 
 #### Request {#WlanmacIfc.Recv_Request}
 <table>
@@ -495,6 +515,7 @@ the completion state of the transmission itself.</p>
 <p>Reports the status of an attempted transmission.
 |tx_status|: contains status info of one transmitted packet to one peer at one specific rate.</p>
 
+
 #### Request {#WlanmacIfc.ReportTxStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -510,6 +531,7 @@ the completion state of the transmission itself.</p>
 ### Status {#WlanmacIfc.Status}
 
 <p>Report the status of the wlanmac device.</p>
+
 
 #### Request {#WlanmacIfc.Status_Request}
 <table>
@@ -537,6 +559,7 @@ the completion state of the transmission itself.</p>
 <p>Includes the information about beacon template.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanBcnConfig.tmpl">
             <td><code>tmpl</code></td>
@@ -547,6 +570,7 @@ the completion state of the transmission itself.</p>
 contain only minimum valid info. They will be changed later by hardware/firmware or software.
 Note that the driver must copy the packet content into its own memory and cannot rely on
 the pointers in the struct.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanBcnConfig.tim_ele_offset">
@@ -556,6 +580,7 @@ the pointers in the struct.</p>
             </td>
             <td><p>TIM offset (in bytes) to the start of |bcn_tmpl|. This points to the first byte of TIM IE,
 which is the tag ID.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanBcnConfig.beacon_interval">
@@ -564,6 +589,7 @@ which is the tag ID.</p>
                 <code>uint16</code>
             </td>
             <td><p>in TU</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -574,13 +600,15 @@ which is the tag ID.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanHwScanConfig.scan_type">
             <td><code>scan_type</code></td>
             <td>
                 <code><a class='link' href='#WlanHwScanType'>WlanHwScanType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanHwScanConfig.num_channels">
             <td><code>num_channels</code></td>
@@ -588,6 +616,7 @@ which is the tag ID.</p>
                 <code>uint8</code>
             </td>
             <td><p>Number of channels in the |channels| array. Must be at least 1</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanHwScanConfig.channels">
@@ -596,6 +625,7 @@ which is the tag ID.</p>
                 <code>uint8[64]</code>
             </td>
             <td><p>Channel numbers to scan</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanHwScanConfig.ssid">
@@ -604,6 +634,7 @@ which is the tag ID.</p>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#CSsid'>CSsid</a></code>
             </td>
             <td><p>SSID for directed probe requests</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -614,19 +645,22 @@ which is the tag ID.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanHwScanResult.code">
             <td><code>code</code></td>
             <td>
                 <code><a class='link' href='#WlanHwScan'>WlanHwScan</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### WlanKeyConfig  {#WlanKeyConfig data-text="WlanKeyConfig"}
 *Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=144)*
+
 
 
 
@@ -637,6 +671,7 @@ which is the tag ID.</p>
                 <code>uint8</code>
             </td>
             <td><p>The BSSID for which this key is relevant.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanKeyConfig.protection">
@@ -645,6 +680,7 @@ which is the tag ID.</p>
                 <code><a class='link' href='#WlanProtection'>WlanProtection</a></code>
             </td>
             <td><p>Which path to protect: None, TX, RX, or TX and RX.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanKeyConfig.cipher_oui">
@@ -654,6 +690,7 @@ which is the tag ID.</p>
             </td>
             <td><p>IEEE Cipher suite selector.
 See IEEE Std 802.11-2016, 9.4.2.25.2, Table 9-131</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanKeyConfig.cipher_type">
@@ -661,7 +698,8 @@ See IEEE Std 802.11-2016, 9.4.2.25.2, Table 9-131</p>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanKeyConfig.key_type">
             <td><code>key_type</code></td>
@@ -669,6 +707,7 @@ See IEEE Std 802.11-2016, 9.4.2.25.2, Table 9-131</p>
                 <code><a class='link' href='../fuchsia.hardware.wlan.info/'>fuchsia.hardware.wlan.info</a>/<a class='link' href='../fuchsia.hardware.wlan.info/#WlanKeyType'>WlanKeyType</a></code>
             </td>
             <td><p>Whether this key is a pairwise, group or peer key.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanKeyConfig.peer_addr">
@@ -678,6 +717,7 @@ See IEEE Std 802.11-2016, 9.4.2.25.2, Table 9-131</p>
             </td>
             <td><p>The peer MAC address for pairwise and peer keys.
 For group keys this value is always the broadcast address.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanKeyConfig.key_idx">
@@ -687,6 +727,7 @@ For group keys this value is always the broadcast address.</p>
             </td>
             <td><p>Index for rotating keys, e.g. group keys.
 This value is always 0 for key types which aren't rotating, e.g. pairwise keys.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanKeyConfig.key_len">
@@ -694,14 +735,16 @@ This value is always 0 for key types which aren't rotating, e.g. pairwise keys.<
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanKeyConfig.key">
             <td><code>key</code></td>
             <td>
                 <code>uint8[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanKeyConfig.rsc">
             <td><code>rsc</code></td>
@@ -710,6 +753,7 @@ This value is always 0 for key types which aren't rotating, e.g. pairwise keys.<
             </td>
             <td><p>Receive Sequence Counter for group keys only.
 In all other cases the RSC will be 0.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -717,6 +761,7 @@ In all other cases the RSC will be 0.</p>
 
 ### WlanRxInfo  {#WlanRxInfo data-text="WlanRxInfo"}
 *Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=51)*
+
 
 
 
@@ -728,6 +773,7 @@ In all other cases the RSC will be 0.</p>
             </td>
             <td><p>Receive flags. These represent boolean flags as opposed to enums or value-based info which
 are represented below. Values should be taken from the WLAN_RX_INFO_FLAGS_* enum.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanRxInfo.valid_fields">
@@ -737,6 +783,7 @@ are represented below. Values should be taken from the WLAN_RX_INFO_FLAGS_* enum
             </td>
             <td><p>Bitmask indicating which of the following fields are valid in this struct. Reserved flags
 must be zero.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanRxInfo.phy">
@@ -745,6 +792,7 @@ must be zero.</p>
                 <code>uint16</code>
             </td>
             <td><p>The PHY format of the device at the time of the operation.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanRxInfo.data_rate">
@@ -753,6 +801,7 @@ must be zero.</p>
                 <code>uint32</code>
             </td>
             <td><p>The data rate of the device, measured in units of 0.5 Mb/s.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanRxInfo.channel">
@@ -761,6 +810,7 @@ must be zero.</p>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanChannel'>WlanChannel</a></code>
             </td>
             <td><p>The channel of the device at the time of the operation. This field must be included.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanRxInfo.mcs">
@@ -770,6 +820,7 @@ must be zero.</p>
             </td>
             <td><p>The modulation and coding scheme index of the device at the time of the operation. Depends
 on the PHY format and channel width.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanRxInfo.rssi_dbm">
@@ -778,6 +829,7 @@ on the PHY format and channel width.</p>
                 <code>int8</code>
             </td>
             <td><p>Received Signal Strength Indicator.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanRxInfo.snr_dbh">
@@ -786,6 +838,7 @@ on the PHY format and channel width.</p>
                 <code>int16</code>
             </td>
             <td><p>Signal-to-Noise Ratio, in 0.5 dB.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -793,6 +846,7 @@ on the PHY format and channel width.</p>
 
 ### WlanTxInfo  {#WlanTxInfo data-text="WlanTxInfo"}
 *Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=96)*
+
 
 
 
@@ -804,6 +858,7 @@ on the PHY format and channel width.</p>
             </td>
             <td><p>Transmit flags. These represent boolean options as opposed to enums or other value-based
 info which are represented below. Values should be taken from the WLAN_TX_INFO_FLAGS_* enum.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanTxInfo.valid_fields">
@@ -814,6 +869,7 @@ info which are represented below. Values should be taken from the WLAN_TX_INFO_F
             <td><p>Bitmask indicating which of the following fields are valid in this struct. Reserved flags
 must be zero. Values for fields not indicated by a flag may be chosen at the discretion of
 the wlanmac driver.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanTxInfo.tx_vector_idx">
@@ -821,21 +877,24 @@ the wlanmac driver.</p>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanTxInfo.phy">
             <td><code>phy</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanTxInfo.channel_bandwidth">
             <td><code>channel_bandwidth</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#ChannelBandwidth'>ChannelBandwidth</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanTxInfo.mcs">
             <td><code>mcs</code></td>
@@ -844,6 +903,7 @@ the wlanmac driver.</p>
             </td>
             <td><p>The modulation and coding scheme index for this packet. Depends on the PHY format and
 channel width.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -854,6 +914,7 @@ channel width.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxPacket.packet_head">
             <td><code>packet_head</code></td>
@@ -861,6 +922,7 @@ channel width.</p>
                 <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#EthernetNetbuf'>EthernetNetbuf</a></code>
             </td>
             <td><p>Leading bytes of the packet to transmit. Any 802.11 frame headers must be in the packet_head.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanTxPacket.packet_tail">
@@ -870,6 +932,7 @@ channel width.</p>
             </td>
             <td><p>Trailing bytes of the packet to transmit. May be NULL if all bytes to be transmitted are in
 the packet_head. Typically used to transport ethernet frames from a higher layer.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanTxPacket.tail_offset">
@@ -880,6 +943,7 @@ the packet_head. Typically used to transport ethernet frames from a higher layer
             <td><p>If packet_tail is not NULL, the offset into the packet tail that should be used before
 transmitting. The ethernet_netbuf_t len field will reflect the original packet length without
 the offset.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanTxPacket.info">
@@ -888,6 +952,7 @@ the offset.</p>
                 <code><a class='link' href='#WlanTxInfo'>WlanTxInfo</a></code>
             </td>
             <td><p>Additional data needed to transmit the packet.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -895,6 +960,7 @@ the offset.</p>
 
 ### WlanTxStatus  {#WlanTxStatus data-text="WlanTxStatus"}
 *Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=127)*
+
 
 
 
@@ -906,6 +972,7 @@ the offset.</p>
             </td>
             <td><p>up to 8 different tx_vector for one PPDU frame.
 WLAN_TX_VECTOR_IDX_INVALID indicates no more entries.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanTxStatus.peer_addr">
@@ -914,6 +981,7 @@ WLAN_TX_VECTOR_IDX_INVALID indicates no more entries.</p>
                 <code>uint8[6]</code>
             </td>
             <td><p>Destination mac address, or addr1 in packet header.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanTxStatus.success">
@@ -922,6 +990,7 @@ WLAN_TX_VECTOR_IDX_INVALID indicates no more entries.</p>
                 <code>bool</code>
             </td>
             <td><p>Outcome of packet transmission. True iff ACK was received from peer.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -932,13 +1001,15 @@ WLAN_TX_VECTOR_IDX_INVALID indicates no more entries.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxStatusEntry.tx_vector_idx">
             <td><code>tx_vector_idx</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanTxStatusEntry.attempts">
             <td><code>attempts</code></td>
@@ -947,6 +1018,7 @@ WLAN_TX_VECTOR_IDX_INVALID indicates no more entries.</p>
             </td>
             <td><p>Number of total attempts with this specific tx vector, including successful attempts.
 DDK assumes the number of attempts per packet will not exceed 255. (usually &lt;= 8)</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -957,6 +1029,7 @@ DDK assumes the number of attempts per packet will not exceed 255. (usually &lt;
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanmacInfo.mac_addr">
             <td><code>mac_addr</code></td>
@@ -964,6 +1037,7 @@ DDK assumes the number of attempts per packet will not exceed 255. (usually &lt;
                 <code>uint8[6]</code>
             </td>
             <td><p>MAC address.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanmacInfo.mac_role">
@@ -972,6 +1046,7 @@ DDK assumes the number of attempts per packet will not exceed 255. (usually &lt;
                 <code><a class='link' href='../ddk.hw.wlan.wlaninfo/'>ddk.hw.wlan.wlaninfo</a>/<a class='link' href='../ddk.hw.wlan.wlaninfo/#WlanInfoMacRole'>WlanInfoMacRole</a></code>
             </td>
             <td><p>MAC role</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanmacInfo.supported_phys">
@@ -980,6 +1055,7 @@ DDK assumes the number of attempts per packet will not exceed 255. (usually &lt;
                 <code><a class='link' href='../ddk.hw.wlan.wlaninfo/'>ddk.hw.wlan.wlaninfo</a>/<a class='link' href='../ddk.hw.wlan.wlaninfo/#WlanInfoPhyType'>WlanInfoPhyType</a></code>
             </td>
             <td><p>Bitmask indicating WlanInfoPhyType values supported by the hardware.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanmacInfo.driver_features">
@@ -988,6 +1064,7 @@ DDK assumes the number of attempts per packet will not exceed 255. (usually &lt;
                 <code><a class='link' href='../ddk.hw.wlan.wlaninfo/'>ddk.hw.wlan.wlaninfo</a>/<a class='link' href='../ddk.hw.wlan.wlaninfo/#WlanInfoDriverFeature'>WlanInfoDriverFeature</a></code>
             </td>
             <td><p>Bitmask indicating enabled WlanInfoDriverFeature values.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanmacInfo.caps">
@@ -996,6 +1073,7 @@ DDK assumes the number of attempts per packet will not exceed 255. (usually &lt;
                 <code><a class='link' href='../ddk.hw.wlan.wlaninfo/'>ddk.hw.wlan.wlaninfo</a>/<a class='link' href='../ddk.hw.wlan.wlaninfo/#WlanInfoHardwareCapability'>WlanInfoHardwareCapability</a></code>
             </td>
             <td><p>Bitmask indicating enabled WlanInfoHardwareCapability values.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanmacInfo.bands">
@@ -1004,6 +1082,7 @@ DDK assumes the number of attempts per packet will not exceed 255. (usually &lt;
                 <code>[2]</code>
             </td>
             <td><p>Supported bands.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanmacInfo.bands_count">
@@ -1011,7 +1090,8 @@ DDK assumes the number of attempts per packet will not exceed 255. (usually &lt;
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1027,15 +1107,18 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanHwScan.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanHwScan.ABORTED">
             <td><code>ABORTED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WlanHwScanType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanHwScanType}
@@ -1045,15 +1128,18 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanHwScanType.ACTIVE">
             <td><code>ACTIVE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanHwScanType.PASSIVE">
             <td><code>PASSIVE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WlanIndication [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanIndication}
@@ -1063,23 +1149,28 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanIndication.PRE_TBTT">
             <td><code>PRE_TBTT</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanIndication.BCN_TX_COMPLETE">
             <td><code>BCN_TX_COMPLETE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanIndication.HW_SCAN_COMPLETE">
             <td><code>HW_SCAN_COMPLETE</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanIndication.HW_SCAN_ABORTED">
             <td><code>HW_SCAN_ABORTED</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WlanProtection [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanProtection}
@@ -1089,23 +1180,28 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanProtection.NONE">
             <td><code>NONE</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanProtection.RX">
             <td><code>RX</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanProtection.TX">
             <td><code>TX</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanProtection.RX_TX">
             <td><code>RX_TX</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WlanRxInfoFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanRxInfoFlags}
@@ -1115,16 +1211,19 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanRxInfoFlags.FCS_INVALID">
             <td><code>FCS_INVALID</code></td>
             <td><code>1</code></td>
             <td><p>The FCS for the received frame was invalid.</p>
+
 </td>
         </tr><tr id="WlanRxInfoFlags.FRAME_BODY_PADDING_4">
             <td><code>FRAME_BODY_PADDING_4</code></td>
             <td><code>2</code></td>
             <td><p>Padding was added after the MAC header to align the frame body to 4 bytes.</p>
+
 </td>
         </tr></table>
 
@@ -1135,21 +1234,25 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanTxInfoFlags.PROTECTED">
             <td><code>PROTECTED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanTxInfoFlags.FAVOR_RELIABILITY">
             <td><code>FAVOR_RELIABILITY</code></td>
             <td><code>2</code></td>
             <td><p>For rate control: indicate an important data frame, such as EAPOL, which should be sent
 <em>reliably</em> rather than fast, and is exempt from rate probing</p>
+
 </td>
         </tr><tr id="WlanTxInfoFlags.QOS">
             <td><code>QOS</code></td>
             <td><code>4</code></td>
             <td><p>Indicate that this packet should be sent out with QoS header when possible (11n+).</p>
+
 </td>
         </tr></table>
 
@@ -1160,23 +1263,28 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanTxInfoValid.DATA_RATE">
             <td><code>DATA_RATE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanTxInfoValid.TX_VECTOR_IDX">
             <td><code>TX_VECTOR_IDX</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanTxInfoValid.PHY">
             <td><code>PHY</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanTxInfoValid.MCS">
             <td><code>MCS</code></td>
             <td><code>8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1196,7 +1304,8 @@ Type: <code>uint8</code>
                     <code>0</code>
                 </td>
                 <td><code>int8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WLAN_RSSI_DBM_MAX">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=44">WLAN_RSSI_DBM_MAX</a></td>
@@ -1204,7 +1313,8 @@ Type: <code>uint8</code>
                     <code>-10</code>
                 </td>
                 <td><code>int8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WLAN_RSSI_DBM_MIN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=43">WLAN_RSSI_DBM_MIN</a></td>
@@ -1212,7 +1322,8 @@ Type: <code>uint8</code>
                     <code>-97</code>
                 </td>
                 <td><code>int8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WLAN_SNR_DBH_INVALID">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=49">WLAN_SNR_DBH_INVALID</a></td>
@@ -1220,7 +1331,8 @@ Type: <code>uint8</code>
                     <code>0</code>
                 </td>
                 <td><code>int16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WLAN_SNR_DBH_MAX">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=48">WLAN_SNR_DBH_MAX</a></td>
@@ -1228,7 +1340,8 @@ Type: <code>uint8</code>
                     <code>120</code>
                 </td>
                 <td><code>int16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WLAN_SNR_DBH_MIN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=47">WLAN_SNR_DBH_MIN</a></td>
@@ -1236,7 +1349,8 @@ Type: <code>uint8</code>
                     <code>1</code>
                 </td>
                 <td><code>int16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WLAN_TX_INFO_VALID_CHAN_WIDTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=94">WLAN_TX_INFO_VALID_CHAN_WIDTH</a></td>
@@ -1244,7 +1358,8 @@ Type: <code>uint8</code>
                     <code>4</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WLAN_TX_STATUS_MAX_ENTRY">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=118">WLAN_TX_STATUS_MAX_ENTRY</a></td>
@@ -1252,7 +1367,8 @@ Type: <code>uint8</code>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WLAN_TX_VECTOR_IDX_INVALID">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=117">WLAN_TX_VECTOR_IDX_INVALID</a></td>
@@ -1260,7 +1376,8 @@ Type: <code>uint8</code>
                     <code>0</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

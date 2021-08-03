@@ -5,6 +5,7 @@
 # fuchsia.tracing.controller
 
 
+
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
@@ -20,7 +21,9 @@ themselves.  For example, it does not try to check argument lengths in
 events.  This ensures that the trace format can be extended without needing
 to modify the trace controller.</p>
 
+
 ### GetKnownCategories {#Controller.GetKnownCategories}
+
 
 
 #### Request {#Controller.GetKnownCategories_Request}
@@ -42,6 +45,7 @@ to modify the trace controller.</p>
 ### GetProviders {#Controller.GetProviders}
 
 <p>Return the set of registered providers.</p>
+
 
 #### Request {#Controller.GetProviders_Request}
 <table>
@@ -67,6 +71,7 @@ to modify the trace controller.</p>
 binary formatted trace records.  Traces obtained from different providers
 are delimited by metadata records within the stream.</p>
 
+
 #### Request {#Controller.InitializeTracing_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -87,6 +92,7 @@ are delimited by metadata records within the stream.</p>
 ### OnSessionStateChange {#Controller.OnSessionStateChange}
 
 <p>Event sent when the session state changes.</p>
+
 
 
 
@@ -111,6 +117,7 @@ registered providers have been started or after
 One useful reason for the has-started acknowledgement is that the
 trace program can start a program to trace knowing that all the
 providers are started.</p>
+
 
 #### Request {#Controller.StartTracing_Request}
 <table>
@@ -140,6 +147,7 @@ providers are started.</p>
 Returning a result lets callers know when it's ok to, for example,
 start tracing again.</p>
 
+
 #### Request {#Controller.StopTracing_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -163,6 +171,7 @@ start tracing again.</p>
 If <code>options.write_results</code> is true, then the trace controller
 continues to transfer any remaining data to the output socket
 until finished, then closes the output.</p>
+
 
 #### Request {#Controller.TerminateTracing_Request}
 <table>
@@ -189,6 +198,7 @@ until finished, then closes the output.</p>
 
 <p>Returns the next alert when it arrives.</p>
 
+
 #### Request {#Controller.WatchAlert_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -214,6 +224,7 @@ until finished, then closes the output.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -224,20 +235,23 @@ until finished, then closes the output.</p>
 <p>Result of <code>GetKnownCategories</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KnownCategory.name">
             <td><code>name</code></td>
             <td>
                 <code>string[100]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="KnownCategory.description">
             <td><code>description</code></td>
             <td>
                 <code>string[400]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -262,6 +276,7 @@ the trace data like events); this is the portion that, for example, is
 discarded in circular buffering mode when the (non-durable) buffer fills.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BufferDisposition.CLEAR_ALL">
             <td><code>CLEAR_ALL</code></td>
@@ -272,6 +287,7 @@ from prior to this point will become invalid - the underlying data
 will be gone. To prevent this save buffer contents before clearing.</p>
 <p>This is typically used when buffer contents were saved after the
 preceding Stop.</p>
+
 </td>
         </tr><tr id="BufferDisposition.CLEAR_NONDURABLE">
             <td><code>CLEAR_NONDURABLE</code></td>
@@ -280,6 +296,7 @@ preceding Stop.</p>
 portion.</p>
 <p>This is typically used when buffer contents were not saved after the
 preceding Stop and the current contents are to be discarded.</p>
+
 </td>
         </tr><tr id="BufferDisposition.RETAIN">
             <td><code>RETAIN</code></td>
@@ -288,6 +305,7 @@ preceding Stop and the current contents are to be discarded.</p>
 trace run left off.</p>
 <p>This is typically used when buffer contents were not saved after the
 preceding Stop and the current contents are to be retained.</p>
+
 </td>
         </tr></table>
 
@@ -298,19 +316,23 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BufferingMode.ONESHOT">
             <td><code>ONESHOT</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="BufferingMode.CIRCULAR">
             <td><code>CIRCULAR</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="BufferingMode.STREAMING">
             <td><code>STREAMING</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SessionState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SessionState}
@@ -322,37 +344,44 @@ Type: <code>uint32</code>
 A &quot;session&quot; is everything between <code>Initialize</code> and <code>Terminate</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SessionState.READY">
             <td><code>READY</code></td>
             <td><code>1</code></td>
             <td><p>The tracing system is ready for a new session.
 There can be only one session at a time.</p>
+
 </td>
         </tr><tr id="SessionState.INITIALIZED">
             <td><code>INITIALIZED</code></td>
             <td><code>2</code></td>
             <td><p>A new tracing session has been initialized.</p>
+
 </td>
         </tr><tr id="SessionState.STARTING">
             <td><code>STARTING</code></td>
             <td><code>3</code></td>
             <td><p>Tracing is in the midst of starting.</p>
+
 </td>
         </tr><tr id="SessionState.STARTED">
             <td><code>STARTED</code></td>
             <td><code>4</code></td>
             <td><p>Tracing has started.</p>
+
 </td>
         </tr><tr id="SessionState.STOPPING">
             <td><code>STOPPING</code></td>
             <td><code>5</code></td>
             <td><p>Tracing is in the midst of being stopped.</p>
+
 </td>
         </tr><tr id="SessionState.STOPPED">
             <td><code>STOPPED</code></td>
             <td><code>6</code></td>
             <td><p>Tracing has fully stopped.</p>
+
 </td>
         </tr><tr id="SessionState.TERMINATING">
             <td><code>TERMINATING</code></td>
@@ -360,6 +389,7 @@ There can be only one session at a time.</p>
             <td><p>Tracing is in the midst of being terminated.
 Once the system has completely terminated the session it goes back
 to the READY state.</p>
+
 </td>
         </tr></table>
 
@@ -371,26 +401,31 @@ Type: <code>uint32</code>
 <p>Error codes from Start operations.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StartErrorCode.NOT_INITIALIZED">
             <td><code>NOT_INITIALIZED</code></td>
             <td><code>1</code></td>
             <td><p>Tracing hasn't been initialized, not ready to start.</p>
+
 </td>
         </tr><tr id="StartErrorCode.ALREADY_STARTED">
             <td><code>ALREADY_STARTED</code></td>
             <td><code>2</code></td>
             <td><p>Tracing has already been started.</p>
+
 </td>
         </tr><tr id="StartErrorCode.STOPPING">
             <td><code>STOPPING</code></td>
             <td><code>3</code></td>
             <td><p>Tracing is currently being stopped.</p>
+
 </td>
         </tr><tr id="StartErrorCode.TERMINATING">
             <td><code>TERMINATING</code></td>
             <td><code>4</code></td>
             <td><p>Tracing is currently being terminated.</p>
+
 </td>
         </tr></table>
 
@@ -406,6 +441,7 @@ Type: <code>uint32</code>
 <p>Result of <code>GetProviders</code>.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ProviderInfo.id">
@@ -415,6 +451,7 @@ Type: <code>uint32</code>
                 <code>uint32</code>
             </td>
             <td><p>The provider's ID, assigned by trace-manager.</p>
+
 </td>
         </tr><tr id="ProviderInfo.pid">
             <td>2</td>
@@ -423,6 +460,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
             <td><p>The provider's pid.</p>
+
 </td>
         </tr><tr id="ProviderInfo.name">
             <td>3</td>
@@ -431,6 +469,7 @@ Type: <code>uint32</code>
                 <code>string[100]</code>
             </td>
             <td><p>The name of the provider.</p>
+
 </td>
         </tr></table>
 
@@ -438,6 +477,7 @@ Type: <code>uint32</code>
 
 
 *Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=138)*
+
 
 
 
@@ -449,14 +489,16 @@ Type: <code>uint32</code>
             <td>
                 <code>string[100]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ProviderSpec.buffer_size_megabytes_hint">
             <td>2</td>
             <td><code>buffer_size_megabytes_hint</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### StartOptions  {#StartOptions data-text="StartOptions"}
@@ -465,6 +507,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=222)*
 
 <p>Additional options to control trace data collection.</p>
+
 
 
 <table>
@@ -481,6 +524,7 @@ collected in the same buffer.</p>
 <p>If the preceding <code>Stop()</code> request had <code>save_after_stopped=true</code>
 then this value is overridden to CLEAR_ENTIRE_BUFFER to avoid
 duplicate data being saved.</p>
+
 </td>
         </tr><tr id="StartOptions.additional_categories">
             <td>2</td>
@@ -491,6 +535,7 @@ duplicate data being saved.</p>
             <td><p>The trace categories to add to the initial set provided in
 <code>TraceConfig</code>. If the combined number of categories goes over the
 limit then the extra categories past the limit are discarded.</p>
+
 </td>
         </tr></table>
 
@@ -500,6 +545,7 @@ limit then the extra categories past the limit are discarded.</p>
 *Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=239)*
 
 <p>Additional options to control stopping of a trace.</p>
+
 
 
 <table>
@@ -514,6 +560,7 @@ limit then the extra categories past the limit are discarded.</p>
 This is useful in situations where one wants to clear the buffer
 before starting the next trace, without having to first terminate the
 trace and start a new one.</p>
+
 </td>
         </tr></table>
 
@@ -523,6 +570,7 @@ trace and start a new one.</p>
 *Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=164)*
 
 <p>Terminate options.</p>
+
 
 
 <table>
@@ -535,6 +583,7 @@ trace and start a new one.</p>
             </td>
             <td><p>If true then write trace results.
 If false then discard trace results.</p>
+
 </td>
         </tr></table>
 
@@ -544,6 +593,7 @@ If false then discard trace results.</p>
 *Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=171)*
 
 <p>Result of a terminate request.</p>
+
 
 
 <table>
@@ -558,6 +608,7 @@ If false then discard trace results.</p>
 <p>Provides options for the trace.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="TraceConfig.categories">
@@ -567,6 +618,7 @@ If false then discard trace results.</p>
                 <code>vector&lt;string&gt;[100]</code>
             </td>
             <td><p>The trace categories to record, or an empty array for all.</p>
+
 </td>
         </tr><tr id="TraceConfig.buffer_size_megabytes_hint">
             <td>2</td>
@@ -575,6 +627,7 @@ If false then discard trace results.</p>
                 <code>uint32</code>
             </td>
             <td><p>Suggested size of trace buffer which each provider should receive.</p>
+
 </td>
         </tr><tr id="TraceConfig.start_timeout_milliseconds">
             <td>3</td>
@@ -583,6 +636,7 @@ If false then discard trace results.</p>
                 <code>uint64</code>
             </td>
             <td><p>Acknowledge start request after at most <code>start_timeout_milliseconds</code>.</p>
+
 </td>
         </tr><tr id="TraceConfig.buffering_mode">
             <td>4</td>
@@ -590,7 +644,8 @@ If false then discard trace results.</p>
             <td>
                 <code><a class='link' href='#BufferingMode'>BufferingMode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TraceConfig.provider_specs">
             <td>5</td>
             <td><code>provider_specs</code></td>
@@ -598,6 +653,7 @@ If false then discard trace results.</p>
                 <code>vector&lt;<a class='link' href='#ProviderSpec'>ProviderSpec</a>&gt;[100]</code>
             </td>
             <td><p>Overrides for particular providers.</p>
+
 </td>
         </tr></table>
 
@@ -609,19 +665,22 @@ If false then discard trace results.</p>
 *Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=98)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_StartTracing_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_StartTracing_Response'>Controller_StartTracing_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Controller_StartTracing_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#StartErrorCode'>StartErrorCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -638,6 +697,7 @@ If false then discard trace results.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum length of an alert name.</p>
+
 </td>
         </tr>
     <tr id="MAX_CATEGORY_DESCRIPTION_LENGTH">
@@ -647,6 +707,7 @@ If false then discard trace results.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum length of a category description.</p>
+
 </td>
         </tr>
     <tr id="MAX_CATEGORY_NAME_LENGTH">
@@ -656,6 +717,7 @@ If false then discard trace results.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum length of a category name.</p>
+
 </td>
         </tr>
     <tr id="MAX_NUM_CATEGORIES">
@@ -665,6 +727,7 @@ If false then discard trace results.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of categories supported.</p>
+
 </td>
         </tr>
     <tr id="MAX_NUM_PROVIDERS">
@@ -674,6 +737,7 @@ If false then discard trace results.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of providers supported.</p>
+
 </td>
         </tr>
     <tr id="MAX_PROVIDER_NAME_LENGTH">
@@ -683,6 +747,7 @@ If false then discard trace results.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum length of a provider's name.</p>
+
 </td>
         </tr>
     

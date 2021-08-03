@@ -5,12 +5,14 @@
 # fuchsia.net.interfaces
 
 
+
 ## **PROTOCOLS**
 
 ## State {#State}
 *Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=92)*
 
 <p>Network interface state inspection and observation.</p>
+
 
 ### GetWatcher {#State.GetWatcher}
 
@@ -24,6 +26,7 @@ closed.</p>
 <li>request <code>watcher</code> the protocol channel over which changes can be
 observed.</li>
 </ul>
+
 
 #### Request {#State.GetWatcher_Request}
 <table>
@@ -48,6 +51,7 @@ observed.</li>
 <p>Observer protocol for changes to network interfaces (addition, deletion, and
 interface property changes).</p>
 
+
 ### Watch {#Watcher.Watch}
 
 <p>Hanging get for an interface addition/deletion change.</p>
@@ -71,6 +75,7 @@ events will always have the interface ID field present (the ID never
 changes); while other fields will only be present with the new value
 if the property has changed.</li>
 </ul>
+
 
 #### Request {#Watcher.Watch_Request}
 <table>
@@ -97,6 +102,7 @@ if the property has changed.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -115,6 +121,7 @@ if the property has changed.</li>
 <p>An address and its properties.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Address.addr">
@@ -124,6 +131,7 @@ if the property has changed.</li>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a></code>
             </td>
             <td><p>The address and prefix length.</p>
+
 </td>
         </tr><tr id="Address.valid_until">
             <td>2</td>
@@ -139,6 +147,7 @@ from the monotonic clock.</p>
 semantics</a>,
 which implies that it has no meaning outside of the host on which it was
 generated and no meaning across host restarts.</p>
+
 </td>
         </tr></table>
 
@@ -148,6 +157,7 @@ generated and no meaning across host restarts.</p>
 *Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=67)*
 
 <p>Properties of a network interface.</p>
+
 
 
 <table>
@@ -160,6 +170,7 @@ generated and no meaning across host restarts.</p>
             </td>
             <td><p>An opaque identifier for the interface. Its value will not be reused
 even if the device is removed and subsequently re-added. Immutable.</p>
+
 </td>
         </tr><tr id="Properties.addresses">
             <td>2</td>
@@ -168,6 +179,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
                 <code>vector&lt;<a class='link' href='#Address'>Address</a>&gt;</code>
             </td>
             <td><p>The addresses currently assigned to the interface.</p>
+
 </td>
         </tr><tr id="Properties.online">
             <td>3</td>
@@ -176,6 +188,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
                 <code>bool</code>
             </td>
             <td><p>The device is enabled and its physical state is online.</p>
+
 </td>
         </tr><tr id="Properties.device_class">
             <td>4</td>
@@ -184,6 +197,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
                 <code><a class='link' href='#DeviceClass'>DeviceClass</a></code>
             </td>
             <td><p>The device class of the interface. Immutable.</p>
+
 </td>
         </tr><tr id="Properties.has_default_ipv4_route">
             <td>5</td>
@@ -192,6 +206,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether there is a default IPv4 route through this interface.</p>
+
 </td>
         </tr><tr id="Properties.has_default_ipv6_route">
             <td>6</td>
@@ -200,6 +215,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether there is a default IPv6 route through this interface.</p>
+
 </td>
         </tr><tr id="Properties.name">
             <td>7</td>
@@ -208,6 +224,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
             <td><p>The name of the interface. Immutable.</p>
+
 </td>
         </tr></table>
 
@@ -217,6 +234,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 *Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=88)*
 
 <p>Options for configuring the interface state watcher.</p>
+
 
 
 <table>
@@ -232,6 +250,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 
 <p>An interface's device class.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceClass.loopback">
             <td><code>loopback</code></td>
@@ -239,6 +258,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
                 <code><a class='link' href='#Empty'>Empty</a></code>
             </td>
             <td><p>The interface is loopback.</p>
+
 </td>
         </tr><tr id="DeviceClass.device">
             <td><code>device</code></td>
@@ -246,6 +266,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
                 <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#DeviceClass'>DeviceClass</a></code>
             </td>
             <td><p>The interface's network device class.</p>
+
 </td>
         </tr></table>
 
@@ -253,6 +274,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 *Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=20)*
 
 <p>An interface-state change event.</p>
+
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Event.existing">
@@ -262,6 +284,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
             </td>
             <td><p>Properties of an interface that existed when watching started.</p>
 <p>All fields are set.</p>
+
 </td>
         </tr><tr id="Event.added">
             <td><code>added</code></td>
@@ -270,6 +293,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
             </td>
             <td><p>Properties of an interface that was added while watching.</p>
 <p>All fields are set.</p>
+
 </td>
         </tr><tr id="Event.removed">
             <td><code>removed</code></td>
@@ -277,6 +301,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
             <td><p>ID of an interface that was removed while watching.</p>
+
 </td>
         </tr><tr id="Event.changed">
             <td><code>changed</code></td>
@@ -285,6 +310,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
             </td>
             <td><p>Properties of an interface that changed while watching.</p>
 <p>Only <a class='link' href='#Properties.id'>Properties.id</a> and changed fields are set.</p>
+
 </td>
         </tr><tr id="Event.idle">
             <td><code>idle</code></td>
@@ -292,6 +318,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
                 <code><a class='link' href='#Empty'>Empty</a></code>
             </td>
             <td><p>Sentinel value indicating no more <a class='link' href='#existing'>existing</a> events will be sent.</p>
+
 </td>
         </tr></table>
 
@@ -309,6 +336,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>The maximum length of an interface name.</p>
+
 </td>
         </tr>
     
@@ -324,6 +352,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
             <td>
                 <code>string</code>[<code><a class='link' href='#INTERFACE_NAME_LENGTH'>INTERFACE_NAME_LENGTH</a></code>]</td>
             <td><p>An interface name as a sequence of bytes.</p>
+
 </td>
         </tr></table>
 

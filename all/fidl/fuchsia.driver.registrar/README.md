@@ -5,12 +5,14 @@
 # fuchsia.driver.registrar
 
 
+
 ## **PROTOCOLS**
 
 ## DriverRegistrar {#DriverRegistrar}
 *Defined in [fuchsia.driver.registrar/driver-registrar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.registrar/driver-registrar.fidl;l=11)*
 
 <p>Protocol for registering additional driver packages with the driver manager.</p>
+
 
 ### Register {#DriverRegistrar.Register}
 
@@ -31,6 +33,7 @@ know about the repo.</li>
 </ul>
 </li>
 </ul>
+
 
 #### Request {#DriverRegistrar.Register_Request}
 <table>
@@ -62,6 +65,7 @@ know about the repo.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -78,19 +82,22 @@ know about the repo.</li>
 *Defined in [fuchsia.driver.registrar/driver-registrar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.registrar/driver-registrar.fidl;l=26)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DriverRegistrar_Register_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DriverRegistrar_Register_Response'>DriverRegistrar_Register_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DriverRegistrar_Register_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

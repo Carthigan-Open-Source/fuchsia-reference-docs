@@ -5,12 +5,14 @@
 # fuchsia.bluetooth.internal.a2dp
 
 
+
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
 *Defined in [fuchsia.bluetooth.internal.a2dp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.internal.a2dp/controller.fidl;l=17)*
 
 <p>Service provides clients a way to manage the state of media in A2DP.</p>
+
 
 ### Suspend {#Controller.Suspend}
 
@@ -32,6 +34,7 @@ epitaph.</li>
 </ul>
 <p>If the suspend request cannot be processed due to an internal error, the server will close
 the <code>token</code> channel with the zx::Status::INTERNAL signal and the method will resolve.</p>
+
 
 #### Request {#Controller.Suspend_Request}
 <table>
@@ -59,10 +62,12 @@ the <code>token</code> channel with the zx::Status::INTERNAL signal and the meth
 
 <p>Represents a hold on a media stream.</p>
 
+
 ### OnSuspended {#StreamSuspender.OnSuspended}
 
 <p>An event produced by the server when the A2DP media stream has been suspended.
 This event will only be generated once.</p>
+
 
 
 

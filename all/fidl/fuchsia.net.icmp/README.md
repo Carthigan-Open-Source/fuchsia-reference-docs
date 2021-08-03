@@ -5,6 +5,7 @@
 # fuchsia.net.icmp
 
 
+
 ## **PROTOCOLS**
 
 ## EchoSocket {#EchoSocket}
@@ -16,12 +17,14 @@ ICMP echo replies.</p>
 handled by the network stack itself and not exposed by this API.</p>
 <p>The OnOpen event will trigger with a status code once opened.</p>
 
+
 ### OnOpen {#EchoSocket.OnOpen}
 
 <p>Triggers when the socket opens. Indicates the success or failure of the
 open operation.</p>
 <p>Returns status <code>INVALID_ARUGMENT</code> when the <code>local</code> and <code>remote</code> IP
 addresses do not match IP versions.</p>
+
 
 
 
@@ -41,6 +44,7 @@ addresses do not match IP versions.</p>
 <p>The source address on the packet is chosen purely based on the remote
 address for the time being. The configured local address from
 <code>EchoSocketConfig</code> is ignored.</p>
+
 
 #### Request {#EchoSocket.SendRequest_Request}
 <table>
@@ -67,6 +71,7 @@ ignored local address from <code>EchoSocketConfig</code>.</p>
 <li><code>OUT_OF_RANGE</code> when the packet is larger than the MTU</li>
 </ul>
 
+
 #### Request {#EchoSocket.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -88,11 +93,13 @@ ignored local address from <code>EchoSocketConfig</code>.</p>
 
 <p>Provides clients access to ICMP echo sockets through EchoSockets.</p>
 
+
 ### OpenEchoSocket {#Provider.OpenEchoSocket}
 
 <p>Open an ICMP socket soley for sending ICMP echo requests and receiving
 ICMP echo replies. A protocol request <code>socket</code> provides an interface to
 the EchoSocket for the new ICMP echo socket.</p>
+
 
 #### Request {#Provider.OpenEchoSocket_Request}
 <table>
@@ -122,6 +129,7 @@ the EchoSocket for the new ICMP echo socket.</p>
 are set and verified upon <code>OpenEchoSocket</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EchoPacket.sequence_num">
             <td><code>sequence_num</code></td>
@@ -129,6 +137,7 @@ are set and verified upon <code>OpenEchoSocket</code>.</p>
                 <code>uint16</code>
             </td>
             <td><p>Sequence numbers are used to match requests and replies.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="EchoPacket.payload">
@@ -139,6 +148,7 @@ are set and verified upon <code>OpenEchoSocket</code>.</p>
             <td><p>The payload can be of arbitrary length and content. The size, including IP
 and ICMP headers, must be less than the Maximum Transmission Limit (MTU)
 of the network to avoid being fragmented.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -149,13 +159,15 @@ of the network to avoid being fragmented.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EchoSocket_Watch_Response.reply">
             <td><code>reply</code></td>
             <td>
                 <code><a class='link' href='#EchoPacket'>EchoPacket</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -174,6 +186,7 @@ of the network to avoid being fragmented.</p>
 <p>Configuration for an ICMP echo socket.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="EchoSocketConfig.local">
@@ -187,6 +200,7 @@ sent through this EchoSocket.</p>
 <p>This field is currently ignored and has no effect, but may have an
 effect in the future for source-based routing. It is highly encouraged
 to specify this field, if possible.</p>
+
 </td>
         </tr><tr id="EchoSocketConfig.remote">
             <td>2</td>
@@ -202,6 +216,7 @@ will be sent with status <code>INVALID_ARGUMENT</code>.</p>
 <p>In other words, <code>source</code> and <code>remote</code> can either both be IPv4 or IPv6.
 Having <code>source</code> as IPv4 and <code>remote</code> as IPv6, or vice versa, will result
 in error.</p>
+
 </td>
         </tr></table>
 
@@ -213,19 +228,22 @@ in error.</p>
 *Defined in [fuchsia.net.icmp/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.icmp/echo.fidl;l=71)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EchoSocket_Watch_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EchoSocket_Watch_Response'>EchoSocket_Watch_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="EchoSocket_Watch_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

@@ -63,10 +63,12 @@ to be delivered to the network.</li>
 complete referencing the buffer's identifier to <a class='link' href='#NetworkDeviceIfc.CompleteTx'>NetworkDeviceIfc.CompleteTx</a>.</li>
 </ul>
 
+
 ## **PROTOCOLS**
 
 ## NetworkDeviceIfc {#NetworkDeviceIfc}
 *Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=282)*
+
 
 
 ### AddPort {#NetworkDeviceIfc.AddPort}
@@ -80,6 +82,7 @@ don't need to be allocated in any specific order as long as <a class='link' href
 <li>request <code>id</code> new port identifier.</li>
 <li>request <code>port</code> handle to network port implementation.</li>
 </ul>
+
 
 #### Request {#NetworkDeviceIfc.AddPort_Request}
 <table>
@@ -113,6 +116,7 @@ marked as complete.</p>
 <li>request <code>rx</code> buffers containing incoming data.</li>
 </ul>
 
+
 #### Request {#NetworkDeviceIfc.CompleteRx_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -137,6 +141,7 @@ returned.</p>
 <li>request <code>tx</code> transmit results.</li>
 </ul>
 
+
 #### Request {#NetworkDeviceIfc.CompleteTx_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -158,6 +163,7 @@ poll ports for status via <a class='link' href='#NetworkPort.GetStatus'>NetworkP
 <li>request <code>id</code> port identifier.</li>
 <li>request <code>new_status</code> new port's status.</li>
 </ul>
+
 
 #### Request {#NetworkDeviceIfc.PortStatusChanged_Request}
 <table>
@@ -185,6 +191,7 @@ called.</p>
 <li>request <code>id</code> removed port identifier.</li>
 </ul>
 
+
 #### Request {#NetworkDeviceIfc.RemovePort_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -211,6 +218,7 @@ traffic snooping. Device implementations need to call <a class='link' href='#Net
 <li>request <code>rx</code> snooped transmit frames to be looped back as incoming data.</li>
 </ul>
 
+
 #### Request {#NetworkDeviceIfc.Snoop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -227,6 +235,7 @@ traffic snooping. Device implementations need to call <a class='link' href='#Net
 *Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=473)*
 
 
+
 ### GetInfo {#NetworkDeviceImpl.GetInfo}
 
 <p>Gets information about the device.</p>
@@ -234,6 +243,7 @@ traffic snooping. Device implementations need to call <a class='link' href='#Net
 <ul>
 <li>response <code>info</code> device information.</li>
 </ul>
+
 
 #### Request {#NetworkDeviceImpl.GetInfo_Request}
 <table>
@@ -266,6 +276,7 @@ will be called once the data path needs to be opened.</p>
 to unbind.</li>
 </ul>
 
+
 #### Request {#NetworkDeviceImpl.Init_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -296,6 +307,7 @@ to unbind.</li>
 <li>request <code>id</code> identifier used to reference this VMO.</li>
 <li>request <code>vmo</code> VMO where frame data will be stored.</li>
 </ul>
+
 
 #### Request {#NetworkDeviceImpl.PrepareVmo_Request}
 <table>
@@ -328,6 +340,7 @@ length.</p>
 <li>request <code>buffers</code> rx space buffers to be filled with network data when it arrives.</li>
 </ul>
 
+
 #### Request {#NetworkDeviceImpl.QueueRxSpace_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -356,6 +369,7 @@ error codes.</p>
 <li>request <code>buffers</code> tx buffers to enqueue for sending.</li>
 </ul>
 
+
 #### Request {#NetworkDeviceImpl.QueueTx_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -378,6 +392,7 @@ reference that <code>id</code>.</p>
 <li>request <code>id</code> VMO identifier.</li>
 </ul>
 
+
 #### Request {#NetworkDeviceImpl.ReleaseVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -398,6 +413,7 @@ reference that <code>id</code>.</p>
 <li>request <code>snoop</code> if <code>true</code> device should start reporting snooping frames. If <code>false</code> device
 should stop reporting snooped frames. Upon initialization, device assumes <code>snop</code> is <code>false</code>.</li>
 </ul>
+
 
 #### Request {#NetworkDeviceImpl.SetSnoop_Request}
 <table>
@@ -421,6 +437,7 @@ guarantees that no other data-path calls will be made to the device (<code>Queue
 <code>RxAvailable</code>, <code>Stop</code>), implementers can safely assume or assert that this contract is
 upheld.</p>
 
+
 #### Request {#NetworkDeviceImpl.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -441,6 +458,7 @@ error (tx) or unfulfilled (rx). See <a class='link' href='#NetworkDeviceIfc.Comp
 <a class='link' href='#NetworkDeviceIfc.CompleteRx'>NetworkDeviceIfc.CompleteRx</a> for details.</p>
 <p>The device implementation may perform any power saving measures after observing stop.</p>
 
+
 #### Request {#NetworkDeviceImpl.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -456,6 +474,7 @@ error (tx) or unfulfilled (rx). See <a class='link' href='#NetworkDeviceIfc.Comp
 *Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=234)*
 
 
+
 ### GetInfo {#NetworkPort.GetInfo}
 
 <p>Gets information about the port.</p>
@@ -463,6 +482,7 @@ error (tx) or unfulfilled (rx). See <a class='link' href='#NetworkDeviceIfc.Comp
 <ul>
 <li>response <code>info</code> port information.</li>
 </ul>
+
 
 #### Request {#NetworkPort.GetInfo_Request}
 <table>
@@ -489,6 +509,7 @@ generated-banjo bindings <code>ctx</code> and <code>ops</code> fields must both 
 <li>response <code>mac_ifc</code> mac addressing handle.</li>
 </ul>
 
+
 #### Request {#NetworkPort.GetMac_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -513,6 +534,7 @@ generated-banjo bindings <code>ctx</code> and <code>ops</code> fields must both 
 <li>response <code>status</code> snapshot of port's operational status.</li>
 </ul>
 
+
 #### Request {#NetworkPort.GetStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -534,6 +556,7 @@ generated-banjo bindings <code>ctx</code> and <code>ops</code> fields must both 
 <p>Notifies this port has been removed from the interface.</p>
 <p>Resources associated with the port must only be freed upon receiving the <code>Removed</code> call.</p>
 
+
 #### Request {#NetworkPort.Removed_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -554,6 +577,7 @@ strategies on disabled ports. Implementations that do employ such strategies:</p
 <ul>
 <li>request <code>active</code> <code>true</code> if port has sessions attached to it, <code>false</code> otherwise.</li>
 </ul>
+
 
 #### Request {#NetworkPort.SetActive_Request}
 <table>
@@ -577,6 +601,7 @@ strategies on disabled ports. Implementations that do employ such strategies:</p
 <p>Metadata associated with a <a class='link' href='#TxBuffer'>TxBuffer</a> or an <a class='link' href='#RxBuffer'>RxBuffer</a>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferMetadata.port">
             <td><code>port</code></td>
@@ -584,6 +609,7 @@ strategies on disabled ports. Implementations that do employ such strategies:</p
                 <code><a class='link' href='#port_id'>port_id</a></code>
             </td>
             <td><p>Destination or source port identifier for this buffer.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferMetadata.info">
@@ -593,6 +619,7 @@ strategies on disabled ports. Implementations that do employ such strategies:</p
             </td>
             <td><p>Extra frame metadata information. The type of the
 <a class='link' href='#FrameInfo'>FrameInfo</a> union is defined by the value in <code>info_type</code>.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferMetadata.info_type">
@@ -601,6 +628,7 @@ strategies on disabled ports. Implementations that do employ such strategies:</p
                 <code>uint32</code>
             </td>
             <td><p>Type of data in <code>info</code>, as defined in <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#InfoType'>InfoType</a>.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferMetadata.flags">
@@ -610,6 +638,7 @@ strategies on disabled ports. Implementations that do employ such strategies:</p
             </td>
             <td><p>Frame tx or rx flags, as defined in <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#RxFlags'>RxFlags</a>,
 <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#TxFlags'>TxFlags</a>, and <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#TxReturnFlags'>TxReturnFlags</a>.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferMetadata.frame_type">
@@ -619,6 +648,7 @@ strategies on disabled ports. Implementations that do employ such strategies:</p
             </td>
             <td><p>Type of frame contained in this buffer, as defined in
 <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#FrameType'>FrameType</a>.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -632,6 +662,7 @@ strategies on disabled ports. Implementations that do employ such strategies:</p
 necessarily translate into contiguous physical memory.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferRegion.vmo">
             <td><code>vmo</code></td>
@@ -639,6 +670,7 @@ necessarily translate into contiguous physical memory.</p>
                 <code><a class='link' href='#vmo_id'>vmo_id</a></code>
             </td>
             <td><p>VMO backing this region.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferRegion.offset">
@@ -647,6 +679,7 @@ necessarily translate into contiguous physical memory.</p>
                 <code>uint64</code>
             </td>
             <td><p>Offset, in bytes, of data chunk in VMO.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferRegion.length">
@@ -655,6 +688,7 @@ necessarily translate into contiguous physical memory.</p>
                 <code>uint64</code>
             </td>
             <td><p>Length, in bytes, of data chunk in VMO.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -667,6 +701,7 @@ necessarily translate into contiguous physical memory.</p>
 <code>DeviceInfo</code> must not change for the entire lifetime of a device.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceInfo.device_features">
             <td><code>device_features</code></td>
@@ -674,6 +709,7 @@ necessarily translate into contiguous physical memory.</p>
                 <code>uint32</code>
             </td>
             <td><p>Device features</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.tx_depth">
@@ -682,6 +718,7 @@ necessarily translate into contiguous physical memory.</p>
                 <code>uint16</code>
             </td>
             <td><p>Maximum depth of tx frames in device's outgoing queue.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.rx_depth">
@@ -690,6 +727,7 @@ necessarily translate into contiguous physical memory.</p>
                 <code>uint16</code>
             </td>
             <td><p>Maximum number of rx frames in a device's incoming queue.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.rx_threshold">
@@ -705,6 +743,7 @@ value larger than <code>rx_depth</code>. <code>rx_threshold = rx_depth</code> is
 <p>A large value (close to <code>rx_depth</code>) may cause considerable CPU thrash for small rx
 completion transaction sizes, while a small value may cause the implementation to be starved
 of buffers. The typical choice of value is <code>rx_depth / 2</code>.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.max_buffer_parts">
@@ -715,6 +754,7 @@ of buffers. The typical choice of value is <code>rx_depth / 2</code>.</p>
             <td><p>Maximum virtual discontiguous buffer parts accepted by the device.</p>
 <p>Devices that can't perform scatter-gather operations must set <code>max_buffer_parts</code> to 1.</p>
 <p>Must be in the range [1, <code>MAX_BUFFER_PARTS</code>].</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.max_buffer_length">
@@ -726,6 +766,7 @@ of buffers. The typical choice of value is <code>rx_depth / 2</code>.</p>
 <p>Devices that do not support scatter-gather DMA may set this to a value smaller than a
 page size to guarantee compatibility.</p>
 <p>Can't be larger than <code>MAX_PHYSICAL_PARTS</code> pages.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.buffer_alignment">
@@ -735,6 +776,7 @@ page size to guarantee compatibility.</p>
             </td>
             <td><p>Alignment requirement for buffers relative to the start of VMOs.</p>
 <p>Must be greater than zero.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.min_rx_buffer_length">
@@ -743,6 +785,7 @@ page size to guarantee compatibility.</p>
                 <code>uint32</code>
             </td>
             <td><p>The minimum rx buffer length for correct operation, in bytes.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.min_tx_buffer_length">
@@ -753,6 +796,7 @@ page size to guarantee compatibility.</p>
             <td><p>The minimum tx buffer length for correct operation, in bytes.</p>
 <p>This length accounts only for the buffer's body, and should not account for <code>tx_head_length</code>
 or <code>tx_tail_length</code>.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.tx_head_length">
@@ -763,6 +807,7 @@ or <code>tx_tail_length</code>.</p>
             <td><p>Number of bytes requested as header bytes on tx buffers.</p>
 <p>If set to zero, tx buffers will never contain header space. Otherwise, tx buffers will start
 at the beginning of the header space, and the header region will be informed.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.tx_tail_length">
@@ -773,6 +818,7 @@ at the beginning of the header space, and the header region will be informed.</p
             <td><p>Number of bytes requested as tail bytes on tx buffers.</p>
 <p>If set to zero, tx buffers will never contain tail space. Otherwise, tx buffers will end at
 the end of the tail space, and the tail region will be informed.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.rx_accel">
@@ -785,6 +831,7 @@ the end of the tail space, and the tail region will be informed.</p>
 <p><code>rx_accel</code> maps the <code>RX_ACCEL_*</code> flags in the frame descriptors with semantic acceleration
 features described by <code>RxAcceleration</code>. Position <code>n</code> of <code>rx_accel</code> conveys the meaning of
 the <code>RX_ACCEL_n</code> flag.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.tx_accel">
@@ -797,6 +844,7 @@ the <code>RX_ACCEL_n</code> flag.</p>
 <p><code>tx_accel</code> maps the <code>TX_ACCEL_*</code> flags in the frame descriptors with semantic acceleration
 features described by <code>TxAcceleration</code>. Position <code>n</code> of <code>tx_accel</code> conveys the meaning of
 the <code>TX_ACCEL_n</code> flag.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -809,13 +857,15 @@ the <code>TX_ACCEL_n</code> flag.</p>
 <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#InfoType.NO_INFO'>InfoType.NO_INFO</a>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NoInfo.nothing">
             <td><code>nothing</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -826,6 +876,7 @@ the <code>TX_ACCEL_n</code> flag.</p>
 <p>Static port information.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PortInfo.port_class">
             <td><code>port_class</code></td>
@@ -833,6 +884,7 @@ the <code>TX_ACCEL_n</code> flag.</p>
                 <code>uint8</code>
             </td>
             <td><p>Port class, as defined in <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#PortClass'>PortClass</a>.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PortInfo.rx_types">
@@ -841,6 +893,7 @@ the <code>TX_ACCEL_n</code> flag.</p>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td><p>Supported rx frame types, as defined by <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#FrameType'>FrameType</a>.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PortInfo.tx_types">
@@ -849,6 +902,7 @@ the <code>TX_ACCEL_n</code> flag.</p>
                 <code>vector&lt;<a class='link' href='#TxSupport'>TxSupport</a>&gt;</code>
             </td>
             <td><p>Supported tx frame types.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -862,6 +916,7 @@ the <code>TX_ACCEL_n</code> flag.</p>
 <a class='link' href='#NetworkDeviceIfc.StatusChanged'>NetworkDeviceIfc.StatusChanged</a>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PortStatus.mtu">
             <td><code>mtu</code></td>
@@ -869,6 +924,7 @@ the <code>TX_ACCEL_n</code> flag.</p>
                 <code>uint32</code>
             </td>
             <td><p>Port's maximum transmission unit, in bytes.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PortStatus.flags">
@@ -878,6 +934,7 @@ the <code>TX_ACCEL_n</code> flag.</p>
             </td>
             <td><p>Port status flags.</p>
 <p>Status flags, as defined in <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Status'>Status</a>.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -889,6 +946,7 @@ the <code>TX_ACCEL_n</code> flag.</p>
 <p>A buffer containing a single frame received by the device.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RxBuffer.meta">
             <td><code>meta</code></td>
@@ -896,6 +954,7 @@ the <code>TX_ACCEL_n</code> flag.</p>
                 <code><a class='link' href='#BufferMetadata'>BufferMetadata</a></code>
             </td>
             <td><p>Metadata associated with buffer.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RxBuffer.data">
@@ -905,6 +964,7 @@ the <code>TX_ACCEL_n</code> flag.</p>
             </td>
             <td><p>Fulfilled rx buffer space comprising this frame.</p>
 <p>Must have at least one part.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -916,6 +976,7 @@ the <code>TX_ACCEL_n</code> flag.</p>
 <p>A single contiguous part of an <a class='link' href='#RxBuffer'>RxBuffer</a>, created from an <a class='link' href='#RxSpaceBuffer'>RxSpaceBuffer</a>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RxBufferPart.id">
             <td><code>id</code></td>
@@ -923,6 +984,7 @@ the <code>TX_ACCEL_n</code> flag.</p>
                 <code><a class='link' href='#buffer_id'>buffer_id</a></code>
             </td>
             <td><p>The buffer identifier informed in the <a class='link' href='#RxSpaceBuffer'>RxSpaceBuffer</a> that originated this <code>RxBuffer</code>.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RxBufferPart.offset">
@@ -933,6 +995,7 @@ the <code>TX_ACCEL_n</code> flag.</p>
             <td><p>Offset in bytes from <a class='link' href='#RxSpaceBuffer'>RxSpaceBuffer</a>'s start where inbound data begins.</p>
 <p>This is a relative offset within the region defined by the originating space, not an
 absolute offset in the space's VMO.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RxBufferPart.length">
@@ -942,6 +1005,7 @@ absolute offset in the space's VMO.</p>
             </td>
             <td><p>The total length in bytes written in the <a class='link' href='#RxSpaceBuffer'>RxSpaceBuffer</a> referenced by <code>id</code>, excluding any
 <code>offset</code> bytes.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -954,6 +1018,7 @@ absolute offset in the space's VMO.</p>
 as an <a class='link' href='#RxBufferPart'>RxBufferPart</a> within an <a class='link' href='#RxBuffer'>RxBuffer</a>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RxSpaceBuffer.id">
             <td><code>id</code></td>
@@ -961,6 +1026,7 @@ as an <a class='link' href='#RxBufferPart'>RxBufferPart</a> within an <a class='
                 <code><a class='link' href='#buffer_id'>buffer_id</a></code>
             </td>
             <td><p>Unique buffer identifier.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RxSpaceBuffer.region">
@@ -969,6 +1035,7 @@ as an <a class='link' href='#RxBufferPart'>RxBufferPart</a> within an <a class='
                 <code><a class='link' href='#BufferRegion'>BufferRegion</a></code>
             </td>
             <td><p>VMO region where buffer space is located.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -980,6 +1047,7 @@ as an <a class='link' href='#RxBufferPart'>RxBufferPart</a> within an <a class='
 <p>A transmit buffer containing a single frame.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TxBuffer.id">
             <td><code>id</code></td>
@@ -987,6 +1055,7 @@ as an <a class='link' href='#RxBufferPart'>RxBufferPart</a> within an <a class='
                 <code><a class='link' href='#buffer_id'>buffer_id</a></code>
             </td>
             <td><p>Unique buffer identifier.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TxBuffer.data">
@@ -995,6 +1064,7 @@ as an <a class='link' href='#RxBufferPart'>RxBufferPart</a> within an <a class='
                 <code>vector&lt;<a class='link' href='#BufferRegion'>BufferRegion</a>&gt;[4]</code>
             </td>
             <td><p>Regions of VMO holding frame data.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TxBuffer.meta">
@@ -1003,6 +1073,7 @@ as an <a class='link' href='#RxBufferPart'>RxBufferPart</a> within an <a class='
                 <code><a class='link' href='#BufferMetadata'>BufferMetadata</a></code>
             </td>
             <td><p>Metadata associated with this buffer.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TxBuffer.head_length">
@@ -1013,6 +1084,7 @@ as an <a class='link' href='#RxBufferPart'>RxBufferPart</a> within an <a class='
             <td><p>Length of header bytes in the data contained in this buffer. Will always be either 0 or the
 requested <a class='link' href='#DeviceInfo.tx_head_length'>DeviceInfo.tx_head_length</a> value. The head bytes are always at the beginning of
 the buffer.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TxBuffer.tail_length">
@@ -1023,6 +1095,7 @@ the buffer.</p>
             <td><p>Length of tail bytes in the data contained in this buffer. Will always be either 0 or the
 requested <a class='link' href='#DeviceInfo.tx_tail_length'>DeviceInfo.tx_tail_length</a> value. The tail bytes are always at the end of the
 buffer.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1035,6 +1108,7 @@ buffer.</p>
 <a class='link' href='#NetworkDeviceIfc.CompleteTx'>NetworkDeviceIfc.CompleteTx</a>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TxResult.id">
             <td><code>id</code></td>
@@ -1042,6 +1116,7 @@ buffer.</p>
                 <code><a class='link' href='#buffer_id'>buffer_id</a></code>
             </td>
             <td><p>The buffer identifier informed in the <a class='link' href='#TxBuffer'>TxBuffer</a> that originated this <code>TxResult</code>.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TxResult.status">
@@ -1061,6 +1136,7 @@ confirmation that the frame was sent) or stopped.</li>
 <li><code>ZX_ERR_INTERNAL</code> or any other unlisted errors will be reported as a generic
 <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#TxReturnFlags.TX_RET_ERROR'>TxReturnFlags.TX_RET_ERROR</a>.</li>
 </ul>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1072,6 +1148,7 @@ confirmation that the frame was sent) or stopped.</li>
 <p>Supported tx frame types.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TxSupport.type">
             <td><code>type</code></td>
@@ -1079,6 +1156,7 @@ confirmation that the frame was sent) or stopped.</li>
                 <code>uint8</code>
             </td>
             <td><p>The frame type this support entry refers to.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TxSupport.features">
@@ -1087,6 +1165,7 @@ confirmation that the frame was sent) or stopped.</li>
                 <code>uint32</code>
             </td>
             <td><p>The frame type-specific features supported.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TxSupport.supported_flags">
@@ -1095,6 +1174,7 @@ confirmation that the frame was sent) or stopped.</li>
                 <code>uint32</code>
             </td>
             <td><p>The flags supported for the given frame type.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1113,6 +1193,7 @@ confirmation that the frame was sent) or stopped.</li>
 
 <p>Extra frame sidecar metadata stored in <a class='link' href='#BufferMetadata'>BufferMetadata</a>.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FrameInfo.no_info">
             <td><code>no_info</code></td>
@@ -1120,6 +1201,7 @@ confirmation that the frame was sent) or stopped.</li>
                 <code><a class='link' href='#NoInfo'>NoInfo</a></code>
             </td>
             <td><p>No extra frame metadata.</p>
+
 </td>
         </tr></table>
 
@@ -1141,6 +1223,7 @@ confirmation that the frame was sent) or stopped.</li>
 clients. Devices may turn off that behavior by setting the <code>FEATURE_NO_AUTO_SNOOP</code> flag.</p>
 <p>Devices that disable auto-snooping SHOULD use the <a class='link' href='#NetworkDeviceIfc.Snoop'>NetworkDeviceIfc.Snoop</a> interface method to
 expose any tx frames they receive.</p>
+
 </td>
         </tr>
     <tr id="MAX_BUFFER_PARTS">
@@ -1150,6 +1233,7 @@ expose any tx frames they receive.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of disjoint parts a buffer may have.</p>
+
 </td>
         </tr>
     <tr id="MAX_PORTS">
@@ -1159,6 +1243,7 @@ expose any tx frames they receive.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>The maximum number of ports a device can have at once.</p>
+
 </td>
         </tr>
     <tr id="MAX_VMOS">
@@ -1168,6 +1253,7 @@ expose any tx frames they receive.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>The maximum number of concurrent shared VMOs that may exist.</p>
+
 </td>
         </tr>
     
@@ -1185,6 +1271,7 @@ expose any tx frames they receive.</p>
             <td><p>Buffer identifier.</p>
 <p>Rx space buffers and tx buffers are identified by these when exchanged between interface and
 implementation.</p>
+
 </td>
         </tr><tr id="port_id">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=115">port_id</a></td>
@@ -1192,6 +1279,7 @@ implementation.</p>
                 <code>uint8</code></td>
             <td><p>Port identifier.</p>
 <p>Port identifiers are always in the range [0, <a class='link' href='#MAX_PORTS'>MAX_PORTS</a>).</p>
+
 </td>
         </tr><tr id="vmo_id">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=104">vmo_id</a></td>
@@ -1200,6 +1288,7 @@ implementation.</p>
             <td><p>VMO identifier.</p>
 <p>VMO identifiers are always in the range [0, <a class='link' href='#MAX_VMOS'>MAX_VMOS</a>).</p>
 <p>VMO identifiers are reported to devices through <a class='link' href='#NetworkDeviceImpl.PrepareVmo'>NetworkDeviceImpl.PrepareVmo</a>.</p>
+
 </td>
         </tr></table>
 

@@ -5,13 +5,16 @@
 # fuchsia.hardware.shareddma
 
 
+
 ## **PROTOCOLS**
 
 ## DmaNotifyCallback {#DmaNotifyCallback}
 *Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=19)*
 
 
+
 ### Callback {#DmaNotifyCallback.Callback}
+
 
 
 #### Request {#DmaNotifyCallback.Callback_Request}
@@ -34,9 +37,11 @@
 *Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=27)*
 
 
+
 ### GetBufferPosition {#SharedDma.GetBufferPosition}
 
 <p>Returns the current position within memory where is the DMA has written to or read from.</p>
+
 
 #### Request {#SharedDma.GetBufferPosition_Request}
 <table>
@@ -66,6 +71,7 @@ of data (accounting for warp around) into or from memory, hence for:
 Device to memory DMAs, it is not safe to read this amount past the buffer position.
 Memory to device DMAs, it is not safe to write this amount before the buffer position.</p>
 
+
 #### Request {#SharedDma.GetTransferSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -94,6 +100,7 @@ Only supports device to memory and memory to device DMAs.
 The provided id is opaque and HW specific.  The id implicitly defines the direction of the
 DMA (biderectional DMAs are not supported yet).  Transfer sizes and alignment are
 managed within the shared DMA driver.</p>
+
 
 #### Request {#SharedDma.InitializeAndGetBuffer_Request}
 <table>
@@ -135,6 +142,7 @@ managed within the shared DMA driver.</p>
 
 <p>Specifies a callback for notifications of state change.</p>
 
+
 #### Request {#SharedDma.SetNotifyCallback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -165,6 +173,7 @@ managed within the shared DMA driver.</p>
 
 <p>Start DMA</p>
 
+
 #### Request {#SharedDma.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -180,6 +189,7 @@ managed within the shared DMA driver.</p>
 ### Stop {#SharedDma.Stop}
 
 <p>Stop DMA</p>
+
 
 #### Request {#SharedDma.Stop_Request}
 <table>
@@ -208,15 +218,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DmaState.COMPLETED">
             <td><code>COMPLETED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DmaState.FAILED">
             <td><code>FAILED</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### DmaType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DmaType}
@@ -226,15 +239,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DmaType.REGULAR">
             <td><code>REGULAR</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DmaType.CYCLIC">
             <td><code>CYCLIC</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

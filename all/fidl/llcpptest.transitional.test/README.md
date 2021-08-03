@@ -5,6 +5,7 @@
 # llcpptest.transitional.test
 
 
+
 ## **PROTOCOLS**
 
 ## TransitionMethods {#TransitionMethods}
@@ -13,7 +14,9 @@
 <p>Protocol with a non-transitional method and transitional method.
 Only the non-transitional method should need to be implemented.</p>
 
+
 ### ImplementedMethod {#TransitionMethods.ImplementedMethod}
+
 
 
 #### Request {#TransitionMethods.ImplementedMethod_Request}
@@ -33,6 +36,7 @@ Only the non-transitional method should need to be implemented.</p>
         </tr></table>
 
 ### UnimplementedMethod {#TransitionMethods.UnimplementedMethod}
+
 
 
 #### Request {#TransitionMethods.UnimplementedMethod_Request}

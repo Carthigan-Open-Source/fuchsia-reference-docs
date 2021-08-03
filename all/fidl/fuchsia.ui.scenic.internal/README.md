@@ -5,6 +5,7 @@
 # fuchsia.ui.scenic.internal
 
 
+
 ## **PROTOCOLS**
 
 ## Snapshot {#Snapshot}
@@ -13,11 +14,13 @@
 <p>Defines an internal interface to take snapshots of the entire scene graph. This
 is only to be used by trusted clients.</p>
 
+
 ### TakeSnapshot {#Snapshot.TakeSnapshot}
 
 <p>Takes a snapshot of the entire scene-graph, starting with the first
 compositor found. A separate buffer is returned for each compositor,
 with an empty array being returned if no compositors were found at all.</p>
+
 
 #### Request {#Snapshot.TakeSnapshot_Request}
 <table>
@@ -44,20 +47,23 @@ with an empty array being returned if no compositors were found at all.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SnapshotResult.success">
             <td><code>success</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SnapshotResult.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

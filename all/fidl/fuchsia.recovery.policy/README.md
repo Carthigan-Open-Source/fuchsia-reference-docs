@@ -5,6 +5,7 @@
 # fuchsia.recovery.policy
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
@@ -15,12 +16,14 @@ the physical button.
 This protocol will be used by Settings service to make root_presenter aware
 of a new FactoryReset policy.</p>
 
+
 ### SetIsLocalResetAllowed {#Device.SetIsLocalResetAllowed}
 
 <p>Sets whether local factory reset is enabled, and persists the setting
 after reboot.
 If this function has never been called on this device, then local
 factory reset is allowed by default.</p>
+
 
 #### Request {#Device.SetIsLocalResetAllowed_Request}
 <table>
@@ -39,10 +42,12 @@ factory reset is allowed by default.</p>
 
 <p>A protocol for determining whether factory reset can be triggered.</p>
 
+
 ### GetEnabled {#FactoryReset.GetEnabled}
 
 <p>A hanging-get style api that returns whether local factory reset is
 enabled.</p>
+
 
 #### Request {#FactoryReset.GetEnabled_Request}
 <table>

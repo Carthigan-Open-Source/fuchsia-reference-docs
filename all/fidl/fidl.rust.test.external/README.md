@@ -5,13 +5,16 @@
 # fidl.rust.test.external
 
 
+
 ## **PROTOCOLS**
 
 ## EchoHandleProtocol {#EchoHandleProtocol}
 *Defined in [fidl.rust.test.external/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/handle_rights.test.fidl;l=17)*
 
 
+
 ### EchoHandleRequestReducedRights {#EchoHandleProtocol.EchoHandleRequestReducedRights}
+
 
 
 #### Request {#EchoHandleProtocol.EchoHandleRequestReducedRights_Request}
@@ -38,6 +41,7 @@
 ### EchoHandleRequestResponseReducedRights {#EchoHandleProtocol.EchoHandleRequestResponseReducedRights}
 
 
+
 #### Request {#EchoHandleProtocol.EchoHandleRequestResponseReducedRights_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -60,6 +64,7 @@
         </tr></table>
 
 ### EchoHandleRequestSameRights {#EchoHandleProtocol.EchoHandleRequestSameRights}
+
 
 
 #### Request {#EchoHandleProtocol.EchoHandleRequestSameRights_Request}
@@ -86,6 +91,7 @@
 ### EchoHandleResponseReducedRights {#EchoHandleProtocol.EchoHandleResponseReducedRights}
 
 
+
 #### Request {#EchoHandleProtocol.EchoHandleResponseReducedRights_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -108,6 +114,7 @@
         </tr></table>
 
 ### EchoHandleResponseSameRights {#EchoHandleProtocol.EchoHandleResponseSameRights}
+
 
 
 #### Request {#EchoHandleProtocol.EchoHandleResponseSameRights_Request}
@@ -135,7 +142,9 @@
 *Defined in [fidl.rust.test.external/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/handle_rights.test.fidl;l=56)*
 
 
+
 ### TestErrorSyntax {#ErrorSyntaxProtocol.TestErrorSyntax}
+
 
 
 #### Request {#ErrorSyntaxProtocol.TestErrorSyntax_Request}
@@ -158,7 +167,9 @@
 *Defined in [fidl.rust.test.external/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/handle_rights.test.fidl;l=47)*
 
 
+
 ### PushEventReducedRights {#PushEventProtocol.PushEventReducedRights}
+
 
 
 
@@ -178,6 +189,7 @@
 
 
 
+
 #### Response {#PushEventProtocol.PushEventSameRights_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -192,7 +204,9 @@
 *Defined in [fidl.rust.test.external/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/handle_rights.test.fidl;l=8)*
 
 
+
 ### SendHandleReducedRights {#SendHandleProtocol.SendHandleReducedRights}
+
 
 
 #### Request {#SendHandleProtocol.SendHandleReducedRights_Request}
@@ -208,6 +222,7 @@
 
 
 ### SendHandleSameRights {#SendHandleProtocol.SendHandleSameRights}
+
 
 
 #### Request {#SendHandleProtocol.SendHandleSameRights_Request}
@@ -231,20 +246,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Coordinate.x">
             <td><code>x</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Coordinate.y">
             <td><code>y</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -254,13 +272,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ErrorSyntaxProtocol_TestErrorSyntax_Response.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -276,19 +296,23 @@ Type: <code>int32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlexibleAnimal.DOG">
             <td><code>DOG</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleAnimal.CAT">
             <td><code>CAT</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleAnimal.FROG">
             <td><code>FROG</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### StrictAnimal [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictAnimal}
@@ -298,19 +322,23 @@ Type: <code>int32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StrictAnimal.DOG">
             <td><code>DOG</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StrictAnimal.CAT">
             <td><code>CAT</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StrictAnimal.FROG">
             <td><code>FROG</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -324,6 +352,7 @@ Type: <code>int32</code>
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ResourceRecord.name">
@@ -332,20 +361,23 @@ Type: <code>int32</code>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceRecord.age">
             <td>2</td>
             <td><code>age</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ValueRecord  {#ValueRecord data-text="ValueRecord"}
 
 
 *Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=55)*
+
 
 
 
@@ -357,14 +389,16 @@ Type: <code>int32</code>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ValueRecord.age">
             <td>2</td>
             <td><code>age</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -375,23 +409,27 @@ Type: <code>int32</code>
 *Defined in [fidl.rust.test.external/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/handle_rights.test.fidl;l=57)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ErrorSyntaxProtocol_TestErrorSyntax_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ErrorSyntaxProtocol_TestErrorSyntax_Response'>ErrorSyntaxProtocol_TestErrorSyntax_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ErrorSyntaxProtocol_TestErrorSyntax_Result.err">
             <td><code>err</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### FlexibleResourceThing [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FlexibleResourceThing data-text="FlexibleResourceThing"}
 *Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=50)*
+
 
 
 <table>
@@ -400,17 +438,20 @@ Type: <code>int32</code>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleResourceThing.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### FlexibleValueThing [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FlexibleValueThing data-text="FlexibleValueThing"}
 *Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=40)*
+
 
 
 <table>
@@ -419,17 +460,20 @@ Type: <code>int32</code>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleValueThing.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### StrictResourceThing [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StrictResourceThing data-text="StrictResourceThing"}
 *Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=45)*
+
 
 
 <table>
@@ -438,17 +482,20 @@ Type: <code>int32</code>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StrictResourceThing.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### StrictValueThing [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StrictValueThing data-text="StrictValueThing"}
 *Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=35)*
+
 
 
 <table>
@@ -457,13 +504,15 @@ Type: <code>int32</code>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StrictValueThing.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -477,19 +526,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlexibleButtons.PLAY">
             <td>PLAY</td>
             <td>1</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleButtons.PAUSE">
             <td>PAUSE</td>
             <td>2</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleButtons.STOP">
             <td>STOP</td>
             <td>4</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### StrictButtons [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictButtons}
@@ -499,19 +552,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StrictButtons.PLAY">
             <td>PLAY</td>
             <td>1</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StrictButtons.PAUSE">
             <td>PAUSE</td>
             <td>2</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StrictButtons.STOP">
             <td>STOP</td>
             <td>4</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

@@ -5,13 +5,16 @@
 # fuchsia.ui.app
 
 
+
 ## **PROTOCOLS**
 
 ## TemporaryFlatlandViewProvider {#TemporaryFlatlandViewProvider}
 *Defined in [fuchsia.ui.app/view_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_provider.fidl;l=73)*
 
 
+
 ### CreateView {#TemporaryFlatlandViewProvider.CreateView}
+
 
 
 #### Request {#TemporaryFlatlandViewProvider.CreateView_Request}
@@ -74,12 +77,14 @@ and <code>fuchsia.ui.SessionListener</code>.</li>
 </ul>
 <p>TODO(fxbug.dev/24402): Migrate all implementations of <code>ViewProvider</code> to use <code>View</code>.</p>
 
+
 ### Attach {#View.Attach}
 
 <p>Attaches the View to Scenic's scene graph. Must only be called once per
 <code>View</code> lifetime.</p>
 <p>The View's implementation should pass the <code>view_token</code> to Scenic
 using a <code>fuchsia.ui.view.CreateViewCmd</code>.</p>
+
 
 #### Request {#View.Attach_Request}
 <table>
@@ -100,6 +105,7 @@ using a <code>fuchsia.ui.view.CreateViewCmd</code>.</p>
 View's client should set the configuration prior to calling
 <code>AttachView()</code> unless the default is adequate.</p>
 <p>May be called again at any time to modify the view's configuration.</p>
+
 
 #### Request {#View.SetConfig_Request}
 <table>
@@ -125,6 +131,7 @@ eventpair token, and use this to create the linked ViewHolder/View.
 ViewProvider is given for the convenience of clients that don't require
 a more complex implementation.</p>
 
+
 ### CreateView {#ViewProvider.CreateView}
 
 <p>Creates a new View under the control of the ViewProvider.</p>
@@ -142,6 +149,7 @@ within its View by using <code>View.AddChild()</code>.  The View itself
 cannot be a child of anything.</p>
 <p>Modules can use these mechanisms to establish a distributed,
 inter-process scene graph.</p>
+
 
 #### Request {#ViewProvider.CreateView_Request}
 <table>
@@ -178,6 +186,7 @@ which will allow clients to track the view (e.g., in a focus chain update).</p>
 <p><code>view_ref_control</code> must not have the ZX_RIGHT_DUPLICATE set, or view creation
 will fail.</p>
 
+
 #### Request {#ViewProvider.CreateViewWithViewRef_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -212,13 +221,15 @@ contents. This might include internationalization settings, font scaling,
 night mode, high contrast mode, etc.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewConfig.intl_profile">
             <td><code>intl_profile</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#Profile'>Profile</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

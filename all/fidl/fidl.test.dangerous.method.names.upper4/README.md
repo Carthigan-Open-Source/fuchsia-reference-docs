@@ -5,13 +5,16 @@
 # fidl.test.dangerous.method.names.upper4
 
 
+
 ## **PROTOCOLS**
 
 ## DangerousMethods {#DangerousMethods}
 *Defined in [fidl.test.dangerous.method.names.upper4/fidl.test.dangerous.method.names.upper4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.method.names.upper4.test.fidl;l=6)*
 
 
+
 ### AND {#DangerousMethods.AND}
+
 
 
 #### Request {#DangerousMethods.AND_Request}
@@ -24,6 +27,7 @@
 ### ASSERT {#DangerousMethods.ASSERT}
 
 
+
 #### Request {#DangerousMethods.ASSERT_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -32,6 +36,7 @@
 
 
 ### ATOMIC_NOEXCEPT {#DangerousMethods.ATOMIC_NOEXCEPT}
+
 
 
 #### Request {#DangerousMethods.ATOMIC_NOEXCEPT_Request}
@@ -44,6 +49,7 @@
 ### BITAND {#DangerousMethods.BITAND}
 
 
+
 #### Request {#DangerousMethods.BITAND_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -52,6 +58,7 @@
 
 
 ### BYTE {#DangerousMethods.BYTE}
+
 
 
 #### Request {#DangerousMethods.BYTE_Request}
@@ -64,6 +71,7 @@
 ### CHAN {#DangerousMethods.CHAN}
 
 
+
 #### Request {#DangerousMethods.CHAN_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -72,6 +80,7 @@
 
 
 ### CLASS {#DangerousMethods.CLASS}
+
 
 
 #### Request {#DangerousMethods.CLASS_Request}
@@ -84,6 +93,7 @@
 ### CONST {#DangerousMethods.CONST}
 
 
+
 #### Request {#DangerousMethods.CONST_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -92,6 +102,7 @@
 
 
 ### CONTROLLER {#DangerousMethods.CONTROLLER}
+
 
 
 #### Request {#DangerousMethods.CONTROLLER_Request}
@@ -104,6 +115,7 @@
 ### CO_YIELD {#DangerousMethods.CO_YIELD}
 
 
+
 #### Request {#DangerousMethods.CO_YIELD_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -112,6 +124,7 @@
 
 
 ### DECODABLE {#DangerousMethods.DECODABLE}
+
 
 
 #### Request {#DangerousMethods.DECODABLE_Request}
@@ -124,6 +137,7 @@
 ### DEFERRED {#DangerousMethods.DEFERRED}
 
 
+
 #### Request {#DangerousMethods.DEFERRED_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -132,6 +146,7 @@
 
 
 ### DYNAMIC {#DangerousMethods.DYNAMIC}
+
 
 
 #### Request {#DangerousMethods.DYNAMIC_Request}
@@ -144,6 +159,7 @@
 ### ENCODER {#DangerousMethods.ENCODER}
 
 
+
 #### Request {#DangerousMethods.ENCODER_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -152,6 +168,7 @@
 
 
 ### ERR {#DangerousMethods.ERR}
+
 
 
 #### Request {#DangerousMethods.ERR_Request}
@@ -164,6 +181,7 @@
 ### EXTERN {#DangerousMethods.EXTERN}
 
 
+
 #### Request {#DangerousMethods.EXTERN_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -172,6 +190,7 @@
 
 
 ### FIDL {#DangerousMethods.FIDL}
+
 
 
 #### Request {#DangerousMethods.FIDL_Request}
@@ -184,6 +203,7 @@
 ### FLOAT {#DangerousMethods.FLOAT}
 
 
+
 #### Request {#DangerousMethods.FLOAT_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -192,6 +212,7 @@
 
 
 ### FRIEND {#DangerousMethods.FRIEND}
+
 
 
 #### Request {#DangerousMethods.FRIEND_Request}
@@ -204,6 +225,7 @@
 ### GET {#DangerousMethods.GET}
 
 
+
 #### Request {#DangerousMethods.GET_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -212,6 +234,7 @@
 
 
 ### HASH_CODE {#DangerousMethods.HASH_CODE}
+
 
 
 #### Request {#DangerousMethods.HASH_CODE_Request}
@@ -224,6 +247,7 @@
 ### IMPORT {#DangerousMethods.IMPORT}
 
 
+
 #### Request {#DangerousMethods.IMPORT_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -232,6 +256,7 @@
 
 
 ### INT {#DangerousMethods.INT}
+
 
 
 #### Request {#DangerousMethods.INT_Request}
@@ -244,6 +269,7 @@
 ### INT8 {#DangerousMethods.INT8}
 
 
+
 #### Request {#DangerousMethods.INT8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -252,6 +278,7 @@
 
 
 ### LET {#DangerousMethods.LET}
+
 
 
 #### Request {#DangerousMethods.LET_Request}
@@ -264,6 +291,7 @@
 ### LONG {#DangerousMethods.LONG}
 
 
+
 #### Request {#DangerousMethods.LONG_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -272,6 +300,7 @@
 
 
 ### MATCH {#DangerousMethods.MATCH}
+
 
 
 #### Request {#DangerousMethods.MATCH_Request}
@@ -284,6 +313,7 @@
 ### MOVE {#DangerousMethods.MOVE}
 
 
+
 #### Request {#DangerousMethods.MOVE_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -292,6 +322,7 @@
 
 
 ### NEVER {#DangerousMethods.NEVER}
+
 
 
 #### Request {#DangerousMethods.NEVER_Request}
@@ -304,6 +335,7 @@
 ### NONE {#DangerousMethods.NONE}
 
 
+
 #### Request {#DangerousMethods.NONE_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -312,6 +344,7 @@
 
 
 ### NULLPTR {#DangerousMethods.NULLPTR}
+
 
 
 #### Request {#DangerousMethods.NULLPTR_Request}
@@ -324,6 +357,7 @@
 ### OFFSETOF {#DangerousMethods.OFFSETOF}
 
 
+
 #### Request {#DangerousMethods.OFFSETOF_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -332,6 +366,7 @@
 
 
 ### OPTION {#DangerousMethods.OPTION}
+
 
 
 #### Request {#DangerousMethods.OPTION_Request}
@@ -344,6 +379,7 @@
 ### PACKAGE {#DangerousMethods.PACKAGE}
 
 
+
 #### Request {#DangerousMethods.PACKAGE_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -352,6 +388,7 @@
 
 
 ### PROC {#DangerousMethods.PROC}
+
 
 
 #### Request {#DangerousMethods.PROC_Request}
@@ -364,6 +401,7 @@
 ### PUBLIC {#DangerousMethods.PUBLIC}
 
 
+
 #### Request {#DangerousMethods.PUBLIC_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -372,6 +410,7 @@
 
 
 ### REGISTER {#DangerousMethods.REGISTER}
+
 
 
 #### Request {#DangerousMethods.REGISTER_Request}
@@ -384,6 +423,7 @@
 ### RETHROW {#DangerousMethods.RETHROW}
 
 
+
 #### Request {#DangerousMethods.RETHROW_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -392,6 +432,7 @@
 
 
 ### RUNTIME_TYPE {#DangerousMethods.RUNTIME_TYPE}
+
 
 
 #### Request {#DangerousMethods.RUNTIME_TYPE_Request}
@@ -404,6 +445,7 @@
 ### SET {#DangerousMethods.SET}
 
 
+
 #### Request {#DangerousMethods.SET_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -412,6 +454,7 @@
 
 
 ### SIZEOF {#DangerousMethods.SIZEOF}
+
 
 
 #### Request {#DangerousMethods.SIZEOF_Request}
@@ -424,6 +467,7 @@
 ### STATIC_CAST {#DangerousMethods.STATIC_CAST}
 
 
+
 #### Request {#DangerousMethods.STATIC_CAST_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -432,6 +476,7 @@
 
 
 ### STUB {#DangerousMethods.STUB}
+
 
 
 #### Request {#DangerousMethods.STUB_Request}
@@ -444,6 +489,7 @@
 ### TEMPLATE {#DangerousMethods.TEMPLATE}
 
 
+
 #### Request {#DangerousMethods.TEMPLATE_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -452,6 +498,7 @@
 
 
 ### TO_STRING {#DangerousMethods.TO_STRING}
+
 
 
 #### Request {#DangerousMethods.TO_STRING_Request}
@@ -464,6 +511,7 @@
 ### TYPEDEF {#DangerousMethods.TYPEDEF}
 
 
+
 #### Request {#DangerousMethods.TYPEDEF_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -472,6 +520,7 @@
 
 
 ### UINT16 {#DangerousMethods.UINT16}
+
 
 
 #### Request {#DangerousMethods.UINT16_Request}
@@ -484,6 +533,7 @@
 ### UNION {#DangerousMethods.UNION}
 
 
+
 #### Request {#DangerousMethods.UNION_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -492,6 +542,7 @@
 
 
 ### UNSAFE {#DangerousMethods.UNSAFE}
+
 
 
 #### Request {#DangerousMethods.UNSAFE_Request}
@@ -504,6 +555,7 @@
 ### USING {#DangerousMethods.USING}
 
 
+
 #### Request {#DangerousMethods.USING_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -512,6 +564,7 @@
 
 
 ### VALUES_MAP {#DangerousMethods.VALUES_MAP}
+
 
 
 #### Request {#DangerousMethods.VALUES_MAP_Request}
@@ -524,6 +577,7 @@
 ### VOID {#DangerousMethods.VOID}
 
 
+
 #### Request {#DangerousMethods.VOID_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -534,6 +588,7 @@
 ### WHICH {#DangerousMethods.WHICH}
 
 
+
 #### Request {#DangerousMethods.WHICH_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -542,6 +597,7 @@
 
 
 ### XOR_EQ {#DangerousMethods.XOR_EQ}
+
 
 
 #### Request {#DangerousMethods.XOR_EQ_Request}

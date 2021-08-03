@@ -5,6 +5,7 @@
 # fuchsia.netemul.network
 
 
+
 ## **PROTOCOLS**
 
 ## DeviceProxy {#DeviceProxy}
@@ -12,10 +13,12 @@
 
 <p>Simple interface to serve devices over fidl.</p>
 
+
 ### ServeDevice {#DeviceProxy.ServeDevice}
 
 <p>Fulfills the device request.
 The fulfilled requests's protocol is defined by the <code>Endpoint</code>'s <code>EndpointBacking</code>.</p>
+
 
 #### Request {#DeviceProxy.ServeDevice_Request}
 <table>
@@ -34,7 +37,9 @@ The fulfilled requests's protocol is defined by the <code>Endpoint</code>'s <cod
 
 <p>Virtual ethernet endpoint.</p>
 
+
 ### GetConfig {#Endpoint.GetConfig}
+
 
 
 #### Request {#Endpoint.GetConfig_Request}
@@ -58,6 +63,7 @@ The fulfilled requests's protocol is defined by the <code>Endpoint</code>'s <cod
 <p>Opens a channel with the underlying device protocol.
 The resulting <code>DeviceConnection</code> variant is defined by this <code>Endpoint</code>'s <code>EndpointBacking</code>.</p>
 
+
 #### Request {#Endpoint.GetDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -77,6 +83,7 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
 ### GetName {#Endpoint.GetName}
 
 <p>Gets endpoint name.</p>
+
 
 #### Request {#Endpoint.GetName_Request}
 <table>
@@ -98,6 +105,7 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
 
 <p>Gets a proxy to open requests with zircon ethernet device.</p>
 
+
 #### Request {#Endpoint.GetProxy_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -113,6 +121,7 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
 ### SetLinkUp {#Endpoint.SetLinkUp}
 
 <p>Sends link up or down signal</p>
+
 
 #### Request {#Endpoint.SetLinkUp_Request}
 <table>
@@ -135,9 +144,11 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
 
 <p>Manages virtual endpoints.</p>
 
+
 ### CreateEndpoint {#EndpointManager.CreateEndpoint}
 
 <p>Creates endpoint with given name and config.</p>
+
 
 #### Request {#EndpointManager.CreateEndpoint_Request}
 <table>
@@ -174,6 +185,7 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
 
 <p>Gets a handle to an endpoint.</p>
 
+
 #### Request {#EndpointManager.GetEndpoint_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -199,6 +211,7 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
 
 <p>Lists endpoints by name.</p>
 
+
 #### Request {#EndpointManager.ListEndpoints_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -220,6 +233,7 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
 
 <p>Fake endpoint can be added to a network to snoop or inject packets.</p>
 
+
 ### Read {#FakeEndpoint.Read}
 
 <p>Reads a single frame from the network.</p>
@@ -228,6 +242,7 @@ frames to be read, dropping the oldest ones if the data is not fetched fast enou
 number of dropped frames since the last call to <code>Read</code> is returned in <code>dropped_frames</code>.</p>
 <p>Issuing a second <code>Read</code> request when the first one is still pending will cause the channel
 to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
+
 
 #### Request {#FakeEndpoint.Read_Request}
 <table>
@@ -254,6 +269,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 <p>Writes a frame to the network.</p>
 
+
 #### Request {#FakeEndpoint.Write_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -275,9 +291,11 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 <p>Virtual network.</p>
 
+
 ### AttachEndpoint {#Network.AttachEndpoint}
 
 <p>Attaches endpoint with given name to network.</p>
+
 
 #### Request {#Network.AttachEndpoint_Request}
 <table>
@@ -304,6 +322,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 <p>Injects a fake endpoint.</p>
 
+
 #### Request {#Network.CreateFakeEndpoint_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -319,6 +338,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 ### GetConfig {#Network.GetConfig}
 
 <p>Gets network configuration.</p>
+
 
 #### Request {#Network.GetConfig_Request}
 <table>
@@ -340,6 +360,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 <p>Gets network name.</p>
 
+
 #### Request {#Network.GetName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -359,6 +380,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 ### RemoveEndpoint {#Network.RemoveEndpoint}
 
 <p>Removes endpoint with given name from network.</p>
+
 
 #### Request {#Network.RemoveEndpoint_Request}
 <table>
@@ -384,6 +406,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 ### SetConfig {#Network.SetConfig}
 
 <p>Updates network configuration.</p>
+
 
 #### Request {#Network.SetConfig_Request}
 <table>
@@ -411,7 +434,9 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 <p>Main entry point to manage virtual networks and endpoints.</p>
 
+
 ### GetEndpointManager {#NetworkContext.GetEndpointManager}
+
 
 
 #### Request {#NetworkContext.GetEndpointManager_Request}
@@ -427,6 +452,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 
 ### GetNetworkManager {#NetworkContext.GetNetworkManager}
+
 
 
 #### Request {#NetworkContext.GetNetworkManager_Request}
@@ -447,6 +473,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 <code>status</code> is <code>ZX_OK</code> for success
 <code>setup_handle</code> is a resource that references and maintains the lifecycle of
 the created networks and endpoints.</p>
+
 
 #### Request {#NetworkContext.Setup_Request}
 <table>
@@ -479,9 +506,11 @@ the created networks and endpoints.</p>
 
 <p>Manages virtual networks.</p>
 
+
 ### CreateNetwork {#NetworkManager.CreateNetwork}
 
 <p>Creates a new network with given name and config.</p>
+
 
 #### Request {#NetworkManager.CreateNetwork_Request}
 <table>
@@ -518,6 +547,7 @@ the created networks and endpoints.</p>
 
 <p>Gets a handle to a network.</p>
 
+
 #### Request {#NetworkManager.GetNetwork_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -543,6 +573,7 @@ the created networks and endpoints.</p>
 
 <p>Lists emulated networks by name.</p>
 
+
 #### Request {#NetworkManager.ListNetworks_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -567,12 +598,14 @@ Networks and endpoints created by Setup are tied to the lifecycle of the SetupHa
 
 
 
+
 ## **STRUCTS**
 
 ### EndpointConfig  {#EndpointConfig data-text="EndpointConfig"}
 *Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=77)*
 
 <p>Configuration used to create an endpoint.</p>
+
 
 
 <table>
@@ -582,6 +615,7 @@ Networks and endpoints created by Setup are tied to the lifecycle of the SetupHa
                 <code>uint16</code>
             </td>
             <td><p>Fake ethernet mtu.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="EndpointConfig.mac">
@@ -591,6 +625,7 @@ Networks and endpoints created by Setup are tied to the lifecycle of the SetupHa
             </td>
             <td><p>Fake ethernet mac address, if not provided will be set to randomized local mac,
 using endpoint name as seed.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="EndpointConfig.backing">
@@ -599,6 +634,7 @@ using endpoint name as seed.</p>
                 <code><a class='link' href='#EndpointBacking'>EndpointBacking</a></code>
             </td>
             <td><p>Backing type of emulated endpoint.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -610,6 +646,7 @@ using endpoint name as seed.</p>
 <p>Convenience struct for creating endpoints along with network setup.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EndpointSetup.name">
             <td><code>name</code></td>
@@ -617,6 +654,7 @@ using endpoint name as seed.</p>
                 <code>string</code>
             </td>
             <td><p>Endpoint name, must be unique in network context.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="EndpointSetup.config">
@@ -626,6 +664,7 @@ using endpoint name as seed.</p>
             </td>
             <td><p>Optional endpoint config, if not provided defaults will be used.
 Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="EndpointSetup.link_up">
@@ -634,6 +673,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
                 <code>bool</code>
             </td>
             <td><p>Start endpoint with link status up.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -645,6 +685,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
 <p>Provides emulated latency configuration.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LatencyConfig.average">
             <td><code>average</code></td>
@@ -652,6 +693,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
                 <code>uint64</code>
             </td>
             <td><p>Average latency, in ms.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="LatencyConfig.std_dev">
@@ -660,6 +702,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
                 <code>uint64</code>
             </td>
             <td><p>Latency standard deviation, in ms.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -671,6 +714,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
 <p>Convenience struct for creating entire network setups.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetworkSetup.name">
             <td><code>name</code></td>
@@ -678,6 +722,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
                 <code>string</code>
             </td>
             <td><p>Network name, must be unique in network context.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="NetworkSetup.config">
@@ -686,6 +731,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
                 <code><a class='link' href='#NetworkConfig'>NetworkConfig</a></code>
             </td>
             <td><p>NetworkConfig to use when creating network.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="NetworkSetup.endpoints">
@@ -694,6 +740,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
                 <code>vector&lt;<a class='link' href='#EndpointSetup'>EndpointSetup</a>&gt;</code>
             </td>
             <td><p>Collection of endpoints to create and attach to network.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -705,6 +752,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
 <p>Provides emulated packet reordering configuration.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReorderConfig.store_buff">
             <td><code>store_buff</code></td>
@@ -712,6 +760,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
                 <code>uint32</code>
             </td>
             <td><p>Size of buffer, in packets, to store and forward with randomized order.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ReorderConfig.tick">
@@ -721,6 +770,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
             </td>
             <td><p>Tick/deadline in ms to empty buffer, regardless of full state.
 0 will cause buffer to flush only when full (dangerous).</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -738,17 +788,20 @@ Type: <code>uint32</code>
 <p>Backing of an emulated endpoint.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EndpointBacking.ETHERTAP">
             <td><code>ETHERTAP</code></td>
             <td><code>1</code></td>
             <td><p>Endpoint backed by ethertap device.</p>
+
 </td>
         </tr><tr id="EndpointBacking.NETWORK_DEVICE">
             <td><code>NETWORK_DEVICE</code></td>
             <td><code>2</code></td>
             <td><p>Endpoint backed by a network-tun device.
 The created <code>fuchsia.hardware.network.Device</code> always acts as a virtual ethernet device.</p>
+
 </td>
         </tr></table>
 
@@ -764,6 +817,7 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
 <p>Used to configure a network with emulated adversity conditions.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="NetworkConfig.latency">
@@ -773,6 +827,7 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
                 <code><a class='link' href='#LatencyConfig'>LatencyConfig</a></code>
             </td>
             <td><p>Latency configuration.</p>
+
 </td>
         </tr><tr id="NetworkConfig.packet_loss">
             <td>2</td>
@@ -781,6 +836,7 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
                 <code><a class='link' href='#LossConfig'>LossConfig</a></code>
             </td>
             <td><p>Packet loss configuration.</p>
+
 </td>
         </tr><tr id="NetworkConfig.reorder">
             <td>3</td>
@@ -789,6 +845,7 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
                 <code><a class='link' href='#ReorderConfig'>ReorderConfig</a></code>
             </td>
             <td><p>Packet reordering configuration.</p>
+
 </td>
         </tr></table>
 
@@ -801,6 +858,7 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
 
 <p>A connection to an endpoint's underlying protocol.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceConnection.ethernet">
             <td><code>ethernet</code></td>
@@ -808,6 +866,7 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
                 <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#Device'>Device</a></code>
             </td>
             <td><p>Set if the endpoint's backing is <code>ETHERTAP</code>.</p>
+
 </td>
         </tr><tr id="DeviceConnection.network_device">
             <td><code>network_device</code></td>
@@ -815,6 +874,7 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
                 <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#DeviceInstance'>DeviceInstance</a></code>
             </td>
             <td><p>Set if the endpoint's backing is <code>NETWORK_DEVICE</code>.</p>
+
 </td>
         </tr></table>
 
@@ -823,6 +883,7 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
 
 <p>Provides emulated packet loss configuration.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LossConfig.random_rate">
             <td><code>random_rate</code></td>
@@ -830,6 +891,7 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
                 <code>uint8</code>
             </td>
             <td><p>Rate of packet loss expressed as independent drop probability [0-100].</p>
+
 </td>
         </tr></table>
 

@@ -5,6 +5,7 @@
 # fuchsia.component.test
 
 
+
 ## **PROTOCOLS**
 
 ## Counter {#Counter}
@@ -12,9 +13,11 @@
 
 <p>A 32-bit counter.</p>
 
+
 ### GetAndIncrement {#Counter.GetAndIncrement}
 
 <p>Return the current counter value, then increment it.</p>
+
 
 #### Request {#Counter.GetAndIncrement_Request}
 <table>
@@ -37,9 +40,11 @@
 
 <p>A new, 64-bit counter.</p>
 
+
 ### GetAndIncrement {#CounterV2.GetAndIncrement}
 
 <p>Return the current counter value, then increment it.</p>
+
 
 #### Request {#CounterV2.GetAndIncrement_Request}
 <table>

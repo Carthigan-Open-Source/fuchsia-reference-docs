@@ -5,16 +5,19 @@
 # fuchsia.hardware.pwm
 
 
+
 ## **PROTOCOLS**
 
 ## Pwm {#Pwm}
 *Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pwm/pwm.fidl;l=39)*
 
 
+
 ### Disable {#Pwm.Disable}
 
 <p>Disables the PWM.
 @Returns : |s| : ZX_OK  if success.</p>
+
 
 #### Request {#Pwm.Disable_Request}
 <table>
@@ -37,6 +40,7 @@
 <p>Enables the PWM.
 @Returns : |s| : ZX_OK if success.</p>
 
+
 #### Request {#Pwm.Enable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -58,6 +62,7 @@
 <p>Gets the current config of the PWM.
 @Returns : |s| : ZX_OK if success.
 @Returns : |config| : current config of PWM.</p>
+
 
 #### Request {#Pwm.GetConfig_Request}
 <table>
@@ -86,6 +91,7 @@
 |config| : Configurations.
 @Returns : |s| : ZX_OK if success.</p>
 
+
 #### Request {#Pwm.SetConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -111,11 +117,13 @@
 *Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pwm/pwm.fidl;l=72)*
 
 
+
 ### Disable {#PwmImpl.Disable}
 
 <p>Disables the PWM.
 |idx| : Index of requested PWM.
 @Returns : |s| : ZX_OK  if success.</p>
+
 
 #### Request {#PwmImpl.Disable_Request}
 <table>
@@ -144,6 +152,7 @@
 |idx| : Index of requested PWM.
 @Returns : |s| : ZX_OK if success.</p>
 
+
 #### Request {#PwmImpl.Enable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -171,6 +180,7 @@
 |idx| : Index of requested PWM.
 @Returns: |s| : ZX_OK if success.
 @Returns : |config| : current config of PWM.</p>
+
 
 #### Request {#PwmImpl.GetConfig_Request}
 <table>
@@ -204,6 +214,7 @@
 |idx| : Index of requested PWM.
 |config| : Configurations.
 @Returns : |s| : ZX_OK if success.</p>
+
 
 #### Request {#PwmImpl.SetConfig_Request}
 <table>
@@ -240,20 +251,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PwmConfig.polarity">
             <td><code>polarity</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PwmConfig.period_ns">
             <td><code>period_ns</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PwmConfig.duty_cycle">
             <td><code>duty_cycle</code></td>
@@ -261,6 +275,7 @@
                 <code>float32</code>
             </td>
             <td><p>duty_cycle range: [0.0, 100.0]</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PwmConfig.mode_config">
@@ -284,6 +299,7 @@ struct mode_config_regular regular;
 struct mode_config_two_timer two_timer;
 };
 };</p>
+
 </td>
             <td>No default</td>
         </tr>

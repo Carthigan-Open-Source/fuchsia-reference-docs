@@ -13,44 +13,51 @@
 
 
 
+
 ## **UNIONS**
 
 ### JsonValue [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#JsonValue data-text="JsonValue"}
 *Defined in [fidl.test.unionstrictflexible/step_00_before.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/union-strict-flexible/fidl/step_00_before.test.fidl;l=7)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="JsonValue.int_value">
             <td><code>int_value</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="JsonValue.string_value">
             <td><code>string_value</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### JsonValue [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#JsonValue data-text="JsonValue"}
 *Defined in [fidl.test.unionstrictflexible/step_02_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/union-strict-flexible/fidl/step_02_after.test.fidl;l=7)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="JsonValue.int_value">
             <td><code>int_value</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="JsonValue.string_value">
             <td><code>string_value</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

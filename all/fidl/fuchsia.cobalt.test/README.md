@@ -5,6 +5,7 @@
 # fuchsia.cobalt.test
 
 
+
 ## **PROTOCOLS**
 
 ## LoggerQuerier {#LoggerQuerier}
@@ -13,6 +14,7 @@
 <p>LoggerQuerier provides a way to query mock cobalt services to check that
 clients of cobalt are logging events as expected.</p>
 
+
 ### ResetLogger {#LoggerQuerier.ResetLogger}
 
 <p>Clear all logged events by logging <code>method</code> for the logger with the
@@ -20,6 +22,7 @@ given <code>project_id</code>.</p>
 <p>This is a no-op if a logger for the given <code>project_id</code> does not exist.
 Notably, it does <em>not</em> create a new logger with <code>project_id</code> if one
 does not already exist.</p>
+
 
 #### Request {#LoggerQuerier.ResetLogger_Request}
 <table>
@@ -49,6 +52,7 @@ created through a request to the LoggerFactory protocol.</p>
 <p>Repeated calls to WatchLogs for a given LogMethod will block until new
 events are logged with that method, enabling tests to synchronize
 without sleeps or timeouts.</p>
+<p><b>DEPRECATED </b>- use WatchLogs2</p>
 
 #### Request {#LoggerQuerier.WatchLogs_Request}
 <table>
@@ -87,6 +91,7 @@ after the first N events.</p>
 <p>Repeated calls to WatchLogs for a given LogMethod will block until new
 events are logged with that method, enabling tests to synchronize
 without sleeps or timeouts.</p>
+
 
 #### Request {#LoggerQuerier.WatchLogs2_Request}
 <table>
@@ -128,20 +133,23 @@ without sleeps or timeouts.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LoggerQuerier_WatchLogs_Response.events">
             <td><code>events</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.cobalt/'>fuchsia.cobalt</a>/<a class='link' href='../fuchsia.cobalt/#CobaltEvent'>CobaltEvent</a>&gt;[64]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="LoggerQuerier_WatchLogs_Response.more">
             <td><code>more</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -158,39 +166,48 @@ Type: <code>uint32</code>
 <p>This is currently not exhaustive.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LogMethod.LOG_EVENT">
             <td><code>LOG_EVENT</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LogMethod.LOG_EVENT_COUNT">
             <td><code>LOG_EVENT_COUNT</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LogMethod.LOG_ELAPSED_TIME">
             <td><code>LOG_ELAPSED_TIME</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LogMethod.LOG_FRAME_RATE">
             <td><code>LOG_FRAME_RATE</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LogMethod.LOG_MEMORY_USAGE">
             <td><code>LOG_MEMORY_USAGE</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LogMethod.LOG_INT_HISTOGRAM">
             <td><code>LOG_INT_HISTOGRAM</code></td>
             <td><code>7</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LogMethod.LOG_COBALT_EVENT">
             <td><code>LOG_COBALT_EVENT</code></td>
             <td><code>8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LogMethod.LOG_COBALT_EVENTS">
             <td><code>LOG_COBALT_EVENTS</code></td>
             <td><code>9</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### QueryError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#QueryError}
@@ -200,11 +217,13 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="QueryError.LOGGER_NOT_FOUND">
             <td><code>LOGGER_NOT_FOUND</code></td>
             <td><code>0</code></td>
             <td><p>The logger required to complete the current query could not be found.</p>
+
 </td>
         </tr></table>
 
@@ -218,19 +237,22 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.cobalt.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=67)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LoggerQuerier_WatchLogs_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LoggerQuerier_WatchLogs_Response'>LoggerQuerier_WatchLogs_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LoggerQuerier_WatchLogs_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#QueryError'>QueryError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -247,6 +269,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint16</code></td>
             <td><p>Maximum number of events returned by a query.</p>
+
 </td>
         </tr>
     

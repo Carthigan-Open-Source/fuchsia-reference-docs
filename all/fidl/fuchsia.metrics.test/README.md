@@ -5,6 +5,7 @@
 # fuchsia.metrics.test
 
 
+
 ## **PROTOCOLS**
 
 ## MetricEventLoggerQuerier {#MetricEventLoggerQuerier}
@@ -13,6 +14,7 @@
 <p>LoggerQuerier provides a way to query mock metrics services to check that
 clients of metrics are logging events as expected.</p>
 
+
 ### ResetLogger {#MetricEventLoggerQuerier.ResetLogger}
 
 <p>Clear all logged events by logging <code>method</code> for the logger with the
@@ -20,6 +22,7 @@ given <code>project_id</code>.</p>
 <p>This is a no-op if a logger for the given <code>project_id</code> does not exist.
 Notably, it does <em>not</em> create a new logger with <code>project_id</code> if one
 does not already exist.</p>
+
 
 #### Request {#MetricEventLoggerQuerier.ResetLogger_Request}
 <table>
@@ -49,6 +52,7 @@ after the first N events.</p>
 <p>Repeated calls to WatchLogs for a given LogMethod will block until new
 events are logged with that method, enabling tests to synchronize
 without sleeps or timeouts.</p>
+
 
 #### Request {#MetricEventLoggerQuerier.WatchLogs_Request}
 <table>
@@ -97,27 +101,33 @@ Type: <code>uint32</code>
 <p>This is currently not exhaustive.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LogMethod.LOG_OCCURRENCE">
             <td><code>LOG_OCCURRENCE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LogMethod.LOG_INTEGER">
             <td><code>LOG_INTEGER</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LogMethod.LOG_INTEGER_HISTOGRAM">
             <td><code>LOG_INTEGER_HISTOGRAM</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LogMethod.LOG_STRING">
             <td><code>LOG_STRING</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LogMethod.LOG_METRIC_EVENTS">
             <td><code>LOG_METRIC_EVENTS</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -138,6 +148,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint16</code></td>
             <td><p>Maximum number of events returned by a query.</p>
+
 </td>
         </tr>
     

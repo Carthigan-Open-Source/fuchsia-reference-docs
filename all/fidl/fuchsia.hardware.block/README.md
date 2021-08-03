@@ -5,10 +5,12 @@
 # fuchsia.hardware.block
 
 
+
 ## **PROTOCOLS**
 
 ## Block {#Block}
 *Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=266)*
+
 
 
 ### Query {#Block.Query}
@@ -17,6 +19,7 @@
 the required size of block_txn_t.  The block_txn_t's submitted
 via queue() must have block_op_size_out - sizeof(block_op_t) bytes
 available at the end of the structure for the use of the driver.</p>
+
 
 #### Request {#Block.Query_Request}
 <table>
@@ -45,6 +48,7 @@ available at the end of the structure for the use of the driver.</p>
 callee until |completion_cb| is invoked|. Success or failure will
 be reported via the |completion_cb|.  This / callback may be called
 before the queue() method returns.</p>
+
 
 #### Request {#Block.Queue_Request}
 <table>
@@ -78,9 +82,11 @@ before the queue() method returns.</p>
 <p>Defines access to a device which is accessible in block-granularity chunks
 for reading and writing.</p>
 
+
 ### AttachVmo {#Block.AttachVmo}
 
 <p>Attaches a VMO to the currently running FIFO server.</p>
+
 
 #### Request {#Block.AttachVmo_Request}
 <table>
@@ -119,6 +125,7 @@ the server automatically cleans up all resources anyway. In this case,
 however, the client will have no guarantee that the next invocation of
 &quot;GetFifo&quot; will return a connection successfully.</p>
 
+
 #### Request {#Block.CloseFifo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -138,6 +145,7 @@ however, the client will have no guarantee that the next invocation of
 ### GetFifo {#Block.GetFifo}
 
 <p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
+
 
 #### Request {#Block.GetFifo_Request}
 <table>
@@ -164,6 +172,7 @@ however, the client will have no guarantee that the next invocation of
 
 <p>Get information about the underlying block device.</p>
 
+
 #### Request {#Block.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -189,6 +198,7 @@ however, the client will have no guarantee that the next invocation of
 
 <p>Returns stats about the block device on the provided buffer and optionally
 clears the counters.</p>
+
 
 #### Request {#Block.GetStats_Request}
 <table>
@@ -222,6 +232,7 @@ clears the counters.</p>
 <p>WARNING: This is only added for parity with block device ioctls;
 this is going to move into the device FIDL API.</p>
 
+
 #### Request {#Block.RebindDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -242,12 +253,14 @@ this is going to move into the device FIDL API.</p>
 *Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=239)*
 
 
+
 ### Query {#BlockImpl.Query}
 
 <p>Obtains the parameters of the block device (block_info_t) and
 the required size of block_txn_t.  The block_txn_t's submitted
 via queue() must have block_op_size_out - sizeof(block_op_t) bytes
 available at the end of the structure for the use of the driver.</p>
+
 
 #### Request {#BlockImpl.Query_Request}
 <table>
@@ -276,6 +289,7 @@ available at the end of the structure for the use of the driver.</p>
 callee until |completion_cb| is invoked|. Success or failure will
 be reported via the |completion_cb|.  This / callback may be called
 before the queue() method returns.</p>
+
 
 #### Request {#BlockImpl.Queue_Request}
 <table>
@@ -307,9 +321,11 @@ before the queue() method returns.</p>
 *Defined in [fuchsia.hardware.block/ftl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/ftl.fidl;l=17)*
 
 
+
 ### Format {#Ftl.Format}
 
 <p>Discards previous contents and reinitializes the device.</p>
+
 
 #### Request {#Ftl.Format_Request}
 <table>
@@ -334,6 +350,7 @@ before the queue() method returns.</p>
 <li>|vmo| has |ZX_RIGHTS_DUPLICATE|, |ZX_RIGHTS_TRANSFER|, |ZX_RIGHTS_READ|</li>
 </ul>
 
+
 #### Request {#Ftl.GetVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -355,12 +372,14 @@ before the queue() method returns.</p>
 
 <p>It is treated as a separate protocol for extension if necessary.</p>
 
+
 ### GetVmo {#InspectVmoProvider.GetVmo}
 
 <p>Requests the inspect vmo from the entity.</p>
 <ul>
 <li>|vmo| has |ZX_RIGHTS_DUPLICATE|, |ZX_RIGHTS_TRANSFER|, |ZX_RIGHTS_READ|</li>
 </ul>
+
 
 #### Request {#InspectVmoProvider.GetVmo_Request}
 <table>
@@ -387,13 +406,15 @@ before the queue() method returns.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockFifoRequest.opcode">
             <td><code>opcode</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BlockFifoRequest.reqid">
             <td><code>reqid</code></td>
@@ -401,6 +422,7 @@ before the queue() method returns.</p>
                 <code><a class='link' href='#Reqid'>Reqid</a></code>
             </td>
             <td><p>Transmitted in the block_fifo_response_t.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockFifoRequest.group">
@@ -409,6 +431,7 @@ before the queue() method returns.</p>
                 <code><a class='link' href='#Groupid'>Groupid</a></code>
             </td>
             <td><p>Only used if opcode &amp; BLOCK_GROUP_ITEM.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockFifoRequest.vmoid">
@@ -416,35 +439,40 @@ before the queue() method returns.</p>
             <td>
                 <code><a class='link' href='#Vmoid'>Vmoid</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BlockFifoRequest.length">
             <td><code>length</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BlockFifoRequest.vmo_offset">
             <td><code>vmo_offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BlockFifoRequest.dev_offset">
             <td><code>dev_offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BlockFifoRequest.trace_flow_id">
             <td><code>trace_flow_id</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -454,20 +482,23 @@ before the queue() method returns.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockFifoResponse.status">
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BlockFifoResponse.reqid">
             <td><code>reqid</code></td>
             <td>
                 <code><a class='link' href='#Reqid'>Reqid</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BlockFifoResponse.group">
             <td><code>group</code></td>
@@ -475,6 +506,7 @@ before the queue() method returns.</p>
                 <code><a class='link' href='#Groupid'>Groupid</a></code>
             </td>
             <td><p>Only valid if transmitted in request.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockFifoResponse.reserved0">
@@ -482,7 +514,8 @@ before the queue() method returns.</p>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BlockFifoResponse.count">
             <td><code>count</code></td>
@@ -490,6 +523,7 @@ before the queue() method returns.</p>
                 <code>uint32</code>
             </td>
             <td><p>The number of messages in the transaction completed by the block server.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockFifoResponse.reserved1">
@@ -497,27 +531,31 @@ before the queue() method returns.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BlockFifoResponse.reserved2">
             <td><code>reserved2</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BlockFifoResponse.reserved3">
             <td><code>reserved3</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### BlockInfo  {#BlockInfo data-text="BlockInfo"}
 *Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=22)*
+
 
 
 
@@ -528,6 +566,7 @@ before the queue() method returns.</p>
                 <code>uint64</code>
             </td>
             <td><p>The number of blocks in this block device.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockInfo.block_size">
@@ -536,6 +575,7 @@ before the queue() method returns.</p>
                 <code>uint32</code>
             </td>
             <td><p>The size of a single block.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockInfo.max_transfer_size">
@@ -546,6 +586,7 @@ before the queue() method returns.</p>
             <td><p>Max size in bytes per transfer.
 May be BLOCK_MAX_TRANSFER_UNBOUNDED if there
 is no restriction.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockInfo.flags">
@@ -553,14 +594,16 @@ is no restriction.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BlockInfo.reserved">
             <td><code>reserved</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -571,6 +614,7 @@ is no restriction.</p>
 <p>Describes metatadata about a block device.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockInfo.block_count">
             <td><code>block_count</code></td>
@@ -578,6 +622,7 @@ is no restriction.</p>
                 <code>uint64</code>
             </td>
             <td><p>The number of blocks in this block device.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockInfo.block_size">
@@ -586,6 +631,7 @@ is no restriction.</p>
                 <code>uint32</code>
             </td>
             <td><p>The size of a single block.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockInfo.max_transfer_size">
@@ -595,6 +641,7 @@ is no restriction.</p>
             </td>
             <td><p>The maximum size, in bytes, of a transfer.
 Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockInfo.flags">
@@ -603,6 +650,7 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
                 <code>uint32</code>
             </td>
             <td><p>Identifiers about the device; refer to the &quot;FLAG_*&quot; documentation above.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockInfo.reserved">
@@ -610,7 +658,8 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -621,6 +670,7 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
 <p><code>BLOCK_OP_READ</code>, <code>BLOCK_OP_WRITE</code></p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockReadWrite.command">
             <td><code>command</code></td>
@@ -628,6 +678,7 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
                 <code>uint32</code>
             </td>
             <td><p>Command and flags.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockReadWrite.extra">
@@ -636,6 +687,7 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
                 <code>uint32</code>
             </td>
             <td><p>Available for temporary use.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockReadWrite.vmo">
@@ -644,6 +696,7 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
                 <code>handle&lt;vmo&gt;</code>
             </td>
             <td><p>VMO of data to read or write.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockReadWrite.length">
@@ -652,6 +705,7 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
                 <code>uint32</code>
             </td>
             <td><p>Transfer length in blocks (0 is invalid).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockReadWrite.offset_dev">
@@ -660,6 +714,7 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
                 <code>uint64</code>
             </td>
             <td><p>Device offset in blocks.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockReadWrite.offset_vmo">
@@ -668,6 +723,7 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
                 <code>uint64</code>
             </td>
             <td><p>VMO offset in blocks.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -678,6 +734,7 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockStats.total_ops">
             <td><code>total_ops</code></td>
@@ -685,6 +742,7 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
                 <code>uint64</code>
             </td>
             <td><p>Total number of block ops processed</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockStats.total_blocks">
@@ -693,6 +751,7 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
                 <code>uint64</code>
             </td>
             <td><p>Total number of blocks processed</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockStats.total_reads">
@@ -700,28 +759,32 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BlockStats.total_blocks_read">
             <td><code>total_blocks_read</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BlockStats.total_writes">
             <td><code>total_writes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BlockStats.total_blocks_written">
             <td><code>total_blocks_written</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -734,6 +797,7 @@ storage_metrics.CallStat.bytes_transferred is number of bytes requested
 to be transferred.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockStats.read">
             <td><code>read</code></td>
@@ -741,6 +805,7 @@ to be transferred.</p>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#CallStat'>CallStat</a></code>
             </td>
             <td><p>The stats about read from the device.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockStats.write">
@@ -749,6 +814,7 @@ to be transferred.</p>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#CallStat'>CallStat</a></code>
             </td>
             <td><p>The stats about write to the device.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockStats.trim">
@@ -757,6 +823,7 @@ to be transferred.</p>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#CallStat'>CallStat</a></code>
             </td>
             <td><p>The stats about trim commands.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockStats.flush">
@@ -765,6 +832,7 @@ to be transferred.</p>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#CallStat'>CallStat</a></code>
             </td>
             <td><p>The stats about flush commands.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockStats.barrier_before">
@@ -773,6 +841,7 @@ to be transferred.</p>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#CallStat'>CallStat</a></code>
             </td>
             <td><p>The stats about barrier before commands.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockStats.barrier_after">
@@ -781,6 +850,7 @@ to be transferred.</p>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#CallStat'>CallStat</a></code>
             </td>
             <td><p>The stats about barrier after commands.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -792,6 +862,7 @@ to be transferred.</p>
 <p><code>BLOCK_OP_TRIM</code></p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockTrim.command">
             <td><code>command</code></td>
@@ -799,6 +870,7 @@ to be transferred.</p>
                 <code>uint32</code>
             </td>
             <td><p>Command and flags.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockTrim.length">
@@ -807,6 +879,7 @@ to be transferred.</p>
                 <code>uint32</code>
             </td>
             <td><p>Transfer length in blocks (0 is invalid).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BlockTrim.offset_dev">
@@ -815,6 +888,7 @@ to be transferred.</p>
                 <code>uint64</code>
             </td>
             <td><p>Device offset in blocks.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -825,13 +899,15 @@ to be transferred.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InspectVmoProvider_GetVmo_Response.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -844,13 +920,15 @@ This value may be utilized by clients to refer to a VMO which is being held
 by a block device server.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VmoId.id">
             <td><code>id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -867,6 +945,7 @@ by a block device server.</p>
 *Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=180)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BlockOp.command">
             <td><code>command</code></td>
@@ -874,6 +953,7 @@ by a block device server.</p>
                 <code>uint32</code>
             </td>
             <td><p>All Commands</p>
+
 </td>
         </tr><tr id="BlockOp.rw">
             <td><code>rw</code></td>
@@ -881,17 +961,20 @@ by a block device server.</p>
                 <code><a class='link' href='#BlockReadWrite'>BlockReadWrite</a></code>
             </td>
             <td><p>Read and Write ops use rw for parameters.</p>
+
 </td>
         </tr><tr id="BlockOp.trim">
             <td><code>trim</code></td>
             <td>
                 <code><a class='link' href='#BlockTrim'>BlockTrim</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### InspectVmoProvider_GetVmo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InspectVmoProvider_GetVmo_Result data-text="InspectVmoProvider_GetVmo_Result"}
 *Defined in [fuchsia.hardware.block/ftl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/ftl.fidl;l=12)*
+
 
 
 <table>
@@ -900,13 +983,15 @@ by a block device server.</p>
             <td>
                 <code><a class='link' href='#InspectVmoProvider_GetVmo_Response'>InspectVmoProvider_GetVmo_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InspectVmoProvider_GetVmo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -923,6 +1008,7 @@ by a block device server.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Block device has bootdata partition map  provided by device metadata.</p>
+
 </td>
         </tr>
     <tr id="BLOCK_FLAG_MASK">
@@ -931,7 +1017,8 @@ by a block device server.</p>
                     <code>65280</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="BLOCK_FLAG_READONLY">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=13">BLOCK_FLAG_READONLY</a></td>
@@ -939,7 +1026,8 @@ by a block device server.</p>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="BLOCK_FLAG_REMOVABLE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=14">BLOCK_FLAG_REMOVABLE</a></td>
@@ -947,7 +1035,8 @@ by a block device server.</p>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="BLOCK_FLAG_TRIM_SUPPORT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=18">BLOCK_FLAG_TRIM_SUPPORT</a></td>
@@ -956,6 +1045,7 @@ by a block device server.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Flag advertising trim support.</p>
+
 </td>
         </tr>
     <tr id="BLOCK_FL_BARRIER_AFTER">
@@ -967,6 +1057,7 @@ by a block device server.</p>
             <td><p>Require that this operation complete before any subsequent
 operations are started.</p>
 <p>Prevents later operations from being reordered before this one.</p>
+
 </td>
         </tr>
     <tr id="BLOCK_FL_BARRIER_BEFORE">
@@ -978,6 +1069,7 @@ operations are started.</p>
             <td><p>Require that this operation will not begin until all previous
 operations have completed.</p>
 <p>Prevents earlier operations from being reordered after this one.</p>
+
 </td>
         </tr>
     <tr id="BLOCK_FL_FORCE_ACCESS">
@@ -989,6 +1081,7 @@ operations have completed.</p>
             <td><p>Mark this operation as &quot;Force Unit Access&quot; (FUA), indicating that
 it should not complete until the data is written to the non-volatile
 medium (write), and that reads should bypass any on-device caches.</p>
+
 </td>
         </tr>
     <tr id="BLOCK_GROUP_ITEM">
@@ -998,6 +1091,7 @@ medium (write), and that reads should bypass any on-device caches.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Associate the following request with |group|.</p>
+
 </td>
         </tr>
     <tr id="BLOCK_GROUP_LAST">
@@ -1008,6 +1102,7 @@ medium (write), and that reads should bypass any on-device caches.</p>
                 <td><code>uint32</code></td>
             <td><p>Only respond after this request (and all previous within group) have completed.
 Only valid with BLOCKIO_GROUP_ITEM.</p>
+
 </td>
         </tr>
     <tr id="BLOCK_GUID_LEN">
@@ -1016,7 +1111,8 @@ Only valid with BLOCKIO_GROUP_ITEM.</p>
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="BLOCK_MAX_TRANSFER_UNBOUNDED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=20">BLOCK_MAX_TRANSFER_UNBOUNDED</a></td>
@@ -1024,7 +1120,8 @@ Only valid with BLOCKIO_GROUP_ITEM.</p>
                     <code>4294967295</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="BLOCK_OP_CLOSE_VMO">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=208">BLOCK_OP_CLOSE_VMO</a></td>
@@ -1033,6 +1130,7 @@ Only valid with BLOCKIO_GROUP_ITEM.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Detaches the VMO from the block device.</p>
+
 </td>
         </tr>
     <tr id="BLOCK_OP_FLUSH">
@@ -1045,6 +1143,7 @@ Only valid with BLOCKIO_GROUP_ITEM.</p>
 This operation always implies BARRIER_BEFORE and BARRIER_AFTER,
 meaning that previous operations will complete before it starts
 and later operations will not start until it is done.</p>
+
 </td>
         </tr>
     <tr id="BLOCK_OP_MASK">
@@ -1053,7 +1152,8 @@ and later operations will not start until it is done.</p>
                     <code>255</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="BLOCK_OP_READ">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=191">BLOCK_OP_READ</a></td>
@@ -1063,6 +1163,7 @@ and later operations will not start until it is done.</p>
                 <td><code>uint32</code></td>
             <td><p>Performs a regular data read or write from the device. The operation may
 be cached internally.</p>
+
 </td>
         </tr>
     <tr id="BLOCK_OP_TRIM">
@@ -1076,6 +1177,7 @@ for storing something else. This is basically a &quot;delete&quot; optimization,
 where the device is in charge of discarding the old content without
 clients having to write a given pattern. The operation may be cached
 internally.</p>
+
 </td>
         </tr>
     <tr id="BLOCK_OP_WRITE">
@@ -1084,7 +1186,8 @@ internally.</p>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="BLOCK_VMOID_INVALID">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=53">BLOCK_VMOID_INVALID</a></td>
@@ -1092,7 +1195,8 @@ internally.</p>
                     <code>0</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FLAG_BOOTPART">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=15">FLAG_BOOTPART</a></td>
@@ -1101,6 +1205,7 @@ internally.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The device has a bootdata partition map.</p>
+
 </td>
         </tr>
     <tr id="FLAG_READONLY">
@@ -1110,6 +1215,7 @@ internally.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>All writes to the block device will fail.</p>
+
 </td>
         </tr>
     <tr id="FLAG_REMOVABLE">
@@ -1119,6 +1225,7 @@ internally.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The block device may be removed from the device during operation.</p>
+
 </td>
         </tr>
     <tr id="FLAG_TRIM_SUPPORT">
@@ -1128,6 +1235,7 @@ internally.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The device provides trim support.</p>
+
 </td>
         </tr>
     <tr id="MAX_TRANSFER_UNBOUNDED">
@@ -1138,6 +1246,7 @@ internally.</p>
                 <td><code>uint32</code></td>
             <td><p>The maximum value for a transfer size, identifying that there
 effectively exists no maximum for a single operation.</p>
+
 </td>
         </tr>
     <tr id="MAX_TXN_GROUP_COUNT">
@@ -1195,6 +1304,7 @@ that do not have BLOCKIO_GROUP_LAST set.</li>
 blocks, into the VMO associated with 'vmoid', starting at 'vmo_offset' blocks.  If the
 transaction is out of range, for example if 'length' is too large or if 'dev_offset' is beyond
 the end of the device, ZX_ERR_OUT_OF_RANGE is returned.</p>
+
 </td>
         </tr>
     <tr id="VMOID_INVALID">
@@ -1205,6 +1315,7 @@ the end of the device, ZX_ERR_OUT_OF_RANGE is returned.</p>
                 <td><code>uint16</code></td>
             <td><p>Value reserved for &quot;invalid&quot; VmoId. Will never be allocated by the server,
 and may be utilized as a local value for an unallocated ID.</p>
+
 </td>
         </tr>
     
@@ -1219,7 +1330,8 @@ and may be utilized as a local value for an unallocated ID.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=116">Groupid</a></td>
             <td>
                 <code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Reqid">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=115">Reqid</a></td>
             <td>
@@ -1227,11 +1339,13 @@ and may be utilized as a local value for an unallocated ID.</p>
             <td><p>The Request ID allowing callers to correspond requests with responses.
 This field is entirely for client-side bookkeeping; there is no obligation
 to make request IDs unique.</p>
+
 </td>
         </tr><tr id="Vmoid">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=49">Vmoid</a></td>
             <td>
                 <code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

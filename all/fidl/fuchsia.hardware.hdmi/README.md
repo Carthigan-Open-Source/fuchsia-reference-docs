@@ -5,16 +5,19 @@
 # fuchsia.hardware.hdmi
 
 
+
 ## **PROTOCOLS**
 
 ## Hdmi {#Hdmi}
 *Defined in [fuchsia.hardware.hdmi/hdmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hdmi/hdmi.fidl;l=9)*
 
 
+
 ### Connect {#Hdmi.Connect}
 
 <p>Pass a channel handle to the hdmi driver to connect to its
 FIDL interface.</p>
+
 
 #### Request {#Hdmi.Connect_Request}
 <table>
@@ -36,6 +39,7 @@ FIDL interface.</p>
 *Defined in [fuchsia.hardware.hdmi/hdmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hdmi/hdmi.fidl;l=65)*
 
 
+
 ### EdidTransfer {#Hdmi.EdidTransfer}
 
 <p>Similar to I2C FIDL.
@@ -52,6 +56,7 @@ data itself returned in vectors.</p>
 <code>write_segments_data</code> would be a vector with 1 element including the 2 bytes address of the
 read. Upon success <code>read_segments_data</code> would return a vector with one element, the byte
 read.</p>
+
 
 #### Request {#Hdmi.EdidTransfer_Request}
 <table>
@@ -88,6 +93,7 @@ read.</p>
 
 <p>This function enable BIST pattern generation. This is useful during development stages</p>
 
+
 #### Request {#Hdmi.EnableBist_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -118,6 +124,7 @@ read.</p>
 
 <p>This function return true if the HDMI block is powered on and not in reset</p>
 
+
 #### Request {#Hdmi.IsPoweredUp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -142,6 +149,7 @@ read.</p>
 ### ModeSet {#Hdmi.ModeSet}
 
 <p>This function is called upon HDMI display change</p>
+
 
 #### Request {#Hdmi.ModeSet_Request}
 <table>
@@ -174,6 +182,7 @@ read.</p>
 <p>This function is called to power down the HDMI interface
 Should be called only once on shut down.</p>
 
+
 #### Request {#Hdmi.PowerDown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -194,6 +203,7 @@ Should be called only once on shut down.</p>
 
 <p>This function is called to power up the HDMI interface
 Should be called once on boot. Any future calls should do nothing.</p>
+
 
 #### Request {#Hdmi.PowerUp_Request}
 <table>
@@ -220,6 +230,7 @@ Should be called once on boot. Any future calls should do nothing.</p>
 
 <p>This function prints the value of all HDMI registers</p>
 
+
 #### Request {#Hdmi.PrintHdmiRegisters_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -234,6 +245,7 @@ Should be called once on boot. Any future calls should do nothing.</p>
 ### ReadReg {#Hdmi.ReadReg}
 
 <p>This function returns the value of any register within the HDMI IP block</p>
+
 
 #### Request {#Hdmi.ReadReg_Request}
 <table>
@@ -259,6 +271,7 @@ Should be called once on boot. Any future calls should do nothing.</p>
 ### Reset {#Hdmi.Reset}
 
 <p>This function resets the HDMI IP block</p>
+
 
 #### Request {#Hdmi.Reset_Request}
 <table>
@@ -286,6 +299,7 @@ Should be called once on boot. Any future calls should do nothing.</p>
 <p>This function allows writing to any register within the HDMI block. This could be used
 for debug purposes during development stages without needing to modify the HDMI IMPL
 protocol or to write to registers that don't really belong in the HDMI IP block.</p>
+
 
 #### Request {#Hdmi.WriteReg_Request}
 <table>
@@ -317,27 +331,31 @@ protocol or to write to registers that don't really belong in the HDMI IP block.
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorParam.input_color_format">
             <td><code>input_color_format</code></td>
             <td>
                 <code><a class='link' href='#ColorFormat'>ColorFormat</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ColorParam.output_color_format">
             <td><code>output_color_format</code></td>
             <td>
                 <code><a class='link' href='#ColorFormat'>ColorFormat</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ColorParam.color_depth">
             <td><code>color_depth</code></td>
             <td>
                 <code><a class='link' href='#ColorDepth'>ColorDepth</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -347,20 +365,23 @@ protocol or to write to registers that don't really belong in the HDMI IP block.
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EdidOp.address">
             <td><code>address</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="EdidOp.is_write">
             <td><code>is_write</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -370,19 +391,22 @@ protocol or to write to registers that don't really belong in the HDMI IP block.
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Hdmi_EdidTransfer_Response.read_segments_data">
             <td><code>read_segments_data</code></td>
             <td>
                 <code>vector&lt;vector&lt;uint8&gt;&gt;[8]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Hdmi_EnableBist_Response  {#Hdmi_EnableBist_Response data-text="Hdmi_EnableBist_Response"}
 *Defined in [fuchsia.hardware.hdmi/hdmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hdmi/hdmi.fidl;l=136)*
+
 
 
 
@@ -395,6 +419,7 @@ protocol or to write to registers that don't really belong in the HDMI IP block.
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -404,12 +429,14 @@ protocol or to write to registers that don't really belong in the HDMI IP block.
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Hdmi_Reset_Response  {#Hdmi_Reset_Response data-text="Hdmi_Reset_Response"}
 *Defined in [fuchsia.hardware.hdmi/hdmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hdmi/hdmi.fidl;l=85)*
+
 
 
 
@@ -424,69 +451,79 @@ protocol or to write to registers that don't really belong in the HDMI IP block.
 Should be the same as display-controller.banjo</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StandardDisplayMode.pixel_clock_10khz">
             <td><code>pixel_clock_10khz</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StandardDisplayMode.h_addressable">
             <td><code>h_addressable</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StandardDisplayMode.h_front_porch">
             <td><code>h_front_porch</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StandardDisplayMode.h_sync_pulse">
             <td><code>h_sync_pulse</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StandardDisplayMode.h_blanking">
             <td><code>h_blanking</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StandardDisplayMode.v_addressable">
             <td><code>v_addressable</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StandardDisplayMode.v_front_porch">
             <td><code>v_front_porch</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StandardDisplayMode.v_sync_pulse">
             <td><code>v_sync_pulse</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StandardDisplayMode.v_blanking">
             <td><code>v_blanking</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StandardDisplayMode.flags">
             <td><code>flags</code></td>
@@ -494,6 +531,7 @@ Should be the same as display-controller.banjo</p>
                 <code>uint32</code>
             </td>
             <td><p>A bitmask of MODE_FLAG_* values</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -511,23 +549,28 @@ Type: <code>uint8</code>
 <p>supported color depth values for color_param's input_color_format and output_color format fields</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorDepth.CD_24B">
             <td><code>CD_24B</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ColorDepth.CD_30B">
             <td><code>CD_30B</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ColorDepth.CD_36B">
             <td><code>CD_36B</code></td>
             <td><code>6</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ColorDepth.CD_48B">
             <td><code>CD_48B</code></td>
             <td><code>7</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ColorFormat [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ColorFormat}
@@ -538,15 +581,18 @@ Type: <code>uint8</code>
 <p>supported color format values for color_param's color_depth field</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorFormat.CF_RGB">
             <td><code>CF_RGB</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ColorFormat.CF_444">
             <td><code>CF_444</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -560,6 +606,7 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="DisplayMode.mode">
@@ -568,14 +615,16 @@ Type: <code>uint8</code>
             <td>
                 <code><a class='link' href='#StandardDisplayMode'>StandardDisplayMode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DisplayMode.color">
             <td>2</td>
             <td><code>color</code></td>
             <td>
                 <code><a class='link' href='#ColorParam'>ColorParam</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -586,23 +635,27 @@ Type: <code>uint8</code>
 *Defined in [fuchsia.hardware.hdmi/hdmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hdmi/hdmi.fidl;l=113)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Hdmi_EdidTransfer_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Hdmi_EdidTransfer_Response'>Hdmi_EdidTransfer_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Hdmi_EdidTransfer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Hdmi_EnableBist_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Hdmi_EnableBist_Result data-text="Hdmi_EnableBist_Result"}
 *Defined in [fuchsia.hardware.hdmi/hdmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hdmi/hdmi.fidl;l=136)*
+
 
 
 <table>
@@ -611,17 +664,20 @@ Type: <code>uint8</code>
             <td>
                 <code><a class='link' href='#Hdmi_EnableBist_Response'>Hdmi_EnableBist_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Hdmi_EnableBist_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Hdmi_ModeSet_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Hdmi_ModeSet_Result data-text="Hdmi_ModeSet_Result"}
 *Defined in [fuchsia.hardware.hdmi/hdmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hdmi/hdmi.fidl;l=91)*
+
 
 
 <table>
@@ -630,17 +686,20 @@ Type: <code>uint8</code>
             <td>
                 <code><a class='link' href='#Hdmi_ModeSet_Response'>Hdmi_ModeSet_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Hdmi_ModeSet_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Hdmi_PowerUp_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Hdmi_PowerUp_Result data-text="Hdmi_PowerUp_Result"}
 *Defined in [fuchsia.hardware.hdmi/hdmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hdmi/hdmi.fidl;l=70)*
+
 
 
 <table>
@@ -649,17 +708,20 @@ Type: <code>uint8</code>
             <td>
                 <code><a class='link' href='#Hdmi_PowerUp_Response'>Hdmi_PowerUp_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Hdmi_PowerUp_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Hdmi_Reset_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Hdmi_Reset_Result data-text="Hdmi_Reset_Result"}
 *Defined in [fuchsia.hardware.hdmi/hdmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hdmi/hdmi.fidl;l=85)*
+
 
 
 <table>
@@ -668,13 +730,15 @@ Type: <code>uint8</code>
             <td>
                 <code><a class='link' href='#Hdmi_Reset_Response'>Hdmi_Reset_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Hdmi_Reset_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -690,27 +754,33 @@ Type: <code>uint32</code>
 Should be the same as display-controller.banjo</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ModeFlag.VSYNC_POSITIVE">
             <td>VSYNC_POSITIVE</td>
             <td>1</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ModeFlag.HSYNC_POSITIVE">
             <td>HSYNC_POSITIVE</td>
             <td>2</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ModeFlag.INTERLACED">
             <td>INTERLACED</td>
             <td>4</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ModeFlag.ALTERNATING_VBLANK">
             <td>ALTERNATING_VBLANK</td>
             <td>8</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ModeFlag.DOUBLE_CLOCKED">
             <td>DOUBLE_CLOCKED</td>
             <td>16</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -724,7 +794,8 @@ Should be the same as display-controller.banjo</p>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_TRANSFER_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hdmi/hdmi.fidl;l=58">MAX_TRANSFER_SIZE</a></td>
@@ -732,7 +803,8 @@ Should be the same as display-controller.banjo</p>
                     <code>8196</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

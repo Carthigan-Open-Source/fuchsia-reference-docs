@@ -5,15 +5,18 @@
 # fuchsia.hardware.usb.bus
 
 
+
 ## **PROTOCOLS**
 
 ## UsbBus {#UsbBus}
 *Defined in [fuchsia.hardware.usb.bus/usb-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.bus/usb-bus.fidl;l=17)*
 
 
+
 ### ConfigureHub {#UsbBus.ConfigureHub}
 
 <p>Configures a new hub based on its USB hub descriptor.</p>
+
 
 #### Request {#UsbBus.ConfigureHub_Request}
 <table>
@@ -55,6 +58,7 @@
 
 <p>Informs the USB bus that a new device has been added.</p>
 
+
 #### Request {#UsbBus.DeviceAdded_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -90,6 +94,7 @@
 
 <p>Informs the USB bus that a device has been removed.</p>
 
+
 #### Request {#UsbBus.DeviceRemoved_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -120,6 +125,7 @@
 
 <p>Queues a USB request with the host stack.</p>
 
+
 #### Request {#UsbBus.RequestQueue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -144,6 +150,7 @@
 ### SetHubInterface {#UsbBus.SetHubInterface}
 
 <p>Used by USB hub driver to register its USB hub protocol with the USB bus driver.</p>
+
 
 #### Request {#UsbBus.SetHubInterface_Request}
 <table>
@@ -176,9 +183,11 @@
 
 <p>Interface for use by the HCI controller to use to notify when devices are added and removed.</p>
 
+
 ### AddDevice {#UsbBusInterface.AddDevice}
 
 <p>Notifies the USB bus driver that a new device has been added.</p>
+
 
 #### Request {#UsbBusInterface.AddDevice_Request}
 <table>
@@ -215,6 +224,7 @@
 
 <p>Used by the HCI controller to reinitialize a device after it has been reset.</p>
 
+
 #### Request {#UsbBusInterface.ReinitializeDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -240,6 +250,7 @@
 
 <p>Notifies the USB bus driver that a device has been removed.</p>
 
+
 #### Request {#UsbBusInterface.RemoveDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -264,6 +275,7 @@
 ### ResetPort {#UsbBusInterface.ResetPort}
 
 <p>Used by the HCI controller to reset a port on a USB hub.</p>
+
 
 #### Request {#UsbBusInterface.ResetPort_Request}
 <table>
@@ -319,6 +331,7 @@
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.bus/usb-bus.fidl;l=11">UsbSpeed</a></td>
             <td>
                 <code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

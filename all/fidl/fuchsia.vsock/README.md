@@ -5,6 +5,7 @@
 # fuchsia.vsock
 
 
+
 ## **PROTOCOLS**
 
 ## Acceptor {#Acceptor}
@@ -12,10 +13,12 @@
 
 <p>Interface presented by a listener to accept or reject connections</p>
 
+
 ### Accept {#Acceptor.Accept}
 
 <p>The response is either a <code>ConnectionTransport</code> to indicate that the connection
 is accepted, or none to indicate that it should be rejected.</p>
+
 
 #### Request {#Acceptor.Accept_Request}
 <table>
@@ -43,10 +46,12 @@ is accepted, or none to indicate that it should be rejected.</p>
 
 <p>Interface for manipulating the state of an active connection.</p>
 
+
 ### SendVmo {#Connection.SendVmo}
 
 <p>Send a VMO. The reply indicates that the VMO send has finished and that
 data may be queued on the socket again without causing races.</p>
+
 
 #### Request {#Connection.SendVmo_Request}
 <table>
@@ -85,6 +90,7 @@ data may be queued on the socket again without causing races.</p>
 once shutdown is complete. Shutdown has an implicit barrier as any already
 queued sends will complete, but any additional sends will generate errors</p>
 
+
 #### Request {#Connection.Shutdown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -99,10 +105,12 @@ queued sends will complete, but any additional sends will generate errors</p>
 provides the ability for listeners to be multiplexed by port and manages dynamic
 port allocation for outbound connections.</p>
 
+
 ### Connect {#Connector.Connect}
 
 <p>Attempt to establish a connection to the specified remote cid/port pair.
 No local port is specified as an ephemeral one will automatically be allocated.</p>
+
 
 #### Request {#Connector.Connect_Request}
 <table>
@@ -145,6 +153,7 @@ No local port is specified as an ephemeral one will automatically be allocated.<
 <p>Registers a listener for a local port. There can only be one listener for
 a single port at a time.</p>
 
+
 #### Request {#Connector.Listen_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -181,6 +190,7 @@ a single port at a time.</p>
 <p>Collection of objects that represent an open connection.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConnectionTransport.data">
             <td><code>data</code></td>
@@ -189,6 +199,7 @@ a single port at a time.</p>
             </td>
             <td><p><code>data</code> socket that is ultimately given to the underlying vsock driver and
 is where all incoming data can be received from.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ConnectionTransport.con">
@@ -199,6 +210,7 @@ is where all incoming data can be received from.</p>
             <td><p><code>Connection</code> interface that is retained by a vsock service that can be
 used to manipulate the state of a connection or perform more complex
 operations than just sending and receiving on a socket.</p>
+
 </td>
             <td>No default</td>
         </tr>

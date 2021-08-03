@@ -7,10 +7,12 @@
 
 
 
+
 ## **STRUCTS**
 
 ### OptionalStructTree  {#OptionalStructTree data-text="OptionalStructTree"}
 *Defined in [benchmarkfidloptionalstructtree/benchmarkfidloptionalstructtree_optional_struct_tree.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidloptionalstructtree_optional_struct_tree.test.fidl;l=8)*
+
 
 
 
@@ -20,14 +22,16 @@
             <td>
                 <code><a class='link' href='#OptionalStructTree'>OptionalStructTree</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="OptionalStructTree.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#OptionalStructTree'>OptionalStructTree</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

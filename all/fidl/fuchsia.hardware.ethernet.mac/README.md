@@ -5,13 +5,16 @@
 # fuchsia.hardware.ethernet.mac
 
 
+
 ## **PROTOCOLS**
 
 ## EthMac {#EthMac}
 *Defined in [fuchsia.hardware.ethernet.mac/ethernet-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet.mac/ethernet-mac.fidl;l=22)*
 
 
+
 ### MdioRead {#EthMac.MdioRead}
+
 
 
 #### Request {#EthMac.MdioRead_Request}
@@ -43,6 +46,7 @@
 ### MdioWrite {#EthMac.MdioWrite}
 
 
+
 #### Request {#EthMac.MdioWrite_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -72,6 +76,7 @@
 ### RegisterCallbacks {#EthMac.RegisterCallbacks}
 
 
+
 #### Request {#EthMac.RegisterCallbacks_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -97,7 +102,9 @@
 *Defined in [fuchsia.hardware.ethernet.mac/ethernet-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet.mac/ethernet-mac.fidl;l=12)*
 
 
+
 ### ConfigPhy {#EthMacCallbacks.ConfigPhy}
+
 
 
 #### Request {#EthMacCallbacks.ConfigPhy_Request}
@@ -144,7 +151,8 @@
                     <code>6</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

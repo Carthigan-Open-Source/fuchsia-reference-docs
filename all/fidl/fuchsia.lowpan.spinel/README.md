@@ -5,10 +5,12 @@
 # fuchsia.lowpan.spinel
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
 *Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=82)*
+
 
 
 ### Close {#Device.Close}
@@ -29,6 +31,7 @@ will do nothing.</p>
 <li><code>Error::UNSPECIFIED</code>: An unspecified error occurred.
 See logs for more details.</li>
 </ul>
+
 
 #### Request {#Device.Close_Request}
 <table>
@@ -54,6 +57,7 @@ value is an implementation-specific constant.</p>
 <p>@return The size of the largest frame that this implementation
 supports being passed into <code>SendFrame()</code>.</p>
 
+
 #### Request {#Device.GetMaxFrameSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -75,6 +79,7 @@ supports being passed into <code>SendFrame()</code>.</p>
 <p>The callback used to indicate that an error has occurred.</p>
 <p>If the resulting error caused the device to automatically close,
 this is indicated via the <code>did_close</code> argument.</p>
+
 
 
 
@@ -114,6 +119,7 @@ a value of 2 after every second received outbound frame.</p>
 
 
 
+
 #### Response {#Device.OnReadyForSendFrames_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -129,6 +135,7 @@ a value of 2 after every second received outbound frame.</p>
 <p>The callback used to pass incoming Spinel frames to the LoWPAN
 host stack.</p>
 <p>See <code>ReadyToReceiveFrames()</code> for flow-control considerations.</p>
+
 
 
 
@@ -158,6 +165,7 @@ reset.</p>
 <li><code>Error::UNSPECIFIED</code>: An unspecified error occurred.
 See logs for more details.</li>
 </ul>
+
 
 #### Request {#Device.Open_Request}
 <table>
@@ -197,6 +205,7 @@ with a value of 4, calling it again with a value of 2 after
 every second received inbound frame.</p>
 <p>Outbound flow control is similarly accomplished via <code>-&gt;OnReadyForSendFrames()</code>.</p>
 
+
 #### Request {#Device.ReadyToReceiveFrames_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -216,6 +225,7 @@ every second received inbound frame.</p>
 the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLOSED</code>.</p>
 <p>See <code>-&gt;OnReadyForSendFrames()</code> for flow-control considerations.</p>
 
+
 #### Request {#Device.SendFrame_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -232,7 +242,9 @@ the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLO
 *Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=75)*
 
 
+
 ### SetChannel {#DeviceSetup.SetChannel}
+
 
 
 #### Request {#DeviceSetup.SetChannel_Request}
@@ -265,6 +277,7 @@ the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLO
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -274,12 +287,14 @@ the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLO
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Device_Open_Response  {#Device_Open_Response data-text="Device_Open_Response"}
 *Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=99)*
+
 
 
 
@@ -298,6 +313,7 @@ Type: <code>int32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.UNSPECIFIED">
             <td><code>UNSPECIFIED</code></td>
@@ -308,6 +324,7 @@ avoided unless the use of a more specific error would be misleading.</p>
 will be present in the logs.</p>
 <p>Run-time Remediation: Close and re-open the device and attempt to use it.
 If the error persists, indicate trouble to a higher level and stop.</p>
+
 </td>
         </tr><tr id="Error.OUTBOUND_FRAME_TOO_LARGE">
             <td><code>OUTBOUND_FRAME_TOO_LARGE</code></td>
@@ -320,6 +337,7 @@ frame size supported by the Device.</p>
 <p>This error typically indicates a bug or logic-error in the use of the
 <code>fuchsia.lowpan.spinel::Device</code> protocol.</p>
 <p>This error is only emitted via <code>-&gt;OnError()</code>.</p>
+
 </td>
         </tr><tr id="Error.INBOUND_FRAME_TOO_LARGE">
             <td><code>INBOUND_FRAME_TOO_LARGE</code></td>
@@ -329,6 +347,7 @@ frame size supported by the Device.</p>
 misconfiguration of some sort.</p>
 <p>Run-time Remediation: The device should be reset and re-initialized.</p>
 <p>This error is only emitted via <code>-&gt;OnError()</code>.</p>
+
 </td>
         </tr><tr id="Error.INBOUND_FRAME_CORRUPT">
             <td><code>INBOUND_FRAME_CORRUPT</code></td>
@@ -341,6 +360,7 @@ by hardware problems or implementation bugs.</p>
 spinel reset frame or by closing and re-opening) and then
 re-initialized.</p>
 <p>This error is only emitted via <code>-&gt;OnError()</code>.</p>
+
 </td>
         </tr><tr id="Error.IO_ERROR">
             <td><code>IO_ERROR</code></td>
@@ -350,6 +370,7 @@ re-initialized.</p>
 <p>Run-time Remediation: Re-open the device and attempt to use it. If
 the error persists, indicate trouble to a higher level (for example,
 presenting a UI message indicating a malfunction) and stop.</p>
+
 </td>
         </tr><tr id="Error.CLOSED">
             <td><code>CLOSED</code></td>
@@ -358,6 +379,7 @@ presenting a UI message indicating a malfunction) and stop.</p>
 <p>This error typically indicates a bug or logic-error in the use of the
 <code>fuchsia.lowpan.spinel::Device</code> protocol.</p>
 <p>This error is only emitted via <code>-&gt;OnError()</code>.</p>
+
 </td>
         </tr></table>
 
@@ -371,23 +393,27 @@ presenting a UI message indicating a malfunction) and stop.</p>
 *Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=78)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceSetup_SetChannel_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DeviceSetup_SetChannel_Response'>DeviceSetup_SetChannel_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DeviceSetup_SetChannel_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_Close_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_Close_Result data-text="Device_Close_Result"}
 *Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=120)*
+
 
 
 <table>
@@ -396,17 +422,20 @@ presenting a UI message indicating a malfunction) and stop.</p>
             <td>
                 <code><a class='link' href='#Device_Close_Response'>Device_Close_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_Close_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_Open_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_Open_Result data-text="Device_Open_Result"}
 *Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=99)*
+
 
 
 <table>
@@ -415,13 +444,15 @@ presenting a UI message indicating a malfunction) and stop.</p>
             <td>
                 <code><a class='link' href='#Device_Open_Response'>Device_Open_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_Open_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -437,7 +468,8 @@ presenting a UI message indicating a malfunction) and stop.</p>
                     <code>4096</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

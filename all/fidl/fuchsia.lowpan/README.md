@@ -7,10 +7,12 @@
 
 
 
+
 ## **STRUCTS**
 
 ### BeaconInfo  {#BeaconInfo data-text="BeaconInfo"}
 *Defined in [fuchsia.lowpan/beacon_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/beacon_info.fidl;l=8)*
+
 
 
 
@@ -22,6 +24,7 @@
             </td>
             <td><p>The identity of the network being advertised by
 this beacon.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BeaconInfo.rssi">
@@ -31,6 +34,7 @@ this beacon.</p>
             </td>
             <td><p>RSSI of the beacon, measured in dBm.
 If unspecified, set to -128 (<code>RSSI_UNSPECIFIED</code>).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BeaconInfo.lqi">
@@ -52,6 +56,7 @@ quality levels evenly distributed between the
 worst and best, with lower values always
 indicating a worse quality than higher values.</li>
 </ul>
+
 </td>
             <td>No default</td>
         </tr><tr id="BeaconInfo.address">
@@ -60,6 +65,7 @@ indicating a worse quality than higher values.</li>
                 <code>vector&lt;uint8&gt;[16]</code>
             </td>
             <td><p>The MAC address associated with this beacon.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BeaconInfo.flags">
@@ -70,6 +76,7 @@ indicating a worse quality than higher values.</li>
             <td><p>A collection of integers representing any
 flags associated with this beacon, like
 <code>BEACON_INFO_FLAG_CAN_ASSIST</code>.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -80,6 +87,7 @@ flags associated with this beacon, like
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv6Subnet.addr">
             <td><code>addr</code></td>
@@ -87,6 +95,7 @@ flags associated with this beacon, like
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv6Address'>Ipv6Address</a></code>
             </td>
             <td><p>The IPv6 address of the subnet.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Ipv6Subnet.prefix_len">
@@ -96,6 +105,7 @@ flags associated with this beacon, like
             </td>
             <td><p>The length of the IPv6 prefix for the subnet.
 Must be between 0 and 128, inclusive.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -106,6 +116,7 @@ Must be between 0 and 128, inclusive.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProvisioningParams.identity">
             <td><code>identity</code></td>
@@ -113,6 +124,7 @@ Must be between 0 and 128, inclusive.</p>
                 <code><a class='link' href='#Identity'>Identity</a></code>
             </td>
             <td><p>The identity of the network.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ProvisioningParams.credential">
@@ -122,6 +134,7 @@ Must be between 0 and 128, inclusive.</p>
             </td>
             <td><p>The credential used to authenticate to
 the network.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -141,6 +154,7 @@ Type: <code>int32</code>
 by a device.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConnectivityState.INACTIVE">
             <td><code>INACTIVE</code></td>
@@ -150,6 +164,7 @@ by a device.</p>
 disabled (inactive).</p>
 <p>This state can always be explicitly entered by calling <code>Leave</code>
 followed by <code>SetActive(false)</code>.</p>
+
 </td>
         </tr><tr id="ConnectivityState.READY">
             <td><code>READY</code></td>
@@ -163,6 +178,7 @@ based on the current connectivity state:</p>
 <li><code>INACTIVE</code>: by calling <code>ProvisionNetwork(...)</code>.</li>
 <li><code>ATTACHING</code>, <code>ATTACHED</code>, <code>ISOLATED</code>, <code>COMMISSIONING</code>: by calling <code>SetActive(false)</code>.</li>
 </ul>
+
 </td>
         </tr><tr id="ConnectivityState.OFFLINE">
             <td><code>OFFLINE</code></td>
@@ -176,6 +192,7 @@ based on the current connectivity state:</p>
 <li><code>INACTIVE</code>: by calling <code>SetActive(true)</code>.</li>
 <li><code>ATTACHING</code>, <code>ATTACHED</code>, <code>ISOLATED</code>, <code>COMMISSIONING</code>: by calling <code>Leave()</code>.</li>
 </ul>
+
 </td>
         </tr><tr id="ConnectivityState.ATTACHING">
             <td><code>ATTACHING</code></td>
@@ -196,6 +213,7 @@ based on the current connectivity state:</p>
 <li><code>OFFLINE</code>, <code>ATTACHING</code>, <code>ATTACHED</code>, <code>ISOLATED</code>, <code>COMMISSIONING</code>:
 by calling <code>ProvisionNetwork(...)</code>, <code>FormNetwork(...)</code>, or <code>JoinNetwork(...)</code></li>
 </ul>
+
 </td>
         </tr><tr id="ConnectivityState.ATTACHED">
             <td><code>ATTACHED</code></td>
@@ -212,6 +230,7 @@ or privacy-protecting measures.</p>
 the device will enter this state automatically from the
 <code>ATTACHING</code> or <code>ISOLATED</code> states once connectivity has been
 (re)established.</p>
+
 </td>
         </tr><tr id="ConnectivityState.ISOLATED">
             <td><code>ISOLATED</code></td>
@@ -228,6 +247,7 @@ one peer.</p>
 <p>This state cannot generally be entered directly, rather
 the device may enter this state automatically from the
 <code>ATTACHING</code> or <code>ATTACHED</code> states.</p>
+
 </td>
         </tr><tr id="ConnectivityState.COMMISSIONING">
             <td><code>COMMISSIONING</code></td>
@@ -237,6 +257,7 @@ the device may enter this state automatically from the
 support in-band commissioning. It is usually appropriate
 to consider this as a synonym for the <code>ATTACHING</code> state
 except that the device remains unprovisioned.</p>
+
 </td>
         </tr></table>
 
@@ -249,6 +270,7 @@ Type: <code>int32</code>
 <p>This type describes the role a device can assume on a network.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Role.DETACHED">
             <td><code>DETACHED</code></td>
@@ -256,12 +278,14 @@ Type: <code>int32</code>
             <td><p>Detached role. The interface is not
 currently participating on the network,
 either because it cannot find a parent</p>
+
 </td>
         </tr><tr id="Role.END_DEVICE">
             <td><code>END_DEVICE</code></td>
             <td><code>2</code></td>
             <td><p>End-device role. End devices do not route
 traffic on behalf of other nodes.</p>
+
 </td>
         </tr><tr id="Role.ROUTER">
             <td><code>ROUTER</code></td>
@@ -271,6 +295,7 @@ around the mesh network.</p>
 <p>Note that this role is independent of the
 device being a &quot;border router&quot;.</p>
 <p>Not all network types support this role.</p>
+
 </td>
         </tr><tr id="Role.SLEEPY_END_DEVICE">
             <td><code>SLEEPY_END_DEVICE</code></td>
@@ -285,6 +310,7 @@ on the order of dozens of seconds(depending on how
 the node is configured). Not all network types
 support this role.</p>
 <p>Not all network types support this role.</p>
+
 </td>
         </tr><tr id="Role.SLEEPY_ROUTER">
             <td><code>SLEEPY_ROUTER</code></td>
@@ -294,6 +320,7 @@ support this role.</p>
 waking up periodically to check in with
 other routers and their children.</p>
 <p>Not all network types support this role.</p>
+
 </td>
         </tr><tr id="Role.LEADER">
             <td><code>LEADER</code></td>
@@ -305,12 +332,14 @@ means that it is considered authoritative for
 all network data. In most cases this role can be
 considered as a synonym to Role::ROUTER.</p>
 <p>Not all network types support this role.</p>
+
 </td>
         </tr><tr id="Role.COORDINATOR">
             <td><code>COORDINATOR</code></td>
             <td><code>7</code></td>
             <td><p>Coordinator role.</p>
 <p>Not all network types support this role.</p>
+
 </td>
         </tr></table>
 
@@ -325,6 +354,7 @@ considered as a synonym to Role::ROUTER.</p>
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ChannelInfo.index">
@@ -335,6 +365,7 @@ considered as a synonym to Role::ROUTER.</p>
             </td>
             <td><p>The index used by the interface to identify
 this channel.</p>
+
 </td>
         </tr><tr id="ChannelInfo.id">
             <td>2</td>
@@ -356,6 +387,7 @@ under such circumstances.</p>
 <li>Numbers (<code>0</code>-<code>9</code>)</li>
 <li>Letters (<code>a</code>-<code>z</code>, <code>A</code>-<code>Z</code>)</li>
 </ul>
+
 </td>
         </tr><tr id="ChannelInfo.max_transmit_power">
             <td>3</td>
@@ -365,6 +397,7 @@ under such circumstances.</p>
             </td>
             <td><p>The maximum transmit power allowed on
 this channel, in dBm.</p>
+
 </td>
         </tr><tr id="ChannelInfo.spectrum_center_frequency">
             <td>4</td>
@@ -392,6 +425,7 @@ this channel, in dBm.</p>
 24      | 2,470,000,000
 25      | 2,475,000,000
 26      | 2,480,000,000</p>
+
 </td>
         </tr><tr id="ChannelInfo.spectrum_bandwidth">
             <td>5</td>
@@ -404,6 +438,7 @@ channel where the power level is expected to
 be higher than -20dBr, in Hz.</p>
 <p>For example, 802.15.4 channels 11 thru 26 would
 have the value 2,000,000 (2 MHz).</p>
+
 </td>
         </tr><tr id="ChannelInfo.masked_by_regulatory_domain">
             <td>6</td>
@@ -414,6 +449,7 @@ have the value 2,000,000 (2 MHz).</p>
             <td><p>Indicates if this channel is masked by the
 current regulatory domain and is thus unable
 to be used.</p>
+
 </td>
         </tr></table>
 
@@ -421,6 +457,7 @@ to be used.</p>
 
 
 *Defined in [fuchsia.lowpan/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/identity.fidl;l=6)*
+
 
 
 
@@ -438,6 +475,7 @@ This is typically a <a href="https://tools.ietf.org/html/rfc3454">StringPrep'd</
 this value to users, since there are many ways
 to make visually similar UTF8 strings that
 have differing bytecode representations.</p>
+
 </td>
         </tr><tr id="Identity.xpanid">
             <td>2</td>
@@ -446,6 +484,7 @@ have differing bytecode representations.</p>
                 <code>vector&lt;uint8&gt;[8]</code>
             </td>
             <td><p>Extended PANID.</p>
+
 </td>
         </tr><tr id="Identity.net_type">
             <td>3</td>
@@ -461,6 +500,7 @@ the string will map to something like
 <code>fuchsia.lowpan.net_type.802.15.4.pid.XX</code>, where <code>XX</code> is
 the value of the protocol id from a 802.14.5 beacon.
 This field is optional when joining, forming, or provisioning.</p>
+
 </td>
         </tr><tr id="Identity.channel">
             <td>4</td>
@@ -469,6 +509,7 @@ This field is optional when joining, forming, or provisioning.</p>
                 <code><a class='link' href='#ChannelIndex'>ChannelIndex</a></code>
             </td>
             <td><p>Channel Index.</p>
+
 </td>
         </tr><tr id="Identity.panid">
             <td>5</td>
@@ -477,6 +518,7 @@ This field is optional when joining, forming, or provisioning.</p>
                 <code>uint16</code>
             </td>
             <td><p>PANID for 802.14.5-based networks (or the equivalent).</p>
+
 </td>
         </tr><tr id="Identity.mesh_local_prefix">
             <td>6</td>
@@ -493,6 +535,7 @@ a new network.</p>
 64 bits of the value are used: the least significant bits
 must be ignored when read and zero when set.</p>
 <p>This field is ignored when supplied to <code>JoinNetwork()</code>.</p>
+
 </td>
         </tr></table>
 
@@ -506,6 +549,7 @@ must be ignored when read and zero when set.</p>
 https://www.threadgroup.org/Portals/0/documents/support/CommissioningWhitePaper_658_2.pdf</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="JoinerCommissioningParams.pskd">
@@ -515,6 +559,7 @@ https://www.threadgroup.org/Portals/0/documents/support/CommissioningWhitePaper_
                 <code>string[32]</code>
             </td>
             <td><p>Commissioning PSKd. Required.</p>
+
 </td>
         </tr><tr id="JoinerCommissioningParams.provisioning_url">
             <td>2</td>
@@ -523,6 +568,7 @@ https://www.threadgroup.org/Portals/0/documents/support/CommissioningWhitePaper_
                 <code>string[64]</code>
             </td>
             <td><p>Provisioning URL. Optional.</p>
+
 </td>
         </tr><tr id="JoinerCommissioningParams.vendor_name">
             <td>3</td>
@@ -531,6 +577,7 @@ https://www.threadgroup.org/Portals/0/documents/support/CommissioningWhitePaper_
                 <code>string[32]</code>
             </td>
             <td><p>Vendor name. Optional.</p>
+
 </td>
         </tr><tr id="JoinerCommissioningParams.vendor_model">
             <td>4</td>
@@ -539,6 +586,7 @@ https://www.threadgroup.org/Portals/0/documents/support/CommissioningWhitePaper_
                 <code>string[32]</code>
             </td>
             <td><p>Vendor model. Optional.</p>
+
 </td>
         </tr><tr id="JoinerCommissioningParams.vendor_sw_version">
             <td>5</td>
@@ -547,6 +595,7 @@ https://www.threadgroup.org/Portals/0/documents/support/CommissioningWhitePaper_
                 <code>string[16]</code>
             </td>
             <td><p>Vendor Software Version. Optional.</p>
+
 </td>
         </tr><tr id="JoinerCommissioningParams.vendor_data_string">
             <td>6</td>
@@ -555,6 +604,7 @@ https://www.threadgroup.org/Portals/0/documents/support/CommissioningWhitePaper_
                 <code>string[64]</code>
             </td>
             <td><p>Vendor data string. Optional.</p>
+
 </td>
         </tr></table>
 
@@ -572,6 +622,7 @@ types of credentials, such as passwords, PAKE
 secrets, or a reference to a certificate/private-key
 pair.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Credential.master_key">
             <td><code>master_key</code></td>
@@ -583,6 +634,7 @@ pair.</p>
 underlying network technology. For Thread this
 is a 16-byte value.</p>
 <p>Note that this value is not a password.</p>
+
 </td>
         </tr></table>
 
@@ -591,6 +643,7 @@ is a 16-byte value.</p>
 
 <p>Parameters for DeviceExtra::JoinNetwork command.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="JoinParams.provisioning_parameter">
             <td><code>provisioning_parameter</code></td>
@@ -598,6 +651,7 @@ is a 16-byte value.</p>
                 <code><a class='link' href='#ProvisioningParams'>ProvisioningParams</a></code>
             </td>
             <td><p>Attempts to find and join a known pre-existing network.</p>
+
 </td>
         </tr><tr id="JoinParams.joiner_parameter">
             <td><code>joiner_parameter</code></td>
@@ -609,6 +663,7 @@ that is configured to accept and provision devices with
 the given shared secret, or PSKd. This allows new devices to
 join existing networks without knowing the credentials for
 the specific network.</p>
+
 </td>
         </tr></table>
 
@@ -625,7 +680,8 @@ the specific network.</p>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="CHANNEL_UNSPECIFIED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=10">CHANNEL_UNSPECIFIED</a></td>
@@ -633,7 +689,8 @@ the specific network.</p>
                     <code>65535</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="LQI_UNSPECIFIED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=8">LQI_UNSPECIFIED</a></td>
@@ -641,7 +698,8 @@ the specific network.</p>
                     <code>0</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_CHANNELS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=12">MAX_CHANNELS</a></td>
@@ -649,7 +707,8 @@ the specific network.</p>
                     <code>100</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_NET_TYPE_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=13">MAX_NET_TYPE_LEN</a></td>
@@ -657,7 +716,8 @@ the specific network.</p>
                     <code>64</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_PROVISION_URL_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/joiner_commissioning_params.fidl;l=6">MAX_PROVISION_URL_LEN</a></td>
@@ -665,7 +725,8 @@ the specific network.</p>
                     <code>64</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_VENDOR_DATA_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/joiner_commissioning_params.fidl;l=10">MAX_VENDOR_DATA_LEN</a></td>
@@ -673,7 +734,8 @@ the specific network.</p>
                     <code>64</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_VENDOR_MODEL_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/joiner_commissioning_params.fidl;l=8">MAX_VENDOR_MODEL_LEN</a></td>
@@ -681,7 +743,8 @@ the specific network.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_VENDOR_NAME_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/joiner_commissioning_params.fidl;l=7">MAX_VENDOR_NAME_LEN</a></td>
@@ -689,7 +752,8 @@ the specific network.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_VENDOR_SW_VER_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/joiner_commissioning_params.fidl;l=9">MAX_VENDOR_SW_VER_LEN</a></td>
@@ -697,31 +761,36 @@ the specific network.</p>
                     <code>16</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="NET_TYPE_RAW_6LOWPAN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=18">NET_TYPE_RAW_6LOWPAN</a></td>
             <td><code>fuchsia.lowpan.net_type.6lowpan</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="NET_TYPE_THREAD_1_X">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=15">NET_TYPE_THREAD_1_X</a></td>
             <td><code>org.threadgroup.std.thread.1</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="NET_TYPE_UNKNOWN_802_15_4_PID">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=17">NET_TYPE_UNKNOWN_802_15_4_PID</a></td>
             <td><code>fuchsia.lowpan.net_type.802.15.4.pid</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="NET_TYPE_ZIGBEE_IP_1_X">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=16">NET_TYPE_ZIGBEE_IP_1_X</a></td>
             <td><code>org.zigbee.std.zigbee-ip.1</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="PSKD_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/joiner_commissioning_params.fidl;l=11">PSKD_LEN</a></td>
@@ -729,7 +798,8 @@ the specific network.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="RSSI_UNSPECIFIED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=9">RSSI_UNSPECIFIED</a></td>
@@ -737,7 +807,8 @@ the specific network.</p>
                     <code>-128</code>
                 </td>
                 <td><code>int8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>
@@ -751,16 +822,19 @@ the specific network.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=22">ChannelIndex</a></td>
             <td>
                 <code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Ipv6Prefix">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=24">Ipv6Prefix</a></td>
             <td>
                 <code>fuchsia.net/Ipv6Address</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NetworkType">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/misc.fidl;l=20">NetworkType</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_NET_TYPE_LEN'>MAX_NET_TYPE_LEN</a></code>]</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

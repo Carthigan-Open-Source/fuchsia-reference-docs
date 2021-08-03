@@ -5,6 +5,7 @@
 # fuchsia.ui.input.accessibility
 
 
+
 ## **PROTOCOLS**
 
 ## PointerEventListener {#PointerEventListener}
@@ -13,6 +14,7 @@
 <p>A PointerEventListener receives pointer events and decides to consume them
 or not.
 TODO(fxbug.dev/36429): Investigate flow control mechanisms for a11y input events.</p>
+
 
 ### OnEvent {#PointerEventListener.OnEvent}
 
@@ -24,6 +26,7 @@ starting with an event with phase DOWN, followed by any number of MOVE,
 ending in an UP phase event. The event can arrive while the stream is in
 progress or when it has already finished. The resulting
 behavior depends on how it was handled, please see EventHandling above.</p>
+
 
 #### Request {#PointerEventListener.OnEvent_Request}
 <table>
@@ -38,6 +41,7 @@ behavior depends on how it was handled, please see EventHandling above.</p>
 
 
 ### OnStreamHandled {#PointerEventListener.OnStreamHandled}
+
 
 
 
@@ -69,10 +73,12 @@ behavior depends on how it was handled, please see EventHandling above.</p>
 pointer event listener, so that it can intercept pointer events before they
 reach clients.</p>
 
+
 ### Register {#PointerEventRegistry.Register}
 
 <p>Registers a listener to start receiving incoming pointer events. For
 now, only one listener is allowed and the first to register is honored.</p>
+
 
 #### Request {#PointerEventRegistry.Register_Request}
 <table>
@@ -102,12 +108,14 @@ Type: <code>uint32</code>
 <p>Possible ways an accessibility listener can process pointer events.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventHandling.CONSUMED">
             <td><code>CONSUMED</code></td>
             <td><code>1</code></td>
             <td><p>The listener consumes all the pointer events for (device_id, pointer_id)
 until the next UP event.</p>
+
 </td>
         </tr><tr id="EventHandling.REJECTED">
             <td><code>REJECTED</code></td>
@@ -115,6 +123,7 @@ until the next UP event.</p>
             <td><p>The listener rejects the remaining pointer events for (device_id,
 pointer_id), and observed (past) and expected (future) pointer events
 until the next UP event are to be sent for regular input dispatch.</p>
+
 </td>
         </tr></table>
 
@@ -131,6 +140,7 @@ until the next UP event are to be sent for regular input dispatch.</p>
 screen coordinates as well as some metadata about the event type.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="PointerEvent.event_time">
@@ -141,6 +151,7 @@ screen coordinates as well as some metadata about the event type.</p>
             </td>
             <td><p>Time the event was delivered. The time is in nanoseconds and corresponds
 to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
+
 </td>
         </tr><tr id="PointerEvent.device_id">
             <td>2</td>
@@ -149,6 +160,7 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
                 <code>uint32</code>
             </td>
             <td><p>ID of the device that captured this event.</p>
+
 </td>
         </tr><tr id="PointerEvent.pointer_id">
             <td>3</td>
@@ -157,6 +169,7 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
                 <code>uint32</code>
             </td>
             <td><p>ID of the pointer that identifies this event.</p>
+
 </td>
         </tr><tr id="PointerEvent.type">
             <td>4</td>
@@ -165,6 +178,7 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
                 <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#PointerEventType'>PointerEventType</a></code>
             </td>
             <td><p>Type of this event, e.g. touch, mouse, etc.</p>
+
 </td>
         </tr><tr id="PointerEvent.phase">
             <td>5</td>
@@ -173,6 +187,7 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
                 <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#PointerEventPhase'>PointerEventPhase</a></code>
             </td>
             <td><p>Phase of this event, e.g. add, down, etc.</p>
+
 </td>
         </tr><tr id="PointerEvent.ndc_point">
             <td>6</td>
@@ -184,6 +199,7 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 Normalized device coordinates have dimensions in the range [-1, 1],
 with (0, 0) being the center of the device and axes aligned with the
 native display.</p>
+
 </td>
         </tr><tr id="PointerEvent.viewref_koid">
             <td>7</td>
@@ -194,6 +210,7 @@ native display.</p>
             <td><p>The viewref koid of the top most view hit for this pointer event.
 This field is set to <code>ZX_KOID_INVALID</code> when there is no view hit and
 <code>local_point</code> is undefined.</p>
+
 </td>
         </tr><tr id="PointerEvent.local_point">
             <td>8</td>
@@ -202,6 +219,7 @@ This field is set to <code>ZX_KOID_INVALID</code> when there is no view hit and
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#PointF'>PointF</a></code>
             </td>
             <td><p>The point of this pointer event in local view coordinates.</p>
+
 </td>
         </tr></table>
 

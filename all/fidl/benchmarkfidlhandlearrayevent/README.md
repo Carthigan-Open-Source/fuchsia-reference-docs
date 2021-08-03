@@ -5,13 +5,16 @@
 # benchmarkfidlhandlearrayevent
 
 
+
 ## **PROTOCOLS**
 
 ## HandleArrayEvent64EchoCall {#HandleArrayEvent64EchoCall}
 *Defined in [benchmarkfidlhandlearrayevent/benchmarkfidlhandlearrayevent_handle_array_event_protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayevent_handle_array_event_protocol.test.fidl;l=12)*
 
 
+
 ### Echo {#HandleArrayEvent64EchoCall.Echo}
+
 
 
 #### Request {#HandleArrayEvent64EchoCall.Echo_Request}
@@ -39,7 +42,9 @@
 *Defined in [benchmarkfidlhandlearrayevent/benchmarkfidlhandlearrayevent_handle_array_event_protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayevent_handle_array_event_protocol.test.fidl;l=6)*
 
 
+
 ### Send {#HandleArrayEvent64EventProtocol.Send}
+
 
 
 
@@ -63,13 +68,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleArrayEvent1.handles">
             <td><code>handles</code></td>
             <td>
                 <code>event[1]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -79,13 +86,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleArrayEvent16.handles">
             <td><code>handles</code></td>
             <td>
                 <code>event[16]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -95,13 +104,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleArrayEvent64.handles">
             <td><code>handles</code></td>
             <td>
                 <code>event[64]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

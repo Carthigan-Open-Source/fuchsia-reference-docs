@@ -5,6 +5,7 @@
 # fuchsia.netemul.test
 
 
+
 ## **PROTOCOLS**
 
 ## Counter {#Counter}
@@ -12,10 +13,12 @@
 
 <p>Sample interface that keeps a stateful integer counter starting at zero.</p>
 
+
 ### ConnectToProtocol {#Counter.ConnectToProtocol}
 
 <p>Connects <code>request</code> to a protocol in the <code>/svc</code> directory named
 <code>protocol_name</code>.</p>
+
 
 #### Request {#Counter.ConnectToProtocol_Request}
 <table>
@@ -42,6 +45,7 @@
 <li>request <code>request</code> is the server end channel to the protocol.</li>
 </ul>
 
+
 #### Request {#Counter.ConnectToProtocolAt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -62,6 +66,7 @@
 ### Increment {#Counter.Increment}
 
 <p>Increments internal counter by one and returns new counter value.</p>
+
 
 #### Request {#Counter.Increment_Request}
 <table>
@@ -89,6 +94,7 @@
 <li>error <code>ZX_ERR_NOT_FOUND</code> if the directory at <code>path</code> is not in the server's namespace.</li>
 <li>error <code>ZX_ERR_IO</code> if there is some other unspecified error during I/O.</li>
 </ul>
+
 
 #### Request {#Counter.OpenStorageAt_Request}
 <table>
@@ -120,6 +126,7 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -136,19 +143,22 @@
 *Defined in [fuchsia.netemul.test/counter.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/test-support/counter.test.fidl;l=37)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Counter_OpenStorageAt_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Counter_OpenStorageAt_Response'>Counter_OpenStorageAt_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Counter_OpenStorageAt_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

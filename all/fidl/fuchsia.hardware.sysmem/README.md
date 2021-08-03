@@ -5,10 +5,12 @@
 # fuchsia.hardware.sysmem
 
 
+
 ## **PROTOCOLS**
 
 ## Sysmem {#Sysmem}
 *Defined in [fuchsia.hardware.sysmem/sysmem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sysmem/sysmem.fidl;l=10)*
+
 
 
 ### Connect {#Sysmem.Connect}
@@ -16,6 +18,7 @@
 <p>Takes the server end of a FIDL connection that'll serve
 fuchsia.sysmem.Allocator.  If the connection fails, the channel will
 close.</p>
+
 
 #### Request {#Sysmem.Connect_Request}
 <table>
@@ -42,6 +45,7 @@ close.</p>
 
 <p>Takes the client end of a FIDL connection that'll serve
 fuchsia.sysmem.Heap.</p>
+
 
 #### Request {#Sysmem.RegisterHeap_Request}
 <table>
@@ -75,6 +79,7 @@ fuchsia.sysmem.Heap.</p>
 fuchsia.sysmem.SecureMem, which is a protocol that's specific to
 sysmem&lt;-&gt;securemem concerns.</p>
 
+
 #### Request {#Sysmem.RegisterSecureMem_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -101,6 +106,7 @@ sysmem&lt;-&gt;securemem concerns.</p>
 <p>Informs sysmem that the channel previously passed to RegisterSecureMem()
 will be closing soon, and that this channel closure should not be
 considered an error.</p>
+
 
 #### Request {#Sysmem.UnregisterSecureMem_Request}
 <table>

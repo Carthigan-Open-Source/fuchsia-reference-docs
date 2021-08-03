@@ -5,13 +5,16 @@
 # banjo.examples.order3
 
 
+
 ## **PROTOCOLS**
 
 ## Bar {#Bar}
 *Defined in [banjo.examples.order3/order3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order3.test.fidl;l=11)*
 
 
+
 ### World {#Bar.World}
+
 
 
 #### Request {#Bar.World_Request}
@@ -45,11 +48,13 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Foo.hello">
             <td><code>hello</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

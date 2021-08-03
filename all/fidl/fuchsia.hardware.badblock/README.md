@@ -5,10 +5,12 @@
 # fuchsia.hardware.badblock
 
 
+
 ## **PROTOCOLS**
 
 ## BadBlock {#BadBlock}
 *Defined in [fuchsia.hardware.badblock/bad-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.badblock/bad-block.fidl;l=10)*
+
 
 
 ### GetBadBlockList {#BadBlock.GetBadBlockList}
@@ -18,6 +20,7 @@
 |bad_blocks_actual| will be filled in with the actual number of bad
 blocks. It is recommended to first make call with |bad_blocks_count|
 equal to 0 in order to determine how large the |bad_blocks| is.</p>
+
 
 #### Request {#BadBlock.GetBadBlockList_Request}
 <table>
@@ -43,6 +46,7 @@ equal to 0 in order to determine how large the |bad_blocks| is.</p>
 ### MarkBlockBad {#BadBlock.MarkBlockBad}
 
 <p>Sets |block| as bad. If block is already marked bad, it has no effect.</p>
+
 
 #### Request {#BadBlock.MarkBlockBad_Request}
 <table>

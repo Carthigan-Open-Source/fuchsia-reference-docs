@@ -5,16 +5,19 @@
 # fuchsia.hardware.ftdi
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
 *Defined in [fuchsia.hardware.ftdi/ftdi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ftdi/ftdi.fidl;l=27)*
 
 
+
 ### CreateI2C {#Device.CreateI2C}
 
 <p>Create an I2c bus on the FTDI device with a given <code>layout</code> and
 with <code>device</code> attached to it.</p>
+
 
 #### Request {#Device.CreateI2C_Request}
 <table>
@@ -44,13 +47,15 @@ with <code>device</code> attached to it.</p>
 to create an I2C bus.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="I2cBusLayout.scl">
             <td><code>scl</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="I2cBusLayout.sda_out">
             <td><code>sda_out</code></td>
@@ -60,6 +65,7 @@ to create an I2C bus.</p>
             <td><p>The FTDI needs two pins to be able to drive input and output for
 SDA. Please specify the two pins here. They <em>must</em> be physically
 tied together on the board with a jumper wire.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="I2cBusLayout.sda_in">
@@ -67,7 +73,8 @@ tied together on the board with a jumper wire.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -80,34 +87,39 @@ on the newly created bus. The I2C bus will try and bind
 a driver on the bus with the given VID, PID, DID.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="I2cDevice.address">
             <td><code>address</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="I2cDevice.vid">
             <td><code>vid</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="I2cDevice.pid">
             <td><code>pid</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="I2cDevice.did">
             <td><code>did</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

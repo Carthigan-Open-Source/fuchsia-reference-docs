@@ -5,6 +5,7 @@
 # fuchsia.fs
 
 
+
 ## **PROTOCOLS**
 
 ## Admin {#Admin}
@@ -12,11 +13,13 @@
 
 <p>Administration functionality for filesystems.</p>
 
+
 ### GetRoot {#Admin.GetRoot}
 
 <p>Opens the given handle to the root directory of the filesystem.
 If the open fails, the handle will be closed with an epitaph indicating
 what went wrong.</p>
+
 
 #### Request {#Admin.GetRoot_Request}
 <table>
@@ -38,6 +41,7 @@ call blocks until all open connections to the filesystem are terminated and any 
 block devices or other owned channels are released, then it responds to this request and
 closes this channel.</p>
 
+
 #### Request {#Admin.Shutdown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -55,6 +59,7 @@ closes this channel.</p>
 <p><code>Query</code> exposes objective filesystem information independent of specific
 files and directories.</p>
 
+
 ### GetInfo {#Query.GetInfo}
 
 <p>Queries the filesystem.</p>
@@ -65,6 +70,7 @@ interested in.</li>
 <ul>
 <li><code>info</code> see <a class='link' href='#FilesystemInfo'>FilesystemInfo</a> for details on the fields.</li>
 </ul>
+
 
 #### Request {#Query.GetInfo_Request}
 <table>
@@ -91,6 +97,7 @@ interested in.</li>
 
 <p>Checks if a node is associated with this filesystem, given some token
 representing a connection to that node.</p>
+
 
 #### Request {#Query.IsNodeInFilesystem_Request}
 <table>
@@ -122,13 +129,15 @@ representing a connection to that node.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Query_GetInfo_Response.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#FilesystemInfo'>FilesystemInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -146,31 +155,38 @@ Type: <code>uint32</code>
 <p>This enum should be flexible, to accommodate future additions.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FsType.BLOBFS">
             <td><code>BLOBFS</code></td>
             <td><code>2657701153</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FsType.FACTORYFS">
             <td><code>FACTORYFS</code></td>
             <td><code>510217505</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FsType.FATFS">
             <td><code>FATFS</code></td>
             <td><code>3463007521</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FsType.MINFS">
             <td><code>MINFS</code></td>
             <td><code>1852394785</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FsType.MEMFS">
             <td><code>MEMFS</code></td>
             <td><code>1047088417</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FsType.FXFS">
             <td><code>FXFS</code></td>
             <td><code>1936095334</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -187,6 +203,7 @@ Type: <code>uint32</code>
 should leave it absent.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="FilesystemInfo.total_bytes">
@@ -196,6 +213,7 @@ should leave it absent.</p>
                 <code>uint64</code>
             </td>
             <td><p>The number of data bytes which may be stored in the filesystem.</p>
+
 </td>
         </tr><tr id="FilesystemInfo.used_bytes">
             <td>2</td>
@@ -205,6 +223,7 @@ should leave it absent.</p>
             </td>
             <td><p>The number of data bytes which are in use by the filesystem.
 Note that this value may change in the mean time.</p>
+
 </td>
         </tr><tr id="FilesystemInfo.total_nodes">
             <td>3</td>
@@ -213,6 +232,7 @@ Note that this value may change in the mean time.</p>
                 <code>uint64</code>
             </td>
             <td><p>The number of nodes which may be stored in the filesystem.</p>
+
 </td>
         </tr><tr id="FilesystemInfo.used_nodes">
             <td>4</td>
@@ -222,6 +242,7 @@ Note that this value may change in the mean time.</p>
             </td>
             <td><p>The number of nodes used by the filesystem.
 Note that this value may change in the mean time.</p>
+
 </td>
         </tr><tr id="FilesystemInfo.free_shared_pool_bytes">
             <td>5</td>
@@ -231,6 +252,7 @@ Note that this value may change in the mean time.</p>
             </td>
             <td><p>The amount of space which may be allocated from the underlying
 volume manager. Note that this value may change in the mean time.</p>
+
 </td>
         </tr><tr id="FilesystemInfo.fs_id">
             <td>6</td>
@@ -239,6 +261,7 @@ volume manager. Note that this value may change in the mean time.</p>
                 <code>handle&lt;event&gt;</code>
             </td>
             <td><p>A globally unique identifier for this filesystem instance.</p>
+
 </td>
         </tr><tr id="FilesystemInfo.block_size">
             <td>7</td>
@@ -247,6 +270,7 @@ volume manager. Note that this value may change in the mean time.</p>
                 <code>uint32</code>
             </td>
             <td><p>The size of a single filesystem block.</p>
+
 </td>
         </tr><tr id="FilesystemInfo.max_node_name_size">
             <td>8</td>
@@ -255,6 +279,7 @@ volume manager. Note that this value may change in the mean time.</p>
                 <code>uint32</code>
             </td>
             <td><p>The maximum length of a filesystem name.</p>
+
 </td>
         </tr><tr id="FilesystemInfo.fs_type">
             <td>9</td>
@@ -263,6 +288,7 @@ volume manager. Note that this value may change in the mean time.</p>
                 <code><a class='link' href='#FsType'>FsType</a></code>
             </td>
             <td><p>A unique identifier for the type of the underlying filesystem.</p>
+
 </td>
         </tr><tr id="FilesystemInfo.name">
             <td>10</td>
@@ -271,6 +297,7 @@ volume manager. Note that this value may change in the mean time.</p>
                 <code>string[32]</code>
             </td>
             <td><p>The name of the filesystem.</p>
+
 </td>
         </tr><tr id="FilesystemInfo.device_path">
             <td>11</td>
@@ -279,6 +306,7 @@ volume manager. Note that this value may change in the mean time.</p>
                 <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Path'>Path</a></code>
             </td>
             <td><p>Path to the device backing this filesystem.</p>
+
 </td>
         </tr></table>
 
@@ -290,19 +318,22 @@ volume manager. Note that this value may change in the mean time.</p>
 *Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=21)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Query_GetInfo_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Query_GetInfo_Response'>Query_GetInfo_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Query_GetInfo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -319,61 +350,73 @@ to query a particular field.
 The elements here correspond one-to-one with <a class='link' href='#FilesystemInfo'>FilesystemInfo</a>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FilesystemInfoQuery.TOTAL_BYTES">
             <td>TOTAL_BYTES</td>
             <td>1</td>
             <td><p>Requests <a class='link' href='#FilesystemInfoQuery.total_bytes'>FilesystemInfoQuery.total_bytes</a>.</p>
+
 </td>
         </tr><tr id="FilesystemInfoQuery.USED_BYTES">
             <td>USED_BYTES</td>
             <td>2</td>
             <td><p>Requests <a class='link' href='#FilesystemInfoQuery.used_bytes'>FilesystemInfoQuery.used_bytes</a>.</p>
+
 </td>
         </tr><tr id="FilesystemInfoQuery.TOTAL_NODES">
             <td>TOTAL_NODES</td>
             <td>4</td>
             <td><p>Requests <a class='link' href='#FilesystemInfoQuery.total_nodes'>FilesystemInfoQuery.total_nodes</a>.</p>
+
 </td>
         </tr><tr id="FilesystemInfoQuery.USED_NODES">
             <td>USED_NODES</td>
             <td>8</td>
             <td><p>Requests <a class='link' href='#FilesystemInfoQuery.used_nodes'>FilesystemInfoQuery.used_nodes</a>.</p>
+
 </td>
         </tr><tr id="FilesystemInfoQuery.FREE_SHARED_POOL_BYTES">
             <td>FREE_SHARED_POOL_BYTES</td>
             <td>16</td>
             <td><p>Requests <a class='link' href='#FilesystemInfoQuery.free_shared_pool_bytes'>FilesystemInfoQuery.free_shared_pool_bytes</a>.</p>
+
 </td>
         </tr><tr id="FilesystemInfoQuery.FS_ID">
             <td>FS_ID</td>
             <td>32</td>
             <td><p>Requests <a class='link' href='#FilesystemInfoQuery.fs_id'>FilesystemInfoQuery.fs_id</a>.</p>
+
 </td>
         </tr><tr id="FilesystemInfoQuery.BLOCK_SIZE">
             <td>BLOCK_SIZE</td>
             <td>64</td>
             <td><p>Requests <a class='link' href='#FilesystemInfoQuery.block_size'>FilesystemInfoQuery.block_size</a>.</p>
+
 </td>
         </tr><tr id="FilesystemInfoQuery.MAX_NODE_NAME_SIZE">
             <td>MAX_NODE_NAME_SIZE</td>
             <td>128</td>
             <td><p>Requests <a class='link' href='#FilesystemInfoQuery.max_node_name_size'>FilesystemInfoQuery.max_node_name_size</a>.</p>
+
 </td>
         </tr><tr id="FilesystemInfoQuery.FS_TYPE">
             <td>FS_TYPE</td>
             <td>256</td>
             <td><p>Requests <a class='link' href='#FilesystemInfoQuery.fs_type'>FilesystemInfoQuery.fs_type</a>.</p>
+
 </td>
         </tr><tr id="FilesystemInfoQuery.NAME">
             <td>NAME</td>
             <td>512</td>
             <td><p>Requests <a class='link' href='#FilesystemInfoQuery.name'>FilesystemInfoQuery.name</a>.</p>
+
 </td>
         </tr><tr id="FilesystemInfoQuery.DEVICE_PATH">
             <td>DEVICE_PATH</td>
             <td>1024</td>
             <td><p>Requests <a class='link' href='#FilesystemInfoQuery.device_path'>FilesystemInfoQuery.device_path</a>.</p>
+
 </td>
         </tr></table>
 
@@ -389,6 +432,7 @@ The elements here correspond one-to-one with <a class='link' href='#FilesystemIn
                 </td>
                 <td><code>uint64</code></td>
             <td><p>The maximum length of the name of a filesystem.</p>
+
 </td>
         </tr>
     

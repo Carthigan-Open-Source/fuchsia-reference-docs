@@ -5,13 +5,16 @@
 # fuchsia.hardware.isp
 
 
+
 ## **PROTOCOLS**
 
 ## Isp {#Isp}
 *Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=58)*
 
 
+
 ### CreateOutputStream {#Isp.CreateOutputStream}
+
 
 
 #### Request {#Isp.CreateOutputStream_Request}
@@ -63,6 +66,7 @@
 ### SetFrameRateRange {#Isp.SetFrameRateRange}
 
 
+
 #### Request {#Isp.SetFrameRateRange_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -98,6 +102,7 @@ Returns ZX_OK if the mode was successfully applied.
 Returns ZX_ERR_INVALID_ARGS if |mode| is invalid
 or if |data| is invalid for the given |mode|.</p>
 
+
 #### Request {#Isp.SetTestPattern_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -128,7 +133,9 @@ or if |data| is invalid for the given |mode|.</p>
 *Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=20)*
 
 
+
 ### ShutdownComplete {#IspStreamShutdownCallback.ShutdownComplete}
+
 
 
 #### Request {#IspStreamShutdownCallback.ShutdownComplete_Request}
@@ -147,7 +154,9 @@ or if |data| is invalid for the given |mode|.</p>
 *Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=29)*
 
 
+
 ### ReleaseFrame {#OutputStream.ReleaseFrame}
+
 
 
 #### Request {#OutputStream.ReleaseFrame_Request}
@@ -174,6 +183,7 @@ or if |data| is invalid for the given |mode|.</p>
 ### Shutdown {#OutputStream.Shutdown}
 
 
+
 #### Request {#OutputStream.Shutdown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -198,6 +208,7 @@ or if |data| is invalid for the given |mode|.</p>
 ### Start {#OutputStream.Start}
 
 
+
 #### Request {#OutputStream.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -215,6 +226,7 @@ or if |data| is invalid for the given |mode|.</p>
         </tr></table>
 
 ### Stop {#OutputStream.Stop}
+
 
 
 #### Request {#OutputStream.Stop_Request}
@@ -248,23 +260,28 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StreamType.INVALID">
             <td><code>INVALID</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StreamType.FULL_RESOLUTION">
             <td><code>FULL_RESOLUTION</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StreamType.DOWNSCALED">
             <td><code>DOWNSCALED</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StreamType.SCALAR">
             <td><code>SCALAR</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

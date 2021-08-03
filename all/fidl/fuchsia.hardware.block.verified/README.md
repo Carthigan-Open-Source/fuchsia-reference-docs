@@ -5,6 +5,7 @@
 # fuchsia.hardware.block.verified
 
 
+
 ## **PROTOCOLS**
 
 ## DeviceManager {#DeviceManager}
@@ -21,6 +22,7 @@ representation of the contents of the device which, if presented to
 <code>OpenForVerifiedRead</code>, ensures any contents read from the <code>verified</code> child
 device will match those last written while in <code>authoring</code> mode.</p>
 
+
 ### Close {#DeviceManager.Close}
 
 <p>Requests that the device in either <code>authoring</code> mode or <code>verified-read</code> mode
@@ -34,6 +36,7 @@ On success, the device does the following:</p>
 <li>Enters <code>closed</code> mode.</li>
 <li>Returns from this call</li>
 </ul>
+
 
 #### Request {#DeviceManager.Close_Request}
 <table>
@@ -72,6 +75,7 @@ and this call will propagate that error.</p>
 <p>On success, the returned <code>seal</code> will contain a hash of the device
 superblock that should be stored in tamper-proof storage, so it can be
 retrieved and presented in a future <code>OpenForVerifiedRead</code> call.</p>
+
 
 #### Request {#DeviceManager.CloseAndGenerateSeal_Request}
 <table>
@@ -117,6 +121,7 @@ returns an error.</li>
 <p>On success, the device binds a child device <code>verified</code>, enters
 <code>verified-read</code> mode, and returns from this call.</p>
 
+
 #### Request {#DeviceManager.OpenForVerifiedRead_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -158,6 +163,7 @@ On success, the driver will enter <code>authoring</code> mode, expose a child
 device named <code>mutable</code> which speaks the <code>fuchsia.hardware.block</code>
 protocol in the device tree, then return.</p>
 
+
 #### Request {#DeviceManager.OpenForWrite_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -188,19 +194,22 @@ protocol in the device tree, then return.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceManager_CloseAndGenerateSeal_Response.seal">
             <td><code>seal</code></td>
             <td>
                 <code><a class='link' href='#Seal'>Seal</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### DeviceManager_Close_Response  {#DeviceManager_Close_Response data-text="DeviceManager_Close_Response"}
 *Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=143)*
+
 
 
 
@@ -213,12 +222,14 @@ protocol in the device tree, then return.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### DeviceManager_OpenForWrite_Response  {#DeviceManager_OpenForWrite_Response data-text="DeviceManager_OpenForWrite_Response"}
 *Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=78)*
+
 
 
 
@@ -232,6 +243,7 @@ protocol in the device tree, then return.</p>
 <p>A cryptographic seal of the superblock generated with the SHA256 hash function</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sha256Seal.superblock_hash">
             <td><code>superblock_hash</code></td>
@@ -239,6 +251,7 @@ protocol in the device tree, then return.</p>
                 <code>uint8[32]</code>
             </td>
             <td><p>SHA256 hash of superblock</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -258,11 +271,13 @@ impacts hash tree layout and total available data size.  At present, the only
 supported block size is blocks of 4096 bytes.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BlockSize.SIZE_4096">
             <td><code>SIZE_4096</code></td>
             <td><code>1</code></td>
             <td><p>Blocks of 4096 bytes each</p>
+
 </td>
         </tr></table>
 
@@ -275,11 +290,13 @@ Type: <code>uint8</code>
 the only supported value for this field is SHA256.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HashFunction.SHA256">
             <td><code>SHA256</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -300,6 +317,7 @@ number of blocks needed to store integrity information, which affects overall
 on-disk layout.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Config.hash_function">
@@ -310,6 +328,7 @@ on-disk layout.</p>
             </td>
             <td><p>Which hash function to use throughout the Merkle tree and when generating
 a Seal over the superblock.</p>
+
 </td>
         </tr><tr id="Config.block_size">
             <td>2</td>
@@ -318,6 +337,7 @@ a Seal over the superblock.</p>
                 <code><a class='link' href='#BlockSize'>BlockSize</a></code>
             </td>
             <td><p>Size of each block in the Merkle tree.</p>
+
 </td>
         </tr></table>
 
@@ -329,23 +349,27 @@ a Seal over the superblock.</p>
 *Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=100)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceManager_CloseAndGenerateSeal_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DeviceManager_CloseAndGenerateSeal_Response'>DeviceManager_CloseAndGenerateSeal_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DeviceManager_CloseAndGenerateSeal_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### DeviceManager_Close_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DeviceManager_Close_Result data-text="DeviceManager_Close_Result"}
 *Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=143)*
+
 
 
 <table>
@@ -354,17 +378,20 @@ a Seal over the superblock.</p>
             <td>
                 <code><a class='link' href='#DeviceManager_Close_Response'>DeviceManager_Close_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DeviceManager_Close_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### DeviceManager_OpenForVerifiedRead_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DeviceManager_OpenForVerifiedRead_Result data-text="DeviceManager_OpenForVerifiedRead_Result"}
 *Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=132)*
+
 
 
 <table>
@@ -373,17 +400,20 @@ a Seal over the superblock.</p>
             <td>
                 <code><a class='link' href='#DeviceManager_OpenForVerifiedRead_Response'>DeviceManager_OpenForVerifiedRead_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DeviceManager_OpenForVerifiedRead_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### DeviceManager_OpenForWrite_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DeviceManager_OpenForWrite_Result data-text="DeviceManager_OpenForWrite_Result"}
 *Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=78)*
+
 
 
 <table>
@@ -392,13 +422,15 @@ a Seal over the superblock.</p>
             <td>
                 <code><a class='link' href='#DeviceManager_OpenForWrite_Response'>DeviceManager_OpenForWrite_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DeviceManager_OpenForWrite_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Seal [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Seal data-text="Seal"}
@@ -409,13 +441,15 @@ This currently contains the hash of the superblock, and the superblock
 contains the expected dimensions of the device and the root hash of the
 integrity information Merkle tree</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Seal.sha256">
             <td><code>sha256</code></td>
             <td>
                 <code><a class='link' href='#Sha256Seal'>Sha256Seal</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

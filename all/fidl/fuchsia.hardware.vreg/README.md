@@ -5,13 +5,16 @@
 # fuchsia.hardware.vreg
 
 
+
 ## **PROTOCOLS**
 
 ## Vreg {#Vreg}
 *Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.vreg/vreg.fidl;l=28)*
 
 
+
 ### GetRegulatorParams {#Vreg.GetRegulatorParams}
+
 
 
 #### Request {#Vreg.GetRegulatorParams_Request}
@@ -33,6 +36,7 @@
 ### GetVoltageStep {#Vreg.GetVoltageStep}
 
 
+
 #### Request {#Vreg.GetVoltageStep_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -50,6 +54,7 @@
         </tr></table>
 
 ### SetVoltageStep {#Vreg.SetVoltageStep}
+
 
 
 #### Request {#Vreg.SetVoltageStep_Request}
@@ -82,27 +87,31 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VregParams.min_uv">
             <td><code>min_uv</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="VregParams.step_size_uv">
             <td><code>step_size_uv</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="VregParams.num_steps">
             <td><code>num_steps</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -120,6 +129,7 @@
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Metadata.pwm_vreg">
@@ -129,6 +139,7 @@
                 <code>vector&lt;<a class='link' href='#PwmVregMetadataEntry'>PwmVregMetadataEntry</a>&gt;</code>
             </td>
             <td><p>Vector of PWM Vreg metadata. One for each PWM voltage regulator.</p>
+
 </td>
         </tr></table>
 
@@ -136,6 +147,7 @@
 
 
 *Defined in [fuchsia.hardware.vreg/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/metadata.fidl;l=6)*
+
 
 
 
@@ -149,6 +161,7 @@
             </td>
             <td><p>PWM index corresponding to the voltage regulator. Should correspond to id in pwm_id_t
 defined in //src/lib/ddk/include/ddk/metadata/pwm.h</p>
+
 </td>
         </tr><tr id="PwmVregMetadataEntry.period_ns">
             <td>2</td>
@@ -157,6 +170,7 @@ defined in //src/lib/ddk/include/ddk/metadata/pwm.h</p>
                 <code>uint32</code>
             </td>
             <td><p>PWM period in nanoseconds.</p>
+
 </td>
         </tr><tr id="PwmVregMetadataEntry.min_voltage_uv">
             <td>3</td>
@@ -165,6 +179,7 @@ defined in //src/lib/ddk/include/ddk/metadata/pwm.h</p>
                 <code>uint32</code>
             </td>
             <td><p>Minimum voltage of voltage regulator in microvolts.</p>
+
 </td>
         </tr><tr id="PwmVregMetadataEntry.voltage_step_uv">
             <td>4</td>
@@ -173,6 +188,7 @@ defined in //src/lib/ddk/include/ddk/metadata/pwm.h</p>
                 <code>uint32</code>
             </td>
             <td><p>Size of a voltage step in microvolts.</p>
+
 </td>
         </tr><tr id="PwmVregMetadataEntry.num_steps">
             <td>5</td>
@@ -183,6 +199,7 @@ defined in //src/lib/ddk/include/ddk/metadata/pwm.h</p>
             <td><p>Number of voltage steps. For example, voltage regulator with voltage range 400 uV- 1000 uV
 inclusive and step size 20 uV. Total number of steps is (1000 uV - 400 uV) / 20 uV + 1 = 31
 steps.</p>
+
 </td>
         </tr></table>
 

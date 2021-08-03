@@ -9,6 +9,7 @@
 
 
 
+
 ## **ENUMS**
 
 ### MyEnum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MyEnum}
@@ -18,11 +19,13 @@ Type: <code>int32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MyEnum.A">
             <td><code>A</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

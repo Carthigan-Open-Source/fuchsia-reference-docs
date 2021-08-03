@@ -5,12 +5,14 @@
 # fuchsia.io
 
 
+
 ## **PROTOCOLS**
 
 ## Directory {#Directory}
 *Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=562)*
 
 <p>Directory defines a node which is capable of containing other Objects.</p>
+
 
 ### AddInotifyFilter {#Directory.AddInotifyFilter}
 
@@ -36,6 +38,7 @@ to help the client correlate filter with events on this filter.</p>
 have a different server end of the socket and there will be a single client end per
 inotify instance on inotify init.</li>
 </ul>
+
 
 #### Request {#Directory.AddInotifyFilter_Request}
 <table>
@@ -92,6 +95,7 @@ example, another connection might hold a conflicting lock type.</li>
 to acquire the given type of lock.</li>
 </ul>
 
+
 #### Request {#Directory.AdvisoryLock_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -133,6 +137,7 @@ Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
 
+
 #### Request {#Directory.Clone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -154,6 +159,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
+
 
 #### Request {#Directory.Close_Request}
 <table>
@@ -177,6 +183,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 
+
 #### Request {#Directory.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -197,6 +204,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
+
 
 #### Request {#Directory.GetAttr_Request}
 <table>
@@ -225,6 +233,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 access to it at a later point in time.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#Directory.GetToken_Request}
 <table>
@@ -257,6 +266,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#Directory.Link_Request}
 <table>
@@ -296,6 +306,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 This method has the same functionality as GetFlags for File and is
 meant as an in-progress replacement.</p>
 
+
 #### Request {#Directory.NodeGetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -328,6 +339,7 @@ Supported flags which can be turned on / off:</p>
 This method has the same functionality as SetFlags for File and is
 meant as an in-progress replacement.</p>
 
+
 #### Request {#Directory.NodeSetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -355,6 +367,7 @@ meant as an in-progress replacement.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
 object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
 (the same as would be returned by <code>Describe</code>).</p>
+
 
 
 
@@ -400,6 +413,7 @@ OPEN_FLAG_NOT_DIRECTORY flags, even if an object is not being created. If an obj
 being created, <code>mode</code> is otherwise ignored. If an object is being created and the mode
 type is not set, a directory will be created if OPEN_FLAG_DIRECTORY is set (explicitly or
 implicitly), or otherwise a server chosen object type.</p>
+
 
 #### Request {#Directory.Open_Request}
 <table>
@@ -450,6 +464,7 @@ offset which is updated on subsequent calls to ReadDirents.</p>
 <p>This method does not require any rights, since one could always probe for
 directory contents by triggering name conflicts during file creation.</p>
 
+
 #### Request {#Directory.ReadDirents_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -485,6 +500,7 @@ Returning &quot;/&quot; at the end of either string implies that it must be a
 directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#Directory.Rename_Request}
 <table>
@@ -537,6 +553,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 </li>
 </ul>
 
+
 #### Request {#Directory.Rename2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -573,6 +590,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <p>Resets the directory seek offset.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
 
+
 #### Request {#Directory.Rewind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -595,6 +613,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#Directory.SetAttr_Request}
 <table>
@@ -626,6 +645,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
+
 
 #### Request {#Directory.Sync_Request}
 <table>
@@ -667,6 +687,7 @@ allow writable access.
 <p>Other errors may be returned for filesystem-specific reasons.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#Directory.Unlink_Request}
 <table>
@@ -715,6 +736,7 @@ directory was found.</li>
 <li><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></li>
 </ul>
 
+
 #### Request {#Directory.Unlink2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -758,6 +780,7 @@ watcher request channel.</p>
 Options must be zero; it is reserved.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
 
+
 #### Request {#Directory.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -795,6 +818,7 @@ Options must be zero; it is reserved.</p>
 <p>DirectoryAdmin defines a directory which is capable of handling
 administrator tasks within the filesystem.</p>
 
+
 ### AddInotifyFilter {#DirectoryAdmin.AddInotifyFilter}
 
 <p>Adds a new inotify filter for an object relative to this directory object.</p>
@@ -819,6 +843,7 @@ to help the client correlate filter with events on this filter.</p>
 have a different server end of the socket and there will be a single client end per
 inotify instance on inotify init.</li>
 </ul>
+
 
 #### Request {#DirectoryAdmin.AddInotifyFilter_Request}
 <table>
@@ -875,6 +900,7 @@ example, another connection might hold a conflicting lock type.</li>
 to acquire the given type of lock.</li>
 </ul>
 
+
 #### Request {#DirectoryAdmin.AdvisoryLock_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -916,6 +942,7 @@ Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
 
+
 #### Request {#DirectoryAdmin.Clone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -937,6 +964,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
+
 
 #### Request {#DirectoryAdmin.Close_Request}
 <table>
@@ -960,6 +988,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 
+
 #### Request {#DirectoryAdmin.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -980,6 +1009,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
+
 
 #### Request {#DirectoryAdmin.GetAttr_Request}
 <table>
@@ -1005,6 +1035,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 ### GetDevicePath {#DirectoryAdmin.GetDevicePath}
 
 <p>Acquire the path to the device backing this filesystem, if there is one.</p>
+
 
 #### Request {#DirectoryAdmin.GetDevicePath_Request}
 <table>
@@ -1033,6 +1064,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 access to it at a later point in time.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#DirectoryAdmin.GetToken_Request}
 <table>
@@ -1065,6 +1097,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#DirectoryAdmin.Link_Request}
 <table>
@@ -1104,6 +1137,7 @@ All future requests to this node will be forwarded to the remote filesystem.
 To re-open a node without forwarding to the remote target, the node
 should be opened with <code>OPEN_FLAG_NO_REMOTE</code>.</p>
 
+
 #### Request {#DirectoryAdmin.Mount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1129,6 +1163,7 @@ should be opened with <code>OPEN_FLAG_NO_REMOTE</code>.</p>
 
 <p>Atomically create a directory with a provided path, and mount the
 remote handle to the newly created directory.</p>
+
 
 #### Request {#DirectoryAdmin.MountAndCreate_Request}
 <table>
@@ -1168,6 +1203,7 @@ remote handle to the newly created directory.</p>
 This method has the same functionality as GetFlags for File and is
 meant as an in-progress replacement.</p>
 
+
 #### Request {#DirectoryAdmin.NodeGetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1200,6 +1236,7 @@ Supported flags which can be turned on / off:</p>
 This method has the same functionality as SetFlags for File and is
 meant as an in-progress replacement.</p>
 
+
 #### Request {#DirectoryAdmin.NodeSetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1227,6 +1264,7 @@ meant as an in-progress replacement.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
 object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
 (the same as would be returned by <code>Describe</code>).</p>
+
 
 
 
@@ -1273,6 +1311,7 @@ being created, <code>mode</code> is otherwise ignored. If an object is being cre
 type is not set, a directory will be created if OPEN_FLAG_DIRECTORY is set (explicitly or
 implicitly), or otherwise a server chosen object type.</p>
 
+
 #### Request {#DirectoryAdmin.Open_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1303,6 +1342,7 @@ implicitly), or otherwise a server chosen object type.</p>
 ### QueryFilesystem {#DirectoryAdmin.QueryFilesystem}
 
 <p>Query the filesystem for filesystem-specific information.</p>
+
 
 #### Request {#DirectoryAdmin.QueryFilesystem_Request}
 <table>
@@ -1347,6 +1387,7 @@ offset which is updated on subsequent calls to ReadDirents.</p>
 <p>This method does not require any rights, since one could always probe for
 directory contents by triggering name conflicts during file creation.</p>
 
+
 #### Request {#DirectoryAdmin.ReadDirents_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1382,6 +1423,7 @@ Returning &quot;/&quot; at the end of either string implies that it must be a
 directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#DirectoryAdmin.Rename_Request}
 <table>
@@ -1434,6 +1476,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 </li>
 </ul>
 
+
 #### Request {#DirectoryAdmin.Rename2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1470,6 +1513,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <p>Resets the directory seek offset.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
 
+
 #### Request {#DirectoryAdmin.Rewind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1492,6 +1536,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#DirectoryAdmin.SetAttr_Request}
 <table>
@@ -1523,6 +1568,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
+
 
 #### Request {#DirectoryAdmin.Sync_Request}
 <table>
@@ -1564,6 +1610,7 @@ allow writable access.
 <p>Other errors may be returned for filesystem-specific reasons.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#DirectoryAdmin.Unlink_Request}
 <table>
@@ -1612,6 +1659,7 @@ directory was found.</li>
 <li><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></li>
 </ul>
 
+
 #### Request {#DirectoryAdmin.Unlink2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1643,6 +1691,7 @@ directory was found.</li>
 <p>Unmount this filesystem. After this function returns successfully,
 all connections to the filesystem will be terminated.</p>
 
+
 #### Request {#DirectoryAdmin.Unmount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1663,6 +1712,7 @@ all connections to the filesystem will be terminated.</p>
 
 <p>Detach a node which was previously attached to this directory
 with Mount.</p>
+
 
 #### Request {#DirectoryAdmin.UnmountNode_Request}
 <table>
@@ -1701,6 +1751,7 @@ watcher request channel.</p>
 <p>Mask specifies a bitmask of events to observe.
 Options must be zero; it is reserved.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
+
 
 #### Request {#DirectoryAdmin.Watch_Request}
 <table>
@@ -1741,7 +1792,9 @@ about events happening in the filesystem. Clients can register
 new watchers using the <code>Directory.Watch</code> method, where they can
 filter which events they want to receive notifications for.</p>
 
+
 ### OnEvent {#DirectoryWatcher.OnEvent}
+
 
 
 #### Request {#DirectoryWatcher.OnEvent_Request}
@@ -1760,6 +1813,7 @@ filter which events they want to receive notifications for.</p>
 *Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=385)*
 
 <p>File defines the interface of a node which contains a flat layout of data.</p>
+
 
 ### AdvisoryLock {#File.AdvisoryLock}
 
@@ -1784,6 +1838,7 @@ example, another connection might hold a conflicting lock type.</li>
 <li><code>ZX_ERR_ACCESS_DENIED</code> This connection does not have sufficient rights
 to acquire the given type of lock.</li>
 </ul>
+
 
 #### Request {#File.AdvisoryLock_Request}
 <table>
@@ -1826,6 +1881,7 @@ Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
 
+
 #### Request {#File.Clone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1847,6 +1903,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
+
 
 #### Request {#File.Close_Request}
 <table>
@@ -1870,6 +1927,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 
+
 #### Request {#File.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1890,6 +1948,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
+
 
 #### Request {#File.GetAttr_Request}
 <table>
@@ -1923,6 +1982,7 @@ requested access rights.</p>
 <li><code>OPEN_RIGHT_READABLE</code> if <code>flags</code> includes <code>VMO_FLAG_READ</code> or <code>VMO_FLAG_EXEC</code>.</li>
 </ul>
 
+
 #### Request {#File.GetBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1954,6 +2014,7 @@ requested access rights.</p>
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.</p>
 
+
 #### Request {#File.GetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1981,6 +2042,7 @@ requested access rights.</p>
 <p>This method does not require any rights.
 This method has the same functionality as GetFlags for File and is
 meant as an in-progress replacement.</p>
+
 
 #### Request {#File.NodeGetFlags_Request}
 <table>
@@ -2014,6 +2076,7 @@ Supported flags which can be turned on / off:</p>
 This method has the same functionality as SetFlags for File and is
 meant as an in-progress replacement.</p>
 
+
 #### Request {#File.NodeSetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -2044,6 +2107,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
+
 #### Response {#File.OnOpen_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -2065,6 +2129,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 The seek offset is moved forward by the number of bytes read.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#File.Read_Request}
 <table>
@@ -2098,6 +2163,7 @@ The seek offset is moved forward by the number of bytes read.</p>
 Does not affect the seek offset.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#File.ReadAt_Request}
 <table>
@@ -2135,6 +2201,7 @@ Does not affect the seek offset.</p>
 <p>Moves the offset at which the next invocation of <code>Read()</code> or <code>Write()</code> will
 occur.</p>
 <p>This method does not require any rights.</p>
+
 
 #### Request {#File.Seek_Request}
 <table>
@@ -2174,6 +2241,7 @@ occur.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
+
 #### Request {#File.SetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -2209,6 +2277,7 @@ Supported flags which can be turned on / off:</p>
 </ul>
 <p>This method does not require any rights.</p>
 
+
 #### Request {#File.SetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -2235,6 +2304,7 @@ Supported flags which can be turned on / off:</p>
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
 
+
 #### Request {#File.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -2256,6 +2326,7 @@ Supported flags which can be turned on / off:</p>
 <p>Shrinks the file size to 'length' bytes.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#File.Truncate_Request}
 <table>
@@ -2284,6 +2355,7 @@ Supported flags which can be turned on / off:</p>
 The seek offset is moved forward by the number of bytes written.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#File.Write_Request}
 <table>
@@ -2317,6 +2389,7 @@ The seek offset is moved forward by the number of bytes written.</p>
 Does not affect the seek offset.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#File.WriteAt_Request}
 <table>
@@ -2354,6 +2427,7 @@ Does not affect the seek offset.</p>
 
 <p>Node defines the minimal interface for entities which can be accessed in a filesystem.</p>
 
+
 ### Clone {#Node.Clone}
 
 <p>Create another connection to the same remote object.</p>
@@ -2373,6 +2447,7 @@ returns <code>ZX_ERR_ACCESS_DENIED</code>.
 Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on the source connection.
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
+
 
 #### Request {#Node.Clone_Request}
 <table>
@@ -2396,6 +2471,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
 
+
 #### Request {#Node.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -2418,6 +2494,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 
+
 #### Request {#Node.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -2438,6 +2515,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
+
 
 #### Request {#Node.GetAttr_Request}
 <table>
@@ -2466,6 +2544,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.
 This method has the same functionality as GetFlags for File and is
 meant as an in-progress replacement.</p>
+
 
 #### Request {#Node.NodeGetFlags_Request}
 <table>
@@ -2499,6 +2578,7 @@ Supported flags which can be turned on / off:</p>
 This method has the same functionality as SetFlags for File and is
 meant as an in-progress replacement.</p>
 
+
 #### Request {#Node.NodeSetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -2529,6 +2609,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
+
 #### Response {#Node.OnOpen_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -2550,6 +2631,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#Node.SetAttr_Request}
 <table>
@@ -2582,6 +2664,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
 
+
 #### Request {#Node.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -2608,6 +2691,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 <p>A <a class='link' href='#NodeInfo'>NodeInfo</a> variant.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocket.event">
             <td><code>event</code></td>
@@ -2615,6 +2699,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
                 <code>handle&lt;eventpair&gt;</code>
             </td>
             <td><p>See <a class='link' href='#fuchsia.posix.socket.DatagramSocket'>fuchsia.posix.socket.DatagramSocket</a> for details.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -2626,6 +2711,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 <p>A <a class='link' href='#NodeInfo'>NodeInfo</a> variant.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device.event">
             <td><code>event</code></td>
@@ -2634,6 +2720,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
             <td><p>An optional event which transmits information about a device's state.</p>
 <p>The &quot;<code>DEVICE_SIGNAL_</code>&quot; values may be observed on this event.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -2645,6 +2732,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 <p>A <a class='link' href='#NodeInfo'>NodeInfo</a> variant.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -2654,12 +2742,14 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Directory_Unlink2_Response  {#Directory_Unlink2_Response data-text="Directory_Unlink2_Response"}
 *Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=694)*
+
 
 
 
@@ -2673,6 +2763,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 <p>A <a class='link' href='#NodeInfo'>NodeInfo</a> variant.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FileObject.event">
             <td><code>event</code></td>
@@ -2684,6 +2775,7 @@ or writability. This event relays information about the underlying object, not
 the capability granted to client: this event may be signalled &quot;readable&quot; on a
 connection that does not have the capability to read.</p>
 <p>The &quot;<code>FILE_SIGNAL_</code>&quot; values may be observed on this event.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FileObject.stream">
@@ -2693,6 +2785,7 @@ connection that does not have the capability to read.</p>
             </td>
             <td><p>A placeholder for future stream support.</p>
 <p>Currently, servers are required not to send a handle in this field.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -2703,6 +2796,7 @@ connection that does not have the capability to read.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FilesystemInfo.total_bytes">
             <td><code>total_bytes</code></td>
@@ -2710,6 +2804,7 @@ connection that does not have the capability to read.</p>
                 <code>uint64</code>
             </td>
             <td><p>The number of data bytes which may be stored in a filesystem.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FilesystemInfo.used_bytes">
@@ -2718,6 +2813,7 @@ connection that does not have the capability to read.</p>
                 <code>uint64</code>
             </td>
             <td><p>The number of data bytes which are in use by the filesystem.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FilesystemInfo.total_nodes">
@@ -2726,6 +2822,7 @@ connection that does not have the capability to read.</p>
                 <code>uint64</code>
             </td>
             <td><p>The number of nodes which may be stored in the filesystem.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FilesystemInfo.used_nodes">
@@ -2734,6 +2831,7 @@ connection that does not have the capability to read.</p>
                 <code>uint64</code>
             </td>
             <td><p>The number of nodes used by the filesystem.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FilesystemInfo.free_shared_pool_bytes">
@@ -2743,6 +2841,7 @@ connection that does not have the capability to read.</p>
             </td>
             <td><p>The amount of space which may be allocated from the underlying
 volume manager. If unsupported, this will be zero.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FilesystemInfo.fs_id">
@@ -2752,6 +2851,7 @@ volume manager. If unsupported, this will be zero.</p>
             </td>
             <td><p>A unique identifier for this filesystem instance. Will not be preserved
 across reboots.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FilesystemInfo.block_size">
@@ -2760,6 +2860,7 @@ across reboots.</p>
                 <code>uint32</code>
             </td>
             <td><p>The size of a single filesystem block.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FilesystemInfo.max_filename_size">
@@ -2768,6 +2869,7 @@ across reboots.</p>
                 <code>uint32</code>
             </td>
             <td><p>The maximum length of a filesystem name.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FilesystemInfo.fs_type">
@@ -2776,6 +2878,7 @@ across reboots.</p>
                 <code>uint32</code>
             </td>
             <td><p>A unique identifier for the type of the underlying filesystem.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FilesystemInfo.padding">
@@ -2783,14 +2886,16 @@ across reboots.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="FilesystemInfo.name">
             <td><code>name</code></td>
             <td>
                 <code>int8[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2801,6 +2906,7 @@ across reboots.</p>
 <p>NodeAttributes defines generic information about a filesystem node.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NodeAttributes.mode">
             <td><code>mode</code></td>
@@ -2808,6 +2914,7 @@ across reboots.</p>
                 <code>uint32</code>
             </td>
             <td><p>Protection bits and node type information describe in 'mode'.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="NodeAttributes.id">
@@ -2816,6 +2923,7 @@ across reboots.</p>
                 <code>uint64</code>
             </td>
             <td><p>A filesystem-unique ID.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="NodeAttributes.content_size">
@@ -2824,6 +2932,7 @@ across reboots.</p>
                 <code>uint64</code>
             </td>
             <td><p>Node size, in bytes.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="NodeAttributes.storage_size">
@@ -2832,6 +2941,7 @@ across reboots.</p>
                 <code>uint64</code>
             </td>
             <td><p>Space needed to store node (possibly larger than size), in bytes.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="NodeAttributes.link_count">
@@ -2840,6 +2950,7 @@ across reboots.</p>
                 <code>uint64</code>
             </td>
             <td><p>Hard link count.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="NodeAttributes.creation_time">
@@ -2848,6 +2959,7 @@ across reboots.</p>
                 <code>uint64</code>
             </td>
             <td><p>Time of creation (may be updated manually after creation) in ns since Unix epoch, UTC.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="NodeAttributes.modification_time">
@@ -2856,6 +2968,7 @@ across reboots.</p>
                 <code>uint64</code>
             </td>
             <td><p>Time of last modification in ns since Unix epoch, UTC.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -2867,13 +2980,15 @@ across reboots.</p>
 <p>A <a class='link' href='#NodeInfo'>NodeInfo</a> variant.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Pipe.socket">
             <td><code>socket</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2882,6 +2997,7 @@ across reboots.</p>
 *Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=34)*
 
 <p>A <a class='link' href='#NodeInfo'>NodeInfo</a> variant.</p>
+
 
 
 <table>
@@ -2894,13 +3010,15 @@ across reboots.</p>
 <p>A <a class='link' href='#NodeInfo'>NodeInfo</a> variant.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket.socket">
             <td><code>socket</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2911,13 +3029,15 @@ across reboots.</p>
 <p>A <a class='link' href='#NodeInfo'>NodeInfo</a> variant.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Tty.event">
             <td><code>event</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2928,6 +3048,7 @@ across reboots.</p>
 <p>A <a class='link' href='#NodeInfo'>NodeInfo</a> variant.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Vmofile.vmo">
             <td><code>vmo</code></td>
@@ -2935,6 +3056,7 @@ across reboots.</p>
                 <code>handle&lt;vmo&gt;</code>
             </td>
             <td><p>The VMO which backs this file.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Vmofile.offset">
@@ -2943,6 +3065,7 @@ across reboots.</p>
                 <code>uint64</code>
             </td>
             <td><p>The index into <code>vmo</code> which represents the first byte of the file.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Vmofile.length">
@@ -2951,6 +3074,7 @@ across reboots.</p>
                 <code>uint64</code>
             </td>
             <td><p>The number of bytes, starting at <code>offset</code>, which may be used to represent this file.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -2962,27 +3086,31 @@ across reboots.</p>
 <p>WatchedEvent describes events returned from a DirectoryWatcher.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WatchedEvent.event">
             <td><code>event</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WatchedEvent.len">
             <td><code>len</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WatchedEvent.name">
             <td><code>name</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[255]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2999,21 +3127,25 @@ Type: <code>uint32</code>
 <p>Update the Seek offset.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SeekOrigin.START">
             <td><code>START</code></td>
             <td><code>0</code></td>
             <td><p>Seek from the start of the file.</p>
+
 </td>
         </tr><tr id="SeekOrigin.CURRENT">
             <td><code>CURRENT</code></td>
             <td><code>1</code></td>
             <td><p>Seek from the current position in the file.</p>
+
 </td>
         </tr><tr id="SeekOrigin.END">
             <td><code>END</code></td>
             <td><code>2</code></td>
             <td><p>Seek from the end of the file.</p>
+
 </td>
         </tr></table>
 
@@ -3027,23 +3159,27 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=782)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Directory_Rename2_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Directory_Rename2_Response'>Directory_Rename2_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Directory_Rename2_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Directory_Unlink2_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Unlink2_Result data-text="Directory_Unlink2_Result"}
 *Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=694)*
+
 
 
 <table>
@@ -3052,13 +3188,15 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Directory_Unlink2_Response'>Directory_Unlink2_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Directory_Unlink2_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### NodeInfo [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NodeInfo data-text="NodeInfo"}
@@ -3067,6 +3205,7 @@ Type: <code>uint32</code>
 <p>Connection information.</p>
 <p>Refer to <a class='link' href='#Node.Describe'>Node.Describe</a> and <a class='link' href='#Node.OnOpen'>Node.OnOpen</a> for usage.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NodeInfo.service">
             <td><code>service</code></td>
@@ -3074,6 +3213,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#Service'>Service</a></code>
             </td>
             <td><p>No protocol information was supplied by the connection.</p>
+
 </td>
         </tr><tr id="NodeInfo.file">
             <td><code>file</code></td>
@@ -3081,6 +3221,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#FileObject'>FileObject</a></code>
             </td>
             <td><p>The connection composes <a class='link' href='#File'>File</a>.</p>
+
 </td>
         </tr><tr id="NodeInfo.directory">
             <td><code>directory</code></td>
@@ -3088,44 +3229,51 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#DirectoryObject'>DirectoryObject</a></code>
             </td>
             <td><p>The connection composes <a class='link' href='#Directory'>Directory</a>.</p>
+
 </td>
         </tr><tr id="NodeInfo.pipe">
             <td><code>pipe</code></td>
             <td>
                 <code><a class='link' href='#Pipe'>Pipe</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NodeInfo.vmofile">
             <td><code>vmofile</code></td>
             <td>
                 <code><a class='link' href='#Vmofile'>Vmofile</a></code>
             </td>
             <td><p>The connection composes <a class='link' href='#File'>File</a>. Its implementation is backed by a VMO.</p>
+
 </td>
         </tr><tr id="NodeInfo.device">
             <td><code>device</code></td>
             <td>
                 <code><a class='link' href='#Device'>Device</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NodeInfo.tty">
             <td><code>tty</code></td>
             <td>
                 <code><a class='link' href='#Tty'>Tty</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NodeInfo.">
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NodeInfo.datagram_socket">
             <td><code>datagram_socket</code></td>
             <td>
                 <code><a class='link' href='#DatagramSocket'>DatagramSocket</a></code>
             </td>
             <td><p>The connection composes <a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#DatagramSocket'>DatagramSocket</a>.</p>
+
 </td>
         </tr><tr id="NodeInfo.stream_socket">
             <td><code>stream_socket</code></td>
@@ -3133,6 +3281,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#StreamSocket'>StreamSocket</a></code>
             </td>
             <td><p>The connection composes <a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#StreamSocket'>StreamSocket</a>.</p>
+
 </td>
         </tr></table>
 
@@ -3152,6 +3301,7 @@ Type: <code>uint32</code>
             <td><p>When used during clone, the new connection inherits the rights on the source connection,
 regardless if it is a file or directory. Otherwise, clone attempts to use the requested rights.
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
+
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_ERROR">
@@ -3161,6 +3311,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Indicates the device has encountered an error state.</p>
+
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_HANGUP">
@@ -3170,6 +3321,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Indicates the device has hung up on the current connection.</p>
+
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_OOB">
@@ -3179,6 +3331,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Indicates an out-of-band state transition has occurred.</p>
+
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_READABLE">
@@ -3188,6 +3341,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Indicates the device is ready for reading.</p>
+
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_WRITABLE">
@@ -3197,6 +3351,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Indicates the device is ready for writing.</p>
+
 </td>
         </tr>
     <tr id="DIRENT_TYPE_BLOCK_DEVICE">
@@ -3206,6 +3361,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
                 </td>
                 <td><code>uint8</code></td>
             <td><p>A dirent representing a block device object.</p>
+
 </td>
         </tr>
     <tr id="DIRENT_TYPE_DIRECTORY">
@@ -3215,6 +3371,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
                 </td>
                 <td><code>uint8</code></td>
             <td><p>A dirent representing a directory object.</p>
+
 </td>
         </tr>
     <tr id="DIRENT_TYPE_FILE">
@@ -3224,6 +3381,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
                 </td>
                 <td><code>uint8</code></td>
             <td><p>A dirent representing a file object.</p>
+
 </td>
         </tr>
     <tr id="DIRENT_TYPE_SERVICE">
@@ -3233,6 +3391,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
                 </td>
                 <td><code>uint8</code></td>
             <td><p>A dirent representing a service object.</p>
+
 </td>
         </tr>
     <tr id="DIRENT_TYPE_SOCKET">
@@ -3242,6 +3401,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
                 </td>
                 <td><code>uint8</code></td>
             <td><p>A dirent representing a socket object.</p>
+
 </td>
         </tr>
     <tr id="DIRENT_TYPE_UNKNOWN">
@@ -3251,6 +3411,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
                 </td>
                 <td><code>uint8</code></td>
             <td><p>A dirent with an unknown type.</p>
+
 </td>
         </tr>
     <tr id="FILE_SIGNAL_READABLE">
@@ -3260,6 +3421,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Indicates the file is ready for reading.</p>
+
 </td>
         </tr>
     <tr id="FILE_SIGNAL_WRITABLE">
@@ -3269,6 +3431,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Indicates the file is ready for writing.</p>
+
 </td>
         </tr>
     <tr id="INO_UNKNOWN">
@@ -3279,6 +3442,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
                 <td><code>uint64</code></td>
             <td><p>Nodes which do not have ino values should return this value
 from Readdir and GetAttr.</p>
+
 </td>
         </tr>
     <tr id="MAX_BUF">
@@ -3289,6 +3453,7 @@ from Readdir and GetAttr.</p>
                 <td><code>uint64</code></td>
             <td><p>The maximal buffer size which can be transmitted for buffered operations.
 This capacity is currently set somewhat arbitrarily.</p>
+
 </td>
         </tr>
     <tr id="MAX_FILENAME">
@@ -3298,6 +3463,7 @@ This capacity is currently set somewhat arbitrarily.</p>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>The maximum length, in bytes, of a single filesystem component.</p>
+
 </td>
         </tr>
     <tr id="MAX_FS_NAME_BUFFER">
@@ -3306,7 +3472,8 @@ This capacity is currently set somewhat arbitrarily.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_PATH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=346">MAX_PATH</a></td>
@@ -3315,6 +3482,7 @@ This capacity is currently set somewhat arbitrarily.</p>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>The maximum length, in bytes, of a filesystem string.</p>
+
 </td>
         </tr>
     <tr id="MODE_PROTECTION_MASK">
@@ -3327,6 +3495,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 are not required to set bits contained within <code>MODE_PROTECTION_MASK</code>,
 but filesystems that wish to do so may refer to sys/stat.h for their
 definitions.</p>
+
 </td>
         </tr>
     <tr id="MODE_TYPE_BLOCK_DEVICE">
@@ -3335,7 +3504,8 @@ definitions.</p>
                     <code>24576</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MODE_TYPE_DIRECTORY">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=316">MODE_TYPE_DIRECTORY</a></td>
@@ -3343,7 +3513,8 @@ definitions.</p>
                     <code>16384</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MODE_TYPE_FILE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=318">MODE_TYPE_FILE</a></td>
@@ -3351,7 +3522,8 @@ definitions.</p>
                     <code>32768</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MODE_TYPE_MASK">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=315">MODE_TYPE_MASK</a></td>
@@ -3362,6 +3534,7 @@ definitions.</p>
             <td><p>Bits indicating node type. The canonical mechanism to check
 for a node type is to take 'mode', bitwise AND it with the
 <code>MODE_TYPE_MASK</code>, and check exact equality against a mode type.</p>
+
 </td>
         </tr>
     <tr id="MODE_TYPE_SERVICE">
@@ -3370,7 +3543,8 @@ for a node type is to take 'mode', bitwise AND it with the
                     <code>65536</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MODE_TYPE_SOCKET">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=319">MODE_TYPE_SOCKET</a></td>
@@ -3378,7 +3552,8 @@ for a node type is to take 'mode', bitwise AND it with the
                     <code>49152</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MOUNT_CREATE_FLAG_REPLACE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=832">MOUNT_CREATE_FLAG_REPLACE</a></td>
@@ -3386,7 +3561,8 @@ for a node type is to take 'mode', bitwise AND it with the
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="NODE_ATTRIBUTE_FLAG_CREATION_TIME">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=352">NODE_ATTRIBUTE_FLAG_CREATION_TIME</a></td>
@@ -3396,6 +3572,7 @@ for a node type is to take 'mode', bitwise AND it with the
                 <td><code>uint32</code></td>
             <td><p>The fields of 'attributes' which are used to update the Node are indicated
 by the 'flags' argument.</p>
+
 </td>
         </tr>
     <tr id="NODE_ATTRIBUTE_FLAG_MODIFICATION_TIME">
@@ -3404,7 +3581,8 @@ by the 'flags' argument.</p>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=153">OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE</a></td>
@@ -3414,6 +3592,7 @@ by the 'flags' argument.</p>
                 <td><code>uint32</code></td>
             <td><p>Binary OR of <code>OPEN_FLAG_DIRECTORY</code>, OPEN_FLAG_NOT_DIRECTORY, OPEN_FLAG_DESCRIBE, and
 <code>OPEN_FLAG_NODE_REFERENCE</code>. Flags used when opening a node reference must fall within this mask.</p>
+
 </td>
         </tr>
     <tr id="OPEN_FLAG_APPEND">
@@ -3423,6 +3602,7 @@ by the 'flags' argument.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Seek to the end of the object before all writes.</p>
+
 </td>
         </tr>
     <tr id="OPEN_FLAG_CREATE">
@@ -3432,6 +3612,7 @@ by the 'flags' argument.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Create the object if it doesn't exist.</p>
+
 </td>
         </tr>
     <tr id="OPEN_FLAG_CREATE_IF_ABSENT">
@@ -3441,6 +3622,7 @@ by the 'flags' argument.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>(with Create) Fail if the object already exists.</p>
+
 </td>
         </tr>
     <tr id="OPEN_FLAG_DESCRIBE">
@@ -3451,6 +3633,7 @@ by the 'flags' argument.</p>
                 <td><code>uint32</code></td>
             <td><p>Requests that an &quot;OnOpen&quot; event is sent to the interface request.
 The event will contain a non-null NodeInfo if the open/clone is successful.</p>
+
 </td>
         </tr>
     <tr id="OPEN_FLAG_DIRECTORY">
@@ -3461,6 +3644,7 @@ The event will contain a non-null NodeInfo if the open/clone is successful.</p>
                 <td><code>uint32</code></td>
             <td><p>Assert that the object to be opened is a directory.
 Return an error if the target object is not a directory.</p>
+
 </td>
         </tr>
     <tr id="OPEN_FLAG_NODE_REFERENCE">
@@ -3481,6 +3665,7 @@ any permission flags.
 The resulting node allows a limited set of operations: <code>GetAttr</code>, <code>Clone</code>, <code>Close</code>, <code>Describe</code>,
 and, if the node is a file, these extra operations: <code>GetFlags</code>, <code>SetFlags</code>.</li>
 </ul>
+
 </td>
         </tr>
     <tr id="OPEN_FLAG_NOT_DIRECTORY">
@@ -3491,6 +3676,7 @@ and, if the node is a file, these extra operations: <code>GetFlags</code>, <code
                 <td><code>uint32</code></td>
             <td><p>Assert that the object to be opened is not a directory.
 Return an error if the target object is a directory.</p>
+
 </td>
         </tr>
     <tr id="OPEN_FLAG_NO_REMOTE">
@@ -3500,6 +3686,7 @@ Return an error if the target object is a directory.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>If the object is a mount point, open the local directory.</p>
+
 </td>
         </tr>
     <tr id="OPEN_FLAG_POSIX">
@@ -3512,6 +3699,7 @@ Return an error if the target object is a directory.</p>
 This flag implies OPEN_FLAG_POSIX_WRITABLE and OPEN_FLAG_POSIX_EXECUTABLE.</p>
 <p>Use of this flag is being deprecated, and should be replaced with a combination of
 OPEN_FLAG_POSIX_WRITABLE and/or OPEN_FLAG_POSIX_EXECUTABLE.</p>
+
 </td>
         </tr>
     <tr id="OPEN_FLAG_POSIX_EXECUTABLE">
@@ -3535,6 +3723,7 @@ access denied error if requested rights exceeds the rights attached to the curre
 may be ignored by the server, and is not forwarded downstream. This is an implementation detail,
 necessary to enforce hierarchical permissions across mount points, and should have no effect
 on the expected behavior for clients.</p>
+
 </td>
         </tr>
     <tr id="OPEN_FLAG_POSIX_WRITABLE">
@@ -3558,6 +3747,7 @@ access denied error if requested rights exceeds the rights attached to the curre
 may be ignored by the server, and is not forwarded downstream. This is an implementation detail,
 necessary to enforce hierarchical permissions across mount points, and should have no effect
 on the expected behavior for clients.</p>
+
 </td>
         </tr>
     <tr id="OPEN_FLAG_TRUNCATE">
@@ -3567,6 +3757,7 @@ on the expected behavior for clients.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Truncate the object before usage.</p>
+
 </td>
         </tr>
     <tr id="OPEN_RIGHT_ADMIN">
@@ -3576,6 +3767,7 @@ on the expected behavior for clients.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Connection can mount/umount filesystem.</p>
+
 </td>
         </tr>
     <tr id="OPEN_RIGHT_EXECUTABLE">
@@ -3585,6 +3777,7 @@ on the expected behavior for clients.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Connection can map target object executable.</p>
+
 </td>
         </tr>
     <tr id="OPEN_RIGHT_READABLE">
@@ -3594,6 +3787,7 @@ on the expected behavior for clients.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Can read from target object.</p>
+
 </td>
         </tr>
     <tr id="OPEN_RIGHT_WRITABLE">
@@ -3603,6 +3797,7 @@ on the expected behavior for clients.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Can write to target object.</p>
+
 </td>
         </tr>
     <tr id="VMO_FLAG_EXACT">
@@ -3614,6 +3809,7 @@ on the expected behavior for clients.</p>
             <td><p>Require an exact (non-cloned) handle to the underlying VMO.
 The request should fail if a handle to the exact VMO is not returned.
 May not be supplied with <code>VMO_FLAG_PRIVATE</code>.</p>
+
 </td>
         </tr>
     <tr id="VMO_FLAG_EXEC">
@@ -3623,6 +3819,7 @@ May not be supplied with <code>VMO_FLAG_PRIVATE</code>.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Requests that the VMO be executable.</p>
+
 </td>
         </tr>
     <tr id="VMO_FLAG_PRIVATE">
@@ -3634,6 +3831,7 @@ May not be supplied with <code>VMO_FLAG_PRIVATE</code>.</p>
             <td><p>Require a copy-on-write clone of the underlying VMO.
 The request should fail if the VMO is not cloned.
 May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
+
 </td>
         </tr>
     <tr id="VMO_FLAG_READ">
@@ -3643,6 +3841,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Requests that the VMO be readable.</p>
+
 </td>
         </tr>
     <tr id="VMO_FLAG_WRITE">
@@ -3652,6 +3851,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Requests that the VMO be writable.</p>
+
 </td>
         </tr>
     <tr id="WATCH_EVENT_ADDED">
@@ -3661,6 +3861,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>Indicates a node has been created (either new or moved) into a directory.</p>
+
 </td>
         </tr>
     <tr id="WATCH_EVENT_DELETED">
@@ -3670,6 +3871,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>Indicates the directory being watched has been deleted.</p>
+
 </td>
         </tr>
     <tr id="WATCH_EVENT_EXISTING">
@@ -3679,6 +3881,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>Identifies a node already existed in the directory when watching started.</p>
+
 </td>
         </tr>
     <tr id="WATCH_EVENT_IDLE">
@@ -3688,6 +3891,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>Identifies that no more <code>WATCH_EVENT_EXISTING</code> events will be sent.</p>
+
 </td>
         </tr>
     <tr id="WATCH_EVENT_REMOVED">
@@ -3697,6 +3901,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>Identifies a node has been removed (either deleted or moved) from the directory.</p>
+
 </td>
         </tr>
     <tr id="WATCH_MASK_ADDED">
@@ -3706,6 +3911,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Used by <code>Directory.Watch</code>. Requests transmission of <code>WATCH_EVENT_ADDED</code>.</p>
+
 </td>
         </tr>
     <tr id="WATCH_MASK_ALL">
@@ -3715,6 +3921,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Used by <code>Directory.Watch</code>. Requests transmission of all watcher events.</p>
+
 </td>
         </tr>
     <tr id="WATCH_MASK_DELETED">
@@ -3724,6 +3931,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Used by <code>Directory.Watch</code>. Requests transmission of <code>WATCH_EVENT_DELETED</code>.</p>
+
 </td>
         </tr>
     <tr id="WATCH_MASK_EXISTING">
@@ -3733,6 +3941,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Used by <code>Directory.Watch</code>. Requests transmission of <code>WATCH_EVENT_EXISTING</code>.</p>
+
 </td>
         </tr>
     <tr id="WATCH_MASK_IDLE">
@@ -3742,6 +3951,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Used by <code>Directory.Watch</code>. Requests transmission of <code>WATCH_EVENT_IDLE</code>.</p>
+
 </td>
         </tr>
     <tr id="WATCH_MASK_REMOVED">
@@ -3751,6 +3961,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Used by <code>Directory.Watch</code>. Requests transmission of <code>WATCH_EVENT_REMOVED</code>.</p>
+
 </td>
         </tr>
     

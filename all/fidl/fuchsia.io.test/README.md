@@ -5,15 +5,18 @@
 # fuchsia.io.test
 
 
+
 ## **PROTOCOLS**
 
 ## Io1Harness {#Io1Harness}
 *Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=95)*
 
 
+
 ### GetConfig {#Io1Harness.GetConfig}
 
 <p>Returns the list of properties of the filesystem.</p>
+
 
 #### Request {#Io1Harness.GetConfig_Request}
 <table>
@@ -38,6 +41,7 @@
 used for the test case. The root directory that is served (returned via
 <code>directory_request</code>) will have the equivalent contents, served with the
 given <code>flags</code>.</p>
+
 
 #### Request {#Io1Harness.GetDirectory_Request}
 <table>
@@ -78,6 +82,7 @@ request to the remote.</p>
 <p>TODO(fxbug.dev/33880): Add suppport for remote directories to
 GetDirectory and then delete this method.</p>
 
+
 #### Request {#Io1Harness.GetDirectoryWithRemoteDirectory_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -113,6 +118,7 @@ TODO(fxbug.dev/46082): Add separate io2 test harness api once we come up with a
 good enough set of functions that we have enough flexibility to create
 variable directory structures to with explicit permission settings for tests.</p>
 
+
 ### GetEmptyDirectory {#Io2Harness.GetEmptyDirectory}
 
 <p>Prepares a test case with an empty directory. The directory metadata
@@ -129,6 +135,7 @@ and directory entires should be read-only.</p>
  * &lt;a class='link' href='../fuchsia.io2/'&gt;fuchsia.io2&lt;/a&gt;/&lt;a class='link' href='../fuchsia.io2/#Rights.GET_ATTRIBUTES'&gt;Rights.GET_ATTRIBUTES&lt;/a&gt;.
  * &lt;a class='link' href='../fuchsia.io2/'&gt;fuchsia.io2&lt;/a&gt;/&lt;a class='link' href='../fuchsia.io2/#Rights.UPDATE_ATTRIBUTES'&gt;Rights.UPDATE_ATTRIBUTES&lt;/a&gt;.
 </code></pre>
+
 
 #### Request {#Io2Harness.GetEmptyDirectory_Request}
 <table>
@@ -159,6 +166,7 @@ and directory entires should be read-only.</p>
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Directory.name">
@@ -168,6 +176,7 @@ and directory entires should be read-only.</p>
                 <code>string</code>
             </td>
             <td><p>Name not required for root directory.</p>
+
 </td>
         </tr><tr id="Directory.entries">
             <td>2</td>
@@ -176,6 +185,7 @@ and directory entires should be read-only.</p>
                 <code>vector&lt;<a class='link' href='#DirectoryEntry'>DirectoryEntry</a>&gt;</code>
             </td>
             <td><p>Nullable to sidestep recursion rules. Don't actually supply nulls.</p>
+
 </td>
         </tr></table>
 
@@ -183,6 +193,7 @@ and directory entires should be read-only.</p>
 
 
 *Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=78)*
+
 
 
 
@@ -194,14 +205,16 @@ and directory entires should be read-only.</p>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="File.contents">
             <td>2</td>
             <td><code>contents</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Io1Config  {#Io1Config data-text="Io1Config"}
@@ -230,6 +243,7 @@ to true informs the test suites that files hosted by this harness do not
 support mutation.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Io1Config.immutable_file">
@@ -239,6 +253,7 @@ support mutation.</p>
                 <code>bool</code>
             </td>
             <td><p>Files are read-only.</p>
+
 </td>
         </tr><tr id="Io1Config.immutable_dir">
             <td>2</td>
@@ -247,6 +262,7 @@ support mutation.</p>
                 <code>bool</code>
             </td>
             <td><p>Directories are read-only.</p>
+
 </td>
         </tr><tr id="Io1Config.no_exec">
             <td>3</td>
@@ -255,6 +271,7 @@ support mutation.</p>
                 <code>bool</code>
             </td>
             <td><p>The exec right is not supported.</p>
+
 </td>
         </tr><tr id="Io1Config.no_vmofile">
             <td>4</td>
@@ -263,6 +280,7 @@ support mutation.</p>
                 <code>bool</code>
             </td>
             <td><p>Vmofiles are not supported.</p>
+
 </td>
         </tr><tr id="Io1Config.no_remote_dir">
             <td>5</td>
@@ -271,6 +289,7 @@ support mutation.</p>
                 <code>bool</code>
             </td>
             <td><p>Remote directories are not supported.</p>
+
 </td>
         </tr><tr id="Io1Config.no_admin">
             <td>6</td>
@@ -279,6 +298,7 @@ support mutation.</p>
                 <code>bool</code>
             </td>
             <td><p>The admin right is not supported.</p>
+
 </td>
         </tr><tr id="Io1Config.no_get_buffer">
             <td>7</td>
@@ -287,6 +307,7 @@ support mutation.</p>
                 <code>bool</code>
             </td>
             <td><p>The GetBuffer method is not supported.</p>
+
 </td>
         </tr><tr id="Io1Config.no_rename">
             <td>8</td>
@@ -295,6 +316,7 @@ support mutation.</p>
                 <code>bool</code>
             </td>
             <td><p>The Rename method is not supported.</p>
+
 </td>
         </tr><tr id="Io1Config.no_link">
             <td>9</td>
@@ -303,6 +325,7 @@ support mutation.</p>
                 <code>bool</code>
             </td>
             <td><p>The Link and Unlink methods are not supported.</p>
+
 </td>
         </tr><tr id="Io1Config.no_set_attr">
             <td>10</td>
@@ -311,6 +334,7 @@ support mutation.</p>
                 <code>bool</code>
             </td>
             <td><p>The SetAttr method is not supported.</p>
+
 </td>
         </tr></table>
 
@@ -318,6 +342,7 @@ support mutation.</p>
 
 
 *Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=83)*
+
 
 
 
@@ -329,14 +354,16 @@ support mutation.</p>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="VmoFile.buffer">
             <td>2</td>
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -347,25 +374,29 @@ support mutation.</p>
 *Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=88)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DirectoryEntry.directory">
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#Directory'>Directory</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DirectoryEntry.file">
             <td><code>file</code></td>
             <td>
                 <code><a class='link' href='#File'>File</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DirectoryEntry.vmo_file">
             <td><code>vmo_file</code></td>
             <td>
                 <code><a class='link' href='#VmoFile'>VmoFile</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

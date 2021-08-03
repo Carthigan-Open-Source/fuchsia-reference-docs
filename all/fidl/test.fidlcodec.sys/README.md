@@ -5,13 +5,16 @@
 # test.fidlcodec.sys
 
 
+
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=56)*
 
 
+
 ### Detach {#ComponentController.Detach}
+
 
 
 #### Request {#ComponentController.Detach_Request}
@@ -22,6 +25,7 @@
 
 
 ### Kill {#ComponentController.Kill}
+
 
 
 #### Request {#ComponentController.Kill_Request}
@@ -36,12 +40,14 @@
 
 
 
+
 #### Response {#ComponentController.OnDirectoryReady_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### OnTerminated {#ComponentController.OnTerminated}
+
 
 
 
@@ -65,7 +71,9 @@
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=141)*
 
 
+
 ### CreateNestedEnvironment {#Environment.CreateNestedEnvironment}
+
 
 
 #### Request {#Environment.CreateNestedEnvironment_Request}
@@ -103,6 +111,7 @@
 ### GetDirectory {#Environment.GetDirectory}
 
 
+
 #### Request {#Environment.GetDirectory_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -118,6 +127,7 @@
 ### GetLauncher {#Environment.GetLauncher}
 
 
+
 #### Request {#Environment.GetLauncher_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -131,6 +141,7 @@
 
 
 ### GetServices {#Environment.GetServices}
+
 
 
 #### Request {#Environment.GetServices_Request}
@@ -149,7 +160,9 @@
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=98)*
 
 
+
 ### Detach {#EnvironmentController.Detach}
+
 
 
 #### Request {#EnvironmentController.Detach_Request}
@@ -160,6 +173,7 @@
 
 
 ### Kill {#EnvironmentController.Kill}
+
 
 
 #### Request {#EnvironmentController.Kill_Request}
@@ -178,6 +192,7 @@
 
 
 
+
 #### Response {#EnvironmentController.OnCreated_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -187,7 +202,9 @@
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=210)*
 
 
+
 ### GetJob {#JobProvider.GetJob}
+
 
 
 #### Request {#JobProvider.GetJob_Request}
@@ -210,7 +227,9 @@
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=288)*
 
 
+
 ### CreateComponent {#Launcher.CreateComponent}
+
 
 
 #### Request {#Launcher.CreateComponent_Request}
@@ -234,7 +253,9 @@
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=307)*
 
 
+
 ### LoadUrl {#Loader.LoadUrl}
+
 
 
 #### Request {#Loader.LoadUrl_Request}
@@ -262,7 +283,9 @@
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=397)*
 
 
+
 ### ConnectToService {#Provider.ConnectToService}
+
 
 
 #### Request {#Provider.ConnectToService_Request}
@@ -286,7 +309,9 @@
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=372)*
 
 
+
 ### StartComponent {#Runner.StartComponent}
+
 
 
 #### Request {#Runner.StartComponent_Request}
@@ -326,6 +351,7 @@ data. <code>fuchsia.mem.Buffer</code> is a standard struct that aggregate the VM
 and its size.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Buffer.vmo">
             <td><code>vmo</code></td>
@@ -333,6 +359,7 @@ and its size.</p>
                 <code>handle&lt;vmo&gt;</code>
             </td>
             <td><p>The vmo.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Buffer.size">
@@ -342,6 +369,7 @@ and its size.</p>
             </td>
             <td><p>The size of the data in the vmo in bytes. This size must be smaller
 than the physical size of the vmo.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -352,34 +380,39 @@ than the physical size of the vmo.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnvironmentOptions.inherit_parent_services">
             <td><code>inherit_parent_services</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="EnvironmentOptions.allow_parent_runners">
             <td><code>allow_parent_runners</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="EnvironmentOptions.kill_on_oom">
             <td><code>kill_on_oom</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="EnvironmentOptions.delete_storage_on_death">
             <td><code>delete_storage_on_death</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -389,48 +422,55 @@ than the physical size of the vmo.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FileDescriptor.type0">
             <td><code>type0</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="FileDescriptor.type1">
             <td><code>type1</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="FileDescriptor.type2">
             <td><code>type2</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="FileDescriptor.handle0">
             <td><code>handle0</code></td>
             <td>
                 <code>handle&lt;handle&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="FileDescriptor.handle1">
             <td><code>handle1</code></td>
             <td>
                 <code>handle&lt;handle&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="FileDescriptor.handle2">
             <td><code>handle2</code></td>
             <td>
                 <code>handle&lt;handle&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -440,20 +480,23 @@ than the physical size of the vmo.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlatNamespace.paths">
             <td><code>paths</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="FlatNamespace.directories">
             <td><code>directories</code></td>
             <td>
                 <code>vector&lt;channel&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -463,55 +506,63 @@ than the physical size of the vmo.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LaunchInfo.url">
             <td><code>url</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="LaunchInfo.arguments">
             <td><code>arguments</code></td>
             <td>
                 <code>vector&lt;string&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="LaunchInfo.out">
             <td><code>out</code></td>
             <td>
                 <code><a class='link' href='#FileDescriptor'>FileDescriptor</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="LaunchInfo.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FileDescriptor'>FileDescriptor</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="LaunchInfo.directory_request">
             <td><code>directory_request</code></td>
             <td>
                 <code>handle&lt;channel&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="LaunchInfo.flat_namespace">
             <td><code>flat_namespace</code></td>
             <td>
                 <code><a class='link' href='#FlatNamespace'>FlatNamespace</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="LaunchInfo.additional_services">
             <td><code>additional_services</code></td>
             <td>
                 <code><a class='link' href='#ServiceList'>ServiceList</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -521,27 +572,31 @@ than the physical size of the vmo.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Package.data">
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='#Buffer'>Buffer</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Package.directory">
             <td><code>directory</code></td>
             <td>
                 <code>handle&lt;channel&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Package.resolved_url">
             <td><code>resolved_url</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -551,20 +606,23 @@ than the physical size of the vmo.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProgramMetadata.key">
             <td><code>key</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ProgramMetadata.value">
             <td><code>value</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -574,27 +632,31 @@ than the physical size of the vmo.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceList.names">
             <td><code>names</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ServiceList.provider">
             <td><code>provider</code></td>
             <td>
                 <code><a class='link' href='#Provider'>Provider</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ServiceList.host_directory">
             <td><code>host_directory</code></td>
             <td>
                 <code>handle&lt;channel&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -604,27 +666,31 @@ than the physical size of the vmo.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartupInfo.launch_info">
             <td><code>launch_info</code></td>
             <td>
                 <code><a class='link' href='#LaunchInfo'>LaunchInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StartupInfo.flat_namespace">
             <td><code>flat_namespace</code></td>
             <td>
                 <code><a class='link' href='#FlatNamespace'>FlatNamespace</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StartupInfo.program_metadata">
             <td><code>program_metadata</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ProgramMetadata'>ProgramMetadata</a>&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -640,43 +706,53 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TerminationReason.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TerminationReason.EXITED">
             <td><code>EXITED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TerminationReason.URL_INVALID">
             <td><code>URL_INVALID</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TerminationReason.PACKAGE_NOT_FOUND">
             <td><code>PACKAGE_NOT_FOUND</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TerminationReason.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TerminationReason.PROCESS_CREATION_ERROR">
             <td><code>PROCESS_CREATION_ERROR</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TerminationReason.RUNNER_FAILED">
             <td><code>RUNNER_FAILED</code></td>
             <td><code>6</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TerminationReason.RUNNER_TERMINATED">
             <td><code>RUNNER_TERMINATED</code></td>
             <td><code>7</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TerminationReason.UNSUPPORTED">
             <td><code>UNSUPPORTED</code></td>
             <td><code>8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -696,7 +772,8 @@ Type: <code>uint32</code>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

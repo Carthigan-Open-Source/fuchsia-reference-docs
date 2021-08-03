@@ -5,13 +5,16 @@
 # test.component.mockrunner
 
 
+
 ## **PROTOCOLS**
 
 ## MockComponent {#MockComponent}
 *Defined in [test.component.mockrunner/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/fidl/runner.fidl;l=15)*
 
 
+
 ### ConnectToService {#MockComponent.ConnectToService}
+
 
 
 #### Request {#MockComponent.ConnectToService_Request}
@@ -34,6 +37,7 @@
 ### GetProgramMetadata {#MockComponent.GetProgramMetadata}
 
 
+
 #### Request {#MockComponent.GetProgramMetadata_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -53,6 +57,7 @@
 ### Kill {#MockComponent.Kill}
 
 
+
 #### Request {#MockComponent.Kill_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -66,6 +71,7 @@
 
 
 ### PublishService {#MockComponent.PublishService}
+
 
 
 #### Request {#MockComponent.PublishService_Request}
@@ -87,6 +93,7 @@
 ### SetServiceDirectory {#MockComponent.SetServiceDirectory}
 
 
+
 #### Request {#MockComponent.SetServiceDirectory_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -103,7 +110,9 @@
 *Defined in [test.component.mockrunner/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/fidl/runner.fidl;l=42)*
 
 
+
 ### ConnectToComponent {#MockRunner.ConnectToComponent}
+
 
 
 #### Request {#MockRunner.ConnectToComponent_Request}
@@ -126,6 +135,7 @@
 ### Crash {#MockRunner.Crash}
 
 
+
 #### Request {#MockRunner.Crash_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -134,6 +144,7 @@
 
 
 ### OnComponentCreated {#MockRunner.OnComponentCreated}
+
 
 
 
@@ -153,6 +164,7 @@
 
 
 
+
 #### Response {#MockRunner.OnComponentKilled_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -167,7 +179,9 @@
 *Defined in [test.component.mockrunner/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/fidl/runner.fidl;l=62)*
 
 
+
 ### Register {#MockRunnerRegistry.Register}
+
 
 
 #### Request {#MockRunnerRegistry.Register_Request}
@@ -191,20 +205,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ComponentInfo.unique_id">
             <td><code>unique_id</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ComponentInfo.url">
             <td><code>url</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

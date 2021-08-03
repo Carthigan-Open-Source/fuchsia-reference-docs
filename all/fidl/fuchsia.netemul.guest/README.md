@@ -5,16 +5,19 @@
 # fuchsia.netemul.guest
 
 
+
 ## **PROTOCOLS**
 
 ## CommandListener {#CommandListener}
 *Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=31)*
 
 
+
 ### OnStarted {#CommandListener.OnStarted}
 
 <p>Signal to a client that is attempting to exec inside of a guest whether
 or not the subprocess was successfully started.</p>
+
 
 
 
@@ -31,6 +34,7 @@ or not the subprocess was successfully started.</p>
 ### OnTerminated {#CommandListener.OnTerminated}
 
 <p>Signal to a client that the Exec request has completed.</p>
+
 
 
 
@@ -54,11 +58,13 @@ or not the subprocess was successfully started.</p>
 
 <p>Enables discovery of guest VM's for control in tests.</p>
 
+
 ### GetGuest {#GuestDiscovery.GetGuest}
 
 <p>Finds the guest VM specified by realm name/guest name pair and connects to it to enable
 file transfers and execution of commands.  If <code>realm_name</code> is null, <code>DEFAULT_REALM</code> is
 used instead.</p>
+
 
 #### Request {#GuestDiscovery.GetGuest_Request}
 <table>
@@ -86,10 +92,12 @@ used instead.</p>
 *Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=45)*
 
 
+
 ### ExecuteCommand {#GuestInteraction.ExecuteCommand}
 
 <p>Execute command on the guest under test and return the resulting output,
 error, and return code.</p>
+
 
 #### Request {#GuestInteraction.ExecuteCommand_Request}
 <table>
@@ -133,6 +141,7 @@ error, and return code.</p>
 <p>Pull a file from the guest under test and copy it to the specified
 location on the Fuchsia host.</p>
 
+
 #### Request {#GuestInteraction.GetFile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -163,6 +172,7 @@ location on the Fuchsia host.</p>
 
 <p>Take a local file from the Fuchsia host and transfer it to a destination
 location on the guest under test.</p>
+
 
 #### Request {#GuestInteraction.PutFile_Request}
 <table>
@@ -200,20 +210,23 @@ location on the guest under test.</p>
 <p>Represents a key/value pair to be injected into an environment where a command is executed.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnvironmentVariable.key">
             <td><code>key</code></td>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="EnvironmentVariable.value">
             <td><code>value</code></td>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -235,7 +248,8 @@ location on the guest under test.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=10">DEFAULT_REALM</a></td>
             <td><code>gis_default</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="GUEST_INTERACTION_MAX_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=9">GUEST_INTERACTION_MAX_LENGTH</a></td>
@@ -243,7 +257,8 @@ location on the guest under test.</p>
                     <code>1024</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

@@ -5,13 +5,16 @@
 # fuchsia.starnix.developer
 
 
+
 ## **PROTOCOLS**
 
 ## Manager {#Manager}
 *Defined in [fuchsia.starnix.developer/developer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.developer/developer.fidl;l=22)*
 
 
+
 ### Start {#Manager.Start}
+
 
 
 #### Request {#Manager.Start_Request}
@@ -31,6 +34,7 @@
     </table>
 
 ### StartShell {#Manager.StartShell}
+
 
 
 #### Request {#Manager.StartShell_Request}
@@ -54,7 +58,9 @@
 *Defined in [fuchsia.starnix.developer/developer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.developer/developer.fidl;l=15)*
 
 
+
 ### OnTerminated {#ShellController.OnTerminated}
+
 
 
 
@@ -86,6 +92,7 @@
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ShellParams.stdin">
@@ -94,21 +101,24 @@
             <td>
                 <code>handle&lt;socket&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ShellParams.stdout">
             <td>2</td>
             <td><code>stdout</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ShellParams.stderr">
             <td>3</td>
             <td><code>stderr</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

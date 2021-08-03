@@ -5,6 +5,7 @@
 # fuchsia.ui.gfx
 
 
+
 ## **PROTOCOLS**
 
 ## PoseBufferProvider {#PoseBufferProvider}
@@ -12,11 +13,13 @@
 
 <p>A minimal fidl interface to allow sourcing the contents of a PoseBuffer from another service.</p>
 
+
 ### SetPoseBuffer {#PoseBufferProvider.SetPoseBuffer}
 
 <p>Sets the PoseBuffer and the parameters PoseBufferProvider will use to fill that PoseBuffer.
 Setting this when it is already set will replace the previously set parameters with the new
 parameters, which will release the provider's reference to the buffer.</p>
+
 
 #### Request {#PoseBufferProvider.SetPoseBuffer_Request}
 <table>
@@ -49,7 +52,9 @@ parameters, which will release the provider's reference to the buffer.</p>
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=406)*
 
 
+
 ### OnData {#SnapshotCallbackDEPRECATED.OnData}
+
 
 
 #### Request {#SnapshotCallbackDEPRECATED.OnData_Request}
@@ -82,20 +87,23 @@ The child node is first removed from its existing parent, as if DetachCmd
 was applied first.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddChildCmd.node_id">
             <td><code>node_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AddChildCmd.child_id">
             <td><code>child_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -113,20 +121,23 @@ detached.</li>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddLayerCmd.layer_stack_id">
             <td><code>layer_stack_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AddLayerCmd.layer_id">
             <td><code>layer_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -139,20 +150,23 @@ Adds the light specified by <code>light_id</code> specified by <code>light_id</c
 identified by <code>scene_id</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddLightCmd.scene_id">
             <td><code>scene_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AddLightCmd.light_id">
             <td><code>light_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -177,20 +191,23 @@ The part node is first removed from its existing parent, as if DetachCmd
 was applied first.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddPartCmd.node_id">
             <td><code>node_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AddPartCmd.part_id">
             <td><code>part_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -206,13 +223,15 @@ in all directions.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AmbientLightArgs.dummy">
             <td><code>dummy</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
         </tr>
 </table>
@@ -222,76 +241,87 @@ in all directions.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BindMeshBuffersCmd.mesh_id">
             <td><code>mesh_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BindMeshBuffersCmd.index_buffer_id">
             <td><code>index_buffer_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BindMeshBuffersCmd.index_format">
             <td><code>index_format</code></td>
             <td>
                 <code><a class='link' href='#MeshIndexFormat'>MeshIndexFormat</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BindMeshBuffersCmd.index_offset">
             <td><code>index_offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BindMeshBuffersCmd.index_count">
             <td><code>index_count</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BindMeshBuffersCmd.vertex_buffer_id">
             <td><code>vertex_buffer_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BindMeshBuffersCmd.vertex_format">
             <td><code>vertex_format</code></td>
             <td>
                 <code><a class='link' href='#MeshVertexFormat'>MeshVertexFormat</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BindMeshBuffersCmd.vertex_offset">
             <td><code>vertex_offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BindMeshBuffersCmd.vertex_count">
             <td><code>vertex_count</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BindMeshBuffersCmd.bounding_box">
             <td><code>bounding_box</code></td>
             <td>
                 <code><a class='link' href='#BoundingBox'>BoundingBox</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -308,20 +338,23 @@ Note that a zero-volume, zero-area bounding box (e.g., a point like
 (0,0,0)-(0,0,0), or a line like (0,0,0)-(1,0,0)) is thus not empty.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BoundingBox.min">
             <td><code>min</code></td>
             <td>
                 <code><a class='link' href='#vec3'>vec3</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BoundingBox.max">
             <td><code>max</code></td>
             <td>
                 <code><a class='link' href='#vec3'>vec3</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -332,27 +365,31 @@ Note that a zero-volume, zero-area bounding box (e.g., a point like
 <p>A buffer mapped to a range of <code>Memory</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferArgs.memory_id">
             <td><code>memory_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferArgs.memory_offset">
             <td><code>memory_offset</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BufferArgs.num_bytes">
             <td><code>num_bytes</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -370,13 +407,15 @@ achieved by setting a Renderer to use the camera.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CameraArgs.scene_id">
             <td><code>scene_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -386,13 +425,15 @@ achieved by setting a Renderer to use the camera.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CircleArgs.radius">
             <td><code>radius</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -408,13 +449,15 @@ achieved by setting a Renderer to use the camera.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ClipNodeArgs.unused">
             <td><code>unused</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
         </tr>
 </table>
@@ -424,27 +467,31 @@ achieved by setting a Renderer to use the camera.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorRgb.red">
             <td><code>red</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ColorRgb.green">
             <td><code>green</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ColorRgb.blue">
             <td><code>blue</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -458,20 +505,23 @@ an animation or expression.  In the latter case, the value produced by the
 resource must be a ColorRgb, and <code>value</code> is ignored.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorRgbValue.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#ColorRgb'>ColorRgb</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ColorRgbValue.variable_id">
             <td><code>variable_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -482,34 +532,39 @@ resource must be a ColorRgb, and <code>value</code> is ignored.</p>
 <p>sRGB color space and nonlinear transfer function.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorRgba.red">
             <td><code>red</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ColorRgba.green">
             <td><code>green</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ColorRgba.blue">
             <td><code>blue</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ColorRgba.alpha">
             <td><code>alpha</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -523,20 +578,23 @@ an animation or expression.  In the latter case, the value produced by the
 resource must be a ColorRgba, and <code>value</code> is ignored.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorRgbaValue.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#ColorRgba'>ColorRgba</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ColorRgbaValue.variable_id">
             <td><code>variable_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -548,13 +606,15 @@ resource must be a ColorRgba, and <code>value</code> is ignored.</p>
 attached <code>Display</code>, if any.  If no display is attached, nothing is rendered.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CompositorArgs.dummy">
             <td><code>dummy</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
         </tr>
 </table>
@@ -566,6 +626,7 @@ attached <code>Display</code>, if any.  If no display is attached, nothing is re
 it in a table so that it can be referenced by subsequent commands.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateResourceCmd.id">
             <td><code>id</code></td>
@@ -573,6 +634,7 @@ it in a table so that it can be referenced by subsequent commands.</p>
                 <code>uint32</code>
             </td>
             <td><p>An ID that is currently not used within the session.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="CreateResourceCmd.resource">
@@ -580,7 +642,8 @@ it in a table so that it can be referenced by subsequent commands.</p>
             <td>
                 <code><a class='link' href='#ResourceArgs'>ResourceArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -591,13 +654,15 @@ it in a table so that it can be referenced by subsequent commands.</p>
 <p>Detaches all of a node's children (but not its parts).</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DetachChildrenCmd.node_id">
             <td><code>node_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -617,13 +682,15 @@ For nodes, this command will detach a node from its parent, regardless of
 whether it is a part or a child of its parent.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DetachCmd.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -635,13 +702,15 @@ whether it is a part or a child of its parent.</p>
 to, if any.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DetachLightCmd.light_id">
             <td><code>light_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -652,13 +721,15 @@ to, if any.</p>
 <p>Detach all lights from the scene specified by <code>scene_id</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DetachLightsCmd.scene_id">
             <td><code>scene_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -678,13 +749,15 @@ primary direction.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DirectionalLightArgs.dummy">
             <td><code>dummy</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
         </tr>
 </table>
@@ -696,13 +769,15 @@ primary direction.</p>
 presented on a display.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisplayCompositorArgs.dummy">
             <td><code>dummy</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
         </tr>
 </table>
@@ -713,6 +788,7 @@ presented on a display.</p>
 <p>Provides information about a display.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisplayInfo.width_in_px">
             <td><code>width_in_px</code></td>
@@ -720,6 +796,7 @@ presented on a display.</p>
                 <code>uint32</code>
             </td>
             <td><p>The size of the display, in physical pixels.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="DisplayInfo.height_in_px">
@@ -727,7 +804,8 @@ presented on a display.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -745,13 +823,15 @@ presented on a display.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EntityNodeArgs.unused">
             <td><code>unused</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
         </tr>
 </table>
@@ -768,20 +848,23 @@ to an importer; collaborators may choose any out-of-band API they wish to do
 so.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExportResourceCmdDeprecated.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ExportResourceCmdDeprecated.token">
             <td><code>token</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -801,13 +884,15 @@ resource from this token allows everything attached to the <code>View</code> to 
 embedded in another clients <code>ViewHolder</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExportToken.value">
             <td><code>value</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -817,20 +902,23 @@ embedded in another clients <code>ViewHolder</code>.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FactoredTransform.translation">
             <td><code>translation</code></td>
             <td>
                 <code><a class='link' href='#vec3'>vec3</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="FactoredTransform.scale">
             <td><code>scale</code></td>
             <td>
                 <code><a class='link' href='#vec3'>vec3</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="FactoredTransform.anchor">
             <td><code>anchor</code></td>
@@ -838,6 +926,7 @@ embedded in another clients <code>ViewHolder</code>.</p>
                 <code><a class='link' href='#vec3'>vec3</a></code>
             </td>
             <td><p>Point around which rotation and scaling occur.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FactoredTransform.rotation">
@@ -845,7 +934,8 @@ embedded in another clients <code>ViewHolder</code>.</p>
             <td>
                 <code><a class='link' href='#Quaternion'>Quaternion</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -859,20 +949,23 @@ an animation or expression.  In the latter case, the value produced by the
 resource must be a float32, and <code>value</code> is ignored.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FloatValue.value">
             <td><code>value</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="FloatValue.variable_id">
             <td><code>variable_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -881,6 +974,7 @@ resource must be a float32, and <code>value</code> is ignored.</p>
 *Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=97)*
 
 <p>An image mapped to a range of a <code>Memory</code> resource.</p>
+<p><b>DEPRECATED </b></p>
 
 
 <table>
@@ -889,21 +983,24 @@ resource must be a float32, and <code>value</code> is ignored.</p>
             <td>
                 <code><a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#ImageInfo'>ImageInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ImageArgs.memory_id">
             <td><code>memory_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ImageArgs.memory_offset">
             <td><code>memory_offset</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -912,6 +1009,7 @@ resource must be a float32, and <code>value</code> is ignored.</p>
 *Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=106)*
 
 <p>An image mapped to a range of a <code>Memory</code> resource.</p>
+<p><b>DEPRECATED </b></p>
 
 
 <table>
@@ -920,14 +1018,16 @@ resource must be a float32, and <code>value</code> is ignored.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ImageArgs2.height">
             <td><code>height</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ImageArgs2.buffer_collection_id">
             <td><code>buffer_collection_id</code></td>
@@ -940,6 +1040,7 @@ buffer collection should be registered on the same <code>Session</code> with
 Once the buffers are allocated successfully (e.g. after calling
 <code>WaitForBuffersAllocated</code>), the collection's id can be used to create
 the image resource.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageArgs2.buffer_collection_index">
@@ -948,6 +1049,7 @@ the image resource.</p>
                 <code>uint32</code>
             </td>
             <td><p>The index of the VMO from the <code>BufferCollection</code> that backs this image.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -959,20 +1061,23 @@ the image resource.</p>
 <p>An image that is backed by a <code>BufferCollection</code> registered with <code>Allocator</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageArgs3.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ImageArgs3.height">
             <td><code>height</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ImageArgs3.import_token">
             <td><code>import_token</code></td>
@@ -983,6 +1088,7 @@ the image resource.</p>
 <code>import_token</code> should be the other end of a BufferCollectionExportToken that is
 successfully registered. All clients of the specified BufferCollection must have set
 their constraints and buffers should be allocated before calling.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageArgs3.buffer_collection_index">
@@ -991,6 +1097,7 @@ their constraints and buffers should be allocated before calling.</p>
                 <code>uint32</code>
             </td>
             <td><p>The index of the VMO from the <code>BufferCollection</code> that backs this image.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1002,13 +1109,15 @@ their constraints and buffers should be allocated before calling.</p>
 <p><code>ImagePipe2</code> is a <code>Resource</code> that can be used as a <code>Texture</code> for a <code>Material</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImagePipe2Args.image_pipe_request">
             <td><code>image_pipe_request</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#ImagePipe2'>ImagePipe2</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1018,13 +1127,15 @@ their constraints and buffers should be allocated before calling.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImagePipeArgs.image_pipe_request">
             <td><code>image_pipe_request</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#ImagePipe'>ImagePipe</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1036,13 +1147,15 @@ their constraints and buffers should be allocated before calling.</p>
 presented on an image-pipe.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImagePipeCompositorArgs.target">
             <td><code>target</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#ImagePipe'>ImagePipe</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1068,27 +1181,31 @@ SessionListener when we know that the link will never be made (e.g. if the
 peer of the import token is destroyed).</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImportResourceCmdDeprecated.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ImportResourceCmdDeprecated.token">
             <td><code>token</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ImportResourceCmdDeprecated.spec">
             <td><code>spec</code></td>
             <td>
                 <code><a class='link' href='#ImportSpec'>ImportSpec</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1107,13 +1224,15 @@ resources created from the tokens.  For example, creating a <code>ViewHolder</co
 resource from this token allows a client to embed another client's <code>View</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImportToken.value">
             <td><code>value</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1126,13 +1245,15 @@ its host resource, or if the imported resource can not be bound because
 the host resource is not available.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImportUnboundEvent.resource_id">
             <td><code>resource_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1157,13 +1278,15 @@ A layer is not drawn unless it has a camera, texture, or color.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LayerArgs.dummy">
             <td><code>dummy</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
         </tr>
 </table>
@@ -1181,13 +1304,15 @@ affect the output).</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LayerStackArgs.dummy">
             <td><code>dummy</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
         </tr>
 </table>
@@ -1204,13 +1329,15 @@ The texture can be an Image or ImagePipe.</li>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MaterialArgs.dummy">
             <td><code>dummy</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
         </tr>
 </table>
@@ -1224,20 +1351,23 @@ an animation or expression.  In the latter case, the value produced by the
 resource must be a vec4, and <code>value</code> is ignored.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Matrix4Value.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#mat4'>mat4</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Matrix4Value.variable_id">
             <td><code>variable_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1249,27 +1379,31 @@ resource must be a vec4, and <code>value</code> is ignored.</p>
 it with Scenic.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MemoryArgs.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MemoryArgs.allocation_size">
             <td><code>allocation_size</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MemoryArgs.memory_type">
             <td><code>memory_type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#MemoryType'>MemoryType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1281,12 +1415,14 @@ it with Scenic.</p>
 see BindMeshBuffersCmd.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### MeshVertexFormat  {#MeshVertexFormat data-text="MeshVertexFormat"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=649)*
+
 
 
 
@@ -1297,6 +1433,7 @@ see BindMeshBuffersCmd.</p>
                 <code><a class='link' href='#ValueType'>ValueType</a></code>
             </td>
             <td><p>kVector2 or kVector3.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="MeshVertexFormat.normal_type">
@@ -1305,6 +1442,7 @@ see BindMeshBuffersCmd.</p>
                 <code><a class='link' href='#ValueType'>ValueType</a></code>
             </td>
             <td><p>kVector2 or kVector3 (must match position_type), or kNone.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="MeshVertexFormat.tex_coord_type">
@@ -1313,6 +1451,7 @@ see BindMeshBuffersCmd.</p>
                 <code><a class='link' href='#ValueType'>ValueType</a></code>
             </td>
             <td><p>kVector2 or kNone.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1323,6 +1462,7 @@ see BindMeshBuffersCmd.</p>
 
 <p>Rendering target metrics associated with a node.
 See also <code>MetricsEvent</code>.</p>
+
 
 
 <table>
@@ -1347,6 +1487,7 @@ scale transformation of 0.25 to the node, then the node's metrics event
 will report a scale factor of 0.5 indicating that the node should render
 its content at a reduced resolution and level of detail since a smaller
 area of physical pixels (half the size in each dimension) will be rendered.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Metrics.scale_y">
@@ -1354,14 +1495,16 @@ area of physical pixels (half the size in each dimension) will be rendered.</p>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Metrics.scale_z">
             <td><code>scale_z</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1381,20 +1524,23 @@ area of physical pixels (half the size in each dimension) will be rendered.</p>
 should apply when generating textures for your nodes.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MetricsEvent.node_id">
             <td><code>node_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MetricsEvent.metrics">
             <td><code>metrics</code></td>
             <td>
                 <code><a class='link' href='#Metrics'>Metrics</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1412,13 +1558,15 @@ should apply when generating textures for your nodes.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OpacityNodeArgsHACK.unused">
             <td><code>unused</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
         </tr>
 </table>
@@ -1430,20 +1578,23 @@ should apply when generating textures for your nodes.</p>
 from the origin along that vector.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Plane3.dir">
             <td><code>dir</code></td>
             <td>
                 <code><a class='link' href='#vec3'>vec3</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Plane3.dist">
             <td><code>dist</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1463,13 +1614,15 @@ values for artistic effect.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PointLightArgs.dummy">
             <td><code>dummy</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
         </tr>
 </table>
@@ -1479,34 +1632,39 @@ values for artistic effect.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Quaternion.x">
             <td><code>x</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Quaternion.y">
             <td><code>y</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Quaternion.z">
             <td><code>z</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Quaternion.w">
             <td><code>w</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1520,20 +1678,23 @@ an animation or expression.  In the latter case, the value produced by the
 resource must be a Quaternion, and <code>value</code> is ignored.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QuaternionValue.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Quaternion'>Quaternion</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="QuaternionValue.variable_id">
             <td><code>variable_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1544,20 +1705,23 @@ resource must be a Quaternion, and <code>value</code> is ignored.</p>
 <p>Rectangle centered at (0,0).</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RectangleArgs.width">
             <td><code>width</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="RectangleArgs.height">
             <td><code>height</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1574,6 +1738,7 @@ referred to by another resource).  However, the ID will be immediately
 unregistered, and may be reused to create a new resource.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReleaseResourceCmd.id">
             <td><code>id</code></td>
@@ -1581,6 +1746,7 @@ unregistered, and may be reused to create a new resource.</p>
                 <code>uint32</code>
             </td>
             <td><p>ID of the resource to be dereferenced.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1596,13 +1762,15 @@ Constraints</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoveAllLayersCmd.layer_stack_id">
             <td><code>layer_stack_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1619,20 +1787,23 @@ Constraints:</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoveLayerCmd.layer_stack_id">
             <td><code>layer_stack_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="RemoveLayerCmd.layer_id">
             <td><code>layer_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1648,13 +1819,15 @@ Constraints:</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RendererArgs.dummy">
             <td><code>dummy</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
         </tr>
 </table>
@@ -1673,48 +1846,55 @@ In other words, the following constraints must hold:</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RoundedRectangleArgs.width">
             <td><code>width</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="RoundedRectangleArgs.height">
             <td><code>height</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="RoundedRectangleArgs.top_left_radius">
             <td><code>top_left_radius</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="RoundedRectangleArgs.top_right_radius">
             <td><code>top_right_radius</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="RoundedRectangleArgs.bottom_right_radius">
             <td><code>bottom_right_radius</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="RoundedRectangleArgs.bottom_left_radius">
             <td><code>bottom_left_radius</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1726,20 +1906,23 @@ In other words, the following constraints must hold:</p>
 identified by <code>scene_id</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SceneAddAmbientLightCmd.scene_id">
             <td><code>scene_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SceneAddAmbientLightCmd.light_id">
             <td><code>light_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1751,20 +1934,23 @@ identified by <code>scene_id</code>.</p>
 identified by <code>scene_id</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SceneAddDirectionalLightCmd.scene_id">
             <td><code>scene_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SceneAddDirectionalLightCmd.light_id">
             <td><code>light_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1776,20 +1962,23 @@ identified by <code>scene_id</code>.</p>
 identified by <code>scene_id</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SceneAddPointLightCmd.scene_id">
             <td><code>scene_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SceneAddPointLightCmd.light_id">
             <td><code>light_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1806,13 +1995,15 @@ identified by <code>scene_id</code>.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SceneArgs.dummy">
             <td><code>dummy</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
         </tr>
 </table>
@@ -1827,27 +2018,31 @@ the item is expected to be in the near future. This one number encapsulate
 both changes in scale, as well as changes to layout width and height.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SendSizeChangeHintCmdHACK.node_id">
             <td><code>node_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SendSizeChangeHintCmdHACK.width_change_factor">
             <td><code>width_change_factor</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SendSizeChangeHintCmdHACK.height_change_factor">
             <td><code>height_change_factor</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1862,20 +2057,23 @@ both changes in scale, as well as changes to layout width and height.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetAnchorCmd.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetAnchorCmd.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Vector3Value'>Vector3Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1892,27 +2090,31 @@ both changes in scale, as well as changes to layout width and height.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetCameraClipSpaceTransformCmd.camera_id">
             <td><code>camera_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetCameraClipSpaceTransformCmd.translation">
             <td><code>translation</code></td>
             <td>
                 <code><a class='link' href='#vec2'>vec2</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetCameraClipSpaceTransformCmd.scale">
             <td><code>scale</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1929,20 +2131,23 @@ both changes in scale, as well as changes to layout width and height.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetCameraCmd.renderer_id">
             <td><code>renderer_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetCameraCmd.camera_id">
             <td><code>camera_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2015,41 +2220,47 @@ see https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation</p>
 low-latency motion-tracked rendering.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetCameraPoseBufferCmd.camera_id">
             <td><code>camera_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetCameraPoseBufferCmd.buffer_id">
             <td><code>buffer_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetCameraPoseBufferCmd.num_entries">
             <td><code>num_entries</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetCameraPoseBufferCmd.base_time">
             <td><code>base_time</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetCameraPoseBufferCmd.time_interval">
             <td><code>time_interval</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2068,20 +2279,23 @@ This operation cannot be applied to a StereoCamera.</p>
 zero.  In this case, the camera transform is ignored.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetCameraProjectionCmd.camera_id">
             <td><code>camera_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetCameraProjectionCmd.fovy">
             <td><code>fovy</code></td>
             <td>
                 <code><a class='link' href='#FloatValue'>FloatValue</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2100,34 +2314,39 @@ This operation can be applied to both Cameras and StereoCameras.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetCameraTransformCmd.camera_id">
             <td><code>camera_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetCameraTransformCmd.eye_position">
             <td><code>eye_position</code></td>
             <td>
                 <code><a class='link' href='#Vector3Value'>Vector3Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetCameraTransformCmd.eye_look_at">
             <td><code>eye_look_at</code></td>
             <td>
                 <code><a class='link' href='#Vector3Value'>Vector3Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetCameraTransformCmd.eye_up">
             <td><code>eye_up</code></td>
             <td>
                 <code><a class='link' href='#Vector3Value'>Vector3Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2153,27 +2372,31 @@ to a node; in such cases it will be as though no clip has been specified for
 the node.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetClipCmd.node_id">
             <td><code>node_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetClipCmd.clip_id">
             <td><code>clip_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetClipCmd.clip_to_self">
             <td><code>clip_to_self</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2189,20 +2412,23 @@ the list set by any previous SetClipPlanesCmd.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetClipPlanesCmd.node_id">
             <td><code>node_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetClipPlanesCmd.clip_planes">
             <td><code>clip_planes</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Plane3'>Plane3</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2219,20 +2445,23 @@ the list set by any previous SetClipPlanesCmd.</p>
 is multiplied by the color.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetColorCmd.material_id">
             <td><code>material_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetColorCmd.color">
             <td><code>color</code></td>
             <td>
                 <code><a class='link' href='#ColorRgbaValue'>ColorRgbaValue</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2249,20 +2478,23 @@ purposes of hit-testing.</p>
 <code>disable_clipping</code> specifies whether the clipping should be disabled.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetDisableClippingCmd.renderer_id">
             <td><code>renderer_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetDisableClippingCmd.disable_clipping">
             <td><code>disable_clipping</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2283,34 +2515,39 @@ matrix = [1 0 0 0 1 0 0 0 1]
 postoffsets = [0 0 0]</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetDisplayColorConversionCmdHACK.compositor_id">
             <td><code>compositor_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetDisplayColorConversionCmdHACK.preoffsets">
             <td><code>preoffsets</code></td>
             <td>
                 <code>float32[3]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetDisplayColorConversionCmdHACK.matrix">
             <td><code>matrix</code></td>
             <td>
                 <code>float32[9]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetDisplayColorConversionCmdHACK.postoffsets">
             <td><code>postoffsets</code></td>
             <td>
                 <code>float32[3]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2320,13 +2557,15 @@ postoffsets = [0 0 0]</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetDisplayMinimumRgbCmdHACK.min_value">
             <td><code>min_value</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2347,20 +2586,23 @@ rotation are 0, 90, 180, and 270, which are each
 applied counterclockwise.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetDisplayRotationCmdHACK.compositor_id">
             <td><code>compositor_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetDisplayRotationCmdHACK.rotation_degrees">
             <td><code>rotation_degrees</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2370,20 +2612,23 @@ applied counterclockwise.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetEnableDebugViewBoundsCmd.view_id">
             <td><code>view_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetEnableDebugViewBoundsCmd.enable">
             <td><code>enable</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2402,20 +2647,23 @@ reported.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetEventMaskCmd.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetEventMaskCmd.event_mask">
             <td><code>event_mask</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2429,26 +2677,30 @@ By default, hit testing is performed on the node's content, its parts,
 and its children.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetHitTestBehaviorCmd.node_id">
             <td><code>node_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetHitTestBehaviorCmd.hit_test_behavior">
             <td><code>hit_test_behavior</code></td>
             <td>
                 <code><a class='link' href='#HitTestBehavior'>HitTestBehavior</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### SetImportFocusCmdDEPRECATED  {#SetImportFocusCmdDEPRECATED data-text="SetImportFocusCmdDEPRECATED"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=773)*
+
 
 
 
@@ -2471,20 +2723,23 @@ or discard labels at will.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetLabelCmd.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetLabelCmd.label">
             <td><code>label</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2500,20 +2755,23 @@ Constraints:</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetLayerStackCmd.compositor_id">
             <td><code>compositor_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetLayerStackCmd.layer_stack_id">
             <td><code>layer_stack_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2524,20 +2782,23 @@ Constraints:</p>
 <p>Sets the color of the Light identified by <code>light_id</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetLightColorCmd.light_id">
             <td><code>light_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetLightColorCmd.color">
             <td><code>color</code></td>
             <td>
                 <code><a class='link' href='#ColorRgbValue'>ColorRgbValue</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2548,20 +2809,23 @@ Constraints:</p>
 <p>Sets the direction of the DirectionalLight identified by <code>light_id</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetLightDirectionCmd.light_id">
             <td><code>light_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetLightDirectionCmd.direction">
             <td><code>direction</code></td>
             <td>
                 <code><a class='link' href='#Vector3Value'>Vector3Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2584,20 +2848,23 @@ Without a material, a node can still participate in hit-testing and clipping.
 Without a shape, a node cannot do any of the above.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetMaterialCmd.node_id">
             <td><code>node_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetMaterialCmd.material_id">
             <td><code>material_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2613,20 +2880,23 @@ Without a shape, a node cannot do any of the above.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetOpacityCmd.node_id">
             <td><code>node_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetOpacityCmd.opacity">
             <td><code>opacity</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2641,20 +2911,23 @@ value of 0.0 means that the radiance of a surface is not dependant on
 its distance from the light.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetPointLightFalloffCmd.light_id">
             <td><code>light_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetPointLightFalloffCmd.falloff">
             <td><code>falloff</code></td>
             <td>
                 <code><a class='link' href='#FloatValue'>FloatValue</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2665,20 +2938,23 @@ its distance from the light.</p>
 <p>Sets the position of the PointLight identified by <code>light_id</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetPointLightPositionCmd.light_id">
             <td><code>light_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetPointLightPositionCmd.position">
             <td><code>position</code></td>
             <td>
                 <code><a class='link' href='#Vector3Value'>Vector3Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2694,20 +2970,23 @@ Constraints:</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetRendererCmd.layer_id">
             <td><code>layer_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetRendererCmd.renderer_id">
             <td><code>renderer_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2720,20 +2999,23 @@ Constraints:</p>
 <code>param</code> describes the parameter that should be set, and to what.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetRendererParamCmd.renderer_id">
             <td><code>renderer_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetRendererParamCmd.param">
             <td><code>param</code></td>
             <td>
                 <code><a class='link' href='#RendererParam'>RendererParam</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2753,20 +3035,23 @@ Quaternions represent any rotation in a 3D coordinate system. Consisting of
 conforms to the semantics of glm::quat.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetRotationCmd.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetRotationCmd.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#QuaternionValue'>QuaternionValue</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2781,20 +3066,23 @@ conforms to the semantics of glm::quat.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetScaleCmd.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetScaleCmd.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Vector3Value'>Vector3Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2808,20 +3096,23 @@ By default, all nodes are semantically visible. Semantically invisible nodes and
 are ignored by hit tests performed for accessibility.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetSemanticVisibilityCmd.node_id">
             <td><code>node_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetSemanticVisibilityCmd.visible">
             <td><code>visible</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>true</td>
         </tr>
 </table>
@@ -2844,20 +3135,23 @@ Without a material, a node can still participate in hit-testing and clipping.
 Without a shape, a node cannot do any of the above.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetShapeCmd.node_id">
             <td><code>node_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetShapeCmd.shape_id">
             <td><code>shape_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2874,20 +3168,23 @@ Without a shape, a node cannot do any of the above.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetSizeCmd.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetSizeCmd.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Vector2Value'>Vector2Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2907,27 +3204,31 @@ This operation can only be applied to a StereoCamera.</p>
 their eye if needed.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetStereoCameraProjectionCmd.camera_id">
             <td><code>camera_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetStereoCameraProjectionCmd.left_projection">
             <td><code>left_projection</code></td>
             <td>
                 <code><a class='link' href='#Matrix4Value'>Matrix4Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetStereoCameraProjectionCmd.right_projection">
             <td><code>right_projection</code></td>
             <td>
                 <code><a class='link' href='#Matrix4Value'>Matrix4Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2950,20 +3251,23 @@ associate nodes with their functional purpose when picked.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetTagCmd.node_id">
             <td><code>node_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetTagCmd.tag_value">
             <td><code>tag_value</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2982,20 +3286,23 @@ If a texture is provided, then the value sampled from the texture is
 multiplied by the color.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetTextureCmd.material_id">
             <td><code>material_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetTextureCmd.texture_id">
             <td><code>texture_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3010,20 +3317,23 @@ multiplied by the color.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetTranslationCmd.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetTranslationCmd.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Vector3Value'>Vector3Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3033,20 +3343,23 @@ multiplied by the color.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetViewHolderBoundsColorCmd.view_holder_id">
             <td><code>view_holder_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetViewHolderBoundsColorCmd.color">
             <td><code>color</code></td>
             <td>
                 <code><a class='link' href='#ColorRgbValue'>ColorRgbValue</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3061,20 +3374,23 @@ multiplied by the color.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetViewPropertiesCmd.view_holder_id">
             <td><code>view_holder_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetViewPropertiesCmd.properties">
             <td><code>properties</code></td>
             <td>
                 <code><a class='link' href='#ViewProperties'>ViewProperties</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3090,13 +3406,15 @@ multiplied by the color.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ShapeNodeArgs.unused">
             <td><code>unused</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
         </tr>
 </table>
@@ -3116,27 +3434,31 @@ will need in the near future for your nodes. The canonical use case is to
 pre-allocate memory to avoid repeated re-allocations.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SizeChangeHintEvent.node_id">
             <td><code>node_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SizeChangeHintEvent.width_change_factor">
             <td><code>width_change_factor</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SizeChangeHintEvent.height_change_factor">
             <td><code>height_change_factor</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3153,13 +3475,15 @@ Additional supported commands:</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StereoCameraArgs.scene_id">
             <td><code>scene_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3169,20 +3493,23 @@ Additional supported commands:</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TakeSnapshotCmdDEPRECATED.node_id">
             <td><code>node_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TakeSnapshotCmdDEPRECATED.callback">
             <td><code>callback</code></td>
             <td>
                 <code><a class='link' href='#SnapshotCallbackDEPRECATED'>SnapshotCallbackDEPRECATED</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3193,20 +3520,23 @@ Additional supported commands:</p>
 <p>Describes a typed, client-modifiable value.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VariableArgs.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#ValueType'>ValueType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="VariableArgs.initial_value">
             <td><code>initial_value</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3220,20 +3550,23 @@ an animation or expression.  In the latter case, the value produced by the
 resource must be a vec2, and <code>value</code> is ignored.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Vector2Value.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#vec2'>vec2</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Vector2Value.variable_id">
             <td><code>variable_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3247,20 +3580,23 @@ an animation or expression.  In the latter case, the value produced by the
 resource must be a vec3, and <code>value</code> is ignored.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Vector3Value.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#vec3'>vec3</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Vector3Value.variable_id">
             <td><code>variable_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3274,20 +3610,23 @@ an animation or expression.  In the latter case, the value produced by the
 resource must be a vec4, and <code>value</code> is ignored.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Vector4Value.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#vec4'>vec4</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Vector4Value.variable_id">
             <td><code>variable_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3306,20 +3645,23 @@ processes.  By combining them, the UI for an entire system can be built
 using content contributed from many different processes.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewArgs.token">
             <td><code>token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewToken'>ViewToken</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ViewArgs.debug_name">
             <td><code>debug_name</code></td>
             <td>
                 <code>string?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3343,13 +3685,15 @@ uses to signal <code>View</code> destruction across the system; the <code>ViewRe
 must be unique - do not clone it.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewArgs3.token">
             <td><code>token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewToken'>ViewToken</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ViewArgs3.control_ref">
             <td><code>control_ref</code></td>
@@ -3358,6 +3702,7 @@ must be unique - do not clone it.</p>
             </td>
             <td><p><code>control_ref.reference</code> must have default eventpair rights (i.e., with
 signaling), minus ZX_RIGHT_DUPLICATE.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ViewArgs3.view_ref">
@@ -3366,6 +3711,7 @@ signaling), minus ZX_RIGHT_DUPLICATE.</p>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
             </td>
             <td><p><code>view_ref.reference</code> must have basic rights (i.e., no signaling).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ViewArgs3.debug_name">
@@ -3373,7 +3719,8 @@ signaling), minus ZX_RIGHT_DUPLICATE.</p>
             <td>
                 <code>string?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3388,20 +3735,23 @@ chain of parent-child relationships between the Scene node and the
 ViewHolder node.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewAttachedToSceneEvent.view_id">
             <td><code>view_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ViewAttachedToSceneEvent.properties">
             <td><code>properties</code></td>
             <td>
                 <code><a class='link' href='#ViewProperties'>ViewProperties</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3412,13 +3762,15 @@ ViewHolder node.</p>
 <p>Delivered to a ViewHolder's Session when its peer View is connected.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewConnectedEvent.view_holder_id">
             <td><code>view_holder_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3435,13 +3787,15 @@ chain of parent-child relationships between the Scene node and the
 ViewHolder node.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewDetachedFromSceneEvent.view_id">
             <td><code>view_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3455,13 +3809,15 @@ destroyed.</p>
 event will be delivered immediately when the ViewHolder attempts to connect.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewDisconnectedEvent.view_holder_id">
             <td><code>view_holder_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3478,20 +3834,23 @@ processes.  By combining them, the UI for an entire system can be built
 using content contributed from many different processes.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewHolderArgs.token">
             <td><code>token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewHolderToken'>ViewHolderToken</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ViewHolderArgs.debug_name">
             <td><code>debug_name</code></td>
             <td>
                 <code>string?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3504,13 +3863,15 @@ using content contributed from many different processes.</p>
 this event will not be delivered.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewHolderConnectedEvent.view_id">
             <td><code>view_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3524,13 +3885,15 @@ destroyed.</p>
 this event will be delivered immediately when the View attempts to connect.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewHolderDisconnectedEvent.view_id">
             <td><code>view_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3539,6 +3902,7 @@ this event will be delivered immediately when the View attempts to connect.</p>
 *Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=219)*
 
 <p>Represents the properties for a View.</p>
+
 
 
 <table>
@@ -3550,6 +3914,7 @@ this event will be delivered immediately when the View attempts to connect.</p>
             <td><p>The View's bounding box extents can be defined as:
 { bounding_box.min, bounding_box.max }
 Content contained within the View is clipped to this bounding box.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ViewProperties.inset_from_min">
@@ -3565,6 +3930,7 @@ as hints for clients and other components that receives ViewProperties:</p>
 { bounding_box.min + inset_from_min, bounding_box.max - inset_from_max }
 may be obscured by an ancestor view. The reason for obscuring, and the rules
 surrounding it, is specific to each product.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ViewProperties.inset_from_max">
@@ -3572,7 +3938,8 @@ surrounding it, is specific to each product.</p>
             <td>
                 <code><a class='link' href='#vec3'>vec3</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ViewProperties.focus_change">
             <td><code>focus_change</code></td>
@@ -3582,6 +3949,7 @@ surrounding it, is specific to each product.</p>
             <td><p>Whether the View can receive a focus event; default is true.  When
 false, and this View is eligible to receive a focus event, no
 focus/unfocus event is actually sent to any View.</p>
+
 </td>
             <td>true</td>
         </tr><tr id="ViewProperties.downward_input">
@@ -3592,6 +3960,7 @@ focus/unfocus event is actually sent to any View.</p>
             <td><p>Whether the View allows geometrically underlying Views to receive input;
 default is true. When false, Scenic does not send input events to
 underlying Views.</p>
+
 </td>
             <td>true</td>
         </tr>
@@ -3604,20 +3973,23 @@ underlying Views.</p>
 the View's properties.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewPropertiesChangedEvent.view_id">
             <td><code>view_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ViewPropertiesChangedEvent.properties">
             <td><code>properties</code></td>
             <td>
                 <code><a class='link' href='#ViewProperties'>ViewProperties</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3628,6 +4000,7 @@ the View's properties.</p>
 <p>Represents the state of a View in Scenic.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewState.is_rendering">
             <td><code>is_rendering</code></td>
@@ -3636,6 +4009,7 @@ the View's properties.</p>
             </td>
             <td><p>Whether the View is rendering. Default is false. Delivered to the View's
 corresponding ViewHolder after the View's first frame render request.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -3647,26 +4021,30 @@ corresponding ViewHolder after the View's first frame render request.</p>
 <p>Delivered to a ViewHolder's Session when its peer View's state has changed.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewStateChangedEvent.view_holder_id">
             <td><code>view_holder_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ViewStateChangedEvent.state">
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#ViewState'>ViewState</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### mat4  {#mat4 data-text="mat4"}
 *Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=24)*
+
 
 
 
@@ -3677,6 +4055,7 @@ corresponding ViewHolder after the View's first frame render request.</p>
                 <code>float32[16]</code>
             </td>
             <td><p>Column major order.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -3687,20 +4066,23 @@ corresponding ViewHolder after the View's first frame render request.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="vec2.x">
             <td><code>x</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="vec2.y">
             <td><code>y</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3710,27 +4092,31 @@ corresponding ViewHolder after the View's first frame render request.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="vec3.x">
             <td><code>x</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="vec3.y">
             <td><code>y</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="vec3.z">
             <td><code>z</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3740,34 +4126,39 @@ corresponding ViewHolder after the View's first frame render request.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="vec4.x">
             <td><code>x</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="vec4.y">
             <td><code>y</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="vec4.z">
             <td><code>z</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="vec4.w">
             <td><code>w</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3784,16 +4175,19 @@ Type: <code>uint32</code>
 <p>Describes how nodes interact with hit testings.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HitTestBehavior.kDefault">
             <td><code>kDefault</code></td>
             <td><code>0</code></td>
             <td><p>Apply hit testing to the node's content, its parts, and its children.</p>
+
 </td>
         </tr><tr id="HitTestBehavior.kSuppress">
             <td><code>kSuppress</code></td>
             <td><code>1</code></td>
             <td><p>Suppress hit testing of the node and everything it contains.</p>
+
 </td>
         </tr></table>
 
@@ -3808,11 +4202,13 @@ ImportResourceCmd.</p>
 expanded to express concepts like &quot;meshes with a particular vertex format&quot;.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ImportSpec.NODE">
             <td><code>NODE</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### MeshIndexFormat [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MeshIndexFormat}
@@ -3843,15 +4239,18 @@ kVector3, kNone and kVector2, then:</p>
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MeshIndexFormat.kUint16">
             <td><code>kUint16</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MeshIndexFormat.kUint32">
             <td><code>kUint32</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### RenderFrequency [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RenderFrequency}
@@ -3859,17 +4258,20 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.gfx/renderer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/renderer.fidl;l=32)*
 
+<p><b>DEPRECATED </b></p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RenderFrequency.WHEN_REQUESTED">
             <td><code>WHEN_REQUESTED</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RenderFrequency.CONTINUOUSLY">
             <td><code>CONTINUOUSLY</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ShadowTechnique [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ShadowTechnique}
@@ -3881,31 +4283,37 @@ Type: <code>uint32</code>
 the scene.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ShadowTechnique.UNSHADOWED">
             <td><code>UNSHADOWED</code></td>
             <td><code>0</code></td>
             <td><p>No shadows.</p>
+
 </td>
         </tr><tr id="ShadowTechnique.SCREEN_SPACE">
             <td><code>SCREEN_SPACE</code></td>
             <td><code>1</code></td>
             <td><p>Default.  Screen-space, depth-buffer based shadows; SSDO-ish.</p>
+
 </td>
         </tr><tr id="ShadowTechnique.SHADOW_MAP">
             <td><code>SHADOW_MAP</code></td>
             <td><code>2</code></td>
             <td><p>Basic shadow map.</p>
+
 </td>
         </tr><tr id="ShadowTechnique.MOMENT_SHADOW_MAP">
             <td><code>MOMENT_SHADOW_MAP</code></td>
             <td><code>3</code></td>
             <td><p>Moment shadow map (see http:///momentsingraphics.de).</p>
+
 </td>
         </tr><tr id="ShadowTechnique.STENCIL_SHADOW_VOLUME">
             <td><code>STENCIL_SHADOW_VOLUME</code></td>
             <td><code>4</code></td>
             <td><p>Stencil shadow volume.</p>
+
 </td>
         </tr></table>
 
@@ -3916,47 +4324,58 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ValueType.kNone">
             <td><code>kNone</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ValueType.kVector1">
             <td><code>kVector1</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ValueType.kVector2">
             <td><code>kVector2</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ValueType.kVector3">
             <td><code>kVector3</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ValueType.kVector4">
             <td><code>kVector4</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ValueType.kMatrix4">
             <td><code>kMatrix4</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ValueType.kColorRgb">
             <td><code>kColorRgb</code></td>
             <td><code>6</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ValueType.kColorRgba">
             <td><code>kColorRgba</code></td>
             <td><code>7</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ValueType.kQuaternion">
             <td><code>kQuaternion</code></td>
             <td><code>8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ValueType.kFactoredTransform">
             <td><code>kFactoredTransform</code></td>
             <td><code>9</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -3970,37 +4389,43 @@ Type: <code>uint32</code>
 
 <p>Commands that are used to modify the state of a <code>Session</code>.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Command.create_resource">
             <td><code>create_resource</code></td>
             <td>
                 <code><a class='link' href='#CreateResourceCmd'>CreateResourceCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.release_resource">
             <td><code>release_resource</code></td>
             <td>
                 <code><a class='link' href='#ReleaseResourceCmd'>ReleaseResourceCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.export_resource">
             <td><code>export_resource</code></td>
             <td>
                 <code><a class='link' href='#ExportResourceCmdDeprecated'>ExportResourceCmdDeprecated</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.import_resource">
             <td><code>import_resource</code></td>
             <td>
                 <code><a class='link' href='#ImportResourceCmdDeprecated'>ImportResourceCmdDeprecated</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_tag">
             <td><code>set_tag</code></td>
             <td>
                 <code><a class='link' href='#SetTagCmd'>SetTagCmd</a></code>
             </td>
             <td><p>Tagging commands.</p>
+
 </td>
         </tr><tr id="Command.detach">
             <td><code>detach</code></td>
@@ -4008,6 +4433,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#DetachCmd'>DetachCmd</a></code>
             </td>
             <td><p>Grouping commands.</p>
+
 </td>
         </tr><tr id="Command.set_translation">
             <td><code>set_translation</code></td>
@@ -4015,49 +4441,57 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#SetTranslationCmd'>SetTranslationCmd</a></code>
             </td>
             <td><p>Spatial commands.</p>
+
 </td>
         </tr><tr id="Command.set_scale">
             <td><code>set_scale</code></td>
             <td>
                 <code><a class='link' href='#SetScaleCmd'>SetScaleCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_rotation">
             <td><code>set_rotation</code></td>
             <td>
                 <code><a class='link' href='#SetRotationCmd'>SetRotationCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_anchor">
             <td><code>set_anchor</code></td>
             <td>
                 <code><a class='link' href='#SetAnchorCmd'>SetAnchorCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_size">
             <td><code>set_size</code></td>
             <td>
                 <code><a class='link' href='#SetSizeCmd'>SetSizeCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_opacity">
             <td><code>set_opacity</code></td>
             <td>
                 <code><a class='link' href='#SetOpacityCmd'>SetOpacityCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.send_size_change_hint_hack">
             <td><code>send_size_change_hint_hack</code></td>
             <td>
                 <code><a class='link' href='#SendSizeChangeHintCmdHACK'>SendSizeChangeHintCmdHACK</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.add_child">
             <td><code>add_child</code></td>
             <td>
                 <code><a class='link' href='#AddChildCmd'>AddChildCmd</a></code>
             </td>
             <td><p>Node-specific commands.</p>
+
 </td>
         </tr><tr id="Command.add_part">
             <td><code>add_part</code></td>
@@ -4065,128 +4499,149 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#AddPartCmd'>AddPartCmd</a></code>
             </td>
             <td><p>re-parenting?</p>
+
 </td>
         </tr><tr id="Command.detach_children">
             <td><code>detach_children</code></td>
             <td>
                 <code><a class='link' href='#DetachChildrenCmd'>DetachChildrenCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_shape">
             <td><code>set_shape</code></td>
             <td>
                 <code><a class='link' href='#SetShapeCmd'>SetShapeCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_material">
             <td><code>set_material</code></td>
             <td>
                 <code><a class='link' href='#SetMaterialCmd'>SetMaterialCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_clip">
             <td><code>set_clip</code></td>
             <td>
                 <code><a class='link' href='#SetClipCmd'>SetClipCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_hit_test_behavior">
             <td><code>set_hit_test_behavior</code></td>
             <td>
                 <code><a class='link' href='#SetHitTestBehaviorCmd'>SetHitTestBehaviorCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_view_properties">
             <td><code>set_view_properties</code></td>
             <td>
                 <code><a class='link' href='#SetViewPropertiesCmd'>SetViewPropertiesCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.take_snapshot_cmd">
             <td><code>take_snapshot_cmd</code></td>
             <td>
                 <code><a class='link' href='#TakeSnapshotCmdDEPRECATED'>TakeSnapshotCmdDEPRECATED</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_camera">
             <td><code>set_camera</code></td>
             <td>
                 <code><a class='link' href='#SetCameraCmd'>SetCameraCmd</a></code>
             </td>
             <td><p>Camera and lighting commands.</p>
+
 </td>
         </tr><tr id="Command.set_camera_transform">
             <td><code>set_camera_transform</code></td>
             <td>
                 <code><a class='link' href='#SetCameraTransformCmd'>SetCameraTransformCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_camera_projection">
             <td><code>set_camera_projection</code></td>
             <td>
                 <code><a class='link' href='#SetCameraProjectionCmd'>SetCameraProjectionCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_stereo_camera_projection">
             <td><code>set_stereo_camera_projection</code></td>
             <td>
                 <code><a class='link' href='#SetStereoCameraProjectionCmd'>SetStereoCameraProjectionCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_camera_pose_buffer">
             <td><code>set_camera_pose_buffer</code></td>
             <td>
                 <code><a class='link' href='#SetCameraPoseBufferCmd'>SetCameraPoseBufferCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_light_color">
             <td><code>set_light_color</code></td>
             <td>
                 <code><a class='link' href='#SetLightColorCmd'>SetLightColorCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_light_direction">
             <td><code>set_light_direction</code></td>
             <td>
                 <code><a class='link' href='#SetLightDirectionCmd'>SetLightDirectionCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.add_light">
             <td><code>add_light</code></td>
             <td>
                 <code><a class='link' href='#AddLightCmd'>AddLightCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.detach_light">
             <td><code>detach_light</code></td>
             <td>
                 <code><a class='link' href='#DetachLightCmd'>DetachLightCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.detach_lights">
             <td><code>detach_lights</code></td>
             <td>
                 <code><a class='link' href='#DetachLightsCmd'>DetachLightsCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_texture">
             <td><code>set_texture</code></td>
             <td>
                 <code><a class='link' href='#SetTextureCmd'>SetTextureCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_color">
             <td><code>set_color</code></td>
             <td>
                 <code><a class='link' href='#SetColorCmd'>SetColorCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.bind_mesh_buffers">
             <td><code>bind_mesh_buffers</code></td>
             <td>
                 <code><a class='link' href='#BindMeshBuffersCmd'>BindMeshBuffersCmd</a></code>
             </td>
             <td><p>Mesh commands.</p>
+
 </td>
         </tr><tr id="Command.add_layer">
             <td><code>add_layer</code></td>
@@ -4194,43 +4649,50 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#AddLayerCmd'>AddLayerCmd</a></code>
             </td>
             <td><p>Layer and renderer commands.</p>
+
 </td>
         </tr><tr id="Command.remove_layer">
             <td><code>remove_layer</code></td>
             <td>
                 <code><a class='link' href='#RemoveLayerCmd'>RemoveLayerCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.remove_all_layers">
             <td><code>remove_all_layers</code></td>
             <td>
                 <code><a class='link' href='#RemoveAllLayersCmd'>RemoveAllLayersCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_layer_stack">
             <td><code>set_layer_stack</code></td>
             <td>
                 <code><a class='link' href='#SetLayerStackCmd'>SetLayerStackCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_renderer">
             <td><code>set_renderer</code></td>
             <td>
                 <code><a class='link' href='#SetRendererCmd'>SetRendererCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_renderer_param">
             <td><code>set_renderer_param</code></td>
             <td>
                 <code><a class='link' href='#SetRendererParamCmd'>SetRendererParamCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_event_mask">
             <td><code>set_event_mask</code></td>
             <td>
                 <code><a class='link' href='#SetEventMaskCmd'>SetEventMaskCmd</a></code>
             </td>
             <td><p>Events.</p>
+
 </td>
         </tr><tr id="Command.set_label">
             <td><code>set_label</code></td>
@@ -4238,6 +4700,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#SetLabelCmd'>SetLabelCmd</a></code>
             </td>
             <td><p>Diagnostic commands.</p>
+
 </td>
         </tr><tr id="Command.set_disable_clipping">
             <td><code>set_disable_clipping</code></td>
@@ -4245,91 +4708,106 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#SetDisableClippingCmd'>SetDisableClippingCmd</a></code>
             </td>
             <td><p>Debugging commands.</p>
+
 </td>
         </tr><tr id="Command.set_import_focus">
             <td><code>set_import_focus</code></td>
             <td>
                 <code><a class='link' href='#SetImportFocusCmdDEPRECATED'>SetImportFocusCmdDEPRECATED</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_clip_planes">
             <td><code>set_clip_planes</code></td>
             <td>
                 <code><a class='link' href='#SetClipPlanesCmd'>SetClipPlanesCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_point_light_position">
             <td><code>set_point_light_position</code></td>
             <td>
                 <code><a class='link' href='#SetPointLightPositionCmd'>SetPointLightPositionCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_point_light_falloff">
             <td><code>set_point_light_falloff</code></td>
             <td>
                 <code><a class='link' href='#SetPointLightFalloffCmd'>SetPointLightFalloffCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.scene__add_ambient_light">
             <td><code>scene__add_ambient_light</code></td>
             <td>
                 <code><a class='link' href='#SceneAddAmbientLightCmd'>SceneAddAmbientLightCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.scene__add_directional_light">
             <td><code>scene__add_directional_light</code></td>
             <td>
                 <code><a class='link' href='#SceneAddDirectionalLightCmd'>SceneAddDirectionalLightCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.scene__add_point_light">
             <td><code>scene__add_point_light</code></td>
             <td>
                 <code><a class='link' href='#SceneAddPointLightCmd'>SceneAddPointLightCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_display_color_conversion">
             <td><code>set_display_color_conversion</code></td>
             <td>
                 <code><a class='link' href='#SetDisplayColorConversionCmdHACK'>SetDisplayColorConversionCmdHACK</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_display_rotation">
             <td><code>set_display_rotation</code></td>
             <td>
                 <code><a class='link' href='#SetDisplayRotationCmdHACK'>SetDisplayRotationCmdHACK</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_enable_view_debug_bounds">
             <td><code>set_enable_view_debug_bounds</code></td>
             <td>
                 <code><a class='link' href='#SetEnableDebugViewBoundsCmd'>SetEnableDebugViewBoundsCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_view_holder_bounds_color">
             <td><code>set_view_holder_bounds_color</code></td>
             <td>
                 <code><a class='link' href='#SetViewHolderBoundsColorCmd'>SetViewHolderBoundsColorCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_camera_clip_space_transform">
             <td><code>set_camera_clip_space_transform</code></td>
             <td>
                 <code><a class='link' href='#SetCameraClipSpaceTransformCmd'>SetCameraClipSpaceTransformCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_display_minimum_rgb">
             <td><code>set_display_minimum_rgb</code></td>
             <td>
                 <code><a class='link' href='#SetDisplayMinimumRgbCmdHACK'>SetDisplayMinimumRgbCmdHACK</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_semantic_visibility">
             <td><code>set_semantic_visibility</code></td>
             <td>
                 <code><a class='link' href='#SetSemanticVisibilityCmd'>SetSemanticVisibilityCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Event [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Event data-text="Event"}
@@ -4338,6 +4816,7 @@ Type: <code>uint32</code>
 <p>These are all of the types of events which can be reported by a <code>Session</code>.
 Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Event.metrics">
             <td><code>metrics</code></td>
@@ -4345,68 +4824,79 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
                 <code><a class='link' href='#MetricsEvent'>MetricsEvent</a></code>
             </td>
             <td><p>Events which are controlled by a mask.</p>
+
 </td>
         </tr><tr id="Event.size_change_hint">
             <td><code>size_change_hint</code></td>
             <td>
                 <code><a class='link' href='#SizeChangeHintEvent'>SizeChangeHintEvent</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Event.import_unbound">
             <td><code>import_unbound</code></td>
             <td>
                 <code><a class='link' href='#ImportUnboundEvent'>ImportUnboundEvent</a></code>
             </td>
             <td><p>Events which are always delivered, regardless of mask.</p>
+
 </td>
         </tr><tr id="Event.view_connected">
             <td><code>view_connected</code></td>
             <td>
                 <code><a class='link' href='#ViewConnectedEvent'>ViewConnectedEvent</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Event.view_disconnected">
             <td><code>view_disconnected</code></td>
             <td>
                 <code><a class='link' href='#ViewDisconnectedEvent'>ViewDisconnectedEvent</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Event.view_holder_disconnected">
             <td><code>view_holder_disconnected</code></td>
             <td>
                 <code><a class='link' href='#ViewHolderDisconnectedEvent'>ViewHolderDisconnectedEvent</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Event.view_attached_to_scene">
             <td><code>view_attached_to_scene</code></td>
             <td>
                 <code><a class='link' href='#ViewAttachedToSceneEvent'>ViewAttachedToSceneEvent</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Event.view_detached_from_scene">
             <td><code>view_detached_from_scene</code></td>
             <td>
                 <code><a class='link' href='#ViewDetachedFromSceneEvent'>ViewDetachedFromSceneEvent</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Event.view_properties_changed">
             <td><code>view_properties_changed</code></td>
             <td>
                 <code><a class='link' href='#ViewPropertiesChangedEvent'>ViewPropertiesChangedEvent</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Event.view_state_changed">
             <td><code>view_state_changed</code></td>
             <td>
                 <code><a class='link' href='#ViewStateChangedEvent'>ViewStateChangedEvent</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Event.view_holder_connected">
             <td><code>view_holder_connected</code></td>
             <td>
                 <code><a class='link' href='#ViewHolderConnectedEvent'>ViewHolderConnectedEvent</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### RendererParam [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RendererParam data-text="RendererParam"}
@@ -4415,25 +4905,29 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 <p>These are all of the types of parameters that can be set to configure a
 <code>Renderer</code>.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RendererParam.shadow_technique">
             <td><code>shadow_technique</code></td>
             <td>
                 <code><a class='link' href='#ShadowTechnique'>ShadowTechnique</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RendererParam.reserved">
             <td><code>reserved</code></td>
             <td>
                 <code><a class='link' href='#RenderFrequency'>RenderFrequency</a></code>
             </td>
-            <td></td>
+            <td><p><b>DEPRECATED </b></p>
+</td>
         </tr><tr id="RendererParam.enable_debugging">
             <td><code>enable_debugging</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ResourceArgs [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ResourceArgs data-text="ResourceArgs"}
@@ -4442,215 +4936,251 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 <p>These are all of the types of resources that can be created within a
 <code>Session</code>. Add new fields only to the bottom of the list.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ResourceArgs.memory">
             <td><code>memory</code></td>
             <td>
                 <code><a class='link' href='#MemoryArgs'>MemoryArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.image">
             <td><code>image</code></td>
             <td>
                 <code><a class='link' href='#ImageArgs'>ImageArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.image_pipe">
             <td><code>image_pipe</code></td>
             <td>
                 <code><a class='link' href='#ImagePipeArgs'>ImagePipeArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='#BufferArgs'>BufferArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.view">
             <td><code>view</code></td>
             <td>
                 <code><a class='link' href='#ViewArgs'>ViewArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.view_holder">
             <td><code>view_holder</code></td>
             <td>
                 <code><a class='link' href='#ViewHolderArgs'>ViewHolderArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.rectangle">
             <td><code>rectangle</code></td>
             <td>
                 <code><a class='link' href='#RectangleArgs'>RectangleArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.rounded_rectangle">
             <td><code>rounded_rectangle</code></td>
             <td>
                 <code><a class='link' href='#RoundedRectangleArgs'>RoundedRectangleArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.circle">
             <td><code>circle</code></td>
             <td>
                 <code><a class='link' href='#CircleArgs'>CircleArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.mesh">
             <td><code>mesh</code></td>
             <td>
                 <code><a class='link' href='#MeshArgs'>MeshArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.shape_node">
             <td><code>shape_node</code></td>
             <td>
                 <code><a class='link' href='#ShapeNodeArgs'>ShapeNodeArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.clip_node">
             <td><code>clip_node</code></td>
             <td>
                 <code><a class='link' href='#ClipNodeArgs'>ClipNodeArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.entity_node">
             <td><code>entity_node</code></td>
             <td>
                 <code><a class='link' href='#EntityNodeArgs'>EntityNodeArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.opacity_node">
             <td><code>opacity_node</code></td>
             <td>
                 <code><a class='link' href='#OpacityNodeArgsHACK'>OpacityNodeArgsHACK</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.material">
             <td><code>material</code></td>
             <td>
                 <code><a class='link' href='#MaterialArgs'>MaterialArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.compositor">
             <td><code>compositor</code></td>
             <td>
                 <code><a class='link' href='#CompositorArgs'>CompositorArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.display_compositor">
             <td><code>display_compositor</code></td>
             <td>
                 <code><a class='link' href='#DisplayCompositorArgs'>DisplayCompositorArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.image_pipe_compositor">
             <td><code>image_pipe_compositor</code></td>
             <td>
                 <code><a class='link' href='#ImagePipeCompositorArgs'>ImagePipeCompositorArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.layer_stack">
             <td><code>layer_stack</code></td>
             <td>
                 <code><a class='link' href='#LayerStackArgs'>LayerStackArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.layer">
             <td><code>layer</code></td>
             <td>
                 <code><a class='link' href='#LayerArgs'>LayerArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.scene">
             <td><code>scene</code></td>
             <td>
                 <code><a class='link' href='#SceneArgs'>SceneArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.camera">
             <td><code>camera</code></td>
             <td>
                 <code><a class='link' href='#CameraArgs'>CameraArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.stereo_camera">
             <td><code>stereo_camera</code></td>
             <td>
                 <code><a class='link' href='#StereoCameraArgs'>StereoCameraArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.renderer">
             <td><code>renderer</code></td>
             <td>
                 <code><a class='link' href='#RendererArgs'>RendererArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.ambient_light">
             <td><code>ambient_light</code></td>
             <td>
                 <code><a class='link' href='#AmbientLightArgs'>AmbientLightArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.directional_light">
             <td><code>directional_light</code></td>
             <td>
                 <code><a class='link' href='#DirectionalLightArgs'>DirectionalLightArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.variable">
             <td><code>variable</code></td>
             <td>
                 <code><a class='link' href='#VariableArgs'>VariableArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.point_light">
             <td><code>point_light</code></td>
             <td>
                 <code><a class='link' href='#PointLightArgs'>PointLightArgs</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.">
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.">
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.view3">
             <td><code>view3</code></td>
             <td>
                 <code><a class='link' href='#ViewArgs3'>ViewArgs3</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.image_pipe2">
             <td><code>image_pipe2</code></td>
             <td>
                 <code><a class='link' href='#ImagePipe2Args'>ImagePipe2Args</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.image2">
             <td><code>image2</code></td>
             <td>
                 <code><a class='link' href='#ImageArgs2'>ImageArgs2</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceArgs.image3">
             <td><code>image3</code></td>
             <td>
                 <code><a class='link' href='#ImageArgs3'>ImageArgs3</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Value [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
 *Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=66)*
+
 
 
 <table>
@@ -4659,62 +5189,72 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.vector2">
             <td><code>vector2</code></td>
             <td>
                 <code><a class='link' href='#vec2'>vec2</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.vector3">
             <td><code>vector3</code></td>
             <td>
                 <code><a class='link' href='#vec3'>vec3</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.vector4">
             <td><code>vector4</code></td>
             <td>
                 <code><a class='link' href='#vec4'>vec4</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.matrix4x4">
             <td><code>matrix4x4</code></td>
             <td>
                 <code><a class='link' href='#mat4'>mat4</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.color_rgba">
             <td><code>color_rgba</code></td>
             <td>
                 <code><a class='link' href='#ColorRgba'>ColorRgba</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.color_rgb">
             <td><code>color_rgb</code></td>
             <td>
                 <code><a class='link' href='#ColorRgb'>ColorRgb</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.degrees">
             <td><code>degrees</code></td>
             <td>
                 <code>float32</code>
             </td>
             <td><p>Degrees of counter-clockwise rotation in the XY plane.</p>
+
 </td>
         </tr><tr id="Value.quaternion">
             <td><code>quaternion</code></td>
             <td>
                 <code><a class='link' href='#Quaternion'>Quaternion</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.transform">
             <td><code>transform</code></td>
             <td>
                 <code><a class='link' href='#FactoredTransform'>FactoredTransform</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.variable_id">
             <td><code>variable_id</code></td>
             <td>
@@ -4722,6 +5262,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             </td>
             <td><p>ID of a value-producing resource (an animation or an expression).
 The type of this value matches the type produced by the named resource.</p>
+
 </td>
         </tr></table>
 
@@ -4739,6 +5280,7 @@ The type of this value matches the type produced by the named resource.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum length for a resource label.</p>
+
 </td>
         </tr>
     <tr id="kMetricsEventMask">
@@ -4749,6 +5291,7 @@ The type of this value matches the type produced by the named resource.</p>
                 <td><code>uint32</code></td>
             <td><p>Reports metrics information.
 This event type is only reported for node resources.</p>
+
 </td>
         </tr>
     <tr id="kSizeChangeHintEventMask">
@@ -4757,7 +5300,8 @@ This event type is only reported for node resources.</p>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

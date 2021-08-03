@@ -5,13 +5,16 @@
 # banjo.examples.protocolothertypes
 
 
+
 ## **PROTOCOLS**
 
 ## Interface {#Interface}
 *Defined in [banjo.examples.protocolothertypes/protocolothertypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl;l=163)*
 
 
+
 ### Async {#Interface.Async}
+
 
 
 #### Request {#Interface.Async_Request}
@@ -38,6 +41,7 @@
 ### AsyncRefernce {#Interface.AsyncRefernce}
 
 
+
 #### Request {#Interface.AsyncRefernce_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -62,6 +66,7 @@
 ### Reference {#Interface.Reference}
 
 
+
 #### Request {#Interface.Reference_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -84,6 +89,7 @@
         </tr></table>
 
 ### Value {#Interface.Value}
+
 
 
 #### Request {#Interface.Value_Request}
@@ -111,7 +117,9 @@
 *Defined in [banjo.examples.protocolothertypes/protocolothertypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl;l=22)*
 
 
+
 ### Enum {#OtherTypes.Enum}
+
 
 
 #### Request {#OtherTypes.Enum_Request}
@@ -138,6 +146,7 @@
 ### String {#OtherTypes.String}
 
 
+
 #### Request {#OtherTypes.String_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -160,6 +169,7 @@
         </tr></table>
 
 ### StringSized {#OtherTypes.StringSized}
+
 
 
 #### Request {#OtherTypes.StringSized_Request}
@@ -186,6 +196,7 @@
 ### StringSized2 {#OtherTypes.StringSized2}
 
 
+
 #### Request {#OtherTypes.StringSized2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -210,6 +221,7 @@
 ### Struct {#OtherTypes.Struct}
 
 
+
 #### Request {#OtherTypes.Struct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -232,6 +244,7 @@
         </tr></table>
 
 ### Union {#OtherTypes.Union}
+
 
 
 #### Request {#OtherTypes.Union_Request}
@@ -259,7 +272,9 @@
 *Defined in [banjo.examples.protocolothertypes/protocolothertypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl;l=57)*
 
 
+
 ### Enum {#OtherTypesAsync.Enum}
+
 
 
 #### Request {#OtherTypesAsync.Enum_Request}
@@ -286,6 +301,7 @@
 ### String {#OtherTypesAsync.String}
 
 
+
 #### Request {#OtherTypesAsync.String_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -308,6 +324,7 @@
         </tr></table>
 
 ### StringSized {#OtherTypesAsync.StringSized}
+
 
 
 #### Request {#OtherTypesAsync.StringSized_Request}
@@ -334,6 +351,7 @@
 ### StringSized2 {#OtherTypesAsync.StringSized2}
 
 
+
 #### Request {#OtherTypesAsync.StringSized2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -358,6 +376,7 @@
 ### Struct {#OtherTypesAsync.Struct}
 
 
+
 #### Request {#OtherTypesAsync.Struct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -380,6 +399,7 @@
         </tr></table>
 
 ### Union {#OtherTypesAsync.Union}
+
 
 
 #### Request {#OtherTypesAsync.Union_Request}
@@ -407,7 +427,9 @@
 *Defined in [banjo.examples.protocolothertypes/protocolothertypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl;l=128)*
 
 
+
 ### String {#OtherTypesAsyncReference.String}
+
 
 
 #### Request {#OtherTypesAsyncReference.String_Request}
@@ -434,6 +456,7 @@
 ### StringSized {#OtherTypesAsyncReference.StringSized}
 
 
+
 #### Request {#OtherTypesAsyncReference.StringSized_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -456,6 +479,7 @@
         </tr></table>
 
 ### StringSized2 {#OtherTypesAsyncReference.StringSized2}
+
 
 
 #### Request {#OtherTypesAsyncReference.StringSized2_Request}
@@ -482,6 +506,7 @@
 ### Struct {#OtherTypesAsyncReference.Struct}
 
 
+
 #### Request {#OtherTypesAsyncReference.Struct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -504,6 +529,7 @@
         </tr></table>
 
 ### Union {#OtherTypesAsyncReference.Union}
+
 
 
 #### Request {#OtherTypesAsyncReference.Union_Request}
@@ -531,7 +557,9 @@
 *Defined in [banjo.examples.protocolothertypes/protocolothertypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl;l=98)*
 
 
+
 ### String {#OtherTypesReference.String}
+
 
 
 #### Request {#OtherTypesReference.String_Request}
@@ -558,6 +586,7 @@
 ### StringSized {#OtherTypesReference.StringSized}
 
 
+
 #### Request {#OtherTypesReference.StringSized_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -580,6 +609,7 @@
         </tr></table>
 
 ### StringSized2 {#OtherTypesReference.StringSized2}
+
 
 
 #### Request {#OtherTypesReference.StringSized2_Request}
@@ -606,6 +636,7 @@
 ### Struct {#OtherTypesReference.Struct}
 
 
+
 #### Request {#OtherTypesReference.Struct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -628,6 +659,7 @@
         </tr></table>
 
 ### Union {#OtherTypesReference.Union}
+
 
 
 #### Request {#OtherTypesReference.Union_Request}
@@ -660,13 +692,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThisIsAStruct.s">
             <td><code>s</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -682,11 +716,13 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ThisIsAnEnum.x">
             <td><code>x</code></td>
             <td><code>23</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -699,13 +735,15 @@ Type: <code>uint32</code>
 *Defined in [banjo.examples.protocolothertypes/protocolothertypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl;l=10)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ThisIsAUnion.s">
             <td><code>s</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -721,7 +759,8 @@ Type: <code>uint32</code>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

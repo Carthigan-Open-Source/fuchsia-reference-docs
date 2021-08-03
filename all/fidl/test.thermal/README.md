@@ -5,6 +5,7 @@
 # test.thermal
 
 
+
 ## **PROTOCOLS**
 
 ## Control {#Control}
@@ -18,10 +19,12 @@ thermal actors have subscribed, a test suite would retrieve the number of
 subscribed thermal actors and their supported thermal states, and would
 directly trigger state-change commands sent to subscribed actors.</p>
 
+
 ### GetSubscriberInfo {#Control.GetSubscriberInfo}
 
 <p>Retrieve the subscriber type and the number of thermal states supported by
 each subscriber, sorted by time of subscription (from earliest to latest).</p>
+
 
 #### Request {#Control.GetSubscriberInfo_Request}
 <table>
@@ -44,6 +47,7 @@ each subscriber, sorted by time of subscription (from earliest to latest).</p>
 <p>Send a thermal state change to the specified subscriber.
 This method's completion occurs only after its internal
 fuchsia.thermal.Agent.SetThermalState call has completed.</p>
+
 
 #### Request {#Control.SetThermalState_Request}
 <table>
@@ -75,6 +79,7 @@ fuchsia.thermal.Agent.SetThermalState call has completed.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SubscriberInfo.actor_type">
             <td><code>actor_type</code></td>
@@ -82,6 +87,7 @@ fuchsia.thermal.Agent.SetThermalState call has completed.</p>
                 <code><a class='link' href='../fuchsia.thermal/'>fuchsia.thermal</a>/<a class='link' href='../fuchsia.thermal/#ActorType'>ActorType</a></code>
             </td>
             <td><p>A value to indicate which type of subsystem an Actor connection represents.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SubscriberInfo.num_thermal_states">
@@ -90,6 +96,7 @@ fuchsia.thermal.Agent.SetThermalState call has completed.</p>
                 <code>uint32</code>
             </td>
             <td><p>The number of states (including 0) supported by this subscriber.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -116,6 +123,7 @@ fuchsia.thermal.Agent.SetThermalState call has completed.</p>
                 <td><code>uint32</code></td>
             <td><p>This arbitrarily-chosen value is the maximum number of entries in the vector
 <code>thermal_states_for_subscribers</code> returned by <code>GetSupportedThermalStates</code>.</p>
+
 </td>
         </tr>
     

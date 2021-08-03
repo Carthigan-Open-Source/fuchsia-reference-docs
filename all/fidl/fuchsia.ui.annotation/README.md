@@ -5,6 +5,7 @@
 # fuchsia.ui.annotation
 
 
+
 ## **PROTOCOLS**
 
 ## Registry {#Registry}
@@ -13,6 +14,7 @@
 <p>Annotation allows a privileged client service to create an &quot;annotation&quot;
 <code>ViewHolder</code>, linked with an annotation <code>View</code> drawn within the View-space
 of the existing client <code>View</code>.</p>
+
 
 ### CreateAnnotationViewHolder {#Registry.CreateAnnotationViewHolder}
 
@@ -48,6 +50,7 @@ Clients should remove the annotation <code>View</code> and <code>Session</code> 
 <li>ZX_ERR_INVALID_ARGS, if the provided <code>ViewRef</code> is invalid.</li>
 <li>ZX_ERR_PEER_CLOSED, if Scenic fails creating the annotation <code>ViewHolder</code>.</li>
 </ul>
+
 
 #### Request {#Registry.CreateAnnotationViewHolder_Request}
 <table>

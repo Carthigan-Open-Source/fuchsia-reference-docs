@@ -5,6 +5,7 @@
 # fuchsia.device.mock
 
 
+
 ## **PROTOCOLS**
 
 ## MockDevice {#MockDevice}
@@ -14,9 +15,11 @@
 Any method that returns a list of actions is interpreted as requesting the corresponding hook
 to perform that list of actions in order.</p>
 
+
 ### AddDeviceDone {#MockDevice.AddDeviceDone}
 
 <p>Notification that the requested action was done</p>
+
 
 #### Request {#MockDevice.AddDeviceDone_Request}
 <table>
@@ -33,6 +36,7 @@ to perform that list of actions in order.</p>
 ### Bind {#MockDevice.Bind}
 
 <p><code>record.device_id</code> corresponds to the parent here.</p>
+
 
 #### Request {#MockDevice.Bind_Request}
 <table>
@@ -56,6 +60,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 ### Close {#MockDevice.Close}
+
 
 
 #### Request {#MockDevice.Close_Request}
@@ -87,6 +92,7 @@ to perform that list of actions in order.</p>
 ### GetProtocol {#MockDevice.GetProtocol}
 
 
+
 #### Request {#MockDevice.GetProtocol_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -116,6 +122,7 @@ to perform that list of actions in order.</p>
 ### GetSize {#MockDevice.GetSize}
 
 
+
 #### Request {#MockDevice.GetSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -140,6 +147,7 @@ to perform that list of actions in order.</p>
 ### Message {#MockDevice.Message}
 
 
+
 #### Request {#MockDevice.Message_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -162,6 +170,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 ### Open {#MockDevice.Open}
+
 
 
 #### Request {#MockDevice.Open_Request}
@@ -191,6 +200,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 ### Read {#MockDevice.Read}
+
 
 
 #### Request {#MockDevice.Read_Request}
@@ -227,6 +237,7 @@ to perform that list of actions in order.</p>
 ### Release {#MockDevice.Release}
 
 
+
 #### Request {#MockDevice.Release_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -240,6 +251,7 @@ to perform that list of actions in order.</p>
 
 
 ### Resume {#MockDevice.Resume}
+
 
 
 #### Request {#MockDevice.Resume_Request}
@@ -271,6 +283,7 @@ to perform that list of actions in order.</p>
 ### ResumeReplyDone {#MockDevice.ResumeReplyDone}
 
 
+
 #### Request {#MockDevice.ResumeReplyDone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -284,6 +297,7 @@ to perform that list of actions in order.</p>
 
 
 ### Rxrpc {#MockDevice.Rxrpc}
+
 
 
 #### Request {#MockDevice.Rxrpc_Request}
@@ -308,6 +322,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 ### Suspend {#MockDevice.Suspend}
+
 
 
 #### Request {#MockDevice.Suspend_Request}
@@ -349,6 +364,7 @@ to perform that list of actions in order.</p>
 ### SuspendReplyDone {#MockDevice.SuspendReplyDone}
 
 
+
 #### Request {#MockDevice.SuspendReplyDone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -362,6 +378,7 @@ to perform that list of actions in order.</p>
 
 
 ### Unbind {#MockDevice.Unbind}
+
 
 
 #### Request {#MockDevice.Unbind_Request}
@@ -388,6 +405,7 @@ to perform that list of actions in order.</p>
 ### UnbindReplyDone {#MockDevice.UnbindReplyDone}
 
 
+
 #### Request {#MockDevice.UnbindReplyDone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -401,6 +419,7 @@ to perform that list of actions in order.</p>
 
 
 ### Write {#MockDevice.Write}
+
 
 
 #### Request {#MockDevice.Write_Request}
@@ -441,9 +460,11 @@ to perform that list of actions in order.</p>
 Any method that returns a list of actions is interpreted as requesting the corresponding hook
 to perform that list of actions in order.</p>
 
+
 ### AddDeviceDone {#MockDevice.AddDeviceDone}
 
 <p>Notification that the requested action was done</p>
+
 
 #### Request {#MockDevice.AddDeviceDone_Request}
 <table>
@@ -460,6 +481,7 @@ to perform that list of actions in order.</p>
 ### Bind {#MockDevice.Bind}
 
 <p><code>record.device_id</code> corresponds to the parent here.</p>
+
 
 #### Request {#MockDevice.Bind_Request}
 <table>
@@ -483,6 +505,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 ### Close {#MockDevice.Close}
+
 
 
 #### Request {#MockDevice.Close_Request}
@@ -514,6 +537,7 @@ to perform that list of actions in order.</p>
 ### GetProtocol {#MockDevice.GetProtocol}
 
 
+
 #### Request {#MockDevice.GetProtocol_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -543,6 +567,7 @@ to perform that list of actions in order.</p>
 ### GetSize {#MockDevice.GetSize}
 
 
+
 #### Request {#MockDevice.GetSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -567,6 +592,7 @@ to perform that list of actions in order.</p>
 ### Message {#MockDevice.Message}
 
 
+
 #### Request {#MockDevice.Message_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -589,6 +615,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 ### Open {#MockDevice.Open}
+
 
 
 #### Request {#MockDevice.Open_Request}
@@ -618,6 +645,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 ### Read {#MockDevice.Read}
+
 
 
 #### Request {#MockDevice.Read_Request}
@@ -654,6 +682,7 @@ to perform that list of actions in order.</p>
 ### Release {#MockDevice.Release}
 
 
+
 #### Request {#MockDevice.Release_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -667,6 +696,7 @@ to perform that list of actions in order.</p>
 
 
 ### Resume {#MockDevice.Resume}
+
 
 
 #### Request {#MockDevice.Resume_Request}
@@ -698,6 +728,7 @@ to perform that list of actions in order.</p>
 ### ResumeReplyDone {#MockDevice.ResumeReplyDone}
 
 
+
 #### Request {#MockDevice.ResumeReplyDone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -711,6 +742,7 @@ to perform that list of actions in order.</p>
 
 
 ### Rxrpc {#MockDevice.Rxrpc}
+
 
 
 #### Request {#MockDevice.Rxrpc_Request}
@@ -735,6 +767,7 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 ### Suspend {#MockDevice.Suspend}
+
 
 
 #### Request {#MockDevice.Suspend_Request}
@@ -776,6 +809,7 @@ to perform that list of actions in order.</p>
 ### SuspendReplyDone {#MockDevice.SuspendReplyDone}
 
 
+
 #### Request {#MockDevice.SuspendReplyDone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -789,6 +823,7 @@ to perform that list of actions in order.</p>
 
 
 ### Unbind {#MockDevice.Unbind}
+
 
 
 #### Request {#MockDevice.Unbind_Request}
@@ -815,6 +850,7 @@ to perform that list of actions in order.</p>
 ### UnbindReplyDone {#MockDevice.UnbindReplyDone}
 
 
+
 #### Request {#MockDevice.UnbindReplyDone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -828,6 +864,7 @@ to perform that list of actions in order.</p>
 
 
 ### Write {#MockDevice.Write}
+
 
 
 #### Request {#MockDevice.Write_Request}
@@ -867,9 +904,11 @@ to perform that list of actions in order.</p>
 <p>Interface for requesting a mock device thread do something.  The mock device implements
 this interface.  Closing the interface causes the thread to exit.</p>
 
+
 ### AddDeviceDone {#MockDeviceThread.AddDeviceDone}
 
 <p>Notification that the requested action was done</p>
+
 
 
 
@@ -887,6 +926,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 <p>Perform the actions in the given list.  Threads may not create other threads.</p>
 
+
 #### Request {#MockDeviceThread.PerformActions_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -900,6 +940,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 
 ### ResumeReplyDone {#MockDeviceThread.ResumeReplyDone}
+
 
 
 
@@ -919,6 +960,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 
 
+
 #### Response {#MockDeviceThread.SuspendReplyDone_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -930,6 +972,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
         </tr></table>
 
 ### UnbindReplyDone {#MockDeviceThread.UnbindReplyDone}
+
 
 
 
@@ -950,9 +993,11 @@ this interface.  Closing the interface causes the thread to exit.</p>
 <p>Interface for requesting a mock device thread do something.  The mock device implements
 this interface.  Closing the interface causes the thread to exit.</p>
 
+
 ### AddDeviceDone {#MockDeviceThread.AddDeviceDone}
 
 <p>Notification that the requested action was done</p>
+
 
 
 
@@ -970,6 +1015,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 <p>Perform the actions in the given list.  Threads may not create other threads.</p>
 
+
 #### Request {#MockDeviceThread.PerformActions_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -983,6 +1029,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 
 ### ResumeReplyDone {#MockDeviceThread.ResumeReplyDone}
+
 
 
 
@@ -1002,6 +1049,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 
 
+
 #### Response {#MockDeviceThread.SuspendReplyDone_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1013,6 +1061,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
         </tr></table>
 
 ### UnbindReplyDone {#MockDeviceThread.UnbindReplyDone}
+
 
 
 
@@ -1037,6 +1086,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 <p>Request to add a new child device</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddDeviceAction.action_id">
             <td><code>action_id</code></td>
@@ -1044,6 +1094,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
                 <code>uint64</code>
             </td>
             <td><p>Value that will be echoed back in the completion message</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="AddDeviceAction.do_bind">
@@ -1053,6 +1104,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
             </td>
             <td><p>If true, will let the device go through the bind protocol.
 Otherwise, will just create another mock device and skip binding.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="AddDeviceAction.controller">
@@ -1061,6 +1113,7 @@ Otherwise, will just create another mock device and skip binding.</p>
                 <code><a class='link' href='#MockDevice'>MockDevice</a>?</code>
             </td>
             <td><p>If creating a mock device, the service the new device will listen to.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="AddDeviceAction.name">
@@ -1070,6 +1123,7 @@ Otherwise, will just create another mock device and skip binding.</p>
             </td>
             <td><p>The name that should be given to the new device.  Used by devfs and
 debug messages.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="AddDeviceAction.properties">
@@ -1078,6 +1132,7 @@ debug messages.</p>
                 <code>vector&lt;uint64&gt;[32]</code>
             </td>
             <td><p>The properties to attach the newly created device</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="AddDeviceAction.expect_status">
@@ -1086,6 +1141,7 @@ debug messages.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
             <td><p>The expected return status from device_add()</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1097,6 +1153,7 @@ debug messages.</p>
 <p>Request to add a new child device</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddDeviceAction.action_id">
             <td><code>action_id</code></td>
@@ -1104,6 +1161,7 @@ debug messages.</p>
                 <code>uint64</code>
             </td>
             <td><p>Value that will be echoed back in the completion message</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="AddDeviceAction.do_bind">
@@ -1113,6 +1171,7 @@ debug messages.</p>
             </td>
             <td><p>If true, will let the device go through the bind protocol.
 Otherwise, will just create another mock device and skip binding.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="AddDeviceAction.controller">
@@ -1121,6 +1180,7 @@ Otherwise, will just create another mock device and skip binding.</p>
                 <code><a class='link' href='#MockDevice'>MockDevice</a>?</code>
             </td>
             <td><p>If creating a mock device, the service the new device will listen to.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="AddDeviceAction.name">
@@ -1130,6 +1190,7 @@ Otherwise, will just create another mock device and skip binding.</p>
             </td>
             <td><p>The name that should be given to the new device.  Used by devfs and
 debug messages.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="AddDeviceAction.properties">
@@ -1138,6 +1199,7 @@ debug messages.</p>
                 <code>vector&lt;uint64&gt;[32]</code>
             </td>
             <td><p>The properties to attach the newly created device</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="AddDeviceAction.expect_status">
@@ -1146,6 +1208,7 @@ debug messages.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
             <td><p>The expected return status from device_add()</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1157,6 +1220,7 @@ debug messages.</p>
 <p>A record of the invocation of a hook</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HookInvocation.process_koid">
             <td><code>process_koid</code></td>
@@ -1164,6 +1228,7 @@ debug messages.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
             <td><p>Process that the hook was invoked in</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="HookInvocation.thread_koid">
@@ -1172,6 +1237,7 @@ debug messages.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
             <td><p>Thread that the hook was invoked on</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="HookInvocation.device_id">
@@ -1180,6 +1246,7 @@ debug messages.</p>
                 <code>uint64</code>
             </td>
             <td><p>An opaque identifier identifying a specific device</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1191,6 +1258,7 @@ debug messages.</p>
 <p>A record of the invocation of a hook</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HookInvocation.process_koid">
             <td><code>process_koid</code></td>
@@ -1198,6 +1266,7 @@ debug messages.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
             <td><p>Process that the hook was invoked in</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="HookInvocation.thread_koid">
@@ -1206,6 +1275,7 @@ debug messages.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
             <td><p>Thread that the hook was invoked on</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="HookInvocation.device_id">
@@ -1214,6 +1284,7 @@ debug messages.</p>
                 <code>uint64</code>
             </td>
             <td><p>An opaque identifier identifying a specific device</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1225,6 +1296,7 @@ debug messages.</p>
 <p>Marker struct for resume reply action</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ResumeReplyAction.action_id">
             <td><code>action_id</code></td>
@@ -1232,6 +1304,7 @@ debug messages.</p>
                 <code>uint64</code>
             </td>
             <td><p>Value that will be echoed back in the completion message</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1243,6 +1316,7 @@ debug messages.</p>
 <p>Marker struct for resume reply action</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ResumeReplyAction.action_id">
             <td><code>action_id</code></td>
@@ -1250,6 +1324,7 @@ debug messages.</p>
                 <code>uint64</code>
             </td>
             <td><p>Value that will be echoed back in the completion message</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1261,6 +1336,7 @@ debug messages.</p>
 <p>Marker struct for suspend reply action</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SuspendReplyAction.action_id">
             <td><code>action_id</code></td>
@@ -1268,6 +1344,7 @@ debug messages.</p>
                 <code>uint64</code>
             </td>
             <td><p>Value that will be echoed back in the completion message</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1279,6 +1356,7 @@ debug messages.</p>
 <p>Marker struct for suspend reply action</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SuspendReplyAction.action_id">
             <td><code>action_id</code></td>
@@ -1286,6 +1364,7 @@ debug messages.</p>
                 <code>uint64</code>
             </td>
             <td><p>Value that will be echoed back in the completion message</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1297,6 +1376,7 @@ debug messages.</p>
 <p>Marker struct for unbind reply action</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UnbindReplyAction.action_id">
             <td><code>action_id</code></td>
@@ -1304,6 +1384,7 @@ debug messages.</p>
                 <code>uint64</code>
             </td>
             <td><p>Value that will be echoed back in the completion message</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1315,6 +1396,7 @@ debug messages.</p>
 <p>Marker struct for unbind reply action</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UnbindReplyAction.action_id">
             <td><code>action_id</code></td>
@@ -1322,6 +1404,7 @@ debug messages.</p>
                 <code>uint64</code>
             </td>
             <td><p>Value that will be echoed back in the completion message</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1340,6 +1423,7 @@ debug messages.</p>
 
 <p>What a hook should do.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Action.return_status">
             <td><code>return_status</code></td>
@@ -1347,6 +1431,7 @@ debug messages.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
             <td><p>Return this status.</p>
+
 </td>
         </tr><tr id="Action.write">
             <td><code>write</code></td>
@@ -1354,6 +1439,7 @@ debug messages.</p>
                 <code>vector&lt;uint8&gt;[16384]</code>
             </td>
             <td><p>Write these bytes to the buffer associated with the hook.</p>
+
 </td>
         </tr><tr id="Action.create_thread">
             <td><code>create_thread</code></td>
@@ -1361,6 +1447,7 @@ debug messages.</p>
                 <code>request&lt;<a class='link' href='#MockDeviceThread'>MockDeviceThread</a>&gt;</code>
             </td>
             <td><p>Create a new thread with a processing loop.</p>
+
 </td>
         </tr><tr id="Action.async_remove_device">
             <td><code>async_remove_device</code></td>
@@ -1368,6 +1455,7 @@ debug messages.</p>
                 <code>bool</code>
             </td>
             <td><p>Invoke device_async_remove() on our device.</p>
+
 </td>
         </tr><tr id="Action.unbind_reply">
             <td><code>unbind_reply</code></td>
@@ -1375,6 +1463,7 @@ debug messages.</p>
                 <code><a class='link' href='#UnbindReplyAction'>UnbindReplyAction</a></code>
             </td>
             <td><p>Signal that the unbind has completed.</p>
+
 </td>
         </tr><tr id="Action.add_device">
             <td><code>add_device</code></td>
@@ -1382,6 +1471,7 @@ debug messages.</p>
                 <code><a class='link' href='#AddDeviceAction'>AddDeviceAction</a></code>
             </td>
             <td><p>Create a new child device</p>
+
 </td>
         </tr><tr id="Action.suspend_reply">
             <td><code>suspend_reply</code></td>
@@ -1389,13 +1479,15 @@ debug messages.</p>
                 <code><a class='link' href='#SuspendReplyAction'>SuspendReplyAction</a></code>
             </td>
             <td><p>Signal that the suspend has completed.</p>
+
 </td>
         </tr><tr id="Action.resume_reply">
             <td><code>resume_reply</code></td>
             <td>
                 <code><a class='link' href='#ResumeReplyAction'>ResumeReplyAction</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Action [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Action data-text="Action"}
@@ -1403,6 +1495,7 @@ debug messages.</p>
 
 <p>What a hook should do.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Action.return_status">
             <td><code>return_status</code></td>
@@ -1410,6 +1503,7 @@ debug messages.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
             <td><p>Return this status.</p>
+
 </td>
         </tr><tr id="Action.write">
             <td><code>write</code></td>
@@ -1417,6 +1511,7 @@ debug messages.</p>
                 <code>vector&lt;uint8&gt;[16384]</code>
             </td>
             <td><p>Write these bytes to the buffer associated with the hook.</p>
+
 </td>
         </tr><tr id="Action.create_thread">
             <td><code>create_thread</code></td>
@@ -1424,6 +1519,7 @@ debug messages.</p>
                 <code>request&lt;<a class='link' href='#MockDeviceThread'>MockDeviceThread</a>&gt;</code>
             </td>
             <td><p>Create a new thread with a processing loop.</p>
+
 </td>
         </tr><tr id="Action.async_remove_device">
             <td><code>async_remove_device</code></td>
@@ -1431,6 +1527,7 @@ debug messages.</p>
                 <code>bool</code>
             </td>
             <td><p>Invoke device_async_remove() on our device.</p>
+
 </td>
         </tr><tr id="Action.unbind_reply">
             <td><code>unbind_reply</code></td>
@@ -1438,6 +1535,7 @@ debug messages.</p>
                 <code><a class='link' href='#UnbindReplyAction'>UnbindReplyAction</a></code>
             </td>
             <td><p>Signal that the unbind has completed.</p>
+
 </td>
         </tr><tr id="Action.add_device">
             <td><code>add_device</code></td>
@@ -1445,6 +1543,7 @@ debug messages.</p>
                 <code><a class='link' href='#AddDeviceAction'>AddDeviceAction</a></code>
             </td>
             <td><p>Create a new child device</p>
+
 </td>
         </tr><tr id="Action.suspend_reply">
             <td><code>suspend_reply</code></td>
@@ -1452,13 +1551,15 @@ debug messages.</p>
                 <code><a class='link' href='#SuspendReplyAction'>SuspendReplyAction</a></code>
             </td>
             <td><p>Signal that the suspend has completed.</p>
+
 </td>
         </tr><tr id="Action.resume_reply">
             <td><code>resume_reply</code></td>
             <td>
                 <code><a class='link' href='#ResumeReplyAction'>ResumeReplyAction</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1474,7 +1575,8 @@ debug messages.</p>
                     <code>10</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_ACTIONS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=89">MAX_ACTIONS</a></td>
@@ -1482,7 +1584,8 @@ debug messages.</p>
                     <code>10</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_NAME_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=37">MAX_NAME_LEN</a></td>
@@ -1490,7 +1593,8 @@ debug messages.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_NAME_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=37">MAX_NAME_LEN</a></td>
@@ -1498,7 +1602,8 @@ debug messages.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_PROPERTIES_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=36">MAX_PROPERTIES_LEN</a></td>
@@ -1506,7 +1611,8 @@ debug messages.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_PROPERTIES_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=36">MAX_PROPERTIES_LEN</a></td>
@@ -1514,7 +1620,8 @@ debug messages.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_WRITE_BYTES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=90">MAX_WRITE_BYTES</a></td>
@@ -1522,7 +1629,8 @@ debug messages.</p>
                     <code>16384</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_WRITE_BYTES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/mock-device/mock-device.test.fidl;l=90">MAX_WRITE_BYTES</a></td>
@@ -1530,7 +1638,8 @@ debug messages.</p>
                     <code>16384</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

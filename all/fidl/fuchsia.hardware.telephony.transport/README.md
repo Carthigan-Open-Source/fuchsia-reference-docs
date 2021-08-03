@@ -5,15 +5,18 @@
 # fuchsia.hardware.telephony.transport
 
 
+
 ## **PROTOCOLS**
 
 ## Qmi {#Qmi}
 *Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.telephony.transport/qmi.fidl;l=9)*
 
 
+
 ### SetChannel {#Qmi.SetChannel}
 
 <p>Give a channel handle that transports bi-directional QMI messages</p>
+
 
 #### Request {#Qmi.SetChannel_Request}
 <table>
@@ -41,6 +44,7 @@
 <p>Configure the network used by the transport
 Currently only sets network up/down</p>
 
+
 #### Request {#Qmi.SetNetwork_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -60,6 +64,7 @@ Currently only sets network up/down</p>
 ### SetSnoopChannel {#Qmi.SetSnoopChannel}
 
 <p>Pass an interface for QMI message snooping</p>
+
 
 #### Request {#Qmi.SetSnoopChannel_Request}
 <table>
@@ -91,12 +96,14 @@ Currently only sets network up/down</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Qmi_SetSnoopChannel_Response  {#Qmi_SetSnoopChannel_Response data-text="Qmi_SetSnoopChannel_Response"}
 *Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.telephony.transport/qmi.fidl;l=24)*
+
 
 
 
@@ -116,23 +123,27 @@ Currently only sets network up/down</p>
 *Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.telephony.transport/qmi.fidl;l=13)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Qmi_SetChannel_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Qmi_SetChannel_Response'>Qmi_SetChannel_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Qmi_SetChannel_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Qmi_SetSnoopChannel_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Qmi_SetSnoopChannel_Result data-text="Qmi_SetSnoopChannel_Result"}
 *Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.telephony.transport/qmi.fidl;l=24)*
+
 
 
 <table>
@@ -141,13 +152,15 @@ Currently only sets network up/down</p>
             <td>
                 <code><a class='link' href='#Qmi_SetSnoopChannel_Response'>Qmi_SetSnoopChannel_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Qmi_SetSnoopChannel_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

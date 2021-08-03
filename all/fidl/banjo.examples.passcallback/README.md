@@ -5,13 +5,16 @@
 # banjo.examples.passcallback
 
 
+
 ## **PROTOCOLS**
 
 ## ActionNotify {#ActionNotify}
 *Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=27)*
 
 
+
 ### Callback {#ActionNotify.Callback}
+
 
 
 #### Request {#ActionNotify.Callback_Request}
@@ -39,7 +42,9 @@
 *Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=36)*
 
 
+
 ### GetCallback {#ActionProtocol.GetCallback}
+
 
 
 #### Request {#ActionProtocol.GetCallback_Request}
@@ -69,6 +74,7 @@
         </tr></table>
 
 ### RegisterCallback {#ActionProtocol.RegisterCallback}
+
 
 
 #### Request {#ActionProtocol.RegisterCallback_Request}
@@ -106,20 +112,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Point.x">
             <td><code>x</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Point.y">
             <td><code>y</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -135,15 +144,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Action.START">
             <td><code>START</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.STOP">
             <td><code>STOP</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Direction [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Direction}
@@ -153,23 +165,28 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Direction.UP">
             <td><code>UP</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Direction.DOWN">
             <td><code>DOWN</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Direction.LEFT">
             <td><code>LEFT</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Direction.RIGHT">
             <td><code>RIGHT</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

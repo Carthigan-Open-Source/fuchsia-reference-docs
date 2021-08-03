@@ -5,6 +5,7 @@
 # fuchsia.hardware.block.encrypted
 
 
+
 ## **PROTOCOLS**
 
 ## DeviceManager {#DeviceManager}
@@ -17,6 +18,7 @@ This protocol allows the caller to make requests to unseal the device (by
 providing the appropriate key) and to seal the device (rendering its
 contents inaccessible).</p>
 
+
 ### Seal {#DeviceManager.Seal}
 
 <p>Seals the device, causing any previously-created child zxcrypt Device to
@@ -24,6 +26,7 @@ be removed some time later.  (Someday we'd like this to only return once
 the unsealed child device is removed, but that's not straightforward today.)
 Returns <code>ZX_ERR_BAD_STATE</code> if the device is already sealed.
 Returns <code>ZX_OK</code> on success.</p>
+
 
 #### Request {#DeviceManager.Seal_Request}
 <table>
@@ -50,6 +53,7 @@ unsealed, the device will remain in that state until <code>Seal()</code> is call
 or the device is unbound.
 Returns <code>ZX_OK</code> on success.
 Returns other errors if operations on the underlying block device return errors.</p>
+
 
 #### Request {#DeviceManager.Shred_Request}
 <table>
@@ -78,6 +82,7 @@ Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>slot</code> is invalid.
 Returns <code>ZX_ERR_BAD_STATE</code> and keeps the device open if the device is already unsealed.
 Returns other errors if operations on the underlying block device return errors.
 Returns <code>ZX_OK</code> on success.</p>
+
 
 #### Request {#DeviceManager.Unseal_Request}
 <table>
@@ -131,6 +136,7 @@ Returns <code>ZX_OK</code> on success.</p>
             <td><p>We require simple layout to use the simple C bindings, and simple layout
 requires that we have non-maximal length bounds, so give some excessively
 large key length here so we can use the simple layout.</p>
+
 </td>
         </tr>
     

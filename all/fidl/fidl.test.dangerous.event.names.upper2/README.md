@@ -5,13 +5,16 @@
 # fidl.test.dangerous.event.names.upper2
 
 
+
 ## **PROTOCOLS**
 
 ## DangerousEvents {#DangerousEvents}
 *Defined in [fidl.test.dangerous.event.names.upper2/fidl.test.dangerous.event.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.event.names.upper2.test.fidl;l=6)*
 
 
+
 ### ALIGNAS {#DangerousEvents.ALIGNAS}
+
 
 
 
@@ -26,12 +29,14 @@
 
 
 
+
 #### Response {#DangerousEvents.AS_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### ATOMIC_CANCEL {#DangerousEvents.ATOMIC_CANCEL}
+
 
 
 
@@ -46,12 +51,14 @@
 
 
 
+
 #### Response {#DangerousEvents.AWAIT_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### BOOL {#DangerousEvents.BOOL}
+
 
 
 
@@ -66,12 +73,14 @@
 
 
 
+
 #### Response {#DangerousEvents.CASE_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### CHAR16_T {#DangerousEvents.CHAR16_T}
+
 
 
 
@@ -86,12 +95,14 @@
 
 
 
+
 #### Response {#DangerousEvents.COMPL_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### CONSTEXPR {#DangerousEvents.CONSTEXPR}
+
 
 
 
@@ -106,12 +117,14 @@
 
 
 
+
 #### Response {#DangerousEvents.CO_AWAIT_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### CRATE {#DangerousEvents.CRATE}
+
 
 
 
@@ -126,12 +139,14 @@
 
 
 
+
 #### Response {#DangerousEvents.DEFAULT_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### DO {#DangerousEvents.DO}
+
 
 
 
@@ -146,12 +161,14 @@
 
 
 
+
 #### Response {#DangerousEvents.ELSE_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### ENUM {#DangerousEvents.ENUM}
+
 
 
 
@@ -166,12 +183,14 @@
 
 
 
+
 #### Response {#DangerousEvents.EXPORT_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### FACTORY {#DangerousEvents.FACTORY}
+
 
 
 
@@ -186,12 +205,14 @@
 
 
 
+
 #### Response {#DangerousEvents.FINAL_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### FOR {#DangerousEvents.FOR}
+
 
 
 
@@ -206,12 +227,14 @@
 
 
 
+
 #### Response {#DangerousEvents.FUTURE_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### GOTO {#DangerousEvents.GOTO}
+
 
 
 
@@ -226,12 +249,14 @@
 
 
 
+
 #### Response {#DangerousEvents.IMPL_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### INDEX {#DangerousEvents.INDEX}
+
 
 
 
@@ -246,12 +271,14 @@
 
 
 
+
 #### Response {#DangerousEvents.INT32_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### INTERNAL_TAG {#DangerousEvents.INTERNAL_TAG}
+
 
 
 
@@ -266,12 +293,14 @@
 
 
 
+
 #### Response {#DangerousEvents.LIBRARY_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### MACRO {#DangerousEvents.MACRO}
+
 
 
 
@@ -286,12 +315,14 @@
 
 
 
+
 #### Response {#DangerousEvents.MOD_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### MUTABLE {#DangerousEvents.MUTABLE}
+
 
 
 
@@ -306,12 +337,14 @@
 
 
 
+
 #### Response {#DangerousEvents.NOT_EQ_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### NO_SUCH_METHOD {#DangerousEvents.NO_SUCH_METHOD}
+
 
 
 
@@ -326,12 +359,14 @@
 
 
 
+
 #### Response {#DangerousEvents.OBJECT_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### ON_OPEN {#DangerousEvents.ON_OPEN}
+
 
 
 
@@ -346,12 +381,14 @@
 
 
 
+
 #### Response {#DangerousEvents.OR_EQ_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### PRIV {#DangerousEvents.PRIV}
+
 
 
 
@@ -366,12 +403,14 @@
 
 
 
+
 #### Response {#DangerousEvents.PROXY_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### RANGE {#DangerousEvents.RANGE}
+
 
 
 
@@ -386,12 +425,14 @@
 
 
 
+
 #### Response {#DangerousEvents.REQUIRES_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### RHS {#DangerousEvents.RHS}
+
 
 
 
@@ -406,12 +447,14 @@
 
 
 
+
 #### Response {#DangerousEvents.SELF_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### SHORT {#DangerousEvents.SHORT}
+
 
 
 
@@ -426,12 +469,14 @@
 
 
 
+
 #### Response {#DangerousEvents.STATIC_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### STRING {#DangerousEvents.STRING}
+
 
 
 
@@ -446,12 +491,14 @@
 
 
 
+
 #### Response {#DangerousEvents.SWITCH_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### THREAD_LOCAL {#DangerousEvents.THREAD_LOCAL}
+
 
 
 
@@ -466,12 +513,14 @@
 
 
 
+
 #### Response {#DangerousEvents.TRY_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### TYPENAME {#DangerousEvents.TYPENAME}
+
 
 
 
@@ -486,12 +535,14 @@
 
 
 
+
 #### Response {#DangerousEvents.UINT64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### UNKNOWN_BYTES {#DangerousEvents.UNKNOWN_BYTES}
+
 
 
 
@@ -506,12 +557,14 @@
 
 
 
+
 #### Response {#DangerousEvents.UNSIZED_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### VALUE_OF {#DangerousEvents.VALUE_OF}
+
 
 
 
@@ -526,12 +579,14 @@
 
 
 
+
 #### Response {#DangerousEvents.VEC_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### WCHAR_T {#DangerousEvents.WCHAR_T}
+
 
 
 
@@ -546,12 +601,14 @@
 
 
 
+
 #### Response {#DangerousEvents.WITH_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### YIELD {#DangerousEvents.YIELD}
+
 
 
 

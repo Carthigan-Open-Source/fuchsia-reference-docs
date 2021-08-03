@@ -5,12 +5,14 @@
 # fuchsia.sys.index
 
 
+
 ## **PROTOCOLS**
 
 ## ComponentIndex {#ComponentIndex}
 *Defined in [fuchsia.sys.index/index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_index/fidl/index.fidl;l=13)*
 
 <p>ComponentIndex provides search and indexing interfaces for components.</p>
+
 
 ### FuzzySearch {#ComponentIndex.FuzzySearch}
 
@@ -22,6 +24,7 @@ Additionally, the forward slash '/' is allowed, to match URI path
 segments. Period '.' is also allowed, to match file extensions.</p>
 <p>There is no support for globbing.</p>
 <p>Returns an empty list if there are no matches, or if needle is empty.</p>
+
 
 #### Request {#ComponentIndex.FuzzySearch_Request}
 <table>
@@ -53,13 +56,15 @@ segments. Period '.' is also allowed, to match file extensions.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ComponentIndex_FuzzySearch_Response.uris">
             <td><code>uris</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -76,11 +81,13 @@ Type: <code>uint32</code>
 <p>Errors that the FuzzySearch interface presents.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FuzzySearchError.MALFORMED_INPUT">
             <td><code>MALFORMED_INPUT</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -93,19 +100,22 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.sys.index/index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_index/fidl/index.fidl;l=27)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ComponentIndex_FuzzySearch_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ComponentIndex_FuzzySearch_Response'>ComponentIndex_FuzzySearch_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ComponentIndex_FuzzySearch_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FuzzySearchError'>FuzzySearchError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

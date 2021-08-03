@@ -5,13 +5,16 @@
 # banjo.examples.order2
 
 
+
 ## **PROTOCOLS**
 
 ## Bar {#Bar}
 *Defined in [banjo.examples.order2/order2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order2.test.fidl;l=12)*
 
 
+
 ### World {#Bar.World}
+
 
 
 #### Request {#Bar.World_Request}
@@ -34,7 +37,9 @@
 *Defined in [banjo.examples.order2/order2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order2.test.fidl;l=7)*
 
 
+
 ### Hello {#Foo.Hello}
+
 
 
 #### Request {#Foo.Hello_Request}

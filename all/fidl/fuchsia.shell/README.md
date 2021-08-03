@@ -5,12 +5,14 @@
 # fuchsia.shell
 
 
+
 ## **PROTOCOLS**
 
 ## Shell {#Shell}
 *Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=193)*
 
 <p>Defines the protocol to communicate with a shell interpreter.</p>
+
 
 ### AddNodes {#Shell.AddNodes}
 
@@ -23,6 +25,7 @@ added to the interpreter AST.</li>
 That means that you should do a depth first traversal of your graph to generate these
 calls.</li>
 </ul>
+
 
 #### Request {#Shell.AddNodes_Request}
 <table>
@@ -55,6 +58,7 @@ that the id is unique. A context_id can be reused as soon as OnExecutionDone is
 received.</li>
 </ul>
 
+
 #### Request {#Shell.CreateExecutionContext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -77,6 +81,7 @@ are dumped.</p>
 <li><code>context_id</code> the id for the execution context previously created with
 CreateExecutionContext.</li>
 </ul>
+
 
 #### Request {#Shell.DumpExecutionContext_Request}
 <table>
@@ -104,6 +109,7 @@ If you need to execute more instructions, you need to create another execution c
 CreateExecutionContext.</li>
 </ul>
 
+
 #### Request {#Shell.ExecuteExecutionContext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -122,6 +128,7 @@ CreateExecutionContext.</li>
 <ul>
 <li><code>context_id</code> the execution context id.</li>
 </ul>
+
 
 
 
@@ -149,6 +156,7 @@ For semantic errors, this is the location of the error (only one item).
 For global errors (not relative to a file), this is empty.</li>
 <li><code>error_message</code> the text message for the error.</li>
 </ul>
+
 
 
 
@@ -185,6 +193,7 @@ Once this event is called, the execution context is destroyed.</p>
 
 
 
+
 #### Response {#Shell.OnExecutionDone_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -215,6 +224,7 @@ vector.</li>
 <li><code>partial_result</code> if true, the result is partial and at least one other event will be
 called. All the nodes must be used to reconstruct the original value.</li>
 </ul>
+
 
 
 
@@ -256,6 +266,7 @@ called. All the results must be concatenated to reconstruct the original text.</
 
 
 
+
 #### Response {#Shell.OnTextResult_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -284,6 +295,7 @@ called. All the results must be concatenated to reconstruct the original text.</
 empty).</li>
 </ul>
 
+
 #### Request {#Shell.Shutdown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -310,6 +322,7 @@ empty).</li>
 <p>Defines an addition.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Addition.with_exceptions">
             <td><code>with_exceptions</code></td>
@@ -317,6 +330,7 @@ empty).</li>
                 <code>bool</code>
             </td>
             <td><p>Throws an exception if we have an overflow or an underflow.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Addition.left">
@@ -325,6 +339,7 @@ empty).</li>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
             </td>
             <td><p>Left term.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Addition.right">
@@ -333,6 +348,7 @@ empty).</li>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
             </td>
             <td><p>Right term.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -344,6 +360,7 @@ empty).</li>
 <p>Defines an assignment.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Assignment.destination">
             <td><code>destination</code></td>
@@ -351,6 +368,7 @@ empty).</li>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
             </td>
             <td><p>The destination. It must be a L Value.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Assignment.source">
@@ -359,6 +377,7 @@ empty).</li>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
             </td>
             <td><p>The source. It's an expression.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -370,6 +389,7 @@ empty).</li>
 <p>Defines an integer value.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IntegerLiteral.absolute_value">
             <td><code>absolute_value</code></td>
@@ -378,6 +398,7 @@ empty).</li>
             </td>
             <td><p>The absolute value of the value. The first value in the vector is the less significant 64
 bits.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="IntegerLiteral.negative">
@@ -387,6 +408,7 @@ bits.</p>
             </td>
             <td><p>If true, the value is negative (-absolute_value).
 There is no negative zero. That means that, for zero, negative should be false.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -399,6 +421,7 @@ There is no negative zero. That means that, for zero, negative should be false.<
 by another node.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NodeDefinition.node_id">
             <td><code>node_id</code></td>
@@ -406,6 +429,7 @@ by another node.</p>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
             </td>
             <td><p>Id of the node.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="NodeDefinition.node">
@@ -414,6 +438,7 @@ by another node.</p>
                 <code><a class='link' href='#Node'>Node</a></code>
             </td>
             <td><p>The node to be defined.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="NodeDefinition.root_node">
@@ -431,6 +456,7 @@ executions. They are available each time ExecuteExecutionContext is called even 
 have been defined before another call of ExecuteExecutionContext.</p>
 <p>When root_node is false, the node is pending and must be used by another node before
 ExecuteExecutionContext is called.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -442,6 +468,7 @@ ExecuteExecutionContext is called.</p>
 <p>Defines a unique identifier for an AST node.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NodeId.file_id">
             <td><code>file_id</code></td>
@@ -449,6 +476,7 @@ ExecuteExecutionContext is called.</p>
                 <code>uint64</code>
             </td>
             <td><p>The id of the file.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="NodeId.node_id">
@@ -457,6 +485,7 @@ ExecuteExecutionContext is called.</p>
                 <code>uint64</code>
             </td>
             <td><p>The id of the node for that file.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -468,6 +497,7 @@ ExecuteExecutionContext is called.</p>
 <p>Defines an object value.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ObjectDefinition.fields">
             <td><code>fields</code></td>
@@ -475,6 +505,7 @@ ExecuteExecutionContext is called.</p>
                 <code>vector&lt;<a class='link' href='#NodeId'>NodeId</a>&gt;</code>
             </td>
             <td><p>A list of nodes of type ObjectFieldDefinition corresponding to the fields of this object.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ObjectDefinition.object_schema">
@@ -482,13 +513,15 @@ ExecuteExecutionContext is called.</p>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### ObjectFieldDefinition  {#ObjectFieldDefinition data-text="ObjectFieldDefinition"}
 *Defined in [fuchsia.shell/shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/shell/fidl/fuchsia.shell/shell.fidl;l=96)*
+
 
 
 
@@ -499,6 +532,7 @@ ExecuteExecutionContext is called.</p>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
             </td>
             <td><p>The schema of this field.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ObjectFieldDefinition.value">
@@ -507,6 +541,7 @@ ExecuteExecutionContext is called.</p>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
             </td>
             <td><p>The nodeid containing the value of this field.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -518,6 +553,7 @@ ExecuteExecutionContext is called.</p>
 <p>A definition of a field of an object.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ObjectFieldSchemaDefinition.type">
             <td><code>type</code></td>
@@ -525,6 +561,7 @@ ExecuteExecutionContext is called.</p>
                 <code><a class='link' href='#ShellType'>ShellType</a></code>
             </td>
             <td><p>The type of the field.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ObjectFieldSchemaDefinition.name">
@@ -533,6 +570,7 @@ ExecuteExecutionContext is called.</p>
                 <code>string</code>
             </td>
             <td><p>The name of the field.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -543,13 +581,15 @@ ExecuteExecutionContext is called.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ObjectSchemaDefinition.fields">
             <td><code>fields</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#NodeId'>NodeId</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -560,6 +600,7 @@ ExecuteExecutionContext is called.</p>
 <p>Defines a variable.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VariableDefinition.name">
             <td><code>name</code></td>
@@ -567,6 +608,7 @@ ExecuteExecutionContext is called.</p>
                 <code>string</code>
             </td>
             <td><p>The name of the variable.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="VariableDefinition.type">
@@ -575,6 +617,7 @@ ExecuteExecutionContext is called.</p>
                 <code><a class='link' href='#ShellType'>ShellType</a></code>
             </td>
             <td><p>The type of the variable.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="VariableDefinition.mutable_value">
@@ -583,6 +626,7 @@ ExecuteExecutionContext is called.</p>
                 <code>bool</code>
             </td>
             <td><p>True if the variable can be modified afterward.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="VariableDefinition.initial_value">
@@ -591,6 +635,7 @@ ExecuteExecutionContext is called.</p>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
             </td>
             <td><p>The node which defines the initial value.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -608,76 +653,91 @@ Type: <code>uint32</code>
 <p>Defines the builtin types.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BuiltinType.BOOL">
             <td><code>BOOL</code></td>
             <td><code>0</code></td>
             <td><p>A Boolean (true/false).</p>
+
 </td>
         </tr><tr id="BuiltinType.CHAR">
             <td><code>CHAR</code></td>
             <td><code>1</code></td>
             <td><p>An unicode character.</p>
+
 </td>
         </tr><tr id="BuiltinType.STRING">
             <td><code>STRING</code></td>
             <td><code>2</code></td>
             <td><p>A UTF8 string.</p>
+
 </td>
         </tr><tr id="BuiltinType.INT8">
             <td><code>INT8</code></td>
             <td><code>3</code></td>
             <td><p>8 bit signed integer.</p>
+
 </td>
         </tr><tr id="BuiltinType.UINT8">
             <td><code>UINT8</code></td>
             <td><code>4</code></td>
             <td><p>8 bit unsigned integer.</p>
+
 </td>
         </tr><tr id="BuiltinType.INT16">
             <td><code>INT16</code></td>
             <td><code>5</code></td>
             <td><p>16 bit signed integer.</p>
+
 </td>
         </tr><tr id="BuiltinType.UINT16">
             <td><code>UINT16</code></td>
             <td><code>6</code></td>
             <td><p>16 bit unsigned integer.</p>
+
 </td>
         </tr><tr id="BuiltinType.INT32">
             <td><code>INT32</code></td>
             <td><code>7</code></td>
             <td><p>32 bit signed integer.</p>
+
 </td>
         </tr><tr id="BuiltinType.UINT32">
             <td><code>UINT32</code></td>
             <td><code>8</code></td>
             <td><p>32 bit unsigned integer.</p>
+
 </td>
         </tr><tr id="BuiltinType.INT64">
             <td><code>INT64</code></td>
             <td><code>9</code></td>
             <td><p>64 bit signed integer.</p>
+
 </td>
         </tr><tr id="BuiltinType.UINT64">
             <td><code>UINT64</code></td>
             <td><code>10</code></td>
             <td><p>64 bit unsigned integer.</p>
+
 </td>
         </tr><tr id="BuiltinType.INTEGER">
             <td><code>INTEGER</code></td>
             <td><code>11</code></td>
             <td><p>Infinite precision integer (signed).</p>
+
 </td>
         </tr><tr id="BuiltinType.FLOAT32">
             <td><code>FLOAT32</code></td>
             <td><code>12</code></td>
             <td><p>32 bit floating-point.</p>
+
 </td>
         </tr><tr id="BuiltinType.FLOAT64">
             <td><code>FLOAT64</code></td>
             <td><code>13</code></td>
             <td><p>64 bit floating-point.</p>
+
 </td>
         </tr></table>
 
@@ -689,26 +749,31 @@ Type: <code>uint32</code>
 <p>Result of a ExecutePendingInstructions.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ExecuteResult.UNDEF">
             <td><code>UNDEF</code></td>
             <td><code>0</code></td>
             <td><p>Only used for fields. This will never be used by ExecutePedningInstructions.</p>
+
 </td>
         </tr><tr id="ExecuteResult.OK">
             <td><code>OK</code></td>
             <td><code>1</code></td>
             <td><p>Execution finished without error.</p>
+
 </td>
         </tr><tr id="ExecuteResult.EXECUTION_ERROR">
             <td><code>EXECUTION_ERROR</code></td>
             <td><code>2</code></td>
             <td><p>Execution finished with errors during the execution.</p>
+
 </td>
         </tr><tr id="ExecuteResult.ANALYSIS_ERROR">
             <td><code>ANALYSIS_ERROR</code></td>
             <td><code>3</code></td>
             <td><p>Execution finished with errors during the semantic/analysis passes.</p>
+
 </td>
         </tr></table>
 
@@ -724,6 +789,7 @@ Type: <code>uint32</code>
 <p>Defines a Location for an error.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Location.node_id">
@@ -733,6 +799,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
             </td>
             <td><p>Defined for error relative to an AST node. For native methods, this is not defined.</p>
+
 </td>
         </tr></table>
 
@@ -745,6 +812,7 @@ Type: <code>uint32</code>
 
 <p>Defines a node (expression, instruction, ...).</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Node.integer_literal">
             <td><code>integer_literal</code></td>
@@ -752,6 +820,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#IntegerLiteral'>IntegerLiteral</a></code>
             </td>
             <td><p>An integer value.</p>
+
 </td>
         </tr><tr id="Node.variable_definition">
             <td><code>variable_definition</code></td>
@@ -759,37 +828,43 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#VariableDefinition'>VariableDefinition</a></code>
             </td>
             <td><p>A variable.</p>
+
 </td>
         </tr><tr id="Node.object_schema">
             <td><code>object_schema</code></td>
             <td>
                 <code><a class='link' href='#ObjectSchemaDefinition'>ObjectSchemaDefinition</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Node.field_schema">
             <td><code>field_schema</code></td>
             <td>
                 <code><a class='link' href='#ObjectFieldSchemaDefinition'>ObjectFieldSchemaDefinition</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Node.object">
             <td><code>object</code></td>
             <td>
                 <code><a class='link' href='#ObjectDefinition'>ObjectDefinition</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Node.object_field">
             <td><code>object_field</code></td>
             <td>
                 <code><a class='link' href='#ObjectFieldDefinition'>ObjectFieldDefinition</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Node.string_literal">
             <td><code>string_literal</code></td>
             <td>
                 <code>string</code>
             </td>
             <td><p>A string value.</p>
+
 </td>
         </tr><tr id="Node.variable">
             <td><code>variable</code></td>
@@ -798,6 +873,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>The value of a previously defined variable. It refers to a previously created variable
 definition using its name.</p>
+
 </td>
         </tr><tr id="Node.emit_result">
             <td><code>emit_result</code></td>
@@ -805,6 +881,7 @@ definition using its name.</p>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
             </td>
             <td><p>Emits a result. The value of the expression is sent back to the client using OnResult.</p>
+
 </td>
         </tr><tr id="Node.assignment">
             <td><code>assignment</code></td>
@@ -812,6 +889,7 @@ definition using its name.</p>
                 <code><a class='link' href='#Assignment'>Assignment</a></code>
             </td>
             <td><p>Assign an expression (L Value) with the computed value of another expression.</p>
+
 </td>
         </tr><tr id="Node.addition">
             <td><code>addition</code></td>
@@ -819,6 +897,7 @@ definition using its name.</p>
                 <code><a class='link' href='#Addition'>Addition</a></code>
             </td>
             <td><p>An addition.</p>
+
 </td>
         </tr></table>
 
@@ -827,6 +906,7 @@ definition using its name.</p>
 
 <p>Defines a type used by the shell.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ShellType.undef">
             <td><code>undef</code></td>
@@ -834,6 +914,7 @@ definition using its name.</p>
                 <code>bool</code>
             </td>
             <td><p>Undefined type (can be used when the type can be inferred).</p>
+
 </td>
         </tr><tr id="ShellType.builtin_type">
             <td><code>builtin_type</code></td>
@@ -841,6 +922,7 @@ definition using its name.</p>
                 <code><a class='link' href='#BuiltinType'>BuiltinType</a></code>
             </td>
             <td><p>A builtin type.</p>
+
 </td>
         </tr><tr id="ShellType.object_schema">
             <td><code>object_schema</code></td>
@@ -848,6 +930,7 @@ definition using its name.</p>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
             </td>
             <td><p>The NodeId corresponding to an object schema.</p>
+
 </td>
         </tr></table>
 

@@ -5,15 +5,18 @@
 # fuchsia.hardware.serialimpl.async
 
 
+
 ## **PROTOCOLS**
 
 ## SerialImplAsync {#SerialImplAsync}
 *Defined in [fuchsia.hardware.serialimpl.async/serial-impl-async.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serialimpl.async/serial-impl-async.fidl;l=16)*
 
 
+
 ### CancelAll {#SerialImplAsync.CancelAll}
 
 <p>Immediately cancels all outstanding asynchronous I/O</p>
+
 
 #### Request {#SerialImplAsync.CancelAll_Request}
 <table>
@@ -29,6 +32,7 @@
 ### Config {#SerialImplAsync.Config}
 
 <p>Configures the given serial port.</p>
+
 
 #### Request {#SerialImplAsync.Config_Request}
 <table>
@@ -59,6 +63,7 @@
 ### Enable {#SerialImplAsync.Enable}
 
 
+
 #### Request {#SerialImplAsync.Enable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -81,6 +86,7 @@
         </tr></table>
 
 ### GetInfo {#SerialImplAsync.GetInfo}
+
 
 
 #### Request {#SerialImplAsync.GetInfo_Request}
@@ -112,6 +118,7 @@ The callback will be invoked on the interrupt thread or the calling thread
 if the write completes immediately.
 ZX_ERR_NOT_SUPPORTED will be returned if a read is already pending.</p>
 
+
 #### Request {#SerialImplAsync.ReadAsync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -139,6 +146,7 @@ ZX_ERR_NOT_SUPPORTED will be returned if a read is already pending.</p>
 more than one transmit at a time. The callback will be invoked
 on the interrupt thread, or the calling thread if data is available.
 ZX_ERR_NOT_SUPPORTED will be returned if a write is already pending.</p>
+
 
 #### Request {#SerialImplAsync.WriteAsync_Request}
 <table>
@@ -176,15 +184,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SerialState.READABLE">
             <td><code>READABLE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SerialState.WRITABLE">
             <td><code>WRITABLE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

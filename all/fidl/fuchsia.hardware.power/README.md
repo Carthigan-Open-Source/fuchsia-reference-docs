@@ -5,15 +5,18 @@
 # fuchsia.hardware.power
 
 
+
 ## **PROTOCOLS**
 
 ## Power {#Power}
 *Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.power/power.fidl;l=15)*
 
 
+
 ### GetCurrentVoltage {#Power.GetCurrentVoltage}
 
 <p>Get current voltage in uV.</p>
+
 
 #### Request {#Power.GetCurrentVoltage_Request}
 <table>
@@ -45,6 +48,7 @@
 
 <p>Get power domain status</p>
 
+
 #### Request {#Power.GetPowerDomainStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -69,6 +73,7 @@
 ### GetSupportedVoltageRange {#Power.GetSupportedVoltageRange}
 
 <p>Get Supported Voltage Range. min and max are in micorVolts(uV)</p>
+
 
 #### Request {#Power.GetSupportedVoltageRange_Request}
 <table>
@@ -99,6 +104,7 @@
 ### ReadPmicCtrlReg {#Power.ReadPmicCtrlReg}
 
 <p>Read ctrl register of PMIC</p>
+
 
 #### Request {#Power.ReadPmicCtrlReg_Request}
 <table>
@@ -134,6 +140,7 @@ be made considering the min_needed_voltage(in uV) and max_supported_voltage(in u
 If voltages mentioned are out of supported voltage range of domain(obtained by calling
 GetSupportedVoltageRange), the callee will be registered with the supported voltage range.</p>
 
+
 #### Request {#Power.RegisterPowerDomain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -166,6 +173,7 @@ GetSupportedVoltageRange), the callee will be registered with the supported volt
 is transitioned to after considering supported voltage ranges of all the registered
 dependents. &quot;voltage&quot; should be in uV.</p>
 
+
 #### Request {#Power.RequestVoltage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -197,6 +205,7 @@ dependents. &quot;voltage&quot; should be in uV.</p>
 <p>Unregister the callee for this power domain. The callee will no longer be considered as
 a dependent of this power domain.</p>
 
+
 #### Request {#Power.UnregisterPowerDomain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -216,6 +225,7 @@ a dependent of this power domain.</p>
 ### WritePmicCtrlReg {#Power.WritePmicCtrlReg}
 
 <p>Write to ctrl register of PMIC</p>
+
 
 #### Request {#Power.WritePmicCtrlReg_Request}
 <table>
@@ -247,9 +257,11 @@ a dependent of this power domain.</p>
 *Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=60)*
 
 
+
 ### GetBatteryInfo {#Source.GetBatteryInfo}
 
 <p>Get battery info. Only supported if type == PowerType::BATTERY.</p>
+
 
 #### Request {#Source.GetBatteryInfo_Request}
 <table>
@@ -275,6 +287,7 @@ a dependent of this power domain.</p>
 ### GetPowerInfo {#Source.GetPowerInfo}
 
 <p>Get device info.</p>
+
 
 #### Request {#Source.GetPowerInfo_Request}
 <table>
@@ -302,6 +315,7 @@ a dependent of this power domain.</p>
 <p>Get an event to receive state change notifications on. ZX_USER_SIGNAL_0 is
 asserted when power_info_t.state is changed. It is deasserted when the
 state is read via <code>GetPowerInfo</code>.</p>
+
 
 #### Request {#Source.GetStateChangeEvent_Request}
 <table>
@@ -333,6 +347,7 @@ state is read via <code>GetPowerInfo</code>.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BatteryInfo.unit">
             <td><code>unit</code></td>
@@ -340,6 +355,7 @@ state is read via <code>GetPowerInfo</code>.</p>
                 <code><a class='link' href='#BatteryUnit'>BatteryUnit</a></code>
             </td>
             <td><p>capacity unit. all voltage fields are in millivolts</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BatteryInfo.design_capacity">
@@ -348,6 +364,7 @@ state is read via <code>GetPowerInfo</code>.</p>
                 <code>uint32</code>
             </td>
             <td><p>nominal capacity of a new battery</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BatteryInfo.last_full_capacity">
@@ -356,6 +373,7 @@ state is read via <code>GetPowerInfo</code>.</p>
                 <code>uint32</code>
             </td>
             <td><p>predicted battery capacity when fully charged</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BatteryInfo.design_voltage">
@@ -364,6 +382,7 @@ state is read via <code>GetPowerInfo</code>.</p>
                 <code>uint32</code>
             </td>
             <td><p>nominal voltage of a new battery</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BatteryInfo.capacity_warning">
@@ -372,6 +391,7 @@ state is read via <code>GetPowerInfo</code>.</p>
                 <code>uint32</code>
             </td>
             <td><p>capacity when the device will generate a warning notification</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BatteryInfo.capacity_low">
@@ -380,6 +400,7 @@ state is read via <code>GetPowerInfo</code>.</p>
                 <code>uint32</code>
             </td>
             <td><p>capacity when the device will generate a low battery notification</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BatteryInfo.capacity_granularity_low_warning">
@@ -389,6 +410,7 @@ state is read via <code>GetPowerInfo</code>.</p>
             </td>
             <td><p>the smallest increment the battery is capable of measuring between the
 low and warning capacities</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BatteryInfo.capacity_granularity_warning_full">
@@ -398,6 +420,7 @@ low and warning capacities</p>
             </td>
             <td><p>the smallest increment the battery is capable of measuring between the low
 and warning capacities</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BatteryInfo.present_rate">
@@ -408,6 +431,7 @@ and warning capacities</p>
             <td><p>below fields are in units specified the <code>unit</code> field.
 charging/discharging rate in the capacity unit. positive is charging,
 negative is discharging</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BatteryInfo.remaining_capacity">
@@ -415,14 +439,16 @@ negative is discharging</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BatteryInfo.present_voltage">
             <td><code>present_voltage</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -432,20 +458,23 @@ negative is discharging</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SourceInfo.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#PowerType'>PowerType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SourceInfo.state">
             <td><code>state</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -461,16 +490,19 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BatteryUnit.MW">
             <td><code>MW</code></td>
             <td><code>0</code></td>
             <td><p>Milliwatts</p>
+
 </td>
         </tr><tr id="BatteryUnit.MA">
             <td><code>MA</code></td>
             <td><code>1</code></td>
             <td><p>Milliamps</p>
+
 </td>
         </tr></table>
 
@@ -481,15 +513,18 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PowerDomainStatus.DISABLED">
             <td><code>DISABLED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PowerDomainStatus.ENABLED">
             <td><code>ENABLED</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### PowerType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PowerType}
@@ -499,15 +534,18 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PowerType.AC">
             <td><code>AC</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PowerType.BATTERY">
             <td><code>BATTERY</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -527,7 +565,8 @@ Type: <code>uint8</code>
                     <code>4</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="POWER_STATE_CRITICAL">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=15">POWER_STATE_CRITICAL</a></td>
@@ -535,7 +574,8 @@ Type: <code>uint8</code>
                     <code>8</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="POWER_STATE_DISCHARGING">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=13">POWER_STATE_DISCHARGING</a></td>
@@ -543,7 +583,8 @@ Type: <code>uint8</code>
                     <code>2</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="POWER_STATE_ONLINE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=12">POWER_STATE_ONLINE</a></td>
@@ -551,7 +592,8 @@ Type: <code>uint8</code>
                     <code>1</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

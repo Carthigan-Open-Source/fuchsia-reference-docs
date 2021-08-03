@@ -5,6 +5,7 @@
 # fuchsia.auth.oldtokens
 
 
+
 ## **PROTOCOLS**
 
 ## CredentialsProducer {#CredentialsProducer}
@@ -16,6 +17,7 @@ with each.</p>
 <p>This protocol won't be supported on the majority of devices, and shouldn't
 be used without permission from its maintainers.</p>
 
+
 ### GetUpdatedCredentials {#CredentialsProducer.GetUpdatedCredentials}
 
 <p>Get the set of users linked to this device, and their corresponding access
@@ -24,6 +26,7 @@ method call hangs if it would return the same response as the previous
 time it was called by this client. In other words, if the client already
 has the most up-to-date credentials, the method acts as a hanging get and
 only returns when there's an update to report.</p>
+
 
 #### Request {#CredentialsProducer.GetUpdatedCredentials_Request}
 <table>
@@ -60,6 +63,7 @@ only returns when there's an update to report.</p>
 to make requests on the user's behalf.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Credential.user_id">
@@ -70,6 +74,7 @@ to make requests on the user's behalf.</p>
             </td>
             <td><p>Opaque id for the user with which this credential is associated. It is
 stable across reconnections to the CredentialsProducer protocol.</p>
+
 </td>
         </tr><tr id="Credential.access_token">
             <td>2</td>
@@ -78,6 +83,7 @@ stable across reconnections to the CredentialsProducer protocol.</p>
                 <code>string</code>
             </td>
             <td><p>OAuth2 access token for this user.</p>
+
 </td>
         </tr></table>
 

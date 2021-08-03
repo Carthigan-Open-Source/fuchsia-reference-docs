@@ -5,6 +5,7 @@
 # fuchsia.testing.proxy
 
 
+
 ## **PROTOCOLS**
 
 ## TcpProxy {#TcpProxy}
@@ -15,6 +16,7 @@
 |TcpProxy| channel corresponding to the proxy remains open. Note that the
 server may close the channel in the case an error is encountered.</p>
 
+
 ## TcpProxyControl {#TcpProxyControl}
 *Defined in [fuchsia.testing.proxy/tcp_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/sl4f/fidl/tcp_proxy.fidl;l=14)*
 
@@ -24,6 +26,7 @@ access debug services that normally accept only local connections.</p>
 [::1]:9999, TcpProxyControl may listen on [::]:10000 and forward requests
 to port 9999. The host test then calls port 10000 to access the web browser's
 debug service.</p>
+
 
 ### OpenProxy {#TcpProxyControl.OpenProxy}
 
@@ -36,6 +39,7 @@ the source port where the proxy is opened. Except when the test running
 on remote host needs to reach a local device, its value is 0. This is
 only useful when the user has tunneled these ports to the local device
 and specified that port number as |proxy_port|.</p>
+
 
 #### Request {#TcpProxyControl.OpenProxy_Request}
 <table>

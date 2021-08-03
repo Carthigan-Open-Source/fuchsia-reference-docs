@@ -5,15 +5,18 @@
 # fuchsia.device.lifecycle.test
 
 
+
 ## **PROTOCOLS**
 
 ## Lifecycle {#Lifecycle}
 *Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=47)*
 
 
+
 ### OnChildPreRelease {#Lifecycle.OnChildPreRelease}
 
 <p>Sent when the ChildPreRelease hook is called.</p>
+
 
 
 
@@ -31,11 +34,13 @@
 *Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=8)*
 
 
+
 ### AddChild {#TestDevice.AddChild}
 
 <p>Adds a child device and returns a unique |id| for the created device.
 |complete_init| specifies whether the init hook should be replied to immediately,
 or completed later by the caller with |CompleteChildInit|.</p>
+
 
 #### Request {#TestDevice.AddChild_Request}
 <table>
@@ -68,6 +73,7 @@ or completed later by the caller with |CompleteChildInit|.</p>
 <p>Asynchronously removes a child device.
 The remove must be completed with CompleteUnbind.</p>
 
+
 #### Request {#TestDevice.AsyncRemoveChild_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -94,6 +100,7 @@ The remove must be completed with CompleteUnbind.</p>
 <p>Replies to the child init hook.
 Returns an error if the child has no pending init.</p>
 
+
 #### Request {#TestDevice.CompleteChildInit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -118,6 +125,7 @@ Returns an error if the child has no pending init.</p>
 ### CompleteUnbind {#TestDevice.CompleteUnbind}
 
 <p>Finishes an unbind started by AsyncRemoveChild.</p>
+
 
 #### Request {#TestDevice.CompleteUnbind_Request}
 <table>
@@ -144,6 +152,7 @@ Returns an error if the child has no pending init.</p>
 
 <p>Removes the child device of the given |id|.</p>
 
+
 #### Request {#TestDevice.RemoveChild_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -168,6 +177,7 @@ Returns an error if the child has no pending init.</p>
 ### SubscribeToLifecycle {#TestDevice.SubscribeToLifecycle}
 
 <p>Registers the client for device lifecycle events.</p>
+
 
 #### Request {#TestDevice.SubscribeToLifecycle_Request}
 <table>
@@ -199,19 +209,22 @@ Returns an error if the child has no pending init.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestDevice_AddChild_Response.child_id">
             <td><code>child_id</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### TestDevice_AsyncRemoveChild_Response  {#TestDevice_AsyncRemoveChild_Response data-text="TestDevice_AsyncRemoveChild_Response"}
 *Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=28)*
+
 
 
 
@@ -224,12 +237,14 @@ Returns an error if the child has no pending init.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### TestDevice_CompleteUnbind_Response  {#TestDevice_CompleteUnbind_Response data-text="TestDevice_CompleteUnbind_Response"}
 *Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=44)*
+
 
 
 
@@ -242,12 +257,14 @@ Returns an error if the child has no pending init.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### TestDevice_SubscribeToLifecycle_Response  {#TestDevice_SubscribeToLifecycle_Response data-text="TestDevice_SubscribeToLifecycle_Response"}
 *Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=39)*
+
 
 
 
@@ -267,23 +284,27 @@ Returns an error if the child has no pending init.</p>
 *Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=15)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_AddChild_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_AddChild_Response'>TestDevice_AddChild_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TestDevice_AddChild_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TestDevice_AsyncRemoveChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestDevice_AsyncRemoveChild_Result data-text="TestDevice_AsyncRemoveChild_Result"}
 *Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=28)*
+
 
 
 <table>
@@ -292,17 +313,20 @@ Returns an error if the child has no pending init.</p>
             <td>
                 <code><a class='link' href='#TestDevice_AsyncRemoveChild_Response'>TestDevice_AsyncRemoveChild_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TestDevice_AsyncRemoveChild_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TestDevice_CompleteChildInit_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestDevice_CompleteChildInit_Result data-text="TestDevice_CompleteChildInit_Result"}
 *Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=34)*
+
 
 
 <table>
@@ -311,17 +335,20 @@ Returns an error if the child has no pending init.</p>
             <td>
                 <code><a class='link' href='#TestDevice_CompleteChildInit_Response'>TestDevice_CompleteChildInit_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TestDevice_CompleteChildInit_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TestDevice_CompleteUnbind_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestDevice_CompleteUnbind_Result data-text="TestDevice_CompleteUnbind_Result"}
 *Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=44)*
+
 
 
 <table>
@@ -330,17 +357,20 @@ Returns an error if the child has no pending init.</p>
             <td>
                 <code><a class='link' href='#TestDevice_CompleteUnbind_Response'>TestDevice_CompleteUnbind_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TestDevice_CompleteUnbind_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TestDevice_RemoveChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestDevice_RemoveChild_Result data-text="TestDevice_RemoveChild_Result"}
 *Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=22)*
+
 
 
 <table>
@@ -349,17 +379,20 @@ Returns an error if the child has no pending init.</p>
             <td>
                 <code><a class='link' href='#TestDevice_RemoveChild_Response'>TestDevice_RemoveChild_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TestDevice_RemoveChild_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TestDevice_SubscribeToLifecycle_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestDevice_SubscribeToLifecycle_Result data-text="TestDevice_SubscribeToLifecycle_Result"}
 *Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=39)*
+
 
 
 <table>
@@ -368,13 +401,15 @@ Returns an error if the child has no pending init.</p>
             <td>
                 <code><a class='link' href='#TestDevice_SubscribeToLifecycle_Response'>TestDevice_SubscribeToLifecycle_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TestDevice_SubscribeToLifecycle_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

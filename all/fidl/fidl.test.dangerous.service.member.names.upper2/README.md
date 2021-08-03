@@ -5,13 +5,16 @@
 # fidl.test.dangerous.service.member.names.upper2
 
 
+
 ## **PROTOCOLS**
 
 ## SampleProtocol {#SampleProtocol}
 *Defined in [fidl.test.dangerous.service.member.names.upper2/fidl.test.dangerous.service.member.names.upper2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.service.member.names.upper2.test.fidl;l=6)*
 
 
+
 ### Method {#SampleProtocol.Method}
+
 
 
 #### Request {#SampleProtocol.Method_Request}

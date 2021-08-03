@@ -13,10 +13,12 @@ first Client PTY <em>must</em> be 0, and it is the only Client PTY that is allow
 to create additional Client PTYs, receive Events, etc. It is the
 Controlling PTY.</p>
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
 *Defined in [fuchsia.hardware.pty/pty.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=39)*
+
 
 
 ### AdvisoryLock {#Device.AdvisoryLock}
@@ -42,6 +44,7 @@ example, another connection might hold a conflicting lock type.</li>
 <li><code>ZX_ERR_ACCESS_DENIED</code> This connection does not have sufficient rights
 to acquire the given type of lock.</li>
 </ul>
+
 
 #### Request {#Device.AdvisoryLock_Request}
 <table>
@@ -84,6 +87,7 @@ Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
 
+
 #### Request {#Device.Clone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -106,6 +110,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
 
+
 #### Request {#Device.Close_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -126,6 +131,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 <h2>allowed on Client PTYs</h2>
 <p>Clear and/or Set PTY Features</p>
+
 
 #### Request {#Device.ClrSetFeature_Request}
 <table>
@@ -164,6 +170,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 
+
 #### Request {#Device.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -184,6 +191,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
+
 
 #### Request {#Device.GetAttr_Request}
 <table>
@@ -217,6 +225,7 @@ requested access rights.</p>
 <li><code>OPEN_RIGHT_READABLE</code> if <code>flags</code> includes <code>VMO_FLAG_READ</code> or <code>VMO_FLAG_EXEC</code>.</li>
 </ul>
 
+
 #### Request {#Device.GetBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -248,6 +257,7 @@ requested access rights.</p>
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.</p>
 
+
 #### Request {#Device.GetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -272,6 +282,7 @@ requested access rights.</p>
 ### GetWindowSize {#Device.GetWindowSize}
 
 <p>Obtain the window size (in character cells)</p>
+
 
 #### Request {#Device.GetWindowSize_Request}
 <table>
@@ -300,6 +311,7 @@ requested access rights.</p>
 <p>Select which Client PTY receives input.
 Reads will simply block on non-active PTYs.</p>
 
+
 #### Request {#Device.MakeActive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -327,6 +339,7 @@ Reads will simply block on non-active PTYs.</p>
 <p>This method does not require any rights.
 This method has the same functionality as GetFlags for File and is
 meant as an in-progress replacement.</p>
+
 
 #### Request {#Device.NodeGetFlags_Request}
 <table>
@@ -360,6 +373,7 @@ Supported flags which can be turned on / off:</p>
 This method has the same functionality as SetFlags for File and is
 meant as an in-progress replacement.</p>
 
+
 #### Request {#Device.NodeSetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -390,6 +404,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
+
 #### Response {#Device.OnOpen_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -416,6 +431,7 @@ client and has the capability to open additional clients. If the
 current device is not a controlling client, <code>ZX_ERR_ACCESS_DENIED</code> will be
 returned. If <code>id</code> is not unique, <code>ZX_ERR_INVALID_ARGS</code> will be returned.
 Otherwise the status code from <code>device_add</code> is passed on.</p>
+
 
 #### Request {#Device.OpenClient_Request}
 <table>
@@ -450,6 +466,7 @@ The seek offset is moved forward by the number of bytes read.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
+
 #### Request {#Device.Read_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -482,6 +499,7 @@ The seek offset is moved forward by the number of bytes read.</p>
 Does not affect the seek offset.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#Device.ReadAt_Request}
 <table>
@@ -518,6 +536,7 @@ Does not affect the seek offset.</p>
 
 <p>Returns pending OOB events, simultaneously clearing them</p>
 
+
 #### Request {#Device.ReadEvents_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -544,6 +563,7 @@ Does not affect the seek offset.</p>
 <p>Moves the offset at which the next invocation of <code>Read()</code> or <code>Write()</code> will
 occur.</p>
 <p>This method does not require any rights.</p>
+
 
 #### Request {#Device.Seek_Request}
 <table>
@@ -583,6 +603,7 @@ occur.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
+
 #### Request {#Device.SetAttr_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -618,6 +639,7 @@ Supported flags which can be turned on / off:</p>
 </ul>
 <p>This method does not require any rights.</p>
 
+
 #### Request {#Device.SetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -643,6 +665,7 @@ Supported flags which can be turned on / off:</p>
 
 <h2>allowed on the Server PTY</h2>
 <p>Sets the window size</p>
+
 
 #### Request {#Device.SetWindowSize_Request}
 <table>
@@ -670,6 +693,7 @@ Supported flags which can be turned on / off:</p>
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
 
+
 #### Request {#Device.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -691,6 +715,7 @@ Supported flags which can be turned on / off:</p>
 <p>Shrinks the file size to 'length' bytes.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#Device.Truncate_Request}
 <table>
@@ -719,6 +744,7 @@ Supported flags which can be turned on / off:</p>
 The seek offset is moved forward by the number of bytes written.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#Device.Write_Request}
 <table>
@@ -752,6 +778,7 @@ The seek offset is moved forward by the number of bytes written.</p>
 Does not affect the seek offset.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#Device.WriteAt_Request}
 <table>
@@ -793,20 +820,23 @@ Does not affect the seek offset.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WindowSize.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WindowSize.height">
             <td><code>height</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -831,6 +861,7 @@ Does not affect the seek offset.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The terminal has no active client.</p>
+
 </td>
         </tr>
     <tr id="EVENT_INTERRUPT">
@@ -840,6 +871,7 @@ Does not affect the seek offset.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The terminal received a ^C control character.</p>
+
 </td>
         </tr>
     <tr id="EVENT_MASK">
@@ -849,6 +881,7 @@ Does not affect the seek offset.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>All events</p>
+
 </td>
         </tr>
     <tr id="EVENT_SUSPEND">
@@ -858,6 +891,7 @@ Does not affect the seek offset.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The terminal received a ^Z control character.</p>
+
 </td>
         </tr>
     <tr id="FEATURE_RAW">
@@ -868,6 +902,7 @@ Does not affect the seek offset.</p>
                 <td><code>uint32</code></td>
             <td><p>When Feature Raw is enabled, OOB Events like ^c, ^z, etc are not generated.
 Instead the character is read from the read() input path.</p>
+
 </td>
         </tr>
     <tr id="SIGNAL_EVENT">
@@ -877,6 +912,7 @@ Instead the character is read from the read() input path.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>When an event is pending, this signal is asserted on the Controlling PTY.</p>
+
 </td>
         </tr>
     

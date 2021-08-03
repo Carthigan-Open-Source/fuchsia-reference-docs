@@ -5,6 +5,7 @@
 # fuchsia.hardware.spiimpl
 
 
+
 ## **PROTOCOLS**
 
 ## SpiImpl {#SpiImpl}
@@ -12,11 +13,13 @@
 
 <p>Low-level protocol for spi drivers.</p>
 
+
 ### Exchange {#SpiImpl.Exchange}
 
 <p>Perform a SPI bus transaction of the specified length. Either txdata or rxdata may be
 NULL, in which case the transaction will be half-duplex in the appropriate direction.
 Regardless, both vectors must have the same length.</p>
+
 
 #### Request {#SpiImpl.Exchange_Request}
 <table>
@@ -50,6 +53,7 @@ Regardless, both vectors must have the same length.</p>
         </tr></table>
 
 ### ExchangeVmo {#SpiImpl.ExchangeVmo}
+
 
 
 #### Request {#SpiImpl.ExchangeVmo_Request}
@@ -104,6 +108,7 @@ Regardless, both vectors must have the same length.</p>
 To be used as a limit on the acceptable values for the `chip_select' field in the Exchange()
 and ExchangeVmo() methods.</p>
 
+
 #### Request {#SpiImpl.GetChipSelectCount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -123,6 +128,7 @@ and ExchangeVmo() methods.</p>
 ### LockBus {#SpiImpl.LockBus}
 
 <p>Lock the bus.</p>
+
 
 #### Request {#SpiImpl.LockBus_Request}
 <table>
@@ -146,6 +152,7 @@ and ExchangeVmo() methods.</p>
         </tr></table>
 
 ### ReceiveVmo {#SpiImpl.ReceiveVmo}
+
 
 
 #### Request {#SpiImpl.ReceiveVmo_Request}
@@ -188,6 +195,7 @@ and ExchangeVmo() methods.</p>
 
 <p>rights is a bit field containing SpiVmoRight values, and determines the read/write
 permissions used by the implementation when pinning or mapping the VMO.</p>
+
 
 #### Request {#SpiImpl.RegisterVmo_Request}
 <table>
@@ -238,6 +246,7 @@ permissions used by the implementation when pinning or mapping the VMO.</p>
 ### TransmitVmo {#SpiImpl.TransmitVmo}
 
 
+
 #### Request {#SpiImpl.TransmitVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -278,6 +287,7 @@ permissions used by the implementation when pinning or mapping the VMO.</p>
 
 <p>Unlock the bus.</p>
 
+
 #### Request {#SpiImpl.UnlockBus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -300,6 +310,7 @@ permissions used by the implementation when pinning or mapping the VMO.</p>
         </tr></table>
 
 ### UnregisterVmo {#SpiImpl.UnregisterVmo}
+
 
 
 #### Request {#SpiImpl.UnregisterVmo_Request}
@@ -348,15 +359,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SpiVmoRight.READ">
             <td><code>READ</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SpiVmoRight.WRITE">
             <td><code>WRITE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

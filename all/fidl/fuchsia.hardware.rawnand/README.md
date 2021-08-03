@@ -5,16 +5,19 @@
 # fuchsia.hardware.rawnand
 
 
+
 ## **PROTOCOLS**
 
 ## RawNand {#RawNand}
 *Defined in [fuchsia.hardware.rawnand/rawnand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.rawnand/rawnand.fidl;l=11)*
 
 
+
 ### EraseBlock {#RawNand.EraseBlock}
 
 <p>Erase NAND block.</p>
 <p>Should return ZX_ERR_IO <em>only</em> when error ocurred due to underlying hardware.</p>
+
 
 #### Request {#RawNand.EraseBlock_Request}
 <table>
@@ -38,6 +41,7 @@
         </tr></table>
 
 ### GetNandInfo {#RawNand.GetNandInfo}
+
 
 
 #### Request {#RawNand.GetNandInfo_Request}
@@ -64,6 +68,7 @@
 ### ReadPageHwecc {#RawNand.ReadPageHwecc}
 
 <p>Read one NAND page and its out-of-band data with hardware ECC.</p>
+
 
 #### Request {#RawNand.ReadPageHwecc_Request}
 <table>
@@ -105,6 +110,7 @@
 
 <p>Write one NAND page and its out-of-band data with hardware ECC.</p>
 <p>Should return ZX_ERR_IO <em>only</em> when an error ocurred due to underlying hardware.</p>
+
 
 #### Request {#RawNand.WritePageHwecc_Request}
 <table>

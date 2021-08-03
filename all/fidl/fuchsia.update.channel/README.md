@@ -5,6 +5,7 @@
 # fuchsia.update.channel
 
 
+
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
@@ -12,12 +13,14 @@
 
 <p>Information about the state of the update system.</p>
 
+
 ### GetCurrent {#Provider.GetCurrent}
 
 <p>Retrieve the currently active update channel.</p>
 <ul>
 <li>response <code>channel</code> the currently active update channel.</li>
 </ul>
+
 
 #### Request {#Provider.GetCurrent_Request}
 <table>

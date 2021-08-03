@@ -5,12 +5,14 @@
 # fuchsia.net.mdns
 
 
+
 ## **PROTOCOLS**
 
 ## PublicationResponder {#PublicationResponder}
 *Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=279)*
 
 <p>Client-supplied publication responder interface.</p>
+
 
 ### OnPublication {#PublicationResponder.OnPublication}
 
@@ -20,6 +22,7 @@ responses relating to the service instance specified in
 subtype of the service, <code>subtype</code> contains the subtype, otherwise
 it is null. If <code>publication</code> is null, no announcement or response is
 transmitted. Strings in <code>text</code> are transmitted in the TXT record.</p>
+
 
 #### Request {#PublicationResponder.OnPublication_Request}
 <table>
@@ -61,6 +64,7 @@ values.</p>
 
 
 
+
 #### Response {#PublicationResponder.Reannounce_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -71,6 +75,7 @@ values.</p>
 <p>Sets the subtypes for the service instance. The specified subtypes will
 be announced subject to filtering through the responder. The initial
 subtype collection is empty.</p>
+
 
 
 
@@ -89,6 +94,7 @@ subtype collection is empty.</p>
 
 <p>Client-supplied publication responder interface.</p>
 
+
 ### OnPublication {#PublicationResponder2.OnPublication}
 
 <p>Provides instance information for initial announcements and query
@@ -99,6 +105,7 @@ requested for an initial announcement (false) or in response to a query
 <code>subtype</code> contains the subtype, otherwise it is null. If <code>publication</code>
 is null, no announcement or response is transmitted. Strings in <code>text</code>
 are transmitted in the TXT record.</p>
+
 
 #### Request {#PublicationResponder2.OnPublication_Request}
 <table>
@@ -140,6 +147,7 @@ values.</p>
 
 
 
+
 #### Response {#PublicationResponder2.Reannounce_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -150,6 +158,7 @@ values.</p>
 <p>Sets the subtypes for the service instance. The specified subtypes will
 be announced subject to filtering through the responder. The initial
 subtype collection is empty.</p>
+
 
 
 
@@ -168,6 +177,7 @@ subtype collection is empty.</p>
 
 <p>Discoverable protocol for publishing service instances.</p>
 
+
 ### PublishServiceInstance {#Publisher.PublishServiceInstance}
 
 <p>Publishes a service instance. <code>publication_responder</code> is consulted via its
@@ -181,6 +191,7 @@ be <code>true</code> unless the instance name is known to be unique.</p>
 <p>If a service with the same service and instance names is already published, the
 old publication will be terminated, and the responder channel for the old
 publication will be closed.</p>
+
 
 #### Request {#Publisher.PublishServiceInstance_Request}
 <table>
@@ -236,6 +247,7 @@ be <code>true</code> unless the instance name is known to be unique.</p>
 <p>If a service with the same service and instance names is already published, the
 old publication will be terminated, and the responder channel for the old
 publication will be closed.</p>
+<p><b>DEPRECATED </b></p>
 
 #### Request {#Publisher.PublishServiceInstance2_Request}
 <table>
@@ -278,6 +290,7 @@ publication will be closed.</p>
 
 <p>Discoverable protocol for resolving host names to IP addresses.</p>
 
+
 ### ResolveHostName {#Resolver.ResolveHostName}
 
 <p>Gets the addresses for the specified host. <code>timeout</code> specifies how long
@@ -286,6 +299,7 @@ a resolution query. In typical use, a timeout of two or three seconds
 is recommended.</p>
 <p>A successful resolution may return one or both addresses. An
 unsuccessful resolution is indicated when both addresses are null.</p>
+
 
 #### Request {#Resolver.ResolveHostName_Request}
 <table>
@@ -325,10 +339,12 @@ unsuccessful resolution is indicated when both addresses are null.</p>
 throttle traffic. The service won't necessarily wait for a reply before
 calling another method.</p>
 
+
 ### OnInstanceChanged {#ServiceSubscriber.OnInstanceChanged}
 
 <p>Notifies the subscriber that addresses or text for a known service
 instance have changed.</p>
+
 
 #### Request {#ServiceSubscriber.OnInstanceChanged_Request}
 <table>
@@ -350,6 +366,7 @@ instance have changed.</p>
 
 <p>Notifies the subscriber that a service instance has been discovered.</p>
 
+
 #### Request {#ServiceSubscriber.OnInstanceDiscovered_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -369,6 +386,7 @@ instance have changed.</p>
 ### OnInstanceLost {#ServiceSubscriber.OnInstanceLost}
 
 <p>Notifies the subscriber that a known service instance has been lost.</p>
+
 
 #### Request {#ServiceSubscriber.OnInstanceLost_Request}
 <table>
@@ -395,6 +413,7 @@ instance have changed.</p>
 
 <p>Notifies the subscriber that a PTR query has been sent.</p>
 
+
 #### Request {#ServiceSubscriber.OnQuery_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -418,10 +437,12 @@ instance have changed.</p>
 throttle traffic. The service won't necessarily wait for a reply before
 calling another method.</p>
 
+
 ### OnInstanceChanged {#ServiceSubscriber2.OnInstanceChanged}
 
 <p>Notifies the subscriber that addresses or text for a known service
 instance have changed.</p>
+
 
 #### Request {#ServiceSubscriber2.OnInstanceChanged_Request}
 <table>
@@ -443,6 +464,7 @@ instance have changed.</p>
 
 <p>Notifies the subscriber that a service instance has been discovered.</p>
 
+
 #### Request {#ServiceSubscriber2.OnInstanceDiscovered_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -462,6 +484,7 @@ instance have changed.</p>
 ### OnInstanceLost {#ServiceSubscriber2.OnInstanceLost}
 
 <p>Notifies the subscriber that a known service instance has been lost.</p>
+
 
 #### Request {#ServiceSubscriber2.OnInstanceLost_Request}
 <table>
@@ -488,6 +511,7 @@ instance have changed.</p>
 
 <p>Notifies the subscriber that a PTR query has been sent.</p>
 
+
 #### Request {#ServiceSubscriber2.OnQuery_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -509,10 +533,12 @@ instance have changed.</p>
 
 <p>Discoverable protocol for finding service instances.</p>
 
+
 ### SubscribeToService {#Subscriber.SubscribeToService}
 
 <p>Subscribes to a service. The subscription lasts until <code>subscriber</code> is
 unbound.</p>
+
 
 #### Request {#Subscriber.SubscribeToService_Request}
 <table>
@@ -535,6 +561,7 @@ unbound.</p>
 
 <p>Subscribes to a service. The subscription lasts until <code>subscriber</code> is
 unbound.</p>
+<p><b>DEPRECATED </b></p>
 
 #### Request {#Subscriber.SubscribeToService2_Request}
 <table>
@@ -567,6 +594,7 @@ second are not permitted and will result in the <code>PublicationResponder</code
 channel being closed.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Publication.port">
             <td><code>port</code></td>
@@ -574,6 +602,7 @@ channel being closed.</p>
                 <code>uint16</code>
             </td>
             <td><p>The port at which the service instance is addressable.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Publication.text">
@@ -582,6 +611,7 @@ channel being closed.</p>
                 <code>vector&lt;string&gt;[256]</code>
             </td>
             <td><p>Text strings describing the instance.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Publication.srv_priority">
@@ -591,6 +621,7 @@ channel being closed.</p>
             </td>
             <td><p>The priority of the SRV resource record for this publication. See
 <a href="https://tools.ietf.org/html/rfc6763">RFC6763</a> for details.</p>
+
 </td>
             <td><a class='link' href='#DEFAULT_SRV_PRIORITY'>DEFAULT_SRV_PRIORITY</a></td>
         </tr><tr id="Publication.srv_weight">
@@ -600,6 +631,7 @@ channel being closed.</p>
             </td>
             <td><p>The weight of the SRV resource record for this publication. See
 <a href="https://tools.ietf.org/html/rfc6763">RFC6763</a> for details.</p>
+
 </td>
             <td><a class='link' href='#DEFAULT_SRV_WEIGHT'>DEFAULT_SRV_WEIGHT</a></td>
         </tr><tr id="Publication.ptr_ttl">
@@ -608,6 +640,7 @@ channel being closed.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
             <td><p>Time-to-live for PTR resource records.</p>
+
 </td>
             <td><a class='link' href='#DEFAULT_PTR_TTL'>DEFAULT_PTR_TTL</a></td>
         </tr><tr id="Publication.srv_ttl">
@@ -616,6 +649,7 @@ channel being closed.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
             <td><p>Time-to-live for SRV resource records.</p>
+
 </td>
             <td><a class='link' href='#DEFAULT_SRV_TTL'>DEFAULT_SRV_TTL</a></td>
         </tr><tr id="Publication.txt_ttl">
@@ -624,6 +658,7 @@ channel being closed.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
             <td><p>Time-to-live for TXT resource records.</p>
+
 </td>
             <td><a class='link' href='#DEFAULT_TXT_TTL'>DEFAULT_TXT_TTL</a></td>
         </tr>
@@ -634,12 +669,14 @@ channel being closed.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Publisher_PublishServiceInstance_Response  {#Publisher_PublishServiceInstance_Response data-text="Publisher_PublishServiceInstance_Response"}
 *Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=114)*
+
 
 
 
@@ -659,16 +696,19 @@ Type: <code>int32</code>
 <p>Error values for instance publishing.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.INVALID_SERVICE_NAME">
             <td><code>INVALID_SERVICE_NAME</code></td>
             <td><code>1</code></td>
             <td><p>The specified service name is invalid.</p>
+
 </td>
         </tr><tr id="Error.INVALID_INSTANCE_NAME">
             <td><code>INVALID_INSTANCE_NAME</code></td>
             <td><code>2</code></td>
             <td><p>The specified instance name is invalid.</p>
+
 </td>
         </tr><tr id="Error.ALREADY_PUBLISHED_ON_SUBNET">
             <td><code>ALREADY_PUBLISHED_ON_SUBNET</code></td>
@@ -676,11 +716,13 @@ Type: <code>int32</code>
             <td><p>The specified service instance is already being published by another
 host on the subnet. This result occurs when an initial probe discovers
 a conflicting instance.</p>
+
 </td>
         </tr><tr id="Error.INVALID_MEDIA">
             <td><code>INVALID_MEDIA</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### PublicationCause [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PublicationCause}
@@ -691,23 +733,27 @@ Type: <code>int32</code>
 <p>Describes the cause of a publication.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PublicationCause.ANNOUNCEMENT">
             <td><code>ANNOUNCEMENT</code></td>
             <td><code>1</code></td>
             <td><p>Indicates the publication is part of an initial announcement.</p>
+
 </td>
         </tr><tr id="PublicationCause.QUERY_MULTICAST_RESPONSE">
             <td><code>QUERY_MULTICAST_RESPONSE</code></td>
             <td><code>2</code></td>
             <td><p>Indicates the publication is in response to a question that requests a
 multicast response.</p>
+
 </td>
         </tr><tr id="PublicationCause.QUERY_UNICAST_RESPONSE">
             <td><code>QUERY_UNICAST_RESPONSE</code></td>
             <td><code>3</code></td>
             <td><p>Indicates the publication is in response to a question that requests a
 unicast response.</p>
+
 </td>
         </tr></table>
 
@@ -719,16 +765,19 @@ Type: <code>uint32</code>
 <p>DNS resource types.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ResourceType.PTR">
             <td><code>PTR</code></td>
             <td><code>12</code></td>
             <td><p>Domain name pointer.</p>
+
 </td>
         </tr><tr id="ResourceType.ANY">
             <td><code>ANY</code></td>
             <td><code>255</code></td>
             <td><p>Any (wildcard) type.</p>
+
 </td>
         </tr></table>
 
@@ -744,6 +793,7 @@ Type: <code>uint32</code>
 <p>Describes a service instance.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ServiceInstance.service">
@@ -753,6 +803,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#service_name'>service_name</a></code>
             </td>
             <td><p>The name of the service.</p>
+
 </td>
         </tr><tr id="ServiceInstance.instance">
             <td>2</td>
@@ -761,6 +812,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#instance_name'>instance_name</a></code>
             </td>
             <td><p>The name of the service instance.</p>
+
 </td>
         </tr><tr id="ServiceInstance.ipv4_endpoint">
             <td>3</td>
@@ -769,6 +821,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4SocketAddress'>Ipv4SocketAddress</a></code>
             </td>
             <td><p>IPv4 socket address for the service. May be unset.</p>
+
 </td>
         </tr><tr id="ServiceInstance.ipv6_endpoint">
             <td>4</td>
@@ -777,6 +830,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv6SocketAddress'>Ipv6SocketAddress</a></code>
             </td>
             <td><p>IPv6 socket address for the service. May be unset.</p>
+
 </td>
         </tr><tr id="ServiceInstance.text">
             <td>5</td>
@@ -785,6 +839,7 @@ Type: <code>uint32</code>
                 <code>vector&lt;string&gt;[256]</code>
             </td>
             <td><p>Text strings describing the instance.</p>
+
 </td>
         </tr><tr id="ServiceInstance.srv_priority">
             <td>6</td>
@@ -794,6 +849,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>The priority of the SRV resource record for this publication. See
 <a href="https://tools.ietf.org/html/rfc6763">RFC6763</a> for details.</p>
+
 </td>
         </tr><tr id="ServiceInstance.srv_weight">
             <td>7</td>
@@ -803,6 +859,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>The weight of the SRV resource record for this publication. See
 <a href="https://tools.ietf.org/html/rfc6763">RFC6763</a> for details.</p>
+
 </td>
         </tr></table>
 
@@ -814,6 +871,7 @@ Type: <code>uint32</code>
 <p>Describes a service instance.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ServiceInstance2.service">
@@ -823,6 +881,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#service_name'>service_name</a></code>
             </td>
             <td><p>The name of the service.</p>
+
 </td>
         </tr><tr id="ServiceInstance2.instance">
             <td>2</td>
@@ -831,6 +890,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#instance_name'>instance_name</a></code>
             </td>
             <td><p>The name of the service instance.</p>
+
 </td>
         </tr><tr id="ServiceInstance2.ipv4_endpoint">
             <td>3</td>
@@ -839,6 +899,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4SocketAddress'>Ipv4SocketAddress</a></code>
             </td>
             <td><p>IPv4 socket address for the service. May be unset.</p>
+
 </td>
         </tr><tr id="ServiceInstance2.ipv6_endpoint">
             <td>4</td>
@@ -847,6 +908,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv6SocketAddress'>Ipv6SocketAddress</a></code>
             </td>
             <td><p>IPv6 socket address for the service. May be unset.</p>
+
 </td>
         </tr><tr id="ServiceInstance2.text">
             <td>5</td>
@@ -855,6 +917,7 @@ Type: <code>uint32</code>
                 <code>vector&lt;string&gt;[256]</code>
             </td>
             <td><p>Text strings describing the instance.</p>
+
 </td>
         </tr><tr id="ServiceInstance2.srv_priority">
             <td>6</td>
@@ -864,6 +927,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>The priority of the SRV resource record for this publication. See
 <a href="https://tools.ietf.org/html/rfc6763">RFC6763</a> for details.</p>
+
 </td>
         </tr><tr id="ServiceInstance2.srv_weight">
             <td>7</td>
@@ -873,6 +937,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>The weight of the SRV resource record for this publication. See
 <a href="https://tools.ietf.org/html/rfc6763">RFC6763</a> for details.</p>
+
 </td>
         </tr></table>
 
@@ -884,23 +949,27 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=135)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Publisher_PublishServiceInstance2_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Publisher_PublishServiceInstance2_Response'>Publisher_PublishServiceInstance2_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Publisher_PublishServiceInstance2_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Publisher_PublishServiceInstance_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Publisher_PublishServiceInstance_Result data-text="Publisher_PublishServiceInstance_Result"}
 *Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=114)*
+
 
 
 <table>
@@ -909,13 +978,15 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Publisher_PublishServiceInstance_Response'>Publisher_PublishServiceInstance_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Publisher_PublishServiceInstance_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -930,16 +1001,19 @@ Type: <code>uint32</code>
 <p>Specifies network media on which a service instance should be published.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Media.WIRED">
             <td>WIRED</td>
             <td>1</td>
             <td><p>Specifies wired interfaces.</p>
+
 </td>
         </tr><tr id="Media.WIRELESS">
             <td>WIRELESS</td>
             <td>2</td>
             <td><p>Specifies wireless interfaces.</p>
+
 </td>
         </tr></table>
 
@@ -954,7 +1028,8 @@ Type: <code>uint32</code>
                     <code>120000000000</code>
                 </td>
                 <td><code>int64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="DEFAULT_SRV_PRIORITY">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=384">DEFAULT_SRV_PRIORITY</a></td>
@@ -962,7 +1037,8 @@ Type: <code>uint32</code>
                     <code>0</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="DEFAULT_SRV_TTL">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=387">DEFAULT_SRV_TTL</a></td>
@@ -970,7 +1046,8 @@ Type: <code>uint32</code>
                     <code>120000000000</code>
                 </td>
                 <td><code>int64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="DEFAULT_SRV_WEIGHT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=385">DEFAULT_SRV_WEIGHT</a></td>
@@ -978,7 +1055,8 @@ Type: <code>uint32</code>
                     <code>0</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="DEFAULT_TXT_TTL">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=388">DEFAULT_TXT_TTL</a></td>
@@ -986,7 +1064,8 @@ Type: <code>uint32</code>
                     <code>4500000000000</code>
                 </td>
                 <td><code>int64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_SUBTYPES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=390">MAX_SUBTYPES</a></td>
@@ -994,7 +1073,8 @@ Type: <code>uint32</code>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_TEXT_STRINGS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=389">MAX_TEXT_STRINGS</a></td>
@@ -1002,7 +1082,8 @@ Type: <code>uint32</code>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>
@@ -1020,6 +1101,7 @@ Type: <code>uint32</code>
 '.'s. A host name must not end with a '.'. Labels must each be 63 characters
 or less (not including the separator) and are UTF-8-encoded. A complete host
 name, including separators, must be 255 characters or less.</p>
+
 </td>
         </tr><tr id="instance_name">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=40">instance_name</a></td>
@@ -1028,6 +1110,7 @@ name, including separators, must be 255 characters or less.</p>
             <td><p>Identifies a specific instance of a service being published. Instance names
 consist of a single label, which is at most 63 characters long and which
 contains no '.'s. Instance names are UTF-8-encoded.</p>
+
 </td>
         </tr><tr id="service_name">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=35">service_name</a></td>
@@ -1039,6 +1122,7 @@ underscore and be 16 characters or less, including the underscore. The
 second label must be either '_tcp' or '_udp'. Labels do not contain '.'s.
 With underscores and terminators, that makes for a maximum of 22 characters.
 Service names are UTF-8-encoded.</p>
+
 </td>
         </tr><tr id="subtype_name">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=45">subtype_name</a></td>
@@ -1047,6 +1131,7 @@ Service names are UTF-8-encoded.</p>
             <td><p>Identifies a subtype of a service. Subtype names consist of a single label,
 which is at most 63 characters long and which contains no '.'s. Subtype
 names are UTF-8-encoded.</p>
+
 </td>
         </tr><tr id="txt_string">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=50">txt_string</a></td>
@@ -1055,6 +1140,7 @@ names are UTF-8-encoded.</p>
             <td><p>Provides description relating to a service instance. In typical use, TXT
 strings consist of a key and value separated by '='. TXT strings must be
 at most 255 characters long and are UTF-8-encoded.</p>
+
 </td>
         </tr></table>
 

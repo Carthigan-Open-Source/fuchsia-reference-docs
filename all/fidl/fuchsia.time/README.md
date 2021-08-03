@@ -5,6 +5,7 @@
 # fuchsia.time
 
 
+
 ## **PROTOCOLS**
 
 ## Maintenance {#Maintenance}
@@ -15,9 +16,11 @@ keeping it up-to-date with external time sources.</p>
 <p>The client does not own the UTC clock, but is given
 a lease in order to keep the time synchronized.</p>
 
+
 ### GetWritableUtcClock {#Maintenance.GetWritableUtcClock}
 
 <p>Retrieve a UTC clock handle with write rights.</p>
+
 
 #### Request {#Maintenance.GetWritableUtcClock_Request}
 <table>

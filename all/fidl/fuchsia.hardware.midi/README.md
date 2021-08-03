@@ -5,15 +5,18 @@
 # fuchsia.hardware.midi
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
 *Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=18)*
 
 
+
 ### GetInfo {#Device.GetInfo}
 
 <p>Get information about the type of MIDI device</p>
+
 
 #### Request {#Device.GetInfo_Request}
 <table>
@@ -36,6 +39,7 @@
 <p>Reads data from the midi device. Only applicable if GetInfo returns
 is_source.</p>
 
+
 #### Request {#Device.Read_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -56,6 +60,7 @@ is_source.</p>
 
 <p>Writes data to the midi device. Only applicable if GetInfo returns
 is_sink.</p>
+
 
 #### Request {#Device.Write_Request}
 <table>
@@ -87,19 +92,22 @@ is_sink.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_Read_Response.event">
             <td><code>event</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[3]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Device_Write_Response  {#Device_Write_Response data-text="Device_Write_Response"}
 *Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=34)*
+
 
 
 
@@ -113,6 +121,7 @@ is_sink.</p>
 <p>Describes what type of MIDI device an implementation of Device represents</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Info.is_sink">
             <td><code>is_sink</code></td>
@@ -120,6 +129,7 @@ is_sink.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether or not this device is a MIDI sink</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Info.is_source">
@@ -128,6 +138,7 @@ is_sink.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether or not this device is a MIDI source</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -145,23 +156,27 @@ is_sink.</p>
 *Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=26)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_Read_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_Read_Response'>Device_Read_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_Read_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_Write_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_Write_Result data-text="Device_Write_Result"}
 *Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=34)*
+
 
 
 <table>
@@ -170,13 +185,15 @@ is_sink.</p>
             <td>
                 <code><a class='link' href='#Device_Write_Response'>Device_Write_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_Write_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -192,7 +209,8 @@ is_sink.</p>
                     <code>3</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

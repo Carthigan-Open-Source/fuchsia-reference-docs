@@ -5,10 +5,12 @@
 # fuchsia.fonts.experimental
 
 
+
 ## **PROTOCOLS**
 
 ## ListTypefacesIterator {#ListTypefacesIterator}
 *Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=67)*
+
 
 
 ### GetNext {#ListTypefacesIterator.GetNext}
@@ -16,6 +18,7 @@
 <p>Returns the next chunk of <code>TypefaceInfo</code> for all typefaces that match
 the bound <code>ListTypefacesRequest</code>. If <code>response.results</code> is empty, no
 results remain.</p>
+
 
 #### Request {#ListTypefacesIterator.GetNext_Request}
 <table>
@@ -38,6 +41,7 @@ results remain.</p>
 
 <p>Experimental additions to <code>Provider</code>.</p>
 
+
 ### GetTypefaceById {#Provider.GetTypefaceById}
 
 <p>Get an exact font by asset ID. This would typically be called
@@ -48,6 +52,7 @@ to properly parse the file.</p>
 <code>NOT_FOUND</code> if no asset with the requested <code>id</code> exists.
 <code>INTERNAL</code> if the requested <code>id</code> exists, but the asset failed to load.</p>
 <p>Eventually this should probably be folded into <code>GetTypeface</code>.</p>
+
 
 #### Request {#Provider.GetTypefaceById_Request}
 <table>
@@ -81,6 +86,7 @@ for fonts by family name (or alias), use <code>ListTypefaces</code> instead.</p>
 <p>Possible errors:
 <code>NOT_FOUND</code> if no family name or alias matches the requested <code>family</code>.</p>
 
+
 #### Request {#Provider.GetTypefacesByFamily_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -108,6 +114,7 @@ for fonts by family name (or alias), use <code>ListTypefaces</code> instead.</p>
 list of fonts matching <code>request</code>.</p>
 <p>Possible errors:
 <code>INTERNAL</code> if something bad happens.</p>
+
 
 #### Request {#Provider.ListTypefaces_Request}
 <table>
@@ -144,13 +151,15 @@ list of fonts matching <code>request</code>.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_GetTypefaceById_Response.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#TypefaceResponse'>TypefaceResponse</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -160,19 +169,22 @@ list of fonts matching <code>request</code>.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_GetTypefacesByFamily_Response.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TypefaceInfoResponse'>TypefaceInfoResponse</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Provider_ListTypefaces_Response  {#Provider_ListTypefaces_Response data-text="Provider_ListTypefaces_Response"}
 *Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=48)*
+
 
 
 
@@ -186,20 +198,23 @@ list of fonts matching <code>request</code>.</p>
 <p>Represents a range of acceptable <code>Slant</code>s. Both bounds are inclusive.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SlantRange.lower">
             <td><code>lower</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Slant'>Slant</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SlantRange.upper">
             <td><code>upper</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Slant'>Slant</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -210,20 +225,23 @@ list of fonts matching <code>request</code>.</p>
 <p>Represents a range of acceptable <code>Weight</code>s. Both bounds are inclusive.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WeightRange.lower">
             <td><code>lower</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Weight'>Weight</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WeightRange.upper">
             <td><code>upper</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Weight'>Weight</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -234,20 +252,23 @@ list of fonts matching <code>request</code>.</p>
 <p>Represents a range of acceptable <code>Width</code>s. Both bounds are inclusive.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WidthRange.lower">
             <td><code>lower</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Width'>Width</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WidthRange.upper">
             <td><code>upper</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Width'>Width</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -263,15 +284,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Error.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -287,6 +311,7 @@ Type: <code>uint32</code>
 fields. All fields are optional; omitted fields will match any font.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ListTypefacesRequest.flags">
@@ -297,6 +322,7 @@ fields. All fields are optional; omitted fields will match any font.</p>
             </td>
             <td><p>Optional flags to modify matching behavior. Ignored if no other fields
 are set.</p>
+
 </td>
         </tr><tr id="ListTypefacesRequest.family">
             <td>2</td>
@@ -307,6 +333,7 @@ are set.</p>
             <td><p>The name or alias of a font family. By default, families whose name
 exactly matches <code>family</code>. For substring matching, set the request's
 <code>MATCH_FAMILY_NAME_SUBSTRING</code> flag.</p>
+
 </td>
         </tr><tr id="ListTypefacesRequest.slant">
             <td>3</td>
@@ -315,6 +342,7 @@ exactly matches <code>family</code>. For substring matching, set the request's
                 <code><a class='link' href='#SlantRange'>SlantRange</a></code>
             </td>
             <td><p>Results must have a slant within this inclusive range.</p>
+
 </td>
         </tr><tr id="ListTypefacesRequest.weight">
             <td>4</td>
@@ -323,6 +351,7 @@ exactly matches <code>family</code>. For substring matching, set the request's
                 <code><a class='link' href='#WeightRange'>WeightRange</a></code>
             </td>
             <td><p>Results must have a weight within this inclusive range.</p>
+
 </td>
         </tr><tr id="ListTypefacesRequest.width">
             <td>5</td>
@@ -331,6 +360,7 @@ exactly matches <code>family</code>. For substring matching, set the request's
                 <code><a class='link' href='#WidthRange'>WidthRange</a></code>
             </td>
             <td><p>Results must have a width within this inclusive range.</p>
+
 </td>
         </tr><tr id="ListTypefacesRequest.languages">
             <td>6</td>
@@ -340,6 +370,7 @@ exactly matches <code>family</code>. For substring matching, set the request's
             </td>
             <td><p>Languages that results must support.
 Each result must support all requested languages.</p>
+
 </td>
         </tr><tr id="ListTypefacesRequest.code_points">
             <td>7</td>
@@ -349,6 +380,7 @@ Each result must support all requested languages.</p>
             </td>
             <td><p>Code points that results must include.
 Each result must include all requested code points.</p>
+
 </td>
         </tr><tr id="ListTypefacesRequest.generic_family">
             <td>8</td>
@@ -359,6 +391,7 @@ Each result must include all requested code points.</p>
             <td><p>Generic font family which results must belong to. If a font's generic
 family is not set, it will only be matched if this field is also not
 set. However, omitting this field will still cause it to match any font.</p>
+
 </td>
         </tr></table>
 
@@ -369,6 +402,7 @@ set. However, omitting this field will still cause it to match any font.</p>
 
 <p>Collection of typeface metadata that should be sufficient for clients to
 perform some kind of selection (likely via human) and request an exact font.</p>
+
 
 
 <table>
@@ -382,6 +416,7 @@ perform some kind of selection (likely via human) and request an exact font.</p>
             <td><p>Identifier for the font asset. This ID is valid for the lifetime of the
 font service. May be used in conjunction with <code>font_index</code> to directly
 request this font.</p>
+
 </td>
         </tr><tr id="TypefaceInfo.font_index">
             <td>2</td>
@@ -391,6 +426,7 @@ request this font.</p>
             </td>
             <td><p>Index of the font within its parent asset. May be used in conjunction
 with <code>asset_id</code> to directly request this font.</p>
+
 </td>
         </tr><tr id="TypefaceInfo.family">
             <td>3</td>
@@ -398,34 +434,39 @@ with <code>asset_id</code> to directly request this font.</p>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#FamilyName'>FamilyName</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TypefaceInfo.style">
             <td>4</td>
             <td><code>style</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Style2'>Style2</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TypefaceInfo.languages">
             <td>5</td>
             <td><code>languages</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#LocaleId'>LocaleId</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TypefaceInfo.generic_family">
             <td>6</td>
             <td><code>generic_family</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#GenericFontFamily'>GenericFontFamily</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TypefaceInfoResponse  {#TypefaceInfoResponse data-text="TypefaceInfoResponse"}
 
 
 *Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=138)*
+
 
 
 
@@ -437,7 +478,8 @@ with <code>asset_id</code> to directly request this font.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#TypefaceInfo'>TypefaceInfo</a>&gt;[16]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -448,23 +490,27 @@ with <code>asset_id</code> to directly request this font.</p>
 *Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=36)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_GetTypefaceById_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_GetTypefaceById_Response'>Provider_GetTypefaceById_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Provider_GetTypefaceById_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Provider_GetTypefacesByFamily_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Provider_GetTypefacesByFamily_Result data-text="Provider_GetTypefacesByFamily_Result"}
 *Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=62)*
+
 
 
 <table>
@@ -473,17 +519,20 @@ with <code>asset_id</code> to directly request this font.</p>
             <td>
                 <code><a class='link' href='#Provider_GetTypefacesByFamily_Response'>Provider_GetTypefacesByFamily_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Provider_GetTypefacesByFamily_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Provider_ListTypefaces_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Provider_ListTypefaces_Result data-text="Provider_ListTypefaces_Result"}
 *Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=48)*
+
 
 
 <table>
@@ -492,13 +541,15 @@ with <code>asset_id</code> to directly request this font.</p>
             <td>
                 <code><a class='link' href='#Provider_ListTypefaces_Response'>Provider_ListTypefaces_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Provider_ListTypefaces_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -512,6 +563,7 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ListTypefacesFlags.MATCH_FAMILY_NAME_SUBSTRING">
             <td>MATCH_FAMILY_NAME_SUBSTRING</td>
@@ -520,6 +572,7 @@ Type: <code>uint32</code>
 <code>FamilyName</code>. If not set, match families whose name or alias exactly
 matches <code>FamilyName</code>.</p>
 <p>Note: Matching will always ignore case.</p>
+
 </td>
         </tr></table>
 
@@ -536,6 +589,7 @@ matches <code>FamilyName</code>.</p>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of font families that can be returned in a
 <code>TypefaceInfoResponse</code>.</p>
+
 </td>
         </tr>
     

@@ -7,10 +7,12 @@
 
 
 
+
 ## **STRUCTS**
 
 ### SomeData  {#SomeData data-text="SomeData"}
 *Defined in [banjo.examples.preservenames/preservenames.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/preservenames.test.fidl;l=7)*
+
 
 
 
@@ -20,21 +22,24 @@
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SomeData.kSomeValue">
             <td><code>kSomeValue</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SomeData.one_more_field">
             <td><code>one_more_field</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

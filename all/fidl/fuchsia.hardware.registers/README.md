@@ -5,13 +5,16 @@
 # fuchsia.hardware.registers
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
 *Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=8)*
 
 
+
 ### ReadRegister16 {#Device.ReadRegister16}
+
 
 
 #### Request {#Device.ReadRegister16_Request}
@@ -43,6 +46,7 @@
 ### ReadRegister32 {#Device.ReadRegister32}
 
 
+
 #### Request {#Device.ReadRegister32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -70,6 +74,7 @@
         </tr></table>
 
 ### ReadRegister64 {#Device.ReadRegister64}
+
 
 
 #### Request {#Device.ReadRegister64_Request}
@@ -109,6 +114,7 @@ must be divisible by 8. If this is not satisfied, read will fail.
 register, mask should be 0x0000FFFF.
 @Returns: |value| : Value of register at the specified address.</p>
 
+
 #### Request {#Device.ReadRegister8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -136,6 +142,7 @@ register, mask should be 0x0000FFFF.
         </tr></table>
 
 ### WriteRegister16 {#Device.WriteRegister16}
+
 
 
 #### Request {#Device.WriteRegister16_Request}
@@ -172,6 +179,7 @@ register, mask should be 0x0000FFFF.
 ### WriteRegister32 {#Device.WriteRegister32}
 
 
+
 #### Request {#Device.WriteRegister32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -204,6 +212,7 @@ register, mask should be 0x0000FFFF.
         </tr></table>
 
 ### WriteRegister64 {#Device.WriteRegister64}
+
 
 
 #### Request {#Device.WriteRegister64_Request}
@@ -248,6 +257,7 @@ must be divisible by 8. If this is not satisfied, write will fail.
 bit register, mask should be 0x0000FFFF.
 |value| : Value of register at the specified address.</p>
 
+
 #### Request {#Device.WriteRegister8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -283,10 +293,12 @@ bit register, mask should be 0x0000FFFF.
 *Defined in [fuchsia.hardware.registers/registers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.registers/registers.fidl;l=10)*
 
 
+
 ### Connect {#Registers.Connect}
 
 <p>Gets a channel for FIDL protocol.
 |chan| : Channel for FIDL protocol.</p>
+
 
 #### Request {#Registers.Connect_Request}
 <table>
@@ -313,13 +325,15 @@ bit register, mask should be 0x0000FFFF.
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadRegister16_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -329,13 +343,15 @@ bit register, mask should be 0x0000FFFF.
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadRegister32_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -345,13 +361,15 @@ bit register, mask should be 0x0000FFFF.
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadRegister64_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -361,19 +379,22 @@ bit register, mask should be 0x0000FFFF.
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadRegister8_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Device_WriteRegister16_Response  {#Device_WriteRegister16_Response data-text="Device_WriteRegister16_Response"}
 *Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=59)*
+
 
 
 
@@ -386,6 +407,7 @@ bit register, mask should be 0x0000FFFF.
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -395,12 +417,14 @@ bit register, mask should be 0x0000FFFF.
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Device_WriteRegister8_Response  {#Device_WriteRegister8_Response data-text="Device_WriteRegister8_Response"}
 *Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=54)*
+
 
 
 
@@ -421,6 +445,7 @@ bit register, mask should be 0x0000FFFF.
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="MaskEntry.mask">
@@ -429,7 +454,8 @@ bit register, mask should be 0x0000FFFF.
             <td>
                 <code><a class='link' href='#Mask'>Mask</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MaskEntry.mmio_offset">
             <td>2</td>
             <td><code>mmio_offset</code></td>
@@ -438,6 +464,7 @@ bit register, mask should be 0x0000FFFF.
             </td>
             <td><p>MMIO offset of mask range.
 Should be aligned to 4 for 32-bit registers, 8 for 64-bit registers, etc.</p>
+
 </td>
         </tr><tr id="MaskEntry.count">
             <td>3</td>
@@ -446,6 +473,7 @@ Should be aligned to 4 for 32-bit registers, 8 for 64-bit registers, etc.</p>
                 <code>uint32</code>
             </td>
             <td><p>Number of masks with this mask value.</p>
+
 </td>
         </tr><tr id="MaskEntry.overlap_check_on">
             <td>4</td>
@@ -457,6 +485,7 @@ Should be aligned to 4 for 32-bit registers, 8 for 64-bit registers, etc.</p>
 If true, checks this mask for overlapping bits defined for all registers.
 If false, doesn't check.
 If absent, interpreted as true.</p>
+
 </td>
         </tr></table>
 
@@ -464,6 +493,7 @@ If absent, interpreted as true.</p>
 
 
 *Defined in [fuchsia.hardware.registers/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/metadata.fidl;l=49)*
+
 
 
 
@@ -476,6 +506,7 @@ If absent, interpreted as true.</p>
                 <code>vector&lt;<a class='link' href='#MmioMetadataEntry'>MmioMetadataEntry</a>&gt;</code>
             </td>
             <td><p>Vector of MMIO metadata. One for each MMIO listed.</p>
+
 </td>
         </tr><tr id="Metadata.registers">
             <td>2</td>
@@ -484,6 +515,7 @@ If absent, interpreted as true.</p>
                 <code>vector&lt;<a class='link' href='#RegistersMetadataEntry'>RegistersMetadataEntry</a>&gt;</code>
             </td>
             <td><p>Vector of Registers metadata. One for each register to be published.</p>
+
 </td>
         </tr></table>
 
@@ -491,6 +523,7 @@ If absent, interpreted as true.</p>
 
 
 *Defined in [fuchsia.hardware.registers/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/metadata.fidl;l=44)*
+
 
 
 
@@ -503,6 +536,7 @@ If absent, interpreted as true.</p>
                 <code>uint32</code>
             </td>
             <td><p>MMIO ID.</p>
+
 </td>
         </tr></table>
 
@@ -510,6 +544,7 @@ If absent, interpreted as true.</p>
 
 
 *Defined in [fuchsia.hardware.registers/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/metadata.fidl;l=32)*
+
 
 
 
@@ -522,6 +557,7 @@ If absent, interpreted as true.</p>
                 <code>uint32</code>
             </td>
             <td><p>ID for binding purposes (BIND_REGISTER_ID device property).</p>
+
 </td>
         </tr><tr id="RegistersMetadataEntry.mmio_id">
             <td>2</td>
@@ -530,6 +566,7 @@ If absent, interpreted as true.</p>
                 <code>uint32</code>
             </td>
             <td><p>MMIO ID for MMIO corresponding to register.</p>
+
 </td>
         </tr><tr id="RegistersMetadataEntry.masks">
             <td>3</td>
@@ -539,6 +576,7 @@ If absent, interpreted as true.</p>
             </td>
             <td><p>A run length encoded list of masks.
 Should be in order starting from base address. Masks should all be of the same type.</p>
+
 </td>
         </tr></table>
 
@@ -550,23 +588,27 @@ Should be in order starting from base address. Masks should all be of the same t
 *Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=26)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_ReadRegister16_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_ReadRegister16_Response'>Device_ReadRegister16_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_ReadRegister16_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_ReadRegister32_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_ReadRegister32_Result data-text="Device_ReadRegister32_Result"}
 *Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=32)*
+
 
 
 <table>
@@ -575,17 +617,20 @@ Should be in order starting from base address. Masks should all be of the same t
             <td>
                 <code><a class='link' href='#Device_ReadRegister32_Response'>Device_ReadRegister32_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_ReadRegister32_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_ReadRegister64_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_ReadRegister64_Result data-text="Device_ReadRegister64_Result"}
 *Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=38)*
+
 
 
 <table>
@@ -594,17 +639,20 @@ Should be in order starting from base address. Masks should all be of the same t
             <td>
                 <code><a class='link' href='#Device_ReadRegister64_Response'>Device_ReadRegister64_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_ReadRegister64_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_ReadRegister8_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_ReadRegister8_Result data-text="Device_ReadRegister8_Result"}
 *Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=20)*
+
 
 
 <table>
@@ -613,17 +661,20 @@ Should be in order starting from base address. Masks should all be of the same t
             <td>
                 <code><a class='link' href='#Device_ReadRegister8_Response'>Device_ReadRegister8_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_ReadRegister8_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_WriteRegister16_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_WriteRegister16_Result data-text="Device_WriteRegister16_Result"}
 *Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=59)*
+
 
 
 <table>
@@ -632,17 +683,20 @@ Should be in order starting from base address. Masks should all be of the same t
             <td>
                 <code><a class='link' href='#Device_WriteRegister16_Response'>Device_WriteRegister16_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_WriteRegister16_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_WriteRegister32_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_WriteRegister32_Result data-text="Device_WriteRegister32_Result"}
 *Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=64)*
+
 
 
 <table>
@@ -651,17 +705,20 @@ Should be in order starting from base address. Masks should all be of the same t
             <td>
                 <code><a class='link' href='#Device_WriteRegister32_Response'>Device_WriteRegister32_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_WriteRegister32_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_WriteRegister64_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_WriteRegister64_Result data-text="Device_WriteRegister64_Result"}
 *Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=69)*
+
 
 
 <table>
@@ -670,17 +727,20 @@ Should be in order starting from base address. Masks should all be of the same t
             <td>
                 <code><a class='link' href='#Device_WriteRegister64_Response'>Device_WriteRegister64_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_WriteRegister64_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_WriteRegister8_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_WriteRegister8_Result data-text="Device_WriteRegister8_Result"}
 *Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=54)*
+
 
 
 <table>
@@ -689,17 +749,20 @@ Should be in order starting from base address. Masks should all be of the same t
             <td>
                 <code><a class='link' href='#Device_WriteRegister8_Response'>Device_WriteRegister8_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_WriteRegister8_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Mask [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Mask data-text="Mask"}
 *Defined in [fuchsia.hardware.registers/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/metadata.fidl;l=8)*
+
 
 
 <table>
@@ -708,25 +771,29 @@ Should be in order starting from base address. Masks should all be of the same t
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Mask.r16">
             <td><code>r16</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Mask.r32">
             <td><code>r32</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Mask.r64">
             <td><code>r64</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

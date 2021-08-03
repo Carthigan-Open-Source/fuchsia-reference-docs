@@ -5,6 +5,7 @@
 # fuchsia.castwindow
 
 
+
 ## **PROTOCOLS**
 
 ## InteractionHandler {#InteractionHandler}
@@ -13,7 +14,9 @@
 <p>Routes interaction requests to the application instance identified
 by |session_id|.</p>
 
+
 ### SendInteraction {#InteractionHandler.SendInteraction}
+
 
 
 #### Request {#InteractionHandler.SendInteraction_Request}
@@ -48,11 +51,13 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Interaction.GO_BACK">
             <td><code>GO_BACK</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

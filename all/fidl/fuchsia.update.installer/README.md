@@ -5,6 +5,7 @@
 # fuchsia.update.installer
 
 
+
 ## **PROTOCOLS**
 
 ## Installer {#Installer}
@@ -14,6 +15,7 @@
 <p>This protocol is intended to be consumed by a component capable of
 discovering when to update and what version of the system to install.</p>
 
+
 ### GetLastUpdateResult {#Installer.GetLastUpdateResult}
 
 <p>Get the status of the last update attempt. If this device hasn't
@@ -22,6 +24,7 @@ result will be absent.</p>
 <ul>
 <li>response <code>info</code> the status of the last update attempt, if available.</li>
 </ul>
+
 
 #### Request {#Installer.GetLastUpdateResult_Request}
 <table>
@@ -50,6 +53,7 @@ that attempt, every field in the result will be absent.</p>
 <ul>
 <li>response <code>info</code> the status of the last update attempt, if available.</li>
 </ul>
+
 
 #### Request {#Installer.GetUpdateResult_Request}
 <table>
@@ -86,6 +90,7 @@ not given, monitor any active update attempt.</li>
 to an in-progress update attempt. If false, monitor will be closed
 by the server.</li>
 </ul>
+
 
 #### Request {#Installer.MonitorUpdate_Request}
 <table>
@@ -137,6 +142,7 @@ disambiguate the completion of this update attempt from new update
 attempts that start post-reboot.</li>
 </ul>
 
+
 #### Request {#Installer.StartUpdate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -181,6 +187,7 @@ attempts that start post-reboot.</li>
 should implement this protocol and provide the client end to
 <a class='link' href='#Installer.StartUpdate'>Installer.StartUpdate</a> or <a class='link' href='#Installer.MonitorUpdate'>Installer.MonitorUpdate</a>.</p>
 
+
 ### OnState {#Monitor.OnState}
 
 <p>Receives a status update for this installation attempt.</p>
@@ -203,6 +210,7 @@ manner.</p>
 <li>response        The implementation is ready to receive the next
 <a class='link' href='#State'>State</a> from the <a class='link' href='#Installer'>Installer</a>.</li>
 </ul>
+
 
 #### Request {#Monitor.OnState_Request}
 <table>
@@ -228,10 +236,12 @@ manner.</p>
 <a class='link' href='#RebootController.Detach()'>RebootController.Detach()</a>, the update attempt will fall back to the
 default behavior of rebooting as soon as it is ready.</p>
 
+
 ### Detach {#RebootController.Detach}
 
 <p>Informs the update attempt that it should wait to reboot indefinitely,
 even if this <a class='link' href='#RebootController'>RebootController</a> connection is dropped.</p>
+
 
 #### Request {#RebootController.Detach_Request}
 <table>
@@ -249,6 +259,7 @@ pending reboot if it is already ready to reboot.</p>
 timing of the reboot, behaving as if the update attempt was not given a
 <a class='link' href='#RebootController'>RebootController</a> at all.</p>
 
+
 #### Request {#RebootController.Unblock_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -265,13 +276,15 @@ timing of the reboot, behaving as if the update attempt was not given a
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Installer_StartUpdate_Response.attempt_id">
             <td><code>attempt_id</code></td>
             <td>
                 <code><a class='link' href='#AttemptId'>AttemptId</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -288,16 +301,19 @@ Type: <code>uint32</code>
 <p>The set of values provided when an installation attempt fails on <a class='link' href='#State.fetch'>State.fetch</a>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FetchFailureReason.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>0</code></td>
             <td><p>The fetch failed because of some other reason.</p>
+
 </td>
         </tr><tr id="FetchFailureReason.OUT_OF_SPACE">
             <td><code>OUT_OF_SPACE</code></td>
             <td><code>1</code></td>
             <td><p>The fetch failed because the system does not have enough space to fetch a package.</p>
+
 </td>
         </tr></table>
 
@@ -309,17 +325,20 @@ Type: <code>uint32</code>
 <p>Who or what initiated the update installation.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Initiator.USER">
             <td><code>USER</code></td>
             <td><code>0</code></td>
             <td><p>The install was initiated by an interactive user, or the user is
 otherwise blocked and waiting for the result of this update.</p>
+
 </td>
         </tr><tr id="Initiator.SERVICE">
             <td><code>SERVICE</code></td>
             <td><code>1</code></td>
             <td><p>The install was initiated by a service, in the background.</p>
+
 </td>
         </tr></table>
 
@@ -331,17 +350,20 @@ Type: <code>uint32</code>
 <p>The set of values provided when an installation attempt fails on <a class='link' href='#State.prepare'>State.prepare</a>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PrepareFailureReason.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>0</code></td>
             <td><p>The prepare failed because of some other reason.</p>
+
 </td>
         </tr><tr id="PrepareFailureReason.OUT_OF_SPACE">
             <td><code>OUT_OF_SPACE</code></td>
             <td><code>1</code></td>
             <td><p>The prepare failed because the system does not have enough space to fetch
 the update package.</p>
+
 </td>
         </tr><tr id="PrepareFailureReason.UNSUPPORTED_DOWNGRADE">
             <td><code>UNSUPPORTED_DOWNGRADE</code></td>
@@ -349,6 +371,7 @@ the update package.</p>
             <td><p>The prepare failed because the system cannot downgrade across a version boundary. Not all
 unsupported downgrades will fail with this error -- just the ones the system can detect. For
 more context, see <a href="/docs/contribute/governance/rfcs/0071_ota_backstop.md">RFC-0071</a>.</p>
+
 </td>
         </tr></table>
 
@@ -360,12 +383,14 @@ Type: <code>uint32</code>
 <p>The set of values that are returned by an request to start an update.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UpdateNotStartedReason.ALREADY_IN_PROGRESS">
             <td><code>ALREADY_IN_PROGRESS</code></td>
             <td><code>1</code></td>
             <td><p>There was already another update attempt in progress when this request was
 made.  A new update attempt will not be started.</p>
+
 </td>
         </tr></table>
 
@@ -381,6 +406,7 @@ made.  A new update attempt will not be started.</p>
 <p>Data associated with <a class='link' href='#State.complete'>State.complete</a>.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="CompleteData.info">
@@ -389,14 +415,16 @@ made.  A new update attempt will not be started.</p>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CompleteData.progress">
             <td>2</td>
             <td><code>progress</code></td>
             <td>
                 <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### DeferRebootData  {#DeferRebootData data-text="DeferRebootData"}
@@ -407,6 +435,7 @@ made.  A new update attempt will not be started.</p>
 <p>Data associated with <a class='link' href='#State.defer_reboot'>State.defer_reboot</a>.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="DeferRebootData.info">
@@ -415,14 +444,16 @@ made.  A new update attempt will not be started.</p>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DeferRebootData.progress">
             <td>2</td>
             <td><code>progress</code></td>
             <td>
                 <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### FailFetchData  {#FailFetchData data-text="FailFetchData"}
@@ -433,6 +464,7 @@ made.  A new update attempt will not be started.</p>
 <p>Data associated with <a class='link' href='#State.fail_fetch'>State.fail_fetch</a>.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="FailFetchData.info">
@@ -441,21 +473,24 @@ made.  A new update attempt will not be started.</p>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FailFetchData.progress">
             <td>2</td>
             <td><code>progress</code></td>
             <td>
                 <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FailFetchData.reason">
             <td>3</td>
             <td><code>reason</code></td>
             <td>
                 <code><a class='link' href='#FetchFailureReason'>FetchFailureReason</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### FailPrepareData  {#FailPrepareData data-text="FailPrepareData"}
@@ -466,6 +501,7 @@ made.  A new update attempt will not be started.</p>
 <p>Data associated with <a class='link' href='#State.fail_prepare'>State.fail_prepare</a>.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="FailPrepareData.reason">
@@ -474,7 +510,8 @@ made.  A new update attempt will not be started.</p>
             <td>
                 <code><a class='link' href='#PrepareFailureReason'>PrepareFailureReason</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### FailStageData  {#FailStageData data-text="FailStageData"}
@@ -485,6 +522,7 @@ made.  A new update attempt will not be started.</p>
 <p>Data associated with <a class='link' href='#State.fail_stage'>State.fail_stage</a>.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="FailStageData.info">
@@ -493,14 +531,16 @@ made.  A new update attempt will not be started.</p>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FailStageData.progress">
             <td>2</td>
             <td><code>progress</code></td>
             <td>
                 <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### FetchData  {#FetchData data-text="FetchData"}
@@ -511,6 +551,7 @@ made.  A new update attempt will not be started.</p>
 <p>Data associated with <a class='link' href='#State.fetch'>State.fetch</a>.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="FetchData.info">
@@ -519,14 +560,16 @@ made.  A new update attempt will not be started.</p>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FetchData.progress">
             <td>2</td>
             <td><code>progress</code></td>
             <td>
                 <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### InstallationProgress  {#InstallationProgress data-text="InstallationProgress"}
@@ -535,6 +578,7 @@ made.  A new update attempt will not be started.</p>
 *Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=210)*
 
 <p>Current progress for an installation attempt.</p>
+
 
 
 <table>
@@ -546,6 +590,7 @@ made.  A new update attempt will not be started.</p>
                 <code>float32</code>
             </td>
             <td><p>The fraction [0-1.0f] of the installation that has been completed.</p>
+
 </td>
         </tr><tr id="InstallationProgress.bytes_downloaded">
             <td>2</td>
@@ -556,6 +601,7 @@ made.  A new update attempt will not be started.</p>
             <td><p>The number of bytes downloaded during this installation attempt. Less
 than or equal to <a class='link' href='#UpdateInfo.download_size'>UpdateInfo.download_size</a> and only present if that
 field is also present.</p>
+
 </td>
         </tr></table>
 
@@ -567,6 +613,7 @@ field is also present.</p>
 <p>Configuration options for an update attempt.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Options.initiator">
@@ -576,6 +623,7 @@ field is also present.</p>
                 <code><a class='link' href='#Initiator'>Initiator</a></code>
             </td>
             <td><p>What initiated this update attempt. Required.</p>
+
 </td>
         </tr><tr id="Options.allow_attach_to_existing_attempt">
             <td>2</td>
@@ -589,6 +637,7 @@ install the update.  Setting this option to true may convert situations
 that would have resulted in the ALREADY_IN_PROGRESS to be treated as
 non-error cases. A controller, if provided, will be ignored if the
 running update attempt already has a controller.</p>
+
 </td>
         </tr><tr id="Options.should_write_recovery">
             <td>3</td>
@@ -598,6 +647,7 @@ running update attempt already has a controller.</p>
             </td>
             <td><p>Determines if the installer should update the recovery partition if an
 update is available.  Defaults to true.</p>
+
 </td>
         </tr></table>
 
@@ -607,6 +657,7 @@ update is available.  Defaults to true.</p>
 *Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=145)*
 
 <p>Data associated with <a class='link' href='#State.prepare'>State.prepare</a>.</p>
+
 
 
 <table>
@@ -621,6 +672,7 @@ update is available.  Defaults to true.</p>
 <p>Data associated with <a class='link' href='#State.reboot'>State.reboot</a>.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="RebootData.info">
@@ -629,14 +681,16 @@ update is available.  Defaults to true.</p>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RebootData.progress">
             <td>2</td>
             <td><code>progress</code></td>
             <td>
                 <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### StageData  {#StageData data-text="StageData"}
@@ -647,6 +701,7 @@ update is available.  Defaults to true.</p>
 <p>Data associated with <a class='link' href='#State.stage'>State.stage</a>.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="StageData.info">
@@ -655,14 +710,16 @@ update is available.  Defaults to true.</p>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StageData.progress">
             <td>2</td>
             <td><code>progress</code></td>
             <td>
                 <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### UpdateInfo  {#UpdateInfo data-text="UpdateInfo"}
@@ -672,6 +729,7 @@ update is available.  Defaults to true.</p>
 
 <p>Metadata for an update.  Once a field is populated during an installation
 attempt, the value will not change.</p>
+
 
 
 <table>
@@ -684,6 +742,7 @@ attempt, the value will not change.</p>
             </td>
             <td><p>The total number of bytes that may be downloaded to apply this update.
 Optional, the installer may not be able to provide this value.</p>
+
 </td>
         </tr></table>
 
@@ -695,6 +754,7 @@ Optional, the installer may not be able to provide this value.</p>
 <p>Metadata about a prior update attempt.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="UpdateResult.attempt_id">
@@ -704,6 +764,7 @@ Optional, the installer may not be able to provide this value.</p>
                 <code><a class='link' href='#AttemptId'>AttemptId</a></code>
             </td>
             <td><p>Unique identifier for this specific update attempt. Always present.</p>
+
 </td>
         </tr><tr id="UpdateResult.url">
             <td>2</td>
@@ -713,6 +774,7 @@ Optional, the installer may not be able to provide this value.</p>
             </td>
             <td><p>fuchsia-pkg:// url for the update package associated with this update
 attempt. Always present.</p>
+
 </td>
         </tr><tr id="UpdateResult.options">
             <td>3</td>
@@ -721,6 +783,7 @@ attempt. Always present.</p>
                 <code><a class='link' href='#Options'>Options</a></code>
             </td>
             <td><p>Configuration options for this update attempt. Always present.</p>
+
 </td>
         </tr><tr id="UpdateResult.state">
             <td>4</td>
@@ -730,6 +793,7 @@ attempt. Always present.</p>
             </td>
             <td><p>Terminal state of this update attempt. Always present if the update
 failed. None if the update succeeded.</p>
+
 </td>
         </tr></table>
 
@@ -741,6 +805,7 @@ failed. None if the update succeeded.</p>
 <p>Data associated with <a class='link' href='#State.wait_to_reboot'>State.wait_to_reboot</a>.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="WaitToRebootData.info">
@@ -749,14 +814,16 @@ failed. None if the update succeeded.</p>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WaitToRebootData.progress">
             <td>2</td>
             <td><code>progress</code></td>
             <td>
                 <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -767,19 +834,22 @@ failed. None if the update succeeded.</p>
 *Defined in [fuchsia.update.installer/installer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=61)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Installer_StartUpdate_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Installer_StartUpdate_Response'>Installer_StartUpdate_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Installer_StartUpdate_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#UpdateNotStartedReason'>UpdateNotStartedReason</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### State [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#State data-text="State"}
@@ -818,6 +888,7 @@ out of them.</p>
                            +----------------+
 </code></pre>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="State.prepare">
             <td><code>prepare</code></td>
@@ -831,6 +902,7 @@ state.</p>
 <li><code>fetch</code> system is ready to install the update.</li>
 <li><code>fail_prepare</code> on error.</li>
 </ul>
+
 </td>
         </tr><tr id="State.fetch">
             <td><code>fetch</code></td>
@@ -843,6 +915,7 @@ state.</p>
 <li><code>stage</code> required assets are ready to be staged for next boot.</li>
 <li><code>fail_fetch</code> on error.</li>
 </ul>
+
 </td>
         </tr><tr id="State.stage">
             <td><code>stage</code></td>
@@ -856,6 +929,7 @@ state.</p>
 <li><code>complete</code> if no reboot is necessary to complete the update.</li>
 <li><code>fail_stage</code> on error.</li>
 </ul>
+
 </td>
         </tr><tr id="State.wait_to_reboot">
             <td><code>wait_to_reboot</code></td>
@@ -869,6 +943,7 @@ installer is waiting for the trigger to reboot the system.</p>
 <li><code>reboot</code> when the installer decides it is time to initiate the reboot.</li>
 <li><code>defer_reboot</code> if the initiator specifically requests to not reboot.</li>
 </ul>
+
 </td>
         </tr><tr id="State.reboot">
             <td><code>reboot</code></td>
@@ -877,6 +952,7 @@ installer is waiting for the trigger to reboot the system.</p>
             </td>
             <td><p>The installer has initiated a system reboot into the updated OS.</p>
 <p><strong>This is a terminal state</strong></p>
+
 </td>
         </tr><tr id="State.defer_reboot">
             <td><code>defer_reboot</code></td>
@@ -886,6 +962,7 @@ installer is waiting for the trigger to reboot the system.</p>
             <td><p>The initiator specifically requested to skip the reboot, but a reboot is
 still required to complete the update.</p>
 <p><strong>This is a terminal state</strong></p>
+
 </td>
         </tr><tr id="State.complete">
             <td><code>complete</code></td>
@@ -894,6 +971,7 @@ still required to complete the update.</p>
             </td>
             <td><p>The update is complete and no reboot was required.</p>
 <p><strong>This is a terminal state</strong></p>
+
 </td>
         </tr><tr id="State.fail_prepare">
             <td><code>fail_prepare</code></td>
@@ -902,6 +980,7 @@ still required to complete the update.</p>
             </td>
             <td><p>An error occured while preparing the install.</p>
 <p><strong>This is a terminal state</strong></p>
+
 </td>
         </tr><tr id="State.fail_fetch">
             <td><code>fail_fetch</code></td>
@@ -910,6 +989,7 @@ still required to complete the update.</p>
             </td>
             <td><p>An error occured while fetching the required artifacts.</p>
 <p><strong>This is a terminal state</strong></p>
+
 </td>
         </tr><tr id="State.fail_stage">
             <td><code>fail_stage</code></td>
@@ -918,6 +998,7 @@ still required to complete the update.</p>
             </td>
             <td><p>An error occured while staging the new OS.</p>
 <p><strong>This is a terminal state</strong></p>
+
 </td>
         </tr></table>
 
@@ -934,6 +1015,7 @@ still required to complete the update.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=8">AttemptId</a></td>
             <td>
                 <code>string</code>[<code>36</code>]</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

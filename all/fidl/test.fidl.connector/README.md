@@ -5,13 +5,16 @@
 # test.fidl.connector
 
 
+
 ## **PROTOCOLS**
 
 ## Test {#Test}
 *Defined in [test.fidl.connector/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/lib/fidl-connector/test.fidl;l=8)*
 
 
+
 ### Disconnect {#Test.Disconnect}
+
 
 
 #### Request {#Test.Disconnect_Request}
@@ -26,6 +29,7 @@
     </table>
 
 ### Ping {#Test.Ping}
+
 
 
 #### Request {#Test.Ping_Request}

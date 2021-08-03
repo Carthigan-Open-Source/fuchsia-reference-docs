@@ -5,6 +5,7 @@
 # fuchsia.driver.framework
 
 
+
 ## **PROTOCOLS**
 
 ## Driver {#Driver}
@@ -17,14 +18,17 @@
 <li>To the driver host that the driver should stop.</li>
 </ol>
 
+
 ## DriverHost {#DriverHost}
 *Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=71)*
 
 <p>Protocol through which a driver host can be managed.</p>
 
+
 ### Start {#DriverHost.Start}
 
 <p>Start a driver within a driver host.</p>
+
 
 #### Request {#DriverHost.Start_Request}
 <table>
@@ -48,9 +52,11 @@
 
 <p>Protocol through which the driver index can be queried.</p>
 
+
 ### MatchDriver {#DriverIndex.MatchDriver}
 
 <p>Match a set of device arguments to a driver package URL.</p>
+
 
 #### Request {#DriverIndex.MatchDriver_Request}
 <table>
@@ -79,6 +85,7 @@
 This should only be used by DFv1 and should be removed.
 If more than MAX drivers match, only MAX drivers will be returned.</p>
 
+
 #### Request {#DriverIndex.MatchDriversV1_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -104,6 +111,7 @@ If more than MAX drivers match, only MAX drivers will be returned.</p>
 
 <p>This function will block until base drivers are loaded.</p>
 
+
 #### Request {#DriverIndex.WaitForBaseDrivers_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -120,12 +128,14 @@ If more than MAX drivers match, only MAX drivers will be returned.</p>
 
 <p>Protocol through which a driver manages a node that it is bound to.</p>
 
+
 ### AddChild {#Node.AddChild}
 
 <p>Adds a child node to this node.</p>
 <p>If <code>node</code> is present, this driver takes responsibility for binding to
 the newly created child. Otherwise, the driver framework will locate an
 appropriate driver to bind the child to.</p>
+
 
 #### Request {#Node.AddChild_Request}
 <table>
@@ -163,9 +173,11 @@ appropriate driver to bind the child to.</p>
 
 <p>Protocol through which a parent node controls one of its children.</p>
 
+
 ### OnBind {#NodeController.OnBind}
 
 <p>Event that is triggered when the associated <code>Node</code> is bound to a driver.</p>
+
 
 
 
@@ -177,6 +189,7 @@ appropriate driver to bind the child to.</p>
 ### Remove {#NodeController.Remove}
 
 <p>Removes the node and all of its children.</p>
+
 
 #### Request {#NodeController.Remove_Request}
 <table>
@@ -194,13 +207,15 @@ appropriate driver to bind the child to.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverIndex_MatchDriver_Response.driver">
             <td><code>driver</code></td>
             <td>
                 <code><a class='link' href='#MatchedDriver'>MatchedDriver</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -210,19 +225,22 @@ appropriate driver to bind the child to.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverIndex_MatchDriversV1_Response.drivers">
             <td><code>drivers</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#MatchedDriver'>MatchedDriver</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Node_AddChild_Response  {#Node_AddChild_Response data-text="Node_AddChild_Response"}
 *Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=109)*
+
 
 
 
@@ -242,45 +260,54 @@ Type: <code>uint32</code>
 <p>Error codes for the Node protocol.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NodeError.NODE_REMOVED">
             <td><code>NODE_REMOVED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NodeError.NAME_MISSING">
             <td><code>NAME_MISSING</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NodeError.NAME_INVALID">
             <td><code>NAME_INVALID</code></td>
             <td><code>3</code></td>
             <td><p>The Node's name is invalid. Specifically, it must not contain a period
 in its name.</p>
+
 </td>
         </tr><tr id="NodeError.NAME_ALREADY_EXISTS">
             <td><code>NAME_ALREADY_EXISTS</code></td>
             <td><code>4</code></td>
             <td><p>A sibling Node exists with the same name.</p>
+
 </td>
         </tr><tr id="NodeError.OFFER_ALREADY_EXISTS">
             <td><code>OFFER_ALREADY_EXISTS</code></td>
             <td><code>5</code></td>
             <td><p>There is another offer for this Node with the same name.</p>
+
 </td>
         </tr><tr id="NodeError.SYMBOL_NAME_MISSING">
             <td><code>SYMBOL_NAME_MISSING</code></td>
             <td><code>6</code></td>
             <td><p>A symbol for this Node is missing a name.</p>
+
 </td>
         </tr><tr id="NodeError.SYMBOL_ADDRESS_MISSING">
             <td><code>SYMBOL_ADDRESS_MISSING</code></td>
             <td><code>7</code></td>
             <td><p>A symbol for this Node is missing an address.</p>
+
 </td>
         </tr><tr id="NodeError.SYMBOL_ALREADY_EXISTS">
             <td><code>SYMBOL_ALREADY_EXISTS</code></td>
             <td><code>8</code></td>
             <td><p>There is another symbol for this Node with the same name.</p>
+
 </td>
         </tr></table>
 
@@ -296,6 +323,7 @@ in its name.</p>
 <p>Capabilities for a driver.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="DriverCapabilities.node_name">
@@ -305,6 +333,7 @@ in its name.</p>
                 <code>string[128]</code>
             </td>
             <td><p>Name of the node that provided |offers|.</p>
+
 </td>
         </tr><tr id="DriverCapabilities.offers">
             <td>2</td>
@@ -314,6 +343,7 @@ in its name.</p>
             </td>
             <td><p>Offers provided to a driver. These are names of FIDL protocols that can
 be accessed through |exposed_dir|.</p>
+
 </td>
         </tr><tr id="DriverCapabilities.exposed_dir">
             <td>3</td>
@@ -322,6 +352,7 @@ be accessed through |exposed_dir|.</p>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>Exposed directory through which |offers| can be accessed.</p>
+
 </td>
         </tr></table>
 
@@ -333,6 +364,7 @@ be accessed through |exposed_dir|.</p>
 <p>Arguments for starting a driver.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="DriverStartArgs.node">
@@ -342,6 +374,7 @@ be accessed through |exposed_dir|.</p>
                 <code><a class='link' href='#Node'>Node</a></code>
             </td>
             <td><p>Node that the driver is bound to.</p>
+
 </td>
         </tr><tr id="DriverStartArgs.symbols">
             <td>2</td>
@@ -352,6 +385,7 @@ be accessed through |exposed_dir|.</p>
             <td><p>Symbols provided to the driver, for |node|. These come from the driver
 that added |node|, and are filtered to the symbols requested in the bind
 program.</p>
+
 </td>
         </tr><tr id="DriverStartArgs.url">
             <td>3</td>
@@ -361,6 +395,7 @@ program.</p>
             </td>
             <td><p>URL of the package containing the driver. This is purely informational,
 used only to provide data for inspect.</p>
+
 </td>
         </tr><tr id="DriverStartArgs.program">
             <td>4</td>
@@ -378,6 +413,7 @@ specifying whether the driver should be colocated in the same
 driver host as the driver that added |node|. If not specified, the
 driver will be launched in a new driver host.</li>
 </ol>
+
 </td>
         </tr><tr id="DriverStartArgs.ns">
             <td>5</td>
@@ -386,6 +422,7 @@ driver will be launched in a new driver host.</li>
                 <code>vector&lt;<a class='link' href='../fuchsia.component.runner/'>fuchsia.component.runner</a>/<a class='link' href='../fuchsia.component.runner/#ComponentNamespaceEntry'>ComponentNamespaceEntry</a>&gt;[32]</code>
             </td>
             <td><p>Incoming namespace provided to the driver.</p>
+
 </td>
         </tr><tr id="DriverStartArgs.outgoing_dir">
             <td>6</td>
@@ -394,6 +431,7 @@ driver will be launched in a new driver host.</li>
                 <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
             <td><p>Outgoing directory served by the driver.</p>
+
 </td>
         </tr><tr id="DriverStartArgs.capabilities">
             <td>7</td>
@@ -402,6 +440,7 @@ driver will be launched in a new driver host.</li>
                 <code>vector&lt;<a class='link' href='#DriverCapabilities'>DriverCapabilities</a>&gt;[64]</code>
             </td>
             <td><p>Capabilities provided to the driver, for |node|.</p>
+
 </td>
         </tr></table>
 
@@ -413,6 +452,7 @@ driver will be launched in a new driver host.</li>
 <p>Driver matched by the driver index.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="MatchedDriver.url">
@@ -422,6 +462,7 @@ driver will be launched in a new driver host.</li>
                 <code>string[4096]</code>
             </td>
             <td><p>URL of the driver component.</p>
+
 </td>
         </tr><tr id="MatchedDriver.node_index">
             <td>2</td>
@@ -430,6 +471,7 @@ driver will be launched in a new driver host.</li>
                 <code>uint32</code>
             </td>
             <td><p>Node index for a composite driver (optional).</p>
+
 </td>
         </tr><tr id="MatchedDriver.num_nodes">
             <td>3</td>
@@ -438,6 +480,7 @@ driver will be launched in a new driver host.</li>
                 <code>uint32</code>
             </td>
             <td><p>Total number of nodes for a composite driver (optional).</p>
+
 </td>
         </tr><tr id="MatchedDriver.driver_url">
             <td>4</td>
@@ -447,6 +490,7 @@ driver will be launched in a new driver host.</li>
             </td>
             <td><p>URL of the driver library.
 This should only be used by DriverManager before Drivers-As-Components.</p>
+
 </td>
         </tr></table>
 
@@ -458,6 +502,7 @@ This should only be used by DriverManager before Drivers-As-Components.</p>
 <p>Arguments for adding a node.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="NodeAddArgs.name">
@@ -467,6 +512,7 @@ This should only be used by DriverManager before Drivers-As-Components.</p>
                 <code>string[128]</code>
             </td>
             <td><p>Name of the node.</p>
+
 </td>
         </tr><tr id="NodeAddArgs.offers">
             <td>2</td>
@@ -475,6 +521,7 @@ This should only be used by DriverManager before Drivers-As-Components.</p>
                 <code>vector&lt;string&gt;[64]</code>
             </td>
             <td><p>FIDL services to offer to the driver that is bound to this node.</p>
+
 </td>
         </tr><tr id="NodeAddArgs.symbols">
             <td>3</td>
@@ -483,6 +530,7 @@ This should only be used by DriverManager before Drivers-As-Components.</p>
                 <code>vector&lt;<a class='link' href='#NodeSymbol'>NodeSymbol</a>&gt;[64]</code>
             </td>
             <td><p>Functions to provide to the driver that is bound to this node.</p>
+
 </td>
         </tr><tr id="NodeAddArgs.properties">
             <td>4</td>
@@ -491,6 +539,7 @@ This should only be used by DriverManager before Drivers-As-Components.</p>
                 <code>vector&lt;<a class='link' href='#NodeProperty'>NodeProperty</a>&gt;[64]</code>
             </td>
             <td><p>Properties of the node.</p>
+
 </td>
         </tr></table>
 
@@ -503,6 +552,7 @@ This should only be used by DriverManager before Drivers-As-Components.</p>
 node to a driver for driver binding.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="NodeProperty.key">
@@ -512,6 +562,7 @@ node to a driver for driver binding.</p>
                 <code><a class='link' href='#NodePropertyKeyUnion'>NodePropertyKeyUnion</a></code>
             </td>
             <td><p>Key for the property.</p>
+
 </td>
         </tr><tr id="NodeProperty.value">
             <td>2</td>
@@ -520,6 +571,7 @@ node to a driver for driver binding.</p>
                 <code><a class='link' href='#NodePropertyValue'>NodePropertyValue</a></code>
             </td>
             <td><p>Value for the property.</p>
+
 </td>
         </tr></table>
 
@@ -532,6 +584,7 @@ node to a driver for driver binding.</p>
 a driver host.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="NodeSymbol.name">
@@ -541,6 +594,7 @@ a driver host.</p>
                 <code>string[128]</code>
             </td>
             <td><p>Name of the symbol.</p>
+
 </td>
         </tr><tr id="NodeSymbol.address">
             <td>2</td>
@@ -549,6 +603,7 @@ a driver host.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#vaddr'>vaddr</a></code>
             </td>
             <td><p>Virtual address of the symbol, within a driver host's process.</p>
+
 </td>
         </tr></table>
 
@@ -560,23 +615,27 @@ a driver host.</p>
 *Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=32)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DriverIndex_MatchDriver_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DriverIndex_MatchDriver_Response'>DriverIndex_MatchDriver_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DriverIndex_MatchDriver_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### DriverIndex_MatchDriversV1_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DriverIndex_MatchDriversV1_Result data-text="DriverIndex_MatchDriversV1_Result"}
 *Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=45)*
+
 
 
 <table>
@@ -585,17 +644,20 @@ a driver host.</p>
             <td>
                 <code><a class='link' href='#DriverIndex_MatchDriversV1_Response'>DriverIndex_MatchDriversV1_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DriverIndex_MatchDriversV1_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### NodePropertyKeyUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#NodePropertyKeyUnion data-text="NodePropertyKeyUnion"}
 *Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=32)*
+
 
 
 <table>
@@ -604,17 +666,20 @@ a driver host.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NodePropertyKeyUnion.string_value">
             <td><code>string_value</code></td>
             <td>
                 <code><a class='link' href='#NodePropertyKey'>NodePropertyKey</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### NodePropertyValue [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#NodePropertyValue data-text="NodePropertyValue"}
 *Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=37)*
+
 
 
 <table>
@@ -623,23 +688,27 @@ a driver host.</p>
             <td>
                 <code><a class='link' href='#NodePropertyValueUint'>NodePropertyValueUint</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NodePropertyValue.string_value">
             <td><code>string_value</code></td>
             <td>
                 <code><a class='link' href='#NodePropertyValueString'>NodePropertyValueString</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NodePropertyValue.bool_value">
             <td><code>bool_value</code></td>
             <td>
                 <code><a class='link' href='#NodePropertyValueBool'>NodePropertyValueBool</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Node_AddChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Node_AddChild_Result data-text="Node_AddChild_Result"}
 *Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=109)*
+
 
 
 <table>
@@ -648,13 +717,15 @@ a driver host.</p>
             <td>
                 <code><a class='link' href='#Node_AddChild_Response'>Node_AddChild_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Node_AddChild_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#NodeError'>NodeError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -670,7 +741,8 @@ a driver host.</p>
                     <code>64</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_NODE_NAME_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=19">MAX_NODE_NAME_LENGTH</a></td>
@@ -678,7 +750,8 @@ a driver host.</p>
                     <code>128</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_OFFER_COUNT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=15">MAX_OFFER_COUNT</a></td>
@@ -686,7 +759,8 @@ a driver host.</p>
                     <code>64</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_PROPERTY_COUNT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=17">MAX_PROPERTY_COUNT</a></td>
@@ -694,7 +768,8 @@ a driver host.</p>
                     <code>64</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_SYMBOL_COUNT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=16">MAX_SYMBOL_COUNT</a></td>
@@ -702,7 +777,8 @@ a driver host.</p>
                     <code>64</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_SYMBOL_NAME_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=20">MAX_SYMBOL_NAME_LENGTH</a></td>
@@ -710,7 +786,8 @@ a driver host.</p>
                     <code>128</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>
@@ -724,26 +801,31 @@ a driver host.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=9">NodePropertyKey</a></td>
             <td>
                 <code>string</code>[<code>256</code>]</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NodePropertyValueBool">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=12">NodePropertyValueBool</a></td>
             <td>
                 <code>bool</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NodePropertyValueEnum">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=13">NodePropertyValueEnum</a></td>
             <td>
                 <code>string</code>[<code>256</code>]</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NodePropertyValueString">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=11">NodePropertyValueString</a></td>
             <td>
                 <code>string</code>[<code>256</code>]</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NodePropertyValueUint">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=10">NodePropertyValueUint</a></td>
             <td>
                 <code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

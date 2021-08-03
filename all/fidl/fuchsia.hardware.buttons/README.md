@@ -5,10 +5,12 @@
 # fuchsia.hardware.buttons
 
 
+
 ## **PROTOCOLS**
 
 ## Buttons {#Buttons}
 *Defined in [fuchsia.hardware.buttons/buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.buttons/buttons.fidl;l=10)*
+
 
 
 ### GetChannel {#Buttons.GetChannel}
@@ -16,6 +18,7 @@
 <p>Gets a channel for FIDL protocol.
 |chan| : Channel for FIDL protocol.
 @Returns: |status| : ZX_OK if succeeds.</p>
+
 
 #### Request {#Buttons.GetChannel_Request}
 <table>

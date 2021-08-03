@@ -5,10 +5,12 @@
 # fuchsia.auth
 
 
+
 ## **PROTOCOLS**
 
 ## AttestationSigner {#AttestationSigner}
 *Defined in [fuchsia.auth/attestation_signer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth/attestation_signer.fidl;l=22)*
+
 
 
 ### SignData {#AttestationSigner.SignData}
@@ -17,6 +19,7 @@
 crypto key configured at initialization.</p>
 <p>Returns the raw bytes of the <code>signature</code> string on success. Otherwise,
 an error status is returned.</p>
+
 
 #### Request {#AttestationSigner.SignData_Request}
 <table>
@@ -54,7 +57,9 @@ used for any subsequent authorize calls. The UI contexts created by this
 interface are used to display OAuth login and permission screens to the end
 user.</p>
 
+
 ### GetAuthenticationUIContext {#AuthenticationContextProvider.GetAuthenticationUIContext}
+
 
 
 #### Request {#AuthenticationContextProvider.GetAuthenticationUIContext_Request}
@@ -75,11 +80,13 @@ user.</p>
 <p>This interface is implemented by base shell. It is used to notify the
 base shell that a view for login needs to be started / stopped.</p>
 
+
 ### StartOverlay {#AuthenticationUIContext.StartOverlay}
 
 <p>Requests base shell to display <code>view_holder_token</code> for authentication.
 Another call to StartOverlay() will not be made until StopOverlay()
 has been called.</p>
+
 
 #### Request {#AuthenticationUIContext.StartOverlay_Request}
 <table>
@@ -96,6 +103,7 @@ has been called.</p>
 ### StopOverlay {#AuthenticationUIContext.StopOverlay}
 
 <p>Requests base shell to stop displaying the auth view.</p>
+
 
 #### Request {#AuthenticationUIContext.StopOverlay_Request}
 <table>
@@ -115,6 +123,7 @@ auth identity providers.</p>
 Framework to components like Ledger and Agents. These components fetch
 OAuth tokens from any configured auth provider, and use the
 <code>auth_context_provider</code> initialized above for new authorizations.</p>
+
 
 ### Authorize {#TokenManager.Authorize}
 
@@ -138,6 +147,7 @@ minting short lived tokens.</p>
 profile information in <code>user_profile_info</code> such as the user's email,
 image_url, profile_url, and first and last names as configured on the auth
 provider backend system.</p>
+
 
 #### Request {#TokenManager.Authorize_Request}
 <table>
@@ -204,6 +214,7 @@ then steps 2&amp;3 will be performed and the method will return OK even if
 step 1 fails, ensuring the local credentials are wiped in all
 circumstances.</p>
 
+
 #### Request {#TokenManager.DeleteAllTokens_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -248,6 +259,7 @@ calls.</p>
 <p>The access token is returned from cache if possible, otherwise the auth
 provider is used to exchange the persistent credential for a new access
 token.</p>
+
 
 #### Request {#TokenManager.GetAccessToken_Request}
 <table>
@@ -298,6 +310,7 @@ Authorize() call.</p>
 provider is used to exchange the persistant credential for a new identity
 token.</p>
 
+
 #### Request {#TokenManager.GetIdToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -339,6 +352,7 @@ token.</p>
 <p>Returns a vector of all currently authorized user_profile_ids for a
 component's OAuth configuration provided in <code>app_config</code>.</p>
 
+
 #### Request {#TokenManager.ListProfileIds_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -372,6 +386,7 @@ component's OAuth configuration provided in <code>app_config</code>.</p>
 instances for each user, and to supply auth provider configuration
 information using the structs defined in <code>auth_provider.fidl</code>.</p>
 
+
 ### GetTokenManager {#TokenManagerFactory.GetTokenManager}
 
 <p>Creates an OAuth TokenManager instance scoped for the component specified
@@ -380,6 +395,7 @@ of auth providers specified in <code>auth_provider_configs</code>.</p>
 <p><code>auth_context_provider</code> is used to generate AuthenticationUIContexts during
 TokenManager methods that require UI, unless the caller of those methods
 supplies an alternative AuthenticationUIContext.</p>
+
 
 #### Request {#TokenManagerFactory.GetTokenManager_Request}
 <table>
@@ -424,6 +440,7 @@ supplies an alternative AuthenticationUIContext.</p>
 details are used in the OAuth authorization step.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AppConfig.auth_provider_type">
             <td><code>auth_provider_type</code></td>
@@ -432,6 +449,7 @@ details are used in the OAuth authorization step.</p>
             </td>
             <td><p>An OAuth identity provider matching a configuration set in
 AuthProviderConfig.auth_provider_type.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="AppConfig.client_id">
@@ -440,6 +458,7 @@ AuthProviderConfig.auth_provider_type.</p>
                 <code>string?</code>
             </td>
             <td><p>OAuth client id.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="AppConfig.client_secret">
@@ -449,6 +468,7 @@ AuthProviderConfig.auth_provider_type.</p>
             </td>
             <td><p>OAuth client secret.
 This field is optional and will only be used on calls to Authorize.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="AppConfig.redirect_uri">
@@ -458,6 +478,7 @@ This field is optional and will only be used on calls to Authorize.</p>
             </td>
             <td><p>OAuth application's redirect uri.
 This field is optional and will only be used on calls to Authorize.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -469,6 +490,7 @@ This field is optional and will only be used on calls to Authorize.</p>
 <p>Stores configuration parameters required to connect to available
 <code>AuthProvider</code>s. It is used by TokenManager to instantiate all auth providers
 during startup.</p>
+
 
 
 <table>
@@ -486,6 +508,7 @@ Dev : An identity provider that's used for development and testing.
 Google: Uses Google as the identity provider. Authorization from Google
 requires a working network connection and a web view.
 Spotify: Uses Spotify as an identity provider.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="AuthProviderConfig.url">
@@ -494,6 +517,7 @@ Spotify: Uses Spotify as an identity provider.</p>
                 <code>string</code>
             </td>
             <td><p>Url of the Fuchsia component implementing the AuthProvider.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="AuthProviderConfig.params">
@@ -502,6 +526,7 @@ Spotify: Uses Spotify as an identity provider.</p>
                 <code>vector&lt;string&gt;?</code>
             </td>
             <td><p>Optional parameters specified during AuthProvider startup.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -515,6 +540,7 @@ the identity of the service provider and an account identity supplied by that
 service provider.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceProviderAccount.identity_provider_domain">
             <td><code>identity_provider_domain</code></td>
@@ -522,6 +548,7 @@ service provider.</p>
                 <code>string</code>
             </td>
             <td><p>The primary domain of the identity provider, such as &quot;www.google.com&quot;.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ServiceProviderAccount.user_profile_id">
@@ -532,6 +559,7 @@ service provider.</p>
             <td><p>User identifier as supplied by the identity provider. Some identity
 providers send verified email address as the identifier, some send an
 opaque string.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -545,6 +573,7 @@ provider. These attributes are generated by calling the auth provider's
 user profile apis.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UserProfileInfo.id">
             <td><code>id</code></td>
@@ -555,6 +584,7 @@ user profile apis.</p>
 identify the user after successful authorization. Some identity providers
 send verified email address as the identifier, and some send an opaque
 string as the user identifier.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="UserProfileInfo.display_name">
@@ -565,6 +595,7 @@ string as the user identifier.</p>
             <td><p>The name that is displayed on the base shell while logging in. Display
 name is fetched from user profile attributes as configured by the user at
 the given identity provider.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="UserProfileInfo.url">
@@ -575,6 +606,7 @@ the given identity provider.</p>
             <td><p>User's profile url that is used by the base shell while logging in.
 Profile url is fetched from user profile attributes as configured by the
 user at the given identity provider.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="UserProfileInfo.image_url">
@@ -585,6 +617,7 @@ user at the given identity provider.</p>
             <td><p>User's profile image url that is used by the base shell while logging in.
 Profile image url is fetched from user profile attributes as configured by
 the user at the given identity provider.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -605,16 +638,19 @@ attestation based authentication.</p>
 <p>Specifies the success/failure status from the attestation signer.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AttestationSignerStatus.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
             <td><p>The command completed successfully</p>
+
 </td>
         </tr><tr id="AttestationSignerStatus.INVALID_ARGUMENT">
             <td><code>INVALID_ARGUMENT</code></td>
             <td><code>1</code></td>
             <td><p>The command referred to a missing, or an invalid argument.</p>
+
 </td>
         </tr><tr id="AttestationSignerStatus.SIGNING_ERROR">
             <td><code>SIGNING_ERROR</code></td>
@@ -622,6 +658,7 @@ attestation based authentication.</p>
             <td><p>There was an error in generating crypto signatures for the given
 plaintext. This usually indicates errors for misconfigured keys or
 signature algorithms from the underlying crypto library.</p>
+
 </td>
         </tr></table>
 
@@ -633,17 +670,20 @@ Type: <code>uint32</code>
 <p>Specifies the success/failure status of TokenManager calls.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Status.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
             <td><p>The command completed successfully</p>
+
 </td>
         </tr><tr id="Status.AUTH_PROVIDER_SERVICE_UNAVAILABLE">
             <td><code>AUTH_PROVIDER_SERVICE_UNAVAILABLE</code></td>
             <td><code>1</code></td>
             <td><p>The command referred to a missing, misconfigured, or failed auth provider.
 Retrying is not recommended.</p>
+
 </td>
         </tr><tr id="Status.AUTH_PROVIDER_SERVER_ERROR">
             <td><code>AUTH_PROVIDER_SERVER_ERROR</code></td>
@@ -651,59 +691,69 @@ Retrying is not recommended.</p>
             <td><p>The auth server was reachable but responded with an error. These errors
 are typically caused by a configuration problem or a revoked token and so
 should not be retried.</p>
+
 </td>
         </tr><tr id="Status.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>3</code></td>
             <td><p>An internal error occurred. This usually indicates a bug within the Token
 Manager itself. Retry is optional.</p>
+
 </td>
         </tr><tr id="Status.INVALID_AUTH_CONTEXT">
             <td><code>INVALID_AUTH_CONTEXT</code></td>
             <td><code>4</code></td>
             <td><p>An invalid or non-functional AuthContextProvider was provided. Retrying is
 unlikely to correct this error.</p>
+
 </td>
         </tr><tr id="Status.INVALID_REQUEST">
             <td><code>INVALID_REQUEST</code></td>
             <td><code>5</code></td>
             <td><p>The request was malformed in some way, such as using an empty string for
 the user_profile_id. The request should not be retried.</p>
+
 </td>
         </tr><tr id="Status.USER_NOT_FOUND">
             <td><code>USER_NOT_FOUND</code></td>
             <td><code>6</code></td>
             <td><p>The requested user profile could not be found in the database. The request
 should not be retried.</p>
+
 </td>
         </tr><tr id="Status.IO_ERROR">
             <td><code>IO_ERROR</code></td>
             <td><code>7</code></td>
             <td><p>A local error occurred such as disk I/O or memory allocation. Retry, after
 a delay, is recommended.</p>
+
 </td>
         </tr><tr id="Status.UNKNOWN_ERROR">
             <td><code>UNKNOWN_ERROR</code></td>
             <td><code>8</code></td>
             <td><p>Some other problem occurred that cannot be classified using one of the more
 specific statuses. Retry is optional.</p>
+
 </td>
         </tr><tr id="Status.REAUTH_REQUIRED">
             <td><code>REAUTH_REQUIRED</code></td>
             <td><code>9</code></td>
             <td><p>The auth server requires that the user reauthenticate. The client should
 call the Authorize method.</p>
+
 </td>
         </tr><tr id="Status.USER_CANCELLED">
             <td><code>USER_CANCELLED</code></td>
             <td><code>10</code></td>
             <td><p>The user cancelled the flow. User consent is required before any retry.</p>
+
 </td>
         </tr><tr id="Status.NETWORK_ERROR">
             <td><code>NETWORK_ERROR</code></td>
             <td><code>11</code></td>
             <td><p>A network error occurred while communicating with the auth server. Retry,
 after a delay, is recommended.</p>
+
 </td>
         </tr></table>
 

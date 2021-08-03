@@ -5,6 +5,7 @@
 # fuchsia.testing.runner
 
 
+
 ## **PROTOCOLS**
 
 ## TestRunner {#TestRunner}
@@ -16,6 +17,7 @@ this service to log failures, signal crashes, and signal completion.
 The empty return acknowledges that the connection to TestRunner was
 successful.</p>
 
+
 ### Done {#TestRunner.Done}
 
 <p>Either this method, <code>Teardown()</code> or <code>WillTerminate()</code> must be invoked
@@ -23,6 +25,7 @@ before closing the connection to this interface; otherwise the TestRunner
 service will assume that the connection broke due to the test crashing.
 The test runner will send a reply back as an acknowledgement when it starts
 processing this method.</p>
+
 
 #### Request {#TestRunner.Done_Request}
 <table>
@@ -42,6 +45,7 @@ message. May be called multiple times. When <code>Teardown()</code> is called, t
 test program ends as a failure.</p>
 <p><code>Fail()</code> is deprecated in favor of <code>ReportResult</code>.</p>
 
+
 #### Request {#TestRunner.Fail_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -57,6 +61,7 @@ test program ends as a failure.</p>
 ### Identify {#TestRunner.Identify}
 
 <p>Tells the test runner how to identify this test program.</p>
+
 
 #### Request {#TestRunner.Identify_Request}
 <table>
@@ -78,6 +83,7 @@ test program ends as a failure.</p>
 
 <p>Signals that a test point has been passed.</p>
 
+
 #### Request {#TestRunner.PassTestPoint_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -89,6 +95,7 @@ test program ends as a failure.</p>
 
 <p>Tells the test runner that a paritcular test case finished. May be called
 multiple times.</p>
+
 
 #### Request {#TestRunner.ReportResult_Request}
 <table>
@@ -105,6 +112,7 @@ multiple times.</p>
 ### SetTestPointCount {#TestRunner.SetTestPointCount}
 
 <p>Declare how many test points this test is expected to pass to complete.</p>
+
 
 #### Request {#TestRunner.SetTestPointCount_Request}
 <table>
@@ -126,6 +134,7 @@ ever called, or if <code>ReportResult()</code> was ever called where <code>faile
 Otherwise the test will be declared successful. The test runner will send a
 reply back as an acknowledgement when it starts processing this method.</p>
 
+
 #### Request {#TestRunner.Teardown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -142,6 +151,7 @@ reply back as an acknowledgement when it starts processing this method.</p>
 <p>Signals that this process expects to be terminated within the time
 specified. If it is not killed that is a failure. A test that calls this
 should not call <code>Done()</code> or <code>Teardown()</code>.</p>
+
 
 #### Request {#TestRunner.WillTerminate_Request}
 <table>
@@ -173,11 +183,13 @@ saved in previous runs.</p>
 a test module that requested the agent can Get() that &quot;connected&quot; key to
 assert that it was able to connect to the right agent.</p>
 
+
 ### Get {#TestRunnerStore.Get}
 
 <p>Get() will return the next queued value associated with the <code>key</code>. If there
 are no values queued for key, this method will not return until one has
 been Put().</p>
+
 
 #### Request {#TestRunnerStore.Get_Request}
 <table>
@@ -204,6 +216,7 @@ been Put().</p>
 
 <p>This will store <code>key</code> with value <code>value</code> and respond back. Subsequent
 Put()s to <code>key</code> are queued up until they are read by a <code>Get()</code>.</p>
+
 
 #### Request {#TestRunnerStore.Put_Request}
 <table>
@@ -235,34 +248,39 @@ Put()s to <code>key</code> are queued up until they are read by a <code>Get()</c
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestResult.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TestResult.elapsed">
             <td><code>elapsed</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TestResult.failed">
             <td><code>failed</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TestResult.message">
             <td><code>message</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

@@ -5,6 +5,7 @@
 # fuchsia.session.scene
 
 
+
 ## **PROTOCOLS**
 
 ## Manager {#Manager}
@@ -15,11 +16,13 @@
 component configures and constructs a scene graph in Scenic. A product may
 use the <code>scene_manager</code> to reduce Scenic-related configuration code in their session.</p>
 
+
 ### RequestFocus {#Manager.RequestFocus}
 
 <p>Focuses the provided <code>view_ref</code>.</p>
 <p>Returns once the view associated with <code>view_ref</code> has been focused, or if there
 was an error focusing the specified view.</p>
+
 
 #### Request {#Manager.RequestFocus_Request}
 <table>
@@ -49,6 +52,7 @@ was an error focusing the specified view.</p>
 descendants from the scene graph. The root view is shared between all clients
 of <code>Manager</code>.</p>
 <p>Returns a <code>fuchsia.ui.views.ViewRef</code> to the view provided by <code>view_provider</code>.</p>
+
 
 #### Request {#Manager.SetRootView_Request}
 <table>
@@ -80,6 +84,7 @@ of <code>Manager</code>.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -96,19 +101,22 @@ of <code>Manager</code>.</p>
 *Defined in [fuchsia.session.scene/scene_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.scene/scene_manager.fidl;l=35)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Manager_RequestFocus_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Manager_RequestFocus_Response'>Manager_RequestFocus_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Manager_RequestFocus_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

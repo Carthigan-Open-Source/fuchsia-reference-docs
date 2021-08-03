@@ -5,6 +5,7 @@
 # fuchsia.hardware.securemem
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
@@ -12,6 +13,7 @@
 
 <p>This protocol currently is a temporary measure to allow for services to get the physical address
 of a previously pinned VMO until trusted services can be handed BTI handles.</p>
+
 
 ### GetSecureMemoryPhysicalAddress {#Device.GetSecureMemoryPhysicalAddress}
 
@@ -24,6 +26,7 @@ entity. The protocol implementation should not be expected to keep the VMO pinne
 <li>The server implementation must not use an IOMMU-backed BTI handle, as the physical
 address of the VMO being pinned must be stable.</li>
 </ul>
+
 
 #### Request {#Device.GetSecureMemoryPhysicalAddress_Request}
 <table>

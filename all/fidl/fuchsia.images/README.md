@@ -5,6 +5,7 @@
 # fuchsia.images
 
 
+
 ## **PROTOCOLS**
 
 ## ImagePipe {#ImagePipe}
@@ -70,6 +71,7 @@ an indeterminate state.  This will typically happen when the other party
 close the image pipe, release all resources which were shared with the
 other party, and re-establish the connection to recover.</p>
 
+
 ### AddImage {#ImagePipe.AddImage}
 
 <p>Adds an image resource to image pipe.</p>
@@ -89,6 +91,7 @@ host memory).</p>
 <li>the image data expected at <code>offset_bytes</code> according to the <code>image_info</code>
 exceeds the memory object's bounds</li>
 </ul>
+
 
 #### Request {#ImagePipe.AddImage_Request}
 <table>
@@ -146,6 +149,7 @@ and future frames (see presentation_info.fidl).</p>
 <li><code>image_id</code> does not reference a currently registered image resource</li>
 </ul>
 
+
 #### Request {#ImagePipe.PresentImage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -196,6 +200,7 @@ the image may still be in use in the presentation queue.</p>
 <ul>
 <li><code>image_id</code> does not reference a currently registered image resource</li>
 </ul>
+
 
 #### Request {#ImagePipe.RemoveImage_Request}
 <table>
@@ -274,6 +279,7 @@ an indeterminate state.  This will typically happen when the other party
 close the image pipe, release all resources which were shared with the
 other party, and re-establish the connection to recover.</p>
 
+
 ### AddBufferCollection {#ImagePipe2.AddBufferCollection}
 
 <p>Adds a BufferCollection resource to the image pipe.</p>
@@ -287,6 +293,7 @@ details.</p>
 <ul>
 <li><code>buffer_collection_id</code> is already registered</li>
 </ul>
+
 
 #### Request {#ImagePipe2.AddBufferCollection_Request}
 <table>
@@ -324,6 +331,7 @@ may even overlap.  Consumers must detect this and handle it accordingly.</p>
 BufferCollection bounds</li>
 <li>No resource is allocated in the registered BufferCollection.</li>
 </ul>
+
 
 #### Request {#ImagePipe2.AddImage_Request}
 <table>
@@ -378,6 +386,7 @@ This sequence works as a cancellation mechanism.</p>
 <li><code>image_id</code> does not reference a currently registered image resource</li>
 </ul>
 
+
 #### Request {#ImagePipe2.PresentImage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -428,6 +437,7 @@ the image may still be in use in the presentation queue.</p>
 <li><code>buffer_collection_id</code> does not reference a currently registered BufferCollection</li>
 </ul>
 
+
 #### Request {#ImagePipe2.RemoveBufferCollection_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -455,6 +465,7 @@ the image may still be in use in the presentation queue.</p>
 <li><code>image_id</code> does not reference a currently registered image resource</li>
 </ul>
 
+
 #### Request {#ImagePipe2.RemoveImage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -476,6 +487,7 @@ the image may still be in use in the presentation queue.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EncodedImage.vmo">
             <td><code>vmo</code></td>
@@ -483,6 +495,7 @@ the image may still be in use in the presentation queue.</p>
                 <code>handle&lt;vmo&gt;</code>
             </td>
             <td><p>The vmo.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="EncodedImage.size">
@@ -491,6 +504,7 @@ the image may still be in use in the presentation queue.</p>
                 <code>uint64</code>
             </td>
             <td><p>The size of the image in the vmo in bytes.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -502,6 +516,7 @@ the image may still be in use in the presentation queue.</p>
 <p>Information about a graphical image (texture) including its format and size.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageInfo.transform">
             <td><code>transform</code></td>
@@ -509,6 +524,7 @@ the image may still be in use in the presentation queue.</p>
                 <code><a class='link' href='#Transform'>Transform</a></code>
             </td>
             <td><p>Specifies if the image should be mirrored before displaying.</p>
+
 </td>
             <td><a class='link' href='#Transform.NORMAL'>Transform.NORMAL</a></td>
         </tr><tr id="ImageInfo.width">
@@ -517,6 +533,7 @@ the image may still be in use in the presentation queue.</p>
                 <code>uint32</code>
             </td>
             <td><p>The width and height of the image in pixels.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageInfo.height">
@@ -524,7 +541,8 @@ the image may still be in use in the presentation queue.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ImageInfo.stride">
             <td><code>stride</code></td>
@@ -532,6 +550,7 @@ the image may still be in use in the presentation queue.</p>
                 <code>uint32</code>
             </td>
             <td><p>The number of bytes per row in the image buffer.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ImageInfo.pixel_format">
@@ -540,6 +559,7 @@ the image may still be in use in the presentation queue.</p>
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
             </td>
             <td><p>The pixel format of the image.</p>
+
 </td>
             <td><a class='link' href='#PixelFormat.BGRA_8'>PixelFormat.BGRA_8</a></td>
         </tr><tr id="ImageInfo.color_space">
@@ -548,6 +568,7 @@ the image may still be in use in the presentation queue.</p>
                 <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
             </td>
             <td><p>The pixel color space.</p>
+
 </td>
             <td><a class='link' href='#ColorSpace.SRGB'>ColorSpace.SRGB</a></td>
         </tr><tr id="ImageInfo.tiling">
@@ -556,6 +577,7 @@ the image may still be in use in the presentation queue.</p>
                 <code><a class='link' href='#Tiling'>Tiling</a></code>
             </td>
             <td><p>The pixel arrangement in memory.</p>
+
 </td>
             <td><a class='link' href='#Tiling.LINEAR'>Tiling.LINEAR</a></td>
         </tr><tr id="ImageInfo.alpha_format">
@@ -564,6 +586,7 @@ the image may still be in use in the presentation queue.</p>
                 <code><a class='link' href='#AlphaFormat'>AlphaFormat</a></code>
             </td>
             <td><p>Specifies the interpretion of the alpha channel, if one exists.</p>
+
 </td>
             <td><a class='link' href='#AlphaFormat.OPAQUE'>AlphaFormat.OPAQUE</a></td>
         </tr>
@@ -577,6 +600,7 @@ the image may still be in use in the presentation queue.</p>
 which includes the presented content.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PresentationInfo.presentation_time">
             <td><code>presentation_time</code></td>
@@ -588,6 +612,7 @@ visible effect, expressed in nanoseconds in the <code>CLOCK_MONOTONIC</code>
 timebase.</p>
 <p>This value increases monotonically with each new frame, typically in
 increments of the <code>presentation_interval</code>.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PresentationInfo.presentation_interval">
@@ -601,6 +626,7 @@ to a display, the interval will typically be derived from the display
 refresh rate.</p>
 <p>This value is non-zero.  It may vary from time to time, such as when
 changing display modes.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -618,24 +644,28 @@ Type: <code>uint32</code>
 <p>Specifies how alpha information should be interpreted.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AlphaFormat.OPAQUE">
             <td><code>OPAQUE</code></td>
             <td><code>0</code></td>
             <td><p>Image is considered to be opaque.  Alpha channel is ignored.
 Blend function is: src.RGB</p>
+
 </td>
         </tr><tr id="AlphaFormat.PREMULTIPLIED">
             <td><code>PREMULTIPLIED</code></td>
             <td><code>1</code></td>
             <td><p>Color channels have been premultiplied by alpha.
 Blend function is: src.RGB + (dest.RGB * (1 - src.A))</p>
+
 </td>
         </tr><tr id="AlphaFormat.NON_PREMULTIPLIED">
             <td><code>NON_PREMULTIPLIED</code></td>
             <td><code>2</code></td>
             <td><p>Color channels have not been premultiplied by alpha.
 Blend function is: (src.RGB * src.A) + (dest.RGB * (1 - src.A))</p>
+
 </td>
         </tr></table>
 
@@ -647,11 +677,13 @@ Type: <code>uint32</code>
 <p>Specifies how pixel color information should be interpreted.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorSpace.SRGB">
             <td><code>SRGB</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### MemoryType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MemoryType}
@@ -662,17 +694,20 @@ Type: <code>uint32</code>
 <p>Specifies the type of VMO's memory.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MemoryType.HOST_MEMORY">
             <td><code>HOST_MEMORY</code></td>
             <td><code>0</code></td>
             <td><p>VMO is regular host CPU memory.</p>
+
 </td>
         </tr><tr id="MemoryType.VK_DEVICE_MEMORY">
             <td><code>VK_DEVICE_MEMORY</code></td>
             <td><code>1</code></td>
             <td><p>VMO can be imported as a VkDeviceMemory by calling VkAllocateMemory with a
 VkImportMemoryFuchsiaHandleInfoKHR wrapped in a VkMemoryAllocateInfo.</p>
+
 </td>
         </tr></table>
 
@@ -684,6 +719,7 @@ Type: <code>uint32</code>
 <p>Specifies how pixels are represented in the image buffer.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PixelFormat.BGRA_8">
             <td><code>BGRA_8</code></td>
@@ -693,6 +729,7 @@ Type: <code>uint32</code>
 Byte order: B, G, R, A (little-endian ARGB packed 32-bit word).
 Equivalent to Skia <code>kBGRA_8888_SkColorType</code> color type.
 Equivalent to Zircon <code>ARGB_8888</code> pixel format on little-endian arch.</p>
+
 </td>
         </tr><tr id="PixelFormat.YUY2">
             <td><code>YUY2</code></td>
@@ -704,6 +741,7 @@ Byte order: Y1, U, Y2, V
 Unpacks to 2 RGB pixels, where RGB1 = func(Y1, U, V)
 and RGB2 = func(Y2, U, V)
 Equivalent to YUV422</p>
+
 </td>
         </tr><tr id="PixelFormat.NV12">
             <td><code>NV12</code></td>
@@ -726,6 +764,7 @@ can vary by implementation, typically trading off speed and quality of the
 up-scaling.  See comments in relevant conversion code for approach taken
 by any given convert path.  The precise relative phase of the UV data is
 not presently conveyed.</p>
+
 </td>
         </tr><tr id="PixelFormat.YV12">
             <td><code>YV12</code></td>
@@ -741,6 +780,7 @@ Offset height * stride + uv_stride * height / 2:
 8 bit U data with uv_stride = stride / 2</p>
 <p>Y plane has line stride &gt;= width.</p>
 <p>Both width and height are required to be even.</p>
+
 </td>
         </tr><tr id="PixelFormat.R8G8B8A8">
             <td><code>R8G8B8A8</code></td>
@@ -751,6 +791,7 @@ Byte order: R, G, B, A (little-endian ABGR packed 32-bit word).
 Equivalent to Skia <code>kRGBA_8888_SkColorType</code> color type.
 Equivalent to Zircon <code>ABGR_8888</code> pixel format on little-endian arch.</p>
 <p>This format can only be used with VK_DEVICE_MEMORY.</p>
+
 </td>
         </tr></table>
 
@@ -762,18 +803,21 @@ Type: <code>uint32</code>
 <p>Specifies how pixels are arranged in memory.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Tiling.LINEAR">
             <td><code>LINEAR</code></td>
             <td><code>0</code></td>
             <td><p>Pixels are packed linearly.
 Equivalent to <code>VK_IMAGE_TILING_LINEAR</code>.</p>
+
 </td>
         </tr><tr id="Tiling.GPU_OPTIMAL">
             <td><code>GPU_OPTIMAL</code></td>
             <td><code>1</code></td>
             <td><p>Pixels are packed in a GPU-dependent optimal format.
 Equivalent to <code>VK_IMAGE_TILING_OPTIMAL</code>.</p>
+
 </td>
         </tr></table>
 
@@ -784,26 +828,31 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Transform.NORMAL">
             <td><code>NORMAL</code></td>
             <td><code>0</code></td>
             <td><p>Pixels are displayed normally.</p>
+
 </td>
         </tr><tr id="Transform.FLIP_HORIZONTAL">
             <td><code>FLIP_HORIZONTAL</code></td>
             <td><code>1</code></td>
             <td><p>Pixels are mirrored left-right.</p>
+
 </td>
         </tr><tr id="Transform.FLIP_VERTICAL">
             <td><code>FLIP_VERTICAL</code></td>
             <td><code>2</code></td>
             <td><p>Pixels are flipped vertically.</p>
+
 </td>
         </tr><tr id="Transform.FLIP_VERTICAL_AND_HORIZONTAL">
             <td><code>FLIP_VERTICAL_AND_HORIZONTAL</code></td>
             <td><code>3</code></td>
             <td><p>Pixels are flipped vertically and mirrored left-right.</p>
+
 </td>
         </tr></table>
 
@@ -824,7 +873,8 @@ Type: <code>uint32</code>
                     <code>16</code>
                 </td>
                 <td><code>int32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

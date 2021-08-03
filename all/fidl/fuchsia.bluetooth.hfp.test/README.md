@@ -5,6 +5,7 @@
 # fuchsia.bluetooth.hfp.test
 
 
+
 ## **PROTOCOLS**
 
 ## HfpTest {#HfpTest}
@@ -12,11 +13,13 @@
 
 <p>Provides additional methods not in <code>Hfp</code> that are strictly for testing.</p>
 
+
 ### BatteryIndicator {#HfpTest.BatteryIndicator}
 
 <p>Set the value of the AG battery indicator.</p>
 <p><code>level</code> must be within the range 0-5 inclusive. Values outside of this
 range cause the channel to close.</p>
+
 
 #### Request {#HfpTest.BatteryIndicator_Request}
 <table>
@@ -33,6 +36,7 @@ range cause the channel to close.</p>
 ### SetConnectionBehavior {#HfpTest.SetConnectionBehavior}
 
 <p>Configure the connection behavior when the component discovers new peers.</p>
+
 
 #### Request {#HfpTest.SetConnectionBehavior_Request}
 <table>
@@ -64,6 +68,7 @@ range cause the channel to close.</p>
 <p>Configure behavior for connections to remote peers.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ConnectionBehavior.autoconnect">
@@ -74,6 +79,7 @@ range cause the channel to close.</p>
             </td>
             <td><p>When true, HFP will immediately conenct to peers when they are
 discovered. Defaults to true if missing.</p>
+
 </td>
         </tr></table>
 

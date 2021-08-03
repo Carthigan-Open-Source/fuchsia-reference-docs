@@ -7,6 +7,7 @@
 
 
 
+
 ## **STRUCTS**
 
 ### Buffer [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Buffer data-text="Buffer"}
@@ -20,6 +21,7 @@ data. <code>fuchsia.mem.Buffer</code> is a standard struct that aggregate the VM
 and its size.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Buffer.vmo">
             <td><code>vmo</code></td>
@@ -27,6 +29,7 @@ and its size.</p>
                 <code>handle&lt;vmo&gt;</code>
             </td>
             <td><p>The vmo that contains the buffer.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Buffer.size">
@@ -39,6 +42,7 @@ and its size.</p>
 for <code>size</code> bytes. To specify a range of bytes that do not start at
 the beginning of the VMO, use <code>Range</code> rather than buffer.</p>
 <p>This size must not be greater than the physical size of the VMO.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -50,6 +54,7 @@ the beginning of the VMO, use <code>Range</code> rather than buffer.</p>
 <p>A range of bytes within a VMO.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Range.vmo">
             <td><code>vmo</code></td>
@@ -57,6 +62,7 @@ the beginning of the VMO, use <code>Range</code> rather than buffer.</p>
                 <code>handle&lt;vmo&gt;</code>
             </td>
             <td><p>The vmo that contains the bytes.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Range.offset">
@@ -68,6 +74,7 @@ the beginning of the VMO, use <code>Range</code> rather than buffer.</p>
 the VMO.</p>
 <p>For example, if <code>offset</code> is zero, then the first byte in the range is
 the first byte in the VMO.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Range.size">
@@ -80,6 +87,7 @@ the first byte in the VMO.</p>
 with &quot;abcdefg...&quot;, then the range contains &quot;de&quot;.</p>
 <p>The sum of the offset and the size must not be greater than the
 physical size of the VMO.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -102,6 +110,7 @@ amounts of binary data (i.e., which is more efficient to provide using
 <code>bytes</code>) but also need to support arbitrary amounts of data (i.e., which
 need to be provided out-of-line in a <code>Buffer</code>).</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Data.bytes">
             <td><code>bytes</code></td>
@@ -109,6 +118,7 @@ need to be provided out-of-line in a <code>Buffer</code>).</p>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td><p>The binary data provided inline in the message.</p>
+
 </td>
         </tr><tr id="Data.buffer">
             <td><code>buffer</code></td>
@@ -116,6 +126,7 @@ need to be provided out-of-line in a <code>Buffer</code>).</p>
                 <code><a class='link' href='#Buffer'>Buffer</a></code>
             </td>
             <td><p>The binary data provided out-of-line in a <code>Buffer</code>.</p>
+
 </td>
         </tr></table>
 

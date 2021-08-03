@@ -5,6 +5,7 @@
 # fuchsia.identity.transfer
 
 
+
 ## **PROTOCOLS**
 
 ## AccountManagerPeer {#AccountManagerPeer}
@@ -16,12 +17,14 @@ devices to exchange information.</p>
 between AccountManagers on remotely attested devices.  No components on
 the same device should connect over this protocol.</p>
 
+
 ### ReceiveAccount {#AccountManagerPeer.ReceiveAccount}
 
 <p>Requests an account transfer.
 <code>lifetime</code> The lifetime that the transferred account should have
 on the target device.
 <code>account_transfer</code> The server end of an <code>AccountTransfer</code> channel.</p>
+
 
 #### Request {#AccountManagerPeer.ReceiveAccount_Request}
 <table>
@@ -54,6 +57,7 @@ The source device should then encrypt the account using the <code>target_key</co
 and complete the transfer with <code>CompleteAccountTransfer</code>.
 Once the account transfer is complete, the channel is closed.</p>
 
+
 ### CompleteAccountTransfer {#AccountTransfer.CompleteAccountTransfer}
 
 <p>Completes the account transfer by sending the transfered data.
@@ -62,6 +66,7 @@ supplied and encrypted by the account handler on the source device
 using the <code>target_key</code> received through <code>OnTransferReady</code>.</p>
 <p>If the account is already present on the target device this fails
 with UNSUPPORTED_OPERATION.</p>
+
 
 #### Request {#AccountTransfer.CompleteAccountTransfer_Request}
 <table>
@@ -93,6 +98,7 @@ which should be used to encrypt the account data sent through
 
 
 
+
 #### Response {#AccountTransfer.OnTransferReady_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -112,6 +118,7 @@ which should be used to encrypt the account data sent through
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -128,19 +135,22 @@ which should be used to encrypt the account data sent through
 *Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer.fidl;l=57)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountTransfer_CompleteAccountTransfer_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountTransfer_CompleteAccountTransfer_Response'>AccountTransfer_CompleteAccountTransfer_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AccountTransfer_CompleteAccountTransfer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

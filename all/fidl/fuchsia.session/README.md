@@ -5,6 +5,7 @@
 # fuchsia.session
 
 
+
 ## **PROTOCOLS**
 
 ## ElementController {#ElementController}
@@ -18,12 +19,14 @@ remains in the session and is not destroyed. Once <code>ElementController</code>
 the element and its component will be terminated. The element may also terminate
 itself, which will cause <code>ElementController</code> to close.</p>
 
+
 ### GetAnnotations {#ElementController.GetAnnotations}
 
 <p>Returns the current <code>Annotations</code> for the element.</p>
 <ul>
 <li>error <code>AnnotationError.NOT_FOUND</code> if the annotations could not be read.</li>
 </ul>
+
 
 #### Request {#ElementController.GetAnnotations_Request}
 <table>
@@ -65,6 +68,7 @@ see <a class='link' href='#AnnotationError.REJECTED'>AnnotationError.REJECTED</a
 </li>
 </ul>
 
+
 #### Request {#ElementController.SetAnnotations_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -101,6 +105,7 @@ When it receives the command, the element proposer proposes to add an
 element to the session via the <code>ElementManager</code> protocol. Similarly,
 the element proposer may be part of an interactive user interface that
 proposes elements based on user input.</p>
+
 
 ### ProposeElement {#ElementManager.ProposeElement}
 
@@ -144,6 +149,7 @@ does not have a valid <a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a 
 contains a non-null <a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList.provider'>ServiceList.provider</a></li>
 </ul>
 
+
 #### Request {#ElementManager.ProposeElement_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -178,6 +184,7 @@ contains a non-null <a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a cl
 its child that presents element views.</p>
 <p>The presented views can be annotated with <code>fuchsia.session.Annotations</code> to communicate
 presentation properties to the <code>GraphicalPresenter</code>.</p>
+<p><b>DEPRECATED </b>- Use fuchsia.element.GraphicalPresenter</p>
 
 ### PresentView {#GraphicalPresenter.PresentView}
 
@@ -201,6 +208,7 @@ with an epitaph, <code>ViewControllerEpitaph</code>. See <a class='link' href='#
 <li><code>view_controller_request</code> an optional request for a controller for the view</li>
 </ul>
 
+
 #### Request {#GraphicalPresenter.PresentView_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -223,6 +231,7 @@ with an epitaph, <code>ViewControllerEpitaph</code>. See <a class='link' href='#
 
 <p>A protocol used to launch sessions.</p>
 
+
 ### Launch {#Launcher.Launch}
 
 <p>Launches the session detailed in <code>configuration</code>.</p>
@@ -240,6 +249,7 @@ could not be destroyed. The existing session remains running at this point.</li>
 <li>error <code>LaunchError.CREATE_COMPONENT_FAILED</code> if the session component
 could not be started. No session will be running at this point.</li>
 </ul>
+
 
 #### Request {#Launcher.Launch_Request}
 <table>
@@ -267,6 +277,7 @@ could not be started. No session will be running at this point.</li>
 
 <p>A protocol used to restart the currently running session.</p>
 
+
 ### Restart {#Restarter.Restart}
 
 <p>Restarts the session.</p>
@@ -278,6 +289,7 @@ could not be destroyed. The existing session remains running at this point.</li>
 <li>error <code>RestartError.CREATE_COMPONENT_FAILED</code> if the session component
 could not be started. No session will be running at this point.</li>
 </ul>
+
 
 #### Request {#Restarter.Restart_Request}
 <table>
@@ -317,6 +329,7 @@ presented because of a malformed <code>ViewSpec</code>
 to present the view (see <a class='link' href='#GraphicalPresenter.PresentView'>GraphicalPresenter.PresentView</a>)</li>
 <li><code>ViewControllerEpitaph.ZX_OK</code> when the view is dismissed</li>
 </ul>
+<p><b>DEPRECATED </b>- Use fuchsia.element.ViewController</p>
 
 ### Annotate {#ViewController.Annotate}
 
@@ -332,6 +345,7 @@ previous set of annotations</li>
 </ul>
 <p>When the <code>Annotate</code> call returns, clients can assume that annotations have
 been updated and incorporated into the presentation.</p>
+
 
 #### Request {#ViewController.Annotate_Request}
 <table>
@@ -357,6 +371,7 @@ been updated and incorporated into the presentation.</p>
 view/view holder connection has been severed, and the component
 instance serving the view can be terminated.</p>
 
+
 #### Request {#ViewController.Dismiss_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -367,6 +382,7 @@ instance serving the view can be terminated.</p>
 ### OnPresented {#ViewController.OnPresented}
 
 <p>Informs the view controller that the view was presented successfully.</p>
+
 
 
 
@@ -388,6 +404,7 @@ in any way. Cooperating components that exchange annotations must define
 and validate annotation entries based on their own conventions.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Annotation.key">
             <td><code>key</code></td>
@@ -395,6 +412,7 @@ and validate annotation entries based on their own conventions.</p>
                 <code>string</code>
             </td>
             <td><p>An identfier for this annotation.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Annotation.value">
@@ -403,6 +421,7 @@ and validate annotation entries based on their own conventions.</p>
                 <code><a class='link' href='#Value'>Value</a>?</code>
             </td>
             <td><p>The content of this annotation.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -413,19 +432,22 @@ and validate annotation entries based on their own conventions.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ElementController_GetAnnotations_Response.annotations">
             <td><code>annotations</code></td>
             <td>
                 <code><a class='link' href='#Annotations'>Annotations</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### ElementController_SetAnnotations_Response  {#ElementController_SetAnnotations_Response data-text="ElementController_SetAnnotations_Response"}
 *Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=92)*
+
 
 
 
@@ -438,6 +460,7 @@ and validate annotation entries based on their own conventions.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -447,12 +470,14 @@ and validate annotation entries based on their own conventions.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Restarter_Restart_Response  {#Restarter_Restart_Response data-text="Restarter_Restart_Response"}
 *Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=55)*
+
 
 
 
@@ -472,6 +497,7 @@ Type: <code>uint32</code>
 <p>Error returned from methods that operate on annotations.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AnnotationError.REJECTED">
             <td><code>REJECTED</code></td>
@@ -483,12 +509,14 @@ type constraints, such as:</p>
 <li>The <code>Value</code> size exceeds the maximum length</li>
 <li>The total number of annotations on an element exceeds <code>MAX</code></li>
 </ul>
+
 </td>
         </tr><tr id="AnnotationError.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>2</code></td>
             <td><p>The annotations on an element could not be returned.</p>
 <p>Reasons for this failure may be due to inability to read buffer bytes.</p>
+
 </td>
         </tr></table>
 
@@ -500,26 +528,31 @@ Type: <code>uint32</code>
 <p>An error that occurs when launching a session.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LaunchError.INVALID_ARGS">
             <td><code>INVALID_ARGS</code></td>
             <td><code>1</code></td>
             <td><p>The session's <code>LaunchConfiguration</code> is malformed.</p>
+
 </td>
         </tr><tr id="LaunchError.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>2</code></td>
             <td><p>There was an error resolving the session's component URL.</p>
+
 </td>
         </tr><tr id="LaunchError.DESTROY_COMPONENT_FAILED">
             <td><code>DESTROY_COMPONENT_FAILED</code></td>
             <td><code>3</code></td>
             <td><p>The session component could not be destroyed.</p>
+
 </td>
         </tr><tr id="LaunchError.CREATE_COMPONENT_FAILED">
             <td><code>CREATE_COMPONENT_FAILED</code></td>
             <td><code>4</code></td>
             <td><p>The session component could not be created.</p>
+
 </td>
         </tr></table>
 
@@ -531,17 +564,20 @@ Type: <code>uint32</code>
 <p>Errors that can be returned when attempting to add elements to a session.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ProposeElementError.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>1</code></td>
             <td><p>The element's component URL could not be resolved.</p>
+
 </td>
         </tr><tr id="ProposeElementError.REJECTED">
             <td><code>REJECTED</code></td>
             <td><code>2</code></td>
             <td><p>The session rejected the proposal to add the element.</p>
 <p>This may be because of a malformed <code>ElementSpec</code>.</p>
+
 </td>
         </tr></table>
 
@@ -553,26 +589,31 @@ Type: <code>uint32</code>
 <p>An error that occurs when restarting a session.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RestartError.NOT_RUNNING">
             <td><code>NOT_RUNNING</code></td>
             <td><code>1</code></td>
             <td><p>There is no currently running session to restart.</p>
+
 </td>
         </tr><tr id="RestartError.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>2</code></td>
             <td><p>There was an error resolving the session's component URL.</p>
+
 </td>
         </tr><tr id="RestartError.DESTROY_COMPONENT_FAILED">
             <td><code>DESTROY_COMPONENT_FAILED</code></td>
             <td><code>3</code></td>
             <td><p>The session component could not be destroyed.</p>
+
 </td>
         </tr><tr id="RestartError.CREATE_COMPONENT_FAILED">
             <td><code>CREATE_COMPONENT_FAILED</code></td>
             <td><code>4</code></td>
             <td><p>The session component could not be created.</p>
+
 </td>
         </tr></table>
 
@@ -582,6 +623,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.session/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/graphical_presenter.fidl;l=52)*
 
 <p>Epitaph returned when <code>ViewController</code> is closed to signal an error.</p>
+<p><b>DEPRECATED </b>- Not applicable to fuchsia.element.GraphicalPresenter</p>
 
 
 <table>
@@ -589,11 +631,13 @@ Type: <code>uint32</code>
             <td><code>INVALID_VIEW_SPEC</code></td>
             <td><code>1</code></td>
             <td><p>The provided <code>ViewSpec</code> was missing a valid <code>ViewHolderToken</code>.</p>
+
 </td>
         </tr><tr id="ViewControllerEpitaph.REJECTED">
             <td><code>REJECTED</code></td>
             <td><code>2</code></td>
             <td><p>The presenter rejected the request to present the view.</p>
+
 </td>
         </tr></table>
 
@@ -609,6 +653,7 @@ Type: <code>uint32</code>
 <p>The annotations applied to an element.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Annotations.custom_annotations">
@@ -618,6 +663,7 @@ Type: <code>uint32</code>
                 <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;</code>
             </td>
             <td><p>A list of dynamically-defined annotations.</p>
+
 </td>
         </tr></table>
 
@@ -629,6 +675,7 @@ Type: <code>uint32</code>
 <p>Description of an element to be added to a session.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ElementSpec.component_url">
@@ -638,6 +685,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
             <td><p>The component URL of the element. Required.</p>
+
 </td>
         </tr><tr id="ElementSpec.annotations">
             <td>2</td>
@@ -646,6 +694,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#Annotations'>Annotations</a></code>
             </td>
             <td><p>Initial annotations on the element. Optional.</p>
+
 </td>
         </tr><tr id="ElementSpec.additional_services">
             <td>3</td>
@@ -654,6 +703,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList'>ServiceList</a></code>
             </td>
             <td><p>A list of services passed to the Element. Optional.</p>
+
 </td>
         </tr></table>
 
@@ -665,6 +715,7 @@ Type: <code>uint32</code>
 <p>Describes a session to launch.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="LaunchConfiguration.session_url">
@@ -674,6 +725,7 @@ Type: <code>uint32</code>
                 <code>string[4096]</code>
             </td>
             <td><p>The component URL of the session.</p>
+
 </td>
         </tr></table>
 
@@ -683,6 +735,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.session/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/graphical_presenter.fidl;l=62)*
 
 <p>A description of a view that can be presented by a <code>GraphicalPresenter</code>.</p>
+<p><b>DEPRECATED </b>- Use fuchsia.element.ViewSpec</p>
 
 
 <table>
@@ -694,6 +747,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewHolderToken'>ViewHolderToken</a></code>
             </td>
             <td><p>The view holder token for the presented view.</p>
+
 </td>
         </tr><tr id="ViewSpec.view_ref">
             <td>2</td>
@@ -702,6 +756,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
             </td>
             <td><p>The <code>ViewRef</code> of the presented view.</p>
+
 </td>
         </tr><tr id="ViewSpec.annotations">
             <td>3</td>
@@ -718,6 +773,7 @@ component uses <code>ElementManager</code> to add an element to the session, and
 an annotation, the presenter can expect that annotation to be passed back in
 <code>ViewSpec.annotations</code> for the associated view.</p>
 <p>Optional.</p>
+
 </td>
         </tr></table>
 
@@ -729,23 +785,27 @@ an annotation, the presenter can expect that annotation to be passed back in
 *Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=97)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ElementController_GetAnnotations_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ElementController_GetAnnotations_Response'>ElementController_GetAnnotations_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ElementController_GetAnnotations_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#AnnotationError'>AnnotationError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ElementController_SetAnnotations_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ElementController_SetAnnotations_Result data-text="ElementController_SetAnnotations_Result"}
 *Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=92)*
+
 
 
 <table>
@@ -754,17 +814,20 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td>
                 <code><a class='link' href='#ElementController_SetAnnotations_Response'>ElementController_SetAnnotations_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ElementController_SetAnnotations_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#AnnotationError'>AnnotationError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ElementManager_ProposeElement_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ElementManager_ProposeElement_Result data-text="ElementManager_ProposeElement_Result"}
 *Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=63)*
+
 
 
 <table>
@@ -773,17 +836,20 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td>
                 <code><a class='link' href='#ElementManager_ProposeElement_Response'>ElementManager_ProposeElement_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ElementManager_ProposeElement_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ProposeElementError'>ProposeElementError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Launcher_Launch_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Launcher_Launch_Result data-text="Launcher_Launch_Result"}
 *Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=26)*
+
 
 
 <table>
@@ -792,17 +858,20 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td>
                 <code><a class='link' href='#Launcher_Launch_Response'>Launcher_Launch_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Launcher_Launch_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LaunchError'>LaunchError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Restarter_Restart_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Restarter_Restart_Result data-text="Restarter_Restart_Result"}
 *Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=55)*
+
 
 
 <table>
@@ -811,13 +880,15 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td>
                 <code><a class='link' href='#Restarter_Restart_Response'>Restarter_Restart_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Restarter_Restart_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RestartError'>RestartError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Value [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Value data-text="Value"}
@@ -826,19 +897,22 @@ an annotation, the presenter can expect that annotation to be passed back in
 <p>The value of an <a class='link' href='#Annotation'>Annotation</a>.</p>
 <p>The actual field used depends on the type of annotation.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Value.text">
             <td><code>text</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

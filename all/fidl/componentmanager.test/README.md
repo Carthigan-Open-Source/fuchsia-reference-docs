@@ -5,13 +5,16 @@
 # componentmanager.test
 
 
+
 ## **PROTOCOLS**
 
 ## TestOutcomeReport {#TestOutcomeReport}
 *Defined in [componentmanager.test/componentmanager.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/utc-time/componentmanager.test.fidl;l=9)*
 
 
+
 ### Report {#TestOutcomeReport.Report}
+
 
 
 #### Request {#TestOutcomeReport.Report_Request}

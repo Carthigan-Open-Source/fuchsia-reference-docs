@@ -5,13 +5,16 @@
 # fuchsia.examples
 
 
+
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
 *Defined in [fuchsia.examples/echo.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/echo.test.fidl;l=10)*
 
 
+
 ### EchoString {#Echo.EchoString}
+
 
 
 #### Request {#Echo.EchoString_Request}
@@ -40,6 +43,7 @@
 
 
 
+
 #### Response {#Echo.OnString_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -51,6 +55,7 @@
         </tr></table>
 
 ### SendString {#Echo.SendString}
+
 
 
 #### Request {#Echo.SendString_Request}
@@ -69,7 +74,9 @@
 *Defined in [fuchsia.examples/echo.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/echo.test.fidl;l=27)*
 
 
+
 ### GetEcho {#EchoLauncher.GetEcho}
+
 
 
 #### Request {#EchoLauncher.GetEcho_Request}
@@ -96,6 +103,7 @@
 ### GetEchoPipelined {#EchoLauncher.GetEchoPipelined}
 
 
+
 #### Request {#EchoLauncher.GetEchoPipelined_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -117,7 +125,9 @@
 *Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=88)*
 
 
+
 ### MakeMove {#TicTacToe.MakeMove}
+
 
 
 #### Request {#TicTacToe.MakeMove_Request}
@@ -156,6 +166,7 @@
 
 
 
+
 #### Response {#TicTacToe.OnOpponentMove_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -167,6 +178,7 @@
         </tr></table>
 
 ### StartGame {#TicTacToe.StartGame}
+
 
 
 #### Request {#TicTacToe.StartGame_Request}
@@ -190,26 +202,30 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Color.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Color.name">
             <td><code>name</code></td>
             <td>
                 <code>string[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>red</td>
         </tr>
 </table>
 
 ### GameState  {#GameState data-text="GameState"}
 *Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=82)*
+
 
 
 
@@ -228,19 +244,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlexibleLocationType.MUSEUM">
             <td><code>MUSEUM</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleLocationType.AIRPORT">
             <td><code>AIRPORT</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleLocationType.RESTAURANT">
             <td><code>RESTAURANT</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### LocationType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LocationType}
@@ -250,19 +270,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LocationType.MUSEUM">
             <td><code>MUSEUM</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LocationType.AIRPORT">
             <td><code>AIRPORT</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LocationType.RESTAURANT">
             <td><code>RESTAURANT</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -276,6 +300,7 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="User.">
@@ -284,21 +309,24 @@ Type: <code>uint32</code>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="User.age">
             <td>2</td>
             <td><code>age</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="User.name">
             <td>3</td>
             <td><code>name</code></td>
             <td>
                 <code>string[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -309,29 +337,34 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=66)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FlexibleJsonValue.">
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleJsonValue.int_value">
             <td><code>int_value</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleJsonValue.string_value">
             <td><code>string_value</code></td>
             <td>
                 <code>string[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### JsonValue [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#JsonValue data-text="JsonValue"}
 *Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=58)*
+
 
 
 <table>
@@ -340,19 +373,22 @@ Type: <code>uint32</code>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="JsonValue.int_value">
             <td><code>int_value</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="JsonValue.string_value">
             <td><code>string_value</code></td>
             <td>
                 <code>string[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -366,19 +402,23 @@ Type: <code>uint16</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FileMode.READ">
             <td>READ</td>
             <td>1</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FileMode.WRITE">
             <td>WRITE</td>
             <td>2</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FileMode.EXECUTE">
             <td>EXECUTE</td>
             <td>4</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### FlexibleFileMode [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleFileMode}
@@ -388,19 +428,23 @@ Type: <code>uint16</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlexibleFileMode.READ">
             <td>READ</td>
             <td>1</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleFileMode.WRITE">
             <td>WRITE</td>
             <td>2</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleFileMode.EXECUTE">
             <td>EXECUTE</td>
             <td>4</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -414,7 +458,8 @@ Type: <code>uint16</code>
                     <code>9</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_STRING_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/echo.test.fidl;l=6">MAX_STRING_LENGTH</a></td>
@@ -422,13 +467,15 @@ Type: <code>uint16</code>
                     <code>32</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="NAME">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=15">NAME</a></td>
             <td><code>Tic-Tac-Toe</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

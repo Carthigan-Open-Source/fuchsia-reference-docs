@@ -5,13 +5,16 @@
 # fuchsia.game.tennis
 
 
+
 ## **PROTOCOLS**
 
 ## Paddle {#Paddle}
 *Defined in [fuchsia.game.tennis/tennis.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.game.tennis/tennis.fidl;l=30)*
 
 
+
 ### Down {#Paddle.Down}
+
 
 
 
@@ -22,6 +25,7 @@
     </table>
 
 ### NewGame {#Paddle.NewGame}
+
 
 
 #### Request {#Paddle.NewGame_Request}
@@ -41,12 +45,14 @@
 
 
 
+
 #### Response {#Paddle.Stop_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### Up {#Paddle.Up}
+
 
 
 
@@ -60,7 +66,9 @@
 *Defined in [fuchsia.game.tennis/tennis.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.game.tennis/tennis.fidl;l=7)*
 
 
+
 ### GetState {#TennisService.GetState}
+
 
 
 #### Request {#TennisService.GetState_Request}
@@ -80,6 +88,7 @@
         </tr></table>
 
 ### RegisterPaddle {#TennisService.RegisterPaddle}
+
 
 
 #### Request {#TennisService.RegisterPaddle_Request}
@@ -108,76 +117,87 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GameState.ballX">
             <td><code>ballX</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="GameState.ballY">
             <td><code>ballY</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="GameState.player_1_y">
             <td><code>player_1_y</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="GameState.player_2_y">
             <td><code>player_2_y</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="GameState.player_1_score">
             <td><code>player_1_score</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="GameState.player_2_score">
             <td><code>player_2_score</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="GameState.time">
             <td><code>time</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="GameState.game_num">
             <td><code>game_num</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="GameState.player_1_name">
             <td><code>player_1_name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="GameState.player_2_name">
             <td><code>player_2_name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

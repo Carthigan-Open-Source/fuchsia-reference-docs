@@ -5,6 +5,7 @@
 # fuchsia.element
 
 
+
 ## **PROTOCOLS**
 
 ## AnnotationController {#AnnotationController}
@@ -13,12 +14,14 @@
 <p>An interface to create, read, update, and delete annotations,
 typically on an element or its view.</p>
 
+
 ### GetAnnotations {#AnnotationController.GetAnnotations}
 
 <p>Returns the current <code>Annotations</code> for the element.</p>
 <ul>
 <li>error <code>GetAnnotationsError</code> if the annotations could not be returned.</li>
 </ul>
+
 
 #### Request {#AnnotationController.GetAnnotations_Request}
 <table>
@@ -59,6 +62,7 @@ both <code>annotations_to_set</code> and <code>annotations_to_delete</code>.</li
 in more than <code>MAX_ANNOTATIONS_PER_ELEMENT</code> annotations existing.</li>
 </ul>
 
+
 #### Request {#AnnotationController.UpdateAnnotations_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -96,12 +100,14 @@ remains in the session and is not destroyed. Once <code>Controller</code> is clo
 the element and its component will be terminated. The element may also terminate
 itself, which will cause <code>Controller</code> to close.</p>
 
+
 ### GetAnnotations {#Controller.GetAnnotations}
 
 <p>Returns the current <code>Annotations</code> for the element.</p>
 <ul>
 <li>error <code>GetAnnotationsError</code> if the annotations could not be returned.</li>
 </ul>
+
 
 #### Request {#Controller.GetAnnotations_Request}
 <table>
@@ -142,6 +148,7 @@ both <code>annotations_to_set</code> and <code>annotations_to_delete</code>.</li
 in more than <code>MAX_ANNOTATIONS_PER_ELEMENT</code> annotations existing.</li>
 </ul>
 
+
 #### Request {#Controller.UpdateAnnotations_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -177,6 +184,7 @@ its child that presents element views.</p>
 <p>The presented views can be annotated with <code>fuchsia.element.Annotations</code> to communicate
 presentation properties to the <code>GraphicalPresenter</code>.</p>
 
+
 ### PresentView {#GraphicalPresenter.PresentView}
 
 <p>Presents the view described by <code>view_spec</code>.</p>
@@ -202,6 +210,7 @@ annotations</li>
 <code>spec.view_ref</code> are missing or invalid</li>
 <li>error <code>PresentViewError</code> if the view could not be presented</li>
 </ul>
+
 
 #### Request {#GraphicalPresenter.PresentView_Request}
 <table>
@@ -250,6 +259,7 @@ element to the session via the <code>Manager</code> protocol. Similarly,
 the element proposer may be part of an interactive user interface that
 proposes elements based on user input.</p>
 
+
 ### ProposeElement {#Manager.ProposeElement}
 
 <p>Proposes to add an element to the session.</p>
@@ -293,6 +303,7 @@ if <code>spec.additional_services</code>:
 </ul>
 </li>
 </ul>
+
 
 #### Request {#Manager.ProposeElement_Request}
 <table>
@@ -338,6 +349,7 @@ component once the <code>ViewController</code> is closed.</p>
 <li><code>ZX_OK</code> when the view is dismissed</li>
 </ul>
 
+
 ### Dismiss {#ViewController.Dismiss}
 
 <p>Instructs the presenter to dismiss the associated view.</p>
@@ -345,6 +357,7 @@ component once the <code>ViewController</code> is closed.</p>
 <code>ZX_OK</code> epitaph once any exit animation has been performed, the
 view/view holder connection has been severed, and the component
 instance serving the view can be terminated.</p>
+
 
 #### Request {#ViewController.Dismiss_Request}
 <table>
@@ -356,6 +369,7 @@ instance serving the view can be terminated.</p>
 ### OnPresented {#ViewController.OnPresented}
 
 <p>Informs the view controller that the view was presented successfully.</p>
+
 
 
 
@@ -377,6 +391,7 @@ in any way. Cooperating components that exchange annotations must define
 and validate annotation entries based on their own conventions.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Annotation.key">
             <td><code>key</code></td>
@@ -384,6 +399,7 @@ and validate annotation entries based on their own conventions.</p>
                 <code><a class='link' href='#AnnotationKey'>AnnotationKey</a></code>
             </td>
             <td><p>An identfier for this annotation.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Annotation.value">
@@ -392,6 +408,7 @@ and validate annotation entries based on their own conventions.</p>
                 <code><a class='link' href='#AnnotationValue'>AnnotationValue</a></code>
             </td>
             <td><p>The content of this annotation.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -402,19 +419,22 @@ and validate annotation entries based on their own conventions.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AnnotationController_GetAnnotations_Response.annotations">
             <td><code>annotations</code></td>
             <td>
                 <code><a class='link' href='#Annotations'>Annotations</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### AnnotationController_UpdateAnnotations_Response  {#AnnotationController_UpdateAnnotations_Response data-text="AnnotationController_UpdateAnnotations_Response"}
 *Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=92)*
+
 
 
 
@@ -426,6 +446,7 @@ and validate annotation entries based on their own conventions.</p>
 *Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=16)*
 
 <p>The key of an <a class='link' href='#Annotation'>Annotation</a>.</p>
+
 
 
 <table>
@@ -444,6 +465,7 @@ to its implementation.</p>
 annotations common across many products and session components.</p>
 <p>To ensure compatibility, clients should use a unique namespace,
 like a UUID or the client's component URL, when introducing new keys.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="AnnotationKey.value">
@@ -453,6 +475,7 @@ like a UUID or the client's component URL, when introducing new keys.</p>
             </td>
             <td><p>An identifier for this annotation, uniquely identifying the annotation
 within <code>namespace</code>.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -463,12 +486,14 @@ within <code>namespace</code>.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Manager_ProposeElement_Response  {#Manager_ProposeElement_Response data-text="Manager_ProposeElement_Response"}
 *Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=62)*
+
 
 
 
@@ -488,11 +513,13 @@ Type: <code>uint32</code>
 <p>An error returned from <code>ElementController/GetAnnotations</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GetAnnotationsError.BUFFER_READ_FAILED">
             <td><code>BUFFER_READ_FAILED</code></td>
             <td><code>1</code></td>
             <td><p>The <code>AnnotationValue.buffer</code> of an annotation could not be read.</p>
+
 </td>
         </tr></table>
 
@@ -504,11 +531,13 @@ Type: <code>uint32</code>
 <p>An error returned when <code>GraphicalPresenter</code> fails to present a view.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PresentViewError.INVALID_ARGS">
             <td><code>INVALID_ARGS</code></td>
             <td><code>1</code></td>
             <td><p>The provided <code>ViewSpec</code> is malformed.</p>
+
 </td>
         </tr></table>
 
@@ -520,16 +549,19 @@ Type: <code>uint32</code>
 <p>Errors that can be returned when attempting to add elements to a session.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ProposeElementError.INVALID_ARGS">
             <td><code>INVALID_ARGS</code></td>
             <td><code>1</code></td>
             <td><p>The element spec was malformed.</p>
+
 </td>
         </tr><tr id="ProposeElementError.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>2</code></td>
             <td><p>The element's component URL could not be resolved.</p>
+
 </td>
         </tr></table>
 
@@ -541,17 +573,20 @@ Type: <code>uint32</code>
 <p>An error returned from <code>AnnotationController/UpdateAnnotations</code></p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UpdateAnnotationsError.INVALID_ARGS">
             <td><code>INVALID_ARGS</code></td>
             <td><code>1</code></td>
             <td><p>The arguments passed to <code>UpdateAnnotations</code> are malformed.</p>
+
 </td>
         </tr><tr id="UpdateAnnotationsError.TOO_MANY_ANNOTATIONS">
             <td><code>TOO_MANY_ANNOTATIONS</code></td>
             <td><code>2</code></td>
             <td><p>The total number of annotations will exceed <a class='link' href='#MAX_ANNOTATIONS_PER_ELEMENT'>MAX_ANNOTATIONS_PER_ELEMENT</a>
 as a result of updating the annotations.</p>
+
 </td>
         </tr></table>
 
@@ -567,6 +602,7 @@ as a result of updating the annotations.</p>
 <p>Description of an element to be added to a session.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Spec.component_url">
@@ -576,6 +612,7 @@ as a result of updating the annotations.</p>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
             <td><p>The component URL of the element. Required.</p>
+
 </td>
         </tr><tr id="Spec.annotations">
             <td>2</td>
@@ -584,6 +621,7 @@ as a result of updating the annotations.</p>
                 <code><a class='link' href='#Annotations'>Annotations</a></code>
             </td>
             <td><p>Initial annotations on the element. Required, but can be an empty vector.</p>
+
 </td>
         </tr><tr id="Spec.additional_services">
             <td>3</td>
@@ -592,6 +630,7 @@ as a result of updating the annotations.</p>
                 <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList'>ServiceList</a></code>
             </td>
             <td><p>A list of services passed to the Element. Optional.</p>
+
 </td>
         </tr></table>
 
@@ -603,6 +642,7 @@ as a result of updating the annotations.</p>
 <p>A description of a view that can be presented by a <code>GraphicalPresenter</code>.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ViewSpec.view_holder_token">
@@ -612,6 +652,7 @@ as a result of updating the annotations.</p>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewHolderToken'>ViewHolderToken</a></code>
             </td>
             <td><p>The view holder token for the presented view. Required.</p>
+
 </td>
         </tr><tr id="ViewSpec.view_ref">
             <td>2</td>
@@ -620,6 +661,7 @@ as a result of updating the annotations.</p>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
             </td>
             <td><p>The <code>ViewRef</code> of the presented view. Required.</p>
+
 </td>
         </tr><tr id="ViewSpec.annotations">
             <td>3</td>
@@ -636,6 +678,7 @@ component uses <code>ElementManager</code> to add an element to the session, and
 an annotation, the presenter can expect that annotation to be passed back in
 <code>ViewSpec.annotations</code> for the associated view.</p>
 <p>Optional.</p>
+
 </td>
         </tr></table>
 
@@ -647,23 +690,27 @@ an annotation, the presenter can expect that annotation to be passed back in
 *Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=97)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AnnotationController_GetAnnotations_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AnnotationController_GetAnnotations_Response'>AnnotationController_GetAnnotations_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AnnotationController_GetAnnotations_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#GetAnnotationsError'>GetAnnotationsError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### AnnotationController_UpdateAnnotations_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AnnotationController_UpdateAnnotations_Result data-text="AnnotationController_UpdateAnnotations_Result"}
 *Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=92)*
+
 
 
 <table>
@@ -672,13 +719,15 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td>
                 <code><a class='link' href='#AnnotationController_UpdateAnnotations_Response'>AnnotationController_UpdateAnnotations_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AnnotationController_UpdateAnnotations_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#UpdateAnnotationsError'>UpdateAnnotationsError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### AnnotationValue [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AnnotationValue data-text="AnnotationValue"}
@@ -687,23 +736,27 @@ an annotation, the presenter can expect that annotation to be passed back in
 <p>The value of an <a class='link' href='#Annotation'>Annotation</a>.</p>
 <p>The actual field used depends on the type of annotation.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AnnotationValue.text">
             <td><code>text</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AnnotationValue.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### GraphicalPresenter_PresentView_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#GraphicalPresenter_PresentView_Result data-text="GraphicalPresenter_PresentView_Result"}
 *Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=47)*
+
 
 
 <table>
@@ -712,17 +765,20 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td>
                 <code><a class='link' href='#GraphicalPresenter_PresentView_Response'>GraphicalPresenter_PresentView_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="GraphicalPresenter_PresentView_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PresentViewError'>PresentViewError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Manager_ProposeElement_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Manager_ProposeElement_Result data-text="Manager_ProposeElement_Result"}
 *Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=62)*
+
 
 
 <table>
@@ -731,13 +787,15 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td>
                 <code><a class='link' href='#Manager_ProposeElement_Response'>Manager_ProposeElement_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Manager_ProposeElement_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ProposeElementError'>ProposeElementError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -754,6 +812,7 @@ an annotation, the presenter can expect that annotation to be passed back in
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of annotations for a single element or view.</p>
+
 </td>
         </tr>
     <tr id="MAX_ANNOTATION_KEY_NAMESPACE_SIZE">
@@ -763,6 +822,7 @@ an annotation, the presenter can expect that annotation to be passed back in
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum length of <code>AnnotationKey.namespace</code>.</p>
+
 </td>
         </tr>
     <tr id="MAX_ANNOTATION_KEY_VALUE_SIZE">
@@ -772,6 +832,7 @@ an annotation, the presenter can expect that annotation to be passed back in
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum length of <code>AnnotationKey.value</code>.</p>
+
 </td>
         </tr>
     
@@ -787,12 +848,14 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_ANNOTATIONS_PER_ELEMENT'>MAX_ANNOTATIONS_PER_ELEMENT</a></code>]</td>
             <td><p>A list of annotation keys.</p>
+
 </td>
         </tr><tr id="Annotations">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=60">Annotations</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_ANNOTATIONS_PER_ELEMENT'>MAX_ANNOTATIONS_PER_ELEMENT</a></code>]</td>
             <td><p>A list of annotations on an element.</p>
+
 </td>
         </tr></table>
 

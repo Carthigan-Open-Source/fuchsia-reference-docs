@@ -5,15 +5,18 @@
 # fuchsia.hardware.usb.dci
 
 
+
 ## **PROTOCOLS**
 
 ## UsbDci {#UsbDci}
 *Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.dci/usb-dci.fidl;l=12)*
 
 
+
 ### CancelAll {#UsbDci.CancelAll}
 
 <p>Cancels all transactions currently queued on the specified endpoint.</p>
+
 
 #### Request {#UsbDci.CancelAll_Request}
 <table>
@@ -39,6 +42,7 @@
 ### ConfigEp {#UsbDci.ConfigEp}
 
 <p>Configures an endpoint based on provided descriptors.</p>
+
 
 #### Request {#UsbDci.ConfigEp_Request}
 <table>
@@ -70,6 +74,7 @@
 
 <p>Disables the specified endpoint.</p>
 
+
 #### Request {#UsbDci.DisableEp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -95,6 +100,7 @@
 
 <p>Clears a stall condition for the specified endpoint.</p>
 
+
 #### Request {#UsbDci.EpClearStall_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -119,6 +125,7 @@
 ### EpSetStall {#UsbDci.EpSetStall}
 
 <p>Stalls the specified endpoint.</p>
+
 
 #### Request {#UsbDci.EpSetStall_Request}
 <table>
@@ -146,6 +153,7 @@
 <p>Returns the size needed for a |usb_request_t|, including private storage needed by the
 HCI driver.</p>
 
+
 #### Request {#UsbDci.GetRequestSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -165,6 +173,7 @@ HCI driver.</p>
 ### RequestQueue {#UsbDci.RequestQueue}
 
 <p>Queues a USB request with the DCI driver.</p>
+
 
 #### Request {#UsbDci.RequestQueue_Request}
 <table>
@@ -190,6 +199,7 @@ HCI driver.</p>
 ### SetInterface {#UsbDci.SetInterface}
 
 <p>Registers callback interface with the DCI driver.</p>
+
 
 #### Request {#UsbDci.SetInterface_Request}
 <table>
@@ -217,9 +227,11 @@ HCI driver.</p>
 
 <p>Interface for use by the DCI controller to call into the USB peripheral driver.</p>
 
+
 ### Control {#UsbDciInterface.Control}
 
 <p>Callback for handling ep0 control requests.</p>
+
 
 #### Request {#UsbDciInterface.Control_Request}
 <table>
@@ -256,6 +268,7 @@ HCI driver.</p>
 
 <p>Notifies change in USB connected state.</p>
 
+
 #### Request {#UsbDciInterface.SetConnected_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -275,6 +288,7 @@ HCI driver.</p>
 ### SetSpeed {#UsbDciInterface.SetSpeed}
 
 <p>Notifies current USB speed..</p>
+
 
 #### Request {#UsbDciInterface.SetSpeed_Request}
 <table>

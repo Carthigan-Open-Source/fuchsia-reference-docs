@@ -5,6 +5,7 @@
 # test.componentmanager.stresstests
 
 
+
 ## **PROTOCOLS**
 
 ## ChildRealm {#ChildRealm}
@@ -12,12 +13,14 @@
 
 <p>The way for parent to conrtol lifecycle of its child in a stress test.</p>
 
+
 ### CreateChildren {#ChildRealm.CreateChildren}
 
 <p>Create nested children in this realm.
 <code>direct_children</code> - Num of direct children of this realm.
 <code>tree_height</code> - Height of the realm tree to create.
 Returns once all children are running.</p>
+
 
 #### Request {#ChildRealm.CreateChildren_Request}
 <table>
@@ -46,6 +49,7 @@ Returns once all children are running.</p>
 
 
 
+
 #### Response {#ChildRealm.OnConnected_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -55,6 +59,7 @@ Returns once all children are running.</p>
 
 <p>Component will gracefully exit.</p>
 
+
 #### Request {#ChildRealm.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -63,6 +68,7 @@ Returns once all children are running.</p>
 
 
 ### StopChildren {#ChildRealm.StopChildren}
+
 
 
 #### Request {#ChildRealm.StopChildren_Request}

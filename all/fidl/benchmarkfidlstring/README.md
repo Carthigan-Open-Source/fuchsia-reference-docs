@@ -7,10 +7,12 @@
 
 
 
+
 ## **STRUCTS**
 
 ### StringStruct  {#StringStruct data-text="StringStruct"}
 *Defined in [benchmarkfidlstring/benchmarkfidlstring_string.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstring_string.test.fidl;l=6)*
+
 
 
 
@@ -20,7 +22,8 @@
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

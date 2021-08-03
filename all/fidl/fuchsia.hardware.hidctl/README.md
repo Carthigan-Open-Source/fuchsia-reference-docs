@@ -5,6 +5,7 @@
 # fuchsia.hardware.hidctl
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
@@ -14,10 +15,12 @@
 <p>The device is controlled through a socket that can Read/Write HID reports. When the socket
 is closed the device will remove itself from the system.</p>
 
+
 ### MakeHidDevice {#Device.MakeHidDevice}
 
 <p>Create a fake HID device with a given report descriptor. Returns a
 socket that can Read/Write HID reports.</p>
+
 
 #### Request {#Device.MakeHidDevice_Request}
 <table>
@@ -54,6 +57,7 @@ socket that can Read/Write HID reports.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HidCtlConfig.dev_num">
             <td><code>dev_num</code></td>
@@ -62,6 +66,7 @@ socket that can Read/Write HID reports.</p>
             </td>
             <td><p>The device number. This is used in print statements to identify the device. Can be set to
 any value.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="HidCtlConfig.boot_device">
@@ -71,6 +76,7 @@ any value.</p>
             </td>
             <td><p>If this is set to true, the hid driver will force the device to use either the boot mouse or
 boot keyboard report descriptor.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="HidCtlConfig.dev_class">
@@ -80,6 +86,7 @@ boot keyboard report descriptor.</p>
             </td>
             <td><p>This sets the device class of the HID device. A list of device classes can be found in
 hidbus.banjo in the HidDeviceClass enum.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -104,7 +111,8 @@ hidbus.banjo in the HidDeviceClass enum.</p>
                     <code>8196</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

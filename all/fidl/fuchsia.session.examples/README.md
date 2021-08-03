@@ -5,6 +5,7 @@
 # fuchsia.session.examples
 
 
+
 ## **PROTOCOLS**
 
 ## ElementPing {#ElementPing}
@@ -13,9 +14,11 @@
 <p>A protocol which is used by an example element to ping the session it was
 added to.</p>
 
+
 ### Ping {#ElementPing.Ping}
 
 <p>Sends a ping to the example session.</p>
+
 
 #### Request {#ElementPing.Ping_Request}
 <table>

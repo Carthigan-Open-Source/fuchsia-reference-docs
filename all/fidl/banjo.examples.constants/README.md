@@ -17,6 +17,7 @@
 
 
 
+
 ## **CONSTANTS**
 
 <table>
@@ -26,7 +27,8 @@
                     <code>32</code>
                 </td>
                 <td><code>int8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="DO_IT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/constants.test.fidl;l=8">DO_IT</a></td>
@@ -34,7 +36,8 @@
                     <code>false</code>
                 </td>
                 <td><code>bool</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FANCY_PANTS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/constants.test.fidl;l=9">FANCY_PANTS</a></td>
@@ -42,7 +45,8 @@
                     <code>255</code>
                 </td>
                 <td><code>int16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="NAMESPACED_VALUE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/constants.test.fidl;l=11">NAMESPACED_VALUE</a></td>
@@ -50,7 +54,8 @@
                     <code>32</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="SOME_VALUE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/constants.test.fidl;l=6">SOME_VALUE</a></td>
@@ -58,7 +63,8 @@
                     <code>12345</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

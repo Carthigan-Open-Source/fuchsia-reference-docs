@@ -5,16 +5,19 @@
 # fuchsia.fxfs
 
 
+
 ## **PROTOCOLS**
 
 ## Crypt {#Crypt}
 *Defined in [fuchsia.fxfs/fxfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/fxfs/fidl/fxfs.fidl;l=11)*
 
 
+
 ### CreateKey {#Crypt.CreateKey}
 
 <p>Creates a new key wrapped with the key identified by <code>wrapping_key_id</code>.  <code>owner</code> identifies
 the owner of the key and must be suppled to UnwrapKeys.</p>
+
 
 #### Request {#Crypt.CreateKey_Request}
 <table>
@@ -48,6 +51,7 @@ the owner of the key and must be suppled to UnwrapKeys.</p>
 the same as that passed to CreateKey.  This can fail due to permission reasons, but an
 incorrect key or owner will not fail; it will just return an unwrapped key that won't
 actually decrpyt the data.</p>
+
 
 #### Request {#Crypt.UnwrapKeys_Request}
 <table>
@@ -84,11 +88,13 @@ actually decrpyt the data.</p>
 *Defined in [fuchsia.fxfs/fxfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/fxfs/fidl/fxfs.fidl;l=35)*
 
 
+
 ### Create {#Volume.Create}
 
 <p>Creates a new volume identified by name.  <code>crypt</code> should provide all key access for the
 given volume.  <code>outgoing_directory</code> will contain the root and other services exposed by the
 volume.</p>
+
 
 #### Request {#Volume.Create_Request}
 <table>
@@ -126,6 +132,7 @@ volume.</p>
 <p>Unlocks the volume identified by name.  <code>crypt</code> should provide all key access for the given
 volume.  <code>outgoing_directory</code> will contain the root and other services exposed by the
 volume.</p>
+
 
 #### Request {#Volume.Unlock_Request}
 <table>
@@ -167,20 +174,23 @@ volume.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Crypt_CreateKey_Response.wrapped_key">
             <td><code>wrapped_key</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Crypt_CreateKey_Response.unwrapped_key">
             <td><code>unwrapped_key</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -190,13 +200,15 @@ volume.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Crypt_UnwrapKeys_Response.unwrapped_keys">
             <td><code>unwrapped_keys</code></td>
             <td>
                 <code>vector&lt;vector&lt;uint8&gt;&gt;[8]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -206,12 +218,14 @@ volume.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Volume_Unlock_Response  {#Volume_Unlock_Response data-text="Volume_Unlock_Response"}
 *Defined in [fuchsia.fxfs/fxfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/fxfs/fidl/fxfs.fidl;l=43)*
+
 
 
 
@@ -231,23 +245,27 @@ volume.</p>
 *Defined in [fuchsia.fxfs/fxfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/fxfs/fidl/fxfs.fidl;l=17)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Crypt_CreateKey_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Crypt_CreateKey_Response'>Crypt_CreateKey_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Crypt_CreateKey_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Crypt_UnwrapKeys_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Crypt_UnwrapKeys_Result data-text="Crypt_UnwrapKeys_Result"}
 *Defined in [fuchsia.fxfs/fxfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/fxfs/fidl/fxfs.fidl;l=30)*
+
 
 
 <table>
@@ -256,17 +274,20 @@ volume.</p>
             <td>
                 <code><a class='link' href='#Crypt_UnwrapKeys_Response'>Crypt_UnwrapKeys_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Crypt_UnwrapKeys_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Volume_Create_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Volume_Create_Result data-text="Volume_Create_Result"}
 *Defined in [fuchsia.fxfs/fxfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/fxfs/fidl/fxfs.fidl;l=52)*
+
 
 
 <table>
@@ -275,17 +296,20 @@ volume.</p>
             <td>
                 <code><a class='link' href='#Volume_Create_Response'>Volume_Create_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Volume_Create_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Volume_Unlock_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Volume_Unlock_Result data-text="Volume_Unlock_Result"}
 *Defined in [fuchsia.fxfs/fxfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/fxfs/fidl/fxfs.fidl;l=43)*
+
 
 
 <table>
@@ -294,13 +318,15 @@ volume.</p>
             <td>
                 <code><a class='link' href='#Volume_Unlock_Response'>Volume_Unlock_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Volume_Unlock_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

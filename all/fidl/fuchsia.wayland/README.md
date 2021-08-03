@@ -5,13 +5,16 @@
 # fuchsia.wayland
 
 
+
 ## **PROTOCOLS**
 
 ## ViewProducer {#ViewProducer}
 *Defined in [fuchsia.wayland/view_producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wayland/view_producer.fidl;l=9)*
 
 
+
 ### OnNewView {#ViewProducer.OnNewView}
+
 
 
 
@@ -32,6 +35,7 @@
         </tr></table>
 
 ### OnShutdownView {#ViewProducer.OnShutdownView}
+
 
 
 

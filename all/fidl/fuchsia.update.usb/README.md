@@ -5,12 +5,14 @@
 # fuchsia.update.usb
 
 
+
 ## **PROTOCOLS**
 
 ## Checker {#Checker}
 *Defined in [fuchsia.update.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.usb/usb.fidl;l=11)*
 
 <p>The front door of an OTA via USB.</p>
+
 
 ### Check {#Checker.Check}
 
@@ -31,6 +33,7 @@ newer than the system version, and no update was necessary.</li>
 <li>error - a <code>CheckError</code> value, indicating that the <code>Check</code> failed and did not complete a
 system update.</li>
 </ul>
+
 
 #### Request {#Checker.Check_Request}
 <table>
@@ -68,10 +71,12 @@ system update.</li>
 
 <p>Monitors a single update check.</p>
 
+
 ### OnUpdateStarted {#Monitor.OnUpdateStarted}
 
 <p>Called if and when <code>Checker.Check</code> triggers a system update.</p>
 <p>Never called if no update is needed.</p>
+
 
 #### Request {#Monitor.OnUpdateStarted_Request}
 <table>
@@ -89,13 +94,15 @@ system update.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Checker_Check_Response.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#CheckSuccess'>CheckSuccess</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -112,16 +119,19 @@ Type: <code>uint32</code>
 <p>Error type for <a class='link' href='#Checker.Check'>Checker.Check</a></p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CheckError.INVALID_UPDATE_URL">
             <td><code>INVALID_UPDATE_URL</code></td>
             <td><code>1</code></td>
             <td><p>The <code>update_url</code> parameter was an invalid fuchsia-pkg:// url.</p>
+
 </td>
         </tr><tr id="CheckError.UPDATE_FAILED">
             <td><code>UPDATE_FAILED</code></td>
             <td><code>2</code></td>
             <td><p>A system update was attempted, but the update failed.</p>
+
 </td>
         </tr></table>
 
@@ -133,18 +143,21 @@ Type: <code>uint32</code>
 <p>Success type for <a class='link' href='#Checker.Check'>Checker.Check</a></p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CheckSuccess.UPDATE_PERFORMED">
             <td><code>UPDATE_PERFORMED</code></td>
             <td><code>0</code></td>
             <td><p>An update was installed successfully, and the device should be rebooted
 now to switch to the updated system.</p>
+
 </td>
         </tr><tr id="CheckSuccess.UPDATE_NOT_NEEDED">
             <td><code>UPDATE_NOT_NEEDED</code></td>
             <td><code>1</code></td>
             <td><p>The update package's version was equal to or older than the currently
 installed system version, so no update needs to be installed.</p>
+
 </td>
         </tr></table>
 
@@ -158,19 +171,22 @@ installed system version, so no update needs to be installed.</p>
 *Defined in [fuchsia.update.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.usb/usb.fidl;l=31)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Checker_Check_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Checker_Check_Response'>Checker_Check_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Checker_Check_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#CheckError'>CheckError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

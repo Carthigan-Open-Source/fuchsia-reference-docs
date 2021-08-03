@@ -5,15 +5,18 @@
 # fuchsia.hardware.usb.virtual.bus
 
 
+
 ## **PROTOCOLS**
 
 ## Bus {#Bus}
 *Defined in [fuchsia.hardware.usb.virtual.bus/usb-virtual-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.virtual.bus/usb-virtual-bus.fidl;l=9)*
 
 
+
 ### Connect {#Bus.Connect}
 
 <p>Simulates a USB connected event.</p>
+
 
 #### Request {#Bus.Connect_Request}
 <table>
@@ -35,6 +38,7 @@
 
 <p>Disables the virtual bus.</p>
 
+
 #### Request {#Bus.Disable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -55,6 +59,7 @@
 
 <p>Simulates a USB connected event.</p>
 
+
 #### Request {#Bus.Disconnect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -74,6 +79,7 @@
 ### Enable {#Bus.Enable}
 
 <p>Enables the virtual bus.</p>
+
 
 #### Request {#Bus.Enable_Request}
 <table>

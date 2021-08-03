@@ -5,6 +5,7 @@
 # fuchsia.test
 
 
+
 ## **PROTOCOLS**
 
 ## CaseIterator {#CaseIterator}
@@ -12,9 +13,11 @@
 
 <p>Iterator for listing available test cases.</p>
 
+
 ### GetNext {#CaseIterator.GetNext}
 
 <p>Returns the next batch of test cases.</p>
+
 
 #### Request {#CaseIterator.GetNext_Request}
 <table>
@@ -37,10 +40,12 @@
 
 <p>Listens to updates from an individual test case run.</p>
 
+
 ### Finished {#CaseListener.Finished}
 
 <p>Indicates that an invididual test case has completed and result is
 available.</p>
+
 
 #### Request {#CaseListener.Finished_Request}
 <table>
@@ -59,9 +64,11 @@ available.</p>
 
 <p>Listens to updates from test runs.</p>
 
+
 ### OnFinished {#RunListener.OnFinished}
 
 <p>Indicates that the last test case that started has finished, and no more test cases will start.</p>
+
 
 #### Request {#RunListener.OnFinished_Request}
 <table>
@@ -73,6 +80,7 @@ available.</p>
 ### OnTestCaseStarted {#RunListener.OnTestCaseStarted}
 
 <p>Indicates that an individual test invocation has started execution.</p>
+
 
 #### Request {#RunListener.OnTestCaseStarted_Request}
 <table>
@@ -100,9 +108,11 @@ available.</p>
 *Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=115)*
 
 
+
 ### GetTests {#Suite.GetTests}
 
 <p>Enumerate the test cases available in this test suite.</p>
+
 
 #### Request {#Suite.GetTests_Request}
 <table>
@@ -123,6 +133,7 @@ channel.</p>
 <p><code>tests</code> may contain duplicate elements, in which case the same test is
 run multiple times as indicated.
 Closing <code>test_listener</code> marks the end of this call.</p>
+
 
 #### Request {#Suite.Run_Request}
 <table>
@@ -162,16 +173,19 @@ Type: <code>uint32</code>
 <p>Represents success, failure, or other possible conditions following a test invocation.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Status.PASSED">
             <td><code>PASSED</code></td>
             <td><code>1</code></td>
             <td><p>The test passed.</p>
+
 </td>
         </tr><tr id="Status.FAILED">
             <td><code>FAILED</code></td>
             <td><code>2</code></td>
             <td><p>The test failed.</p>
+
 </td>
         </tr><tr id="Status.SKIPPED">
             <td><code>SKIPPED</code></td>
@@ -182,6 +196,7 @@ the test.</p>
 <p>Examples:
 The test was disabled by the developer.
 A precondition for running the test was not satisfied.</p>
+
 </td>
         </tr></table>
 
@@ -197,6 +212,7 @@ A precondition for running the test was not satisfied.</p>
 <p>Describes a single test case.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Case.name">
@@ -207,6 +223,7 @@ A precondition for running the test was not satisfied.</p>
             </td>
             <td><p>Uniquely identifies a test case within a test suite.
 This member is required.</p>
+
 </td>
         </tr><tr id="Case.enabled">
             <td>2</td>
@@ -216,6 +233,7 @@ This member is required.</p>
             </td>
             <td><p>Whether the test is enabled or disabled (marked ignored/skipped) by the developer.
 If the member is omitted, the test is assumed to be enabled.</p>
+
 </td>
         </tr></table>
 
@@ -225,6 +243,7 @@ If the member is omitted, the test is assumed to be enabled.</p>
 *Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=43)*
 
 <p>Specification of a test to run.</p>
+
 
 
 <table>
@@ -237,6 +256,7 @@ If the member is omitted, the test is assumed to be enabled.</p>
             </td>
             <td><p>Uniquely identifies a test case within a test suite.
 This member is required.</p>
+
 </td>
         </tr><tr id="Invocation.tag">
             <td>2</td>
@@ -247,6 +267,7 @@ This member is required.</p>
             <td><p>Optional tag, arbitrarily specified by clients of <code>Suite</code>.
 This field is not used by Suite protocol, but passed
 back as is by <code>OnTestCaseStarted</code>.</p>
+
 </td>
         </tr></table>
 
@@ -258,6 +279,7 @@ back as is by <code>OnTestCaseStarted</code>.</p>
 <p>Result of invoking a single test case.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Result.status">
@@ -267,6 +289,7 @@ back as is by <code>OnTestCaseStarted</code>.</p>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
             <td><p>This member is required.</p>
+
 </td>
         </tr></table>
 
@@ -276,6 +299,7 @@ back as is by <code>OnTestCaseStarted</code>.</p>
 *Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=55)*
 
 <p>Optional additional instructions for running test cases.</p>
+
 
 
 <table>
@@ -288,6 +312,7 @@ back as is by <code>OnTestCaseStarted</code>.</p>
             </td>
             <td><p>If set to true, test cases that have been disabled by the test author will nonetheless be
 executed.</p>
+
 </td>
         </tr><tr id="RunOptions.parallel">
             <td>2</td>
@@ -298,6 +323,7 @@ executed.</p>
             <td><p>Defines maximum number of test cases to run simultaneously.
 If unspecified, the default behavior is chosen by the <code>Suite</code>
 implementation.</p>
+
 </td>
         </tr><tr id="RunOptions.arguments">
             <td>3</td>
@@ -306,6 +332,7 @@ implementation.</p>
                 <code>vector&lt;string&gt;</code>
             </td>
             <td><p>Optional arguments to pass to the test.</p>
+
 </td>
         </tr></table>
 
@@ -317,6 +344,7 @@ implementation.</p>
 <p>Standard out/err handles from test case.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="StdHandles.out">
@@ -326,6 +354,7 @@ implementation.</p>
                 <code>handle&lt;socket&gt;</code>
             </td>
             <td><p>stdout handle.</p>
+
 </td>
         </tr><tr id="StdHandles.err">
             <td>2</td>
@@ -334,6 +363,7 @@ implementation.</p>
                 <code>handle&lt;socket&gt;</code>
             </td>
             <td><p>stderr handle.</p>
+
 </td>
         </tr></table>
 
@@ -353,12 +383,14 @@ implementation.</p>
             <td>
                 <code>string</code>[<code>512</code>]</td>
             <td><p>Human-readable name for a test case.</p>
+
 </td>
         </tr><tr id="Tag">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=12">Tag</a></td>
             <td>
                 <code>string</code>[<code>512</code>]</td>
             <td><p>Optional unique tag to identitfy Invocation.</p>
+
 </td>
         </tr></table>
 

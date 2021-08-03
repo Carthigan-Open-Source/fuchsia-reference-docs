@@ -5,6 +5,7 @@
 # fuchsia.input.virtualkeyboard
 
 
+
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
@@ -47,6 +48,7 @@ of spuriously rejecting valid calls, due to the race condition above.
 Instead, implementations <em>should</em> buffer requests as described in the
 per-method comments.</p>
 
+
 ### RequestHide {#Controller.RequestHide}
 
 <p>Requests that the keyboard be hidden.</p>
@@ -63,6 +65,7 @@ that request.</li>
 </li>
 <li>Calls to this method are idempotent.</li>
 </ul>
+
 
 #### Request {#Controller.RequestHide_Request}
 <table>
@@ -84,6 +87,7 @@ such a pending request.</li>
 <li>Calls to this method are idempotent.</li>
 </ul>
 
+
 #### Request {#Controller.RequestShow_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -103,6 +107,7 @@ focus.</li>
 <li>If the callee receives multiple calls before the <code>View</code> regains
 focus, the  callee will apply the value from the most recent call.</li>
 </ul>
+
 
 #### Request {#Controller.SetTextType_Request}
 <table>
@@ -146,6 +151,7 @@ does not guarantee that the keyboard is visible on screen)</li>
 </li>
 </ul>
 
+
 #### Request {#Controller.WatchVisibility_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -181,6 +187,7 @@ For example, Root Presenter, or the Workstation Session.</li>
 <li>Consumed by application runtimes. For example, Flutter, Chromium.</li>
 </ul>
 
+
 ### Create {#ControllerCreator.Create}
 
 <p>Requests that the <code>Controller</code> at the other end of the
@@ -196,6 +203,7 @@ calls made on <code>Controller</code>. See documentation of the <code>Controller
 methods for further details.</p>
 <p>Consumers of <code>ControllerCreator</code> may freely drop their Creator
 connection, without affecting their Controller(s).</p>
+
 
 #### Request {#ControllerCreator.Create_Request}
 <table>
@@ -231,12 +239,14 @@ For example, Root Presenter, or the Workstation Session.</li>
 <li>Consumed by components which provide a GUI affordance for text input.</li>
 </ul>
 
+
 ### Notify {#Manager.Notify}
 
 <p>Informs the callee that the visibility of the virtual keyboard has
 changed, and what triggered the change.</p>
 <p>The caller <em>should</em> wait for a result before invoking invoking this
 method again, to avoid overloading the callee.</p>
+
 
 #### Request {#Manager.Notify_Request}
 <table>
@@ -270,6 +280,7 @@ to inform the platform of the change.</p>
 <p>In the event that <code>text_type</code> is not supported, the caller should
 implement a fallback that provides as many of the necessary keys
 as possible.</p>
+
 
 #### Request {#Manager.WatchTypeAndVisibility_Request}
 <table>
@@ -308,6 +319,7 @@ Type: <code>uint32</code>
 <p>Describes the type of text expected to be input by a virtual keyboard.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TextType.ALPHANUMERIC">
             <td><code>ALPHANUMERIC</code></td>
@@ -316,17 +328,20 @@ Type: <code>uint32</code>
 characters. This is the enum's default (zero-value), so that
 uninitialized enum instances provide the keyboard user the most
 flexibility in what can be input.</p>
+
 </td>
         </tr><tr id="TextType.NUMERIC">
             <td><code>NUMERIC</code></td>
             <td><code>1</code></td>
             <td><p>The text is likely to contain only numeric characters.</p>
+
 </td>
         </tr><tr id="TextType.PHONE">
             <td><code>PHONE</code></td>
             <td><code>2</code></td>
             <td><p>The text is likely to include both numeric characters,
 and punctuation used with phone numbers (e.g. '*', '#'}).</p>
+
 </td>
         </tr></table>
 
@@ -339,6 +354,7 @@ Type: <code>uint32</code>
 removed from, the interface rendered to the user.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="VisibilityChangeReason.PROGRAMMATIC">
             <td><code>PROGRAMMATIC</code></td>
@@ -346,12 +362,14 @@ removed from, the interface rendered to the user.</p>
             <td><p>Visibility changed due to a programmatic request. E.g., the GUI
 component's call to <code>WatchTypeAndVisibility()</code> returned a new
 value for <code>is_visible</code>.</p>
+
 </td>
         </tr><tr id="VisibilityChangeReason.USER_INTERACTION">
             <td><code>USER_INTERACTION</code></td>
             <td><code>2</code></td>
             <td><p>Visibility changed due to the user's interaction with the GUI
 compoment. E.g., the user tapped the dismiss button.</p>
+
 </td>
         </tr></table>
 

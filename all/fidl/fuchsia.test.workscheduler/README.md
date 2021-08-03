@@ -5,6 +5,7 @@
 # fuchsia.test.workscheduler
 
 
+
 ## **PROTOCOLS**
 
 ## WorkSchedulerDispatchReporter {#WorkSchedulerDispatchReporter}
@@ -21,9 +22,11 @@
 <p>This protocol enables <code>integration-test</code> to confirm that the <code>DoWork</code> invocation reached
 <code>client</code>.</p>
 
+
 ### OnDoWorkCalled {#WorkSchedulerDispatchReporter.OnDoWorkCalled}
 
 <p>Report that <code>WorkScheduler.DoWork(work_id)</code> was successfully invoked on a component.</p>
+
 
 #### Request {#WorkSchedulerDispatchReporter.OnDoWorkCalled_Request}
 <table>

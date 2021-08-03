@@ -5,16 +5,19 @@
 # test.ping
 
 
+
 ## **PROTOCOLS**
 
 ## Ping {#Ping}
 *Defined in [test.ping/ping.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/base-resolver/tests/ping.test.fidl;l=10)*
 
 
+
 ### Ping {#Ping.Ping}
 
 <p>Returns a string that is the concatenation of the input <code>ping</code>
 a space and the string &quot;pong&quot;.</p>
+
 
 #### Request {#Ping.Ping_Request}
 <table>
@@ -60,11 +63,13 @@ a space and the string &quot;pong&quot;.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/base-resolver/tests/ping.test.fidl;l=6">PingString</a></td>
             <td>
                 <code>string</code>[<code>100</code>]</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PongString">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/base-resolver/tests/ping.test.fidl;l=7">PongString</a></td>
             <td>
                 <code>string</code>[<code>105</code>]</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

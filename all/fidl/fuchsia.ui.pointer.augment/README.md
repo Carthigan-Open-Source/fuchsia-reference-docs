@@ -41,6 +41,7 @@ requires additional fields that are really about view-local hit data, it
 would be reasonable to mint a new augmentation.</li>
 </ul>
 
+
 ## **PROTOCOLS**
 
 ## GlobalMouse {#GlobalMouse}
@@ -51,6 +52,7 @@ would be reasonable to mint a new augmentation.</li>
 <li>The augmented data are scoped to the view of the client.</li>
 </ul>
 
+
 ### Upgrade {#GlobalMouse.Upgrade}
 
 <p>An exchange from an <code>original</code> mouse protocol endpoint to an <code>augmented</code>
@@ -58,6 +60,7 @@ mouse protocol endpoint. If successful, <code>error</code> is empty, <code>origi
 consumed, and <code>augmented</code> is returned for the client's use. Otherwise,
 the <code>error</code> carries back <code>original</code> for the client's use, and
 <code>augmented</code> is null.</p>
+
 
 #### Request {#GlobalMouse.Upgrade_Request}
 <table>
@@ -91,6 +94,7 @@ the <code>error</code> carries back <code>original</code> for the client's use, 
 <p>A method for a client to upgrade its touch event protocol to additionally
 receive local-hit data for touch events.</p>
 
+
 ### Upgrade {#LocalHit.Upgrade}
 
 <p>An exchange from an <code>original</code> touch protocol endpoint to an <code>augmented</code>
@@ -98,6 +102,7 @@ touch protocol endpoint. If successful, <code>error</code> is empty, <code>origi
 consumed, and <code>augmented</code> is returned for the client's use. Otherwise,
 the <code>error</code> carries back <code>original</code> for the client's use, and
 <code>augmented</code> is null.</p>
+
 
 #### Request {#LocalHit.Upgrade_Request}
 <table>
@@ -133,10 +138,12 @@ about the global position of mouse events, and otherwise identical in
 operation. See <a class='link' href='#fuchsia.ui.pointer.MouseSource'>fuchsia.ui.pointer.MouseSource</a> for regular usage
 information.</p>
 
+
 ### Watch {#MouseSourceWithGlobalMouse.Watch}
 
 <p>Identical usage to <a class='link' href='#fuchsia.ui.pointer.MouseSource.Watch'>fuchsia.ui.pointer.MouseSource.Watch</a>, but with
 augmented data.</p>
+
 
 #### Request {#MouseSourceWithGlobalMouse.Watch_Request}
 <table>
@@ -162,9 +169,11 @@ about the local-hit position of touch events, and otherwise identical in
 operation. See <a class='link' href='#fuchsia.ui.pointer.TouchSource'>fuchsia.ui.pointer.TouchSource</a> for regular usage
 information.</p>
 
+
 ### UpdateResponse {#TouchSourceWithLocalHit.UpdateResponse}
 
 <p>Identical usage to <a class='link' href='#fuchsia.ui.pointer.TouchSource.UpdateResponse'>fuchsia.ui.pointer.TouchSource.UpdateResponse</a>.</p>
+
 
 #### Request {#TouchSourceWithLocalHit.UpdateResponse_Request}
 <table>
@@ -191,6 +200,7 @@ information.</p>
 
 <p>Identical usage to <a class='link' href='#fuchsia.ui.pointer.TouchSource.Watch'>fuchsia.ui.pointer.TouchSource.Watch</a>, but with
 augmented data.</p>
+
 
 #### Request {#TouchSourceWithLocalHit.Watch_Request}
 <table>
@@ -223,6 +233,7 @@ augmented data.</p>
 <p>Abnormal return for global mouse.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ErrorForGlobalMouse.error_reason">
             <td><code>error_reason</code></td>
@@ -230,6 +241,7 @@ augmented data.</p>
                 <code><a class='link' href='#ErrorReason'>ErrorReason</a></code>
             </td>
             <td><p>Abnormal reason for return.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ErrorForGlobalMouse.original">
@@ -238,6 +250,7 @@ augmented data.</p>
                 <code><a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#MouseSource'>MouseSource</a></code>
             </td>
             <td><p>Original protocol endpoint for client use.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -248,6 +261,7 @@ augmented data.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ErrorForLocalHit.error_reason">
             <td><code>error_reason</code></td>
@@ -255,6 +269,7 @@ augmented data.</p>
                 <code><a class='link' href='#ErrorReason'>ErrorReason</a></code>
             </td>
             <td><p>Abnormal reason for return.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ErrorForLocalHit.original">
@@ -263,6 +278,7 @@ augmented data.</p>
                 <code><a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#TouchSource'>TouchSource</a></code>
             </td>
             <td><p>Original protocol endpoint for client use.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -279,6 +295,7 @@ the location of <code>e</code> in the coordinate system of the view in which <co
 the top-most intersection.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TouchEventWithLocalHit.touch_event">
             <td><code>touch_event</code></td>
@@ -286,6 +303,7 @@ the top-most intersection.</p>
                 <code><a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#TouchEvent'>TouchEvent</a></code>
             </td>
             <td><p>Identical usage to <a class='link' href='#fuchsia.ui.pointer.TouchEvent'>fuchsia.ui.pointer.TouchEvent</a>.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TouchEventWithLocalHit.local_viewref_koid">
@@ -294,6 +312,7 @@ the top-most intersection.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
             <td><p>Augmented data for <code>touch_event</code> that describes the top-most client KOID that it hits.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TouchEventWithLocalHit.local_point">
@@ -303,6 +322,7 @@ the top-most intersection.</p>
             </td>
             <td><p>Augmented data for <code>touch_event</code> that describes its local coordinates in
 the coordinate space for <code>local_viewref_koid</code>.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -320,11 +340,13 @@ Type: <code>uint32</code>
 <p>Abnormal conditions for augmentation protocols.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ErrorReason.DENIED">
             <td><code>DENIED</code></td>
             <td><code>1</code></td>
             <td><p>The augmentation attempt was denied.</p>
+
 </td>
         </tr></table>
 
@@ -344,6 +366,7 @@ visibility for mouse behavior.</p>
 </ul>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="MouseEventWithGlobalMouse.mouse_event">
@@ -354,6 +377,7 @@ visibility for mouse behavior.</p>
             </td>
             <td><p>Identical usage to <a class='link' href='#fuchsia.ui.pointer.MouseEvent'>fuchsia.ui.pointer.MouseEvent</a>. In particular, if
 the client's view is obscured, <code>mouse_event</code> will be empty.</p>
+
 </td>
         </tr><tr id="MouseEventWithGlobalMouse.global_position">
             <td>2</td>
@@ -363,6 +387,7 @@ the client's view is obscured, <code>mouse_event</code> will be empty.</p>
             </td>
             <td><p>Augmented data that describes the position of a <code>mouse_event</code> within the
 client's view, regardless of obscuring or latching.</p>
+
 </td>
         </tr><tr id="MouseEventWithGlobalMouse.global_stream_info">
             <td>3</td>
@@ -372,6 +397,7 @@ client's view, regardless of obscuring or latching.</p>
             </td>
             <td><p>Augmented data that describes when the mouse stream enters or exits
 the client's view.</p>
+
 </td>
         </tr></table>
 
@@ -394,6 +420,7 @@ the client's view.</p>
 <ul>
 <li>The values are placed in (x, y) order.</li>
 </ul>
+
 </td>
         </tr></table>
 

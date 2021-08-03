@@ -5,6 +5,7 @@
 # fuchsia.media.drm
 
 
+
 ## **PROTOCOLS**
 
 ## ClearKey {#ClearKey}
@@ -17,6 +18,7 @@ keys to decrypt the source.</p>
 <code>ContentDecryptionModule</code>s will remain active.</p>
 <p><a class='link' href='#W3C Encrypted Media Extensions'>W3C Encrypted Media Extensions</a>:
 https://www.w3.org/TR/encrypted-media</p>
+
 
 ### AddDataStore {#ClearKey.AddDataStore}
 
@@ -34,6 +36,7 @@ added <code>data_store_id</code> and the server should close the channel.</li>
 <li>request <code>data_store_params</code> the parameters to be used for this data
 store.</li>
 </ul>
+
 
 #### Request {#ClearKey.AddDataStore_Request}
 <table>
@@ -81,6 +84,7 @@ the server should close the <code>cdm</code>.</p>
 <li>request <code>cdm</code> the server endpoint of the <code>ContentDecryptionModule</code>.</li>
 </ul>
 
+
 #### Request {#ClearKey.CreateContentDecryptionModule2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -111,6 +115,7 @@ store to be removed. It is invalid for the client to provide
 been added or has been previously destroyed.</li>
 </ul>
 
+
 #### Request {#ClearKey.DestroyDataStoreAndConfirm_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -138,6 +143,7 @@ whether it requires client-provided data stores to operate.</p>
 implementation.</li>
 </ul>
 
+
 #### Request {#ClearKey.GetProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -164,6 +170,7 @@ keys.</p>
 <p>From an EME client's perspective, this protocol has a 1:1 relationship with
 the MediaKeys object.</p>
 
+
 ### CreateDecryptor {#ContentDecryptionModule.CreateDecryptor}
 
 <p>Creates a Decryptor <a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a> to be used to
@@ -175,6 +182,7 @@ the active sessions for this <a class='link' href='#ContentDecryptionModule'>Con
 <li>request <code>decryptor</code> the server endpoint of the
 <code>fuchsia.media/StreamProcessor</code>.</li>
 </ul>
+
 
 #### Request {#ContentDecryptionModule.CreateDecryptor_Request}
 <table>
@@ -211,6 +219,7 @@ immediately close the <code>license_session</code>.</p>
 <li>response <code>session_id</code> an identifier that can be used to reload the
 session later (if persistent).</li>
 </ul>
+
 
 #### Request {#ContentDecryptionModule.CreateLicenseSession_Request}
 <table>
@@ -254,6 +263,7 @@ such as &quot;1.2&quot; or &quot;2.0&quot;.</li>
 hypothetical key would be for this device if one could be licensed.</li>
 </ul>
 
+
 #### Request {#ContentDecryptionModule.GetKeyStatusForHdcpVersion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -288,6 +298,7 @@ prior to license arrival, it should also report
 schemes.</li>
 </ul>
 
+
 #### Request {#ContentDecryptionModule.GetSupportedEncryptionSchemes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -314,6 +325,7 @@ loaded from storage.</li>
 <li>request <code>license_session</code> the server endpoint of the
 <a class='link' href='#LicenseSession'>LicenseSession</a>.</li>
 </ul>
+
 
 #### Request {#ContentDecryptionModule.LoadLicenseSession_Request}
 <table>
@@ -352,6 +364,7 @@ event should still be sent to notify the client that it can create
 
 
 
+
 #### Response {#ContentDecryptionModule.OnProvisioned_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -366,6 +379,7 @@ event should still be sent to notify the client that it can create
 <ul>
 <li>error an <a class='link' href='#Error'>Error</a> indicating the reason for failure.</li>
 </ul>
+
 
 #### Request {#ContentDecryptionModule.SetServerCertificate_Request}
 <table>
@@ -392,6 +406,7 @@ event should still be sent to notify the client that it can create
 *Defined in [fuchsia.media.drm/services.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/services.fidl;l=12)*
 
 
+
 ### AddDataStore {#KeySystem.AddDataStore}
 
 <p>Adds a client data store to the <code>KeySystem</code>.</p>
@@ -408,6 +423,7 @@ added <code>data_store_id</code> and the server should close the channel.</li>
 <li>request <code>data_store_params</code> the parameters to be used for this data
 store.</li>
 </ul>
+
 
 #### Request {#KeySystem.AddDataStore_Request}
 <table>
@@ -455,6 +471,7 @@ the server should close the <code>cdm</code>.</p>
 <li>request <code>cdm</code> the server endpoint of the <code>ContentDecryptionModule</code>.</li>
 </ul>
 
+
 #### Request {#KeySystem.CreateContentDecryptionModule2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -485,6 +502,7 @@ store to be removed. It is invalid for the client to provide
 been added or has been previously destroyed.</li>
 </ul>
 
+
 #### Request {#KeySystem.DestroyDataStoreAndConfirm_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -512,6 +530,7 @@ whether it requires client-provided data stores to operate.</p>
 implementation.</li>
 </ul>
 
+
 #### Request {#KeySystem.GetProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -536,6 +555,7 @@ media license and the encryption keys associated with it.</p>
 <p>If the client closes the <code>LicenseSession</code>, any derived Decryptors will also
 be closed as the encryption keys will no longer be maintained.</p>
 
+
 ### CreateDecryptor {#LicenseSession.CreateDecryptor}
 
 <p>Creates a Decryptor <a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a> to be used to
@@ -547,6 +567,7 @@ keys maintained by this <a class='link' href='#LicenseSession'>LicenseSession</a
 <li>request <code>decryptor</code> the server endpoint of the
 <code>fuchsia.media/StreamProcessor</code>.</li>
 </ul>
+
 
 #### Request {#LicenseSession.CreateDecryptor_Request}
 <table>
@@ -583,6 +604,7 @@ the <code>LicenseSession</code> channel.</p>
 <li>error an <a class='link' href='#Error'>Error</a> indicating the reason for failure.</li>
 </ul>
 
+
 #### Request {#LicenseSession.GenerateLicenseRelease_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -612,6 +634,7 @@ be sent to the license server.</p>
 <ul>
 <li>error an <a class='link' href='#Error'>Error</a> indicating the reason for failure.</li>
 </ul>
+
 
 #### Request {#LicenseSession.GenerateLicenseRequest_Request}
 <table>
@@ -646,6 +669,7 @@ expiration, renewal, or load of a persistent license session.</p>
 
 
 
+
 #### Response {#LicenseSession.OnKeyStatesChanged_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -668,6 +692,7 @@ should send to the license server.</li>
 
 
 
+
 #### Response {#LicenseSession.OnLicenseMessageGenerated_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -682,6 +707,7 @@ should send to the license server.</li>
 
 <p>Indicates that the <a class='link' href='#LicenseSession'>LicenseSession</a> has successfully initialized.</p>
 <p>This is always the first message sent by the <code>LicenseSession</code>.</p>
+
 
 
 
@@ -702,6 +728,7 @@ state of the <code>LicenseSession</code>.</li>
 <ul>
 <li>error an <a class='link' href='#Error'>Error</a> indicating the reason for failure.</li>
 </ul>
+
 
 #### Request {#LicenseSession.ProcessLicenseResponse_Request}
 <table>
@@ -731,6 +758,7 @@ state of the <code>LicenseSession</code>.</li>
 <p>If the client closes the <code>PlayReady</code> channel, derived
 <code>ContentDecryptionModule</code>s will remain active.</p>
 
+
 ### AddDataStore {#PlayReady.AddDataStore}
 
 <p>Adds a client data store to the <code>KeySystem</code>.</p>
@@ -747,6 +775,7 @@ added <code>data_store_id</code> and the server should close the channel.</li>
 <li>request <code>data_store_params</code> the parameters to be used for this data
 store.</li>
 </ul>
+
 
 #### Request {#PlayReady.AddDataStore_Request}
 <table>
@@ -794,6 +823,7 @@ the server should close the <code>cdm</code>.</p>
 <li>request <code>cdm</code> the server endpoint of the <code>ContentDecryptionModule</code>.</li>
 </ul>
 
+
 #### Request {#PlayReady.CreateContentDecryptionModule2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -824,6 +854,7 @@ store to be removed. It is invalid for the client to provide
 been added or has been previously destroyed.</li>
 </ul>
 
+
 #### Request {#PlayReady.DestroyDataStoreAndConfirm_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -850,6 +881,7 @@ whether it requires client-provided data stores to operate.</p>
 <li>response <code>properties</code> the properties of the <code>KeySystem</code>
 implementation.</li>
 </ul>
+
 
 #### Request {#PlayReady.GetProperties_Request}
 <table>
@@ -878,6 +910,7 @@ individual content provider.</p>
 <p>DRM systems use the <a class='link' href='#ProvisioningFetcher'>ProvisioningFetcher</a> to fetch the provisioning when
 the system determines that it is needed.</p>
 
+
 ### Fetch {#ProvisioningFetcher.Fetch}
 
 <p>Fetches provisioning from a server.</p>
@@ -890,6 +923,7 @@ a provisioning server.</li>
 <li>response <code>response</code> a <a class='link' href='#ProvisioningResponse'>ProvisioningResponse</a> message from the
 provisioning server.</li>
 </ul>
+
 
 #### Request {#ProvisioningFetcher.Fetch_Request}
 <table>
@@ -919,6 +953,7 @@ provisioning server.</li>
 <p>If the client closes the <code>Widevine</code> channel, derived
 <code>ContentDecryptionModule</code>s will remain active.</p>
 
+
 ### AddDataStore {#Widevine.AddDataStore}
 
 <p>Adds a client data store to the <code>KeySystem</code>.</p>
@@ -935,6 +970,7 @@ added <code>data_store_id</code> and the server should close the channel.</li>
 <li>request <code>data_store_params</code> the parameters to be used for this data
 store.</li>
 </ul>
+
 
 #### Request {#Widevine.AddDataStore_Request}
 <table>
@@ -982,6 +1018,7 @@ the server should close the <code>cdm</code>.</p>
 <li>request <code>cdm</code> the server endpoint of the <code>ContentDecryptionModule</code>.</li>
 </ul>
 
+
 #### Request {#Widevine.CreateContentDecryptionModule2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1012,6 +1049,7 @@ store to be removed. It is invalid for the client to provide
 been added or has been previously destroyed.</li>
 </ul>
 
+
 #### Request {#Widevine.DestroyDataStoreAndConfirm_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1039,6 +1077,7 @@ whether it requires client-provided data stores to operate.</p>
 implementation.</li>
 </ul>
 
+
 #### Request {#Widevine.GetProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1064,12 +1103,14 @@ implementation.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### KeySystem_AddDataStore_Response  {#KeySystem_AddDataStore_Response data-text="KeySystem_AddDataStore_Response"}
 *Defined in [fuchsia.media.drm/services.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/services.fidl;l=42)*
+
 
 
 
@@ -1082,6 +1123,7 @@ implementation.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LicenseInitData.type">
             <td><code>type</code></td>
@@ -1091,6 +1133,7 @@ implementation.</li>
             <td><p>The type is a string that indicates the format of the accompanying init
 data. Common types include &quot;cenc&quot;, &quot;keyids&quot;, &quot;webm&quot;, and &quot;hls&quot;. CDMs may
 also define their own.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="LicenseInitData.data">
@@ -1098,7 +1141,8 @@ also define their own.</p>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1110,20 +1154,23 @@ also define their own.</p>
 to the license server.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LicenseMessage.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#LicenseMessageType'>LicenseMessageType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="LicenseMessage.message">
             <td><code>message</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1135,19 +1182,22 @@ to the license server.</p>
 to the <a class='link' href='#LicenseSession'>LicenseSession</a> via <code>ProcessLicenseServerMessage</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LicenseServerMessage.message">
             <td><code>message</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### LicenseSession_GenerateLicenseRelease_Response  {#LicenseSession_GenerateLicenseRelease_Response data-text="LicenseSession_GenerateLicenseRelease_Response"}
 *Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=117)*
+
 
 
 
@@ -1160,12 +1210,14 @@ to the <a class='link' href='#LicenseSession'>LicenseSession</a> via <code>Proce
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### LicenseSession_ProcessLicenseResponse_Response  {#LicenseSession_ProcessLicenseResponse_Response data-text="LicenseSession_ProcessLicenseResponse_Response"}
 *Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=129)*
+
 
 
 
@@ -1180,6 +1232,7 @@ to the <a class='link' href='#LicenseSession'>LicenseSession</a> via <code>Proce
 the provisioning server.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProvisioningRequest.default_provisioning_server_url">
             <td><code>default_provisioning_server_url</code></td>
@@ -1187,6 +1240,7 @@ the provisioning server.</p>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
             <td><p>A suggested server to send the <code>message</code> to.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ProvisioningRequest.message">
@@ -1199,6 +1253,7 @@ delivered to the provisioning server. The VMO must at least have the
 following rights:
 ZX_RIGHT_READ
 ZX_RIGHT_TRANSFER</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1209,6 +1264,7 @@ ZX_RIGHT_TRANSFER</p>
 
 <p>Message originating from the provisioning server that the
 <a class='link' href='#ProvisioningFetcher'>ProvisioningFetcher</a> must pass back to the DRM system.</p>
+
 
 
 <table>
@@ -1222,6 +1278,7 @@ the provisioning server. The VMO must at least have the following
 rights:
 ZX_RIGHT_READ
 ZX_RIGHT_TRANSFER</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1243,12 +1300,14 @@ common CDM exception cases.</p>
 https://www.w3.org/TR/encrypted-media</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.TYPE">
             <td><code>TYPE</code></td>
             <td><code>1</code></td>
             <td><p>An error that occurs when the client provides invalid parameter data to
 the server, such as an invalid license response message.</p>
+
 </td>
         </tr><tr id="Error.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
@@ -1256,6 +1315,7 @@ the server, such as an invalid license response message.</p>
             <td><p>An error that occurs when a requested operation is not supported by the
 CDM, such as a license generation request with an unknown initialization
 data type.</p>
+
 </td>
         </tr><tr id="Error.INVALID_STATE">
             <td><code>INVALID_STATE</code></td>
@@ -1264,23 +1324,27 @@ data type.</p>
 the requested operation, such as calling
 <a class='link' href='#LicenseSession.GenerateLicenseRequest'>LicenseSession.GenerateLicenseRequest</a> when the <a class='link' href='#LicenseSession'>LicenseSession</a>
 has already started the license release process.</p>
+
 </td>
         </tr><tr id="Error.QUOTA_EXCEEDED">
             <td><code>QUOTA_EXCEEDED</code></td>
             <td><code>4</code></td>
             <td><p>An error that occurs when a requested action would exceed allowable
 limits, such as attempting to load an already opened session. </p>
+
 </td>
         </tr><tr id="Error.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>100</code></td>
             <td><p>An internal, unexpected error that is not actionable by the client.</p>
+
 </td>
         </tr><tr id="Error.NOT_PROVISIONED">
             <td><code>NOT_PROVISIONED</code></td>
             <td><code>101</code></td>
             <td><p>An error that occurs when the CDM is not usable because it requires
 additional provisioning.</p>
+
 </td>
         </tr></table>
 
@@ -1291,44 +1355,52 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KeyStatus.USABLE">
             <td><code>USABLE</code></td>
             <td><code>0</code></td>
             <td><p>The key is currently usable for decryption.</p>
+
 </td>
         </tr><tr id="KeyStatus.EXPIRED">
             <td><code>EXPIRED</code></td>
             <td><code>1</code></td>
             <td><p>The Key is no longer usable for decryption because it has expired.</p>
+
 </td>
         </tr><tr id="KeyStatus.RELEASED">
             <td><code>RELEASED</code></td>
             <td><code>2</code></td>
             <td><p>The Key is no longer usable for decryption, but is still known to the
 CDM.</p>
+
 </td>
         </tr><tr id="KeyStatus.OUTPUT_RESTRICTED">
             <td><code>OUTPUT_RESTRICTED</code></td>
             <td><code>3</code></td>
             <td><p>The Key has output restrictions that cannot currently be met and may be
 unusable for decryption.</p>
+
 </td>
         </tr><tr id="KeyStatus.OUTPUT_DOWNSCALED">
             <td><code>OUTPUT_DOWNSCALED</code></td>
             <td><code>4</code></td>
             <td><p>The Key has output restrictions that cannot currently be met. The Key
 may be usable for decryption with lower quality content.</p>
+
 </td>
         </tr><tr id="KeyStatus.STATUS_PENDING">
             <td><code>STATUS_PENDING</code></td>
             <td><code>5</code></td>
             <td><p>The Key is not yet known or usable for decryption.</p>
+
 </td>
         </tr><tr id="KeyStatus.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>6</code></td>
             <td><p>The Key is not usable for decryption because of an internal error.</p>
+
 </td>
         </tr></table>
 
@@ -1339,19 +1411,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LicenseMessageType.REQUEST">
             <td><code>REQUEST</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LicenseMessageType.RENEWAL">
             <td><code>RENEWAL</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LicenseMessageType.RELEASE">
             <td><code>RELEASE</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### LicenseSessionType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LicenseSessionType}
@@ -1361,12 +1437,14 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LicenseSessionType.TEMPORARY">
             <td><code>TEMPORARY</code></td>
             <td><code>1</code></td>
             <td><p>A session for which the license, keys, and record of the session are not
 persisted.</p>
+
 </td>
         </tr><tr id="LicenseSessionType.PERSISTENT_LICENSE">
             <td><code>PERSISTENT_LICENSE</code></td>
@@ -1374,6 +1452,7 @@ persisted.</p>
             <td><p>A session for which the license, keys, and record of the session will be
 persisted for offline use and can subsequently be loaded using
 LoadSession().</p>
+
 </td>
         </tr></table>
 
@@ -1384,19 +1463,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Requirement.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Requirement.OPTIONAL">
             <td><code>OPTIONAL</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Requirement.REQUIRED">
             <td><code>REQUIRED</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1410,6 +1493,7 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="DataStoreParams.data_directory">
@@ -1420,6 +1504,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>Directory into which this data store should write persistent
 provisioning and licenses, or their proxy. This field is required.</p>
+
 </td>
         </tr><tr id="DataStoreParams.provision_server_certificate">
             <td>2</td>
@@ -1429,6 +1514,7 @@ provisioning and licenses, or their proxy. This field is required.</p>
             </td>
             <td><p>Certificate to use for encrypting provisioning messages. This field is
 optional.</p>
+
 </td>
         </tr><tr id="DataStoreParams.provisioning_fetcher">
             <td>3</td>
@@ -1440,6 +1526,7 @@ optional.</p>
 data store requires provisioning. If the DRM system requires data store
 provisioning, then this field is required to be set. Otherwise, it is
 optional.</p>
+
 </td>
         </tr></table>
 
@@ -1447,6 +1534,7 @@ optional.</p>
 
 
 *Defined in [fuchsia.media.drm/content_decryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/content_decryption.fidl;l=8)*
+
 
 
 
@@ -1460,6 +1548,7 @@ optional.</p>
             </td>
             <td><p>Requires the decryptor <a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a> to only output
 to secure buffers.</p>
+
 </td>
         </tr><tr id="DecryptorParams.input_details">
             <td>2</td>
@@ -1468,6 +1557,7 @@ to secure buffers.</p>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#FormatDetails'>FormatDetails</a></code>
             </td>
             <td><p>Initial format details for the <a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a>.</p>
+
 </td>
         </tr></table>
 
@@ -1475,6 +1565,7 @@ to secure buffers.</p>
 
 
 *Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=73)*
+
 
 
 
@@ -1486,20 +1577,23 @@ to secure buffers.</p>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#KeyId'>KeyId</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="KeyState.status">
             <td>2</td>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#KeyStatus'>KeyStatus</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### KeySystemProperties  {#KeySystemProperties data-text="KeySystemProperties"}
 
 
 *Defined in [fuchsia.media.drm/properties.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/properties.fidl;l=21)*
+
 
 
 
@@ -1513,6 +1607,7 @@ to secure buffers.</p>
             </td>
             <td><p>Various flags indicating supported features of the <a class='link' href='#KeySystem'>KeySystem</a>. This
 field is required.</p>
+
 </td>
         </tr><tr id="KeySystemProperties.data_store_requirement">
             <td>2</td>
@@ -1523,6 +1618,7 @@ field is required.</p>
             <td><p>Indicates the data store requirements of the <a class='link' href='#KeySystem'>KeySystem</a>.</p>
 <p>See <a class='link' href='#KeySystem.ContentDecryptionModule2'>KeySystem.ContentDecryptionModule2</a> for implications of different
 values. This field is required.</p>
+
 </td>
         </tr><tr id="KeySystemProperties.license_session_types">
             <td>3</td>
@@ -1532,6 +1628,7 @@ values. This field is required.</p>
             </td>
             <td><p>Indicates the supported license session types. This field is required
 and the list must not be empty.</p>
+
 </td>
         </tr><tr id="KeySystemProperties.init_data_types">
             <td>4</td>
@@ -1541,6 +1638,7 @@ and the list must not be empty.</p>
             </td>
             <td><p>Indicates the supported init data types. This field is required and the
 list must not be empty.</p>
+
 </td>
         </tr><tr id="KeySystemProperties.encryption_schemes">
             <td>5</td>
@@ -1550,6 +1648,7 @@ list must not be empty.</p>
             </td>
             <td><p>Indicates the supported encryption schemes. This field is required and
 the list must not be empty.</p>
+
 </td>
         </tr></table>
 
@@ -1561,23 +1660,27 @@ the list must not be empty.</p>
 *Defined in [fuchsia.media.drm/content_decryption.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/content_decryption.fidl;l=51)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ContentDecryptionModule_SetServerCertificate_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ContentDecryptionModule_SetServerCertificate_Response'>ContentDecryptionModule_SetServerCertificate_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ContentDecryptionModule_SetServerCertificate_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### KeySystem_AddDataStore_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#KeySystem_AddDataStore_Result data-text="KeySystem_AddDataStore_Result"}
 *Defined in [fuchsia.media.drm/services.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/services.fidl;l=42)*
+
 
 
 <table>
@@ -1586,17 +1689,20 @@ the list must not be empty.</p>
             <td>
                 <code><a class='link' href='#KeySystem_AddDataStore_Response'>KeySystem_AddDataStore_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="KeySystem_AddDataStore_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### LicenseSession_GenerateLicenseRelease_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LicenseSession_GenerateLicenseRelease_Result data-text="LicenseSession_GenerateLicenseRelease_Result"}
 *Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=117)*
+
 
 
 <table>
@@ -1605,17 +1711,20 @@ the list must not be empty.</p>
             <td>
                 <code><a class='link' href='#LicenseSession_GenerateLicenseRelease_Response'>LicenseSession_GenerateLicenseRelease_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LicenseSession_GenerateLicenseRelease_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### LicenseSession_GenerateLicenseRequest_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LicenseSession_GenerateLicenseRequest_Result data-text="LicenseSession_GenerateLicenseRequest_Result"}
 *Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=100)*
+
 
 
 <table>
@@ -1624,17 +1733,20 @@ the list must not be empty.</p>
             <td>
                 <code><a class='link' href='#LicenseSession_GenerateLicenseRequest_Response'>LicenseSession_GenerateLicenseRequest_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LicenseSession_GenerateLicenseRequest_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### LicenseSession_ProcessLicenseResponse_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LicenseSession_ProcessLicenseResponse_Result data-text="LicenseSession_ProcessLicenseResponse_Result"}
 *Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=129)*
+
 
 
 <table>
@@ -1643,13 +1755,15 @@ the list must not be empty.</p>
             <td>
                 <code><a class='link' href='#LicenseSession_ProcessLicenseResponse_Response'>LicenseSession_ProcessLicenseResponse_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LicenseSession_ProcessLicenseResponse_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1663,6 +1777,7 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Features.HARDWARE_CRYPTO">
             <td>HARDWARE_CRYPTO</td>
@@ -1670,11 +1785,13 @@ Type: <code>uint32</code>
             <td><p>All key management and crypto operations are performed in a hardware
 based trusted execution environment. If not set, a software
 implementation is used.</p>
+
 </td>
         </tr><tr id="Features.SECURE_OUTPUT">
             <td>SECURE_OUTPUT</td>
             <td>2</td>
             <td><p>Decrypted data can be written to hardware secure buffers.</p>
+
 </td>
         </tr></table>
 
@@ -1687,25 +1804,29 @@ implementation is used.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=11">LICENSE_INIT_DATA_TYPE_CENC</a></td>
             <td><code>cenc</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="LICENSE_INIT_DATA_TYPE_HLS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=14">LICENSE_INIT_DATA_TYPE_HLS</a></td>
             <td><code>hls</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="LICENSE_INIT_DATA_TYPE_KEYIDS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=12">LICENSE_INIT_DATA_TYPE_KEYIDS</a></td>
             <td><code>keyids</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="LICENSE_INIT_DATA_TYPE_WEBM">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=13">LICENSE_INIT_DATA_TYPE_WEBM</a></td>
             <td><code>webm</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_HDCP_VERSION_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/types.fidl;l=10">MAX_HDCP_VERSION_SIZE</a></td>
@@ -1713,7 +1834,8 @@ implementation is used.</p>
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_LICENSE_INIT_DATA_TYPE_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/types.fidl;l=9">MAX_LICENSE_INIT_DATA_TYPE_SIZE</a></td>
@@ -1721,7 +1843,8 @@ implementation is used.</p>
                     <code>100</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_SESSION_ID_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/types.fidl;l=8">MAX_SESSION_ID_SIZE</a></td>
@@ -1729,7 +1852,8 @@ implementation is used.</p>
                     <code>512</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="NO_DATA_STORE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/services.fidl;l=10">NO_DATA_STORE</a></td>
@@ -1739,6 +1863,7 @@ implementation is used.</p>
                 <td><code>uint32</code></td>
             <td><p>A sentinel value for use with <a class='link' href='#KeySystem.CreateContentDecryptionModule2'>KeySystem.CreateContentDecryptionModule2</a>
 to create a <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a> without a client data store.</p>
+
 </td>
         </tr>
     
@@ -1753,21 +1878,25 @@ to create a <a class='link' href='#ContentDecryptionModule'>ContentDecryptionMod
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/types.fidl;l=15">EncryptionScheme</a></td>
             <td>
                 <code>string</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="HdcpVersion">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/types.fidl;l=14">HdcpVersion</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_HDCP_VERSION_SIZE'>MAX_HDCP_VERSION_SIZE</a></code>]</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LicenseInitDataType">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/types.fidl;l=13">LicenseInitDataType</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_LICENSE_INIT_DATA_TYPE_SIZE'>MAX_LICENSE_INIT_DATA_TYPE_SIZE</a></code>]</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SessionId">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/types.fidl;l=12">SessionId</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_SESSION_ID_SIZE'>MAX_SESSION_ID_SIZE</a></code>]</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

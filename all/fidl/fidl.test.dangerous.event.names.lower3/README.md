@@ -5,13 +5,16 @@
 # fidl.test.dangerous.event.names.lower3
 
 
+
 ## **PROTOCOLS**
 
 ## DangerousEvents {#DangerousEvents}
 *Defined in [fidl.test.dangerous.event.names.lower3/fidl.test.dangerous.event.names.lower3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.event.names.lower3.test.fidl;l=6)*
 
 
+
 ### alignof {#DangerousEvents.alignof}
+
 
 
 
@@ -26,12 +29,14 @@
 
 
 
+
 #### Response {#DangerousEvents.asm_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### atomic_commit {#DangerousEvents.atomic_commit}
+
 
 
 
@@ -46,12 +51,14 @@
 
 
 
+
 #### Response {#DangerousEvents.become_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### break {#DangerousEvents.break}
+
 
 
 
@@ -66,12 +73,14 @@
 
 
 
+
 #### Response {#DangerousEvents.catch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### char32_t {#DangerousEvents.char32_t}
+
 
 
 
@@ -86,12 +95,14 @@
 
 
 
+
 #### Response {#DangerousEvents.co_return_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### concept {#DangerousEvents.concept}
+
 
 
 
@@ -106,12 +117,14 @@
 
 
 
+
 #### Response {#DangerousEvents.continue_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### decltype {#DangerousEvents.decltype}
+
 
 
 
@@ -126,12 +139,14 @@
 
 
 
+
 #### Response {#DangerousEvents.defer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### double {#DangerousEvents.double}
+
 
 
 
@@ -146,12 +161,14 @@
 
 
 
+
 #### Response {#DangerousEvents.empty_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### encodable {#DangerousEvents.encodable}
+
 
 
 
@@ -166,12 +183,14 @@
 
 
 
+
 #### Response {#DangerousEvents.extends_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### fallthrough {#DangerousEvents.fallthrough}
+
 
 
 
@@ -186,12 +205,14 @@
 
 
 
+
 #### Response {#DangerousEvents.finally_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### frame {#DangerousEvents.frame}
+
 
 
 
@@ -206,12 +227,14 @@
 
 
 
+
 #### Response {#DangerousEvents.futures_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### has_invalid_tag {#DangerousEvents.has_invalid_tag}
+
 
 
 
@@ -226,12 +249,14 @@
 
 
 
+
 #### Response {#DangerousEvents.implements_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### inline {#DangerousEvents.inline}
+
 
 
 
@@ -246,12 +271,14 @@
 
 
 
+
 #### Response {#DangerousEvents.int64_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### is {#DangerousEvents.is}
+
 
 
 
@@ -266,12 +293,14 @@
 
 
 
+
 #### Response {#DangerousEvents.list_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### map {#DangerousEvents.map}
+
 
 
 
@@ -286,12 +315,14 @@
 
 
 
+
 #### Response {#DangerousEvents.module_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### namespace {#DangerousEvents.namespace}
+
 
 
 
@@ -306,12 +337,14 @@
 
 
 
+
 #### Response {#DangerousEvents.noexcept_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### null {#DangerousEvents.null}
+
 
 
 
@@ -326,12 +359,14 @@
 
 
 
+
 #### Response {#DangerousEvents.offset_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### operator {#DangerousEvents.operator}
+
 
 
 
@@ -346,12 +381,14 @@
 
 
 
+
 #### Response {#DangerousEvents.override_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### private {#DangerousEvents.private}
+
 
 
 
@@ -366,12 +403,14 @@
 
 
 
+
 #### Response {#DangerousEvents.pub_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### ref {#DangerousEvents.ref}
+
 
 
 
@@ -386,12 +425,14 @@
 
 
 
+
 #### Response {#DangerousEvents.result_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### rune {#DangerousEvents.rune}
+
 
 
 
@@ -406,12 +447,14 @@
 
 
 
+
 #### Response {#DangerousEvents.send_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### signed {#DangerousEvents.signed}
+
 
 
 
@@ -426,12 +469,14 @@
 
 
 
+
 #### Response {#DangerousEvents.static_assert_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### struct {#DangerousEvents.struct}
+
 
 
 
@@ -446,12 +491,14 @@
 
 
 
+
 #### Response {#DangerousEvents.synchronized_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### throw {#DangerousEvents.throw}
+
 
 
 
@@ -466,12 +513,14 @@
 
 
 
+
 #### Response {#DangerousEvents.type_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### typeof {#DangerousEvents.typeof}
+
 
 
 
@@ -486,12 +535,14 @@
 
 
 
+
 #### Response {#DangerousEvents.uint8_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### unknown_data {#DangerousEvents.unknown_data}
+
 
 
 
@@ -506,12 +557,14 @@
 
 
 
+
 #### Response {#DangerousEvents.use_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### value_union {#DangerousEvents.value_union}
+
 
 
 
@@ -526,12 +579,14 @@
 
 
 
+
 #### Response {#DangerousEvents.virtual_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### where {#DangerousEvents.where}
+
 
 
 
@@ -546,12 +601,14 @@
 
 
 
+
 #### Response {#DangerousEvents.xor_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### zx {#DangerousEvents.zx}
+
 
 
 

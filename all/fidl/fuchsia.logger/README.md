@@ -5,6 +5,7 @@
 # fuchsia.logger
 
 
+
 ## **PROTOCOLS**
 
 ## Log {#Log}
@@ -12,8 +13,10 @@
 
 <p>Interface for LogListenerSafe to register to listen to logs.</p>
 
+
 ### DumpLogs {#Log.DumpLogs}
 
+<p><b>DEPRECATED </b></p>
 
 #### Request {#Log.DumpLogs_Request}
 <table>
@@ -37,6 +40,7 @@
 <p>Dumps all cached logs by calling LogMany() followed by Done() on <code>log_listener</code>.
 A null <code>options</code> indicates no filtering is requested.</p>
 
+
 #### Request {#Log.DumpLogsSafe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -56,6 +60,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 ### Listen {#Log.Listen}
 
+<p><b>DEPRECATED </b></p>
 
 #### Request {#Log.Listen_Request}
 <table>
@@ -80,6 +85,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 message.
 A null <code>options</code> indicates no filtering is requested.</p>
 
+
 #### Request {#Log.ListenSafe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -101,6 +107,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 <p>Listens to new log entries by calling Log() on <code>log_listener</code>.
 A null <code>options</code> indicates no filtering is requested.</p>
+
 
 #### Request {#Log.ListenSafeWithSelectors_Request}
 <table>
@@ -128,8 +135,10 @@ A null <code>options</code> indicates no filtering is requested.</p>
 *Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=194)*
 
 <p>Included temporarily for backwards compatiblity. Use <code>LogListenerSafe</code>.</p>
+<p><b>DEPRECATED </b></p>
 
 ### Done {#LogListener.Done}
+
 
 
 #### Request {#LogListener.Done_Request}
@@ -140,6 +149,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ### Log {#LogListener.Log}
+
 
 
 #### Request {#LogListener.Log_Request}
@@ -155,6 +165,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ### LogMany {#LogListener.LogMany}
+
 
 
 #### Request {#LogListener.LogMany_Request}
@@ -174,9 +185,11 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 <p>A listener who will notify the <code>Log</code> of the receipt of each message.</p>
 
+
 ### Done {#LogListenerSafe.Done}
 
 <p>Called when this listener was passed to <code>DumpLogsSafe()</code> and all cached logs have been sent.</p>
+
 
 #### Request {#LogListenerSafe.Done_Request}
 <table>
@@ -190,6 +203,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 <p>Called for single messages.</p>
 <p>The return value is used for flow control, and implementers should acknowledge receipt of
 each message in order to continue receiving future messages.</p>
+
 
 #### Request {#LogListenerSafe.Log_Request}
 <table>
@@ -214,6 +228,7 @@ each message in order to continue receiving future messages.</p>
 <p>The return value is used for flow control, and implementers should acknowledge receipt of
 each batch in order to continue receiving future messages.</p>
 
+
 #### Request {#LogListenerSafe.LogMany_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -235,11 +250,13 @@ each batch in order to continue receiving future messages.</p>
 
 <p>Drains a program's logs.</p>
 
+
 ### Connect {#LogSink.Connect}
 
 <p>Send this socket to be drained.</p>
 <p>See //zircon/system/ulib/syslog/include/lib/syslog/wire_format.h for what is expected to be
 received over the socket.</p>
+
 
 #### Request {#LogSink.Connect_Request}
 <table>
@@ -259,6 +276,7 @@ received over the socket.</p>
 <p>See //docs/reference/diagnostics/logs/encoding.md for what is expected to be recieved over
 the socket.</p>
 
+
 #### Request {#LogSink.ConnectStructured_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -274,6 +292,7 @@ the socket.</p>
 ### OnInterestChanged {#LogSink.OnInterestChanged}
 
 <p>Use OnRegisterInterest instead.</p>
+<p><b>DEPRECATED </b></p>
 
 
 
@@ -297,6 +316,7 @@ conveyed, clients should emit messages based on their default
 
 
 
+
 #### Response {#LogSink.OnRegisterInterest_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -316,34 +336,39 @@ conveyed, clients should emit messages based on their default
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LogFilterOptions.filter_by_pid">
             <td><code>filter_by_pid</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="LogFilterOptions.pid">
             <td><code>pid</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="LogFilterOptions.filter_by_tid">
             <td><code>filter_by_tid</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="LogFilterOptions.tid">
             <td><code>tid</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="LogFilterOptions.verbosity">
             <td><code>verbosity</code></td>
@@ -352,6 +377,7 @@ conveyed, clients should emit messages based on their default
             </td>
             <td><p>If more than zero, logs would be filtered based on verbosity and
 <code>min_severity</code> would be ignored.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="LogFilterOptions.min_severity">
@@ -360,6 +386,7 @@ conveyed, clients should emit messages based on their default
                 <code><a class='link' href='#LogLevelFilter'>LogLevelFilter</a></code>
             </td>
             <td><p>Severity used as threshold to determine logging level.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="LogFilterOptions.tags">
@@ -372,6 +399,7 @@ tag.  If empty, messages will not be filtered by tag.
 Passed tags should not be more than <code>MAX_TAG_LEN_BYTES</code> bytes in length
 and max tags can be <code>MAX_TAGS</code>.
 Listener would be discarded if the limit is not followed.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -384,20 +412,23 @@ Listener would be discarded if the limit is not followed.</p>
 specified via a ComponentSelector.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LogInterestSelector.selector">
             <td><code>selector</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#ComponentSelector'>ComponentSelector</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="LogInterestSelector.interest">
             <td><code>interest</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#Interest'>Interest</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -407,20 +438,23 @@ specified via a ComponentSelector.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LogMessage.pid">
             <td><code>pid</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="LogMessage.tid">
             <td><code>tid</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="LogMessage.time">
             <td><code>time</code></td>
@@ -428,6 +462,7 @@ specified via a ComponentSelector.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>https://fuchsia.dev/fuchsia-src/reference/syscalls/clock_get_monotonic.md</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="LogMessage.severity">
@@ -435,7 +470,8 @@ specified via a ComponentSelector.</p>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="LogMessage.dropped_logs">
             <td><code>dropped_logs</code></td>
@@ -445,6 +481,7 @@ specified via a ComponentSelector.</p>
             <td><p>See //zircon/system/ulib/syslog/include/lib/syslog/wire_format.h. As messages
 can be served out of order, this should only be logged if more than last
 count.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="LogMessage.tags">
@@ -452,14 +489,16 @@ count.</p>
             <td>
                 <code>vector&lt;string&gt;[5]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="LogMessage.msg">
             <td><code>msg</code></td>
             <td>
                 <code>string[32768]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -480,59 +519,73 @@ greater than the threshold being included in the
 printable logs.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LogLevelFilter.DEPRECATED_NONE">
             <td><code>DEPRECATED_NONE</code></td>
             <td><code>-1</code></td>
-            <td></td>
+            <td><p><b>DEPRECATED </b>- Use NONE instead</p>
+</td>
         </tr><tr id="LogLevelFilter.DEPRECATED_INFO">
             <td><code>DEPRECATED_INFO</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td><p><b>DEPRECATED </b>- Use INFO instead</p>
+</td>
         </tr><tr id="LogLevelFilter.DEPRECATED_WARN">
             <td><code>DEPRECATED_WARN</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td><p><b>DEPRECATED </b>- Use WARN instead</p>
+</td>
         </tr><tr id="LogLevelFilter.DEPRECATED_ERROR">
             <td><code>DEPRECATED_ERROR</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td><p><b>DEPRECATED </b>- Use ERROR instead</p>
+</td>
         </tr><tr id="LogLevelFilter.DEPRECATED_FATAL">
             <td><code>DEPRECATED_FATAL</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td><p><b>DEPRECATED </b>- Use FATAL instead</p>
+</td>
         </tr><tr id="LogLevelFilter.ALL">
             <td><code>ALL</code></td>
             <td><code>-127</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LogLevelFilter.TRACE">
             <td><code>TRACE</code></td>
             <td><code>16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LogLevelFilter.DEBUG">
             <td><code>DEBUG</code></td>
             <td><code>32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LogLevelFilter.INFO">
             <td><code>INFO</code></td>
             <td><code>48</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LogLevelFilter.WARN">
             <td><code>WARN</code></td>
             <td><code>64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LogLevelFilter.ERROR">
             <td><code>ERROR</code></td>
             <td><code>80</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LogLevelFilter.FATAL">
             <td><code>FATAL</code></td>
             <td><code>96</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LogLevelFilter.NONE">
             <td><code>NONE</code></td>
             <td><code>127</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -553,6 +606,7 @@ printable logs.</p>
             <td><p>A placeholder tag which indicates to a <code>LogSink</code> that the tag should be replaced with
 the actual name of the logging component. If that name is unavailable, <code>LogSink</code>
 implementations should replace this value with <code>UNKNOWN</code>.</p>
+
 </td>
         </tr>
     <tr id="LOG_LEVEL_DEFAULT">
@@ -562,6 +616,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>Default log level used to initialize loggers.</p>
+
 </td>
         </tr>
     <tr id="LOG_SEVERITY_MAX_STEP">
@@ -571,6 +626,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>Maximum available log severity.</p>
+
 </td>
         </tr>
     <tr id="LOG_SEVERITY_STEP_SIZE">
@@ -580,6 +636,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>The interval between discrete log severity levels</p>
+
 </td>
         </tr>
     <tr id="LOG_VERBOSITY_STEP_SIZE">
@@ -589,6 +646,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>The interval between discrete log verbosity levels</p>
+
 </td>
         </tr>
     <tr id="MAX_DATAGRAM_LEN_BYTES">
@@ -598,6 +656,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Max byte size for message payload.</p>
+
 </td>
         </tr>
     <tr id="MAX_LOG_MANY_SIZE_BYTES">
@@ -607,6 +666,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>Max log bytes per call to a listener.</p>
+
 </td>
         </tr>
     <tr id="MAX_LOG_SELECTORS">
@@ -616,6 +676,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>Max number of LogInterestSelectors that can be specified via a listener.</p>
+
 </td>
         </tr>
     <tr id="MAX_TAGS">
@@ -625,6 +686,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>Max number of tags that can be passed to filter by listener.</p>
+
 </td>
         </tr>
     <tr id="MAX_TAGS_PER_LOG_MESSAGE">
@@ -634,6 +696,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>Max tags that will be attached to a LogMessage.</p>
+
 </td>
         </tr>
     <tr id="MAX_TAG_LEN_BYTES">
@@ -643,6 +706,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>Max tag length that can be passed to filter by listener.</p>
+
 </td>
         </tr>
     

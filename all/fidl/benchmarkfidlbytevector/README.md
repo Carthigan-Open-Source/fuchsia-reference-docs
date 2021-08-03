@@ -5,13 +5,16 @@
 # benchmarkfidlbytevector
 
 
+
 ## **PROTOCOLS**
 
 ## ByteVectorEchoCall {#ByteVectorEchoCall}
 *Defined in [benchmarkfidlbytevector/benchmarkfidlbytevector_byte_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytevector_byte_vector.test.fidl;l=16)*
 
 
+
 ### Echo {#ByteVectorEchoCall.Echo}
+
 
 
 #### Request {#ByteVectorEchoCall.Echo_Request}
@@ -39,7 +42,9 @@
 *Defined in [benchmarkfidlbytevector/benchmarkfidlbytevector_byte_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytevector_byte_vector.test.fidl;l=10)*
 
 
+
 ### Send {#ByteVectorEventProtocol.Send}
+
 
 
 
@@ -63,13 +68,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ByteVector.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

@@ -5,6 +5,7 @@
 # fidl.test.llcpp.controlflow
 
 
+
 ## **PROTOCOLS**
 
 ## ControlFlow {#ControlFlow}
@@ -12,12 +13,14 @@
 
 <p>Interface for testing shutdown/epitaphs etc.</p>
 
+
 ### MustSendAccessDeniedEpitaph {#ControlFlow.MustSendAccessDeniedEpitaph}
 
 <p>Despite the fact that a reply was defined in the method signature,
 Calling this method generates no reply and a epitaph with error set to
 <code>ZX_ERR_ACCESS_DENIED</code>. The channel will then be closed.
 This tests sending an epitaph from a normal (two-way) method call handler.</p>
+
 
 #### Request {#ControlFlow.MustSendAccessDeniedEpitaph_Request}
 <table>
@@ -41,6 +44,7 @@ This tests sending an epitaph from a normal (two-way) method call handler.</p>
 <code>ZX_ERR_ACCESS_DENIED</code>. The channel will then be closed.
 This tests sending an epitaph from the one-way method call handler.</p>
 
+
 #### Request {#ControlFlow.NoReplyMustSendAccessDeniedEpitaph_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -52,6 +56,7 @@ This tests sending an epitaph from the one-way method call handler.</p>
 
 <p>Shutdown the server without a reply.
 The server should unbind the channel from the dispatch loop, closing it.</p>
+
 
 #### Request {#ControlFlow.Shutdown_Request}
 <table>

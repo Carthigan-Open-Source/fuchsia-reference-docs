@@ -5,6 +5,7 @@
 # fuchsia.fshost
 
 
+
 ## **PROTOCOLS**
 
 ## Admin {#Admin}
@@ -12,11 +13,13 @@
 
 <p>Manages fshost lifecycle</p>
 
+
 ### Shutdown {#Admin.Shutdown}
 
 <p>Causes fshost to unmount all filesystems and exit. Fshost has
 successfully unmounted all filesystems when this function returns, and
 exits immediately after writing the response to this function.</p>
+
 
 #### Request {#Admin.Shutdown_Request}
 <table>
@@ -34,11 +37,13 @@ exits immediately after writing the response to this function.</p>
 
 <p>Manages the block watcher.</p>
 
+
 ### Pause {#BlockWatcher.Pause}
 
 <p>Pauses the block watcher. This causes the block watcher to drop all
 new block device events.
 Returns ZX_ERR_UNAVAILABLE if the watcher has been paused too many times.</p>
+
 
 #### Request {#BlockWatcher.Pause_Request}
 <table>
@@ -61,6 +66,7 @@ Returns ZX_ERR_UNAVAILABLE if the watcher has been paused too many times.</p>
 <p>Resumes the block watcher. The block watcher won't resume until every
 Pause() call has had a corresponding Resume().
 Returns ZX_ERR_BAD_STATE if the watcher isn't paused.</p>
+
 
 #### Request {#BlockWatcher.Resume_Request}
 <table>

@@ -7,12 +7,14 @@
 
 
 
+
 ## **STRUCTS**
 
 ### DeadlineId  {#DeadlineId data-text="DeadlineId"}
 *Defined in [fuchsia.testing.deadline/deadline.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/named-timer/deadline.fidl;l=9)*
 
 <p>An identifier for a specific deadline.</p>
+
 
 
 <table>
@@ -22,6 +24,7 @@
                 <code>string[256]</code>
             </td>
             <td><p>A string indicating which component registered a deadline.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="DeadlineId.code">
@@ -30,6 +33,7 @@
                 <code>string[256]</code>
             </td>
             <td><p>A string indicating the specific deadline reached.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -54,7 +58,8 @@
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

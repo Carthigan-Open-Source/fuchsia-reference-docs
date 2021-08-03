@@ -7,10 +7,12 @@
 
 
 
+
 ## **STRUCTS**
 
 ### One [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#One data-text="One"}
 *Defined in [banjo.examples.order4/order4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order4.test.fidl;l=8)*
+
 
 
 
@@ -20,7 +22,8 @@
             <td>
                 <code>vector&lt;handle&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -30,13 +33,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Two.two_handle">
             <td><code>two_handle</code></td>
             <td>
                 <code>handle[1]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

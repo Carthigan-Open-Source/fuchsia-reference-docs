@@ -5,6 +5,7 @@
 # fuchsia.examples.intl.wisdom
 
 
+
 ## **PROTOCOLS**
 
 ## IntlWisdomServer {#IntlWisdomServer}
@@ -13,6 +14,7 @@
 <p>Interface for a service that, given a <code>fuchsia.intl.Profile</code> and some basic parameters, can
 provide pithy strings of wisdom to demonstrate the use of <code>Profile</code>.</p>
 
+
 ### AskForWisdom {#IntlWisdomServer.AskForWisdom}
 
 <p>Asks for a wisdom string.</p>
@@ -20,6 +22,7 @@ provide pithy strings of wisdom to demonstrate the use of <code>Profile</code>.<
 intl_profile: Provides the i18n context for the request
 timestamp_ms: Timestamp in milliseconds since the epoch. Used as an input for the wisdom
 text.</p>
+
 
 #### Request {#IntlWisdomServer.AskForWisdom_Request}
 <table>

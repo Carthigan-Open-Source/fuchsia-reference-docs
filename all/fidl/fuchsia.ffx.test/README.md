@@ -5,15 +5,18 @@
 # fuchsia.ffx.test
 
 
+
 ## **PROTOCOLS**
 
 ## Counter {#Counter}
 *Defined in [fuchsia.ffx.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/ffx/lib/services/fidl/test.fidl;l=13)*
 
 
+
 ### AddOne {#Counter.AddOne}
 
 <p>Adds one to the internal state.</p>
+
 
 #### Request {#Counter.AddOne_Request}
 <table>
@@ -29,6 +32,7 @@
 ### GetCount {#Counter.GetCount}
 
 <p>Gets the internal state.</p>
+
 
 #### Request {#Counter.GetCount_Request}
 <table>
@@ -50,9 +54,11 @@
 *Defined in [fuchsia.ffx.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/ffx/lib/services/fidl/test.fidl;l=7)*
 
 
+
 ### DoNoop {#Noop.DoNoop}
 
 <p>Does a noop.</p>
+
 
 #### Request {#Noop.DoNoop_Request}
 <table>

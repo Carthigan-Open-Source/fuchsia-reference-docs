@@ -5,6 +5,7 @@
 # fuchsia.hardware.ethertap
 
 
+
 ## **PROTOCOLS**
 
 ## TapControl {#TapControl}
@@ -12,12 +13,14 @@
 
 <p>Ethertap driver interface.</p>
 
+
 ### OpenDevice {#TapControl.OpenDevice}
 
 <p>Opens a named device with given <code>name</code> and <code>config</code>.
 <code>name</code> is only used for debugging purposes.
 If <code>config</code> is not valid or the tap device could not be created, an error status is returned
 and no <code>device</code> is created.</p>
+
 
 #### Request {#TapControl.OpenDevice_Request}
 <table>
@@ -57,9 +60,11 @@ and no <code>device</code> is created.</p>
 channel over which this protocol is served, closing a <code>TapDevice</code> channel will trigger the
 destruction and deallocation of the underlying tap device.</p>
 
+
 ### OnFrame {#TapDevice.OnFrame}
 
 <p>Triggered when data is sent on this tap device.</p>
+
 
 
 
@@ -77,6 +82,7 @@ destruction and deallocation of the underlying tap device.</p>
 
 <p>If <code>OPT_REPORT_PARAM</code> is set on <code>options</code>, calls to EthernetImplcSetParam will be routed to
 this event, containing the set parameters request arguments.</p>
+
 
 
 
@@ -104,6 +110,7 @@ this event, containing the set parameters request arguments.</p>
 
 <p>Sets online status of ethertap device.</p>
 
+
 #### Request {#TapDevice.SetOnline_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -119,6 +126,7 @@ this event, containing the set parameters request arguments.</p>
 ### WriteFrame {#TapDevice.WriteFrame}
 
 <p>Writes data to the tap device. If device is offline, data will just be discarded.</p>
+
 
 #### Request {#TapDevice.WriteFrame_Request}
 <table>
@@ -142,6 +150,7 @@ this event, containing the set parameters request arguments.</p>
 <p>Configuration of an ethertap device.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Config.options">
             <td><code>options</code></td>
@@ -149,6 +158,7 @@ this event, containing the set parameters request arguments.</p>
                 <code>uint32</code>
             </td>
             <td><p>Ethertap options, a bit mask of OPT_* constants.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Config.features">
@@ -157,6 +167,7 @@ this event, containing the set parameters request arguments.</p>
                 <code>uint32</code>
             </td>
             <td><p>Features that will be reported to Ethernet protocol.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Config.mtu">
@@ -166,6 +177,7 @@ this event, containing the set parameters request arguments.</p>
             </td>
             <td><p>Ethertap device mtu. If a value greater than <code>MAX_MTU</code> is provided, creating an ethertap
 device will fail.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Config.mac">
@@ -174,6 +186,7 @@ device will fail.</p>
                 <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#MacAddress'>MacAddress</a></code>
             </td>
             <td><p>MAC address to report.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -199,6 +212,7 @@ device will fail.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum MTU supported by ethertap driver.</p>
+
 </td>
         </tr>
     <tr id="MAX_NAME_LENGTH">
@@ -208,6 +222,7 @@ device will fail.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum length of tap device name.</p>
+
 </td>
         </tr>
     <tr id="MAX_PARAM_DATA">
@@ -217,6 +232,7 @@ device will fail.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum size of trailing data on params report.</p>
+
 </td>
         </tr>
     <tr id="OPT_ONLINE">
@@ -226,6 +242,7 @@ device will fail.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Starts ethertap device with link online.</p>
+
 </td>
         </tr>
     <tr id="OPT_REPORT_PARAM">
@@ -237,6 +254,7 @@ device will fail.</p>
             <td><p>Report EthernetImplSetParam() over EthertapController, and return success from
 EthernetImplSetParam().  If this option is not set, EthernetImplSetParam() will return
 <code>ZX_ERR_NOT_SUPPORTED</code>.</p>
+
 </td>
         </tr>
     <tr id="OPT_TRACE">
@@ -246,6 +264,7 @@ EthernetImplSetParam().  If this option is not set, EthernetImplSetParam() will 
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Enables tracing of the ethertap device itself.</p>
+
 </td>
         </tr>
     <tr id="OPT_TRACE_PACKETS">
@@ -255,6 +274,7 @@ EthernetImplSetParam().  If this option is not set, EthernetImplSetParam() will 
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Enables tracing of individual packets.</p>
+
 </td>
         </tr>
     

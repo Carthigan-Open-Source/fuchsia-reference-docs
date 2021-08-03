@@ -16,12 +16,14 @@ project. Then you log Events as they occur, using the Log*() methods on it.</p>
 <p>The default implementation of this service in Fuchsia is Cobalt. For more
 details on how to use these interfaces with Cobalt, see README.md.</p>
 
+
 ## **PROTOCOLS**
 
 ## MetricEventLogger {#MetricEventLogger}
 *Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=90)*
 
 <p>A logger for events that are associated with one project's metrics.</p>
+
 
 ### LogCustomEvent {#MetricEventLogger.LogCustomEvent}
 
@@ -30,6 +32,7 @@ details on how to use these interfaces with Cobalt, see README.md.</p>
 <p><code>event_values</code> The values for the custom Event. There must be one value
 for each dimension of the metric and the types of the values must
 be consistent with the dimensions declared in the metric definition.</p>
+
 
 #### Request {#MetricEventLogger.LogCustomEvent_Request}
 <table>
@@ -65,6 +68,7 @@ be consistent with the dimensions declared in the metric definition.</p>
 <p><code>event_codes</code> Ordered list of parameters, one for each of the metric's
 dimensions. Integer values with the same event codes are aggregated
 based on these parameters.</p>
+
 
 #### Request {#MetricEventLogger.LogInteger_Request}
 <table>
@@ -106,6 +110,7 @@ based on these parameters.</p>
 dimensions. Histograms with the same event codes are aggregated together
 based on these parameters.</p>
 
+
 #### Request {#MetricEventLogger.LogIntegerHistogram_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -142,6 +147,7 @@ based on these parameters.</p>
 <p>Bulk logging method, equivalent to making many of the above Log*() calls
 at once.</p>
 
+
 #### Request {#MetricEventLogger.LogMetricEvents_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -172,6 +178,7 @@ be positive as a value of 0 is ignored.</p>
 <p><code>event_codes</code> Ordered list of parameters, one for each of the metric's
 dimensions. Occurrence counts with the same event codes are aggregated
 based on these parameters.</p>
+
 
 #### Request {#MetricEventLogger.LogOccurrence_Request}
 <table>
@@ -213,6 +220,7 @@ based on these parameters.</p>
 dimensions. Counts of logged strings are aggregated separately based on
 these parameters.</p>
 
+
 #### Request {#MetricEventLogger.LogString_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -249,9 +257,11 @@ these parameters.</p>
 
 <p>A factory that is used to create a MetricEventLogger for a specific project.</p>
 
+
 ### CreateMetricEventLogger {#MetricEventLoggerFactory.CreateMetricEventLogger}
 
 <p>Create a MetricEventLogger for the project specified by <code>project_spec</code>.</p>
+
 
 #### Request {#MetricEventLoggerFactory.CreateMetricEventLogger_Request}
 <table>
@@ -289,6 +299,7 @@ these parameters.</p>
 <p>A value for a custom event. This is used by the method LogCustomEvent().</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CustomEventValue.dimension_name">
             <td><code>dimension_name</code></td>
@@ -296,6 +307,7 @@ these parameters.</p>
                 <code>string</code>
             </td>
             <td><p>The name of the metric's dimension this value is for.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="CustomEventValue.value">
@@ -304,6 +316,7 @@ these parameters.</p>
                 <code><a class='link' href='#Value'>Value</a></code>
             </td>
             <td><p>The value for that dimension.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -315,6 +328,7 @@ these parameters.</p>
 <p>One bucket of a histogram, used by the method LogIntegerHistogram.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HistogramBucket.index">
             <td><code>index</code></td>
@@ -324,6 +338,7 @@ these parameters.</p>
             <td><p>The index of the bucket. The metric includes a specification
 of a sequence of N+1 integer-range buckets that are indexed from
 0, the underflow bucket, to N, the overflow bucket.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="HistogramBucket.count">
@@ -332,6 +347,7 @@ of a sequence of N+1 integer-range buckets that are indexed from
                 <code>uint64</code>
             </td>
             <td><p>The number of values in that bucket.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -343,6 +359,7 @@ of a sequence of N+1 integer-range buckets that are indexed from
 <p>A specification of an event that occurred to be passed to LogMetricEvents().</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MetricEvent.metric_id">
             <td><code>metric_id</code></td>
@@ -350,6 +367,7 @@ of a sequence of N+1 integer-range buckets that are indexed from
                 <code>uint32</code>
             </td>
             <td><p>ID of the metric being logged.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="MetricEvent.event_codes">
@@ -359,6 +377,7 @@ of a sequence of N+1 integer-range buckets that are indexed from
             </td>
             <td><p><code>event_codes</code> Ordered list of parameters, one for each of the metric's
 dimensions.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="MetricEvent.payload">
@@ -367,6 +386,7 @@ dimensions.</p>
                 <code><a class='link' href='#MetricEventPayload'>MetricEventPayload</a></code>
             </td>
             <td><p>The metric-type-specific data for the event being logged.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -384,36 +404,43 @@ Type: <code>int32</code>
 <p>Response codes for MetricEventLogger operations.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Status.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Status.INVALID_ARGUMENTS">
             <td><code>INVALID_ARGUMENTS</code></td>
             <td><code>1</code></td>
             <td><p>For example, the supplied metric id is invalid.</p>
+
 </td>
         </tr><tr id="Status.EVENT_TOO_BIG">
             <td><code>EVENT_TOO_BIG</code></td>
             <td><code>2</code></td>
             <td><p>An attempt was made to log an Event whose serialized size exceeds
 MAX_BYTES_PER_EVENT.</p>
+
 </td>
         </tr><tr id="Status.BUFFER_FULL">
             <td><code>BUFFER_FULL</code></td>
             <td><code>3</code></td>
             <td><p>The logger's local buffer is temporarily full and cannot handle any more
 Events at this time. Try again later. This condition should be rare.</p>
+
 </td>
         </tr><tr id="Status.SHUT_DOWN">
             <td><code>SHUT_DOWN</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Status.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>-1</code></td>
             <td><p>Catch-all for unexpected errors.</p>
+
 </td>
         </tr></table>
 
@@ -429,6 +456,7 @@ Events at this time. Try again later. This condition should be rare.</p>
 <p>A specification identifying a project to log events for.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ProjectSpec.customer_id">
@@ -439,6 +467,7 @@ Events at this time. Try again later. This condition should be rare.</p>
             </td>
             <td><p>The customer ID. If omitted (i.e. set to 0) then it defaults to the
 customer ID for the default &quot;fuchsia&quot; customer.</p>
+
 </td>
         </tr><tr id="ProjectSpec.project_id">
             <td>2</td>
@@ -447,6 +476,7 @@ customer ID for the default &quot;fuchsia&quot; customer.</p>
                 <code>uint32</code>
             </td>
             <td><p>The ID of the project.</p>
+
 </td>
         </tr></table>
 
@@ -459,6 +489,7 @@ customer ID for the default &quot;fuchsia&quot; customer.</p>
 
 <p>The variadic part of a MetricEvent.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MetricEventPayload.count">
             <td><code>count</code></td>
@@ -466,6 +497,7 @@ customer ID for the default &quot;fuchsia&quot; customer.</p>
                 <code>uint64</code>
             </td>
             <td><p>The number of times the event has occurred, see LogOccurrence().</p>
+
 </td>
         </tr><tr id="MetricEventPayload.integer_value">
             <td><code>integer_value</code></td>
@@ -473,6 +505,7 @@ customer ID for the default &quot;fuchsia&quot; customer.</p>
                 <code>int64</code>
             </td>
             <td><p>The integer measured, see LogInteger().</p>
+
 </td>
         </tr><tr id="MetricEventPayload.histogram">
             <td><code>histogram</code></td>
@@ -481,6 +514,7 @@ customer ID for the default &quot;fuchsia&quot; customer.</p>
             </td>
             <td><p>The collection of approximate integer measurements, see
 LogIntegerHistogram().</p>
+
 </td>
         </tr><tr id="MetricEventPayload.string_value">
             <td><code>string_value</code></td>
@@ -488,6 +522,7 @@ LogIntegerHistogram().</p>
                 <code>string[256]</code>
             </td>
             <td><p>The string to log, see LogString().</p>
+
 </td>
         </tr></table>
 
@@ -496,31 +531,36 @@ LogIntegerHistogram().</p>
 
 <p>A custom event value that may be a string, int, double, or index.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Value.string_value">
             <td><code>string_value</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.int_value">
             <td><code>int_value</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.double_value">
             <td><code>double_value</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.index_value">
             <td><code>index_value</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -537,6 +577,7 @@ LogIntegerHistogram().</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of events that may be logged in a single FIDL call.</p>
+
 </td>
         </tr>
     <tr id="MAX_BYTES_PER_EVENT">
@@ -546,6 +587,7 @@ LogIntegerHistogram().</p>
                 </td>
                 <td><code>int64</code></td>
             <td><p>The maximum size of a single Event is 100 KB.</p>
+
 </td>
         </tr>
     <tr id="MAX_HISTOGRAM_BUCKETS">
@@ -556,6 +598,7 @@ LogIntegerHistogram().</p>
                 <td><code>uint32</code></td>
             <td><p>This is intended as a reasonable maximum number of histogram buckets per
 event.</p>
+
 </td>
         </tr>
     <tr id="MAX_METRIC_DIMENSIONS">
@@ -565,6 +608,7 @@ event.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of event codes that can be associated with a single event.</p>
+
 </td>
         </tr>
     <tr id="MAX_STRING_EVENT_SIZE">
@@ -574,6 +618,7 @@ event.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>String events should not be longer than this.</p>
+
 </td>
         </tr>
     
@@ -591,6 +636,7 @@ event.</p>
             <td><p>A vector of event codes. When used in one of the Log*() calls below,
 there must be one event code for each dimension of the metric whose
 metric_id is supplied, or else the call will return INVALID_ARGUMENTS.</p>
+
 </td>
         </tr><tr id="integer_histogram">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=87">integer_histogram</a></td>
@@ -598,6 +644,7 @@ metric_id is supplied, or else the call will return INVALID_ARGUMENTS.</p>
                 <code>vector</code>[<code><a class='link' href='#MAX_HISTOGRAM_BUCKETS'>MAX_HISTOGRAM_BUCKETS</a></code>]</td>
             <td><p>A histogram that assigns a count to each of several integer ranges.
 The order of the vector is immaterial.</p>
+
 </td>
         </tr></table>
 

@@ -5,13 +5,16 @@
 # llcpptest.dispatcher.handle.ownership.test
 
 
+
 ## **PROTOCOLS**
 
 ## Protocol {#Protocol}
 *Defined in [llcpptest.dispatcher.handle.ownership.test/dispatcher_handle_ownership.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/dispatcher_handle_ownership.test.fidl;l=12)*
 
 
+
 ### GetResource {#Protocol.GetResource}
+
 
 
 #### Request {#Protocol.GetResource_Request}
@@ -35,6 +38,7 @@
 
 
 
+
 #### Response {#Protocol.ResourceEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -46,6 +50,7 @@
         </tr></table>
 
 ### SendResource {#Protocol.SendResource}
+
 
 
 #### Request {#Protocol.SendResource_Request}
@@ -77,6 +82,7 @@
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Resource.handle">
@@ -85,7 +91,8 @@
             <td>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

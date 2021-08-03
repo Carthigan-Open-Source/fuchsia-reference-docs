@@ -5,13 +5,16 @@
 # bindingstest
 
 
+
 ## **PROTOCOLS**
 
 ## Test1 {#Test1}
 *Defined in [bindingstest/test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/component/test.test.fidl;l=8)*
 
 
+
 ### Echo {#Test1.Echo}
+
 
 
 #### Request {#Test1.Echo_Request}
@@ -38,6 +41,7 @@
 ### EchoHandleRights {#Test1.EchoHandleRights}
 
 
+
 #### Request {#Test1.EchoHandleRights_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -62,6 +66,7 @@
 ### EmptyResponse {#Test1.EmptyResponse}
 
 
+
 #### Request {#Test1.EmptyResponse_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -76,6 +81,7 @@
 ### NoResponse {#Test1.NoResponse}
 
 
+
 #### Request {#Test1.NoResponse_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -84,6 +90,7 @@
 
 
 ### Surprise {#Test1.Surprise}
+
 
 
 
@@ -99,6 +106,7 @@
         </tr></table>
 
 ### TooManyBytesInResponse {#Test1.TooManyBytesInResponse}
+
 
 
 #### Request {#Test1.TooManyBytesInResponse_Request}
@@ -118,6 +126,7 @@
         </tr></table>
 
 ### TooManyHandlesInResponse {#Test1.TooManyHandlesInResponse}
+
 
 
 #### Request {#Test1.TooManyHandlesInResponse_Request}

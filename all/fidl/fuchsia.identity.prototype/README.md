@@ -5,6 +5,7 @@
 # fuchsia.identity.prototype
 
 
+
 ## **PROTOCOLS**
 
 ## PrototypeAccountTransferControl {#PrototypeAccountTransferControl}
@@ -17,6 +18,7 @@ AccountManager interface.  This interface is intended only for use by
 development tools to manually initiate an account transfer, and should
 generally not be used.</p>
 
+
 ### TransferAccount {#PrototypeAccountTransferControl.TransferAccount}
 
 <p>Provisions an account on the current device onto another device.</p>
@@ -28,6 +30,7 @@ device</p>
 <p>Returns successfully if the account is provisioned on the remote device
 successfully.  Fails with an UNSUPPORTED_OPERATION error if the account
 is already present on the remote device.</p>
+
 
 #### Request {#PrototypeAccountTransferControl.TransferAccount_Request}
 <table>
@@ -69,6 +72,7 @@ is already present on the remote device.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -85,19 +89,22 @@ is already present on the remote device.</p>
 *Defined in [fuchsia.identity.prototype/account_transfer_prototype.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer_prototype.fidl;l=35)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PrototypeAccountTransferControl_TransferAccount_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PrototypeAccountTransferControl_TransferAccount_Response'>PrototypeAccountTransferControl_TransferAccount_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PrototypeAccountTransferControl_TransferAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

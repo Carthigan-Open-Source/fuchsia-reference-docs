@@ -5,6 +5,7 @@
 # fuchsia.feedback.internal
 
 
+
 ## **PROTOCOLS**
 
 ## CrashReportsDirectoryMigrator {#CrashReportsDirectoryMigrator}
@@ -12,7 +13,9 @@
 
 <p>Protocol for getting handles to &quot;/data&quot; and &quot;/cache&quot; of crash_reports.cmx.</p>
 
+
 ### GetDirectories {#CrashReportsDirectoryMigrator.GetDirectories}
+
 
 
 #### Request {#CrashReportsDirectoryMigrator.GetDirectories_Request}
@@ -51,7 +54,9 @@ single component and isn't served by any component. The below protocols offer di
 interfaces for each of the Feedback components. This should not be used for any other purposes
 and will be deleted after the merge has completed.</p>
 
+
 ### GetDirectories {#DirectoryMigrator.GetDirectories}
+
 
 
 #### Request {#DirectoryMigrator.GetDirectories_Request}
@@ -80,7 +85,9 @@ and will be deleted after the merge has completed.</p>
 
 <p>Protocol for getting handles to &quot;/data&quot; and &quot;/cache&quot; of feedback_data.cmx.</p>
 
+
 ### GetDirectories {#FeedbackDataDirectoryMigrator.GetDirectories}
+
 
 
 #### Request {#FeedbackDataDirectoryMigrator.GetDirectories_Request}
@@ -109,7 +116,9 @@ and will be deleted after the merge has completed.</p>
 
 <p>Protocol for getting handles to &quot;/data&quot; and &quot;/cache&quot; of last_reboot.cm.</p>
 
+
 ### GetDirectories {#LastRebootDirectoryMigrator.GetDirectories}
+
 
 
 #### Request {#LastRebootDirectoryMigrator.GetDirectories_Request}

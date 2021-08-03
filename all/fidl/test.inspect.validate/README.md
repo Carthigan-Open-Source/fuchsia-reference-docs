@@ -10,15 +10,18 @@ the library (and report the result of commands). (After executing some
 commands, the Validator program will analyze the VMO contents for
 correctness and memory-packing efficiency.)</p>
 
+
 ## **PROTOCOLS**
 
 ## Validate {#Validate}
 *Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=247)*
 
 
+
 ### Act {#Validate.Act}
 
 <p>Modifies the contents of the VMO.</p>
+
 
 #### Request {#Validate.Act_Request}
 <table>
@@ -45,6 +48,7 @@ correctness and memory-packing efficiency.)</p>
 
 <p>Modifies the contents of a lazy node.</p>
 
+
 #### Request {#Validate.ActLazy_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -69,6 +73,7 @@ correctness and memory-packing efficiency.)</p>
 ### Initialize {#Validate.Initialize}
 
 <p>Initializes the Inspect library being tested by the puppet.</p>
+
 
 #### Request {#Validate.Initialize_Request}
 <table>
@@ -100,6 +105,7 @@ correctness and memory-packing efficiency.)</p>
 
 <p>Use instead of <code>Initialize</code> on puppets which support the Tree / Lazy method of getting VMOs.
 The root VMO can be obtained via the returned Tree protocol.</p>
+
 
 #### Request {#Validate.InitializeTree_Request}
 <table>
@@ -133,6 +139,7 @@ The root VMO can be obtained via the returned Tree protocol.</p>
 <p>Note: It is an error for more than one Validate connection to
 Publish at once. Unpublish must be called to cleanup.</p>
 
+
 #### Request {#Validate.Publish_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -152,6 +159,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 ### Unpublish {#Validate.Unpublish}
 
 <p>Instruct the puppet to unpublish any data it currently has present in out/diagnostics.</p>
+
 
 #### Request {#Validate.Unpublish_Request}
 <table>
@@ -178,20 +186,23 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddNumber.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AddNumber.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Number'>Number</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -201,27 +212,31 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayAdd.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ArrayAdd.index">
             <td><code>index</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ArrayAdd.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Number'>Number</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -231,27 +246,31 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArraySet.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ArraySet.index">
             <td><code>index</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ArraySet.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Number'>Number</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -261,27 +280,31 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArraySubtract.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ArraySubtract.index">
             <td><code>index</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ArraySubtract.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Number'>Number</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -291,41 +314,47 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateArrayProperty.parent">
             <td><code>parent</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateArrayProperty.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateArrayProperty.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateArrayProperty.slots">
             <td><code>slots</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateArrayProperty.number_type">
             <td><code>number_type</code></td>
             <td>
                 <code><a class='link' href='#NumberType'>NumberType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -336,34 +365,39 @@ Publish at once. Unpublish must be called to cleanup.</p>
 <p>Tells the puppet to create a property with the given bool value.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateBoolProperty.parent">
             <td><code>parent</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateBoolProperty.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateBoolProperty.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateBoolProperty.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -374,34 +408,39 @@ Publish at once. Unpublish must be called to cleanup.</p>
 <p>Tells the puppet to create a property with the given byte array value.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateBytesProperty.parent">
             <td><code>parent</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateBytesProperty.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateBytesProperty.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateBytesProperty.value">
             <td><code>value</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -411,55 +450,63 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateExponentialHistogram.parent">
             <td><code>parent</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateExponentialHistogram.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateExponentialHistogram.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateExponentialHistogram.floor">
             <td><code>floor</code></td>
             <td>
                 <code><a class='link' href='#Number'>Number</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateExponentialHistogram.initial_step">
             <td><code>initial_step</code></td>
             <td>
                 <code><a class='link' href='#Number'>Number</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateExponentialHistogram.step_multiplier">
             <td><code>step_multiplier</code></td>
             <td>
                 <code><a class='link' href='#Number'>Number</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateExponentialHistogram.buckets">
             <td><code>buckets</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -469,41 +516,47 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateLazyNode.parent">
             <td><code>parent</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateLazyNode.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateLazyNode.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateLazyNode.disposition">
             <td><code>disposition</code></td>
             <td>
                 <code><a class='link' href='#LinkDisposition'>LinkDisposition</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateLazyNode.actions">
             <td><code>actions</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -513,48 +566,55 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateLinearHistogram.parent">
             <td><code>parent</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateLinearHistogram.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateLinearHistogram.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateLinearHistogram.floor">
             <td><code>floor</code></td>
             <td>
                 <code><a class='link' href='#Number'>Number</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateLinearHistogram.step_size">
             <td><code>step_size</code></td>
             <td>
                 <code><a class='link' href='#Number'>Number</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateLinearHistogram.buckets">
             <td><code>buckets</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -566,27 +626,31 @@ Publish at once. Unpublish must be called to cleanup.</p>
 (the id is specified so other nodes can later be created under it).</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateNode.parent">
             <td><code>parent</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateNode.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateNode.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -597,34 +661,39 @@ Publish at once. Unpublish must be called to cleanup.</p>
 <p>Tells the puppet to create a property with the given numeric value.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateNumericProperty.parent">
             <td><code>parent</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateNumericProperty.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateNumericProperty.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateNumericProperty.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Number'>Number</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -635,34 +704,39 @@ Publish at once. Unpublish must be called to cleanup.</p>
 <p>Tells the puppet to create a property with the given string value.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateStringProperty.parent">
             <td><code>parent</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateStringProperty.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateStringProperty.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateStringProperty.value">
             <td><code>value</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -672,13 +746,15 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeleteLazyNode.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -689,13 +765,15 @@ Publish at once. Unpublish must be called to cleanup.</p>
 <p>Tells the puppet to delete the given node.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeleteNode.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -706,13 +784,15 @@ Publish at once. Unpublish must be called to cleanup.</p>
 <p>Tells the puppet to delete an existing property.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeleteProperty.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -722,20 +802,23 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Insert.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Insert.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Number'>Number</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -745,27 +828,31 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InsertMultiple.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="InsertMultiple.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Number'>Number</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="InsertMultiple.count">
             <td><code>count</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -775,20 +862,23 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetBool.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetBool.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -798,20 +888,23 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetBytes.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetBytes.value">
             <td><code>value</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -821,20 +914,23 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetNumber.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetNumber.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Number'>Number</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -844,20 +940,23 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetString.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetString.value">
             <td><code>value</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -867,20 +966,23 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SubtractNumber.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SubtractNumber.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Number'>Number</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -896,15 +998,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LinkDisposition.CHILD">
             <td><code>CHILD</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LinkDisposition.INLINE">
             <td><code>INLINE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### NumberType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#NumberType}
@@ -914,19 +1019,23 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NumberType.INT">
             <td><code>INT</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NumberType.UINT">
             <td><code>UINT</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NumberType.DOUBLE">
             <td><code>DOUBLE</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TestResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TestResult}
@@ -937,26 +1046,31 @@ Type: <code>uint32</code>
 <p>TestResult tells the result of executing an Initialize or Act command.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TestResult.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
             <td><p>The function call completed without error.</p>
+
 </td>
         </tr><tr id="TestResult.UNIMPLEMENTED">
             <td><code>UNIMPLEMENTED</code></td>
             <td><code>1</code></td>
             <td><p>The Inspect library doesn't implement a requested feature.</p>
+
 </td>
         </tr><tr id="TestResult.FAILED">
             <td><code>FAILED</code></td>
             <td><code>2</code></td>
             <td><p>The Inspect library reported a failure executing the function.</p>
+
 </td>
         </tr><tr id="TestResult.ILLEGAL">
             <td><code>ILLEGAL</code></td>
             <td><code>3</code></td>
             <td><p>The driver and/or puppet-wrapper was in an illegal state.</p>
+
 </td>
         </tr></table>
 
@@ -972,6 +1086,7 @@ Type: <code>uint32</code>
 <p>InitializationParams tells how to initialize the Inspect library.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="InitializationParams.vmoSize">
@@ -980,7 +1095,8 @@ Type: <code>uint32</code>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -992,133 +1108,155 @@ Type: <code>uint32</code>
 
 <p>Tells the puppet to do something to modify the VMO.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Action.create_node">
             <td><code>create_node</code></td>
             <td>
                 <code><a class='link' href='#CreateNode'>CreateNode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.delete_node">
             <td><code>delete_node</code></td>
             <td>
                 <code><a class='link' href='#DeleteNode'>DeleteNode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.create_numeric_property">
             <td><code>create_numeric_property</code></td>
             <td>
                 <code><a class='link' href='#CreateNumericProperty'>CreateNumericProperty</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.create_bytes_property">
             <td><code>create_bytes_property</code></td>
             <td>
                 <code><a class='link' href='#CreateBytesProperty'>CreateBytesProperty</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.create_string_property">
             <td><code>create_string_property</code></td>
             <td>
                 <code><a class='link' href='#CreateStringProperty'>CreateStringProperty</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.delete_property">
             <td><code>delete_property</code></td>
             <td>
                 <code><a class='link' href='#DeleteProperty'>DeleteProperty</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.set_number">
             <td><code>set_number</code></td>
             <td>
                 <code><a class='link' href='#SetNumber'>SetNumber</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.set_string">
             <td><code>set_string</code></td>
             <td>
                 <code><a class='link' href='#SetString'>SetString</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.set_bytes">
             <td><code>set_bytes</code></td>
             <td>
                 <code><a class='link' href='#SetBytes'>SetBytes</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.add_number">
             <td><code>add_number</code></td>
             <td>
                 <code><a class='link' href='#AddNumber'>AddNumber</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.subtract_number">
             <td><code>subtract_number</code></td>
             <td>
                 <code><a class='link' href='#SubtractNumber'>SubtractNumber</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.create_array_property">
             <td><code>create_array_property</code></td>
             <td>
                 <code><a class='link' href='#CreateArrayProperty'>CreateArrayProperty</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.array_set">
             <td><code>array_set</code></td>
             <td>
                 <code><a class='link' href='#ArraySet'>ArraySet</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.array_add">
             <td><code>array_add</code></td>
             <td>
                 <code><a class='link' href='#ArrayAdd'>ArrayAdd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.array_subtract">
             <td><code>array_subtract</code></td>
             <td>
                 <code><a class='link' href='#ArraySubtract'>ArraySubtract</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.create_linear_histogram">
             <td><code>create_linear_histogram</code></td>
             <td>
                 <code><a class='link' href='#CreateLinearHistogram'>CreateLinearHistogram</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.create_exponential_histogram">
             <td><code>create_exponential_histogram</code></td>
             <td>
                 <code><a class='link' href='#CreateExponentialHistogram'>CreateExponentialHistogram</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.insert">
             <td><code>insert</code></td>
             <td>
                 <code><a class='link' href='#Insert'>Insert</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.insert_multiple">
             <td><code>insert_multiple</code></td>
             <td>
                 <code><a class='link' href='#InsertMultiple'>InsertMultiple</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.create_bool_property">
             <td><code>create_bool_property</code></td>
             <td>
                 <code><a class='link' href='#CreateBoolProperty'>CreateBoolProperty</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Action.set_bool">
             <td><code>set_bool</code></td>
             <td>
                 <code><a class='link' href='#SetBool'>SetBool</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### LazyAction [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LazyAction data-text="LazyAction"}
@@ -1126,23 +1264,27 @@ Type: <code>uint32</code>
 
 <p>Tells the puppet to do something to modify a lazy node.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LazyAction.create_lazy_node">
             <td><code>create_lazy_node</code></td>
             <td>
                 <code><a class='link' href='#CreateLazyNode'>CreateLazyNode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LazyAction.delete_lazy_node">
             <td><code>delete_lazy_node</code></td>
             <td>
                 <code><a class='link' href='#DeleteLazyNode'>DeleteLazyNode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Number [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Number data-text="Number"}
 *Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=60)*
+
 
 
 <table>
@@ -1151,19 +1293,22 @@ Type: <code>uint32</code>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Number.uint_t">
             <td><code>uint_t</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Number.double_t">
             <td><code>double_t</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1181,6 +1326,7 @@ Type: <code>uint32</code>
                 <td><code>uint32</code></td>
             <td><p>The data in the VMO is tree-structured, and
 ROOT_ID identifies the (virtual) root node.</p>
+
 </td>
         </tr>
     

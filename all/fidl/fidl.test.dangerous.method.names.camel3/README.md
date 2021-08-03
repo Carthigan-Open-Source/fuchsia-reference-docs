@@ -5,13 +5,16 @@
 # fidl.test.dangerous.method.names.camel3
 
 
+
 ## **PROTOCOLS**
 
 ## DangerousMethods {#DangerousMethods}
 *Defined in [fidl.test.dangerous.method.names.camel3/fidl.test.dangerous.method.names.camel3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.method.names.camel3.test.fidl;l=6)*
 
 
+
 ### Alignof {#DangerousMethods.Alignof}
+
 
 
 #### Request {#DangerousMethods.Alignof_Request}
@@ -24,6 +27,7 @@
 ### Asm {#DangerousMethods.Asm}
 
 
+
 #### Request {#DangerousMethods.Asm_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -32,6 +36,7 @@
 
 
 ### AtomicCommit {#DangerousMethods.AtomicCommit}
+
 
 
 #### Request {#DangerousMethods.AtomicCommit_Request}
@@ -44,6 +49,7 @@
 ### Become {#DangerousMethods.Become}
 
 
+
 #### Request {#DangerousMethods.Become_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -52,6 +58,7 @@
 
 
 ### Break {#DangerousMethods.Break}
+
 
 
 #### Request {#DangerousMethods.Break_Request}
@@ -64,6 +71,7 @@
 ### Catch {#DangerousMethods.Catch}
 
 
+
 #### Request {#DangerousMethods.Catch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -72,6 +80,7 @@
 
 
 ### Char32T {#DangerousMethods.Char32T}
+
 
 
 #### Request {#DangerousMethods.Char32T_Request}
@@ -84,6 +93,7 @@
 ### CoReturn {#DangerousMethods.CoReturn}
 
 
+
 #### Request {#DangerousMethods.CoReturn_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -92,6 +102,7 @@
 
 
 ### Concept {#DangerousMethods.Concept}
+
 
 
 #### Request {#DangerousMethods.Concept_Request}
@@ -104,6 +115,7 @@
 ### Continue {#DangerousMethods.Continue}
 
 
+
 #### Request {#DangerousMethods.Continue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -112,6 +124,7 @@
 
 
 ### Decltype {#DangerousMethods.Decltype}
+
 
 
 #### Request {#DangerousMethods.Decltype_Request}
@@ -124,6 +137,7 @@
 ### Defer {#DangerousMethods.Defer}
 
 
+
 #### Request {#DangerousMethods.Defer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -132,6 +146,7 @@
 
 
 ### Double {#DangerousMethods.Double}
+
 
 
 #### Request {#DangerousMethods.Double_Request}
@@ -144,6 +159,7 @@
 ### Empty {#DangerousMethods.Empty}
 
 
+
 #### Request {#DangerousMethods.Empty_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -152,6 +168,7 @@
 
 
 ### Encodable {#DangerousMethods.Encodable}
+
 
 
 #### Request {#DangerousMethods.Encodable_Request}
@@ -164,6 +181,7 @@
 ### Extends {#DangerousMethods.Extends}
 
 
+
 #### Request {#DangerousMethods.Extends_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -172,6 +190,7 @@
 
 
 ### Fallthrough {#DangerousMethods.Fallthrough}
+
 
 
 #### Request {#DangerousMethods.Fallthrough_Request}
@@ -184,6 +203,7 @@
 ### Finally {#DangerousMethods.Finally}
 
 
+
 #### Request {#DangerousMethods.Finally_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -192,6 +212,7 @@
 
 
 ### Frame {#DangerousMethods.Frame}
+
 
 
 #### Request {#DangerousMethods.Frame_Request}
@@ -204,6 +225,7 @@
 ### Futures {#DangerousMethods.Futures}
 
 
+
 #### Request {#DangerousMethods.Futures_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -212,6 +234,7 @@
 
 
 ### HasInvalidTag {#DangerousMethods.HasInvalidTag}
+
 
 
 #### Request {#DangerousMethods.HasInvalidTag_Request}
@@ -224,6 +247,7 @@
 ### Implements {#DangerousMethods.Implements}
 
 
+
 #### Request {#DangerousMethods.Implements_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -232,6 +256,7 @@
 
 
 ### Inline {#DangerousMethods.Inline}
+
 
 
 #### Request {#DangerousMethods.Inline_Request}
@@ -244,6 +269,7 @@
 ### Int64 {#DangerousMethods.Int64}
 
 
+
 #### Request {#DangerousMethods.Int64_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -252,6 +278,7 @@
 
 
 ### Is {#DangerousMethods.Is}
+
 
 
 #### Request {#DangerousMethods.Is_Request}
@@ -264,6 +291,7 @@
 ### List {#DangerousMethods.List}
 
 
+
 #### Request {#DangerousMethods.List_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -272,6 +300,7 @@
 
 
 ### Map {#DangerousMethods.Map}
+
 
 
 #### Request {#DangerousMethods.Map_Request}
@@ -284,6 +313,7 @@
 ### Module {#DangerousMethods.Module}
 
 
+
 #### Request {#DangerousMethods.Module_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -292,6 +322,7 @@
 
 
 ### Namespace {#DangerousMethods.Namespace}
+
 
 
 #### Request {#DangerousMethods.Namespace_Request}
@@ -304,6 +335,7 @@
 ### Noexcept {#DangerousMethods.Noexcept}
 
 
+
 #### Request {#DangerousMethods.Noexcept_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -312,6 +344,7 @@
 
 
 ### Null {#DangerousMethods.Null}
+
 
 
 #### Request {#DangerousMethods.Null_Request}
@@ -324,6 +357,7 @@
 ### Offset {#DangerousMethods.Offset}
 
 
+
 #### Request {#DangerousMethods.Offset_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -332,6 +366,7 @@
 
 
 ### Operator {#DangerousMethods.Operator}
+
 
 
 #### Request {#DangerousMethods.Operator_Request}
@@ -344,6 +379,7 @@
 ### Override {#DangerousMethods.Override}
 
 
+
 #### Request {#DangerousMethods.Override_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -352,6 +388,7 @@
 
 
 ### Private {#DangerousMethods.Private}
+
 
 
 #### Request {#DangerousMethods.Private_Request}
@@ -364,6 +401,7 @@
 ### Pub {#DangerousMethods.Pub}
 
 
+
 #### Request {#DangerousMethods.Pub_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -372,6 +410,7 @@
 
 
 ### Ref {#DangerousMethods.Ref}
+
 
 
 #### Request {#DangerousMethods.Ref_Request}
@@ -384,6 +423,7 @@
 ### Result {#DangerousMethods.Result}
 
 
+
 #### Request {#DangerousMethods.Result_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -392,6 +432,7 @@
 
 
 ### Rune {#DangerousMethods.Rune}
+
 
 
 #### Request {#DangerousMethods.Rune_Request}
@@ -404,6 +445,7 @@
 ### Send {#DangerousMethods.Send}
 
 
+
 #### Request {#DangerousMethods.Send_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -412,6 +454,7 @@
 
 
 ### Signed {#DangerousMethods.Signed}
+
 
 
 #### Request {#DangerousMethods.Signed_Request}
@@ -424,6 +467,7 @@
 ### StaticAssert {#DangerousMethods.StaticAssert}
 
 
+
 #### Request {#DangerousMethods.StaticAssert_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -432,6 +476,7 @@
 
 
 ### Struct {#DangerousMethods.Struct}
+
 
 
 #### Request {#DangerousMethods.Struct_Request}
@@ -444,6 +489,7 @@
 ### Synchronized {#DangerousMethods.Synchronized}
 
 
+
 #### Request {#DangerousMethods.Synchronized_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -452,6 +498,7 @@
 
 
 ### Throw {#DangerousMethods.Throw}
+
 
 
 #### Request {#DangerousMethods.Throw_Request}
@@ -464,6 +511,7 @@
 ### Type {#DangerousMethods.Type}
 
 
+
 #### Request {#DangerousMethods.Type_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -472,6 +520,7 @@
 
 
 ### Typeof {#DangerousMethods.Typeof}
+
 
 
 #### Request {#DangerousMethods.Typeof_Request}
@@ -484,6 +533,7 @@
 ### Uint8 {#DangerousMethods.Uint8}
 
 
+
 #### Request {#DangerousMethods.Uint8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -492,6 +542,7 @@
 
 
 ### UnknownData {#DangerousMethods.UnknownData}
+
 
 
 #### Request {#DangerousMethods.UnknownData_Request}
@@ -504,6 +555,7 @@
 ### Use {#DangerousMethods.Use}
 
 
+
 #### Request {#DangerousMethods.Use_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -512,6 +564,7 @@
 
 
 ### ValueUnion {#DangerousMethods.ValueUnion}
+
 
 
 #### Request {#DangerousMethods.ValueUnion_Request}
@@ -524,6 +577,7 @@
 ### Virtual {#DangerousMethods.Virtual}
 
 
+
 #### Request {#DangerousMethods.Virtual_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -532,6 +586,7 @@
 
 
 ### Where {#DangerousMethods.Where}
+
 
 
 #### Request {#DangerousMethods.Where_Request}
@@ -544,6 +599,7 @@
 ### Xor {#DangerousMethods.Xor}
 
 
+
 #### Request {#DangerousMethods.Xor_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -552,6 +608,7 @@
 
 
 ### Zx {#DangerousMethods.Zx}
+
 
 
 #### Request {#DangerousMethods.Zx_Request}

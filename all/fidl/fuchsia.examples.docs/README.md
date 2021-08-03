@@ -6,13 +6,16 @@
 
 <p>Library containing example FIDL used throughout the Fuchsia documentation.</p>
 
+
 ## **PROTOCOLS**
 
 ## A {#A}
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=9)*
 
 
+
 ### B {#A.B}
+
 
 
 #### Request {#A.B_Request}
@@ -36,7 +39,9 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=91)*
 
 
+
 ### GetBar {#BadFoo.GetBar}
+
 
 
 #### Request {#BadFoo.GetBar_Request}
@@ -64,11 +69,14 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=408)*
 
 
+
 ## BarIterator {#BarIterator}
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=292)*
 
 
+
 ### GetNext {#BarIterator.GetNext}
+
 
 
 #### Request {#BarIterator.GetNext_Request}
@@ -91,7 +99,9 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=265)*
 
 
+
 ### Add {#BarTransaction.Add}
+
 
 
 #### Request {#BarTransaction.Add_Request}
@@ -107,6 +117,7 @@
 
 
 ### Commit {#BarTransaction.Commit}
+
 
 
 #### Request {#BarTransaction.Commit_Request}
@@ -129,11 +140,14 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=411)*
 
 
+
 ## Calculator {#Calculator}
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=326)*
 
 
+
 ### Add {#Calculator.Add}
+
 
 
 #### Request {#Calculator.Add_Request}
@@ -165,6 +179,7 @@
 ### Clear {#Calculator.Clear}
 
 
+
 #### Request {#Calculator.Clear_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -173,6 +188,7 @@
 
 
 ### Divide {#Calculator.Divide}
+
 
 
 #### Request {#Calculator.Divide_Request}
@@ -206,6 +222,7 @@
 
 
 
+
 #### Response {#Calculator.OnError_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -220,7 +237,9 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=198)*
 
 
+
 ### Clear {#Canvas.Clear}
+
 
 
 #### Request {#Canvas.Clear_Request}
@@ -231,6 +250,7 @@
 
 
 ### DiscardImage {#Canvas.DiscardImage}
+
 
 
 #### Request {#Canvas.DiscardImage_Request}
@@ -246,6 +266,7 @@
 
 
 ### Flush {#Canvas.Flush}
+
 
 
 #### Request {#Canvas.Flush_Request}
@@ -265,6 +286,7 @@
         </tr></table>
 
 ### PaintImage {#Canvas.PaintImage}
+
 
 
 #### Request {#Canvas.PaintImage_Request}
@@ -292,6 +314,7 @@
 ### PaintMoustache {#Canvas.PaintMoustache}
 
 
+
 #### Request {#Canvas.PaintMoustache_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -312,6 +335,7 @@
 ### PaintSmileyFace {#Canvas.PaintSmileyFace}
 
 
+
 #### Request {#Canvas.PaintSmileyFace_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -330,6 +354,7 @@
 
 
 ### UploadImage {#Canvas.UploadImage}
+
 
 
 #### Request {#Canvas.UploadImage_Request}
@@ -353,7 +378,9 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=298)*
 
 
+
 ### GetBars {#ChannelBasedGetter.GetBars}
+
 
 
 #### Request {#ChannelBasedGetter.GetBars_Request}
@@ -372,7 +399,9 @@
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=274)*
 
 
+
 ### CurrentTimeZone {#Clock.CurrentTimeZone}
+
 
 
 #### Request {#Clock.CurrentTimeZone_Request}
@@ -392,6 +421,7 @@
         </tr></table>
 
 ### Now {#Clock.Now}
+
 
 
 #### Request {#Clock.Now_Request}
@@ -414,11 +444,14 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=102)*
 
 
+
 ## Codec2 {#Codec2}
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=116)*
 
 
+
 ### OnReady {#Codec2.OnReady}
+
 
 
 
@@ -432,7 +465,9 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=105)*
 
 
+
 ### TryToCreateCodec {#CodecProvider.TryToCreateCodec}
+
 
 
 #### Request {#CodecProvider.TryToCreateCodec_Request}
@@ -465,7 +500,9 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=120)*
 
 
+
 ### TryToCreateCodec {#CodecProvider2.TryToCreateCodec}
+
 
 
 #### Request {#CodecProvider2.TryToCreateCodec_Request}
@@ -489,7 +526,9 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=149)*
 
 
+
 ### OnFatalError {#DeathWish.OnFatalError}
+
 
 
 
@@ -508,7 +547,9 @@
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=224)*
 
 
+
 ### Circle {#Drawer.Circle}
+
 
 
 #### Request {#Drawer.Circle_Request}
@@ -536,6 +577,7 @@
 ### SetBackground {#Drawer.SetBackground}
 
 
+
 #### Request {#Drawer.SetBackground_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -551,6 +593,7 @@
 ### SetForeground {#Drawer.SetForeground}
 
 
+
 #### Request {#Drawer.SetForeground_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -564,6 +607,7 @@
 
 
 ### Square {#Drawer.Square}
+
 
 
 #### Request {#Drawer.Square_Request}
@@ -592,7 +636,9 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=282)*
 
 
+
 ### GetBars {#EventBasedGetter.GetBars}
+
 
 
 #### Request {#EventBasedGetter.GetBars_Request}
@@ -603,6 +649,7 @@
 
 
 ### OnBars {#EventBasedGetter.OnBars}
+
 
 
 
@@ -622,6 +669,7 @@
 
 
 
+
 #### Response {#EventBasedGetter.OnBarsDone_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -631,7 +679,9 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=326)*
 
 
+
 ### ExportThing {#Exporter.ExportThing}
+
 
 
 #### Request {#Exporter.ExportThing_Request}
@@ -655,6 +705,7 @@
 *Defined in [fuchsia.examples.docs/style.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/style.test.fidl;l=34)*
 
 <p>An abstract representation of a <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a> whose layout is flat.</p>
+
 
 ### GetBuffer {#File.GetBuffer}
 
@@ -683,6 +734,7 @@ null if there was an error, or the buffer does not exist.</li>
 https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25ab5/zircon/system/fidl/fuchsia-io/io.fidl</li>
 </ul>
 
+
 #### Request {#File.GetBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -708,7 +760,9 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=249)*
 
 
+
 ### Bold {#FontController.Bold}
+
 
 
 #### Request {#FontController.Bold_Request}
@@ -726,6 +780,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 ### Italic {#FontController.Italic}
 
 
+
 #### Request {#FontController.Italic_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -739,6 +794,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 ### SetFontName {#FontController.SetFontName}
+
 
 
 #### Request {#FontController.SetFontName_Request}
@@ -756,6 +812,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 ### SetPointSize {#FontController.SetPointSize}
 
 
+
 #### Request {#FontController.SetPointSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -771,6 +828,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 ### Strikethrough {#FontController.Strikethrough}
 
 
+
 #### Request {#FontController.Strikethrough_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -784,6 +842,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 ### Underscore {#FontController.Underscore}
+
 
 
 #### Request {#FontController.Underscore_Request}
@@ -802,11 +861,14 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=405)*
 
 
+
 ## Foo1 {#Foo1}
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=254)*
 
 
+
 ### AddBars {#Foo1.AddBars}
+
 
 
 #### Request {#Foo1.AddBars_Request}
@@ -822,6 +884,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 ### UseTheBars {#Foo1.UseTheBars}
+
 
 
 #### Request {#Foo1.UseTheBars_Request}
@@ -844,7 +907,9 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=274)*
 
 
+
 ### StartBarTransaction {#Foo2.StartBarTransaction}
+
 
 
 #### Request {#Foo2.StartBarTransaction_Request}
@@ -863,11 +928,14 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=342)*
 
 
+
 ## FooProvider {#FooProvider}
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=131)*
 
 
+
 ### WatchFoo {#FooProvider.WatchFoo}
+
 
 
 #### Request {#FooProvider.WatchFoo_Request}
@@ -895,7 +963,9 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=33)*
 
 
+
 ### Frobinate {#Frobinator.Frobinate}
+
 
 
 #### Request {#Frobinator.Frobinate_Request}
@@ -918,7 +988,9 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=47)*
 
 
+
 ### Frobinate {#Frobinator2.Frobinate}
+
 
 
 #### Request {#Frobinator2.Frobinate_Request}
@@ -946,7 +1018,9 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=83)*
 
 
+
 ### GetBar {#GoodFoo.GetBar}
+
 
 
 #### Request {#GoodFoo.GetBar_Request}
@@ -970,7 +1044,9 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/misc.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/misc.test.fidl;l=75)*
 
 
+
 ### Hash {#Hasher.Hash}
+
 
 
 #### Request {#Hasher.Hash_Request}
@@ -998,7 +1074,9 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=243)*
 
 
+
 ### Commit {#HighVolumeSink.Commit}
+
 
 
 #### Request {#HighVolumeSink.Commit_Request}
@@ -1020,6 +1098,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 ### Enqueue {#HighVolumeSink.Enqueue}
 
 
+
 #### Request {#HighVolumeSink.Enqueue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1036,7 +1115,9 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=285)*
 
 
+
 ### SetCurrentTimeZone {#Horologist.SetCurrentTimeZone}
+
 
 
 #### Request {#Horologist.SetCurrentTimeZone_Request}
@@ -1052,6 +1133,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 ### SetTime {#Horologist.SetTime}
+
 
 
 #### Request {#Horologist.SetTime_Request}
@@ -1070,7 +1152,9 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=333)*
 
 
+
 ### ImportThing {#Importer.ImportThing}
+
 
 
 #### Request {#Importer.ImportThing_Request}
@@ -1094,7 +1178,9 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=141)*
 
 
+
 ### OnBar {#Listener.OnBar}
+
 
 
 #### Request {#Listener.OnBar_Request}
@@ -1117,11 +1203,14 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/attributes.test.fidl;l=16)*
 
 
+
 ## NetworkScanner {#NetworkScanner}
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=157)*
 
 
+
 ### OnNetworkDiscovered {#NetworkScanner.OnNetworkDiscovered}
+
 
 
 
@@ -1141,12 +1230,14 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 #### Response {#NetworkScanner.OnScanFinished_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### ScanForNetworks {#NetworkScanner.ScanForNetworks}
+
 
 
 #### Request {#NetworkScanner.ScanForNetworks_Request}
@@ -1160,11 +1251,14 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/style.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/style.test.fidl;l=30)*
 
 
+
 ## Org {#Org}
 *Defined in [fuchsia.examples.docs/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/attributes.test.fidl;l=47)*
 
 
+
 ### Productionize {#Org.Productionize}
+
 
 
 #### Request {#Org.Productionize_Request}
@@ -1178,15 +1272,19 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=414)*
 
 
+
 ## RealCalculator {#RealCalculator}
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=195)*
+
 
 
 ## SceneryController {#SceneryController}
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=213)*
 
 
+
 ### SetBackground {#SceneryController.SetBackground}
+
 
 
 #### Request {#SceneryController.SetBackground_Request}
@@ -1202,6 +1300,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 ### SetForeground {#SceneryController.SetForeground}
+
 
 
 #### Request {#SceneryController.SetForeground_Request}
@@ -1220,7 +1319,9 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/attributes.test.fidl;l=40)*
 
 
+
 ### Experiment {#Science.Experiment}
+
 
 
 #### Request {#Science.Experiment_Request}
@@ -1234,7 +1335,9 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=58)*
 
 
+
 ### Emit {#Sender.Emit}
+
 
 
 #### Request {#Sender.Emit_Request}
@@ -1253,7 +1356,9 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=387)*
 
 
+
 ### GetBar {#ServiceHub.GetBar}
+
 
 
 #### Request {#ServiceHub.GetBar_Request}
@@ -1271,6 +1376,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 ### GetBaz {#ServiceHub.GetBaz}
 
 
+
 #### Request {#ServiceHub.GetBaz_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1286,6 +1392,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 ### GetFoo {#ServiceHub.GetFoo}
 
 
+
 #### Request {#ServiceHub.GetFoo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1299,6 +1406,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 ### GetQux {#ServiceHub.GetQux}
+
 
 
 #### Request {#ServiceHub.GetQux_Request}
@@ -1317,7 +1425,9 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/attributes.test.fidl;l=32)*
 
 
+
 ### DynamicCountOfFixedArguments {#SimpleProtocol.DynamicCountOfFixedArguments}
+
 
 
 #### Request {#SimpleProtocol.DynamicCountOfFixedArguments_Request}
@@ -1336,7 +1446,9 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=296)*
 
 
+
 ### CurrentTimeZone {#SystemClock.CurrentTimeZone}
+
 
 
 #### Request {#SystemClock.CurrentTimeZone_Request}
@@ -1358,6 +1470,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 ### Now {#SystemClock.Now}
 
 
+
 #### Request {#SystemClock.Now_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1377,6 +1490,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 ### SetCurrentTimeZone {#SystemClock.SetCurrentTimeZone}
 
 
+
 #### Request {#SystemClock.SetCurrentTimeZone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1390,6 +1504,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 ### SetTime {#SystemClock.SetTime}
+
 
 
 #### Request {#SystemClock.SetTime_Request}
@@ -1408,10 +1523,12 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=372)*
 
 
+
 ### Replace {#TheManagerOfOtherSorts.Replace}
 
 <p>Description how the override modifies the behavior.</p>
 <p>This replaces the setting.</p>
+
 
 #### Request {#TheManagerOfOtherSorts.Replace_Request}
 <table>
@@ -1438,10 +1555,12 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=359)*
 
 
+
 ### Update {#TheManagerOfSomeSorts.Update}
 
 <p>Description how the update modifies the behavior.</p>
 <p>Only fields present in the settings value will be changed.</p>
+
 
 #### Request {#TheManagerOfSomeSorts.Update_Request}
 <table>
@@ -1468,7 +1587,9 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=312)*
 
 
+
 ### GetEntries {#TokenBasedGetter.GetEntries}
+
 
 
 #### Request {#TokenBasedGetter.GetEntries_Request}
@@ -1501,7 +1622,9 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=169)*
 
 
+
 ### NotifyInputEventHandled {#View1.NotifyInputEventHandled}
+
 
 
 #### Request {#View1.NotifyInputEventHandled_Request}
@@ -1512,6 +1635,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 ### OnInputEvent {#View1.OnInputEvent}
+
 
 
 
@@ -1530,7 +1654,9 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=180)*
 
 
+
 ### NotifyEventsHandled {#View2.NotifyEventsHandled}
+
 
 
 #### Request {#View2.NotifyEventsHandled_Request}
@@ -1546,6 +1672,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 ### OnFocusChangedEvent {#View2.OnFocusChangedEvent}
+
 
 
 
@@ -1570,6 +1697,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 #### Response {#View2.OnInputEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1589,7 +1717,9 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=238)*
 
 
+
 ### SetBackground {#Writer.SetBackground}
+
 
 
 #### Request {#Writer.SetBackground_Request}
@@ -1607,6 +1737,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 ### SetForeground {#Writer.SetForeground}
 
 
+
 #### Request {#Writer.SetForeground_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1620,6 +1751,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 ### Text {#Writer.Text}
+
 
 
 #### Request {#Writer.Text_Request}
@@ -1653,6 +1785,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -1662,20 +1795,23 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Arrays.matrix">
             <td><code>matrix</code></td>
             <td>
                 <code>float32[16]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Arrays.form">
             <td><code>form</code></td>
             <td>
                 <code>[10]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1685,20 +1821,23 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Calculator_Divide_Response.quotient">
             <td><code>quotient</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Calculator_Divide_Response.remainder">
             <td><code>remainder</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1708,13 +1847,15 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Cart.items">
             <td><code>items</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Item'>Item</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1724,41 +1865,47 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Circle.filled">
             <td><code>filled</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Circle.center">
             <td><code>center</code></td>
             <td>
                 <code><a class='link' href='#CirclePoint'>CirclePoint</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Circle.radius">
             <td><code>radius</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Circle.color">
             <td><code>color</code></td>
             <td>
                 <code><a class='link' href='#Color'>Color</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Circle.dashed">
             <td><code>dashed</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1768,26 +1915,30 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CirclePoint.x">
             <td><code>x</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CirclePoint.y">
             <td><code>y</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### CodecParams  {#CodecParams data-text="CodecParams"}
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=100)*
+
 
 
 
@@ -1800,33 +1951,38 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Color.r">
             <td><code>r</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Color.g">
             <td><code>g</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Color.b">
             <td><code>b</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### ColorCorrection  {#ColorCorrection data-text="ColorCorrection"}
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=345)*
+
 
 
 
@@ -1839,6 +1995,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -1848,26 +2005,30 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Document.title">
             <td><code>title</code></td>
             <td>
                 <code>string[40]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Document.description">
             <td><code>description</code></td>
             <td>
                 <code>string?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Entry  {#Entry data-text="Entry"}
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=305)*
+
 
 
 
@@ -1880,19 +2041,22 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_GetBuffer_Response.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### FocusChangedEvent  {#FocusChangedEvent data-text="FocusChangedEvent"}
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=177)*
+
 
 
 
@@ -1905,13 +2069,15 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Frobinator_Frobinate_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#SuccessValue'>SuccessValue</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1921,26 +2087,30 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Handles.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Handles.c">
             <td><code>c</code></td>
             <td>
                 <code>handle&lt;channel&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Image  {#Image data-text="Image"}
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=195)*
+
 
 
 
@@ -1953,33 +2123,38 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InlineObject.content_a">
             <td><code>content_a</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="InlineObject.vector">
             <td><code>vector</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#OutOfLineStructAtLevel1'>OutOfLineStructAtLevel1</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="InlineObject.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#TableInlineAtLevel0'>TableInlineAtLevel0</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### InputEvent  {#InputEvent data-text="InputEvent"}
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=166)*
+
 
 
 
@@ -1992,13 +2167,15 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv4Address.octets">
             <td><code>octets</code></td>
             <td>
                 <code>uint8[4]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2008,26 +2185,30 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Item.product">
             <td><code>product</code></td>
             <td>
                 <code><a class='link' href='#Product'>Product</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Item.quantity">
             <td><code>quantity</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Left  {#Left data-text="Left"}
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=177)*
+
 
 
 
@@ -2040,20 +2221,23 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Message.baseline">
             <td><code>baseline</code></td>
             <td>
                 <code><a class='link' href='#StoryID'>StoryID</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Message.chapters">
             <td><code>chapters</code></td>
             <td>
                 <code><a class='link' href='#Chapters'>Chapters</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2063,33 +2247,38 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyRequest.serial">
             <td><code>serial</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MyRequest.key">
             <td><code>key</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MyRequest.options">
             <td><code>options</code></td>
             <td>
                 <code>vector&lt;uint32&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### MyStatus  {#MyStatus data-text="MyStatus"}
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=226)*
+
 
 
 
@@ -2103,19 +2292,22 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 <p>and this one is too, but it also ends up in the generated code</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyStruct.f">
             <td><code>f</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### MyType  {#MyType data-text="MyType"}
 *Defined in [fuchsia.examples.docs/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/attributes.test.fidl;l=8)*
+
 
 
 
@@ -2128,20 +2320,23 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Order.beverage">
             <td><code>beverage</code></td>
             <td>
                 <code><a class='link' href='#Beverage'>Beverage</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Order.vessel">
             <td><code>vessel</code></td>
             <td>
                 <code><a class='link' href='#Vessel'>Vessel</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2151,13 +2346,15 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OutOfLineStructAtLevel1.content_b">
             <td><code>content_b</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2167,20 +2364,23 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Point.x">
             <td><code>x</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Point.y">
             <td><code>y</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2190,20 +2390,23 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PokeCmd.x">
             <td><code>x</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PokeCmd.y">
             <td><code>y</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2213,13 +2416,15 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProdCmd.message">
             <td><code>message</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2229,34 +2434,39 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Product.sku">
             <td><code>sku</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Product.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Product.description">
             <td><code>description</code></td>
             <td>
                 <code>string?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Product.price">
             <td><code>price</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2266,20 +2476,23 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RawBytes.head">
             <td><code>head</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="RawBytes.rest">
             <td><code>rest</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2289,27 +2502,31 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Record.c">
             <td><code>c</code></td>
             <td>
                 <code><a class='link' href='#Calculator'>Calculator</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Record.s">
             <td><code>s</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#Science'>Science</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Record.r">
             <td><code>r</code></td>
             <td>
                 <code><a class='link' href='#RealCalculator'>RealCalculator</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2319,20 +2536,23 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rect.top_left">
             <td><code>top_left</code></td>
             <td>
                 <code><a class='link' href='#Point'>Point</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Rect.bottom_right">
             <td><code>bottom_right</code></td>
             <td>
                 <code><a class='link' href='#Point'>Point</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2342,19 +2562,22 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Region.rects">
             <td><code>rects</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Rect'>Rect</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### ReleaseResource  {#ReleaseResource data-text="ReleaseResource"}
 *Defined in [fuchsia.examples.docs/misc.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/misc.test.fidl;l=58)*
+
 
 
 
@@ -2367,6 +2590,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -2376,20 +2600,23 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Scene.background_rgb">
             <td><code>background_rgb</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>16742399</td>
         </tr><tr id="Scene.foreground_rgb">
             <td><code>foreground_rgb</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2399,47 +2626,54 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sprite.x">
             <td><code>x</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Sprite.y">
             <td><code>y</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Sprite.index">
             <td><code>index</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Sprite.color">
             <td><code>color</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Sprite.visible">
             <td><code>visible</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### SuccessValue  {#SuccessValue data-text="SuccessValue"}
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=24)*
+
 
 
 
@@ -2452,6 +2686,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -2461,13 +2696,15 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Token.opaque">
             <td><code>opaque</code></td>
             <td>
                 <code>uint8[16]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2477,41 +2714,47 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Vectors.params">
             <td><code>params</code></td>
             <td>
                 <code>vector&lt;int32&gt;[10]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Vectors.blob">
             <td><code>blob</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Vectors.nullable_vector_of_strings">
             <td><code>nullable_vector_of_strings</code></td>
             <td>
                 <code>vector&lt;string&gt;[24]?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Vectors.vector_of_nullable_strings">
             <td><code>vector_of_nullable_strings</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Vectors.complex">
             <td><code>complex</code></td>
             <td>
                 <code>vector&lt;vector&lt;array&gt;&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2522,6 +2765,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 <p>A widget displaying violins on the screen.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViolinWidget.id">
             <td><code>id</code></td>
@@ -2529,6 +2773,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
                 <code>uint64</code>
             </td>
             <td><p>A monotonically increasing id, uniquely identifying the widget.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ViolinWidget.location">
@@ -2537,6 +2782,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
                 <code><a class='link' href='#Point'>Point</a></code>
             </td>
             <td><p>Location of the top left corner of the widget.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -2548,6 +2794,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 <p>A representation of violins displayed on the screen.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Widget.id">
             <td><code>id</code></td>
@@ -2555,6 +2802,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
                 <code>uint64</code>
             </td>
             <td><p>A monotonically increasing id, uniquely identifying the widget.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Widget.location">
@@ -2563,6 +2811,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
                 <code><a class='link' href='#Point'>Point</a></code>
             </td>
             <td><p>Location of the top left corner of the widget.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -2574,6 +2823,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 <p>Foo</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -2582,6 +2832,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/attributes.test.fidl;l=20)*
 
 <p>Foo</p>
+
 
 
 <table>
@@ -2599,23 +2850,28 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Beverage.WATER">
             <td><code>WATER</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Beverage.COFFEE">
             <td><code>COFFEE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Beverage.TEA">
             <td><code>TEA</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Beverage.WHISKEY">
             <td><code>WHISKEY</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### DivisionError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DivisionError}
@@ -2625,11 +2881,13 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DivisionError.DIVIDE_BY_ZERO">
             <td><code>DIVIDE_BY_ZERO</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### FileType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FileType}
@@ -2639,15 +2897,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FileType.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FileType.GIF">
             <td><code>GIF</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### MyErrorCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MyErrorCode}
@@ -2657,15 +2918,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MyErrorCode.MISSING_FOO">
             <td><code>MISSING_FOO</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MyErrorCode.NO_BAR">
             <td><code>NO_BAR</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### MyStatusCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MyStatusCode}
@@ -2675,19 +2939,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MyStatusCode.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MyStatusCode.MISSING_FOO">
             <td><code>MISSING_FOO</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MyStatusCode.NO_BAR">
             <td><code>NO_BAR</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Vessel [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Vessel}
@@ -2697,23 +2965,28 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Vessel.CUP">
             <td><code>CUP</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Vessel.BOWL">
             <td><code>BOWL</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Vessel.TUREEN">
             <td><code>TUREEN</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Vessel.JUG">
             <td><code>JUG</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -2727,6 +3000,7 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Profile.locales">
@@ -2735,27 +3009,31 @@ Type: <code>uint32</code>
             <td>
                 <code>vector&lt;string&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Profile.calendars">
             <td>2</td>
             <td><code>calendars</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Profile.time_zones">
             <td>3</td>
             <td><code>time_zones</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Settings  {#Settings data-text="Settings"}
 
 
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=348)*
+
 
 
 
@@ -2767,48 +3045,55 @@ Type: <code>uint32</code>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Settings.magnification_zoom_factor">
             <td>2</td>
             <td><code>magnification_zoom_factor</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Settings.screen_reader_enabled">
             <td>3</td>
             <td><code>screen_reader_enabled</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Settings.color_inversion_enabled">
             <td>4</td>
             <td><code>color_inversion_enabled</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Settings.color_correction">
             <td>5</td>
             <td><code>color_correction</code></td>
             <td>
                 <code><a class='link' href='#ColorCorrection'>ColorCorrection</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Settings.color_adjustment_matrix">
             <td>6</td>
             <td><code>color_adjustment_matrix</code></td>
             <td>
                 <code>float32[9]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TableInlineAtLevel0  {#TableInlineAtLevel0 data-text="TableInlineAtLevel0"}
 
 
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=358)*
+
 
 
 
@@ -2820,13 +3105,15 @@ Type: <code>uint32</code>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Value  {#Value data-text="Value"}
 
 
 *Defined in [fuchsia.examples.docs/misc.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/misc.test.fidl;l=41)*
+
 
 
 
@@ -2838,21 +3125,24 @@ Type: <code>uint32</code>
             <td>
                 <code>int16</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.data">
             <td>2</td>
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='#Circle'>Circle</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.offset">
             <td>3</td>
             <td><code>offset</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -2863,23 +3153,27 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=336)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Calculator_Divide_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Calculator_Divide_Response'>Calculator_Divide_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Calculator_Divide_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DivisionError'>DivisionError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Command [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Command data-text="Command"}
 *Defined in [fuchsia.examples.docs/misc.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/misc.test.fidl;l=61)*
+
 
 
 <table>
@@ -2888,17 +3182,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#CreateResource'>CreateResource</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.release_resource">
             <td><code>release_resource</code></td>
             <td>
                 <code><a class='link' href='#ReleaseResource'>ReleaseResource</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Either [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Either data-text="Either"}
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=182)*
+
 
 
 <table>
@@ -2907,17 +3204,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Left'>Left</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Either.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#Right'>Right</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### File_GetBuffer_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File_GetBuffer_Result data-text="File_GetBuffer_Result"}
 *Defined in [fuchsia.examples.docs/style.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/style.test.fidl;l=59)*
+
 
 
 <table>
@@ -2926,17 +3226,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#File_GetBuffer_Response'>File_GetBuffer_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="File_GetBuffer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### FlexibleEither [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FlexibleEither data-text="FlexibleEither"}
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=189)*
+
 
 
 <table>
@@ -2945,17 +3248,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Left'>Left</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleEither.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#Right'>Right</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Frobinator_Frobinate_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Frobinator_Frobinate_Result data-text="Frobinator_Frobinate_Result"}
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=34)*
+
 
 
 <table>
@@ -2964,17 +3270,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Frobinator_Frobinate_Response'>Frobinator_Frobinate_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Frobinator_Frobinate_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#MyErrorCode'>MyErrorCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### MyCommand [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#MyCommand data-text="MyCommand"}
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=238)*
+
 
 
 <table>
@@ -2983,17 +3292,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#PokeCmd'>PokeCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MyCommand.prod">
             <td><code>prod</code></td>
             <td>
                 <code><a class='link' href='#ProdCmd'>ProdCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### UnionValue [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionValue data-text="UnionValue"}
 *Defined in [fuchsia.examples.docs/misc.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/misc.test.fidl;l=49)*
+
 
 
 <table>
@@ -3002,19 +3314,22 @@ Type: <code>uint32</code>
             <td>
                 <code>int16</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="UnionValue.data">
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='#Circle'>Circle</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="UnionValue.offset">
             <td><code>offset</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -3028,19 +3343,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AllowableSegments.TOLL_ROADS">
             <td>TOLL_ROADS</td>
             <td>1</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AllowableSegments.HIGHWAYS">
             <td>HIGHWAYS</td>
             <td>2</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AllowableSegments.BIKE_PATHS">
             <td>BIKE_PATHS</td>
             <td>4</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### InfoFeatures [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#InfoFeatures}
@@ -3050,21 +3369,25 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InfoFeatures.WLAN">
             <td>WLAN</td>
             <td>1</td>
             <td><p>If present, this device represents WLAN hardware</p>
+
 </td>
         </tr><tr id="InfoFeatures.SYNTH">
             <td>SYNTH</td>
             <td>2</td>
             <td><p>If present, this device is synthetic (not backed by h/w)</p>
+
 </td>
         </tr><tr id="InfoFeatures.LOOPBACK">
             <td>LOOPBACK</td>
             <td>4</td>
             <td><p>If present, this device receives all messages it sends</p>
+
 </td>
         </tr></table>
 
@@ -3075,19 +3398,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InfoFeaturesBits.WLAN">
             <td>WLAN</td>
             <td>1</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InfoFeaturesBits.SYNTH">
             <td>SYNTH</td>
             <td>2</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InfoFeaturesBits.LOOPBACK">
             <td>LOOPBACK</td>
             <td>4</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### InfoFeaturesHex [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#InfoFeaturesHex}
@@ -3097,19 +3424,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InfoFeaturesHex.WLAN">
             <td>WLAN</td>
             <td>1</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InfoFeaturesHex.SYNTH">
             <td>SYNTH</td>
             <td>2</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InfoFeaturesHex.LOOPBACK">
             <td>LOOPBACK</td>
             <td>4</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Mode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Mode}
@@ -3119,15 +3450,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Mode.READ">
             <td>READ</td>
             <td>1</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Mode.WRITE">
             <td>WRITE</td>
             <td>2</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -3141,7 +3475,8 @@ Type: <code>uint32</code>
                     <code>42</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="ANSWER_IN_BINARY">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=43">ANSWER_IN_BINARY</a></td>
@@ -3149,7 +3484,8 @@ Type: <code>uint32</code>
                     <code>42</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="CONVERSION_FACTOR">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=49">CONVERSION_FACTOR</a></td>
@@ -3157,7 +3493,8 @@ Type: <code>uint32</code>
                     <code>1.41421</code>
                 </td>
                 <td><code>float64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="DIAMOND">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=45">DIAMOND</a></td>
@@ -3165,7 +3502,8 @@ Type: <code>uint32</code>
                     <code>1746410393481133080</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="ENABLED_FLAG">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=40">ENABLED_FLAG</a></td>
@@ -3173,7 +3511,8 @@ Type: <code>uint32</code>
                     <code>true</code>
                 </td>
                 <td><code>bool</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FUCHSIA">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=46">FUCHSIA</a></td>
@@ -3181,7 +3520,8 @@ Type: <code>uint32</code>
                     <code>4054509061583223046</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_BATCH_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=56">MAX_BATCH_SIZE</a></td>
@@ -3189,7 +3529,8 @@ Type: <code>uint32</code>
                     <code>128</code>
                 </td>
                 <td><code>int32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_NAMES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/style.test.fidl;l=17">MAX_NAMES</a></td>
@@ -3197,7 +3538,8 @@ Type: <code>uint32</code>
                     <code>32</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MIN_TEMP">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=48">MIN_TEMP</a></td>
@@ -3205,12 +3547,14 @@ Type: <code>uint32</code>
                     <code>-273.15</code>
                 </td>
                 <td><code>float32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MY_DRINK">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=50">MY_DRINK</a></td>
             
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="OFFSET">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=41">OFFSET</a></td>
@@ -3218,7 +3562,8 @@ Type: <code>uint32</code>
                     <code>-33</code>
                 </td>
                 <td><code>int8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="POPULATION_USA_2018">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=44">POPULATION_USA_2018</a></td>
@@ -3226,18 +3571,21 @@ Type: <code>uint32</code>
                     <code>330000000</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="ROADS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=88">ROADS</a></td>
             
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="USERNAME">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=47">USERNAME</a></td>
             <td><code>squeenze</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>
@@ -3251,16 +3599,19 @@ Type: <code>uint32</code>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=304">Chapters</a></td>
             <td>
                 <code>vector</code>[<code>5</code>]</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StoryID">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=303">StoryID</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX'>MAX</a></code>]</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="vaddr">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/style.test.fidl;l=13">vaddr</a></td>
             <td>
                 <code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

@@ -5,6 +5,7 @@
 # fidl.test.components
 
 
+
 ## **PROTOCOLS**
 
 ## Trigger {#Trigger}
@@ -12,9 +13,11 @@
 
 <p>Simple FIDL protocol for tests that allows triggering an action.</p>
 
+
 ### Run {#Trigger.Run}
 
 <p>Triggers some action, returning a string encoding the result.</p>
+
 
 #### Request {#Trigger.Run_Request}
 <table>

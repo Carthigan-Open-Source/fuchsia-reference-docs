@@ -5,13 +5,16 @@
 # llcpptest.handleraii.test
 
 
+
 ## **PROTOCOLS**
 
 ## HandleProvider {#HandleProvider}
 *Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=56)*
 
 
+
 ### GetArrayOfArrayOfArrayOfHandle {#HandleProvider.GetArrayOfArrayOfArrayOfHandle}
+
 
 
 #### Request {#HandleProvider.GetArrayOfArrayOfArrayOfHandle_Request}
@@ -33,6 +36,7 @@
 ### GetArrayOfArrayOfArrayOfHandleStruct {#HandleProvider.GetArrayOfArrayOfArrayOfHandleStruct}
 
 
+
 #### Request {#HandleProvider.GetArrayOfArrayOfArrayOfHandleStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -50,6 +54,7 @@
         </tr></table>
 
 ### GetArrayOfArrayOfHandle {#HandleProvider.GetArrayOfArrayOfHandle}
+
 
 
 #### Request {#HandleProvider.GetArrayOfArrayOfHandle_Request}
@@ -71,6 +76,7 @@
 ### GetArrayOfArrayOfHandleStruct {#HandleProvider.GetArrayOfArrayOfHandleStruct}
 
 
+
 #### Request {#HandleProvider.GetArrayOfArrayOfHandleStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -88,6 +94,7 @@
         </tr></table>
 
 ### GetArrayOfHandle {#HandleProvider.GetArrayOfHandle}
+
 
 
 #### Request {#HandleProvider.GetArrayOfHandle_Request}
@@ -109,6 +116,7 @@
 ### GetArrayOfHandleStruct {#HandleProvider.GetArrayOfHandleStruct}
 
 
+
 #### Request {#HandleProvider.GetArrayOfHandleStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -126,6 +134,7 @@
         </tr></table>
 
 ### GetArrayStruct {#HandleProvider.GetArrayStruct}
+
 
 
 #### Request {#HandleProvider.GetArrayStruct_Request}
@@ -147,6 +156,7 @@
 ### GetHandle {#HandleProvider.GetHandle}
 
 
+
 #### Request {#HandleProvider.GetHandle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -166,6 +176,7 @@
 ### GetHandleStruct {#HandleProvider.GetHandleStruct}
 
 
+
 #### Request {#HandleProvider.GetHandleStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -183,6 +194,7 @@
         </tr></table>
 
 ### GetHandleStructOptionalStruct {#HandleProvider.GetHandleStructOptionalStruct}
+
 
 
 #### Request {#HandleProvider.GetHandleStructOptionalStruct_Request}
@@ -209,6 +221,7 @@
 ### GetHandleStructStruct {#HandleProvider.GetHandleStructStruct}
 
 
+
 #### Request {#HandleProvider.GetHandleStructStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -226,6 +239,7 @@
         </tr></table>
 
 ### GetHandleTable {#HandleProvider.GetHandleTable}
+
 
 
 #### Request {#HandleProvider.GetHandleTable_Request}
@@ -252,6 +266,7 @@
 ### GetHandleTableStruct {#HandleProvider.GetHandleTableStruct}
 
 
+
 #### Request {#HandleProvider.GetHandleTableStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -276,6 +291,7 @@
 ### GetHandleUnion {#HandleProvider.GetHandleUnion}
 
 
+
 #### Request {#HandleProvider.GetHandleUnion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -298,6 +314,7 @@
         </tr></table>
 
 ### GetHandleUnionOptionalStruct {#HandleProvider.GetHandleUnionOptionalStruct}
+
 
 
 #### Request {#HandleProvider.GetHandleUnionOptionalStruct_Request}
@@ -329,6 +346,7 @@
 ### GetHandleUnionStruct {#HandleProvider.GetHandleUnionStruct}
 
 
+
 #### Request {#HandleProvider.GetHandleUnionStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -351,6 +369,7 @@
         </tr></table>
 
 ### GetMixed1 {#HandleProvider.GetMixed1}
+
 
 
 #### Request {#HandleProvider.GetMixed1_Request}
@@ -377,6 +396,7 @@
 ### GetMixed2 {#HandleProvider.GetMixed2}
 
 
+
 #### Request {#HandleProvider.GetMixed2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -399,6 +419,7 @@
         </tr></table>
 
 ### GetMultiArgs {#HandleProvider.GetMultiArgs}
+
 
 
 #### Request {#HandleProvider.GetMultiArgs_Request}
@@ -430,6 +451,7 @@
 ### GetMultiFieldStruct {#HandleProvider.GetMultiFieldStruct}
 
 
+
 #### Request {#HandleProvider.GetMultiFieldStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -447,6 +469,7 @@
         </tr></table>
 
 ### GetOptionalHandleStruct {#HandleProvider.GetOptionalHandleStruct}
+
 
 
 #### Request {#HandleProvider.GetOptionalHandleStruct_Request}
@@ -471,6 +494,7 @@
         </tr></table>
 
 ### GetOptionalHandleTableStruct {#HandleProvider.GetOptionalHandleTableStruct}
+
 
 
 #### Request {#HandleProvider.GetOptionalHandleTableStruct_Request}
@@ -502,6 +526,7 @@
 ### GetOptionalHandleUnion {#HandleProvider.GetOptionalHandleUnion}
 
 
+
 #### Request {#HandleProvider.GetOptionalHandleUnion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -524,6 +549,7 @@
         </tr></table>
 
 ### GetOptionalHandleUnionStruct {#HandleProvider.GetOptionalHandleUnionStruct}
+
 
 
 #### Request {#HandleProvider.GetOptionalHandleUnionStruct_Request}
@@ -555,6 +581,7 @@
 ### GetVectorOfHandle {#HandleProvider.GetVectorOfHandle}
 
 
+
 #### Request {#HandleProvider.GetVectorOfHandle_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -579,6 +606,7 @@
 ### GetVectorOfHandleStruct {#HandleProvider.GetVectorOfHandleStruct}
 
 
+
 #### Request {#HandleProvider.GetVectorOfHandleStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -601,6 +629,7 @@
         </tr></table>
 
 ### GetVectorOfVectorOfHandle {#HandleProvider.GetVectorOfVectorOfHandle}
+
 
 
 #### Request {#HandleProvider.GetVectorOfVectorOfHandle_Request}
@@ -632,6 +661,7 @@
 ### GetVectorOfVectorOfHandleStruct {#HandleProvider.GetVectorOfVectorOfHandleStruct}
 
 
+
 #### Request {#HandleProvider.GetVectorOfVectorOfHandleStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -659,6 +689,7 @@
         </tr></table>
 
 ### GetVectorOfVectorOfVectorOfHandle {#HandleProvider.GetVectorOfVectorOfVectorOfHandle}
+
 
 
 #### Request {#HandleProvider.GetVectorOfVectorOfVectorOfHandle_Request}
@@ -695,6 +726,7 @@
 ### GetVectorOfVectorOfVectorOfHandleStruct {#HandleProvider.GetVectorOfVectorOfVectorOfHandleStruct}
 
 
+
 #### Request {#HandleProvider.GetVectorOfVectorOfVectorOfHandleStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -729,6 +761,7 @@
 ### GetVectorStruct {#HandleProvider.GetVectorStruct}
 
 
+
 #### Request {#HandleProvider.GetVectorStruct_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -759,13 +792,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayStruct.a">
             <td><code>a</code></td>
             <td>
                 <code>[3]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -775,13 +810,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleStruct.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -791,13 +828,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleStructOptionalStruct.s">
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#HandleStruct'>HandleStruct</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -807,13 +846,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleStructStruct.s">
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#HandleStruct'>HandleStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -823,13 +864,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleTableStruct.t">
             <td><code>t</code></td>
             <td>
                 <code><a class='link' href='#HandleTable'>HandleTable</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -839,13 +882,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleUnionOptionalStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#HandleUnion'>HandleUnion</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -855,13 +900,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleUnionStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#HandleUnion'>HandleUnion</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -871,27 +918,31 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MultiFieldStruct.h1">
             <td><code>h1</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MultiFieldStruct.s">
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#HandleStruct'>HandleStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MultiFieldStruct.h2">
             <td><code>h2</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -901,13 +952,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#HandleStruct'>HandleStruct</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -925,6 +978,7 @@
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="HandleTable.h1">
@@ -933,14 +987,16 @@
             <td>
                 <code>handle&lt;event&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="HandleTable.h2">
             <td>2</td>
             <td><code>h2</code></td>
             <td>
                 <code><a class='link' href='#HandleStruct'>HandleStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -951,19 +1007,22 @@
 *Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=34)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="HandleUnion.h1">
             <td><code>h1</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="HandleUnion.h2">
             <td><code>h2</code></td>
             <td>
                 <code><a class='link' href='#HandleStruct'>HandleStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

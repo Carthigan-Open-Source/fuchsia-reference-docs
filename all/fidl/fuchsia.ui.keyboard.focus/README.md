@@ -5,6 +5,7 @@
 # fuchsia.ui.keyboard.focus
 
 
+
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
@@ -25,6 +26,7 @@ E.g. Root Presenter, or the Workstation Session.</li>
 <li><code>fuchsia.ui.input.InputMethodEditor</code> (for text editing)</li>
 </ul>
 
+
 ### Notify {#Controller.Notify}
 
 <p>Informs the implementer of <code>Controller</code> that further keyboard
@@ -42,6 +44,7 @@ the consumer associated with <code>view_ref</code>.</li>
 before calling again, to avoid queueing large numbers of
 of updates.</li>
 </ul>
+
 
 #### Request {#Controller.Notify_Request}
 <table>

@@ -15,6 +15,7 @@ understands and is therefore better informed when to produce a timesample.</p>
 <p>UTC time is distributed by the system. Clients that need to obtain UTC time
 should use the standard libraries provided by their runtime.</p>
 
+
 ## **PROTOCOLS**
 
 ## PullSource {#PullSource}
@@ -22,11 +23,13 @@ should use the standard libraries provided by their runtime.</p>
 
 <p>A protocol for time sources that produce time samples on demand.</p>
 
+
 ### NextPossibleSampleTime {#PullSource.NextPossibleSampleTime}
 
 <p>Returns the monotonic time at which the PullSource is willing to produce
 another sample. If the PullSource is not rate limited it may return the
 current monotonic time or earlier.</p>
+
 
 #### Request {#PullSource.NextPossibleSampleTime_Request}
 <table>
@@ -52,6 +55,7 @@ another sample. For example, this can occur if a server requests that the
 source make less frequent requests. In this case, the client should call
 <code>NextSampleTime</code> to retrieve the next time it may request a sample.</p>
 
+
 #### Request {#PullSource.Sample_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -72,6 +76,7 @@ source make less frequent requests. In this case, the client should call
 
 <p>Notifies the time source of changes to global properties of the device
 that it may use to increase accuracy of time measurements.</p>
+
 
 #### Request {#PullSource.UpdateDeviceProperties_Request}
 <table>
@@ -94,10 +99,12 @@ for handling them internally. Instead, a PushSource reports a general health
 indication through the <code>WatchHealth</code> method to reflect whether or not it
 expects to successfully produce time samples.</p>
 
+
 ### UpdateDeviceProperties {#PushSource.UpdateDeviceProperties}
 
 <p>Notifies the time source of changes to global properties of the device
 that it may use to increase accuracy of time measurements.</p>
+
 
 #### Request {#PushSource.UpdateDeviceProperties_Request}
 <table>
@@ -124,6 +131,7 @@ not necessarily trigger sample collection.</p>
 request is active, the channel is closed with a ZX_ERR_BAD_STATE
 epitaph.</p>
 
+
 #### Request {#PushSource.WatchSample_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -149,6 +157,7 @@ the last status reported to the client.</p>
 request is active, the channel is closed with a ZX_ERR_BAD_STATE
 epitaph.</p>
 
+
 #### Request {#PushSource.WatchStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -171,10 +180,12 @@ epitaph.</p>
 <p>A protocol which defines common methods for all time sources. Should not be
 implemented directly.</p>
 
+
 ### UpdateDeviceProperties {#TimeSource.UpdateDeviceProperties}
 
 <p>Notifies the time source of changes to global properties of the device
 that it may use to increase accuracy of time measurements.</p>
+
 
 #### Request {#TimeSource.UpdateDeviceProperties_Request}
 <table>
@@ -197,13 +208,15 @@ that it may use to increase accuracy of time measurements.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PullSource_Sample_Response.sample">
             <td><code>sample</code></td>
             <td>
                 <code><a class='link' href='#TimeSample'>TimeSample</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -220,52 +233,61 @@ Type: <code>uint32</code>
 <p>Enum of reasons why producing a time sample failed.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>1</code></td>
             <td><p>An error occurred that cannot be classified as one of the more specific
 error statuses.</p>
+
 </td>
         </tr><tr id="Error.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>2</code></td>
             <td><p>An internal error occurred. This usually indicates a bug in the
 component implementation.</p>
+
 </td>
         </tr><tr id="Error.RESOURCE">
             <td><code>RESOURCE</code></td>
             <td><code>3</code></td>
             <td><p>A local resource error occurred such as IO, FIDL, or memory allocation
 failure.</p>
+
 </td>
         </tr><tr id="Error.NETWORK">
             <td><code>NETWORK</code></td>
             <td><code>4</code></td>
             <td><p>A network error occurred.</p>
+
 </td>
         </tr><tr id="Error.HARDWARE">
             <td><code>HARDWARE</code></td>
             <td><code>5</code></td>
             <td><p>Some hardware that the time source depends on failed.</p>
+
 </td>
         </tr><tr id="Error.PROTOCOL">
             <td><code>PROTOCOL</code></td>
             <td><code>6</code></td>
             <td><p>A retriable error specific to the implemented time protocol occurred, such
 as a malformed response from a remote server.</p>
+
 </td>
         </tr><tr id="Error.PROTOCOL_UNRECOVERABLE">
             <td><code>PROTOCOL_UNRECOVERABLE</code></td>
             <td><code>7</code></td>
             <td><p>Sampling failed in a nonretriable way. Examples include failed
 authentication, or a missing configuration.</p>
+
 </td>
         </tr><tr id="Error.RATE_LIMITED">
             <td><code>RATE_LIMITED</code></td>
             <td><code>8</code></td>
             <td><p>The request was made too soon and the client should wait before making
 another request.</p>
+
 </td>
         </tr></table>
 
@@ -277,46 +299,54 @@ Type: <code>uint32</code>
 <p>Enum of states a PullSource may be in.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Status.INITIALIZING">
             <td><code>INITIALIZING</code></td>
             <td><code>0</code></td>
             <td><p>The time source is performing setup steps or waiting for dependencies such
 as network to become available.</p>
+
 </td>
         </tr><tr id="Status.OK">
             <td><code>OK</code></td>
             <td><code>1</code></td>
             <td><p>The time source is healthy and expects to produce time samples.</p>
+
 </td>
         </tr><tr id="Status.UNKNOWN_UNHEALTHY">
             <td><code>UNKNOWN_UNHEALTHY</code></td>
             <td><code>2</code></td>
             <td><p>The time source does not expect to produce time samples for reasons that
 cannot be classified as one of the more specific statuses.</p>
+
 </td>
         </tr><tr id="Status.NETWORK">
             <td><code>NETWORK</code></td>
             <td><code>3</code></td>
             <td><p>The time source is unable to produce time samples due to network availability
 issues.</p>
+
 </td>
         </tr><tr id="Status.HARDWARE">
             <td><code>HARDWARE</code></td>
             <td><code>4</code></td>
             <td><p>The time source is unable to produce time samples due to hardware issues.</p>
+
 </td>
         </tr><tr id="Status.PROTOCOL">
             <td><code>PROTOCOL</code></td>
             <td><code>5</code></td>
             <td><p>The time source is unable to produce time samples due to errors specific to
 the implemented time protocol.</p>
+
 </td>
         </tr><tr id="Status.RESOURCE">
             <td><code>RESOURCE</code></td>
             <td><code>6</code></td>
             <td><p>The time source is unable to produce time samples due to local resource errors
 such as IO, FIDL, or memory allocation.</p>
+
 </td>
         </tr></table>
 
@@ -332,6 +362,7 @@ such as IO, FIDL, or memory allocation.</p>
 <p>Device global properties a time source may use to help it sample time.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
@@ -345,6 +376,7 @@ such as IO, FIDL, or memory allocation.</p>
 which the time was measured.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="TimeSample.utc">
@@ -354,6 +386,7 @@ which the time was measured.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>The UTC time sample. Must always be provided.</p>
+
 </td>
         </tr><tr id="TimeSample.monotonic">
             <td>2</td>
@@ -362,6 +395,7 @@ which the time was measured.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>The monotonic time at which the sample was most valid. Must always be provided.</p>
+
 </td>
         </tr><tr id="TimeSample.standard_deviation">
             <td>3</td>
@@ -371,6 +405,7 @@ which the time was measured.</p>
             </td>
             <td><p>The standard deviation representing the error distribution of the UTC measurement.
 Must always be provided.</p>
+
 </td>
         </tr></table>
 
@@ -382,19 +417,22 @@ Must always be provided.</p>
 *Defined in [fuchsia.time.external/external.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.time.external/external.fidl;l=40)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PullSource_Sample_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PullSource_Sample_Response'>PullSource_Sample_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PullSource_Sample_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

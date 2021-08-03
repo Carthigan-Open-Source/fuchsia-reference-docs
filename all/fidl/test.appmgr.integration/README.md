@@ -5,13 +5,16 @@
 # test.appmgr.integration
 
 
+
 ## **PROTOCOLS**
 
 ## DataFileReaderWriter {#DataFileReaderWriter}
 *Defined in [test.appmgr.integration/data_file_reader_writer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/util/data_file_reader_writer.fidl;l=11)*
 
 
+
 ### ReadFile {#DataFileReaderWriter.ReadFile}
+
 
 
 #### Request {#DataFileReaderWriter.ReadFile_Request}
@@ -36,6 +39,7 @@
         </tr></table>
 
 ### WriteFile {#DataFileReaderWriter.WriteFile}
+
 
 
 #### Request {#DataFileReaderWriter.WriteFile_Request}

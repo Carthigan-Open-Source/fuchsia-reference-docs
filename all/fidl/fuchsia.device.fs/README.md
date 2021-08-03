@@ -5,6 +5,7 @@
 # fuchsia.device.fs
 
 
+
 ## **PROTOCOLS**
 
 ## Exporter {#Exporter}
@@ -12,10 +13,12 @@
 
 <p>Protocol through which a driver can export services to devfs.</p>
 
+
 ### Export {#Exporter.Export}
 
 <p>Export <code>service_node</code> to <code>devfs_path</code>. If <code>protocol_id</code> matches a known
 protocol, <code>service_node</code> will also be accessible through a class path.</p>
+
 
 #### Request {#Exporter.Export_Request}
 <table>
@@ -57,6 +60,7 @@ protocol, <code>service_node</code> will also be accessible through a class path
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -73,19 +77,22 @@ protocol, <code>service_node</code> will also be accessible through a class path
 *Defined in [fuchsia.device.fs/exporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.fs/exporter.fidl;l=19)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Exporter_Export_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Exporter_Export_Response'>Exporter_Export_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Exporter_Export_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

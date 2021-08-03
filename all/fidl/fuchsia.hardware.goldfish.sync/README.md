@@ -5,13 +5,16 @@
 # fuchsia.hardware.goldfish.sync
 
 
+
 ## **PROTOCOLS**
 
 ## GoldfishSync {#GoldfishSync}
 *Defined in [fuchsia.hardware.goldfish.sync/goldfish-sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.sync/goldfish-sync.fidl;l=10)*
 
 
+
 ### CreateTimeline {#GoldfishSync.CreateTimeline}
+
 
 
 #### Request {#GoldfishSync.CreateTimeline_Request}

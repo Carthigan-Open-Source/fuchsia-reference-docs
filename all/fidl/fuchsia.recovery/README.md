@@ -5,6 +5,7 @@
 # fuchsia.recovery
 
 
+
 ## **PROTOCOLS**
 
 ## FactoryReset {#FactoryReset}
@@ -12,10 +13,12 @@
 
 <p>A protocol for intitiating a factory reset.</p>
 
+
 ### Reset {#FactoryReset.Reset}
 
 <p>Request an immediate factory reset. If unsuccessful will return an
 error.</p>
+
 
 #### Request {#FactoryReset.Reset_Request}
 <table>

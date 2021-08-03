@@ -5,6 +5,7 @@
 # fuchsia.virtualconsole
 
 
+
 ## **PROTOCOLS**
 
 ## SessionManager {#SessionManager}
@@ -12,9 +13,11 @@
 
 <p>Manages virtual console sessions.</p>
 
+
 ### CreateSession {#SessionManager.CreateSession}
 
 <p>Create a new virtual console session.</p>
+
 
 #### Request {#SessionManager.CreateSession_Request}
 <table>
@@ -40,6 +43,7 @@
 ### HasPrimaryConnected {#SessionManager.HasPrimaryConnected}
 
 <p>Returns true if virtcon currently has a display that it can display something on.</p>
+
 
 #### Request {#SessionManager.HasPrimaryConnected_Request}
 <table>

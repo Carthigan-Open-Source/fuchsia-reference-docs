@@ -5,15 +5,18 @@
 # fidl.examples.routing.echo
 
 
+
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
 *Defined in [fidl.examples.routing.echo/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/components/routing/fidl/echo.fidl;l=7)*
 
 
+
 ### EchoString {#Echo.EchoString}
 
 <p>Returns the input.</p>
+
 
 #### Request {#Echo.EchoString_Request}
 <table>

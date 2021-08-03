@@ -5,15 +5,18 @@
 # fuchsia.hardware.i2c
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
 *Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=61)*
 
 
+
 ### SubordinateTransfer {#Device.SubordinateTransfer}
 
 <p>Send and receive data on the I2C device.</p>
+
 
 #### Request {#Device.SubordinateTransfer_Request}
 <table>
@@ -45,6 +48,7 @@
 *Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=73)*
 
 
+
 ### Transfer {#Device2.Transfer}
 
 <p>Write and read segments of data for a particular I2C device.</p>
@@ -60,6 +64,7 @@ data itself returned in vectors.</p>
 <code>write_segments_data</code> would be a vector with 1 element including the 2 bytes address of the
 read. Upon success <code>read_segments_data</code> would return a vector with one element, the byte
 read.</p>
+
 
 #### Request {#Device2.Transfer_Request}
 <table>
@@ -96,7 +101,9 @@ read.</p>
 *Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=23)*
 
 
+
 ### GetInterrupt {#I2c.GetInterrupt}
+
 
 
 #### Request {#I2c.GetInterrupt_Request}
@@ -129,6 +136,7 @@ read.</p>
 
 <p>Returns the maximum transfer size for read and write operations on the channel.</p>
 
+
 #### Request {#I2c.GetMaxTransferSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -159,6 +167,7 @@ kept alive after this call.  For read ops, i2c_op_t.data is ignored.  Any combin
 reads and writes can be specified.  At least the last op must have the stop flag set.
 The results of the operations are returned asynchronously via the transact_cb.
 The cookie parameter can be used to pass your own private data to the transact_cb callback.</p>
+
 
 #### Request {#I2c.Transact_Request}
 <table>
@@ -195,13 +204,15 @@ The cookie parameter can be used to pass your own private data to the transact_c
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device2_Transfer_Response.read_segments_data">
             <td><code>read_segments_data</code></td>
             <td>
                 <code>vector&lt;vector&lt;uint8&gt;&gt;[8]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -212,27 +223,31 @@ The cookie parameter can be used to pass your own private data to the transact_c
 <p>See <code>Transact</code> below for usage.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="I2cOp.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="I2cOp.is_read">
             <td><code>is_read</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="I2cOp.stop">
             <td><code>stop</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -245,20 +260,23 @@ TODO(fxbug.dev/32864): Avoid requiring serialization and have SubordinateTransfe
 <code>vector&lt;Segment&gt;:MAX_SEGMENTS</code> instead once we have better support in the C bindings or for C++.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Segment.type">
             <td><code>type</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Segment.len">
             <td><code>len</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -274,21 +292,25 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SegmentType.END">
             <td><code>END</code></td>
             <td><code>1</code></td>
             <td><p>Flags the end of a serialized list of segments.</p>
+
 </td>
         </tr><tr id="SegmentType.READ">
             <td><code>READ</code></td>
             <td><code>2</code></td>
             <td><p>Segment to be read from the I2C device.</p>
+
 </td>
         </tr><tr id="SegmentType.WRITE">
             <td><code>WRITE</code></td>
             <td><code>3</code></td>
             <td><p>Segment to be written to the I2C device.</p>
+
 </td>
         </tr></table>
 
@@ -304,6 +326,7 @@ Type: <code>uint32</code>
 <p>Passed to the i2c driver in metadata as DEVICE_METADATA_I2C_CHANNELS.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="I2CBusMetadata.channels">
@@ -312,7 +335,8 @@ Type: <code>uint32</code>
             <td>
                 <code>vector&lt;<a class='link' href='#I2CChannel'>I2CChannel</a>&gt;[128]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### I2CChannel  {#I2CChannel data-text="I2CChannel"}
@@ -321,6 +345,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=21)*
 
 <p>Used to inform the i2c driver about an attached i2c device.</p>
+
 
 
 <table>
@@ -332,6 +357,7 @@ Type: <code>uint32</code>
                 <code>uint32</code>
             </td>
             <td><p>ID of the bus that this device is on.</p>
+
 </td>
         </tr><tr id="I2CChannel.address">
             <td>2</td>
@@ -340,6 +366,7 @@ Type: <code>uint32</code>
                 <code>uint16</code>
             </td>
             <td><p>Adress of the device.</p>
+
 </td>
         </tr><tr id="I2CChannel.i2c_class">
             <td>3</td>
@@ -349,6 +376,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>Class of the device.
 TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
+
 </td>
         </tr><tr id="I2CChannel.vid">
             <td>4</td>
@@ -357,6 +385,7 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
                 <code>uint32</code>
             </td>
             <td><p>Vendor ID. Used when binding via platform bus device IDs.</p>
+
 </td>
         </tr><tr id="I2CChannel.pid">
             <td>5</td>
@@ -365,6 +394,7 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
                 <code>uint32</code>
             </td>
             <td><p>Product ID. Used when binding via platform bus device IDs.</p>
+
 </td>
         </tr><tr id="I2CChannel.did">
             <td>6</td>
@@ -373,6 +403,7 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
                 <code>uint32</code>
             </td>
             <td><p>Device ID. Used when binding via platform bus device IDs.</p>
+
 </td>
         </tr><tr id="I2CChannel.is_bus_controller">
             <td>7</td>
@@ -381,6 +412,7 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
                 <code>bool</code>
             </td>
             <td><p>Are we in charge of the bus?</p>
+
 </td>
         </tr><tr id="I2CChannel.is_ten_bit">
             <td>8</td>
@@ -389,6 +421,7 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
                 <code>bool</code>
             </td>
             <td><p>Is this device using 10-bit addressing mode (if false, use 7-bit).</p>
+
 </td>
         </tr><tr id="I2CChannel.bus_speed">
             <td>9</td>
@@ -397,6 +430,7 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
                 <code>uint32</code>
             </td>
             <td><p>Speed of the bus.</p>
+
 </td>
         </tr></table>
 
@@ -408,19 +442,22 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
 *Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=93)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device2_Transfer_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device2_Transfer_Response'>Device2_Transfer_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device2_Transfer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -436,7 +473,8 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
                     <code>61440</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="I2C_MAX_RW_OPS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=9">I2C_MAX_RW_OPS</a></td>
@@ -444,7 +482,8 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="I2C_MAX_TOTAL_TRANSFER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=10">I2C_MAX_TOTAL_TRANSFER</a></td>
@@ -452,7 +491,8 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
                     <code>4096</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_COUNT_SEGMENTS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=9">MAX_COUNT_SEGMENTS</a></td>
@@ -460,7 +500,8 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_I2C_CHANNEL">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=10">MAX_I2C_CHANNEL</a></td>
@@ -468,7 +509,8 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_TRANSFER_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=8">MAX_TRANSFER_SIZE</a></td>
@@ -476,7 +518,8 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
                     <code>8196</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

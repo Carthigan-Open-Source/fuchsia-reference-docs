@@ -5,6 +5,7 @@
 # fuchsia.hardware.dotmatrixdisplay
 
 
+
 ## **PROTOCOLS**
 
 ## DotmatrixDisplay {#DotmatrixDisplay}
@@ -17,9 +18,11 @@ of pixels. The display could be monochromatic or have RGB values. This
 protocol is NOT for a display with lots of pixels or extra hardware like an
 HDMI or DP display.</p>
 
+
 ### GetConfig {#DotmatrixDisplay.GetConfig}
 
 <p>Get the configuration to display the screen.</p>
+
 
 #### Request {#DotmatrixDisplay.GetConfig_Request}
 <table>
@@ -40,6 +43,7 @@ HDMI or DP display.</p>
 ### SetScreen {#DotmatrixDisplay.SetScreen}
 
 <p>Set the screen memory. Calling this function will update the display.</p>
+
 
 #### Request {#DotmatrixDisplay.SetScreen_Request}
 <table>
@@ -72,9 +76,11 @@ of pixels. The display could be monochromatic or have RGB values. This
 protocol is NOT for a display with lots of pixels or extra hardware like an
 HDMI or DP display.</p>
 
+
 ### GetConfig {#DotmatrixDisplay.GetConfig}
 
 <p>Get the configuration to display the screen.</p>
+
 
 #### Request {#DotmatrixDisplay.GetConfig_Request}
 <table>
@@ -95,6 +101,7 @@ HDMI or DP display.</p>
 ### SetScreen {#DotmatrixDisplay.SetScreen}
 
 <p>Set the screen memory. Calling this function will update the display.</p>
+
 
 #### Request {#DotmatrixDisplay.SetScreen_Request}
 <table>
@@ -126,6 +133,7 @@ HDMI or DP display.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DotmatrixDisplayConfig.width">
             <td><code>width</code></td>
@@ -133,6 +141,7 @@ HDMI or DP display.</p>
                 <code>uint32</code>
             </td>
             <td><p>The screen's width in pixels.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="DotmatrixDisplayConfig.height">
@@ -141,6 +150,7 @@ HDMI or DP display.</p>
                 <code>uint32</code>
             </td>
             <td><p>The screen's height in pixels.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="DotmatrixDisplayConfig.format">
@@ -148,14 +158,16 @@ HDMI or DP display.</p>
             <td>
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DotmatrixDisplayConfig.layout">
             <td><code>layout</code></td>
             <td>
                 <code><a class='link' href='#ScreenLayout'>ScreenLayout</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -165,6 +177,7 @@ HDMI or DP display.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DotmatrixDisplayConfig.width">
             <td><code>width</code></td>
@@ -172,6 +185,7 @@ HDMI or DP display.</p>
                 <code>uint32</code>
             </td>
             <td><p>The screen's width in pixels.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="DotmatrixDisplayConfig.height">
@@ -180,6 +194,7 @@ HDMI or DP display.</p>
                 <code>uint32</code>
             </td>
             <td><p>The screen's height in pixels.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="DotmatrixDisplayConfig.format">
@@ -187,14 +202,16 @@ HDMI or DP display.</p>
             <td>
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DotmatrixDisplayConfig.layout">
             <td><code>layout</code></td>
             <td>
                 <code><a class='link' href='#ScreenLayout'>ScreenLayout</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -211,11 +228,13 @@ Type: <code>uint32</code>
 <p>This describes the format for each pixel in the screen.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PixelFormat.MONOCHROME">
             <td><code>MONOCHROME</code></td>
             <td><code>0</code></td>
             <td><p>Pixels have on or off value (0 or 1). There is one bit per pixel.</p>
+
 </td>
         </tr></table>
 
@@ -227,11 +246,13 @@ Type: <code>uint32</code>
 <p>This describes the format for each pixel in the screen.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PixelFormat.MONOCHROME">
             <td><code>MONOCHROME</code></td>
             <td><code>0</code></td>
             <td><p>Pixels have on or off value (0 or 1). There is one bit per pixel.</p>
+
 </td>
         </tr></table>
 
@@ -243,18 +264,21 @@ Type: <code>uint32</code>
 <p>Describes the layout of the pixels within the screen vector.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ScreenLayout.COLUMN_TB_ROW_LR">
             <td><code>COLUMN_TB_ROW_LR</code></td>
             <td><code>0</code></td>
             <td><p>The vector is laid out with columns top-to-bottom. The columns
 are organized into rows that go left-to-right.</p>
+
 </td>
         </tr><tr id="ScreenLayout.ROW_LR_COLUMN_TB">
             <td><code>ROW_LR_COLUMN_TB</code></td>
             <td><code>1</code></td>
             <td><p>The vector is laid out with rows left-to-right. The rows
 are organized into columns that go top-to-bottom.</p>
+
 </td>
         </tr></table>
 
@@ -266,18 +290,21 @@ Type: <code>uint32</code>
 <p>Describes the layout of the pixels within the screen vector.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ScreenLayout.COLUMN_TB_ROW_LR">
             <td><code>COLUMN_TB_ROW_LR</code></td>
             <td><code>1</code></td>
             <td><p>The vector is laid out with columns top-to-bottom. The columns
 are organized into rows that go left-to-right.</p>
+
 </td>
         </tr><tr id="ScreenLayout.ROW_LR_COLUMN_TB">
             <td><code>ROW_LR_COLUMN_TB</code></td>
             <td><code>2</code></td>
             <td><p>The vector is laid out with rows left-to-right. The rows
 are organized into columns that go top-to-bottom.</p>
+
 </td>
         </tr></table>
 
@@ -298,7 +325,8 @@ are organized into columns that go top-to-bottom.</p>
                     <code>4096</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

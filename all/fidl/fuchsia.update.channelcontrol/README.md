@@ -5,6 +5,7 @@
 # fuchsia.update.channelcontrol
 
 
+
 ## **PROTOCOLS**
 
 ## ChannelControl {#ChannelControl}
@@ -12,12 +13,14 @@
 
 <p>Control the target update channel, this is the channel we will use on the next update check.</p>
 
+
 ### GetCurrent {#ChannelControl.GetCurrent}
 
 <p>Retrieve the currently active update channel.</p>
 <ul>
 <li>response <code>channel</code> the currently active update channel.</li>
 </ul>
+
 
 #### Request {#ChannelControl.GetCurrent_Request}
 <table>
@@ -47,6 +50,7 @@ checks.  It's always one of:
 <li>response <code>channel</code> the current target channel.</li>
 </ul>
 
+
 #### Request {#ChannelControl.GetTarget_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -67,6 +71,7 @@ checks.  It's always one of:
 
 <p>Get the list of well-known target channels that can be passed to SetTarget().
 There may be other, unlisted channels.</p>
+
 
 #### Request {#ChannelControl.GetTargetList_Request}
 <table>
@@ -94,6 +99,7 @@ valid.</p>
 <ul>
 <li>request <code>channel</code> the new target channel name (name used by the updater)</li>
 </ul>
+
 
 #### Request {#ChannelControl.SetTarget_Request}
 <table>

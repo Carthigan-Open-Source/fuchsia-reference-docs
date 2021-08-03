@@ -5,10 +5,12 @@
 # fuchsia.hardware.light
 
 
+
 ## **PROTOCOLS**
 
 ## Light {#Light}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=43)*
+
 
 
 ### GetCurrentBrightnessValue {#Light.GetCurrentBrightnessValue}
@@ -18,6 +20,7 @@ is minimum brightness and 1.0 is maximum.
 If the capability 'BRIGHTNESS' is not supported by this light, returns NOT_SUPPORTED.
 Use GetInfo to check if light supports this operation.
 index: a number between 0 inclusive and the count received from GetNumLights.</p>
+
 
 #### Request {#Light.GetCurrentBrightnessValue_Request}
 <table>
@@ -47,6 +50,7 @@ If the capability 'RGB' is not supported by this light, returns NOT_SUPPORTED.
 Use GetInfo to check if light supports this operation.
 index: a number between 0 inclusive and the count received from GetNumLights.</p>
 
+
 #### Request {#Light.GetCurrentRgbValue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -75,6 +79,7 @@ the value is False.
 If the capability 'SIMPLE' is not supported by this light, returns NOT_SUPPORTED.
 Use GetInfo to check if light supports this operation.
 index: a number between 0 inclusive and the count received from GetNumLights.</p>
+
 
 #### Request {#Light.GetCurrentSimpleValue_Request}
 <table>
@@ -106,6 +111,7 @@ If the capability 'BRIGHTNESS' is not supported by this group, returns NOT_SUPPO
 Use GetGroupInfo to check if group supports this operation.
 group_id: a number between 0 inclusive and the count received from GetNumLightGroups.</p>
 
+
 #### Request {#Light.GetGroupCurrentBrightnessValue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -134,6 +140,7 @@ If group_id is invalid, INVALID_INDEX will be returned.
 If the capability 'RGB' is not supported by this group, returns NOT_SUPPORTED.
 Use GetGroupInfo to check if group supports this operation.
 group_id: a number between 0 inclusive and the count received from GetNumLightGroups.</p>
+
 
 #### Request {#Light.GetGroupCurrentRgbValue_Request}
 <table>
@@ -165,6 +172,7 @@ If the capability 'SIMPLE' is not supported by this group, returns NOT_SUPPORTED
 Use GetGroupInfo to check if group supports this operation.
 group_id: a number between 0 inclusive and the count received from GetNumLightGroups.</p>
 
+
 #### Request {#Light.GetGroupCurrentSimpleValue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -190,6 +198,7 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
 
 <p>Returns group info for the light group.
 group_id: a number between 0 inclusive and the count received from GetNumLightGroups.</p>
+
 
 #### Request {#Light.GetGroupInfo_Request}
 <table>
@@ -217,6 +226,7 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
 <p>Returns info for the single light.
 index: Index of the light defined by board. Must be less than value returned by GetNumLights.</p>
 
+
 #### Request {#Light.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -243,6 +253,7 @@ index: Index of the light defined by board. Must be less than value returned by 
 <p>Returns the total number of light groups (does not count single lights).
 The light groups are addressed using &quot;group_id&quot; parameter in the calls below.</p>
 
+
 #### Request {#Light.GetNumLightGroups_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -265,6 +276,7 @@ The light groups are addressed using &quot;group_id&quot; parameter in the calls
 This will typically be 1 for a simple LED light, but may be greater than one for an array of
 lights or a more complicated lighting device.
 The multiple lights are addressed using &quot;index&quot; parameter in the calls below.</p>
+
 
 #### Request {#Light.GetNumLights_Request}
 <table>
@@ -289,6 +301,7 @@ maximum.
 If the capability 'BRIGHTNESS' is not supported by this light, returns NOT_SUPPORTED.
 Use GetInfo to check if light supports this operation.
 index: a number between 0 inclusive and the count received from GetNumLights.</p>
+
 
 #### Request {#Light.SetBrightnessValue_Request}
 <table>
@@ -325,6 +338,7 @@ If the capability 'BRIGHTNESS' is not supported by this group, returns NOT_SUPPO
 Use GetGroupInfo to check if group supports this operation.
 group_id: a number between 0 inclusive and the count received from GetNumLightGroups.</p>
 
+
 #### Request {#Light.SetGroupBrightnessValue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -358,6 +372,7 @@ If group_id is invalid, INVALID_INDEX will be returned.
 If the capability 'RGB' is not supported by this group, returns NOT_SUPPORTED.
 Use GetGroupInfo to check if group supports this operation.
 group_id: a number between 0 inclusive and the count received from GetNumLightGroups.</p>
+
 
 #### Request {#Light.SetGroupRgbValue_Request}
 <table>
@@ -394,6 +409,7 @@ If the capability 'SIMPLE' is not supported by this group, returns NOT_SUPPORTED
 Use GetGroupInfo to check if group supports this operation.
 group_id: a number between 0 inclusive and the count received from GetNumLightGroups.</p>
 
+
 #### Request {#Light.SetGroupSimpleValue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -426,6 +442,7 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
 If the capability 'RGB' is not supported by this light, returns NOT_SUPPORTED.
 Use GetInfo to check if light supports this operation.
 index: a number between 0 inclusive and the count received from GetNumLights.</p>
+
 
 #### Request {#Light.SetRgbValue_Request}
 <table>
@@ -460,6 +477,7 @@ set to 'FALSE' to turn off the light.
 If the capability 'SIMPLE' is not supported by this light, returns NOT_SUPPORTED.
 Use GetInfo to check if light supports this operation.
 index: a number between 0 inclusive and the count received from GetNumLights.</p>
+
 
 #### Request {#Light.SetSimpleValue_Request}
 <table>
@@ -496,27 +514,31 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GroupInfo.name">
             <td><code>name</code></td>
             <td>
                 <code>string[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="GroupInfo.count">
             <td><code>count</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="GroupInfo.capability">
             <td><code>capability</code></td>
             <td>
                 <code><a class='link' href='#Capability'>Capability</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -526,20 +548,23 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Info.name">
             <td><code>name</code></td>
             <td>
                 <code>string[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Info.capability">
             <td><code>capability</code></td>
             <td>
                 <code><a class='link' href='#Capability'>Capability</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -549,13 +574,15 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Light_GetCurrentBrightnessValue_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -565,13 +592,15 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Light_GetCurrentRgbValue_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Rgb'>Rgb</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -581,13 +610,15 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Light_GetCurrentSimpleValue_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -597,13 +628,15 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Light_GetGroupCurrentBrightnessValue_Response.values">
             <td><code>values</code></td>
             <td>
                 <code>vector&lt;float64&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -613,13 +646,15 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Light_GetGroupCurrentRgbValue_Response.values">
             <td><code>values</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Rgb'>Rgb</a>&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -629,13 +664,15 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Light_GetGroupCurrentSimpleValue_Response.values">
             <td><code>values</code></td>
             <td>
                 <code>vector&lt;bool&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -645,13 +682,15 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Light_GetGroupInfo_Response.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#GroupInfo'>GroupInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -661,19 +700,22 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Light_GetInfo_Response.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#Info'>Info</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Light_SetBrightnessValue_Response  {#Light_SetBrightnessValue_Response data-text="Light_SetBrightnessValue_Response"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=106)*
+
 
 
 
@@ -686,12 +728,14 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Light_SetGroupRgbValue_Response  {#Light_SetGroupRgbValue_Response data-text="Light_SetGroupRgbValue_Response"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=200)*
+
 
 
 
@@ -704,12 +748,14 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Light_SetRgbValue_Response  {#Light_SetRgbValue_Response data-text="Light_SetRgbValue_Response"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=125)*
+
 
 
 
@@ -722,6 +768,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -731,27 +778,31 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rgb.red">
             <td><code>red</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Rgb.green">
             <td><code>green</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Rgb.blue">
             <td><code>blue</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -767,22 +818,26 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Capability.BRIGHTNESS">
             <td><code>BRIGHTNESS</code></td>
             <td><code>1</code></td>
             <td><p>This capability indicates that the light supports setting brightness to a uint8_t value.
 If this capability is not supported, the light only supports off and on state.</p>
+
 </td>
         </tr><tr id="Capability.RGB">
             <td><code>RGB</code></td>
             <td><code>2</code></td>
             <td><p>This capability indicates that the light supports setting an RGB value.</p>
+
 </td>
         </tr><tr id="Capability.SIMPLE">
             <td><code>SIMPLE</code></td>
             <td><code>3</code></td>
             <td><p>No capabilities</p>
+
 </td>
         </tr></table>
 
@@ -793,23 +848,28 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LightError.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LightError.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LightError.INVALID_INDEX">
             <td><code>INVALID_INDEX</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LightError.FAILED">
             <td><code>FAILED</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -822,23 +882,27 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=94)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_GetCurrentBrightnessValue_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_GetCurrentBrightnessValue_Response'>Light_GetCurrentBrightnessValue_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Light_GetCurrentBrightnessValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Light_GetCurrentRgbValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_GetCurrentRgbValue_Result data-text="Light_GetCurrentRgbValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=114)*
+
 
 
 <table>
@@ -847,17 +911,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Light_GetCurrentRgbValue_Response'>Light_GetCurrentRgbValue_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Light_GetCurrentRgbValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Light_GetCurrentSimpleValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_GetCurrentSimpleValue_Result data-text="Light_GetCurrentSimpleValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=73)*
+
 
 
 <table>
@@ -866,17 +933,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Light_GetCurrentSimpleValue_Response'>Light_GetCurrentSimpleValue_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Light_GetCurrentSimpleValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Light_GetGroupCurrentBrightnessValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_GetGroupCurrentBrightnessValue_Result data-text="Light_GetGroupCurrentBrightnessValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=166)*
+
 
 
 <table>
@@ -885,17 +955,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Light_GetGroupCurrentBrightnessValue_Response'>Light_GetGroupCurrentBrightnessValue_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Light_GetGroupCurrentBrightnessValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Light_GetGroupCurrentRgbValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_GetGroupCurrentRgbValue_Result data-text="Light_GetGroupCurrentRgbValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=188)*
+
 
 
 <table>
@@ -904,17 +977,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Light_GetGroupCurrentRgbValue_Response'>Light_GetGroupCurrentRgbValue_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Light_GetGroupCurrentRgbValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Light_GetGroupCurrentSimpleValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_GetGroupCurrentSimpleValue_Result data-text="Light_GetGroupCurrentSimpleValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=143)*
+
 
 
 <table>
@@ -923,17 +999,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Light_GetGroupCurrentSimpleValue_Response'>Light_GetGroupCurrentSimpleValue_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Light_GetGroupCurrentSimpleValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Light_GetGroupInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_GetGroupInfo_Result data-text="Light_GetGroupInfo_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=131)*
+
 
 
 <table>
@@ -942,17 +1021,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Light_GetGroupInfo_Response'>Light_GetGroupInfo_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Light_GetGroupInfo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Light_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_GetInfo_Result data-text="Light_GetInfo_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=62)*
+
 
 
 <table>
@@ -961,17 +1043,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Light_GetInfo_Response'>Light_GetInfo_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Light_GetInfo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Light_SetBrightnessValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_SetBrightnessValue_Result data-text="Light_SetBrightnessValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=106)*
+
 
 
 <table>
@@ -980,17 +1065,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Light_SetBrightnessValue_Response'>Light_SetBrightnessValue_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Light_SetBrightnessValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Light_SetGroupBrightnessValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_SetGroupBrightnessValue_Result data-text="Light_SetGroupBrightnessValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=179)*
+
 
 
 <table>
@@ -999,17 +1087,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Light_SetGroupBrightnessValue_Response'>Light_SetGroupBrightnessValue_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Light_SetGroupBrightnessValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Light_SetGroupRgbValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_SetGroupRgbValue_Result data-text="Light_SetGroupRgbValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=200)*
+
 
 
 <table>
@@ -1018,17 +1109,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Light_SetGroupRgbValue_Response'>Light_SetGroupRgbValue_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Light_SetGroupRgbValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Light_SetGroupSimpleValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_SetGroupSimpleValue_Result data-text="Light_SetGroupSimpleValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=156)*
+
 
 
 <table>
@@ -1037,17 +1131,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Light_SetGroupSimpleValue_Response'>Light_SetGroupSimpleValue_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Light_SetGroupSimpleValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Light_SetRgbValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_SetRgbValue_Result data-text="Light_SetRgbValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=125)*
+
 
 
 <table>
@@ -1056,17 +1153,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Light_SetRgbValue_Response'>Light_SetRgbValue_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Light_SetRgbValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Light_SetSimpleValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_SetSimpleValue_Result data-text="Light_SetSimpleValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=85)*
+
 
 
 <table>
@@ -1075,13 +1175,15 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Light_SetSimpleValue_Response'>Light_SetSimpleValue_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Light_SetSimpleValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1097,7 +1199,8 @@ Type: <code>uint32</code>
                     <code>32</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

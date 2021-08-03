@@ -5,12 +5,14 @@
 # fuchsia.thermal
 
 
+
 ## **PROTOCOLS**
 
 ## Actor {#Actor}
 *Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=80)*
 
 <p>The protocol to receive thermal state updates from the fuchsia.thermal/Controller.</p>
+
 
 ### SetThermalState {#Actor.SetThermalState}
 
@@ -40,6 +42,7 @@ respectively.</p>
 ranges, which are defined based on the Actor's specified <code>trip_points</code>.</li>
 </ul>
 
+
 #### Request {#Actor.SetThermalState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -60,6 +63,7 @@ ranges, which are defined based on the Actor's specified <code>trip_points</code
 *Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=47)*
 
 <p>A protocol providing the API for a client service to subscribe to receive thermal state updates.</p>
+
 
 ### Subscribe {#Controller.Subscribe}
 
@@ -91,6 +95,7 @@ be returned.</li>
 <ul>
 <li>error a [fuchsia.thermal/Error] value indicating the reason (if any) that Subscribe failed</li>
 </ul>
+
 
 #### Request {#Controller.Subscribe_Request}
 <table>
@@ -132,6 +137,7 @@ be returned.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -146,6 +152,7 @@ is greater than or equal to <code>activate_at</code>, and deactivated when it is
 states.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TripPoint.deactivate_below">
             <td><code>deactivate_below</code></td>
@@ -153,6 +160,7 @@ states.</p>
                 <code>uint32</code>
             </td>
             <td><p>The trip point will be deactivated when thermal load drops below this value.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TripPoint.activate_at">
@@ -161,6 +169,7 @@ states.</p>
                 <code>uint32</code>
             </td>
             <td><p>The trip point will be activated when thermal load is greater than or equal to this value.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -179,15 +188,18 @@ Type: <code>uint32</code>
 leverage this extra information to thermally limit only specific subsystems as needed.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ActorType.UNSPECIFIED">
             <td><code>UNSPECIFIED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ActorType.AUDIO">
             <td><code>AUDIO</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
@@ -198,16 +210,19 @@ Type: <code>uint32</code>
 <p>Error codes for the thermal protocol.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>1</code></td>
             <td><p>The component encountered an unspecified error while performing the operation.</p>
+
 </td>
         </tr><tr id="Error.INVALID_ARGUMENTS">
             <td><code>INVALID_ARGUMENTS</code></td>
             <td><code>2</code></td>
             <td><p>At least one argument was invalid.</p>
+
 </td>
         </tr></table>
 
@@ -221,19 +236,22 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=76)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_Subscribe_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_Subscribe_Response'>Controller_Subscribe_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Controller_Subscribe_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -252,6 +270,7 @@ Type: <code>uint32</code>
             <td><p>The maximum value of the normalized thermal load. This value bounds the width (and therefore
 also the precision) of the normalized thermal limiting range starting from 0. Trip points must
 be specified within this range.</p>
+
 </td>
         </tr>
     <tr id="MAX_TRIP_POINT_COUNT">
@@ -262,6 +281,7 @@ be specified within this range.</p>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of trip points that may be specified in the <code>trip_points</code> vector argument to
 <code>Subscribe</code>.</p>
+
 </td>
         </tr>
     

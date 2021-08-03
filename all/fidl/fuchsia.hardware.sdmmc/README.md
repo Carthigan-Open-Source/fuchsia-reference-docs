@@ -5,13 +5,16 @@
 # fuchsia.hardware.sdmmc
 
 
+
 ## **PROTOCOLS**
 
 ## InBandInterrupt {#InBandInterrupt}
 *Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdmmc/sdmmc.fidl;l=149)*
 
 
+
 ### Callback {#InBandInterrupt.Callback}
+
 
 
 #### Request {#InBandInterrupt.Callback_Request}
@@ -29,9 +32,11 @@
 *Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdmmc/sdmmc.fidl;l=155)*
 
 
+
 ### HostInfo {#Sdmmc.HostInfo}
 
 <p>Get host info.</p>
+
 
 #### Request {#Sdmmc.HostInfo_Request}
 <table>
@@ -58,6 +63,7 @@
 
 <p>Issue a hw reset.</p>
 
+
 #### Request {#Sdmmc.HwReset_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -72,6 +78,7 @@
 ### PerformTuning {#Sdmmc.PerformTuning}
 
 <p>Perform tuning.</p>
+
 
 #### Request {#Sdmmc.PerformTuning_Request}
 <table>
@@ -95,6 +102,7 @@
         </tr></table>
 
 ### RegisterInBandInterrupt {#Sdmmc.RegisterInBandInterrupt}
+
 
 
 #### Request {#Sdmmc.RegisterInBandInterrupt_Request}
@@ -130,6 +138,7 @@ this call or any time it is used in a request, and may keep it pinned until the 
 unregistered. client_id may be in [0, SDMMC_MAX_CLIENT_ID] and identifies the ID space for
 this VMO to be registered in (that is, two different VMOs may use the same ID if they are
 registered for different clients).</p>
+
 
 #### Request {#Sdmmc.RegisterVmo_Request}
 <table>
@@ -181,6 +190,7 @@ registered for different clients).</p>
 
 <p>Issue a request.</p>
 
+
 #### Request {#Sdmmc.Request_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -222,6 +232,7 @@ client.</li>
 <li>Call zx_vmo_op_range with ZX_VMO_OP_CACHE_CLEAN on all other buffers.</li>
 </ul>
 
+
 #### Request {#Sdmmc.RequestNew_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -252,6 +263,7 @@ client.</li>
 
 <p>Set bus frequency, zero means disable the clock to the card.</p>
 
+
 #### Request {#Sdmmc.SetBusFreq_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -276,6 +288,7 @@ client.</li>
 ### SetBusWidth {#Sdmmc.SetBusWidth}
 
 <p>Set bus width.</p>
+
 
 #### Request {#Sdmmc.SetBusWidth_Request}
 <table>
@@ -302,6 +315,7 @@ client.</li>
 
 <p>Set signal voltage.</p>
 
+
 #### Request {#Sdmmc.SetSignalVoltage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -327,6 +341,7 @@ client.</li>
 
 <p>Set mmc timing.</p>
 
+
 #### Request {#Sdmmc.SetTiming_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -351,6 +366,7 @@ client.</li>
 ### UnregisterVmo {#Sdmmc.UnregisterVmo}
 
 <p>The callee unmaps/unpins the VMO and returns ownership to the caller.</p>
+
 
 #### Request {#Sdmmc.UnregisterVmo_Request}
 <table>
@@ -392,20 +408,23 @@ client.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdmmcBufferRegion.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='#SdmmcBuffer'>SdmmcBuffer</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SdmmcBufferRegion.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#SdmmcBufferType'>SdmmcBufferType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SdmmcBufferRegion.offset">
             <td><code>offset</code></td>
@@ -414,6 +433,7 @@ client.</li>
             </td>
             <td><p>Offset into the VMO to start reading or writing. This is relative to the offset passed to
 RegisterVmo if type is VMO_ID.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SdmmcBufferRegion.size">
@@ -422,6 +442,7 @@ RegisterVmo if type is VMO_ID.</p>
                 <code>uint64</code>
             </td>
             <td><p>Number of bytes to read from or write to this buffer region.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -432,6 +453,7 @@ RegisterVmo if type is VMO_ID.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdmmcHostInfo.caps">
             <td><code>caps</code></td>
@@ -439,6 +461,7 @@ RegisterVmo if type is VMO_ID.</p>
                 <code>uint64</code>
             </td>
             <td><p>Controller capabilities</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SdmmcHostInfo.max_transfer_size">
@@ -447,6 +470,7 @@ RegisterVmo if type is VMO_ID.</p>
                 <code>uint64</code>
             </td>
             <td><p>Maximum data request size</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SdmmcHostInfo.max_transfer_size_non_dma">
@@ -454,7 +478,8 @@ RegisterVmo if type is VMO_ID.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SdmmcHostInfo.max_buffer_regions">
             <td><code>max_buffer_regions</code></td>
@@ -462,6 +487,7 @@ RegisterVmo if type is VMO_ID.</p>
                 <code>uint64</code>
             </td>
             <td><p>The number of buffer regions that may be used in a single request.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SdmmcHostInfo.prefs">
@@ -470,6 +496,7 @@ RegisterVmo if type is VMO_ID.</p>
                 <code>uint64</code>
             </td>
             <td><p>Host specific preferences</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -481,27 +508,31 @@ RegisterVmo if type is VMO_ID.</p>
 <p>sdmmc requests. one per command</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdmmcReq.cmd_idx">
             <td><code>cmd_idx</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SdmmcReq.cmd_flags">
             <td><code>cmd_flags</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SdmmcReq.arg">
             <td><code>arg</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SdmmcReq.blockcount">
             <td><code>blockcount</code></td>
@@ -509,6 +540,7 @@ RegisterVmo if type is VMO_ID.</p>
                 <code>uint16</code>
             </td>
             <td><p>data command parameters</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SdmmcReq.blocksize">
@@ -516,14 +548,16 @@ RegisterVmo if type is VMO_ID.</p>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SdmmcReq.use_dma">
             <td><code>use_dma</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SdmmcReq.dma_vmo">
             <td><code>dma_vmo</code></td>
@@ -531,6 +565,7 @@ RegisterVmo if type is VMO_ID.</p>
                 <code>handle&lt;vmo&gt;</code>
             </td>
             <td><p>Used if use_dma is true</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SdmmcReq.virt">
@@ -539,6 +574,7 @@ RegisterVmo if type is VMO_ID.</p>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td><p>Used if use_dma is false</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SdmmcReq.buf_offset">
@@ -547,6 +583,7 @@ RegisterVmo if type is VMO_ID.</p>
                 <code>uint64</code>
             </td>
             <td><p>offset into dma_vmo or virt</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SdmmcReq.pmt">
@@ -554,14 +591,16 @@ RegisterVmo if type is VMO_ID.</p>
             <td>
                 <code>handle&lt;handle&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SdmmcReq.probe_tuning_cmd">
             <td><code>probe_tuning_cmd</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SdmmcReq.response">
             <td><code>response</code></td>
@@ -569,6 +608,7 @@ RegisterVmo if type is VMO_ID.</p>
                 <code>uint32[4]</code>
             </td>
             <td><p>response data</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SdmmcReq.status">
@@ -577,6 +617,7 @@ RegisterVmo if type is VMO_ID.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
             <td><p>status</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -587,34 +628,39 @@ RegisterVmo if type is VMO_ID.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdmmcReqNew.cmd_idx">
             <td><code>cmd_idx</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SdmmcReqNew.cmd_flags">
             <td><code>cmd_flags</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SdmmcReqNew.arg">
             <td><code>arg</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SdmmcReqNew.blocksize">
             <td><code>blocksize</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SdmmcReqNew.probe_tuning_cmd">
             <td><code>probe_tuning_cmd</code></td>
@@ -623,6 +669,7 @@ RegisterVmo if type is VMO_ID.</p>
             </td>
             <td><p>If true, the SDMMC driver should not print any error messages for this request. This is used
 for initialization and tuning, when some requests are expected to fail.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SdmmcReqNew.client_id">
@@ -632,6 +679,7 @@ for initialization and tuning, when some requests are expected to fail.</p>
             </td>
             <td><p>The client ID for this request. Only VMOs registered with this client may be present in
 buffers below.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SdmmcReqNew.buffers">
@@ -639,7 +687,8 @@ buffers below.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#SdmmcBufferRegion'>SdmmcBufferRegion</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -655,15 +704,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SdmmcBufferType.VMO_ID">
             <td><code>VMO_ID</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcBufferType.VMO_HANDLE">
             <td><code>VMO_HANDLE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SdmmcBusWidth [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SdmmcBusWidth}
@@ -673,23 +725,28 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SdmmcBusWidth.ONE">
             <td><code>ONE</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcBusWidth.FOUR">
             <td><code>FOUR</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcBusWidth.EIGHT">
             <td><code>EIGHT</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcBusWidth.MAX">
             <td><code>MAX</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SdmmcHostCap [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SdmmcHostCap}
@@ -699,39 +756,48 @@ Type: <code>uint64</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SdmmcHostCap.BUS_WIDTH_8">
             <td><code>BUS_WIDTH_8</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcHostCap.DMA">
             <td><code>DMA</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcHostCap.VOLTAGE_330">
             <td><code>VOLTAGE_330</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcHostCap.AUTO_CMD12">
             <td><code>AUTO_CMD12</code></td>
             <td><code>8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcHostCap.SDR104">
             <td><code>SDR104</code></td>
             <td><code>16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcHostCap.SDR50">
             <td><code>SDR50</code></td>
             <td><code>32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcHostCap.DDR50">
             <td><code>DDR50</code></td>
             <td><code>64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcHostCap.NO_TUNING_SDR50">
             <td><code>NO_TUNING_SDR50</code></td>
             <td><code>128</code></td>
             <td><p>The host does not require tuning for SDR50.</p>
+
 </td>
         </tr></table>
 
@@ -742,19 +808,23 @@ Type: <code>uint64</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SdmmcHostPrefs.DISABLE_HS400">
             <td><code>DISABLE_HS400</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcHostPrefs.DISABLE_HS200">
             <td><code>DISABLE_HS200</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcHostPrefs.DISABLE_HSDDR">
             <td><code>DISABLE_HSDDR</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SdmmcTiming [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SdmmcTiming}
@@ -764,51 +834,63 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SdmmcTiming.LEGACY">
             <td><code>LEGACY</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcTiming.HS">
             <td><code>HS</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcTiming.HSDDR">
             <td><code>HSDDR</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcTiming.HS200">
             <td><code>HS200</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcTiming.HS400">
             <td><code>HS400</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcTiming.SDR12">
             <td><code>SDR12</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcTiming.SDR25">
             <td><code>SDR25</code></td>
             <td><code>6</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcTiming.SDR50">
             <td><code>SDR50</code></td>
             <td><code>7</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcTiming.SDR104">
             <td><code>SDR104</code></td>
             <td><code>8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcTiming.DDR50">
             <td><code>DDR50</code></td>
             <td><code>9</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcTiming.MAX">
             <td><code>MAX</code></td>
             <td><code>10</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SdmmcVmoRight [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SdmmcVmoRight}
@@ -818,15 +900,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SdmmcVmoRight.READ">
             <td><code>READ</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcVmoRight.WRITE">
             <td><code>WRITE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SdmmcVoltage [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SdmmcVoltage}
@@ -836,19 +921,23 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SdmmcVoltage.V330">
             <td><code>V330</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcVoltage.V180">
             <td><code>V180</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SdmmcVoltage.MAX">
             <td><code>MAX</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -861,6 +950,7 @@ Type: <code>uint8</code>
 *Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdmmc/sdmmc.fidl;l=39)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SdmmcBuffer.vmo_id">
             <td><code>vmo_id</code></td>
@@ -868,6 +958,7 @@ Type: <code>uint8</code>
                 <code>uint32</code>
             </td>
             <td><p>The ID of a VMO that was previously registered.</p>
+
 </td>
         </tr><tr id="SdmmcBuffer.vmo">
             <td><code>vmo</code></td>
@@ -876,6 +967,7 @@ Type: <code>uint8</code>
             </td>
             <td><p>An unregistered VMO of which the protocol implementation does not take ownership. The VMO is
 pinned upon entering Request and is unpinned before returning.</p>
+
 </td>
         </tr></table>
 
@@ -894,6 +986,7 @@ pinned upon entering Request and is unpinned before returning.</p>
                 <td><code>uint8</code></td>
             <td><p>The max value of client_id fields below. There is no known need for more than eight clients at
 the moment, however if that changes later this value will be increased.</p>
+
 </td>
         </tr>
     <tr id="SDMMC_PAGES_COUNT">
@@ -905,6 +998,7 @@ the moment, however if that changes later this value will be increased.</p>
             <td><p>number of pages per request - 2M per request
 matches DMA_DESC_COUNT in dev/block/sdhci
 (PAGE_SIZE / sizeof(zx_paddr_t))</p>
+
 </td>
         </tr>
     

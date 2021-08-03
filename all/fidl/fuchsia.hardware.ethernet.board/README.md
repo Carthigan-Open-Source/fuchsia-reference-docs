@@ -5,13 +5,16 @@
 # fuchsia.hardware.ethernet.board
 
 
+
 ## **PROTOCOLS**
 
 ## EthBoard {#EthBoard}
 *Defined in [fuchsia.hardware.ethernet.board/ethernet-board.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet.board/ethernet-board.fidl;l=10)*
 
 
+
 ### ResetPhy {#EthBoard.ResetPhy}
+
 
 
 #### Request {#EthBoard.ResetPhy_Request}

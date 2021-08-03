@@ -7,10 +7,12 @@
 
 
 
+
 ## **STRUCTS**
 
 ### none_struct  {#none_struct data-text="none_struct"}
 *Defined in [banjo.examples.attributes/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/attributes.test.fidl;l=6)*
+
 
 
 
@@ -20,21 +22,24 @@
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="none_struct.bar">
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="none_struct.baz">
             <td><code>baz</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -44,27 +49,31 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="packed_struct.foo">
             <td><code>foo</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="packed_struct.bar">
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="packed_struct.baz">
             <td><code>baz</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -81,29 +90,34 @@
 *Defined in [banjo.examples.attributes/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/attributes.test.fidl;l=19)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="none_union.foo">
             <td><code>foo</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="none_union.bar">
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="none_union.baz">
             <td><code>baz</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### packed_union [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#packed_union data-text="packed_union"}
 *Defined in [banjo.examples.attributes/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/attributes.test.fidl;l=26)*
+
 
 
 <table>
@@ -112,19 +126,22 @@
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="packed_union.bar">
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="packed_union.baz">
             <td><code>baz</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

@@ -5,6 +5,7 @@
 # fuchsia.net.tun
 
 
+
 ## **PROTOCOLS**
 
 ## Control {#Control}
@@ -12,6 +13,7 @@
 
 <p>Control interface.
 <code>Control</code> allows creating an arbitrary number of <code>Device</code>s and <code>DevicePair</code>s.</p>
+
 
 ### CreateDevice {#Control.CreateDevice}
 
@@ -21,6 +23,7 @@
 <li>request <code>device</code> handle to newly created device. Closed with an error epitaph if <code>config</code>
 is not valid.</li>
 </ul>
+
 
 #### Request {#Control.CreateDevice_Request}
 <table>
@@ -48,6 +51,7 @@ with an error epitaph.
 + request <code>device_pair</code> handle to newly created device pair. Closed with an error epitaph if
 <code>config</code> is not valid.</p>
 
+
 #### Request {#Control.CreatePair_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -73,6 +77,7 @@ with an error epitaph.
 <code>Device</code> channel triggers the destruction and deallocation of the underlying device, as well as
 all associated ports and endpoints.</p>
 
+
 ### AddPort {#Device.AddPort}
 
 <p>Creates a new port on this device.</p>
@@ -81,6 +86,7 @@ all associated ports and endpoints.</p>
 <li>request <code>port</code> handle to create port. Closed with an error epitaph if <code>config</code> is not
 valid.</li>
 </ul>
+
 
 #### Request {#Device.AddPort_Request}
 <table>
@@ -106,6 +112,7 @@ valid.</li>
 <li>request <code>device</code> device handle.</li>
 </ul>
 
+
 #### Request {#Device.GetDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -125,6 +132,7 @@ valid.</li>
 <li>response <code>signals</code> an eventpair that is signalled with <code>SIGNAL_READABLE</code> and
 <code>SIGNAL_WRITABLE</code> when read and write buffers are available, respectively.</li>
 </ul>
+
 
 #### Request {#Device.GetSignals_Request}
 <table>
@@ -156,6 +164,7 @@ to <code>ReadFrame</code> are pending.</li>
 <li>error <code>ZX_ERR_SHOULD_WAIT</code> if <code>blocking</code> is set to <code>false</code> and there are no frames to be
 read.</li>
 </ul>
+
 
 #### Request {#Device.ReadFrame_Request}
 <table>
@@ -193,6 +202,7 @@ to <code>WriteFrame</code> are pending.</li>
 available to fulfill the request.</li>
 </ul>
 
+
 #### Request {#Device.WriteFrame_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -229,6 +239,7 @@ filtering mode is <code>PROMISCUOUS</code>. The lifetime of the underlying devic
 <code>DevicePair</code> channel, closing a <code>DevicePair</code> channel triggers the destruction and deallocation
 of the underlying devices and their ports.</p>
 
+
 ### AddPort {#DevicePair.AddPort}
 
 <p>Adds a logical port to this device pair.</p>
@@ -239,6 +250,7 @@ of the underlying devices and their ports.</p>
 <li>error <code>ZX_ERR_INVALID_ARGS</code> if <code>config</code> is invalid.</li>
 <li>error <code>ZX_ERR_ALREADY_EXISTS</code> if the provided port identifier is already in use.</li>
 </ul>
+
 
 #### Request {#DevicePair.AddPort_Request}
 <table>
@@ -268,6 +280,7 @@ of the underlying devices and their ports.</p>
 <li>request <code>device</code> handle serve the left device endpoint on.</li>
 </ul>
 
+
 #### Request {#DevicePair.GetLeft_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -286,6 +299,7 @@ of the underlying devices and their ports.</p>
 <ul>
 <li>request <code>device</code> handle serve the right device endpoint on.</li>
 </ul>
+
 
 #### Request {#DevicePair.GetRight_Request}
 <table>
@@ -308,6 +322,7 @@ of the underlying devices and their ports.</p>
 <ul>
 <li>error <code>ZX_ERR_NOT_FOUND</code> if <code>id</code> does not map to an existing port.</li>
 </ul>
+
 
 #### Request {#DevicePair.RemovePort_Request}
 <table>
@@ -338,12 +353,14 @@ of the underlying devices and their ports.</p>
 closing a <code>Port</code> channel triggers the destruction of the associated
 <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Port'>Port</a>.</p>
 
+
 ### GetState {#Port.GetState}
 
 <p>Gets the port internal state.</p>
 <ul>
 <li>response <code>state</code> a snapshot of the port's internal state.</li>
 </ul>
+
 
 #### Request {#Port.GetState_Request}
 <table>
@@ -372,6 +389,7 @@ multi-channel operations.</p>
 <li>request <code>online</code> desired port online state.</li>
 </ul>
 
+
 #### Request {#Port.SetOnline_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -399,6 +417,7 @@ intermediary internal state changes are missed in between <code>WatchState</code
 <li>response <code>state</code> the latest observed port internal state.</li>
 </ul>
 
+
 #### Request {#Port.WatchState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -424,12 +443,14 @@ intermediary internal state changes are missed in between <code>WatchState</code
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### DevicePair_RemovePort_Response  {#DevicePair_RemovePort_Response data-text="DevicePair_RemovePort_Response"}
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=349)*
+
 
 
 
@@ -442,19 +463,22 @@ intermediary internal state changes are missed in between <code>WatchState</code
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadFrame_Response.frame">
             <td><code>frame</code></td>
             <td>
                 <code><a class='link' href='#Frame'>Frame</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Device_WriteFrame_Response  {#Device_WriteFrame_Response data-text="Device_WriteFrame_Response"}
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=284)*
+
 
 
 
@@ -470,6 +494,7 @@ intermediary internal state changes are missed in between <code>WatchState</code
 frames.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameMetadata.info_type">
             <td><code>info_type</code></td>
@@ -478,6 +503,7 @@ frames.</p>
             </td>
             <td><p>Additional frame information type.</p>
 <p>If not set, interpreted as <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#InfoType.NO_INFO'>InfoType.NO_INFO</a>.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FrameMetadata.info">
@@ -487,6 +513,7 @@ frames.</p>
             </td>
             <td><p>Additional frame information value.</p>
 <p>If not set, interpreted as empty bytes.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FrameMetadata.flags">
@@ -496,6 +523,7 @@ frames.</p>
             </td>
             <td><p>Frame flags. <code>RxFlags</code> for <code>WriteFrame</code> and <code>TxFlags</code> for <code>ReadFrame</code>.</p>
 <p>If not set, interpreted as zero.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -515,6 +543,7 @@ frames.</p>
 <p>Base device configuration.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="BaseDeviceConfig.report_metadata">
@@ -525,6 +554,7 @@ frames.</p>
             </td>
             <td><p>Report frame metadata on receiving frames.</p>
 <p>If not set, Interpreted as <code>false</code>.</p>
+
 </td>
         </tr><tr id="BaseDeviceConfig.min_tx_buffer_length">
             <td>2</td>
@@ -534,6 +564,7 @@ frames.</p>
             </td>
             <td><p>Minimum requested TX buffer length, in bytes.</p>
 <p>If not set, interpreted as zero.</p>
+
 </td>
         </tr><tr id="BaseDeviceConfig.min_rx_buffer_length">
             <td>3</td>
@@ -543,6 +574,7 @@ frames.</p>
             </td>
             <td><p>Minimum requested RX buffer length, in bytes.</p>
 <p>If not set, interpreted as zero.</p>
+
 </td>
         </tr></table>
 
@@ -552,6 +584,7 @@ frames.</p>
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=40)*
 
 <p>Logical device port configuration.</p>
+
 
 
 <table>
@@ -564,6 +597,7 @@ frames.</p>
             </td>
             <td><p>Port identifier.</p>
 <p>Required.</p>
+
 </td>
         </tr><tr id="BasePortConfig.mtu">
             <td>2</td>
@@ -574,6 +608,7 @@ frames.</p>
             <td><p>Device MTU (maximum transmit unit).</p>
 <p>Valid iff less than or equal to <a class='link' href='#MAX_MTU'>MAX_MTU</a>.</p>
 <p>If not set, interpreted as <a class='link' href='#MAX_MTU'>MAX_MTU</a>.</p>
+
 </td>
         </tr><tr id="BasePortConfig.rx_types">
             <td>3</td>
@@ -584,6 +619,7 @@ frames.</p>
             <td><p>Supported Rx frame types for port.</p>
 <p>Valid iff non-empty.</p>
 <p>Required.</p>
+
 </td>
         </tr><tr id="BasePortConfig.tx_types">
             <td>4</td>
@@ -594,6 +630,7 @@ frames.</p>
             <td><p>Supported Tx frame types on port.</p>
 <p>Valid iff non-empty.</p>
 <p>Required.</p>
+
 </td>
         </tr></table>
 
@@ -603,6 +640,7 @@ frames.</p>
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=118)*
 
 <p>Configuration used to create a <a class='link' href='#Device'>Device</a>.</p>
+
 
 
 <table>
@@ -615,6 +653,7 @@ frames.</p>
             </td>
             <td><p>Base device configuration.</p>
 <p>It not set, interpreted as an empty table.</p>
+
 </td>
         </tr><tr id="DeviceConfig.blocking">
             <td>2</td>
@@ -625,6 +664,7 @@ frames.</p>
             <td><p>If <code>true</code>, <a class='link' href='#Device.WriteFrame'>Device.WriteFrame</a> and <a class='link' href='#Device.ReadFrame'>Device.ReadFrame</a>
 blocks returning until the corresponding buffers are available to complete the call.</p>
 <p>It not set, interpreted as <code>false</code>.</p>
+
 </td>
         </tr></table>
 
@@ -634,6 +674,7 @@ blocks returning until the corresponding buffers are available to complete the c
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=131)*
 
 <p>Configuration used to create a <a class='link' href='#DevicePair'>DevicePair</a>.</p>
+
 
 
 <table>
@@ -646,6 +687,7 @@ blocks returning until the corresponding buffers are available to complete the c
             </td>
             <td><p>Base device configuration.</p>
 <p>It not set, interpreted as an empty table.</p>
+
 </td>
         </tr><tr id="DevicePairConfig.fallible_transmit_left">
             <td>2</td>
@@ -657,6 +699,7 @@ blocks returning until the corresponding buffers are available to complete the c
 on the right end to receive it. Otherwise, transmit buffers wait until a receive buffer is
 available to copy them to.</p>
 <p>It not set, interpreted as <code>false</code>.</p>
+
 </td>
         </tr><tr id="DevicePairConfig.fallible_transmit_right">
             <td>3</td>
@@ -666,6 +709,7 @@ available to copy them to.</p>
             </td>
             <td><p>Like <code>fallible_transmit_left</code> but allows writes to the right end to be fallible.</p>
 <p>It not set, interpreted as <code>false</code>.</p>
+
 </td>
         </tr></table>
 
@@ -675,6 +719,7 @@ available to copy them to.</p>
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=84)*
 
 <p>Logical port configuration for <a class='link' href='#DevicePair'>DevicePair</a> ports.</p>
+
 
 
 <table>
@@ -687,6 +732,7 @@ available to copy them to.</p>
             </td>
             <td><p>Base port configuration.</p>
 <p>Required.</p>
+
 </td>
         </tr><tr id="DevicePairPortConfig.mac_left">
             <td>2</td>
@@ -697,6 +743,7 @@ available to copy them to.</p>
             <td><p>MAC address to report.</p>
 <p>If set, left port provides a <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a> implementation
 through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Port.GetMac'>Port.GetMac</a>.</p>
+
 </td>
         </tr><tr id="DevicePairPortConfig.mac_right">
             <td>3</td>
@@ -707,6 +754,7 @@ through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
             <td><p>MAC address to report.</p>
 <p>If set, right port provides a <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a> implementation
 through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Port.GetMac'>Port.GetMac</a>.</p>
+
 </td>
         </tr></table>
 
@@ -716,6 +764,7 @@ through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=67)*
 
 <p>Logical port configuration for <a class='link' href='#Device'>Device</a> ports.</p>
+
 
 
 <table>
@@ -728,6 +777,7 @@ through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
             </td>
             <td><p>Base port configuration.</p>
 <p>Required.</p>
+
 </td>
         </tr><tr id="DevicePortConfig.online">
             <td>2</td>
@@ -737,6 +787,7 @@ through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
             </td>
             <td><p>Start port with link online.</p>
 <p>If not set, interpreted as <code>false</code>.</p>
+
 </td>
         </tr><tr id="DevicePortConfig.mac">
             <td>3</td>
@@ -747,6 +798,7 @@ through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
             <td><p>MAC address to report.</p>
 <p>If set, the port provides a <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a> implementation
 through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Port.GetMac'>Port.GetMac</a>.</p>
+
 </td>
         </tr></table>
 
@@ -760,6 +812,7 @@ through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
 present when returned by <a class='link' href='#Port.ReadFrame'>Port.ReadFrame</a>.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Frame.frame_type">
@@ -770,6 +823,7 @@ present when returned by <a class='link' href='#Port.ReadFrame'>Port.ReadFrame</
             </td>
             <td><p>The type identifying this frame's payload.</p>
 <p>Required.</p>
+
 </td>
         </tr><tr id="Frame.data">
             <td>2</td>
@@ -780,6 +834,7 @@ present when returned by <a class='link' href='#Port.ReadFrame'>Port.ReadFrame</
             <td><p>The frame's payload.</p>
 <p>Valid iff non-empty.</p>
 <p>Required.</p>
+
 </td>
         </tr><tr id="Frame.meta">
             <td>3</td>
@@ -789,6 +844,7 @@ present when returned by <a class='link' href='#Port.ReadFrame'>Port.ReadFrame</
             </td>
             <td><p>Metadata associated with the frame.</p>
 <p>If not set, interpreted as empty <a class='link' href='#FrameMetadata'>FrameMetadata</a>.</p>
+
 </td>
         </tr><tr id="Frame.port">
             <td>4</td>
@@ -798,6 +854,7 @@ present when returned by <a class='link' href='#Port.ReadFrame'>Port.ReadFrame</
             </td>
             <td><p>Frame's destination or source port identifier.</p>
 <p>Required.</p>
+
 </td>
         </tr></table>
 
@@ -807,6 +864,7 @@ present when returned by <a class='link' href='#Port.ReadFrame'>Port.ReadFrame</
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=165)*
 
 <p>Internal device state.</p>
+
 
 
 <table>
@@ -820,6 +878,7 @@ present when returned by <a class='link' href='#Port.ReadFrame'>Port.ReadFrame</
             <td><p>Mac addressing state.</p>
 <p>Set iff <code>mac</code> is provided in the <a class='link' href='#DevicePortConfig'>DevicePortConfig</a> or <a class='link' href='#DevicePairPortConfig'>DevicePairPortConfig</a>
 structures upon creation of the port.</p>
+
 </td>
         </tr><tr id="InternalState.has_session">
             <td>2</td>
@@ -829,6 +888,7 @@ structures upon creation of the port.</p>
             </td>
             <td><p>Whether there is a session currently opened and running with the <code>Port</code>.</p>
 <p>Required.</p>
+
 </td>
         </tr></table>
 
@@ -843,6 +903,7 @@ structures upon creation of the port.</p>
 through the <a class='link' href='#InternalState'>InternalState</a> structure.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="MacState.mode">
@@ -853,6 +914,7 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
             </td>
             <td><p>The currently configured MAC Address filtering mode.</p>
 <p>Required.</p>
+
 </td>
         </tr><tr id="MacState.multicast_filters">
             <td>2</td>
@@ -862,6 +924,7 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
             </td>
             <td><p>The full list of configured multicast address filtering.</p>
 <p>Required.</p>
+
 </td>
         </tr></table>
 
@@ -873,23 +936,27 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=342)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DevicePair_AddPort_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DevicePair_AddPort_Response'>DevicePair_AddPort_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DevicePair_AddPort_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### DevicePair_RemovePort_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DevicePair_RemovePort_Result data-text="DevicePair_RemovePort_Result"}
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=349)*
+
 
 
 <table>
@@ -898,17 +965,20 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
             <td>
                 <code><a class='link' href='#DevicePair_RemovePort_Response'>DevicePair_RemovePort_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DevicePair_RemovePort_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_ReadFrame_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_ReadFrame_Result data-text="Device_ReadFrame_Result"}
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=295)*
+
 
 
 <table>
@@ -917,17 +987,20 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
             <td>
                 <code><a class='link' href='#Device_ReadFrame_Response'>Device_ReadFrame_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_ReadFrame_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_WriteFrame_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_WriteFrame_Result data-text="Device_WriteFrame_Result"}
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=284)*
+
 
 
 <table>
@@ -936,13 +1009,15 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
             <td>
                 <code><a class='link' href='#Device_WriteFrame_Response'>Device_WriteFrame_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_WriteFrame_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -957,18 +1032,21 @@ Type: <code>uint32</code>
 <p>Signals set in the <code>eventpair</code> returned by <a class='link' href='#Device.GetSignals'>Device.GetSignals</a>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Signals.WRITABLE">
             <td>WRITABLE</td>
             <td>16777216</td>
             <td><p>Indicates that write buffers are available to be used through
 <a class='link' href='#Device.WriteFrame'>Device.WriteFrame</a>.</p>
+
 </td>
         </tr><tr id="Signals.READABLE">
             <td>READABLE</td>
             <td>33554432</td>
             <td><p>Indicates that read buffers are available to be used through
 <a class='link' href='#Device.ReadFrame'>Device.ReadFrame</a>.</p>
+
 </td>
         </tr></table>
 
@@ -984,6 +1062,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum supported MTU.</p>
+
 </td>
         </tr>
     <tr id="MAX_MULTICAST_FILTERS">
@@ -993,6 +1072,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of multicast filters that a device holds in <code>MacState</code>.</p>
+
 </td>
         </tr>
     <tr id="MAX_PENDING_OPERATIONS">
@@ -1003,6 +1083,7 @@ Type: <code>uint32</code>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of pending <a class='link' href='#Device.WriteFrame'>Device.WriteFrame</a> or
 <a class='link' href='#Device.ReadFrame'>Device.ReadFrame</a> that are allowed.</p>
+
 </td>
         </tr>
     

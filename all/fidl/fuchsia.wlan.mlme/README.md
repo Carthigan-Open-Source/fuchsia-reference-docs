@@ -5,6 +5,7 @@
 # fuchsia.wlan.mlme
 
 
+
 ## **PROTOCOLS**
 
 ## Connector {#Connector}
@@ -12,7 +13,9 @@
 
 <p>This protocol is used to connect to the interface's underlying MLME.</p>
 
+
 ### Connect {#Connector.Connect}
+
 
 
 #### Request {#Connector.Connect_Request}
@@ -31,7 +34,9 @@
 *Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=512)*
 
 
+
 ### AssociateConf {#MLME.AssociateConf}
+
 
 
 
@@ -51,6 +56,7 @@
 
 
 
+
 #### Response {#MLME.AssociateInd_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -62,6 +68,7 @@
         </tr></table>
 
 ### AssociateReq {#MLME.AssociateReq}
+
 
 
 #### Request {#MLME.AssociateReq_Request}
@@ -77,6 +84,7 @@
 
 
 ### AssociateResp {#MLME.AssociateResp}
+
 
 
 #### Request {#MLME.AssociateResp_Request}
@@ -96,6 +104,7 @@
 
 
 
+
 #### Response {#MLME.AuthenticateConf_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -107,6 +116,7 @@
         </tr></table>
 
 ### AuthenticateInd {#MLME.AuthenticateInd}
+
 
 
 
@@ -124,6 +134,7 @@
 ### AuthenticateReq {#MLME.AuthenticateReq}
 
 
+
 #### Request {#MLME.AuthenticateReq_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -137,6 +148,7 @@
 
 
 ### AuthenticateResp {#MLME.AuthenticateResp}
+
 
 
 #### Request {#MLME.AuthenticateResp_Request}
@@ -156,6 +168,7 @@
 
 
 
+
 #### Response {#MLME.DeauthenticateConf_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -167,6 +180,7 @@
         </tr></table>
 
 ### DeauthenticateInd {#MLME.DeauthenticateInd}
+
 
 
 
@@ -184,6 +198,7 @@
 ### DeauthenticateReq {#MLME.DeauthenticateReq}
 
 
+
 #### Request {#MLME.DeauthenticateReq_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -197,6 +212,7 @@
 
 
 ### DeleteKeysReq {#MLME.DeleteKeysReq}
+
 
 
 #### Request {#MLME.DeleteKeysReq_Request}
@@ -216,6 +232,7 @@
 
 
 
+
 #### Response {#MLME.DisassociateConf_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -231,6 +248,7 @@
 
 
 
+
 #### Response {#MLME.DisassociateInd_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -242,6 +260,7 @@
         </tr></table>
 
 ### DisassociateReq {#MLME.DisassociateReq}
+
 
 
 #### Request {#MLME.DisassociateReq_Request}
@@ -261,6 +280,7 @@
 
 
 
+
 #### Response {#MLME.EapolConf_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -272,6 +292,7 @@
         </tr></table>
 
 ### EapolInd {#MLME.EapolInd}
+
 
 
 
@@ -289,6 +310,7 @@
 ### EapolReq {#MLME.EapolReq}
 
 
+
 #### Request {#MLME.EapolReq_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -304,6 +326,7 @@
 ### FinalizeAssociationReq {#MLME.FinalizeAssociationReq}
 
 
+
 #### Request {#MLME.FinalizeAssociationReq_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -317,6 +340,7 @@
 
 
 ### GetMeshPathTableReq {#MLME.GetMeshPathTableReq}
+
 
 
 #### Request {#MLME.GetMeshPathTableReq_Request}
@@ -341,6 +365,7 @@
         </tr></table>
 
 ### GetMinstrelStats {#MLME.GetMinstrelStats}
+
 
 
 #### Request {#MLME.GetMinstrelStats_Request}
@@ -369,6 +394,7 @@
 
 
 
+
 #### Response {#MLME.IncomingMpConfirmAction_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -380,6 +406,7 @@
         </tr></table>
 
 ### IncomingMpOpenAction {#MLME.IncomingMpOpenAction}
+
 
 
 
@@ -399,6 +426,7 @@
 
 
 
+
 #### Response {#MLME.JoinConf_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -410,6 +438,7 @@
         </tr></table>
 
 ### JoinReq {#MLME.JoinReq}
+
 
 
 #### Request {#MLME.JoinReq_Request}
@@ -425,6 +454,7 @@
 
 
 ### ListMinstrelPeers {#MLME.ListMinstrelPeers}
+
 
 
 #### Request {#MLME.ListMinstrelPeers_Request}
@@ -446,6 +476,7 @@
 ### MeshPeeringEstablished {#MLME.MeshPeeringEstablished}
 
 
+
 #### Request {#MLME.MeshPeeringEstablished_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -459,6 +490,7 @@
 
 
 ### OnChannelSwitched {#MLME.OnChannelSwitched}
+
 
 
 
@@ -478,6 +510,7 @@
 
 
 
+
 #### Response {#MLME.OnPmkAvailable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -489,6 +522,7 @@
         </tr></table>
 
 ### OnSaeFrameRx {#MLME.OnSaeFrameRx}
+
 
 
 
@@ -508,6 +542,7 @@
 
 
 
+
 #### Response {#MLME.OnSaeHandshakeInd_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -519,6 +554,7 @@
         </tr></table>
 
 ### OnScanEnd {#MLME.OnScanEnd}
+
 
 
 
@@ -538,6 +574,7 @@
 
 
 
+
 #### Response {#MLME.OnScanResult_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -549,6 +586,7 @@
         </tr></table>
 
 ### OnWmmStatusResp {#MLME.OnWmmStatusResp}
+
 
 
 
@@ -569,6 +607,7 @@
         </tr></table>
 
 ### QueryDeviceInfo {#MLME.QueryDeviceInfo}
+
 
 
 #### Request {#MLME.QueryDeviceInfo_Request}
@@ -592,6 +631,7 @@
 
 
 
+
 #### Response {#MLME.RelayCapturedFrame_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -603,6 +643,7 @@
         </tr></table>
 
 ### ResetReq {#MLME.ResetReq}
+
 
 
 #### Request {#MLME.ResetReq_Request}
@@ -620,6 +661,7 @@
 ### SaeFrameTx {#MLME.SaeFrameTx}
 
 
+
 #### Request {#MLME.SaeFrameTx_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -633,6 +675,7 @@
 
 
 ### SaeHandshakeResp {#MLME.SaeHandshakeResp}
+
 
 
 #### Request {#MLME.SaeHandshakeResp_Request}
@@ -650,6 +693,7 @@
 ### SendMpConfirmAction {#MLME.SendMpConfirmAction}
 
 
+
 #### Request {#MLME.SendMpConfirmAction_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -663,6 +707,7 @@
 
 
 ### SendMpOpenAction {#MLME.SendMpOpenAction}
+
 
 
 #### Request {#MLME.SendMpOpenAction_Request}
@@ -680,6 +725,7 @@
 ### SetControlledPort {#MLME.SetControlledPort}
 
 
+
 #### Request {#MLME.SetControlledPort_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -693,6 +739,7 @@
 
 
 ### SetKeysReq {#MLME.SetKeysReq}
+
 
 
 #### Request {#MLME.SetKeysReq_Request}
@@ -712,6 +759,7 @@
 
 
 
+
 #### Response {#MLME.SignalReport_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -723,6 +771,7 @@
         </tr></table>
 
 ### StartCaptureFrames {#MLME.StartCaptureFrames}
+
 
 
 #### Request {#MLME.StartCaptureFrames_Request}
@@ -751,6 +800,7 @@
 
 
 
+
 #### Response {#MLME.StartConf_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -762,6 +812,7 @@
         </tr></table>
 
 ### StartReq {#MLME.StartReq}
+
 
 
 #### Request {#MLME.StartReq_Request}
@@ -779,6 +830,7 @@
 ### StartScan {#MLME.StartScan}
 
 
+
 #### Request {#MLME.StartScan_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -794,6 +846,7 @@
 ### StatsQueryReq {#MLME.StatsQueryReq}
 
 
+
 #### Request {#MLME.StatsQueryReq_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -802,6 +855,7 @@
 
 
 ### StatsQueryResp {#MLME.StatsQueryResp}
+
 
 
 
@@ -819,6 +873,7 @@
 ### StopCaptureFrames {#MLME.StopCaptureFrames}
 
 
+
 #### Request {#MLME.StopCaptureFrames_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -827,6 +882,7 @@
 
 
 ### StopConf {#MLME.StopConf}
+
 
 
 
@@ -844,6 +900,7 @@
 ### StopReq {#MLME.StopReq}
 
 
+
 #### Request {#MLME.StopReq_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -857,6 +914,7 @@
 
 
 ### WmmStatusReq {#MLME.WmmStatusReq}
+
 
 
 #### Request {#MLME.WmmStatusReq_Request}
@@ -875,55 +933,63 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AssociateConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#AssociateResultCode'>AssociateResultCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateConfirm.association_id">
             <td><code>association_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateConfirm.capability_info">
             <td><code>capability_info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#CapabilityInfo'>CapabilityInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateConfirm.rates">
             <td><code>rates</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[22]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateConfirm.wmm_param">
             <td><code>wmm_param</code></td>
             <td>
                 <code><a class='link' href='#WmmParameter'>WmmParameter</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateConfirm.ht_cap">
             <td><code>ht_cap</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#HtCapabilities'>HtCapabilities</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateConfirm.vht_cap">
             <td><code>vht_cap</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#VhtCapabilities'>VhtCapabilities</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -933,48 +999,55 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AssociateIndication.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateIndication.capability_info">
             <td><code>capability_info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#CapabilityInfo'>CapabilityInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateIndication.listen_interval">
             <td><code>listen_interval</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateIndication.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateIndication.rates">
             <td><code>rates</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[22]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateIndication.rsne">
             <td><code>rsne</code></td>
             <td>
                 <code>vector&lt;uint8&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -984,69 +1057,79 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AssociateRequest.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateRequest.capability_info">
             <td><code>capability_info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#CapabilityInfo'>CapabilityInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateRequest.rates">
             <td><code>rates</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[22]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateRequest.qos_capable">
             <td><code>qos_capable</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateRequest.qos_info">
             <td><code>qos_info</code></td>
             <td>
                 <code><a class='link' href='#QosInfo'>QosInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateRequest.ht_cap">
             <td><code>ht_cap</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#HtCapabilities'>HtCapabilities</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateRequest.vht_cap">
             <td><code>vht_cap</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#VhtCapabilities'>VhtCapabilities</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateRequest.rsne">
             <td><code>rsne</code></td>
             <td>
                 <code>vector&lt;uint8&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateRequest.vendor_ies">
             <td><code>vendor_ies</code></td>
             <td>
                 <code>vector&lt;uint8&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1056,41 +1139,47 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AssociateResponse.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateResponse.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#AssociateResultCode'>AssociateResultCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateResponse.association_id">
             <td><code>association_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateResponse.capability_info">
             <td><code>capability_info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#CapabilityInfo'>CapabilityInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AssociateResponse.rates">
             <td><code>rates</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[22]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1100,27 +1189,31 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthenticateConfirm.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AuthenticateConfirm.auth_type">
             <td><code>auth_type</code></td>
             <td>
                 <code><a class='link' href='#AuthenticationTypes'>AuthenticationTypes</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AuthenticateConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#AuthenticateResultCode'>AuthenticateResultCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1130,20 +1223,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthenticateIndication.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AuthenticateIndication.auth_type">
             <td><code>auth_type</code></td>
             <td>
                 <code><a class='link' href='#AuthenticationTypes'>AuthenticationTypes</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1153,34 +1249,39 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthenticateRequest.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AuthenticateRequest.auth_type">
             <td><code>auth_type</code></td>
             <td>
                 <code><a class='link' href='#AuthenticationTypes'>AuthenticationTypes</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AuthenticateRequest.auth_failure_timeout">
             <td><code>auth_failure_timeout</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AuthenticateRequest.sae_password">
             <td><code>sae_password</code></td>
             <td>
                 <code>vector&lt;uint8&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1190,20 +1291,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthenticateResponse.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AuthenticateResponse.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#AuthenticateResultCode'>AuthenticateResultCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1213,55 +1317,63 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BandCapabilities.band_id">
             <td><code>band_id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#Band'>Band</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BandCapabilities.rates">
             <td><code>rates</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[22]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BandCapabilities.base_frequency">
             <td><code>base_frequency</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BandCapabilities.channels">
             <td><code>channels</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BandCapabilities.capability_info">
             <td><code>capability_info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#CapabilityInfo'>CapabilityInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BandCapabilities.ht_cap">
             <td><code>ht_cap</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#HtCapabilities'>HtCapabilities</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BandCapabilities.vht_cap">
             <td><code>vht_cap</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#VhtCapabilities'>VhtCapabilities</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1271,13 +1383,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CapturedFrameResult.frame">
             <td><code>frame</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1287,13 +1401,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChannelSwitchInfo.new_channel">
             <td><code>new_channel</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1303,20 +1419,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Country.alpha2">
             <td><code>alpha2</code></td>
             <td>
                 <code>uint8[2]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Country.suffix">
             <td><code>suffix</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1326,13 +1445,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeauthenticateConfirm.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1342,20 +1463,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeauthenticateIndication.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeauthenticateIndication.reason_code">
             <td><code>reason_code</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#ReasonCode'>ReasonCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeauthenticateIndication.locally_initiated">
             <td><code>locally_initiated</code></td>
@@ -1364,6 +1488,7 @@
             </td>
             <td><p>locally_initiated is true if deauth is initiated from the device,
 and is false if it's initiated remotely (e.g. due to deauth frame)</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1374,20 +1499,23 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeauthenticateRequest.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeauthenticateRequest.reason_code">
             <td><code>reason_code</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#ReasonCode'>ReasonCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1397,27 +1525,31 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeleteKeyDescriptor.key_id">
             <td><code>key_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeleteKeyDescriptor.key_type">
             <td><code>key_type</code></td>
             <td>
                 <code><a class='link' href='#KeyType'>KeyType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeleteKeyDescriptor.address">
             <td><code>address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1427,13 +1559,15 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeleteKeysRequest.keylist">
             <td><code>keylist</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DeleteKeyDescriptor'>DeleteKeyDescriptor</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1443,41 +1577,47 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceInfo.mac_addr">
             <td><code>mac_addr</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.role">
             <td><code>role</code></td>
             <td>
                 <code><a class='link' href='#MacRole'>MacRole</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.bands">
             <td><code>bands</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#BandCapabilities'>BandCapabilities</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.driver_features">
             <td><code>driver_features</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#DriverFeature'>DriverFeature</a>&gt;[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.qos_capable">
             <td><code>qos_capable</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1487,13 +1627,15 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisassociateConfirm.status">
             <td><code>status</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1503,20 +1645,23 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisassociateIndication.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DisassociateIndication.reason_code">
             <td><code>reason_code</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#ReasonCode'>ReasonCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DisassociateIndication.locally_initiated">
             <td><code>locally_initiated</code></td>
@@ -1525,6 +1670,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
             </td>
             <td><p>locally_initiated is true if diassoc is initiated from the device,
 and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1535,20 +1681,23 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisassociateRequest.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DisassociateRequest.reason_code">
             <td><code>reason_code</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#ReasonCode'>ReasonCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1558,13 +1707,15 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EapolConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#EapolResultCode'>EapolResultCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="EapolConfirm.dst_addr">
             <td><code>dst_addr</code></td>
@@ -1574,6 +1725,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
             <td><p>This value corresponds to the dst_addr in the EapolRequest we're confirming.
 IEEE 802.11-2016 does not include this field, but we need it to disambiguate
 if multiple EAPoL handshakes are ongoing.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1584,27 +1736,31 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EapolIndication.src_addr">
             <td><code>src_addr</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="EapolIndication.dst_addr">
             <td><code>dst_addr</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="EapolIndication.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1614,27 +1770,31 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EapolRequest.src_addr">
             <td><code>src_addr</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="EapolRequest.dst_addr">
             <td><code>dst_addr</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="EapolRequest.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1644,13 +1804,15 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GetMeshPathTableRequest.dummy">
             <td><code>dummy</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1660,13 +1822,15 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="JoinConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#JoinResultCode'>JoinResultCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1676,48 +1840,55 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="JoinRequest.selected_bss">
             <td><code>selected_bss</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#BssDescription'>BssDescription</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="JoinRequest.join_failure_timeout">
             <td><code>join_failure_timeout</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="JoinRequest.nav_sync_delay">
             <td><code>nav_sync_delay</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="JoinRequest.op_rates">
             <td><code>op_rates</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[22]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="JoinRequest.phy">
             <td><code>phy</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#PHY'>PHY</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="JoinRequest.channel_bandwidth">
             <td><code>channel_bandwidth</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#ChannelBandwidth'>ChannelBandwidth</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1727,55 +1898,63 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshConfiguration.active_path_sel_proto_id">
             <td><code>active_path_sel_proto_id</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MeshConfiguration.active_path_sel_metric_id">
             <td><code>active_path_sel_metric_id</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MeshConfiguration.congest_ctrl_method_id">
             <td><code>congest_ctrl_method_id</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MeshConfiguration.sync_method_id">
             <td><code>sync_method_id</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MeshConfiguration.auth_proto_id">
             <td><code>auth_proto_id</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MeshConfiguration.mesh_formation_info">
             <td><code>mesh_formation_info</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MeshConfiguration.mesh_capability">
             <td><code>mesh_capability</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1785,76 +1964,87 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshPeeringCommon.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MeshPeeringCommon.protocol_id">
             <td><code>protocol_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MeshPeeringCommon.local_link_id">
             <td><code>local_link_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MeshPeeringCommon.mesh_id">
             <td><code>mesh_id</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MeshPeeringCommon.rates">
             <td><code>rates</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MeshPeeringCommon.mesh_config">
             <td><code>mesh_config</code></td>
             <td>
                 <code><a class='link' href='#MeshConfiguration'>MeshConfiguration</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MeshPeeringCommon.ht_cap">
             <td><code>ht_cap</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#HtCapabilities'>HtCapabilities</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MeshPeeringCommon.ht_op">
             <td><code>ht_op</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#HtOperation'>HtOperation</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MeshPeeringCommon.vht_cap">
             <td><code>vht_cap</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#VhtCapabilities'>VhtCapabilities</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MeshPeeringCommon.vht_op">
             <td><code>vht_op</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#VhtOperation'>VhtOperation</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1864,27 +2054,31 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshPeeringConfirmAction.common">
             <td><code>common</code></td>
             <td>
                 <code><a class='link' href='#MeshPeeringCommon'>MeshPeeringCommon</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MeshPeeringConfirmAction.aid">
             <td><code>aid</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MeshPeeringConfirmAction.peer_link_id">
             <td><code>peer_link_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1894,13 +2088,15 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshPeeringOpenAction.common">
             <td><code>common</code></td>
             <td>
                 <code><a class='link' href='#MeshPeeringCommon'>MeshPeeringCommon</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1910,27 +2106,31 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshPeeringParams.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MeshPeeringParams.local_aid">
             <td><code>local_aid</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MeshPeeringParams.rates">
             <td><code>rates</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1940,13 +2140,15 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MinstrelListResponse.peers">
             <td><code>peers</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.minstrel/'>fuchsia.wlan.minstrel</a>/<a class='link' href='../fuchsia.wlan.minstrel/#Peers'>Peers</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1956,13 +2158,15 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MinstrelStatsRequest.mac_addr">
             <td><code>mac_addr</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1972,13 +2176,15 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MinstrelStatsResponse.peer">
             <td><code>peer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.minstrel/'>fuchsia.wlan.minstrel</a>/<a class='link' href='../fuchsia.wlan.minstrel/#Peer'>Peer</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1989,48 +2195,55 @@ if multiple EAPoL handshakes are ongoing.</p>
 <p>Non-IEEE custom structure to inform a SoftMAC device about the association negotiation outcome.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NegotiatedCapabilities.channel">
             <td><code>channel</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanChannel'>WlanChannel</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="NegotiatedCapabilities.capability_info">
             <td><code>capability_info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#CapabilityInfo'>CapabilityInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="NegotiatedCapabilities.rates">
             <td><code>rates</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[22]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="NegotiatedCapabilities.wmm_param">
             <td><code>wmm_param</code></td>
             <td>
                 <code><a class='link' href='#WmmParameter'>WmmParameter</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="NegotiatedCapabilities.ht_cap">
             <td><code>ht_cap</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#HtCapabilities'>HtCapabilities</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="NegotiatedCapabilities.vht_cap">
             <td><code>vht_cap</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#VhtCapabilities'>VhtCapabilities</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2040,20 +2253,23 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PmkInfo.pmk">
             <td><code>pmk</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PmkInfo.pmkid">
             <td><code>pmkid</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2063,20 +2279,23 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ResetRequest.sta_address">
             <td><code>sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ResetRequest.set_default_mib">
             <td><code>set_default_mib</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2086,34 +2305,39 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SaeFrame.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SaeFrame.status_code">
             <td><code>status_code</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SaeFrame.seq_num">
             <td><code>seq_num</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SaeFrame.sae_fields">
             <td><code>sae_fields</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2123,13 +2347,15 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SaeHandshakeIndication.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2139,20 +2365,23 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SaeHandshakeResponse.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SaeHandshakeResponse.status_code">
             <td><code>status_code</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2162,20 +2391,23 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanEnd.txn_id">
             <td><code>txn_id</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ScanEnd.code">
             <td><code>code</code></td>
             <td>
                 <code><a class='link' href='#ScanResultCode'>ScanResultCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2185,76 +2417,87 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanRequest.txn_id">
             <td><code>txn_id</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ScanRequest.bss_type_selector">
             <td><code>bss_type_selector</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#BssTypeSelector'>BssTypeSelector</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ScanRequest.bssid">
             <td><code>bssid</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ScanRequest.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ScanRequest.scan_type">
             <td><code>scan_type</code></td>
             <td>
                 <code><a class='link' href='#ScanTypes'>ScanTypes</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ScanRequest.probe_delay">
             <td><code>probe_delay</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ScanRequest.channel_list">
             <td><code>channel_list</code></td>
             <td>
                 <code>vector&lt;uint8&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ScanRequest.min_channel_time">
             <td><code>min_channel_time</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ScanRequest.max_channel_time">
             <td><code>max_channel_time</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ScanRequest.ssid_list">
             <td><code>ssid_list</code></td>
             <td>
                 <code>vector&lt;vector&lt;uint8&gt;&gt;[32]?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2264,20 +2507,23 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanResult.txn_id">
             <td><code>txn_id</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ScanResult.bss">
             <td><code>bss</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#BssDescription'>BssDescription</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2287,20 +2533,23 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetControlledPortRequest.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetControlledPortRequest.state">
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#ControlledPortState'>ControlledPortState</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2310,55 +2559,63 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetKeyDescriptor.key">
             <td><code>key</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetKeyDescriptor.key_id">
             <td><code>key_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetKeyDescriptor.key_type">
             <td><code>key_type</code></td>
             <td>
                 <code><a class='link' href='#KeyType'>KeyType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetKeyDescriptor.address">
             <td><code>address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetKeyDescriptor.rsc">
             <td><code>rsc</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetKeyDescriptor.cipher_suite_oui">
             <td><code>cipher_suite_oui</code></td>
             <td>
                 <code>uint8[3]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetKeyDescriptor.cipher_suite_type">
             <td><code>cipher_suite_type</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2368,13 +2625,15 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetKeysRequest.keylist">
             <td><code>keylist</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SetKeyDescriptor'>SetKeyDescriptor</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2384,20 +2643,23 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SignalReportIndication.rssi_dbm">
             <td><code>rssi_dbm</code></td>
             <td>
                 <code>int8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SignalReportIndication.snr_db">
             <td><code>snr_db</code></td>
             <td>
                 <code>int8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2407,13 +2669,15 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartCaptureFramesRequest.mgmt_frame_flags">
             <td><code>mgmt_frame_flags</code></td>
             <td>
                 <code><a class='link' href='#MgmtFrameCaptureFlags'>MgmtFrameCaptureFlags</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2423,20 +2687,23 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartCaptureFramesResponse.status">
             <td><code>status</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StartCaptureFramesResponse.supported_mgmt_frames">
             <td><code>supported_mgmt_frames</code></td>
             <td>
                 <code><a class='link' href='#MgmtFrameCaptureFlags'>MgmtFrameCaptureFlags</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2446,13 +2713,15 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#StartResultCode'>StartResultCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2462,90 +2731,103 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartRequest.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StartRequest.bss_type">
             <td><code>bss_type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#BssType'>BssType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StartRequest.beacon_period">
             <td><code>beacon_period</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StartRequest.dtim_period">
             <td><code>dtim_period</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StartRequest.channel">
             <td><code>channel</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StartRequest.capability_info">
             <td><code>capability_info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#CapabilityInfo'>CapabilityInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StartRequest.rates">
             <td><code>rates</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[22]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StartRequest.country">
             <td><code>country</code></td>
             <td>
                 <code><a class='link' href='#Country'>Country</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StartRequest.mesh_id">
             <td><code>mesh_id</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StartRequest.rsne">
             <td><code>rsne</code></td>
             <td>
                 <code>vector&lt;uint8&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StartRequest.phy">
             <td><code>phy</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#PHY'>PHY</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StartRequest.channel_bandwidth">
             <td><code>channel_bandwidth</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#ChannelBandwidth'>ChannelBandwidth</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2555,13 +2837,15 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StatsQueryResponse.stats">
             <td><code>stats</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.stats/'>fuchsia.wlan.stats</a>/<a class='link' href='../fuchsia.wlan.stats/#IfaceStats'>IfaceStats</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2571,13 +2855,15 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StopConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#StopResultCode'>StopResultCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2587,13 +2873,15 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StopRequest.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2603,13 +2891,15 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WmmParameter.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>uint8[18]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2625,43 +2915,53 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AssociateResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AssociateResultCode.REFUSED_REASON_UNSPECIFIED">
             <td><code>REFUSED_REASON_UNSPECIFIED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AssociateResultCode.REFUSED_NOT_AUTHENTICATED">
             <td><code>REFUSED_NOT_AUTHENTICATED</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AssociateResultCode.REFUSED_CAPABILITIES_MISMATCH">
             <td><code>REFUSED_CAPABILITIES_MISMATCH</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AssociateResultCode.REFUSED_EXTERNAL_REASON">
             <td><code>REFUSED_EXTERNAL_REASON</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AssociateResultCode.REFUSED_AP_OUT_OF_MEMORY">
             <td><code>REFUSED_AP_OUT_OF_MEMORY</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AssociateResultCode.REFUSED_BASIC_RATES_MISMATCH">
             <td><code>REFUSED_BASIC_RATES_MISMATCH</code></td>
             <td><code>6</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AssociateResultCode.REJECTED_EMERGENCY_SERVICES_NOT_SUPPORTED">
             <td><code>REJECTED_EMERGENCY_SERVICES_NOT_SUPPORTED</code></td>
             <td><code>7</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AssociateResultCode.REFUSED_TEMPORARILY">
             <td><code>REFUSED_TEMPORARILY</code></td>
             <td><code>8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### AuthenticateResultCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AuthenticateResultCode}
@@ -2671,31 +2971,38 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AuthenticateResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AuthenticateResultCode.REFUSED">
             <td><code>REFUSED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AuthenticateResultCode.ANTI_CLOGGING_TOKEN_REQUIRED">
             <td><code>ANTI_CLOGGING_TOKEN_REQUIRED</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AuthenticateResultCode.FINITE_CYCLIC_GROUP_NOT_SUPPORTED">
             <td><code>FINITE_CYCLIC_GROUP_NOT_SUPPORTED</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AuthenticateResultCode.AUTHENTICATION_REJECTED">
             <td><code>AUTHENTICATION_REJECTED</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AuthenticateResultCode.AUTH_FAILURE_TIMEOUT">
             <td><code>AUTH_FAILURE_TIMEOUT</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### AuthenticationTypes [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AuthenticationTypes}
@@ -2705,23 +3012,28 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AuthenticationTypes.OPEN_SYSTEM">
             <td><code>OPEN_SYSTEM</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AuthenticationTypes.SHARED_KEY">
             <td><code>SHARED_KEY</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AuthenticationTypes.FAST_BSS_TRANSITION">
             <td><code>FAST_BSS_TRANSITION</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AuthenticationTypes.SAE">
             <td><code>SAE</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ControlledPortState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ControlledPortState}
@@ -2731,15 +3043,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ControlledPortState.CLOSED">
             <td><code>CLOSED</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ControlledPortState.OPEN">
             <td><code>OPEN</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### EapolResultCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EapolResultCode}
@@ -2749,15 +3064,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EapolResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="EapolResultCode.TRANSMISSION_FAILURE">
             <td><code>TRANSMISSION_FAILURE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### JoinResultCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#JoinResultCode}
@@ -2767,15 +3085,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="JoinResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="JoinResultCode.JOIN_FAILURE_TIMEOUT">
             <td><code>JOIN_FAILURE_TIMEOUT</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### KeyType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#KeyType}
@@ -2785,23 +3106,28 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KeyType.GROUP">
             <td><code>GROUP</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="KeyType.PAIRWISE">
             <td><code>PAIRWISE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="KeyType.PEER_KEY">
             <td><code>PEER_KEY</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="KeyType.IGTK">
             <td><code>IGTK</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### MacRole [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MacRole}
@@ -2811,19 +3137,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MacRole.CLIENT">
             <td><code>CLIENT</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MacRole.AP">
             <td><code>AP</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MacRole.MESH">
             <td><code>MESH</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ScanResultCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ScanResultCode}
@@ -2833,31 +3163,38 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ScanResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ScanResultCode.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ScanResultCode.INVALID_ARGS">
             <td><code>INVALID_ARGS</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ScanResultCode.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ScanResultCode.SHOULD_WAIT">
             <td><code>SHOULD_WAIT</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ScanResultCode.CANCELED_BY_DRIVER_OR_FIRMWARE">
             <td><code>CANCELED_BY_DRIVER_OR_FIRMWARE</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ScanTypes [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ScanTypes}
@@ -2867,15 +3204,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ScanTypes.ACTIVE">
             <td><code>ACTIVE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ScanTypes.PASSIVE">
             <td><code>PASSIVE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### StartResultCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StartResultCode}
@@ -2885,27 +3225,33 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StartResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StartResultCode.BSS_ALREADY_STARTED_OR_JOINED">
             <td><code>BSS_ALREADY_STARTED_OR_JOINED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StartResultCode.RESET_REQUIRED_BEFORE_START">
             <td><code>RESET_REQUIRED_BEFORE_START</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StartResultCode.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StartResultCode.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### StopResultCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StopResultCode}
@@ -2915,19 +3261,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StopResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StopResultCode.BSS_ALREADY_STOPPED">
             <td><code>BSS_ALREADY_STOPPED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StopResultCode.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -2949,63 +3299,78 @@ StartCaptureFramesResponse to indicate what management frames are supported.</p>
 See IEEE Std 802.11-2016, 9.2.4.1.3, for value of each management frame subtype</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MgmtFrameCaptureFlags.ASSOC_REQ">
             <td>ASSOC_REQ</td>
             <td>1</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MgmtFrameCaptureFlags.ASSOC_RESP">
             <td>ASSOC_RESP</td>
             <td>2</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MgmtFrameCaptureFlags.REASSOC_REQ">
             <td>REASSOC_REQ</td>
             <td>4</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MgmtFrameCaptureFlags.REASSOC_RESP">
             <td>REASSOC_RESP</td>
             <td>8</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MgmtFrameCaptureFlags.PROBE_REQ">
             <td>PROBE_REQ</td>
             <td>16</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MgmtFrameCaptureFlags.PROBE_RESP">
             <td>PROBE_RESP</td>
             <td>32</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MgmtFrameCaptureFlags.TIMING_AD">
             <td>TIMING_AD</td>
             <td>64</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MgmtFrameCaptureFlags.BEACON">
             <td>BEACON</td>
             <td>256</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MgmtFrameCaptureFlags.ATIM">
             <td>ATIM</td>
             <td>512</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MgmtFrameCaptureFlags.DISASSOC">
             <td>DISASSOC</td>
             <td>1024</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MgmtFrameCaptureFlags.AUTH">
             <td>AUTH</td>
             <td>2048</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MgmtFrameCaptureFlags.DEAUTH">
             <td>DEAUTH</td>
             <td>4096</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MgmtFrameCaptureFlags.ACTION">
             <td>ACTION</td>
             <td>8192</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MgmtFrameCaptureFlags.ACTION_NO_ACK">
             <td>ACTION_NO_ACK</td>
             <td>16384</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -3019,7 +3384,8 @@ See IEEE Std 802.11-2016, 9.2.4.1.3, for value of each management frame subtype<
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WMM_PARAM_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=53">WMM_PARAM_LEN</a></td>
@@ -3030,6 +3396,7 @@ See IEEE Std 802.11-2016, 9.2.4.1.3, for value of each management frame subtype<
             <td><p>WFA WMM v1.2, 2.2.2 Table 5
 Length of the WMM Parameter Element body. This does not include IE and vendor IE headers,
 and only includes the QoS Info, reserved, and AC parameters fields.</p>
+
 </td>
         </tr>
     <tr id="countryEnvironAll">
@@ -3038,7 +3405,8 @@ and only includes the QoS Info, reserved, and AC parameters fields.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="countryEnvironIndoor">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=315">countryEnvironIndoor</a></td>
@@ -3046,7 +3414,8 @@ and only includes the QoS Info, reserved, and AC parameters fields.</p>
                     <code>73</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="countryEnvironNonCountry">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=316">countryEnvironNonCountry</a></td>
@@ -3054,7 +3423,8 @@ and only includes the QoS Info, reserved, and AC parameters fields.</p>
                     <code>88</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="countryEnvironOutdoor">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=314">countryEnvironOutdoor</a></td>
@@ -3062,7 +3432,8 @@ and only includes the QoS Info, reserved, and AC parameters fields.</p>
                     <code>79</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>
@@ -3077,6 +3448,7 @@ and only includes the QoS Info, reserved, and AC parameters fields.</p>
             <td>
                 <code>uint8</code></td>
             <td><p>WFA WMM v1.2, 2.2.1</p>
+
 </td>
         </tr></table>
 

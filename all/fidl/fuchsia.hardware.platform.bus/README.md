@@ -5,10 +5,12 @@
 # fuchsia.hardware.platform.bus
 
 
+
 ## **PROTOCOLS**
 
 ## PBus {#PBus}
 *Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=104)*
+
 
 
 ### CompositeDeviceAdd {#PBus.CompositeDeviceAdd}
@@ -19,6 +21,7 @@ The composite device is started in a the driver host of the
 |primary_fragment| if it is specified, or a new driver host if it is is
 NULL. It is not possible to set the primary fragment to &quot;pdev&quot; as that
 would cause the driver to spawn in the platform bus's driver host.</p>
+
 
 #### Request {#PBus.CompositeDeviceAdd_Request}
 <table>
@@ -61,6 +64,7 @@ would cause the driver to spawn in the platform bus's driver host.</p>
 <p>Adds a new platform device to the bus, using configuration provided by |dev|.
 Platform devices are created in their own separate devhosts.</p>
 
+
 #### Request {#PBus.DeviceAdd_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -86,6 +90,7 @@ Platform devices are created in their own separate devhosts.</p>
 
 <p>Board drivers may use this to get information about the board, and to
 differentiate between multiple boards that they support.</p>
+
 
 #### Request {#PBus.GetBoardInfo_Request}
 <table>
@@ -116,6 +121,7 @@ After the driver binds to the device it calls <code>pbus_register_protocol()</co
 to register its protocol with the platform bus.
 <code>pbus_protocol_device_add()</code> blocks until the protocol implementation driver
 registers its protocol (or times out).</p>
+
 
 #### Request {#PBus.ProtocolDeviceAdd_Request}
 <table>
@@ -148,6 +154,7 @@ registers its protocol (or times out).</p>
 <p>Called by protocol implementation drivers to register their protocol
 with the platform bus.</p>
 
+
 #### Request {#PBus.RegisterProtocol_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -177,6 +184,7 @@ with the platform bus.</p>
 ### RegisterSysSuspendCallback {#PBus.RegisterSysSuspendCallback}
 
 
+
 #### Request {#PBus.RegisterSysSuspendCallback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -204,6 +212,7 @@ with the platform bus.</p>
 (like the board revision number).
 Platform device drivers can access this via <code>pdev_get_board_info()</code>.</p>
 
+
 #### Request {#PBus.SetBoardInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -228,6 +237,7 @@ Platform device drivers can access this via <code>pdev_get_board_info()</code>.<
 ### SetBootloaderInfo {#PBus.SetBootloaderInfo}
 
 <p>Board drivers may use this to set information about the bootloader.</p>
+
 
 #### Request {#PBus.SetBootloaderInfo_Request}
 <table>
@@ -254,7 +264,9 @@ Platform device drivers can access this via <code>pdev_get_board_info()</code>.<
 *Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=90)*
 
 
+
 ### Callback {#PbusSysSuspend.Callback}
+
 
 
 #### Request {#PbusSysSuspend.Callback_Request}
@@ -303,6 +315,7 @@ Platform device drivers can access this via <code>pdev_get_board_info()</code>.<
 <p>Subset of pdev_board_info_t to be set by the board driver.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusBoardInfo.board_name">
             <td><code>board_name</code></td>
@@ -311,6 +324,7 @@ Platform device drivers can access this via <code>pdev_get_board_info()</code>.<
             </td>
             <td><p>Board name from the boot image platform ID record,
 (or from the BIOS on x86 platforms).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PbusBoardInfo.board_revision">
@@ -319,6 +333,7 @@ Platform device drivers can access this via <code>pdev_get_board_info()</code>.<
                 <code>uint32</code>
             </td>
             <td><p>Board specific revision number.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -330,6 +345,7 @@ Platform device drivers can access this via <code>pdev_get_board_info()</code>.<
 <p>Device metadata to be passed from bootloader via a ZBI record.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusBootMetadata.zbi_type">
             <td><code>zbi_type</code></td>
@@ -337,6 +353,7 @@ Platform device drivers can access this via <code>pdev_get_board_info()</code>.<
                 <code>uint32</code>
             </td>
             <td><p>Metadata type (matches <code>zbi_header_t.type</code> for bootloader metadata).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PbusBootMetadata.zbi_extra">
@@ -346,6 +363,7 @@ Platform device drivers can access this via <code>pdev_get_board_info()</code>.<
             </td>
             <td><p>Matches <code>zbi_header_t.extra</code> for bootloader metadata.
 Used in cases where bootloader provides multiple metadata records of the same type.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -356,13 +374,15 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusBootloaderInfo.vendor">
             <td><code>vendor</code></td>
             <td>
                 <code>string[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -372,20 +392,23 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusBti.iommu_index">
             <td><code>iommu_index</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PbusBti.bti_id">
             <td><code>bti_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -395,13 +418,15 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusDev.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PbusDev.vid">
             <td><code>vid</code></td>
@@ -409,6 +434,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
                 <code>uint32</code>
             </td>
             <td><p><code>BIND_PLATFORM_DEV_VID</code></p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PbusDev.pid">
@@ -417,6 +443,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
                 <code>uint32</code>
             </td>
             <td><p><code>BIND_PLATFORM_DEV_PID</code></p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PbusDev.did">
@@ -425,6 +452,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
                 <code>uint32</code>
             </td>
             <td><p><code>BIND_PLATFORM_DEV_DID</code></p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PbusDev.instance_id">
@@ -434,6 +462,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
             </td>
             <td><p>Instance ID. Contributes to device-name if non-zero.
 <code>BIND_PLATFORM_DEV_INSTANCE_ID</code></p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PbusDev.mmio">
@@ -441,42 +470,48 @@ Used in cases where bootloader provides multiple metadata records of the same ty
             <td>
                 <code>vector&lt;<a class='link' href='#PbusMmio'>PbusMmio</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PbusDev.irq">
             <td><code>irq</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PbusIrq'>PbusIrq</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PbusDev.bti">
             <td><code>bti</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PbusBti'>PbusBti</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PbusDev.smc">
             <td><code>smc</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PbusSmc'>PbusSmc</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PbusDev.metadata">
             <td><code>metadata</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PbusMetadata'>PbusMetadata</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PbusDev.boot_metadata">
             <td><code>boot_metadata</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PbusBootMetadata'>PbusBootMetadata</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -486,13 +521,15 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusIrq.irq">
             <td><code>irq</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PbusIrq.mode">
             <td><code>mode</code></td>
@@ -500,6 +537,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
                 <code>uint32</code>
             </td>
             <td><p><code>ZX_INTERRUPT_MODE_*</code> flags</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -511,6 +549,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 <p>Device metadata.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusMetadata.type">
             <td><code>type</code></td>
@@ -518,6 +557,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
                 <code>uint32</code>
             </td>
             <td><p>Metadata type.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PbusMetadata.data">
@@ -526,6 +566,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td><p>Pointer to metadata.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -533,6 +574,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 
 ### PbusMmio  {#PbusMmio data-text="PbusMmio"}
 *Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=9)*
+
 
 
 
@@ -544,6 +586,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
             </td>
             <td><p>Physical address of MMIO region.
 Does not need to be page aligned.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PbusMmio.length">
@@ -553,6 +596,7 @@ Does not need to be page aligned.</p>
             </td>
             <td><p>Length of MMIO region in bytes.
 Does not need to be page aligned.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -560,6 +604,7 @@ Does not need to be page aligned.</p>
 
 ### PbusSmc  {#PbusSmc data-text="PbusSmc"}
 *Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=29)*
+
 
 
 
@@ -571,6 +616,7 @@ Does not need to be page aligned.</p>
             </td>
             <td><p>The device is granted the ability to make SMC calls with service call numbers ranging from
 service_call_num_base to service_call_num_base + count - 1.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PbusSmc.count">
@@ -578,7 +624,8 @@ service_call_num_base to service_call_num_base + count - 1.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PbusSmc.exclusive">
             <td><code>exclusive</code></td>
@@ -586,6 +633,7 @@ service_call_num_base to service_call_num_base + count - 1.</p>
                 <code>bool</code>
             </td>
             <td><p>The device has exclusive access to this smc range.</p>
+
 </td>
             <td>No default</td>
         </tr>

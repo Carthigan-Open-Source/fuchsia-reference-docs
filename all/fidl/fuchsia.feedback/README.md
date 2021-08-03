@@ -5,6 +5,7 @@
 # fuchsia.feedback
 
 
+
 ## **PROTOCOLS**
 
 ## ComponentDataRegister {#ComponentDataRegister}
@@ -18,6 +19,7 @@ known by certain components in certain products, but that is not exposed to the 
 below for each request why they might be invalid.</p>
 <p>The epitaph ZX_ERR_NO_RESOURCES indicates that the server can no longer store additional
 component data and will not service new connections.</p>
+
 
 ### Upsert {#ComponentDataRegister.Upsert}
 
@@ -59,6 +61,7 @@ to Upsert()):</p>
 <p>Note that the server will only hold at most MAX_NUM_ANNOTATIONS_PER_NAMESPACE distinct
 annotation keys per namespace, picking up the latest values.</p>
 
+
 #### Request {#ComponentDataRegister.Upsert_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -80,11 +83,13 @@ annotation keys per namespace, picking up the latest values.</p>
 
 <p>Provides the ability to file crash reports.</p>
 
+
 ### File {#CrashReporter.File}
 
 <p>Files a crash <code>report</code>.</p>
 <p>This could mean generating a crash report in a local crash report database or uploading the
 crash report to a remote crash server depending on the FIDL server's configuration.</p>
+
 
 #### Request {#CrashReporter.File_Request}
 <table>
@@ -116,6 +121,7 @@ component under.</p>
 server. This API allows components to choose their own product while still benefiting from the
 platform's exception handling and crash reporting.</p>
 
+
 ### Upsert {#CrashReportingProductRegister.Upsert}
 
 <p>Upserts, i.e. updates or inserts, a crash reporting product for a given component URL.</p>
@@ -125,6 +131,7 @@ will be used in crash reports.</p>
 <p>UpsertWithAck should be preferred if the client manually files crash reports because a
 fire-and-forget is racy and client cannot know if their crash reports will successfully be
 attributed to the product they specify.</p>
+
 
 #### Request {#CrashReportingProductRegister.Upsert_Request}
 <table>
@@ -149,6 +156,7 @@ attributed to the product they specify.</p>
 <p>This allows clients to prevent races between filing crash reports and calls to Upsert.
 Otherwise if a crash report is filed before the upsert completes, the crash report will be
 attriburted to the wrong product, leading to potentially incorrect crash data.</p>
+
 
 #### Request {#CrashReportingProductRegister.UpsertWithAck_Request}
 <table>
@@ -177,6 +185,7 @@ attriburted to the wrong product, leading to potentially incorrect crash data.</
 <p>Provides data useful to attach to feedback reports, e.g., a crash report filed by the system, a
 user feedback report filed by a user or a bug report filed by a developer.</p>
 
+
 ### GetAnnotations {#DataProvider.GetAnnotations}
 
 <p>Returns a set of annotations about the device's state.</p>
@@ -185,6 +194,7 @@ user feedback report filed by a user or a bug report filed by a developer.</p>
 the annotations while others want both the annotations and the snapshot and generating the
 snapshot can take significantly more time than collecting the annotations, e.g., logs are
 only part of the snapshot and not part of the annotations and can take some time.</p>
+
 
 #### Request {#DataProvider.GetAnnotations_Request}
 <table>
@@ -216,6 +226,7 @@ display, or there is not enough memory to allocate the screenshot image.</p>
 this call before changing the view while collecting a snapshot in the background is fine.
 There are also a lot of clients that are not interested in the screenshot.</p>
 
+
 #### Request {#DataProvider.GetScreenshot_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -241,6 +252,7 @@ There are also a lot of clients that are not interested in the screenshot.</p>
 
 <p>Returns a snapshot of the device's state.</p>
 <p><code>snapshot</code> may be empty if there was an issue generating the snapshot.</p>
+
 
 #### Request {#DataProvider.GetSnapshot_Request}
 <table>
@@ -269,6 +281,7 @@ There are also a lot of clients that are not interested in the screenshot.</p>
 <p>Used to externally control the data provider, say when disk space is becoming scarce or user
 privacy settings change.</p>
 
+
 ### DisableAndDropPersistentLogs {#DataProviderController.DisableAndDropPersistentLogs}
 
 <p>Disables persistent logging for the remainder of the boot and drops any logs that have been
@@ -277,6 +290,7 @@ be re-enabled at the moment due to the fact that a device is expected to reboot 
 persistent logging has been disabled.</p>
 <p>Be aware that any snapshots created during the next boot will not have logs from the
 current boot and can make debugging difficult.</p>
+
 
 #### Request {#DataProviderController.DisableAndDropPersistentLogs_Request}
 <table>
@@ -297,11 +311,13 @@ current boot and can make debugging difficult.</p>
 is not intended to be used for any reporting purposes other than feedback,
 e.g., not intended to be used for telemetry.</p>
 
+
 ### GetId {#DeviceIdProvider.GetId}
 
 <p>Returns the device's feedback ID.</p>
 <p>This method follows the hanging-get pattern and won't return a value until the ID since the
 last call has changed.</p>
+
 
 #### Request {#DeviceIdProvider.GetId_Request}
 <table>
@@ -326,7 +342,9 @@ last call has changed.</p>
 since many developers phrase their questions about shutdowns in terms of reboots and most
 components are interested in knowing why the system just rebooted.</p>
 
+
 ### Get {#LastRebootInfoProvider.Get}
+
 
 
 #### Request {#LastRebootInfoProvider.Get_Request}
@@ -356,20 +374,23 @@ components are interested in knowing why the system just rebooted.</p>
 Annotations are short strings, e.g., the board name or the build version.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Annotation.key">
             <td><code>key</code></td>
             <td>
                 <code>string[128]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Annotation.value">
             <td><code>value</code></td>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -381,26 +402,30 @@ Annotations are short strings, e.g., the board name or the build version.</p>
 Attachments are larger objects, e.g., log files. They may be binary or text data.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Attachment.key">
             <td><code>key</code></td>
             <td>
                 <code>string[128]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Attachment.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### CrashReporter_File_Response  {#CrashReporter_File_Response data-text="CrashReporter_File_Response"}
 *Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=18)*
+
 
 
 
@@ -414,20 +439,23 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 <p>An encoded image of the screen.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Screenshot.image">
             <td><code>image</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Screenshot.dimensions_in_px">
             <td><code>dimensions_in_px</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Size'>Size</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -446,11 +474,13 @@ Type: <code>uint32</code>
 returned in other encodings if need arises.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ImageEncoding.PNG">
             <td><code>PNG</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### RebootReason [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RebootReason}
@@ -461,6 +491,7 @@ Type: <code>uint16</code>
 <p>Reasons why a device last rebooted.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RebootReason.COLD">
             <td><code>COLD</code></td>
@@ -468,6 +499,7 @@ Type: <code>uint16</code>
             <td><p>The device booted from a cold state.</p>
 <p>This is most likely the result of an extended period of time without power or a device
 booting with Fuchsia for the first time.</p>
+
 </td>
         </tr><tr id="RebootReason.BRIEF_POWER_LOSS">
             <td><code>BRIEF_POWER_LOSS</code></td>
@@ -475,82 +507,98 @@ booting with Fuchsia for the first time.</p>
             <td><p>The device rebooted due to a brief loss of power.</p>
 <p>On some hardware this could be the result of a user disconnecting, then reconnecting their
 device's power supply in rapid succession.</p>
+
 </td>
         </tr><tr id="RebootReason.BROWNOUT">
             <td><code>BROWNOUT</code></td>
             <td><code>4</code></td>
             <td><p>The device rebooted because its voltage dipped below an allowable level without going to 0.</p>
+
 </td>
         </tr><tr id="RebootReason.KERNEL_PANIC">
             <td><code>KERNEL_PANIC</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RebootReason.SYSTEM_OUT_OF_MEMORY">
             <td><code>SYSTEM_OUT_OF_MEMORY</code></td>
             <td><code>6</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RebootReason.HARDWARE_WATCHDOG_TIMEOUT">
             <td><code>HARDWARE_WATCHDOG_TIMEOUT</code></td>
             <td><code>7</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RebootReason.SOFTWARE_WATCHDOG_TIMEOUT">
             <td><code>SOFTWARE_WATCHDOG_TIMEOUT</code></td>
             <td><code>8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RebootReason.ROOT_JOB_TERMINATION">
             <td><code>ROOT_JOB_TERMINATION</code></td>
             <td><code>19</code></td>
             <td><p>The device rebooted because the userspace root job was terminated, most likely because one
 of its critical processes crashed.</p>
+
 </td>
         </tr><tr id="RebootReason.USER_REQUEST">
             <td><code>USER_REQUEST</code></td>
             <td><code>9</code></td>
             <td><p>The device rebooted because a user of the device initiated the reboot. A user can be a
 human or a program that interacts with the device on behalf of a human, such as SL4F or RCS.</p>
+
 </td>
         </tr><tr id="RebootReason.SYSTEM_UPDATE">
             <td><code>SYSTEM_UPDATE</code></td>
             <td><code>10</code></td>
             <td><p>The device rebooted because of an OTA.</p>
+
 </td>
         </tr><tr id="RebootReason.RETRY_SYSTEM_UPDATE">
             <td><code>RETRY_SYSTEM_UPDATE</code></td>
             <td><code>17</code></td>
             <td><p>The device rebooted because applying the OTA failed and we want to retry.</p>
+
 </td>
         </tr><tr id="RebootReason.HIGH_TEMPERATURE">
             <td><code>HIGH_TEMPERATURE</code></td>
             <td><code>11</code></td>
             <td><p>The device rebooted because it was determined to be too hot.</p>
+
 </td>
         </tr><tr id="RebootReason.SESSION_FAILURE">
             <td><code>SESSION_FAILURE</code></td>
             <td><code>12</code></td>
             <td><p>The device rebooted because of an issue with a session or because the session manager was
 unable to  recover from an error.</p>
+
 </td>
         </tr><tr id="RebootReason.SYSMGR_FAILURE">
             <td><code>SYSMGR_FAILURE</code></td>
             <td><code>15</code></td>
             <td><p>The device rebooted because the system manager (sysmgr) was unable to recover from an
 error.</p>
+
 </td>
         </tr><tr id="RebootReason.FACTORY_DATA_RESET">
             <td><code>FACTORY_DATA_RESET</code></td>
             <td><code>14</code></td>
             <td><p>The device rebooted following a data reset to factory defaults.
 See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.FactoryReset</a>.</p>
+
 </td>
         </tr><tr id="RebootReason.CRITICAL_COMPONENT_FAILURE">
             <td><code>CRITICAL_COMPONENT_FAILURE</code></td>
             <td><code>16</code></td>
             <td><p>The device rebooted because a critical component managed by sysmgr has failed.</p>
+
 </td>
         </tr><tr id="RebootReason.ZBI_SWAP">
             <td><code>ZBI_SWAP</code></td>
             <td><code>18</code></td>
             <td><p>The device rebooted to apply the swap of Zircon boot images.</p>
+
 </td>
         </tr></table>
 
@@ -568,6 +616,7 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
 arbitrary key-value pairs that clients can directly forward to the servers.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Annotations.annotations">
@@ -577,6 +626,7 @@ arbitrary key-value pairs that clients can directly forward to the servers.</p>
                 <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[64]</code>
             </td>
             <td><p>A vector of key-value string pairs. Keys are guaranteed to be unique.</p>
+
 </td>
         </tr></table>
 
@@ -586,6 +636,7 @@ arbitrary key-value pairs that clients can directly forward to the servers.</p>
 *Defined in [fuchsia.feedback/data_register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_register.fidl;l=71)*
 
 <p>Data known to a component, but not exposed to the platform, to attach to feedback reports.</p>
+
 
 
 <table>
@@ -612,6 +663,7 @@ ZX_ERR_INVALID_ARGS epitaph.</li>
 this will result in a ZX_ERR_INVALID_ARGS epitaph. The list of reserved namespaces is
 internal and subject to change for now.</li>
 </ul>
+
 </td>
         </tr><tr id="ComponentData.annotations">
             <td>2</td>
@@ -628,6 +680,7 @@ considered.</li>
 sub-namespacing, e.g., &quot;build.label&quot; and &quot;build.type&quot;, so that related annotations are
 grouped together (here related to &quot;build&quot;) when sorted lexicographically.</li>
 </ul>
+
 </td>
         </tr></table>
 
@@ -639,6 +692,7 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
 <p>Represents a crash report.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="CrashReport.program_name">
@@ -648,6 +702,7 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
                 <code>string[1024]</code>
             </td>
             <td><p>The name of the program that crashed, e.g., the process or component's name.</p>
+
 </td>
         </tr><tr id="CrashReport.program_uptime">
             <td>6</td>
@@ -656,6 +711,7 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
             <td><p>How long the program was running before it crashed.</p>
+
 </td>
         </tr><tr id="CrashReport.specific_report">
             <td>2</td>
@@ -666,6 +722,7 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
             <td><p>The specific report that depends on the type of crashes.</p>
 <p>This field should be set if additional information about the crashing program needs to be
 sent, e.g., a minidump.</p>
+
 </td>
         </tr><tr id="CrashReport.annotations">
             <td>3</td>
@@ -677,6 +734,7 @@ sent, e.g., a minidump.</p>
 crash report.</p>
 <p>Keys should be unique as only the latest value for a given key in the vector will be
 considered.</p>
+
 </td>
         </tr><tr id="CrashReport.attachments">
             <td>4</td>
@@ -688,6 +746,7 @@ considered.</p>
 attached to a crash report.</p>
 <p>Keys should be unique as only the latest value for a given key in the vector will be
 considered.</p>
+
 </td>
         </tr><tr id="CrashReport.event_id">
             <td>5</td>
@@ -700,6 +759,7 @@ same event.</p>
 <p>Unlike the crash signature, crash reports sharing the same ID correspond to different
 crashes, but can be considered as belonging to the same event, e.g., a crash in a low-level
 server causing a crash in a high-level UI widget.</p>
+
 </td>
         </tr><tr id="CrashReport.crash_signature">
             <td>7</td>
@@ -715,6 +775,7 @@ but happening over multiple events, e.g., a null pointer exception in a server w
 asked the same request.</p>
 <p>Must match [a-z][a-z-]* i.e. only lowercase letters and hyphens or this will result in a
 ZX_ERR_INVALID_ARGS epitaph.</p>
+
 </td>
         </tr><tr id="CrashReport.is_fatal">
             <td>8</td>
@@ -741,6 +802,7 @@ occur.</li>
 </ul>
 <p>This field is primarily used for grouping crashes by fatal, not fatal, and unknown,
 each corresponding to the field being set to true, set to false, or not set respectively.</p>
+
 </td>
         </tr></table>
 
@@ -750,6 +812,7 @@ each corresponding to the field being set to true, set to false, or not set resp
 *Defined in [fuchsia.feedback/crash_register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_register.fidl;l=43)*
 
 <p>Product release information to report to the crash server.</p>
+
 
 
 <table>
@@ -767,6 +830,7 @@ but cannot be a space, which leaves values 33 to 127 in the ASCII table. Any oth
 characters will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
 <li>Missing this required field will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
 </ul>
+
 </td>
         </tr><tr id="CrashReportingProduct.version">
             <td>2</td>
@@ -781,6 +845,7 @@ but cannot be a space, which leaves values 33 to 127 in the ASCII table. Any oth
 characters will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
 </ul>
 <p>If no version is specified then none is reported to the crash server.</p>
+
 </td>
         </tr><tr id="CrashReportingProduct.channel">
             <td>3</td>
@@ -790,6 +855,7 @@ characters will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
             </td>
             <td><p>Optional product release channel for the component, e.g., &quot;canary&quot;, &quot;beta&quot;, &quot;stable&quot;.</p>
 <p>If no channel is specified then none is reported to the crash server.</p>
+
 </td>
         </tr></table>
 
@@ -799,6 +865,7 @@ characters will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
 *Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=55)*
 
 <p>Parameters for the DataProvider::GetAnnotations() method.</p>
+
 
 
 <table>
@@ -814,6 +881,7 @@ timeout.</p>
 <p><code>collection_timeout_per_annotation</code> allows clients to control how much time is given to
 each annotation collection. It enables clients to get a partial set of annotations under a
 certain time.</p>
+
 </td>
         </tr></table>
 
@@ -823,6 +891,7 @@ certain time.</p>
 *Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=66)*
 
 <p>Parameters for the DataProvider::GetSnapshot() method.</p>
+
 
 
 <table>
@@ -841,6 +910,7 @@ collection. It enables clients to get a partial yet valid snapshot under a certa
 <p>Note that this does not control how much total time the snapshot generation may take,
 which is by construction higher than <code>collection_timeout_per_data</code>, as clients can control
 the total time by using a timeout on the call to GetSnapshot() on their side.</p>
+
 </td>
         </tr><tr id="GetSnapshotParameters.response_channel">
             <td>2</td>
@@ -851,6 +921,7 @@ the total time by using a timeout on the call to GetSnapshot() on their side.</p
             <td><p>If set, the snapshot archive will be sent as a |fuchsia.io.File| over this channel instead
 of being set in the |archive| field in the |Snapshot| response. This is typically useful if
 the client is on the host and does not support VMOs.</p>
+
 </td>
         </tr></table>
 
@@ -860,6 +931,7 @@ the client is on the host and does not support VMOs.</p>
 *Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=18)*
 
 <p>Information about why a device last rebooted.</p>
+
 
 
 <table>
@@ -878,6 +950,7 @@ the system doesn't know more than the fact that the reboot was graceful, or when
 evolves to support new RebootReason values and the clients hasn't been updated yet.</p>
 <p>This field is always has a value if |reason| is provided. However, |reason| might not
 always have a value this field is provided.</p>
+
 </td>
         </tr><tr id="LastReboot.reason">
             <td>2</td>
@@ -886,6 +959,7 @@ always have a value this field is provided.</p>
                 <code><a class='link' href='#RebootReason'>RebootReason</a></code>
             </td>
             <td><p>Why a device last rebooted.</p>
+
 </td>
         </tr><tr id="LastReboot.uptime">
             <td>3</td>
@@ -894,6 +968,7 @@ always have a value this field is provided.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
             <td><p>The uptime of the device before it rebooted.</p>
+
 </td>
         </tr></table>
 
@@ -905,6 +980,7 @@ always have a value this field is provided.</p>
 <p>Represents a crash report for a native exception out of which the client has built a minidump.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="NativeCrashReport.minidump">
@@ -914,6 +990,7 @@ always have a value this field is provided.</p>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
             <td><p>The core dump in the Minidump format.</p>
+
 </td>
         </tr><tr id="NativeCrashReport.process_name">
             <td>2</td>
@@ -922,6 +999,7 @@ always have a value this field is provided.</p>
                 <code>string[64]</code>
             </td>
             <td><p>The name of the crashed process.</p>
+
 </td>
         </tr><tr id="NativeCrashReport.process_koid">
             <td>3</td>
@@ -930,6 +1008,7 @@ always have a value this field is provided.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
             <td><p>The kernel object id of the crashed process.</p>
+
 </td>
         </tr><tr id="NativeCrashReport.thread_name">
             <td>4</td>
@@ -938,6 +1017,7 @@ always have a value this field is provided.</p>
                 <code>string[64]</code>
             </td>
             <td><p>The name of the crashed thread.</p>
+
 </td>
         </tr><tr id="NativeCrashReport.thread_koid">
             <td>5</td>
@@ -946,6 +1026,7 @@ always have a value this field is provided.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
             <td><p>The kernel object id of the crashed thread.</p>
+
 </td>
         </tr></table>
 
@@ -957,6 +1038,7 @@ always have a value this field is provided.</p>
 <p>Represents a crash report for a runtime exception, applicable to most languages.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="RuntimeCrashReport.exception_type">
@@ -966,6 +1048,7 @@ always have a value this field is provided.</p>
                 <code>string[128]</code>
             </td>
             <td><p>The exception type, e.g., &quot;FileSystemException&quot;.</p>
+
 </td>
         </tr><tr id="RuntimeCrashReport.exception_message">
             <td>2</td>
@@ -974,6 +1057,7 @@ always have a value this field is provided.</p>
                 <code>string[2048]</code>
             </td>
             <td><p>The exception message, e.g., &quot;cannot open file&quot;.</p>
+
 </td>
         </tr><tr id="RuntimeCrashReport.exception_stack_trace">
             <td>3</td>
@@ -982,6 +1066,7 @@ always have a value this field is provided.</p>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
             <td><p>The text representation of the exception stack trace.</p>
+
 </td>
         </tr></table>
 
@@ -993,6 +1078,7 @@ always have a value this field is provided.</p>
 <p>Snapshot about the device's state.</p>
 <p>Clients typically upload the data straight to servers. So the data comes in the form of
 arbitrary key-value pairs that clients can directly forward to the servers.</p>
+
 
 
 <table>
@@ -1008,6 +1094,7 @@ arbitrary key-value pairs that clients can directly forward to the servers.</p>
 the platform. There is typically one file for all the annotations (device uptime, build
 version, etc.) and one file per attachment (logs, Inspect data, etc.).</p>
 <p>Not set if |response_channel| was set in the request.</p>
+
 </td>
         </tr><tr id="Snapshot.annotations">
             <td>2</td>
@@ -1018,6 +1105,7 @@ version, etc.) and one file per attachment (logs, Inspect data, etc.).</p>
             <td><p>A vector of key-value string pairs. Keys are guaranteed to be unique.</p>
 <p>While the annotations are included in the ZIP archive itself, some clients also want them
 separately to index or augment them so we provide them separately as well.</p>
+
 </td>
         </tr></table>
 
@@ -1029,19 +1117,22 @@ separately to index or augment them so we provide them separately as well.</p>
 *Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=18)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CrashReporter_File_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#CrashReporter_File_Response'>CrashReporter_File_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CrashReporter_File_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SpecificCrashReport [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SpecificCrashReport data-text="SpecificCrashReport"}
@@ -1051,19 +1142,22 @@ separately to index or augment them so we provide them separately as well.</p>
 <p>Add a new member when the server needs to special case how it handles certain annotations and
 attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code> for Javascript.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SpecificCrashReport.">
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SpecificCrashReport.native">
             <td><code>native</code></td>
             <td>
                 <code><a class='link' href='#NativeCrashReport'>NativeCrashReport</a></code>
             </td>
             <td><p>Intended for a native exception.</p>
+
 </td>
         </tr><tr id="SpecificCrashReport.dart">
             <td><code>dart</code></td>
@@ -1071,6 +1165,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                 <code><a class='link' href='#RuntimeCrashReport'>RuntimeCrashReport</a></code>
             </td>
             <td><p>Intended for a Dart exception.</p>
+
 </td>
         </tr></table>
 
@@ -1087,7 +1182,8 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_EVENT_ID_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=24">MAX_EVENT_ID_LENGTH</a></td>
@@ -1095,7 +1191,8 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_EXCEPTION_MESSAGE_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=132">MAX_EXCEPTION_MESSAGE_LENGTH</a></td>
@@ -1103,7 +1200,8 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                     <code>2048</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_EXCEPTION_TYPE_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=131">MAX_EXCEPTION_TYPE_LENGTH</a></td>
@@ -1111,7 +1209,8 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_NAMESPACE_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_register.fidl;l=67">MAX_NAMESPACE_LENGTH</a></td>
@@ -1119,7 +1218,8 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_NUM_ANNOTATIONS_PER_CRASH_REPORT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=22">MAX_NUM_ANNOTATIONS_PER_CRASH_REPORT</a></td>
@@ -1127,7 +1227,8 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_NUM_ANNOTATIONS_PER_NAMESPACE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_register.fidl;l=68">MAX_NUM_ANNOTATIONS_PER_NAMESPACE</a></td>
@@ -1135,7 +1236,8 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_NUM_ANNOTATIONS_PROVIDED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=52">MAX_NUM_ANNOTATIONS_PROVIDED</a></td>
@@ -1143,7 +1245,8 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_NUM_ATTACHMENTS_PER_CRASH_REPORT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=23">MAX_NUM_ATTACHMENTS_PER_CRASH_REPORT</a></td>
@@ -1151,7 +1254,8 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_PROCESS_NAME_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=110">MAX_PROCESS_NAME_LENGTH</a></td>
@@ -1159,7 +1263,8 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_PROGRAM_NAME_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=21">MAX_PROGRAM_NAME_LENGTH</a></td>
@@ -1167,7 +1272,8 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                     <code>1024</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_THREAD_NAME_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=111">MAX_THREAD_NAME_LENGTH</a></td>
@@ -1175,7 +1281,8 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

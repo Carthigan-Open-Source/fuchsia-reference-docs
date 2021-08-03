@@ -7,6 +7,7 @@
 
 
 
+
 ## **STRUCTS**
 
 ### AntennaId  {#AntennaId data-text="AntennaId"}
@@ -15,13 +16,15 @@
 <p>Identifier for antenna.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AntennaId.freq">
             <td><code>freq</code></td>
             <td>
                 <code><a class='link' href='#AntennaFreq'>AntennaFreq</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AntennaId.index">
             <td><code>index</code></td>
@@ -29,6 +32,7 @@
                 <code>uint8</code>
             </td>
             <td><p>0 indexed antenna number of freq.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -39,13 +43,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ApMlmeStats.not_used">
             <td><code>not_used</code></td>
             <td>
                 <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -55,55 +61,63 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ClientMlmeStats.svc_msg">
             <td><code>svc_msg</code></td>
             <td>
                 <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ClientMlmeStats.data_frame">
             <td><code>data_frame</code></td>
             <td>
                 <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ClientMlmeStats.mgmt_frame">
             <td><code>mgmt_frame</code></td>
             <td>
                 <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ClientMlmeStats.tx_frame">
             <td><code>tx_frame</code></td>
             <td>
                 <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ClientMlmeStats.rx_frame">
             <td><code>rx_frame</code></td>
             <td>
                 <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ClientMlmeStats.assoc_data_rssi">
             <td><code>assoc_data_rssi</code></td>
             <td>
                 <code><a class='link' href='#RssiStats'>RssiStats</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ClientMlmeStats.beacon_rssi">
             <td><code>beacon_rssi</code></td>
             <td>
                 <code><a class='link' href='#RssiStats'>RssiStats</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ClientMlmeStats.noise_floor_histograms">
             <td><code>noise_floor_histograms</code></td>
@@ -111,6 +125,7 @@
                 <code>vector&lt;<a class='link' href='#NoiseFloorHistogram'>NoiseFloorHistogram</a>&gt;[8]</code>
             </td>
             <td><p>Noise floor histogram(s).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ClientMlmeStats.rssi_histograms">
@@ -119,6 +134,7 @@
                 <code>vector&lt;<a class='link' href='#RssiHistogram'>RssiHistogram</a>&gt;[8]</code>
             </td>
             <td><p>Received signal strength indicator (RSSI) histogram(s).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ClientMlmeStats.rx_rate_index_histograms">
@@ -127,6 +143,7 @@
                 <code>vector&lt;<a class='link' href='#RxRateIndexHistogram'>RxRateIndexHistogram</a>&gt;[8]</code>
             </td>
             <td><p>Received rate index histogram(s).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ClientMlmeStats.snr_histograms">
@@ -135,6 +152,7 @@
                 <code>vector&lt;<a class='link' href='#SnrHistogram'>SnrHistogram</a>&gt;[8]</code>
             </td>
             <td><p>Signal to noise ratio (SNR) histogram(s).</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -145,20 +163,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Counter.count">
             <td><code>count</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Counter.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -168,34 +189,39 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DispatcherStats.any_packet">
             <td><code>any_packet</code></td>
             <td>
                 <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DispatcherStats.mgmt_frame">
             <td><code>mgmt_frame</code></td>
             <td>
                 <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DispatcherStats.ctrl_frame">
             <td><code>ctrl_frame</code></td>
             <td>
                 <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DispatcherStats.data_frame">
             <td><code>data_frame</code></td>
             <td>
                 <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -206,6 +232,7 @@
 <p>Histogram bucket.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HistBucket.bucket_index">
             <td><code>bucket_index</code></td>
@@ -214,6 +241,7 @@
             </td>
             <td><p>Index into a lookup table for each histogram type. The lookup table for each type is
 described below in the comments for each type.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="HistBucket.num_samples">
@@ -222,6 +250,7 @@ described below in the comments for each type.</p>
                 <code>uint64</code>
             </td>
             <td><p>The count of samples in the bucket.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -232,20 +261,23 @@ described below in the comments for each type.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IfaceStats.dispatcher_stats">
             <td><code>dispatcher_stats</code></td>
             <td>
                 <code><a class='link' href='#DispatcherStats'>DispatcherStats</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="IfaceStats.mlme_stats">
             <td><code>mlme_stats</code></td>
             <td>
                 <code><a class='link' href='#MlmeStats'>MlmeStats</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -256,13 +288,15 @@ described below in the comments for each type.</p>
 <p>Histogram for noise floor samples.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NoiseFloorHistogram.hist_scope">
             <td><code>hist_scope</code></td>
             <td>
                 <code><a class='link' href='#HistScope'>HistScope</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="NoiseFloorHistogram.antenna_id">
             <td><code>antenna_id</code></td>
@@ -270,6 +304,7 @@ described below in the comments for each type.</p>
                 <code><a class='link' href='#AntennaId'>AntennaId</a>?</code>
             </td>
             <td><p>If hist_scope is PER_ANTENNA, antenna_id must be provided.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="NoiseFloorHistogram.noise_floor_samples">
@@ -281,6 +316,7 @@ described below in the comments for each type.</p>
 index into this list of dBm values: [-255, -254, ... -1]. For example, if
 noise_floor_samples contains a HistBucket with bucket_index = 165 and num_samples = 50, that
 means there were 50 frames counted that had a noise floor of -90 dBm.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="NoiseFloorHistogram.invalid_samples">
@@ -289,6 +325,7 @@ means there were 50 frames counted that had a noise floor of -90 dBm.</p>
                 <code>uint64</code>
             </td>
             <td><p>Count of invalid samples encountered, if any.</p>
+
 </td>
             <td>0</td>
         </tr>
@@ -299,48 +336,55 @@ means there were 50 frames counted that had a noise floor of -90 dBm.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PacketCounter.in">
             <td><code>in</code></td>
             <td>
                 <code><a class='link' href='#Counter'>Counter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PacketCounter.out">
             <td><code>out</code></td>
             <td>
                 <code><a class='link' href='#Counter'>Counter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PacketCounter.drop">
             <td><code>drop</code></td>
             <td>
                 <code><a class='link' href='#Counter'>Counter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PacketCounter.in_bytes">
             <td><code>in_bytes</code></td>
             <td>
                 <code><a class='link' href='#Counter'>Counter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PacketCounter.out_bytes">
             <td><code>out_bytes</code></td>
             <td>
                 <code><a class='link' href='#Counter'>Counter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PacketCounter.drop_bytes">
             <td><code>drop_bytes</code></td>
             <td>
                 <code><a class='link' href='#Counter'>Counter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -351,13 +395,15 @@ means there were 50 frames counted that had a noise floor of -90 dBm.</p>
 <p>Histogram for received signal strength indicator (RSSI).</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RssiHistogram.hist_scope">
             <td><code>hist_scope</code></td>
             <td>
                 <code><a class='link' href='#HistScope'>HistScope</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="RssiHistogram.antenna_id">
             <td><code>antenna_id</code></td>
@@ -365,6 +411,7 @@ means there were 50 frames counted that had a noise floor of -90 dBm.</p>
                 <code><a class='link' href='#AntennaId'>AntennaId</a>?</code>
             </td>
             <td><p>If hist_scope is PER_ANTENNA, antenna_id must be provided.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RssiHistogram.rssi_samples">
@@ -376,6 +423,7 @@ means there were 50 frames counted that had a noise floor of -90 dBm.</p>
 into this list of dBm values: [-255, -254, ... -1]. For example, if rssi_samples
 contains a HistBucket with bucket_index = 225 and num_samples = 50, that means
 there were 50 frames counted that had a signal level of -30 dBm.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RssiHistogram.invalid_samples">
@@ -384,6 +432,7 @@ there were 50 frames counted that had a signal level of -30 dBm.</p>
                 <code>uint64</code>
             </td>
             <td><p>Count of invalid samples encountered, if any.</p>
+
 </td>
             <td>0</td>
         </tr>
@@ -397,13 +446,15 @@ RSSI value r's occurrence is counted in the bin[-r],
 where r is defined in [-128, 0] in dBm.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RssiStats.hist">
             <td><code>hist</code></td>
             <td>
                 <code>vector&lt;uint64&gt;[129]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -414,13 +465,15 @@ where r is defined in [-128, 0] in dBm.</p>
 <p>Histogram for received data rate.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RxRateIndexHistogram.hist_scope">
             <td><code>hist_scope</code></td>
             <td>
                 <code><a class='link' href='#HistScope'>HistScope</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="RxRateIndexHistogram.antenna_id">
             <td><code>antenna_id</code></td>
@@ -428,6 +481,7 @@ where r is defined in [-128, 0] in dBm.</p>
                 <code><a class='link' href='#AntennaId'>AntennaId</a>?</code>
             </td>
             <td><p>If hist_scope is PER_ANTENNA, antenna_id must be provided.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RxRateIndexHistogram.rx_rate_index_samples">
@@ -458,6 +512,7 @@ index into this lookup table:
 <p>For example, if rx_rate_index_samples contains a HistBucket with bucket_index = 75
 and num_samples = 50, that means there were 50 frames counted that had a rate corresponding
 to N-MCS 15 (BW40:SGI).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RxRateIndexHistogram.invalid_samples">
@@ -466,6 +521,7 @@ to N-MCS 15 (BW40:SGI).</p>
                 <code>uint64</code>
             </td>
             <td><p>Count of invalid samples encountered, if any.</p>
+
 </td>
             <td>0</td>
         </tr>
@@ -477,13 +533,15 @@ to N-MCS 15 (BW40:SGI).</p>
 <p>Histogram for signal to noise ratio (SNR).</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SnrHistogram.hist_scope">
             <td><code>hist_scope</code></td>
             <td>
                 <code><a class='link' href='#HistScope'>HistScope</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SnrHistogram.antenna_id">
             <td><code>antenna_id</code></td>
@@ -491,6 +549,7 @@ to N-MCS 15 (BW40:SGI).</p>
                 <code><a class='link' href='#AntennaId'>AntennaId</a>?</code>
             </td>
             <td><p>If hist_scope is PER_ANTENNA, antenna_id must be provided.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SnrHistogram.snr_samples">
@@ -502,6 +561,7 @@ to N-MCS 15 (BW40:SGI).</p>
 into this list of dB values: [0, 1, ... 255]. For example, if snr_samples contains a
 HistBucket with value = 60 and num_samples = 50, that means there were 50 frames
 counted that had a SNR of 60 dB.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SnrHistogram.invalid_samples">
@@ -510,6 +570,7 @@ counted that had a SNR of 60 dB.</p>
                 <code>uint64</code>
             </td>
             <td><p>Count of invalid samples encountered, if any.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -527,16 +588,19 @@ Type: <code>uint8</code>
 <p>Antenna frequency.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AntennaFreq.ANTENNA_2_G">
             <td><code>ANTENNA_2_G</code></td>
             <td><code>1</code></td>
             <td><p>2.4 GHz.</p>
+
 </td>
         </tr><tr id="AntennaFreq.ANTENNA_5_G">
             <td><code>ANTENNA_5_G</code></td>
             <td><code>2</code></td>
             <td><p>5 GHz.</p>
+
 </td>
         </tr></table>
 
@@ -549,15 +613,18 @@ Type: <code>uint8</code>
 data for just a single antenna.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HistScope.STATION">
             <td><code>STATION</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="HistScope.PER_ANTENNA">
             <td><code>PER_ANTENNA</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -570,19 +637,22 @@ data for just a single antenna.</p>
 *Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl;l=188)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MlmeStats.client_mlme_stats">
             <td><code>client_mlme_stats</code></td>
             <td>
                 <code><a class='link' href='#ClientMlmeStats'>ClientMlmeStats</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MlmeStats.ap_mlme_stats">
             <td><code>ap_mlme_stats</code></td>
             <td>
                 <code><a class='link' href='#ApMlmeStats'>ApMlmeStats</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -601,6 +671,7 @@ data for just a single antenna.</p>
             <td><p>For each histogram type (e.g. RSSI), there can be multiple histograms up to this limit. For
 example, an interface might have 1 histogram for station-wide RSSI, but also 1 for each of the
 antennas used by the interface.</p>
+
 </td>
         </tr>
     <tr id="MAX_NOISE_FLOOR_SAMPLES">
@@ -613,6 +684,7 @@ antennas used by the interface.</p>
 uses a vector to hold only non-empty buckets (a sparse histogram), with these constants as the
 max size of each vector.
 Noise floor values range from -255 to -1 dBm.</p>
+
 </td>
         </tr>
     <tr id="MAX_RSSI_SAMPLES">
@@ -622,6 +694,7 @@ Noise floor values range from -255 to -1 dBm.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>RSSI values range from -255 to -1 dBm.</p>
+
 </td>
         </tr>
     <tr id="MAX_RX_RATE_INDEX_SAMPLES">
@@ -631,6 +704,7 @@ Noise floor values range from -255 to -1 dBm.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>Size of RxRateIndexHistogram lookup table (see comments in RxRateIndexHistogram).</p>
+
 </td>
         </tr>
     <tr id="MAX_SNR_SAMPLES">
@@ -640,6 +714,7 @@ Noise floor values range from -255 to -1 dBm.</p>
                 </td>
                 <td><code>uint16</code></td>
             <td><p>SNR values range from 0 to 255 dB.</p>
+
 </td>
         </tr>
     <tr id="RSSI_BINS">
@@ -648,7 +723,8 @@ Noise floor values range from -255 to -1 dBm.</p>
                     <code>129</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

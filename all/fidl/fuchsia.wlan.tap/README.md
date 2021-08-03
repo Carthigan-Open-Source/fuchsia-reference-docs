@@ -5,6 +5,7 @@
 # fuchsia.wlan.tap
 
 
+
 ## **PROTOCOLS**
 
 ## WlantapCtl {#WlantapCtl}
@@ -14,7 +15,9 @@
 <code>WlantapPhyConfig</code> passed in. The newly created wlantap-phy device will use the channel to
 allow a <code>WlantapPhy</code> client to observe and control its behavior.</p>
 
+
 ### CreatePhy {#WlantapCtl.CreatePhy}
+
 
 
 #### Request {#WlantapCtl.CreatePhy_Request}
@@ -54,10 +57,12 @@ Implements a subset of <code>wlanmac_ifc_t</code> and <code>wlanmac_protocol_ops
 Implements a subset of <code>WlanphyImpl</code> protocol in
 //zircon/system/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.banjo</p>
 
+
 ### ConfigureBss {#WlantapPhy.ConfigureBss}
 
 <p>AP: The device is to use args.config as a template for beacon frames.
 Client: The device is to be configured with this BSS as it peer.</p>
+
 
 
 
@@ -75,6 +80,7 @@ Client: The device is to be configured with this BSS as it peer.</p>
 
 <p>For rate selection (Minstrel), the device's last frame transmission is a success/failure,
 with a certain number of retries.</p>
+
 
 #### Request {#WlantapPhy.ReportTxStatus_Request}
 <table>
@@ -96,6 +102,7 @@ with a certain number of retries.</p>
 ### Rx {#WlantapPhy.Rx}
 
 <p>The device &quot;receives&quot; a frame &quot;over the air&quot; and pass it up to driver.</p>
+
 
 #### Request {#WlantapPhy.Rx_Request}
 <table>
@@ -125,6 +132,7 @@ with a certain number of retries.</p>
 
 
 
+
 #### Response {#WlantapPhy.SetChannel_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -139,6 +147,7 @@ with a certain number of retries.</p>
 
 <p>The device is to change its radio and power settings to conform to the regulation of the
 specified country.</p>
+
 
 
 
@@ -158,6 +167,7 @@ specified country.</p>
 
 
 
+
 #### Response {#WlantapPhy.SetKey_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -174,6 +184,7 @@ specified country.</p>
 Once shutdown, there is no way to restart the device.
 It can only be called at the end of a test.</p>
 
+
 #### Request {#WlantapPhy.Shutdown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -188,6 +199,7 @@ It can only be called at the end of a test.</p>
 ### Status {#WlantapPhy.Status}
 
 <p>The device report its status to the driver. (Not used).</p>
+
 
 #### Request {#WlantapPhy.Status_Request}
 <table>
@@ -212,6 +224,7 @@ It can only be called at the end of a test.</p>
 
 
 
+
 #### Response {#WlantapPhy.Tx_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -227,6 +240,7 @@ It can only be called at the end of a test.</p>
 <p>The device created by its parent device (wlantap-phy: wlanphy) is
 detected and being connected by wlanstack/wlancfg.
 The device is to enter the &quot;running&quot; state.</p>
+
 
 
 
@@ -249,20 +263,23 @@ The device is to enter the &quot;running&quot; state.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConfigureBssArgs.wlanmac_id">
             <td><code>wlanmac_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ConfigureBssArgs.config">
             <td><code>config</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#BssConfig'>BssConfig</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -272,20 +289,23 @@ The device is to enter the &quot;running&quot; state.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetChannelArgs.wlanmac_id">
             <td><code>wlanmac_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetChannelArgs.channel">
             <td><code>channel</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanChannel'>WlanChannel</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -298,13 +318,15 @@ These values are populated by the wlantap driver and should not be specified man
 See also phy.fidl CountryCode.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetCountryArgs.alpha2">
             <td><code>alpha2</code></td>
             <td>
                 <code>uint8[2]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -314,20 +336,23 @@ See also phy.fidl CountryCode.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetKeyArgs.wlanmac_id">
             <td><code>wlanmac_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetKeyArgs.config">
             <td><code>config</code></td>
             <td>
                 <code><a class='link' href='#WlanKeyConfig'>WlanKeyConfig</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -337,20 +362,23 @@ See also phy.fidl CountryCode.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TxArgs.wlanmac_id">
             <td><code>wlanmac_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TxArgs.packet">
             <td><code>packet</code></td>
             <td>
                 <code><a class='link' href='#WlanTxPacket'>WlanTxPacket</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -363,55 +391,63 @@ These values are populated by the wlantap driver and should not be specified man
 See wlan_key_config_t for details about each field.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanKeyConfig.protection">
             <td><code>protection</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanKeyConfig.cipher_oui">
             <td><code>cipher_oui</code></td>
             <td>
                 <code>uint8[3]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanKeyConfig.cipher_type">
             <td><code>cipher_type</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanKeyConfig.key_type">
             <td><code>key_type</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanKeyConfig.peer_addr">
             <td><code>peer_addr</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanKeyConfig.key_idx">
             <td><code>key_idx</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanKeyConfig.key">
             <td><code>key</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -424,62 +460,71 @@ You are encouraged to use the default value in //src/connectivity/wlan/testing/h
 See wlan_rx_info_t for details about each field.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanRxInfo.rx_flags">
             <td><code>rx_flags</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanRxInfo.valid_fields">
             <td><code>valid_fields</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanRxInfo.phy">
             <td><code>phy</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanRxInfo.data_rate">
             <td><code>data_rate</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanRxInfo.channel">
             <td><code>channel</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanChannel'>WlanChannel</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanRxInfo.mcs">
             <td><code>mcs</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanRxInfo.rssi_dbm">
             <td><code>rssi_dbm</code></td>
             <td>
                 <code>int8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanRxInfo.snr_dbh">
             <td><code>snr_dbh</code></td>
             <td>
                 <code>int16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -492,48 +537,55 @@ These values are populated by the wlantap driver and should not be specified man
 See wlan_tx_info_t for details about each field.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxInfo.tx_flags">
             <td><code>tx_flags</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanTxInfo.valid_fields">
             <td><code>valid_fields</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanTxInfo.tx_vector_idx">
             <td><code>tx_vector_idx</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanTxInfo.phy">
             <td><code>phy</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanTxInfo.cbw">
             <td><code>cbw</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanTxInfo.mcs">
             <td><code>mcs</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -545,20 +597,23 @@ See wlan_tx_info_t for details about each field.</p>
 in its wire format.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxPacket.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanTxPacket.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#WlanTxInfo'>WlanTxInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -571,27 +626,31 @@ You are encouraged to use the default value in //src/connectivity/wlan/testing/h
 See wlan_tx_status_t for details about each field.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxStatus.peer_addr">
             <td><code>peer_addr</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanTxStatus.tx_status_entries">
             <td><code>tx_status_entries</code></td>
             <td>
                 <code>[8]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanTxStatus.success">
             <td><code>success</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -604,20 +663,23 @@ These values are populated by the wlantap driver and should not be specified man
 See wlan_tx_status_entry_t for details about each field.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxStatusEntry.tx_vec_idx">
             <td><code>tx_vec_idx</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanTxStatusEntry.attempts">
             <td><code>attempts</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -627,13 +689,15 @@ See wlan_tx_status_entry_t for details about each field.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanmacStartArgs.wlanmac_id">
             <td><code>wlanmac_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -644,62 +708,71 @@ See wlan_tx_status_entry_t for details about each field.</p>
 <p>Describes the capabilities of the fake wlantap-phy device to be created.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlantapPhyConfig.iface_mac_addr">
             <td><code>iface_mac_addr</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlantapPhyConfig.mac_role">
             <td><code>mac_role</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.device/'>fuchsia.wlan.device</a>/<a class='link' href='../fuchsia.wlan.device/#MacRole'>MacRole</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlantapPhyConfig.supported_phys">
             <td><code>supported_phys</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.wlan.device/'>fuchsia.wlan.device</a>/<a class='link' href='../fuchsia.wlan.device/#SupportedPhy'>SupportedPhy</a>&gt;[8]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlantapPhyConfig.driver_features">
             <td><code>driver_features</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#DriverFeature'>DriverFeature</a>&gt;[8]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlantapPhyConfig.caps">
             <td><code>caps</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.wlan.device/'>fuchsia.wlan.device</a>/<a class='link' href='../fuchsia.wlan.device/#Capability'>Capability</a>&gt;[8]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlantapPhyConfig.bands">
             <td><code>bands</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.wlan.device/'>fuchsia.wlan.device</a>/<a class='link' href='../fuchsia.wlan.device/#BandInfo'>BandInfo</a>&gt;[8]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlantapPhyConfig.name">
             <td><code>name</code></td>
             <td>
                 <code>string[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlantapPhyConfig.quiet">
             <td><code>quiet</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

@@ -5,10 +5,12 @@
 # fuchsia.ui.composition
 
 
+
 ## **PROTOCOLS**
 
 ## Allocator {#Allocator}
 *Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=75)*
+
 
 
 ### RegisterBufferCollection {#Allocator.RegisterBufferCollection}
@@ -17,6 +19,7 @@
 participants, one of which is the Flatland Renderer. Some content, such as Images, use a
 BufferCollection as their backing memory.</p>
 <p>See <a class='link' href='#RegisterBufferCollectionArgs'>RegisterBufferCollectionArgs</a> for information on each argument.</p>
+
 
 #### Request {#Allocator.RegisterBufferCollection_Request}
 <table>
@@ -46,6 +49,7 @@ BufferCollection as their backing memory.</p>
 instances may contain any number of ChildViewWatchers, each of which may or may not be attached
 to a transform. Each ChildViewWatcher has its own protocol instance.</p>
 
+
 ### GetStatus {#ChildViewWatcher.GetStatus}
 
 <p>A hanging get for receiving the status of a View. This provides information to the parent,
@@ -55,6 +59,7 @@ returned ChildViewStatus.</p>
 <p>It is invalid to call <code>GetStatus</code> while a previous call is still pending. Doing so will
 cause both this channel and the Flatland channel that handed out ChildViewWatcher to be
 closed.</p>
+
 
 #### Request {#ChildViewWatcher.GetStatus_Request}
 <table>
@@ -85,11 +90,13 @@ particular output.</p>
 <p>All functions in this protocol are feed-forward. The operations they represent are not fully
 executed until <a class='link' href='#Present'>Present</a> is called.</p>
 
+
 ### AddChild {#Flatland.AddChild}
 
 <p>Adds a child Transform to a parent Transform. The new child Transform, and any Content
 attached to it or its children, will be rendered on top of the parent's Content, as well as
 any previously added children.</p>
+
 
 #### Request {#Flatland.AddChild_Request}
 <table>
@@ -113,6 +120,7 @@ any previously added children.</p>
 <p>This function will reset all state on this interface. This includes destroying all existing
 View and Viewports without returning the associated Token to the caller.</p>
 
+
 #### Request {#Flatland.Clear_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -131,6 +139,7 @@ the constraints specified by the backing BufferCollection (i.e. width and height
 valid range, etc.)</p>
 <p>Zero is not a valid Image id. All other values are valid, assuming they are not already in
 use for another piece of Content (see <a class='link' href='#ReleaseImage'>ReleaseImage</a> for more details).</p>
+
 
 #### Request {#Flatland.CreateImage_Request}
 <table>
@@ -177,6 +186,7 @@ Transforms in the order the children were added. See <a class='link' href='#AddC
 <p>Zero is not a valid transform id. All other values are valid, assuming they are not already
 in use (see <a class='link' href='#ReleaseTransform'>ReleaseTransform</a> for more details).</p>
 
+
 #### Request {#Flatland.CreateTransform_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -215,6 +225,7 @@ channel and this Flatland channel to be torn down.</p>
 ViewportCreationToken. When the ViewportCreationToken dies, this ParentViewportWatcher
 channel is destroyed.</p>
 
+
 #### Request {#Flatland.CreateView_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -236,6 +247,7 @@ channel is destroyed.</p>
 
 <p>Identical to <a class='link' href='#CreateView'>CreateView</a>, except it allows association of view identity (ViewRef) and
 view-bound protocols.</p>
+
 
 #### Request {#Flatland.CreateView2_Request}
 <table>
@@ -281,6 +293,7 @@ in use for another piece of Content (see <a class='link' href='#RemoveViewport'>
 ViewCreationToken. When the ViewCreationToken dies, this ChildViewWatcher channel is
 destroyed.</p>
 
+
 #### Request {#Flatland.CreateViewport_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -319,6 +332,7 @@ information.</p>
 
 
 
+
 #### Response {#Flatland.OnError_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -339,6 +353,7 @@ the scene graph, and are globally visible.</p>
 they explicitly want feedback on prior frame presentation. All future frame information is
 given in the <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a> event.</p>
 <p>TODO(fxbug.dev/63305): remove <code>num_presents_allowed</code> from this event.</p>
+
 
 
 
@@ -364,6 +379,7 @@ this event fires.</p>
 <li>response <code>values</code> the table of information a client needs to produce its next frame. See
 <a class='link' href='#OnNextFrameBeginValues'>OnNextFrameBeginValues</a> for more information.</li>
 </ul>
+
 
 
 
@@ -400,6 +416,7 @@ that were part of that frame.</p>
 <p>See <a class='link' href='#PresentArgs'>PresentArgs</a> documentation above for more detailed information
 on what arguments are passed in and their role.</p>
 
+
 #### Request {#Flatland.Present_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -423,6 +440,7 @@ reused when creating new Images.</p>
 <p>It is an error to call functions with a released id (unless that id has been reused to
 construct a new Image).</p>
 
+
 #### Request {#Flatland.ReleaseImage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -445,6 +463,7 @@ reused when creating new Transforms.</p>
 <p>It is an error to call functions with a released id (unless that id has been reused to
 construct a new Transform).</p>
 
+
 #### Request {#Flatland.ReleaseTransform_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -466,6 +485,7 @@ Unlike other resources, Viewports are garbage collected by the system during the
 <p>Despite having a return type, this function is still feed-forward like <a class='link' href='#CreateView'>CreateView</a> and
 requires a call to <a class='link' href='#Present'>Present</a> to be executed. The ViewportCreationToken will be returned
 after the presented operations have been executed.</p>
+
 
 #### Request {#Flatland.ReleaseViewport_Request}
 <table>
@@ -491,6 +511,7 @@ after the presented operations have been executed.</p>
 ### RemoveChild {#Flatland.RemoveChild}
 
 <p>Removes a child Transform from a parent Transform.</p>
+
 
 #### Request {#Flatland.RemoveChild_Request}
 <table>
@@ -520,6 +541,7 @@ function on a Transform that already has Content will replace that Content.</p>
 <p>Calling this function with a Content id of 0 will remove any Content currently on the
 Transform.</p>
 
+
 #### Request {#Flatland.SetContent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -543,6 +565,7 @@ Transform.</p>
 logs to help client distinguish what is theirs. <a class='link' href='#name'>name</a> can be an arbitrary string, but the
 current process name (see fsl::GetCurrentProcessName()) is a good default.</p>
 
+
 #### Request {#Flatland.SetDebugName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -560,6 +583,7 @@ current process name (see fsl::GetCurrentProcessName()) is a good default.</p>
 <p>The content size for an Image is the size of the rectangle in the parent's space that the
 image occupies. This combined with the global translation of the transform it is attached
 to determines the size and location of where the content is rendered on the display.</p>
+
 
 #### Request {#Flatland.SetImageDestinationSize_Request}
 <table>
@@ -589,6 +613,7 @@ other words, the region specifed by <a class='link' href='#rect'>rect</a> must n
 (0, image_height). If (rect.x + rect.width &gt; image_width) or (rect.y + rect.height &gt;
 image_height) or if any of the values are negative, this will result in an error.</p>
 
+
 #### Request {#Flatland.SetImageSampleRegion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -617,6 +642,7 @@ the moment <a class='link' href='#SetOpacity'>SetOpacity</a> is only valid when 
 report an error if the opacity is changed to be anything other than 1.0 on a non-leaf
 node, or if a child is added to an existing leaf node with an opacity value &lt; 1.0.</p>
 
+
 #### Request {#Flatland.SetOpacity_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -638,6 +664,7 @@ node, or if a child is added to an existing leaf node with an opacity value &lt;
 
 <p>Sets the orientation on a Transform. The order of geometric attribute application is
 addressed in the documentation for <a class='link' href='#SetTranslation'>SetTranslation</a>.</p>
+
 
 #### Request {#Flatland.SetOrientation_Request}
 <table>
@@ -668,6 +695,7 @@ released (see <a class='link' href='#ReleaseTransform'>ReleaseTransform</a> for 
 calling SetRootTransform(0) clears the current Root, destroying any previously released
 objects that are not referenced by the new root.</p>
 
+
 #### Request {#Flatland.SetRootTransform_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -690,6 +718,7 @@ objects that are not referenced by the new root.</p>
 </ol>
 <p>Sets the translation on a Transform. The order of geometric attribute application is
 addressed above.</p>
+
 
 #### Request {#Flatland.SetTranslation_Request}
 <table>
@@ -715,6 +744,7 @@ have special properties that are not part of the Transform hierarchy. Those prop
 be set using this function.</p>
 <p>The logical_size must have positive X and Y components.</p>
 
+
 #### Request {#Flatland.SetViewportProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -738,7 +768,9 @@ be set using this function.</p>
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
+
 ### SetContent {#FlatlandDisplay.SetContent}
+
 
 
 #### Request {#FlatlandDisplay.SetContent_Request}
@@ -768,6 +800,7 @@ protocol may be active at a time for a particular Flatland instance. Specificall
 Flatland instance is transitioning from using one Viewport to another, each Viewport will have a
 separate protocol instance, and more than one protocol may receive certain updates.</p>
 
+
 ### GetLayout {#ParentViewportWatcher.GetLayout}
 
 <p>A hanging get for receiving layout information. Clients may receive layout information
@@ -781,6 +814,7 @@ changed.</p>
 <p>It is invalid to call <code>GetLayout</code> while a previous call is still pending. Doing so will
 cause both this channel and the Flatland channel that handed out ParentViewportWatcher to be
 closed.</p>
+
 
 #### Request {#ParentViewportWatcher.GetLayout_Request}
 <table>
@@ -808,6 +842,7 @@ previously returned ParentViewportStatus.</p>
 cause both this channel and the Flatland channel that handed out ParentViewportWatcher to be
 closed.</p>
 
+
 #### Request {#ParentViewportWatcher.GetStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -832,6 +867,7 @@ Screenshot clients should familiarize themselves with the sysmem and
 Allocator protocols as those are necessary to create the BufferCollections
 and images Screenshot uses.</p>
 
+
 ### CreateImage {#Screenshot.CreateImage}
 
 <p>Clients should first use the Allocator protocol to register a
@@ -839,6 +875,7 @@ BufferCollection for screenshot use.</p>
 <p>Afterwards, clients should create the image that will eventually be
 rendered to using this method.</p>
 <p>Finally, clients can use their specified <code>ImageId</code> in TakeScreenshot().</p>
+
 
 #### Request {#Screenshot.CreateImage_Request}
 <table>
@@ -870,6 +907,7 @@ rendered to using this method.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -880,13 +918,15 @@ rendered to using this method.</p>
 <p>A typed wrapper for an eventpair, representing the registry endpoint of a buffer collection.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionExportToken.value">
             <td><code>value</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -898,13 +938,15 @@ rendered to using this method.</p>
 collection.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionImportToken.value">
             <td><code>value</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -916,19 +958,22 @@ collection.</p>
 (e.g. <a class='link' href='#CreateViewport'>CreateViewport</a>, <a class='link' href='#CreateImage'>CreateImage</a>) for more information.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ContentId.value">
             <td><code>value</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Screenshot_CreateImage_Response  {#Screenshot_CreateImage_Response data-text="Screenshot_CreateImage_Response"}
 *Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=51)*
+
 
 
 
@@ -943,13 +988,15 @@ collection.</p>
 <a class='link' href='#ReleaseTransform'>ReleaseTransform</a> for more information.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TransformId.value">
             <td><code>value</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -962,13 +1009,15 @@ Flatland instances. No messages will be sent over this channel, because it is on
 unclonable object with peer.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewCreationToken.value">
             <td><code>value</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -981,13 +1030,15 @@ Flatlands. No messages will be sent over this channel, because it is only used a
 object with peer.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewportCreationToken.value">
             <td><code>value</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1003,6 +1054,7 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ChildViewStatus.CONTENT_HAS_PRESENTED">
             <td><code>CONTENT_HAS_PRESENTED</code></td>
@@ -1010,6 +1062,7 @@ Type: <code>uint32</code>
             <td><p>The underlying Flatland instance has connected its View, called <a class='link' href='#Present'>Present</a>, and the
 acquisition fences of the <a class='link' href='#Present'>Present</a> call have all be reached, indicating that it has some
 content ready to be displayed.</p>
+
 </td>
         </tr></table>
 
@@ -1021,16 +1074,19 @@ Type: <code>uint32</code>
 <p>The enum of possible errors following a <a class='link' href='#CreateImage'>CreateImage</a> call.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CreateImageError.MISSING_ARGS">
             <td><code>MISSING_ARGS</code></td>
             <td><code>1</code></td>
             <td><p>One or more arguments are missing in <a class='link' href='#CreateImageArgs'>CreateImageArgs</a>.</p>
+
 </td>
         </tr><tr id="CreateImageError.BAD_OPERATION">
             <td><code>BAD_OPERATION</code></td>
             <td><code>2</code></td>
             <td><p>A general error occurred in <a class='link' href='#CreateImage'>CreateImage</a>.</p>
+
 </td>
         </tr></table>
 
@@ -1043,22 +1099,26 @@ Type: <code>uint32</code>
 Flatland channel to be closed.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlatlandError.BAD_OPERATION">
             <td><code>BAD_OPERATION</code></td>
             <td><code>1</code></td>
             <td><p>Indicates that the parameters used the function calls are invalid.</p>
+
 </td>
         </tr><tr id="FlatlandError.NO_PRESENTS_REMAINING">
             <td><code>NO_PRESENTS_REMAINING</code></td>
             <td><code>2</code></td>
             <td><p>Indicates that <code>additional_present_credits</code> field was not properly processed and the client
 queued more <a class='link' href='#Present'>Present</a>s than allowed.</p>
+
 </td>
         </tr><tr id="FlatlandError.BAD_HANGING_GET">
             <td><code>BAD_HANGING_GET</code></td>
             <td><code>3</code></td>
             <td><p>Indicates that the client has overwritten hanging gets in the protocols returned.</p>
+
 </td>
         </tr></table>
 
@@ -1069,23 +1129,28 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Orientation.CCW_0_DEGREES">
             <td><code>CCW_0_DEGREES</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Orientation.CCW_90_DEGREES">
             <td><code>CCW_90_DEGREES</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Orientation.CCW_180_DEGREES">
             <td><code>CCW_180_DEGREES</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Orientation.CCW_270_DEGREES">
             <td><code>CCW_270_DEGREES</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ParentViewportStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ParentViewportStatus}
@@ -1098,15 +1163,18 @@ Type: <code>uint32</code>
 connected to a display, some pieces of information (such as pixel scale) may be unavailable.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ParentViewportStatus.CONNECTED_TO_DISPLAY">
             <td><code>CONNECTED_TO_DISPLAY</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParentViewportStatus.DISCONNECTED_FROM_DISPLAY">
             <td><code>DISCONNECTED_FROM_DISPLAY</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### RegisterBufferCollectionError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RegisterBufferCollectionError}
@@ -1117,11 +1185,13 @@ Type: <code>uint32</code>
 <p>The set of error codes returned by Allocator::RegisterBufferCollection().</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RegisterBufferCollectionError.BAD_OPERATION">
             <td><code>BAD_OPERATION</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### RegisterBufferCollectionUsage [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RegisterBufferCollectionUsage}
@@ -1132,6 +1202,7 @@ Type: <code>uint32</code>
 <p>The possible usages for registered buffer collection.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RegisterBufferCollectionUsage.DEFAULT">
             <td><code>DEFAULT</code></td>
@@ -1139,12 +1210,14 @@ Type: <code>uint32</code>
             <td><p>DEFAULT means that the specified buffer collection will be used for
 Flatland and gfx image creation.</p>
 <p>See <a class='link' href='#Flatland.CreateImage'>Flatland.CreateImage</a> for more.</p>
+
 </td>
         </tr><tr id="RegisterBufferCollectionUsage.SCREENSHOT">
             <td><code>SCREENSHOT</code></td>
             <td><code>1</code></td>
             <td><p>SCREENSHOT means that the specified buffer collection will be used for
 screenshotting purposes.</p>
+
 </td>
         </tr></table>
 
@@ -1161,6 +1234,7 @@ screenshotting purposes.</p>
 fields are necessary.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="CreateImageArgs.image_id">
@@ -1171,6 +1245,7 @@ fields are necessary.</p>
             </td>
             <td><p>The image ID for the image about to be created. It must be unique, and
 may not be 0, which is invalid.</p>
+
 </td>
         </tr><tr id="CreateImageArgs.import_token">
             <td>2</td>
@@ -1181,6 +1256,7 @@ may not be 0, which is invalid.</p>
             <td><p>The import token referencing a BufferCollection registered with
 Allocator. This function will fail unless all clients of the specified
 BufferCollection have set their constraints.</p>
+
 </td>
         </tr><tr id="CreateImageArgs.vmo_index">
             <td>3</td>
@@ -1190,6 +1266,7 @@ BufferCollection have set their constraints.</p>
             </td>
             <td><p>The VMO index must be valid and in the range of constraints of the specified
 BufferCollection.</p>
+
 </td>
         </tr><tr id="CreateImageArgs.image_width">
             <td>4</td>
@@ -1199,6 +1276,7 @@ BufferCollection.</p>
             </td>
             <td><p>image_width must be valid and in the range of constraints of the specified
 BufferCollection.</p>
+
 </td>
         </tr><tr id="CreateImageArgs.image_height">
             <td>5</td>
@@ -1208,6 +1286,7 @@ BufferCollection.</p>
             </td>
             <td><p>image_height must be valid and in the range of constraints of the specified
 BufferCollection.</p>
+
 </td>
         </tr></table>
 
@@ -1220,6 +1299,7 @@ BufferCollection.</p>
 uses the backing BufferCollection. See <a class='link' href='#CreateImage'>CreateImage</a> for more information.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ImageProperties.size">
@@ -1229,6 +1309,7 @@ uses the backing BufferCollection. See <a class='link' href='#CreateImage'>Creat
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
             </td>
             <td><p>The size of the Image in pixels.</p>
+
 </td>
         </tr></table>
 
@@ -1243,6 +1324,7 @@ provided to the client before the command that creates the View is presented, so
 client may lay out content properly before their first call to <a class='link' href='#Present'>Present</a>.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="LayoutInfo.logical_size">
@@ -1253,6 +1335,7 @@ client may lay out content properly before their first call to <a class='link' h
             </td>
             <td><p>The layout size of a View in logical pixels, defined by the parent's call to
 <a class='link' href='#SetViewportProperties'>SetViewportProperties</a>. Clients should re-layout their content when this value changes.</p>
+
 </td>
         </tr><tr id="LayoutInfo.pixel_scale">
             <td>2</td>
@@ -1263,6 +1346,7 @@ client may lay out content properly before their first call to <a class='link' h
             <td><p>The ratio from physical display pixels to logical pixels, defined by the sizes and scale
 transforms of the parent. Clients should not necessarily re-layout their content when this
 value changes.</p>
+
 </td>
         </tr></table>
 
@@ -1273,6 +1357,7 @@ value changes.</p>
 
 <p>Fields that a client needs in order to produce its next frame, returned in
 <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a>. Each field is guaranteed to be  set and contain valid information.</p>
+
 
 
 <table>
@@ -1286,6 +1371,7 @@ value changes.</p>
             <td><p>The number of <em>additional</em> <a class='link' href='#Present'>Present</a> calls allowed to the client so that they
 can call <a class='link' href='#Present'>Present</a> further times. This is a delta in the present
 credit budget, not the absolute number of present credits.</p>
+
 </td>
         </tr><tr id="OnNextFrameBeginValues.future_presentation_infos">
             <td>2</td>
@@ -1295,6 +1381,7 @@ credit budget, not the absolute number of present credits.</p>
             </td>
             <td><p>Information about future presentation and latch times that a client may aim for
 precise scheduling behavior.</p>
+
 </td>
         </tr></table>
 
@@ -1305,6 +1392,7 @@ precise scheduling behavior.</p>
 
 <p>Arguments passed into <a class='link' href='#Present'>Present</a>. All arguments are optional, and if an
 argument is omitted Flatland will use a reasonable default, specified below.</p>
+
 
 
 <table>
@@ -1327,6 +1415,7 @@ take visible effect on or as closely as possible after the stated time, but no e
 frame presented to the user. Before rendering a frame, Flatland applies all
 enqueued operations associated with all squashable calls to <a class='link' href='#Present'>Present</a> whose
 <code>requested_presentation_time</code> is on or before the frame's target presentation time.</p>
+
 </td>
         </tr><tr id="PresentArgs.acquire_fences">
             <td>2</td>
@@ -1338,6 +1427,7 @@ enqueued operations associated with all squashable calls to <a class='link' href
 will execute the presented commands. Not signaling <code>acquire_fences</code> will block the current
 <a class='link' href='#Present'>Present</a> as well as the following ones even if their <code>acquire_fences</code> are signaled.</p>
 <p>The default <code>acquire_fences</code> value is the empty vector.</p>
+
 </td>
         </tr><tr id="PresentArgs.release_fences">
             <td>3</td>
@@ -1351,6 +1441,7 @@ BufferCollections, until after these fences are signaled.</p>
 <p>If an error occurrs, release fences are not necessarily fired as Flatland can close the
 client's instance at any point.</p>
 <p>The default <code>release_fences</code> value is the empty vector.</p>
+
 </td>
         </tr><tr id="PresentArgs.unsquashable">
             <td>4</td>
@@ -1363,6 +1454,7 @@ least one vsync interval.</p>
 <p>If <code>unsquashable</code> is false, then the update can be combined with those that come after
 it.</p>
 <p>If absent, <code>unsquashable</code> is false.</p>
+
 </td>
         </tr></table>
 
@@ -1373,6 +1465,7 @@ it.</p>
 
 <p>The table of arguments for <a class='link' href='#RegisterBufferCollection'>RegisterBufferCollection</a>. Note that some
 fields below are REQUIRED.</p>
+
 
 
 <table>
@@ -1391,6 +1484,7 @@ Screenshot.</p>
 <a class='link' href='#Flatland.CreateImage'>Flatland.CreateImage</a>.</p>
 <p>Clients should wait for the response before using <code>import_token</code>.</p>
 <p>This field is REQUIRED.</p>
+
 </td>
         </tr><tr id="RegisterBufferCollectionArgs.buffer_collection_token">
             <td>2</td>
@@ -1406,6 +1500,7 @@ as the client holds a valid <a class='link' href='#BufferCollectionImportToken'>
 when all <a class='link' href='#BufferCollectionImportToken'>BufferCollectionImportToken</a>s are closed and all the associated Image resources
 are released.</p>
 <p>This field is REQUIRED.</p>
+
 </td>
         </tr><tr id="RegisterBufferCollectionArgs.usage">
             <td>3</td>
@@ -1417,6 +1512,7 @@ are released.</p>
 coming with their own unique constraints.</p>
 <p>This field is OPTIONAL. If <code>usage</code> is omitted it will be treated as if
 it has the DEFAULT option.</p>
+
 </td>
         </tr></table>
 
@@ -1427,6 +1523,7 @@ it has the DEFAULT option.</p>
 
 <p>The protocol endpoints bound to a Flatland GraphLink. These protocols operate on the view
 (GraphLink) created in the Flatland session.</p>
+
 
 
 <table>
@@ -1441,6 +1538,7 @@ it has the DEFAULT option.</p>
 <p>Server-bound ViewRef. The <a class='link' href='#view_ref_focused'>view_ref_focused</a> client does not specify the ViewRef
 explicitly; instead, the server implementation uses the ViewRef used in view creation for
 reporting focus movement on/off this view.</p>
+
 </td>
         </tr><tr id="ViewBoundProtocols.view_focuser">
             <td>2</td>
@@ -1452,6 +1550,7 @@ reporting focus movement on/off this view.</p>
 <p>Server-bound ViewRef. The <a class='link' href='#view_focuser'>view_focuser</a> client does not specify the &quot;requestor&quot; ViewRef
 explicitly, only the &quot;target&quot; ViewRef. Instead, the server implementation uses the ViewRef
 used in view creation as the &quot;requestor&quot; ViewRef.</p>
+
 </td>
         </tr><tr id="ViewBoundProtocols.touch_source">
             <td>3</td>
@@ -1460,6 +1559,7 @@ used in view creation as the &quot;requestor&quot; ViewRef.</p>
                 <code>request&lt;<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#TouchSource'>TouchSource</a>&gt;</code>
             </td>
             <td><p>Receive touch events that are associated with a view.</p>
+
 </td>
         </tr><tr id="ViewBoundProtocols.mouse_source">
             <td>4</td>
@@ -1468,6 +1568,7 @@ used in view creation as the &quot;requestor&quot; ViewRef.</p>
                 <code>request&lt;<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#MouseSource'>MouseSource</a>&gt;</code>
             </td>
             <td><p>Receive mouse events that are associated with a view.</p>
+
 </td>
         </tr></table>
 
@@ -1480,6 +1581,7 @@ used in view creation as the &quot;requestor&quot; ViewRef.</p>
 Transforms, will be used to compute the LayoutInfo for the View of the Viewport.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ViewportProperties.logical_size">
@@ -1490,6 +1592,7 @@ Transforms, will be used to compute the LayoutInfo for the View of the Viewport.
             </td>
             <td><p>The size of the Viewport in logical pixels. This maps directly to the logical_size field in
 LayoutInfo.</p>
+
 </td>
         </tr></table>
 
@@ -1501,23 +1604,27 @@ LayoutInfo.</p>
 *Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=83)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Allocator_RegisterBufferCollection_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Allocator_RegisterBufferCollection_Response'>Allocator_RegisterBufferCollection_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Allocator_RegisterBufferCollection_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RegisterBufferCollectionError'>RegisterBufferCollectionError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Screenshot_CreateImage_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Screenshot_CreateImage_Result data-text="Screenshot_CreateImage_Result"}
 *Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=51)*
+
 
 
 <table>
@@ -1526,13 +1633,15 @@ LayoutInfo.</p>
             <td>
                 <code><a class='link' href='#Screenshot_CreateImage_Response'>Screenshot_CreateImage_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Screenshot_CreateImage_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#CreateImageError'>CreateImageError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1548,7 +1657,8 @@ LayoutInfo.</p>
                     <code>16</code>
                 </td>
                 <td><code>int32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>
@@ -1564,11 +1674,13 @@ LayoutInfo.</p>
                 <code>vector</code>[<code>8</code>]</td>
             <td><p>A user-defined identifier for future presentation info. A maximum of 8
 future presentation counts is enough for the current usage of these APIs.</p>
+
 </td>
         </tr><tr id="ImageId">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=6">ImageId</a></td>
             <td>
                 <code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

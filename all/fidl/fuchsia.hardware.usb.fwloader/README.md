@@ -5,15 +5,18 @@
 # fuchsia.hardware.usb.fwloader
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
 *Defined in [fuchsia.hardware.usb.fwloader/usb-fwloader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.fwloader/usb-fwloader.fidl;l=19)*
 
 
+
 ### LoadFirmware {#Device.LoadFirmware}
 
 <p>Loads the firmware onto the USB test device, and renumerates as the new device.</p>
+
 
 #### Request {#Device.LoadFirmware_Request}
 <table>
@@ -39,6 +42,7 @@
 ### LoadPrebuiltFirmware {#Device.LoadPrebuiltFirmware}
 
 <p>Loads the prebuilt firmware onto the USB test device, and renumerates as the new device.</p>
+
 
 #### Request {#Device.LoadPrebuiltFirmware_Request}
 <table>
@@ -76,21 +80,25 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PrebuiltType.TESTER">
             <td><code>TESTER</code></td>
             <td><code>1</code></td>
             <td><p>Test firmware that can be loaded onto the USB test device for running USB tests.</p>
+
 </td>
         </tr><tr id="PrebuiltType.FLASH">
             <td><code>FLASH</code></td>
             <td><code>2</code></td>
             <td><p>Flash programmer used for loading a new bootloader onto the USB test device I2C EEPROM.</p>
+
 </td>
         </tr><tr id="PrebuiltType.BOOT">
             <td><code>BOOT</code></td>
             <td><code>3</code></td>
             <td><p>Bootloader for the USB test device.</p>
+
 </td>
         </tr></table>
 

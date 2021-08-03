@@ -5,13 +5,16 @@
 # banjo.examples.simple
 
 
+
 ## **PROTOCOLS**
 
 ## Drawing {#Drawing}
 *Defined in [banjo.examples.simple/simple.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/simple.test.fidl;l=26)*
 
 
+
 ### Describe {#Drawing.Describe}
+
 
 
 #### Request {#Drawing.Describe_Request}
@@ -38,6 +41,7 @@
 ### Draw {#Drawing.Draw}
 
 
+
 #### Request {#Drawing.Draw_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -62,6 +66,7 @@
 ### DrawArray {#Drawing.DrawArray}
 
 
+
 #### Request {#Drawing.DrawArray_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -84,6 +89,7 @@
         </tr></table>
 
 ### DrawLots {#Drawing.DrawLots}
+
 
 
 #### Request {#Drawing.DrawLots_Request}
@@ -121,20 +127,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Point.x">
             <td><code>x</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Point.y">
             <td><code>y</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -144,13 +153,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithZxField.status">
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -166,23 +177,28 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Direction.Up">
             <td><code>Up</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Direction.Down">
             <td><code>Down</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Direction.Left">
             <td><code>Left</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Direction.Right">
             <td><code>Right</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

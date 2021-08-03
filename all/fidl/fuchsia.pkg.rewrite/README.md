@@ -5,12 +5,14 @@
 # fuchsia.pkg.rewrite
 
 
+
 ## **PROTOCOLS**
 
 ## EditTransaction {#EditTransaction}
 *Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=132)*
 
 <p>A unit of editing for rewrite rules.</p>
+
 
 ### Add {#EditTransaction.Add}
 
@@ -29,6 +31,7 @@ URL. See <a class='link' href='#fuchsia-pkg URL'>fuchsia-pkg URL</a>.</li>
 </ul>
 <p><a class='link' href='#fuchsia-pkg URL'>fuchsia-pkg URL</a>:
 https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
+
 
 #### Request {#EditTransaction.Add_Request}
 <table>
@@ -64,6 +67,7 @@ before this one.</p>
 </li>
 </ul>
 
+
 #### Request {#EditTransaction.Commit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -89,6 +93,7 @@ this transaction.</p>
 <li>request <code>iterator</code> a request for an iterator.</li>
 </ul>
 
+
 #### Request {#EditTransaction.ListDynamic_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -105,6 +110,7 @@ this transaction.</p>
 
 <p>Removes all dynamically configured rewrite rules, leaving only any
 statically configured rules.</p>
+
 
 #### Request {#EditTransaction.ResetAll_Request}
 <table>
@@ -128,12 +134,14 @@ rewrite engine will rewrite the given URL with the first rule that:</p>
 <p>This is intended to be implemented by package resolver components,
 and used by repository administration tools.</p>
 
+
 ### List {#Engine.List}
 
 <p>Returns an iterator over all rewrite rules.</p>
 <ul>
 <li>request <code>iterator</code> a request for an iterator.</li>
 </ul>
+
 
 #### Request {#Engine.List_Request}
 <table>
@@ -156,6 +164,7 @@ modified (although they can be overridden) by <a class='link' href='#EditTransac
 <li>request <code>iterator</code> a request for an iterator.</li>
 </ul>
 
+
 #### Request {#Engine.ListStatic_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -174,6 +183,7 @@ modified (although they can be overridden) by <a class='link' href='#EditTransac
 <ul>
 <li>request <code>transaction</code> a request for an <a class='link' href='#EditTransaction'>EditTransaction</a>.</li>
 </ul>
+
 
 #### Request {#Engine.StartEditTransaction_Request}
 <table>
@@ -212,6 +222,7 @@ URL. See <a class='link' href='#fuchsia-pkg URL'>fuchsia-pkg URL</a>.</li>
 <p><a class='link' href='#fuchsia-pkg URL'>fuchsia-pkg URL</a>:
 https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
 
+
 #### Request {#Engine.TestApply_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -238,6 +249,7 @@ https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
 
 <p>The iterator over all the rewrite rules defined in a <a class='link' href='#Engine'>Engine</a>.</p>
 
+
 ### Next {#RuleIterator.Next}
 
 <p>Advances the iterator and returns the next batch of rules.</p>
@@ -245,6 +257,7 @@ https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
 <li>response <code>rules</code> a vector of <a class='link' href='#Rule'>Rule</a> rules. Will return an empty
 vector and then close the channel when there are no more rules.</li>
 </ul>
+
 
 #### Request {#RuleIterator.Next_Request}
 <table>
@@ -271,12 +284,14 @@ vector and then close the channel when there are no more rules.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### EditTransaction_Commit_Response  {#EditTransaction_Commit_Response data-text="EditTransaction_Commit_Response"}
 *Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=166)*
+
 
 
 
@@ -289,13 +304,15 @@ vector and then close the channel when there are no more rules.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Engine_TestApply_Response.rewritten">
             <td><code>rewritten</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -325,6 +342,7 @@ repo would not be rewritten.</p>
 </code></pre>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LiteralRule.host_match">
             <td><code>host_match</code></td>
@@ -332,6 +350,7 @@ repo would not be rewritten.</p>
                 <code>string</code>
             </td>
             <td><p>The exact hostname to match.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="LiteralRule.host_replacement">
@@ -340,6 +359,7 @@ repo would not be rewritten.</p>
                 <code>string</code>
             </td>
             <td><p>The new hostname to replace the matched <code>host_match</code> with.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="LiteralRule.path_prefix_match">
@@ -358,6 +378,7 @@ repo. &quot;/parent/examples&quot; and &quot;/examples&quot; would not match.</p
 <p>&quot;/example/&quot; would match any package under the &quot;example&quot; path at the root
 of the repo.  For example, &quot;/example/&quot;, &quot;/example/package&quot; would both
 match.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="LiteralRule.path_prefix_replacement">
@@ -370,6 +391,7 @@ matched <code>path_prefix_match</code> with.</p>
 <p><code>path_prefix_match</code> and <code>path_prefix_replacement</code> must both match
 directories or both match exact packages. Mixing the two forms is not
 allowed.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -387,23 +409,27 @@ allowed.</p>
 *Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=158)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EditTransaction_Add_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EditTransaction_Add_Response'>EditTransaction_Add_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="EditTransaction_Add_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### EditTransaction_Commit_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#EditTransaction_Commit_Result data-text="EditTransaction_Commit_Result"}
 *Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=166)*
+
 
 
 <table>
@@ -412,17 +438,20 @@ allowed.</p>
             <td>
                 <code><a class='link' href='#EditTransaction_Commit_Response'>EditTransaction_Commit_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="EditTransaction_Commit_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Engine_TestApply_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Engine_TestApply_Result data-text="Engine_TestApply_Result"}
 *Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=126)*
+
 
 
 <table>
@@ -431,13 +460,15 @@ allowed.</p>
             <td>
                 <code><a class='link' href='#Engine_TestApply_Response'>Engine_TestApply_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Engine_TestApply_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Rule [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Rule data-text="Rule"}
@@ -445,13 +476,15 @@ allowed.</p>
 
 <p>A rewrite rule, represented as an xunion for future compatibility.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Rule.literal">
             <td><code>literal</code></td>
             <td>
                 <code><a class='link' href='#LiteralRule'>LiteralRule</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

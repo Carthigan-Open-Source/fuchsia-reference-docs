@@ -5,6 +5,7 @@
 # fuchsia.camera.test
 
 
+
 ## **PROTOCOLS**
 
 ## DeviceWatcherTester {#DeviceWatcherTester}
@@ -13,9 +14,11 @@
 <p>This interface provides manipulation methods for a standard DeviceWatcher. This is intended for
 test purposes only.</p>
 
+
 ### InjectDevice {#DeviceWatcherTester.InjectDevice}
 
 <p>Inserts the given controller implementation as a new device.</p>
+
 
 #### Request {#DeviceWatcherTester.InjectDevice_Request}
 <table>

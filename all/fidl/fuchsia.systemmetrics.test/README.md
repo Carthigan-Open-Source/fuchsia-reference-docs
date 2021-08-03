@@ -5,12 +5,14 @@
 # fuchsia.systemmetrics.test
 
 
+
 ## **PROTOCOLS**
 
 ## SystemMetricsLogger {#SystemMetricsLogger}
 *Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=16)*
 
 <p>A protocol for managing on-demand system metrics logging.</p>
+
 
 ### StartLogging {#SystemMetricsLogger.StartLogging}
 
@@ -26,6 +28,7 @@ than <code>interval_ms</code>. After this duration, polling and logging will cea
 <li>error a [fuchsia.systemmetrics.test/SystemMeticsLoggerError] value indicating why the
 request failed.</li>
 </ul>
+
 
 #### Request {#SystemMetricsLogger.StartLogging_Request}
 <table>
@@ -64,6 +67,7 @@ terminates even if the test crashes.</p>
 request failed.</li>
 </ul>
 
+
 #### Request {#SystemMetricsLogger.StartLoggingForever_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -89,6 +93,7 @@ request failed.</li>
 
 <p>Terminates logging if active. It is valid to call this method when logging is inactive.</p>
 
+
 #### Request {#SystemMetricsLogger.StopLogging_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -109,12 +114,14 @@ request failed.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### SystemMetricsLogger_StartLogging_Response  {#SystemMetricsLogger_StartLogging_Response data-text="SystemMetricsLogger_StartLogging_Response"}
 *Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=32)*
+
 
 
 
@@ -134,16 +141,19 @@ Type: <code>uint32</code>
 <p>Errors associated with SystemMetricsLogger methods.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SystemMetricsLoggerError.INVALID_ARGUMENT">
             <td><code>INVALID_ARGUMENT</code></td>
             <td><code>1</code></td>
             <td><p>Indicates that an invalid argument was provided.</p>
+
 </td>
         </tr><tr id="SystemMetricsLoggerError.ALREADY_LOGGING">
             <td><code>ALREADY_LOGGING</code></td>
             <td><code>2</code></td>
             <td><p>Requests to start logging will fail if logging is already active.</p>
+
 </td>
         </tr></table>
 
@@ -157,23 +167,27 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=44)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SystemMetricsLogger_StartLoggingForever_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#SystemMetricsLogger_StartLoggingForever_Response'>SystemMetricsLogger_StartLoggingForever_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SystemMetricsLogger_StartLoggingForever_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#SystemMetricsLoggerError'>SystemMetricsLoggerError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SystemMetricsLogger_StartLogging_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SystemMetricsLogger_StartLogging_Result data-text="SystemMetricsLogger_StartLogging_Result"}
 *Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=32)*
+
 
 
 <table>
@@ -182,13 +196,15 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#SystemMetricsLogger_StartLogging_Response'>SystemMetricsLogger_StartLogging_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SystemMetricsLogger_StartLogging_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#SystemMetricsLoggerError'>SystemMetricsLoggerError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

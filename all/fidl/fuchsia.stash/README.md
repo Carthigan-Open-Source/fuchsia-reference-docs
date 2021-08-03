@@ -5,6 +5,7 @@
 # fuchsia.stash
 
 
+
 ## **PROTOCOLS**
 
 ## GetIterator {#GetIterator}
@@ -13,7 +14,9 @@
 <p>The iterator returned when a series of keys are being read. Returns an
 empty vector when there are no more remaining KeyValues.</p>
 
+
 ### GetNext {#GetIterator.GetNext}
+
 
 
 #### Request {#GetIterator.GetNext_Request}
@@ -38,7 +41,9 @@ empty vector when there are no more remaining KeyValues.</p>
 <p>The iterator returned when a series of keys are being listed. Returns an
 empty vector when there are no more remaining ListItems.</p>
 
+
 ### GetNext {#ListIterator.GetNext}
+
 
 
 #### Request {#ListIterator.GetNext_Request}
@@ -63,10 +68,12 @@ empty vector when there are no more remaining ListItems.</p>
 <p>Interface used to interact with a given client's key/value store. The bytes
 type is disabled in this store.</p>
 
+
 ### CreateAccessor {#SecureStore.CreateAccessor}
 
 <p>Creates a accessor for interacting with the store. The resulting
 interface can be used to inspect and modify the state of the store.</p>
+
 
 #### Request {#SecureStore.CreateAccessor_Request}
 <table>
@@ -92,6 +99,7 @@ which client service's store is to be accessed. In the future this will
 be deprecated in favor of component monikers, and each client will only
 be able to access its own store.</p>
 
+
 #### Request {#SecureStore.Identify_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -109,10 +117,12 @@ be able to access its own store.</p>
 
 <p>Interface used to interact with a given client's key/value store</p>
 
+
 ### CreateAccessor {#Store.CreateAccessor}
 
 <p>Creates a accessor for interacting with the store. The resulting
 interface can be used to inspect and modify the state of the store.</p>
+
 
 #### Request {#Store.CreateAccessor_Request}
 <table>
@@ -138,6 +148,7 @@ which client service's store is to be accessed. In the future this will
 be deprecated in favor of component monikers, and each client will only
 be able to access its own store.</p>
 
+
 #### Request {#Store.Identify_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -156,10 +167,12 @@ be able to access its own store.</p>
 <p>A copy of |Store| in all but name. Behaves identically to |Store|.
 See: fxbug.dev/48802</p>
 
+
 ### CreateAccessor {#Store2.CreateAccessor}
 
 <p>Creates a accessor for interacting with the store. The resulting
 interface can be used to inspect and modify the state of the store.</p>
+
 
 #### Request {#Store2.CreateAccessor_Request}
 <table>
@@ -185,6 +198,7 @@ which client service's store is to be accessed. In the future this will
 be deprecated in favor of component monikers, and each client will only
 be able to access its own store.</p>
 
+
 #### Request {#Store2.Identify_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -202,10 +216,12 @@ be able to access its own store.</p>
 
 <p>The interface returned when a new accessor is created.</p>
 
+
 ### Commit {#StoreAccessor.Commit}
 
 <p>Atomically causes all of the state modifications that happened in this
 accessor to take place.</p>
+
 
 #### Request {#StoreAccessor.Commit_Request}
 <table>
@@ -217,6 +233,7 @@ accessor to take place.</p>
 ### DeletePrefix {#StoreAccessor.DeletePrefix}
 
 <p>Deletes the all keys under a given prefix.</p>
+
 
 #### Request {#StoreAccessor.DeletePrefix_Request}
 <table>
@@ -234,6 +251,7 @@ accessor to take place.</p>
 
 <p>Deletes a single value in the store. Does nothing if the value doesn't
 exist. Commit() must be called for this change to take effect.</p>
+
 
 #### Request {#StoreAccessor.DeleteValue_Request}
 <table>
@@ -255,6 +273,7 @@ modifications were written to disk.
 This operation is equivalent to Commit.
 Returns a FlushError if this operations could not be committed.</p>
 
+
 #### Request {#StoreAccessor.Flush_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -274,6 +293,7 @@ Returns a FlushError if this operations could not be committed.</p>
 ### GetPrefix {#StoreAccessor.GetPrefix}
 
 <p>Reads the values of all keys under a given prefix.</p>
+
 
 #### Request {#StoreAccessor.GetPrefix_Request}
 <table>
@@ -295,6 +315,7 @@ Returns a FlushError if this operations could not be committed.</p>
 ### GetValue {#StoreAccessor.GetValue}
 
 <p>Gets a single value from the store.</p>
+
 
 #### Request {#StoreAccessor.GetValue_Request}
 <table>
@@ -321,6 +342,7 @@ Returns a FlushError if this operations could not be committed.</p>
 
 <p>Lists all keys under a given prefix.</p>
 
+
 #### Request {#StoreAccessor.ListPrefix_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -342,6 +364,7 @@ Returns a FlushError if this operations could not be committed.</p>
 
 <p>Sets a single value in the store. Overwrites existing values. Commit()
 must be called for this change to take effect.</p>
+
 
 #### Request {#StoreAccessor.SetValue_Request}
 <table>
@@ -371,20 +394,23 @@ must be called for this change to take effect.</p>
 for the store is being set.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeyValue.key">
             <td><code>key</code></td>
             <td>
                 <code>string[256]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="KeyValue.val">
             <td><code>val</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -395,26 +421,30 @@ for the store is being set.</p>
 <p>ListItem is returned when a series of keys are being listed.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ListItem.key">
             <td><code>key</code></td>
             <td>
                 <code>string[256]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ListItem.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#ValueType'>ValueType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### StoreAccessor_Flush_Response  {#StoreAccessor_Flush_Response data-text="StoreAccessor_Flush_Response"}
 *Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=117)*
+
 
 
 
@@ -433,15 +463,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlushError.READ_ONLY">
             <td><code>READ_ONLY</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlushError.COMMIT_FAILED">
             <td><code>COMMIT_FAILED</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ValueType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ValueType}
@@ -452,27 +485,33 @@ Type: <code>uint8</code>
 <p>ValueType encodes a type for a field in the store</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ValueType.INT_VAL">
             <td><code>INT_VAL</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ValueType.FLOAT_VAL">
             <td><code>FLOAT_VAL</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ValueType.BOOL_VAL">
             <td><code>BOOL_VAL</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ValueType.STRING_VAL">
             <td><code>STRING_VAL</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ValueType.BYTES_VAL">
             <td><code>BYTES_VAL</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -485,19 +524,22 @@ Type: <code>uint8</code>
 *Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=117)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StoreAccessor_Flush_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StoreAccessor_Flush_Response'>StoreAccessor_Flush_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StoreAccessor_Flush_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FlushError'>FlushError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Value [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Value data-text="Value"}
@@ -505,37 +547,43 @@ Type: <code>uint8</code>
 
 <p>Value holds a value for a given key.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Value.intval">
             <td><code>intval</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.floatval">
             <td><code>floatval</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.boolval">
             <td><code>boolval</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.stringval">
             <td><code>stringval</code></td>
             <td>
                 <code>string[12000]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.bytesval">
             <td><code>bytesval</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -551,7 +599,8 @@ Type: <code>uint8</code>
                     <code>256</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_STRING_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=9">MAX_STRING_SIZE</a></td>
@@ -561,6 +610,7 @@ Type: <code>uint8</code>
                 <td><code>uint64</code></td>
             <td><p>Strings over 12 kb will be tossed. This number is chosen arbitrarily, if you
 think it should be higher just ask.</p>
+
 </td>
         </tr>
     

@@ -5,6 +5,7 @@
 # fuchsia.netemul.sandbox
 
 
+
 ## **PROTOCOLS**
 
 ## Sandbox {#Sandbox}
@@ -20,9 +21,11 @@ services) is bound to the connection to the Sandbox service.
 If the channel is closed, all the environments and the
 components created within them will be terminated.</p>
 
+
 ### CreateEnvironment {#Sandbox.CreateEnvironment}
 
 <p>Creates a new empty environment <code>root_env</code> configured by <code>options</code>.</p>
+
 
 #### Request {#Sandbox.CreateEnvironment_Request}
 <table>
@@ -45,6 +48,7 @@ components created within them will be terminated.</p>
 
 <p>Gets this sandbox's NetworkContext.</p>
 
+
 #### Request {#Sandbox.GetNetworkContext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -60,6 +64,7 @@ components created within them will be terminated.</p>
 ### GetSyncManager {#Sandbox.GetSyncManager}
 
 <p>Gets this sandbox's SyncManager.</p>
+
 
 #### Request {#Sandbox.GetSyncManager_Request}
 <table>

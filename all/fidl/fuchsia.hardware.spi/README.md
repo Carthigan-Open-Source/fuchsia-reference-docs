@@ -5,16 +5,19 @@
 # fuchsia.hardware.spi
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
 *Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=49)*
 
 
+
 ### AssertCs {#Device.AssertCs}
 
 <p>Assert CS for this device.
 Returns ZX_ERR_NOT_SUPPORTED if there is more than one device on the bus.</p>
+
 
 #### Request {#Device.AssertCs_Request}
 <table>
@@ -35,6 +38,7 @@ Returns ZX_ERR_NOT_SUPPORTED if there is more than one device on the bus.</p>
 ### CanAssertCs {#Device.CanAssertCs}
 
 <p>Returns true if the device can call |AssertCs()| and |DeassertCs()|.</p>
+
 
 #### Request {#Device.CanAssertCs_Request}
 <table>
@@ -58,6 +62,7 @@ Returns ZX_ERR_NOT_SUPPORTED if there is more than one device on the bus.</p>
 Returns ZX_ERR_BAD_STATE if CS is already deasserted.
 Returns ZX_ERR_NOT_SUPPORTED if there is more than one device on the bus.</p>
 
+
 #### Request {#Device.DeassertCs_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -78,6 +83,7 @@ Returns ZX_ERR_NOT_SUPPORTED if there is more than one device on the bus.</p>
 
 <p>Simultaneously transmits and receives data. The size fields of tx_buffer and rx_buffer must
 be the same.</p>
+
 
 #### Request {#Device.Exchange_Request}
 <table>
@@ -110,6 +116,7 @@ be the same.</p>
 <p>Full-duplex SPI transaction. Received data will exactly equal the length of the transmit
 buffer.</p>
 
+
 #### Request {#Device.ExchangeVector_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -140,6 +147,7 @@ buffer.</p>
 
 <p>Receives data from the device into buffer.</p>
 
+
 #### Request {#Device.Receive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -164,6 +172,7 @@ buffer.</p>
 ### ReceiveVector {#Device.ReceiveVector}
 
 <p>Half-duplex receive data from a SPI device; always reads the full size requested.</p>
+
 
 #### Request {#Device.ReceiveVector_Request}
 <table>
@@ -200,6 +209,7 @@ the offset and size specified here.
 rights: A bit field of SharedVmoRight values indicating how this VMO may be used. Callers
 should assume that the driver will map and/or pin the VMO using these rights.</p>
 
+
 #### Request {#Device.RegisterVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -235,6 +245,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 
 <p>Sends the data in buffer to the device.</p>
 
+
 #### Request {#Device.Transmit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -259,6 +270,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 ### TransmitVector {#Device.TransmitVector}
 
 <p>Half-duplex transmit data to a SPI device; always transmits the entire buffer on success.</p>
+
 
 #### Request {#Device.TransmitVector_Request}
 <table>
@@ -285,6 +297,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 
 <p>Unmaps and/or unpins the VMO and returns the handle to the caller.</p>
 
+
 #### Request {#Device.UnregisterVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -310,10 +323,12 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 *Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.spi/spi.fidl;l=10)*
 
 
+
 ### ConnectServer {#Spi.ConnectServer}
 
 <p>Tells the SPI driver to start listening for fuchsia.hardware.spi messages on server.
 See sdk/fidl/fuchsia.hardware.spi/spi.fidl.</p>
+
 
 #### Request {#Spi.ConnectServer_Request}
 <table>
@@ -335,6 +350,7 @@ See sdk/fidl/fuchsia.hardware.spi/spi.fidl.</p>
 
 <p>Full-duplex SPI transaction. Received data will exactly equal the length of the transmit
 buffer.</p>
+
 
 #### Request {#Spi.Exchange_Request}
 <table>
@@ -366,6 +382,7 @@ buffer.</p>
 
 <p>Half-duplex receive data from a SPI device; always reads the full size requested.</p>
 
+
 #### Request {#Spi.Receive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -395,6 +412,7 @@ buffer.</p>
 ### Transmit {#Spi.Transmit}
 
 <p>Half-duplex transmit data to a SPI device; always transmits the entire buffer on success.</p>
+
 
 #### Request {#Spi.Transmit_Request}
 <table>
@@ -432,15 +450,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SpiClockPhase.CLOCK_PHASE_FIRST">
             <td><code>CLOCK_PHASE_FIRST</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SpiClockPhase.CLOCK_PHASE_SECOND">
             <td><code>CLOCK_PHASE_SECOND</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -455,6 +476,7 @@ Type: <code>uint32</code>
 <p>Passed to the spi driver in metadata as DEVICE_METADATA_SPI_CHANNELS.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="SpiBusMetadata.channels">
@@ -463,7 +485,8 @@ Type: <code>uint32</code>
             <td>
                 <code>vector&lt;<a class='link' href='#SpiChannel'>SpiChannel</a>&gt;[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SpiChannel  {#SpiChannel data-text="SpiChannel"}
@@ -472,6 +495,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=17)*
 
 <p>Represents a single device on a SPI bus.</p>
+
 
 
 <table>
@@ -483,6 +507,7 @@ Type: <code>uint32</code>
                 <code>uint32</code>
             </td>
             <td><p>ID of the bus that this device is on.</p>
+
 </td>
         </tr><tr id="SpiChannel.cs">
             <td>2</td>
@@ -491,6 +516,7 @@ Type: <code>uint32</code>
                 <code>uint32</code>
             </td>
             <td><p>Chip select number for the device.</p>
+
 </td>
         </tr><tr id="SpiChannel.vid">
             <td>3</td>
@@ -499,6 +525,7 @@ Type: <code>uint32</code>
                 <code>uint32</code>
             </td>
             <td><p>Vendor ID. Used when binding via platform bus device IDs.</p>
+
 </td>
         </tr><tr id="SpiChannel.pid">
             <td>4</td>
@@ -507,6 +534,7 @@ Type: <code>uint32</code>
                 <code>uint32</code>
             </td>
             <td><p>Product ID. Used when binding via platform bus device IDs.</p>
+
 </td>
         </tr><tr id="SpiChannel.did">
             <td>5</td>
@@ -515,6 +543,7 @@ Type: <code>uint32</code>
                 <code>uint32</code>
             </td>
             <td><p>Device ID. Used when binding via platform bus device IDs.</p>
+
 </td>
         </tr><tr id="SpiChannel.cs_polarity_high">
             <td>6</td>
@@ -523,6 +552,7 @@ Type: <code>uint32</code>
                 <code>bool</code>
             </td>
             <td><p>Chip select polarity: true == high, false == low.</p>
+
 </td>
         </tr><tr id="SpiChannel.word_length_bits">
             <td>7</td>
@@ -531,6 +561,7 @@ Type: <code>uint32</code>
                 <code>uint8</code>
             </td>
             <td><p>Size in bits of a single word on the SPI bus.</p>
+
 </td>
         </tr><tr id="SpiChannel.is_bus_controller">
             <td>8</td>
@@ -539,6 +570,7 @@ Type: <code>uint32</code>
                 <code>bool</code>
             </td>
             <td><p>Are we in charge of the bus?</p>
+
 </td>
         </tr><tr id="SpiChannel.clock_polarity_high">
             <td>9</td>
@@ -547,6 +579,7 @@ Type: <code>uint32</code>
                 <code>bool</code>
             </td>
             <td><p>Clock polarity. true == high, false == low.</p>
+
 </td>
         </tr><tr id="SpiChannel.clock_phase">
             <td>10</td>
@@ -555,6 +588,7 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#SpiClockPhase'>SpiClockPhase</a></code>
             </td>
             <td><p>Clock phase.</p>
+
 </td>
         </tr></table>
 
@@ -573,7 +607,8 @@ Type: <code>uint32</code>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_TRANSFER_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=9">MAX_TRANSFER_SIZE</a></td>
@@ -581,7 +616,8 @@ Type: <code>uint32</code>
                     <code>8196</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

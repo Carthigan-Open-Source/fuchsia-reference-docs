@@ -31,6 +31,7 @@ Events are accumulated by the cobalt FIDL service and periodically
 Observations, derived from the logged Events, are sent to the Cobalt server,
 where they are used to generate Reports.</p>
 
+
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
@@ -38,6 +39,7 @@ where they are used to generate Reports.</p>
 
 <p>The Controller is primarily useful for testing the Cobalt service.
 Cobalt clients should use the Logger.</p>
+
 
 ### BlockUntilEmpty {#Controller.BlockUntilEmpty}
 
@@ -50,6 +52,7 @@ ended. Note that this method does not request an expedited send and so it
 is possible that the worker thread is currently waiting for the next
 scheduled send time and so the empty state will not be achieved prior
 that time.</p>
+
 
 #### Request {#Controller.BlockUntilEmpty_Request}
 <table>
@@ -83,6 +86,7 @@ return the number of observations for.</p>
 generated for the k-th element of <code>report_specs</code>. If <code>report_specs</code>
 is the empty vector, then an empty vector is returned.</p>
 
+
 #### Request {#Controller.GenerateAggregatedObservations_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -112,6 +116,7 @@ is the empty vector, then an empty vector is returned.</p>
 ### GetFailedSendAttempts {#Controller.GetFailedSendAttempts}
 
 
+
 #### Request {#Controller.GetFailedSendAttempts_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -131,6 +136,7 @@ is the empty vector, then an empty vector is returned.</p>
 ### GetNumEventAggregatorRuns {#Controller.GetNumEventAggregatorRuns}
 
 
+
 #### Request {#Controller.GetNumEventAggregatorRuns_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -148,6 +154,7 @@ is the empty vector, then an empty vector is returned.</p>
         </tr></table>
 
 ### GetNumObservationsAdded {#Controller.GetNumObservationsAdded}
+
 
 
 #### Request {#Controller.GetNumObservationsAdded_Request}
@@ -170,6 +177,7 @@ is the empty vector, then an empty vector is returned.</p>
 
 <p>These diagnostic stats are mostly useful in a testing environment but
 may possibly prove useful in production also.</p>
+
 
 #### Request {#Controller.GetNumSendAttempts_Request}
 <table>
@@ -204,6 +212,7 @@ fetched from a trusted network resource.</li>
 </ul>
 <p>The callback to this method will be invoked after Cobalt transistions</p>
 
+
 #### Request {#Controller.ListenForInitialized_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -223,6 +232,7 @@ Observations in one or more batches and will retry several times upon
 failure. The response occurs only after that procedure is completed. A
 return value of true indicates that all Observations were successfully
 sent. A return value of false indicates otherwise.</p>
+
 
 #### Request {#Controller.RequestSendSoon_Request}
 <table>
@@ -248,6 +258,7 @@ methods that do not naturally conform to the Simple layout. We opt for
 a natural easy-to-understand interface at the cost of not being &quot;Simple&quot;.
 See the interface LoggerSimple below for versions of some of these methods
 that do conform to the Simple layout.</p>
+
 
 ### EndTimer {#Logger.EndTimer}
 
@@ -297,6 +308,7 @@ will be forgotten.
 Any error returned by LogElapsedTime() may also be returned by this
 method.</p>
 
+
 #### Request {#Logger.EndTimer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -336,6 +348,7 @@ methods defined above. The reason to use this method is that a
 CobaltEvent allows multiple event codes to be specified whereas the
 methods above allow only a single event code.</p>
 
+
 #### Request {#Logger.LogCobaltEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -362,6 +375,7 @@ methods above allow only a single event code.</p>
 <p>Logs a list of CobaltEvents. This method is equivalent to invoking
 LogCobaltEvent() multiple times but is more efficient as it requires only
 a single FIDL call.</p>
+
 
 #### Request {#Logger.LogCobaltEvents_Request}
 <table>
@@ -394,6 +408,7 @@ type CUSTOM.</p>
 <p><code>event_values</code> The values for the custom Event. There is one value for
 each dimension of the Metric. The number and types of the values must
 be consistent with the dimensions declared in the Metric definition.</p>
+
 
 #### Request {#Logger.LogCustomEvent_Request}
 <table>
@@ -434,6 +449,7 @@ logged. Any notion of component that makes sense may be used or use the
 empty string if there is no natural notion of component.</p>
 <p><code>elapsed_micros</code> The elapsed time of the event, specified as a number of
 microseconds.</p>
+
 
 #### Request {#Logger.LogElapsedTime_Request}
 <table>
@@ -480,6 +496,7 @@ type EVENT_OCCURRED.</p>
 <p><code>event_code</code> The index of the event that occurred. The indexed set of all
 event codes and their labels is specified in the metric definition.</p>
 
+
 #### Request {#Logger.LogEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -525,6 +542,7 @@ microseconds.</p>
 set this value to 1 and always set</p>
 <p><code>period_duration_micros</code> to 0 in order to achieve a semantics similar to
 the LogEventOccurred() method, but with a <code>component</code>.</p>
+
 
 #### Request {#Logger.LogEventCount_Request}
 <table>
@@ -581,6 +599,7 @@ measurement may also be logged. Any notion of component that makes sense
 may be used or use the empty string if there is no natural notion of
 component.</p>
 <p><code>fps</code> The average-frame rate in frames-per-second.</p>
+
 
 #### Request {#Logger.LogFrameRate_Request}
 <table>
@@ -642,6 +661,7 @@ component.</p>
 for one bucket of the histogram. The definitions of the buckets is given
 in the Metric definition.</p>
 
+
 #### Request {#Logger.LogIntHistogram_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -691,6 +711,7 @@ in the metric definition.</p>
 also be logged. Any notion of component that makes sense may be used or
 use the empty string if there is no natural notion of component.</p>
 <p><code>bytes</code> The memory used, in bytes.</p>
+
 
 #### Request {#Logger.LogMemoryUsage_Request}
 <table>
@@ -783,6 +804,7 @@ will be forgotten.
 Any error returned by LogElapsedTime() may also be returned by this
 method.</p>
 
+
 #### Request {#Logger.StartTimer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -844,6 +866,7 @@ project.</p>
 may be generated for it. For the full interfaces, see Logger and LoggerSimple
 below.</p>
 
+
 ### EndTimer {#LoggerBase.EndTimer}
 
 <p>This method is part of Cobalt's helper service for measuring the time
@@ -892,6 +915,7 @@ will be forgotten.
 Any error returned by LogElapsedTime() may also be returned by this
 method.</p>
 
+
 #### Request {#LoggerBase.EndTimer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -936,6 +960,7 @@ logged. Any notion of component that makes sense may be used or use the
 empty string if there is no natural notion of component.</p>
 <p><code>elapsed_micros</code> The elapsed time of the event, specified as a number of
 microseconds.</p>
+
 
 #### Request {#LoggerBase.LogElapsedTime_Request}
 <table>
@@ -982,6 +1007,7 @@ type EVENT_OCCURRED.</p>
 <p><code>event_code</code> The index of the event that occurred. The indexed set of all
 event codes and their labels is specified in the metric definition.</p>
 
+
 #### Request {#LoggerBase.LogEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1027,6 +1053,7 @@ microseconds.</p>
 set this value to 1 and always set</p>
 <p><code>period_duration_micros</code> to 0 in order to achieve a semantics similar to
 the LogEventOccurred() method, but with a <code>component</code>.</p>
+
 
 #### Request {#LoggerBase.LogEventCount_Request}
 <table>
@@ -1084,6 +1111,7 @@ may be used or use the empty string if there is no natural notion of
 component.</p>
 <p><code>fps</code> The average-frame rate in frames-per-second.</p>
 
+
 #### Request {#LoggerBase.LogFrameRate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1133,6 +1161,7 @@ in the metric definition.</p>
 also be logged. Any notion of component that makes sense may be used or
 use the empty string if there is no natural notion of component.</p>
 <p><code>bytes</code> The memory used, in bytes.</p>
+
 
 #### Request {#LoggerBase.LogMemoryUsage_Request}
 <table>
@@ -1225,6 +1254,7 @@ will be forgotten.
 Any error returned by LogElapsedTime() may also be returned by this
 method.</p>
 
+
 #### Request {#LoggerBase.StartTimer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1276,6 +1306,7 @@ method.</p>
 
 <p>LoggerFactory creates Loggers.</p>
 
+
 ### CreateLoggerFromProjectId {#LoggerFactory.CreateLoggerFromProjectId}
 
 <p>Creates a Logger for the project with the given ID, using the state of
@@ -1286,6 +1317,7 @@ the &quot;fuchsia&quot; customer.</p>
 creating new loggers, or INVALID_ARGUMENTS if there is no project with
 the given ID in the version of the metrics registry that is bundled
 with Cobalt.</p>
+
 
 #### Request {#LoggerFactory.CreateLoggerFromProjectId_Request}
 <table>
@@ -1322,6 +1354,7 @@ metrics registry that is bundled with Cobalt.</p>
 <p><code>status</code> Returns OK on success or INVALID_ARGUMENTS if there is no
 project with the given IDs in the version of the metrics registry that
 is bundled with Cobalt.</p>
+
 
 #### Request {#LoggerFactory.CreateLoggerFromProjectSpec_Request}
 <table>
@@ -1364,6 +1397,7 @@ must be in the &quot;fuchsia&quot; customer.</p>
 project with the given ID in the version of the metrics registry that
 is bundled with Cobalt.</p>
 
+
 #### Request {#LoggerFactory.CreateLoggerSimpleFromProjectId_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1397,6 +1431,7 @@ is bundled with Cobalt.</p>
 additional methods intended to be used by lower-levels of the Fuchsia system.</p>
 <p>This interface conforms to the Simple layout so that Simple bindings
 may be generated for it.</p>
+
 
 ### EndTimer {#LoggerSimple.EndTimer}
 
@@ -1446,6 +1481,7 @@ will be forgotten.
 Any error returned by LogElapsedTime() may also be returned by this
 method.</p>
 
+
 #### Request {#LoggerSimple.EndTimer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1490,6 +1526,7 @@ logged. Any notion of component that makes sense may be used or use the
 empty string if there is no natural notion of component.</p>
 <p><code>elapsed_micros</code> The elapsed time of the event, specified as a number of
 microseconds.</p>
+
 
 #### Request {#LoggerSimple.LogElapsedTime_Request}
 <table>
@@ -1536,6 +1573,7 @@ type EVENT_OCCURRED.</p>
 <p><code>event_code</code> The index of the event that occurred. The indexed set of all
 event codes and their labels is specified in the metric definition.</p>
 
+
 #### Request {#LoggerSimple.LogEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1581,6 +1619,7 @@ microseconds.</p>
 set this value to 1 and always set</p>
 <p><code>period_duration_micros</code> to 0 in order to achieve a semantics similar to
 the LogEventOccurred() method, but with a <code>component</code>.</p>
+
 
 #### Request {#LoggerSimple.LogEventCount_Request}
 <table>
@@ -1638,6 +1677,7 @@ may be used or use the empty string if there is no natural notion of
 component.</p>
 <p><code>fps</code> The average-frame rate in frames-per-second.</p>
 
+
 #### Request {#LoggerSimple.LogFrameRate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1683,6 +1723,7 @@ information. This method is similar except that it adheres to the
 requirements of Simple layout. Instead of a vector of HistogramBucekts
 this version takes two parallel vectors of bucket indices and the
 corresponding bucket counts.</p>
+
 
 #### Request {#LoggerSimple.LogIntHistogram_Request}
 <table>
@@ -1738,6 +1779,7 @@ in the metric definition.</p>
 also be logged. Any notion of component that makes sense may be used or
 use the empty string if there is no natural notion of component.</p>
 <p><code>bytes</code> The memory used, in bytes.</p>
+
 
 #### Request {#LoggerSimple.LogMemoryUsage_Request}
 <table>
@@ -1830,6 +1872,7 @@ will be forgotten.
 Any error returned by LogElapsedTime() may also be returned by this
 method.</p>
 
+
 #### Request {#LoggerSimple.StartTimer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1883,6 +1926,7 @@ method.</p>
 the System Data in Cobalt. This includes the SystemProfile and experiment
 state. The changes are global and affect all loggers running on the device.</p>
 
+
 ### SetExperimentState {#SystemDataUpdater.SetExperimentState}
 
 <p>Resets Cobalt's view of the system-wide experiment state and replaces it
@@ -1890,6 +1934,7 @@ with the given values.</p>
 <p><code>experiments</code>  All experiments the device has a notion of and the arms
 the device belongs to for each of them. These are the only experiments
 the device can collect data for.</p>
+
 
 #### Request {#SystemDataUpdater.SetExperimentState_Request}
 <table>
@@ -1917,6 +1962,7 @@ the device can collect data for.</p>
 <p>Sets Cobalt's view of the system-wide distribution information replacing the
 existing values.</p>
 <p><code>info</code> The specifications of the current system's software distribution.</p>
+
 
 #### Request {#SystemDataUpdater.SetSoftwareDistributionInfo_Request}
 <table>
@@ -1953,6 +1999,7 @@ allows multiple event codes to be passed whereas the methods above support
 only a single event code.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CobaltEvent.metric_id">
             <td><code>metric_id</code></td>
@@ -1962,6 +2009,7 @@ only a single event code.</p>
             <td><p>ID of the metric to use. It must be one of the Metrics from the
 ProjectProfile used to obtain this Logger, and its type must match the
 <code>payload</code> type.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="CobaltEvent.event_codes">
@@ -1971,6 +2019,7 @@ ProjectProfile used to obtain this Logger, and its type must match the
             </td>
             <td><p>The event codes for the event that occurred. There must be one event code
 given for each dimension specified in the metric definition.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="CobaltEvent.component">
@@ -1981,6 +2030,7 @@ given for each dimension specified in the metric definition.</p>
             <td><p>Optionally, a component associated with the event that occurred may also
 be logged also be logged. Any notion of component that makes sense may be
 used or use the empty string if there is no natural notion of component.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="CobaltEvent.payload">
@@ -1989,6 +2039,7 @@ used or use the empty string if there is no natural notion of component.</p>
                 <code><a class='link' href='#EventPayload'>EventPayload</a></code>
             </td>
             <td><p>The event-specific information for the event to be logged.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -2001,6 +2052,7 @@ used or use the empty string if there is no natural notion of component.</p>
 struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CountEvent.period_duration_micros">
             <td><code>period_duration_micros</code></td>
@@ -2008,6 +2060,7 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
                 <code>int64</code>
             </td>
             <td><p>The number of microseconds over which this count was observed.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="CountEvent.count">
@@ -2016,6 +2069,7 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
                 <code>int64</code>
             </td>
             <td><p>The number of times the event occurred</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -2027,6 +2081,7 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
 <p>A value for a custom Event. This is used by the method LogCustomEvent().</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CustomEventValue.dimension_name">
             <td><code>dimension_name</code></td>
@@ -2034,6 +2089,7 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
                 <code>string</code>
             </td>
             <td><p>The name of the Metric dimension this value is for.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="CustomEventValue.value">
@@ -2042,6 +2098,7 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
                 <code><a class='link' href='#Value'>Value</a></code>
             </td>
             <td><p>The value for that dimension.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -2054,6 +2111,7 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
 LogCobaltEvent() is equivalent to invoking LogEvent().</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -2064,6 +2122,7 @@ LogCobaltEvent() is equivalent to invoking LogEvent().</p>
 <p>The state of a single experiment on a device or binary.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Experiment.experiment_id">
             <td><code>experiment_id</code></td>
@@ -2071,6 +2130,7 @@ LogCobaltEvent() is equivalent to invoking LogEvent().</p>
                 <code>uint64</code>
             </td>
             <td><p>The id of the experiment as defined by the A/B Experiment framework.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Experiment.arm_id">
@@ -2079,6 +2139,7 @@ LogCobaltEvent() is equivalent to invoking LogEvent().</p>
                 <code>uint32</code>
             </td>
             <td><p>The id of the experiment arm as defined by the A/B Experiment framework.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -2091,6 +2152,7 @@ LogCobaltEvent() is equivalent to invoking LogEvent().</p>
 Cobalt 1.0 and LogIntegerHistogram from Cobalt 1.1.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HistogramBucket.index">
             <td><code>index</code></td>
@@ -2100,6 +2162,7 @@ Cobalt 1.0 and LogIntegerHistogram from Cobalt 1.1.</p>
             <td><p>The index of the bucket. The MetricDefinition includes a specification
 of a sequence of N+1 integer-range buckets that are indexed from
 0, the underflow bucket, to N, the overflow bucket.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="HistogramBucket.count">
@@ -2108,6 +2171,7 @@ of a sequence of N+1 integer-range buckets that are indexed from
                 <code>uint64</code>
             </td>
             <td><p>The number of values in that bucket.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -2125,36 +2189,43 @@ Type: <code>int32</code>
 <p>Response codes for Logger operations.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Status.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Status.INVALID_ARGUMENTS">
             <td><code>INVALID_ARGUMENTS</code></td>
             <td><code>1</code></td>
             <td><p>For example the supplied metric id is invalid.</p>
+
 </td>
         </tr><tr id="Status.EVENT_TOO_BIG">
             <td><code>EVENT_TOO_BIG</code></td>
             <td><code>2</code></td>
             <td><p>An attempt was made to log an Event whose serialized size exceeds
 MAX_BYTES_PER_EVENT.</p>
+
 </td>
         </tr><tr id="Status.BUFFER_FULL">
             <td><code>BUFFER_FULL</code></td>
             <td><code>3</code></td>
             <td><p>Cobalt's local buffer is temporarily full and cannot handle any more
 Events at this time. Try again later. This condition should be rare</p>
+
 </td>
         </tr><tr id="Status.SHUT_DOWN">
             <td><code>SHUT_DOWN</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Status.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>-1</code></td>
             <td><p>Catch-all for unexpected errors.</p>
+
 </td>
         </tr></table>
 
@@ -2170,6 +2241,7 @@ Events at this time. Try again later. This condition should be rare</p>
 <p>A specification to identify a single Cobalt report.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ReportSpec.customer_id">
@@ -2179,6 +2251,7 @@ Events at this time. Try again later. This condition should be rare</p>
                 <code>uint32</code>
             </td>
             <td><p>The customer ID, as specified in Cobalt's metrics registry.</p>
+
 </td>
         </tr><tr id="ReportSpec.project_id">
             <td>2</td>
@@ -2187,6 +2260,7 @@ Events at this time. Try again later. This condition should be rare</p>
                 <code>uint32</code>
             </td>
             <td><p>The ID of the project, as specified in Cobalt's metrics registry.</p>
+
 </td>
         </tr><tr id="ReportSpec.metric_id">
             <td>3</td>
@@ -2195,6 +2269,7 @@ Events at this time. Try again later. This condition should be rare</p>
                 <code>uint32</code>
             </td>
             <td><p>The ID of the metric, as specified in Cobalt's metrics registry.</p>
+
 </td>
         </tr><tr id="ReportSpec.report_id">
             <td>4</td>
@@ -2203,6 +2278,7 @@ Events at this time. Try again later. This condition should be rare</p>
                 <code>uint32</code>
             </td>
             <td><p>The ID of the report, as specified in Cobalt's metrics registry.</p>
+
 </td>
         </tr></table>
 
@@ -2212,6 +2288,7 @@ Events at this time. Try again later. This condition should be rare</p>
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=635)*
 
 <p>A collection of fields describing a system's software distribution.</p>
+
 
 
 <table>
@@ -2225,6 +2302,7 @@ Events at this time. Try again later. This condition should be rare</p>
             <td><p>The channel that the device last used as an update source. This value
 may be empty to indicate that the device is not currently associated
 with any channel.</p>
+
 </td>
         </tr><tr id="SoftwareDistributionInfo.current_realm">
             <td>2</td>
@@ -2235,6 +2313,7 @@ with any channel.</p>
             <td><p>The realm of the device represented by the Omaha App ID. This value
 may be empty to indicate that the device is not currently associated
 with any realm.</p>
+
 </td>
         </tr></table>
 
@@ -2247,6 +2326,7 @@ with any realm.</p>
 
 <p>The variadic part of a CobaltEvent.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventPayload.event">
             <td><code>event</code></td>
@@ -2254,6 +2334,7 @@ with any realm.</p>
                 <code><a class='link' href='#Event'>Event</a></code>
             </td>
             <td><p>This maps to a call to LogEvent().</p>
+
 </td>
         </tr><tr id="EventPayload.event_count">
             <td><code>event_count</code></td>
@@ -2261,6 +2342,7 @@ with any realm.</p>
                 <code><a class='link' href='#CountEvent'>CountEvent</a></code>
             </td>
             <td><p>This maps to a call to LogEventCount().</p>
+
 </td>
         </tr><tr id="EventPayload.elapsed_micros">
             <td><code>elapsed_micros</code></td>
@@ -2268,6 +2350,7 @@ with any realm.</p>
                 <code>int64</code>
             </td>
             <td><p>This maps to a call to LogElapsedTime().</p>
+
 </td>
         </tr><tr id="EventPayload.fps">
             <td><code>fps</code></td>
@@ -2275,6 +2358,7 @@ with any realm.</p>
                 <code>float32</code>
             </td>
             <td><p>This maps to a call to LogFrameRate().</p>
+
 </td>
         </tr><tr id="EventPayload.memory_bytes_used">
             <td><code>memory_bytes_used</code></td>
@@ -2282,19 +2366,22 @@ with any realm.</p>
                 <code>int64</code>
             </td>
             <td><p>This maps to a call to LogMemoryUsage().</p>
+
 </td>
         </tr><tr id="EventPayload.">
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="EventPayload.int_histogram">
             <td><code>int_histogram</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#HistogramBucket'>HistogramBucket</a>&gt;[500]</code>
             </td>
             <td><p>This maps to a call to LogIntHistogram().</p>
+
 </td>
         </tr></table>
 
@@ -2303,31 +2390,36 @@ with any realm.</p>
 
 <p>A value that may be a string, int, double, or index.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Value.string_value">
             <td><code>string_value</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.int_value">
             <td><code>int_value</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.double_value">
             <td><code>double_value</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.index_value">
             <td><code>index_value</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -2345,6 +2437,7 @@ with any realm.</p>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of Cobalt events that may be logged in a single
 FIDL call.</p>
+
 </td>
         </tr>
     <tr id="MAX_BYTES_PER_EVENT">
@@ -2354,6 +2447,7 @@ FIDL call.</p>
                 </td>
                 <td><code>int64</code></td>
             <td><p>The maximum size of a single Event is 100 KB.</p>
+
 </td>
         </tr>
     <tr id="MAX_CHANNEL_NAME_LENGTH">
@@ -2363,6 +2457,7 @@ FIDL call.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Channels should not be longer than this.</p>
+
 </td>
         </tr>
     <tr id="MAX_COMPONENT_LENGTH">
@@ -2372,6 +2467,7 @@ FIDL call.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Component strings should not be longer than this.</p>
+
 </td>
         </tr>
     <tr id="MAX_EVENT_CODE_COUNT">
@@ -2381,6 +2477,7 @@ FIDL call.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>We only support up to 5 event_codes</p>
+
 </td>
         </tr>
     <tr id="MAX_HISTOGRAM_BUCKETS">
@@ -2390,6 +2487,7 @@ FIDL call.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>This is intended as a reasonable maximum number of histogram buckets per event.</p>
+
 </td>
         </tr>
     <tr id="MAX_REALM_NAME_LENGTH">
@@ -2399,6 +2497,7 @@ FIDL call.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Realm names should not be longer than this.</p>
+
 </td>
         </tr>
     <tr id="MAX_TIMER_ID_LENGTH">
@@ -2408,6 +2507,7 @@ FIDL call.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Timer ids should not be longer than this.</p>
+
 </td>
         </tr>
     

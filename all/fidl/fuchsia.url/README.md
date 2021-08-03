@@ -17,6 +17,7 @@
 
 
 
+
 ## **CONSTANTS**
 
 <table>
@@ -28,6 +29,7 @@
                 <td><code>uint32</code></td>
             <td><p>There is no maximum URL length defined by RFC 3986, but this length should
 be long enough to accommodate most non-data: URLs.</p>
+
 </td>
         </tr>
     
@@ -43,6 +45,7 @@ be long enough to accommodate most non-data: URLs.</p>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_URL_LENGTH'>MAX_URL_LENGTH</a></code>]</td>
             <td><p>A URL is used to reference a resource from a specified network location.</p>
+
 </td>
         </tr></table>
 

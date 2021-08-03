@@ -7,10 +7,12 @@
 
 
 
+
 ## **STRUCTS**
 
 ### Bar  {#Bar data-text="Bar"}
 *Defined in [banjo.examples.example0/example0.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example0.test.fidl;l=10)*
+
 
 
 
@@ -20,7 +22,8 @@
             <td>
                 <code><a class='link' href='#Foo'>Foo</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -30,13 +33,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Foo.b">
             <td><code>b</code></td>
             <td>
                 <code><a class='link' href='#Bar'>Bar</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

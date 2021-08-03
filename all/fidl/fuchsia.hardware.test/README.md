@@ -5,13 +5,16 @@
 # fuchsia.hardware.test
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
 *Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/fuchsia-hardware-test/test.fidl;l=9)*
 
 
+
 ### GetChannel {#Device.GetChannel}
+
 
 
 #### Request {#Device.GetChannel_Request}
@@ -34,9 +37,11 @@
 *Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.test/test.fidl;l=25)*
 
 
+
 ### Destroy {#Test.Destroy}
 
 <p>Calls <code>device_remove()</code>.</p>
+
 
 #### Request {#Test.Destroy_Request}
 <table>
@@ -52,6 +57,7 @@
 ### GetChannel {#Test.GetChannel}
 
 <p>Gets test channel.  This has per-test meaning.</p>
+
 
 #### Request {#Test.GetChannel_Request}
 <table>
@@ -73,6 +79,7 @@
 
 <p>Gets test output socket.</p>
 
+
 #### Request {#Test.GetOutputSocket_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -92,6 +99,7 @@
 ### RunTests {#Test.RunTests}
 
 <p>Run tests, calls the function set in |SetTestFunc|.</p>
+
 
 #### Request {#Test.RunTests_Request}
 <table>
@@ -118,6 +126,7 @@
 
 <p>Sets test output socket.</p>
 
+
 #### Request {#Test.SetOutputSocket_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -137,6 +146,7 @@
 ### SetTestFunc {#Test.SetTestFunc}
 
 <p>Sets test function.</p>
+
 
 #### Request {#Test.SetTestFunc_Request}
 <table>
@@ -158,7 +168,9 @@
 *Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.test/test.fidl;l=16)*
 
 
+
 ### Callback {#TestFuncCallback.Callback}
+
 
 
 #### Request {#TestFuncCallback.Callback_Request}
@@ -191,27 +203,31 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestReport.n_tests">
             <td><code>n_tests</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TestReport.n_success">
             <td><code>n_success</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TestReport.n_failed">
             <td><code>n_failed</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

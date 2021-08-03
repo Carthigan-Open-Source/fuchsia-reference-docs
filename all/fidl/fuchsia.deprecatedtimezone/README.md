@@ -5,10 +5,12 @@
 # fuchsia.deprecatedtimezone
 
 
+
 ## **PROTOCOLS**
 
 ## Timezone {#Timezone}
 *Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl;l=17)*
+
 
 
 ### GetTimezoneOffsetMinutes {#Timezone.GetTimezoneOffsetMinutes}
@@ -16,6 +18,7 @@
 <p>Returns local timezone offset (in minutes from UTC. Can be negative) for
 the supplied number of milliseconds since the Unix epoch. Returns a
 non-zero DST offset when appropriate.</p>
+<p><b>DEPRECATED </b>- use the ICU library to compute the time zone offset</p>
 
 #### Request {#Timezone.GetTimezoneOffsetMinutes_Request}
 <table>
@@ -48,6 +51,7 @@ non-zero DST offset when appropriate.</p>
 <p>Sets the timezone for the machine based on an ICU ID.</p>
 <p>Do not introduce new uses: SetTimezone today exists only so it can
 support the one remaining use of <code>GetTimezoneOffsetMinutes</code>.  Use</p>
+<p><b>DEPRECATED </b>- use fuchsia.settings.Intl instead</p>
 
 #### Request {#Timezone.SetTimezone_Request}
 <table>

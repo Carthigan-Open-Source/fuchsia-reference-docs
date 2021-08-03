@@ -5,15 +5,18 @@
 # fuchsia.developer.bridge
 
 
+
 ## **PROTOCOLS**
 
 ## Daemon {#Daemon}
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=45)*
 
 
+
 ### AddTarget {#Daemon.AddTarget}
 
 <p>Manually add a target that cannot be discovered via MDNS.</p>
+
 
 #### Request {#Daemon.AddTarget_Request}
 <table>
@@ -46,6 +49,7 @@ be invoked automatically through the FFX plugin/service framework.</p>
 <p>Again for emphasis: if you are a developer and you are invoking this
 function directly, you should reconsider your actions.</p>
 
+
 #### Request {#Daemon.ConnectToService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -76,6 +80,7 @@ function directly, you should reconsider your actions.</p>
 
 <p>Crashes the daemon. Primarily used for testing.</p>
 
+
 #### Request {#Daemon.Crash_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -90,6 +95,7 @@ function directly, you should reconsider your actions.</p>
 ### EchoString {#Daemon.EchoString}
 
 <p>Returns the input.</p>
+
 
 #### Request {#Daemon.EchoString_Request}
 <table>
@@ -122,6 +128,7 @@ control instance for the target iff there is only one target in the
 cache, else will return an error. If there are no targets in the cache,
 will wait until the client chooses to time out.</p>
 
+
 #### Request {#Daemon.GetFastboot_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -151,6 +158,7 @@ will wait until the client chooses to time out.</p>
 ### GetHash {#Daemon.GetHash}
 
 
+
 #### Request {#Daemon.GetHash_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -176,6 +184,7 @@ nodename.</p>
 control instance for the target iff there is only one target in the
 cache, else will return an error. If there are no targets in the cache,
 will wait until the client chooses to time out.</p>
+
 
 #### Request {#Daemon.GetRemoteControl_Request}
 <table>
@@ -220,6 +229,7 @@ will wait until the client chooses to time out.</p>
 running the function to completion.</li>
 </ul>
 
+
 #### Request {#Daemon.GetSshAddress_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -256,6 +266,7 @@ control instance for the target iff there is only one target in the
 cache, else will return an error. If there are no targets in the cache,
 will wait until the client chooses to time out.</p>
 
+
 #### Request {#Daemon.GetTarget_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -285,6 +296,7 @@ will wait until the client chooses to time out.</p>
 ### GetVersionInfo {#Daemon.GetVersionInfo}
 
 
+
 #### Request {#Daemon.GetVersionInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -305,6 +317,7 @@ will wait until the client chooses to time out.</p>
 
 <p>Hang the daemon. Primarily used for testing.</p>
 
+
 #### Request {#Daemon.Hang_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -320,6 +333,7 @@ will wait until the client chooses to time out.</p>
 
 <p>Lists targets by nodename.
 TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
+
 
 #### Request {#Daemon.ListTargets_Request}
 <table>
@@ -346,6 +360,7 @@ TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
 
 <p>Make the daemon exit.</p>
 
+
 #### Request {#Daemon.Quit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -366,6 +381,7 @@ TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
 
 <p>Manually remove a target from the target list.</p>
 <p>If target_id doesn't match a device name, the daemon will try to interpret it as an IP.</p>
+
 
 #### Request {#Daemon.RemoveTarget_Request}
 <table>
@@ -404,6 +420,7 @@ eventually support multi-target log streaming.</li>
 then cached logs will be returned for that target even if the target is
 currently offline.</p>
 
+
 #### Request {#Daemon.StreamDiagnostics_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -439,9 +456,11 @@ currently offline.</p>
 *Defined in [fuchsia.developer.bridge/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/echo.fidl;l=7)*
 
 
+
 ### EchoString {#Echo.EchoString}
 
 <p>Returns the input.</p>
+
 
 #### Request {#Echo.EchoString_Request}
 <table>
@@ -468,7 +487,9 @@ currently offline.</p>
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=38)*
 
 
+
 ### ContinueBoot {#Fastboot.ContinueBoot}
+
 
 
 #### Request {#Fastboot.ContinueBoot_Request}
@@ -488,6 +509,7 @@ currently offline.</p>
         </tr></table>
 
 ### Erase {#Fastboot.Erase}
+
 
 
 #### Request {#Fastboot.Erase_Request}
@@ -512,6 +534,7 @@ currently offline.</p>
         </tr></table>
 
 ### Flash {#Fastboot.Flash}
+
 
 
 #### Request {#Fastboot.Flash_Request}
@@ -548,6 +571,7 @@ currently offline.</p>
 ### GetVar {#Fastboot.GetVar}
 
 
+
 #### Request {#Fastboot.GetVar_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -570,6 +594,7 @@ currently offline.</p>
         </tr></table>
 
 ### Oem {#Fastboot.Oem}
+
 
 
 #### Request {#Fastboot.Oem_Request}
@@ -596,6 +621,7 @@ currently offline.</p>
 ### Prepare {#Fastboot.Prepare}
 
 
+
 #### Request {#Fastboot.Prepare_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -620,6 +646,7 @@ currently offline.</p>
 ### Reboot {#Fastboot.Reboot}
 
 
+
 #### Request {#Fastboot.Reboot_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -637,6 +664,7 @@ currently offline.</p>
         </tr></table>
 
 ### RebootBootloader {#Fastboot.RebootBootloader}
+
 
 
 #### Request {#Fastboot.RebootBootloader_Request}
@@ -663,6 +691,7 @@ currently offline.</p>
 ### SetActive {#Fastboot.SetActive}
 
 
+
 #### Request {#Fastboot.SetActive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -685,6 +714,7 @@ currently offline.</p>
         </tr></table>
 
 ### Stage {#Fastboot.Stage}
+
 
 
 #### Request {#Fastboot.Stage_Request}
@@ -717,11 +747,13 @@ currently offline.</p>
 *Defined in [fuchsia.developer.bridge/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/mdns.fidl;l=36)*
 
 
+
 ### GetNextEvent {#Mdns.GetNextEvent}
 
 <p>Gets the next event from the protocol. There is only ever meant to be
 one event ready at a time on the service side, so it is important that
 the client call this frequently.</p>
+
 
 #### Request {#Mdns.GetNextEvent_Request}
 <table>
@@ -743,6 +775,7 @@ the client call this frequently.</p>
 
 <p>Gets full cache of targets. It is advised to call this before
 <code>GetNextEvent()</code>.</p>
+
 
 #### Request {#Mdns.GetTargets_Request}
 <table>
@@ -766,7 +799,9 @@ the client call this frequently.</p>
 <p>Callback event listener for when the device reboots to the
 bootloader.</p>
 
+
 ### OnReboot {#RebootListener.OnReboot}
+
 
 
 #### Request {#RebootListener.OnReboot_Request}
@@ -780,7 +815,9 @@ bootloader.</p>
 *Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=87)*
 
 
+
 ### Next {#RepositoryIterator.Next}
+
 
 
 #### Request {#RepositoryIterator.Next_Request}
@@ -803,7 +840,9 @@ bootloader.</p>
 *Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=93)*
 
 
+
 ### Next {#RepositoryPackagesIterator.Next}
+
 
 
 #### Request {#RepositoryPackagesIterator.Next_Request}
@@ -826,9 +865,11 @@ bootloader.</p>
 *Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=32)*
 
 
+
 ### AddRepository {#RepositoryRegistry.AddRepository}
 
 <p>Add a repository named <code>name</code> that has the following [RepositorySpec].</p>
+
 
 #### Request {#RepositoryRegistry.AddRepository_Request}
 <table>
@@ -862,6 +903,7 @@ bootloader.</p>
 <p><code>repo_name</code>: The configured name of the repository.
 <code>target_identifier</code>: The target from which to deregister this repository.</p>
 
+
 #### Request {#RepositoryRegistry.DeregisterTarget_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -891,6 +933,7 @@ bootloader.</p>
 ### ListPackages {#RepositoryRegistry.ListPackages}
 
 <p>List the packages in the repository named <code>name</code>.</p>
+
 
 #### Request {#RepositoryRegistry.ListPackages_Request}
 <table>
@@ -927,6 +970,7 @@ bootloader.</p>
 
 <p>Get a list associating repositories with the targets they have been registered to.</p>
 
+
 #### Request {#RepositoryRegistry.ListRegisteredTargets_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -940,6 +984,7 @@ bootloader.</p>
 
 
 ### ListRepositories {#RepositoryRegistry.ListRepositories}
+
 
 
 #### Request {#RepositoryRegistry.ListRepositories_Request}
@@ -958,6 +1003,7 @@ bootloader.</p>
 
 <p>Registers a repository on a target.</p>
 <p><code>target_info</code>: Metadata describing the repository registration.</p>
+
 
 #### Request {#RepositoryRegistry.RegisterTarget_Request}
 <table>
@@ -985,6 +1031,7 @@ bootloader.</p>
 <p>Returns true if the repository was removed, or false if there is no
 repository named <code>name</code>.</p>
 
+
 #### Request {#RepositoryRegistry.RemoveRepository_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1010,7 +1057,9 @@ repository named <code>name</code>.</p>
 *Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=99)*
 
 
+
 ### Next {#RepositoryTargetsIterator.Next}
+
 
 
 #### Request {#RepositoryTargetsIterator.Next_Request}
@@ -1033,7 +1082,9 @@ repository named <code>name</code>.</p>
 *Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=85)*
 
 
+
 ### Reboot {#TargetControl.Reboot}
+
 
 
 #### Request {#TargetControl.Reboot_Request}
@@ -1061,11 +1112,13 @@ repository named <code>name</code>.</p>
 *Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=44)*
 
 
+
 ### StartRecording {#Tracing.StartRecording}
 
 <p>Starts a trace recording. If the target behind the query is already
 running a trace, or some trace is actively writing to the output file,
 this will</p>
+
 
 #### Request {#Tracing.StartRecording_Request}
 <table>
@@ -1108,6 +1161,7 @@ this will</p>
 <p>Stops the trace recording, flushing the remaining contents to the output
 file.</p>
 
+
 #### Request {#Tracing.StopRecording_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1134,7 +1188,9 @@ file.</p>
 
 <p>Callback event listener for upload progress.</p>
 
+
 ### OnError {#UploadProgressListener.OnError}
+
 
 
 #### Request {#UploadProgressListener.OnError_Request}
@@ -1152,6 +1208,7 @@ file.</p>
 ### OnFinished {#UploadProgressListener.OnFinished}
 
 
+
 #### Request {#UploadProgressListener.OnFinished_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1160,6 +1217,7 @@ file.</p>
 
 
 ### OnProgress {#UploadProgressListener.OnProgress}
+
 
 
 #### Request {#UploadProgressListener.OnProgress_Request}
@@ -1175,6 +1233,7 @@ file.</p>
 
 
 ### OnStarted {#UploadProgressListener.OnStarted}
+
 
 
 #### Request {#UploadProgressListener.OnStarted_Request}
@@ -1198,12 +1257,14 @@ file.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Daemon_ConnectToService_Response  {#Daemon_ConnectToService_Response data-text="Daemon_ConnectToService_Response"}
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=187)*
+
 
 
 
@@ -1216,12 +1277,14 @@ file.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Daemon_GetRemoteControl_Response  {#Daemon_GetRemoteControl_Response data-text="Daemon_GetRemoteControl_Response"}
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=83)*
+
 
 
 
@@ -1234,19 +1297,22 @@ file.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Daemon_GetSshAddress_Response.ip">
             <td><code>ip</code></td>
             <td>
                 <code><a class='link' href='#TargetAddrInfo'>TargetAddrInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Daemon_GetTarget_Response  {#Daemon_GetTarget_Response data-text="Daemon_GetTarget_Response"}
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=172)*
+
 
 
 
@@ -1259,19 +1325,22 @@ file.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Daemon_RemoveTarget_Response.removed">
             <td><code>removed</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Daemon_StreamDiagnostics_Response  {#Daemon_StreamDiagnostics_Response data-text="Daemon_StreamDiagnostics_Response"}
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=159)*
+
 
 
 
@@ -1284,12 +1353,14 @@ file.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Fastboot_Erase_Response  {#Fastboot_Erase_Response data-text="Fastboot_Erase_Response"}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=54)*
+
 
 
 
@@ -1302,6 +1373,7 @@ file.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -1311,19 +1383,22 @@ file.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Fastboot_GetVar_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Fastboot_Oem_Response  {#Fastboot_Oem_Response data-text="Fastboot_Oem_Response"}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=69)*
+
 
 
 
@@ -1336,12 +1411,14 @@ file.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Fastboot_RebootBootloader_Response  {#Fastboot_RebootBootloader_Response data-text="Fastboot_RebootBootloader_Response"}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=58)*
+
 
 
 
@@ -1354,12 +1431,14 @@ file.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Fastboot_SetActive_Response  {#Fastboot_SetActive_Response data-text="Fastboot_SetActive_Response"}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=66)*
+
 
 
 
@@ -1372,6 +1451,7 @@ file.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -1381,26 +1461,30 @@ file.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RepositoryConfig.name">
             <td><code>name</code></td>
             <td>
                 <code>string[255]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="RepositoryConfig.spec">
             <td><code>spec</code></td>
             <td>
                 <code><a class='link' href='#RepositorySpec'>RepositorySpec</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### RepositoryRegistry_AddRepository_Response  {#RepositoryRegistry_AddRepository_Response data-text="RepositoryRegistry_AddRepository_Response"}
 *Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=37)*
+
 
 
 
@@ -1413,12 +1497,14 @@ file.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### RepositoryRegistry_ListPackages_Response  {#RepositoryRegistry_ListPackages_Response data-text="RepositoryRegistry_ListPackages_Response"}
 *Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=74)*
+
 
 
 
@@ -1431,12 +1517,14 @@ file.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### TargetControl_Reboot_Response  {#TargetControl_Reboot_Response data-text="TargetControl_Reboot_Response"}
 *Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=88)*
+
 
 
 
@@ -1449,20 +1537,23 @@ file.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetIp.ip">
             <td><code>ip</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TargetIp.scope_id">
             <td><code>scope_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1472,27 +1563,31 @@ file.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetIpPort.ip">
             <td><code>ip</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TargetIpPort.scope_id">
             <td><code>scope_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TargetIpPort.port">
             <td><code>port</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1502,12 +1597,14 @@ file.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Tracing_StopRecording_Response  {#Tracing_StopRecording_Response data-text="Tracing_StopRecording_Response"}
 *Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=59)*
+
 
 
 
@@ -1526,28 +1623,34 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DaemonError.TARGET_CACHE_ERROR">
             <td><code>TARGET_CACHE_ERROR</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DaemonError.TARGET_STATE_ERROR">
             <td><code>TARGET_STATE_ERROR</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DaemonError.RCS_CONNECTION_ERROR">
             <td><code>RCS_CONNECTION_ERROR</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DaemonError.TIMEOUT">
             <td><code>TIMEOUT</code></td>
             <td><code>4</code></td>
             <td><p>A generic timeout error.</p>
+
 </td>
         </tr><tr id="DaemonError.TARGET_CACHE_EMPTY">
             <td><code>TARGET_CACHE_EMPTY</code></td>
             <td><code>5</code></td>
             <td><p>When querying for a target, the cache was empty.</p>
+
 </td>
         </tr><tr id="DaemonError.TARGET_AMBIGUOUS">
             <td><code>TARGET_AMBIGUOUS</code></td>
@@ -1555,32 +1658,38 @@ Type: <code>uint32</code>
             <td><p>When querying for a target (specified or not), there were
 too many matches to be clear on which target was the intent
 of the query.</p>
+
 </td>
         </tr><tr id="DaemonError.TARGET_NOT_FOUND">
             <td><code>TARGET_NOT_FOUND</code></td>
             <td><code>7</code></td>
             <td><p>When querying for a target, no matches were found.</p>
+
 </td>
         </tr><tr id="DaemonError.TARGET_IN_FASTBOOT">
             <td><code>TARGET_IN_FASTBOOT</code></td>
             <td><code>8</code></td>
             <td><p>When attempting to connect to RCS on a Fastboot device.</p>
+
 </td>
         </tr><tr id="DaemonError.NON_FASTBOOT_DEVICE">
             <td><code>NON_FASTBOOT_DEVICE</code></td>
             <td><code>9</code></td>
             <td><p>Fastboot device expected.</p>
+
 </td>
         </tr><tr id="DaemonError.SERVICE_NOT_FOUND">
             <td><code>SERVICE_NOT_FOUND</code></td>
             <td><code>10</code></td>
             <td><p>When attempting to connect to a service that does not exist on the
 daemon.</p>
+
 </td>
         </tr><tr id="DaemonError.SERVICE_OPEN_ERROR">
             <td><code>SERVICE_OPEN_ERROR</code></td>
             <td><code>11</code></td>
             <td><p>An error was encountered when attempting to open a service stream.</p>
+
 </td>
         </tr><tr id="DaemonError.BAD_SERVICE_REGISTER_STATE">
             <td><code>BAD_SERVICE_REGISTER_STATE</code></td>
@@ -1589,11 +1698,13 @@ daemon.</p>
 state internally. This is primarily caused by trying to open a service
 while the daaemon is actively shutting down, and should be extremely
 rare.</p>
+
 </td>
         </tr><tr id="DaemonError.TARGET_IN_ZEDBOOT">
             <td><code>TARGET_IN_ZEDBOOT</code></td>
             <td><code>13</code></td>
             <td><p>When attempting to connect to RCS on a Fastboot device.</p>
+
 </td>
         </tr></table>
 
@@ -1604,31 +1715,38 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DiagnosticsStreamError.GENERIC_ERROR">
             <td><code>GENERIC_ERROR</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DiagnosticsStreamError.MISSING_PARAMETER">
             <td><code>MISSING_PARAMETER</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DiagnosticsStreamError.TARGET_MATCH_FAILED">
             <td><code>TARGET_MATCH_FAILED</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DiagnosticsStreamError.NO_MATCHING_TARGETS">
             <td><code>NO_MATCHING_TARGETS</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DiagnosticsStreamError.NO_STREAM_FOR_TARGET">
             <td><code>NO_STREAM_FOR_TARGET</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DiagnosticsStreamError.NO_MATCHING_OFFLINE_TARGETS">
             <td><code>NO_MATCHING_OFFLINE_TARGETS</code></td>
             <td><code>6</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### FastbootError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FastbootError}
@@ -1638,31 +1756,38 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FastbootError.PROTOCOL_ERROR">
             <td><code>PROTOCOL_ERROR</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FastbootError.COMMUNICATION_ERROR">
             <td><code>COMMUNICATION_ERROR</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FastbootError.REDISCOVERED_ERROR">
             <td><code>REDISCOVERED_ERROR</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FastbootError.TARGET_ERROR">
             <td><code>TARGET_ERROR</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td><p><b>DEPRECATED </b></p>
+</td>
         </tr><tr id="FastbootError.NON_FASTBOOT_DEVICE">
             <td><code>NON_FASTBOOT_DEVICE</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td><p><b>DEPRECATED </b></p>
+</td>
         </tr><tr id="FastbootError.REBOOT_FAILED">
             <td><code>REBOOT_FAILED</code></td>
             <td><code>6</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### RecordingError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RecordingError}
@@ -1674,21 +1799,25 @@ Type: <code>uint32</code>
 trace recording errors).</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RecordingError.TARGET_PROXY_OPEN">
             <td><code>TARGET_PROXY_OPEN</code></td>
             <td><code>0</code></td>
             <td><p>Error encountered when opening the proxy to the target.</p>
+
 </td>
         </tr><tr id="RecordingError.RECORDING_START">
             <td><code>RECORDING_START</code></td>
             <td><code>1</code></td>
             <td><p>This is a general error when starting a trace.</p>
+
 </td>
         </tr><tr id="RecordingError.RECORDING_ALREADY_STARTED">
             <td><code>RECORDING_ALREADY_STARTED</code></td>
             <td><code>2</code></td>
             <td><p>An error encountered if a trace recording has already been started.</p>
+
 </td>
         </tr><tr id="RecordingError.RECORDING_STOP">
             <td><code>RECORDING_STOP</code></td>
@@ -1696,6 +1825,7 @@ trace recording errors).</p>
             <td><p>An error encountered when attempting to stop a trace. This causes an
 immediate termination of the client channel, so the user should not
 attempt to run <code>StopRecording</code> again.</p>
+
 </td>
         </tr></table>
 
@@ -1707,19 +1837,23 @@ Type: <code>uint32</code>
 <p>Current known state of the remote control</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RemoteControlState.UP">
             <td><code>UP</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RemoteControlState.DOWN">
             <td><code>DOWN</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RemoteControlState.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### RepositoryError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RepositoryError}
@@ -1729,16 +1863,19 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RepositoryError.MISSING_REPOSITORY_NAME">
             <td><code>MISSING_REPOSITORY_NAME</code></td>
             <td><code>1</code></td>
             <td><p>Repository &quot;name&quot; is missing in an API where it is required.</p>
+
 </td>
         </tr><tr id="RepositoryError.NO_MATCHING_REPOSITORY">
             <td><code>NO_MATCHING_REPOSITORY</code></td>
             <td><code>2</code></td>
             <td><p>No repository matches the provided name.</p>
+
 </td>
         </tr><tr id="RepositoryError.TARGET_COMMUNICATION_FAILURE">
             <td><code>TARGET_COMMUNICATION_FAILURE</code></td>
@@ -1748,41 +1885,49 @@ the target does not exist, is down or unreachable, or that there was an
 error communicating with a proxy on target.
 TODO(fxbug.dev/77904) make this more specific when we have more specific
 errors from the underlying API.</p>
+
 </td>
         </tr><tr id="RepositoryError.REPOSITORY_MANAGER_ERROR">
             <td><code>REPOSITORY_MANAGER_ERROR</code></td>
             <td><code>4</code></td>
             <td><p>There was an error from the fuchsia.pkg.RepositoryRegistry.</p>
+
 </td>
         </tr><tr id="RepositoryError.REWRITE_ENGINE_ERROR">
             <td><code>REWRITE_ENGINE_ERROR</code></td>
             <td><code>5</code></td>
             <td><p>There was a error from fuchsia.pkg.rewrite.Engine.</p>
+
 </td>
         </tr><tr id="RepositoryError.UNKNOWN_REPOSITORY_SPEC">
             <td><code>UNKNOWN_REPOSITORY_SPEC</code></td>
             <td><code>6</code></td>
             <td><p>Unknown repository spec type.</p>
+
 </td>
         </tr><tr id="RepositoryError.MISSING_REPOSITORY_SPEC_FIELD">
             <td><code>MISSING_REPOSITORY_SPEC_FIELD</code></td>
             <td><code>7</code></td>
             <td><p>Repository spec is missing a required field.</p>
+
 </td>
         </tr><tr id="RepositoryError.IO_ERROR">
             <td><code>IO_ERROR</code></td>
             <td><code>8</code></td>
             <td><p>Some unspecified error occurred during I/O.</p>
+
 </td>
         </tr><tr id="RepositoryError.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>9</code></td>
             <td><p>Some unspecified internal error occurred.</p>
+
 </td>
         </tr><tr id="RepositoryError.EXPIRED_REPOSITORY_METADATA">
             <td><code>EXPIRED_REPOSITORY_METADATA</code></td>
             <td><code>10</code></td>
             <td><p>Repository metadata is expired.</p>
+
 </td>
         </tr></table>
 
@@ -1794,18 +1939,21 @@ Type: <code>uint32</code>
 <p>Where the repository storage is written to.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RepositoryStorageType.EPHEMERAL">
             <td><code>EPHEMERAL</code></td>
             <td><code>1</code></td>
             <td><p>Ephemeral, or in-memory storage. This repository metadata will be lost
 when the process or device is restarted. The default type.</p>
+
 </td>
         </tr><tr id="RepositoryStorageType.PERSISTENT">
             <td><code>PERSISTENT</code></td>
             <td><code>2</code></td>
             <td><p>Persistent, where the repository metadata is written to mutable storage
 and is available after a reboot.</p>
+
 </td>
         </tr></table>
 
@@ -1816,23 +1964,28 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StreamMode.SNAPSHOT_ALL">
             <td><code>SNAPSHOT_ALL</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StreamMode.SNAPSHOT_RECENT_THEN_SUBSCRIBE">
             <td><code>SNAPSHOT_RECENT_THEN_SUBSCRIBE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StreamMode.SNAPSHOT_ALL_THEN_SUBSCRIBE">
             <td><code>SNAPSHOT_ALL_THEN_SUBSCRIBE</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StreamMode.SUBSCRIBE">
             <td><code>SUBSCRIBE</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TargetRebootError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TargetRebootError}
@@ -1842,26 +1995,31 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TargetRebootError.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TargetRebootError.FASTBOOT_TO_RECOVERY">
             <td><code>FASTBOOT_TO_RECOVERY</code></td>
             <td><code>2</code></td>
             <td><p>Cannot reboot from fastboot to recovery.</p>
+
 </td>
         </tr><tr id="TargetRebootError.TARGET_COMMUNICATION">
             <td><code>TARGET_COMMUNICATION</code></td>
             <td><code>3</code></td>
             <td><p>There was an Overnet communication issue with the target.</p>
+
 </td>
         </tr><tr id="TargetRebootError.FASTBOOT_COMMUNICATION">
             <td><code>FASTBOOT_COMMUNICATION</code></td>
             <td><code>4</code></td>
             <td><p>There was a Fastboot protocol communication issue with the
 target.</p>
+
 </td>
         </tr></table>
 
@@ -1872,19 +2030,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TargetRebootState.PRODUCT">
             <td><code>PRODUCT</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TargetRebootState.BOOTLOADER">
             <td><code>BOOTLOADER</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TargetRebootState.RECOVERY">
             <td><code>RECOVERY</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TargetState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TargetState}
@@ -1894,27 +2056,33 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TargetState.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TargetState.DISCONNECTED">
             <td><code>DISCONNECTED</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TargetState.PRODUCT">
             <td><code>PRODUCT</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TargetState.FASTBOOT">
             <td><code>FASTBOOT</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TargetState.ZEDBOOT">
             <td><code>ZEDBOOT</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TargetType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TargetType}
@@ -1924,11 +2092,13 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TargetType.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1942,6 +2112,7 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="DaemonDiagnosticsStreamParameters.stream_mode">
@@ -1950,14 +2121,16 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#StreamMode'>StreamMode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DaemonDiagnosticsStreamParameters.min_target_timestamp_nanos">
             <td>2</td>
             <td><code>min_target_timestamp_nanos</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### FileSystemRepositorySpec  {#FileSystemRepositorySpec data-text="FileSystemRepositorySpec"}
@@ -1966,6 +2139,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=20)*
 
 <p>[FileSystemRepositorySpec] describes a TUF repository found on the local filesystem.</p>
+
 
 
 <table>
@@ -1977,6 +2151,7 @@ Type: <code>uint32</code>
                 <code>string[4095]</code>
             </td>
             <td><p>File system path to the location of the repository.</p>
+
 </td>
         </tr></table>
 
@@ -1988,6 +2163,7 @@ Type: <code>uint32</code>
 <p>Contains information about the socket bound during mDNS setup.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="MdnsBindEvent.port">
@@ -1996,13 +2172,15 @@ Type: <code>uint32</code>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### PackageEntry  {#PackageEntry data-text="PackageEntry"}
 
 
 *Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=105)*
+
 
 
 
@@ -2014,7 +2192,8 @@ Type: <code>uint32</code>
             <td>
                 <code>string[4095]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### PmRepositorySpec  {#PmRepositorySpec data-text="PmRepositorySpec"}
@@ -2023,6 +2202,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=26)*
 
 <p>[PmRepositorySpec] describes a TUF repository created by pm found on the local filesystem.</p>
+
 
 
 <table>
@@ -2034,6 +2214,7 @@ Type: <code>uint32</code>
                 <code>string[4095]</code>
             </td>
             <td><p>File system path to the location of the pm repository.</p>
+
 </td>
         </tr></table>
 
@@ -2041,6 +2222,7 @@ Type: <code>uint32</code>
 
 
 *Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=113)*
+
 
 
 
@@ -2053,6 +2235,7 @@ Type: <code>uint32</code>
                 <code>string[2048]</code>
             </td>
             <td><p>Package name</p>
+
 </td>
         </tr><tr id="RepositoryPackage.hash">
             <td>2</td>
@@ -2061,6 +2244,7 @@ Type: <code>uint32</code>
                 <code>string[2048]</code>
             </td>
             <td><p>Package's merkle hash</p>
+
 </td>
         </tr><tr id="RepositoryPackage.size">
             <td>3</td>
@@ -2069,6 +2253,7 @@ Type: <code>uint32</code>
                 <code>uint64</code>
             </td>
             <td><p>Size in bytes of all blobs in this package.</p>
+
 </td>
         </tr><tr id="RepositoryPackage.modified">
             <td>4</td>
@@ -2078,6 +2263,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>Last modification timestamp (seconds since UNIX epoch). May be null depending on repository
 source.</p>
+
 </td>
         </tr><tr id="RepositoryPackage.entries">
             <td>5</td>
@@ -2086,6 +2272,7 @@ source.</p>
                 <code>vector&lt;<a class='link' href='#PackageEntry'>PackageEntry</a>&gt;</code>
             </td>
             <td><p>List of blobs in this package: currently, this is only components.</p>
+
 </td>
         </tr></table>
 
@@ -2093,6 +2280,7 @@ source.</p>
 
 
 *Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=127)*
+
 
 
 
@@ -2105,6 +2293,7 @@ source.</p>
                 <code>string[255]</code>
             </td>
             <td><p>The configured name of the repository</p>
+
 </td>
         </tr><tr id="RepositoryTarget.target_identifier">
             <td>2</td>
@@ -2113,6 +2302,7 @@ source.</p>
                 <code>string[255]</code>
             </td>
             <td><p>The target on which to configure this repository</p>
+
 </td>
         </tr><tr id="RepositoryTarget.aliases">
             <td>3</td>
@@ -2122,6 +2312,7 @@ source.</p>
             </td>
             <td><p>An optional list of hostnames. A rewrite rule will be added
 for each hostname in this list to resolve to this repository.</p>
+
 </td>
         </tr><tr id="RepositoryTarget.storage_type">
             <td>4</td>
@@ -2131,6 +2322,7 @@ for each hostname in this list to resolve to this repository.</p>
             </td>
             <td><p>Controls how repository metadata is persisted across reboots. Optional, if absent presumed
 to be EPHEMERAL.</p>
+
 </td>
         </tr></table>
 
@@ -2138,6 +2330,7 @@ to be EPHEMERAL.</p>
 
 
 *Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=47)*
+
 
 
 
@@ -2149,63 +2342,72 @@ to be EPHEMERAL.</p>
             <td>
                 <code>string[255]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Target.addresses">
             <td>2</td>
             <td><code>addresses</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#TargetAddrInfo'>TargetAddrInfo</a>&gt;[256]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Target.age_ms">
             <td>3</td>
             <td><code>age_ms</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Target.rcs_state">
             <td>4</td>
             <td><code>rcs_state</code></td>
             <td>
                 <code><a class='link' href='#RemoteControlState'>RemoteControlState</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Target.target_type">
             <td>5</td>
             <td><code>target_type</code></td>
             <td>
                 <code><a class='link' href='#TargetType'>TargetType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Target.target_state">
             <td>6</td>
             <td><code>target_state</code></td>
             <td>
                 <code><a class='link' href='#TargetState'>TargetState</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Target.product_config">
             <td>7</td>
             <td><code>product_config</code></td>
             <td>
                 <code>string[100]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Target.board_config">
             <td>8</td>
             <td><code>board_config</code></td>
             <td>
                 <code>string[100]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Target.serial_number">
             <td>9</td>
             <td><code>serial_number</code></td>
             <td>
                 <code>string[256]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Target.ssh_address">
             <td>10</td>
             <td><code>ssh_address</code></td>
@@ -2215,6 +2417,7 @@ to be EPHEMERAL.</p>
             <td><p>ssh_address is the preferred address to use to connect to the
 device over SSH, and will include a port number if a custom SSH
 port number has been set.</p>
+
 </td>
         </tr></table>
 
@@ -2224,6 +2427,7 @@ port number has been set.</p>
 *Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=32)*
 
 <p>Covers how a trace will be run when invoking <code>StartRecording</code>.</p>
+
 
 
 <table>
@@ -2240,6 +2444,7 @@ runtime terminating likely a few dozen milliseconds longer.</p>
 <p>If this is not set, a trace will run indefinitely and must be stopped
 using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 <code>ffx daemon stop</code> or by using the Deamon proxy itself.</p>
+
 </td>
         </tr></table>
 
@@ -2247,6 +2452,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 *Defined in [fuchsia.developer.bridge/version.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/version.fidl;l=9)*
+
 
 
 
@@ -2258,21 +2464,24 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
                 <code>string[40]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="VersionInfo.commit_timestamp">
             <td>2</td>
             <td><code>commit_timestamp</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="VersionInfo.build_version">
             <td>3</td>
             <td><code>build_version</code></td>
             <td>
                 <code>string[100]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -2283,23 +2492,27 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=126)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Daemon_AddTarget_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Daemon_AddTarget_Response'>Daemon_AddTarget_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Daemon_AddTarget_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Daemon_ConnectToService_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_ConnectToService_Result data-text="Daemon_ConnectToService_Result"}
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=187)*
+
 
 
 <table>
@@ -2308,17 +2521,20 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
                 <code><a class='link' href='#Daemon_ConnectToService_Response'>Daemon_ConnectToService_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Daemon_ConnectToService_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Daemon_GetFastboot_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_GetFastboot_Result data-text="Daemon_GetFastboot_Result"}
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=96)*
+
 
 
 <table>
@@ -2327,17 +2543,20 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
                 <code><a class='link' href='#Daemon_GetFastboot_Response'>Daemon_GetFastboot_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Daemon_GetFastboot_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Daemon_GetRemoteControl_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_GetRemoteControl_Result data-text="Daemon_GetRemoteControl_Result"}
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=83)*
+
 
 
 <table>
@@ -2346,17 +2565,20 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
                 <code><a class='link' href='#Daemon_GetRemoteControl_Response'>Daemon_GetRemoteControl_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Daemon_GetRemoteControl_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Daemon_GetSshAddress_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_GetSshAddress_Result data-text="Daemon_GetSshAddress_Result"}
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=114)*
+
 
 
 <table>
@@ -2365,17 +2587,20 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
                 <code><a class='link' href='#Daemon_GetSshAddress_Response'>Daemon_GetSshAddress_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Daemon_GetSshAddress_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Daemon_GetTarget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_GetTarget_Result data-text="Daemon_GetTarget_Result"}
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=172)*
+
 
 
 <table>
@@ -2384,17 +2609,20 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
                 <code><a class='link' href='#Daemon_GetTarget_Response'>Daemon_GetTarget_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Daemon_GetTarget_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Daemon_RemoveTarget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_RemoveTarget_Result data-text="Daemon_RemoveTarget_Result"}
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=133)*
+
 
 
 <table>
@@ -2403,17 +2631,20 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
                 <code><a class='link' href='#Daemon_RemoveTarget_Response'>Daemon_RemoveTarget_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Daemon_RemoveTarget_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Daemon_StreamDiagnostics_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_StreamDiagnostics_Result data-text="Daemon_StreamDiagnostics_Result"}
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=159)*
+
 
 
 <table>
@@ -2422,17 +2653,20 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
                 <code><a class='link' href='#Daemon_StreamDiagnostics_Response'>Daemon_StreamDiagnostics_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Daemon_StreamDiagnostics_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DiagnosticsStreamError'>DiagnosticsStreamError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Fastboot_ContinueBoot_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Fastboot_ContinueBoot_Result data-text="Fastboot_ContinueBoot_Result"}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=59)*
+
 
 
 <table>
@@ -2441,17 +2675,20 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
                 <code><a class='link' href='#Fastboot_ContinueBoot_Response'>Fastboot_ContinueBoot_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Fastboot_ContinueBoot_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Fastboot_Erase_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Fastboot_Erase_Result data-text="Fastboot_Erase_Result"}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=54)*
+
 
 
 <table>
@@ -2460,17 +2697,20 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
                 <code><a class='link' href='#Fastboot_Erase_Response'>Fastboot_Erase_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Fastboot_Erase_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Fastboot_Flash_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Fastboot_Flash_Result data-text="Fastboot_Flash_Result"}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=51)*
+
 
 
 <table>
@@ -2479,17 +2719,20 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
                 <code><a class='link' href='#Fastboot_Flash_Response'>Fastboot_Flash_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Fastboot_Flash_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Fastboot_GetVar_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Fastboot_GetVar_Result data-text="Fastboot_GetVar_Result"}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=44)*
+
 
 
 <table>
@@ -2498,17 +2741,20 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
                 <code><a class='link' href='#Fastboot_GetVar_Response'>Fastboot_GetVar_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Fastboot_GetVar_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Fastboot_Oem_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Fastboot_Oem_Result data-text="Fastboot_Oem_Result"}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=69)*
+
 
 
 <table>
@@ -2517,17 +2763,20 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
                 <code><a class='link' href='#Fastboot_Oem_Response'>Fastboot_Oem_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Fastboot_Oem_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Fastboot_Prepare_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Fastboot_Prepare_Result data-text="Fastboot_Prepare_Result"}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=41)*
+
 
 
 <table>
@@ -2536,17 +2785,20 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
                 <code><a class='link' href='#Fastboot_Prepare_Response'>Fastboot_Prepare_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Fastboot_Prepare_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Fastboot_RebootBootloader_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Fastboot_RebootBootloader_Result data-text="Fastboot_RebootBootloader_Result"}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=58)*
+
 
 
 <table>
@@ -2555,17 +2807,20 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
                 <code><a class='link' href='#Fastboot_RebootBootloader_Response'>Fastboot_RebootBootloader_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Fastboot_RebootBootloader_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Fastboot_Reboot_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Fastboot_Reboot_Result data-text="Fastboot_Reboot_Result"}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=55)*
+
 
 
 <table>
@@ -2574,17 +2829,20 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
                 <code><a class='link' href='#Fastboot_Reboot_Response'>Fastboot_Reboot_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Fastboot_Reboot_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Fastboot_SetActive_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Fastboot_SetActive_Result data-text="Fastboot_SetActive_Result"}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=66)*
+
 
 
 <table>
@@ -2593,17 +2851,20 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
                 <code><a class='link' href='#Fastboot_SetActive_Response'>Fastboot_SetActive_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Fastboot_SetActive_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Fastboot_Stage_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Fastboot_Stage_Result data-text="Fastboot_Stage_Result"}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=63)*
+
 
 
 <table>
@@ -2612,17 +2873,20 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
                 <code><a class='link' href='#Fastboot_Stage_Response'>Fastboot_Stage_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Fastboot_Stage_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### MdnsEventType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#MdnsEventType data-text="MdnsEventType"}
 *Defined in [fuchsia.developer.bridge/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/mdns.fidl;l=17)*
+
 
 
 <table>
@@ -2634,6 +2898,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td><p>Sent to subscribers when a new target is found on the network. This
 is only propagated when the target is either seen for the first time,
 or if the target has previously expired.</p>
+
 </td>
         </tr><tr id="MdnsEventType.target_rediscovered">
             <td><code>target_rediscovered</code></td>
@@ -2643,6 +2908,7 @@ or if the target has previously expired.</p>
             <td><p>Sent to subscribers when a target has been discovered after having
 alreaady been stored in the cache. This can often be treated the same
 as <code>target_found</code>.</p>
+
 </td>
         </tr><tr id="MdnsEventType.target_expired">
             <td><code>target_expired</code></td>
@@ -2652,6 +2918,7 @@ as <code>target_found</code>.</p>
             <td><p>Sent to subscribers when a target has expired (the target has not been
 rediscovered after the TTL has been reached). The target can be
 rediscovered later. If this happens a <code>target_found</code> event will be sent.</p>
+
 </td>
         </tr><tr id="MdnsEventType.socket_bound">
             <td><code>socket_bound</code></td>
@@ -2660,11 +2927,13 @@ rediscovered later. If this happens a <code>target_found</code> event will be se
             </td>
             <td><p>An event propagated when the multicast listener is bound. Primarily
 for testing.</p>
+
 </td>
         </tr></table>
 
 ### RepositoryRegistry_AddRepository_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RepositoryRegistry_AddRepository_Result data-text="RepositoryRegistry_AddRepository_Result"}
 *Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=37)*
+
 
 
 <table>
@@ -2673,17 +2942,20 @@ for testing.</p>
             <td>
                 <code><a class='link' href='#RepositoryRegistry_AddRepository_Response'>RepositoryRegistry_AddRepository_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RepositoryRegistry_AddRepository_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RepositoryError'>RepositoryError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### RepositoryRegistry_DeregisterTarget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RepositoryRegistry_DeregisterTarget_Result data-text="RepositoryRegistry_DeregisterTarget_Result"}
 *Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=65)*
+
 
 
 <table>
@@ -2692,17 +2964,20 @@ for testing.</p>
             <td>
                 <code><a class='link' href='#RepositoryRegistry_DeregisterTarget_Response'>RepositoryRegistry_DeregisterTarget_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RepositoryRegistry_DeregisterTarget_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RepositoryError'>RepositoryError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### RepositoryRegistry_ListPackages_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RepositoryRegistry_ListPackages_Result data-text="RepositoryRegistry_ListPackages_Result"}
 *Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=74)*
+
 
 
 <table>
@@ -2711,17 +2986,20 @@ for testing.</p>
             <td>
                 <code><a class='link' href='#RepositoryRegistry_ListPackages_Response'>RepositoryRegistry_ListPackages_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RepositoryRegistry_ListPackages_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RepositoryError'>RepositoryError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### RepositoryRegistry_RegisterTarget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RepositoryRegistry_RegisterTarget_Result data-text="RepositoryRegistry_RegisterTarget_Result"}
 *Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=56)*
+
 
 
 <table>
@@ -2730,13 +3008,15 @@ for testing.</p>
             <td>
                 <code><a class='link' href='#RepositoryRegistry_RegisterTarget_Response'>RepositoryRegistry_RegisterTarget_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RepositoryRegistry_RegisterTarget_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RepositoryError'>RepositoryError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### RepositorySpec [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RepositorySpec data-text="RepositorySpec"}
@@ -2744,23 +3024,27 @@ for testing.</p>
 
 <p>Describes all the possible repositories that could be managed by this service.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositorySpec.file_system">
             <td><code>file_system</code></td>
             <td>
                 <code><a class='link' href='#FileSystemRepositorySpec'>FileSystemRepositorySpec</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RepositorySpec.pm">
             <td><code>pm</code></td>
             <td>
                 <code><a class='link' href='#PmRepositorySpec'>PmRepositorySpec</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TargetAddrInfo [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetAddrInfo data-text="TargetAddrInfo"}
 *Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=21)*
+
 
 
 <table>
@@ -2769,17 +3053,20 @@ for testing.</p>
             <td>
                 <code><a class='link' href='#TargetIp'>TargetIp</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TargetAddrInfo.ip_port">
             <td><code>ip_port</code></td>
             <td>
                 <code><a class='link' href='#TargetIpPort'>TargetIpPort</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TargetControl_Reboot_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetControl_Reboot_Result data-text="TargetControl_Reboot_Result"}
 *Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=88)*
+
 
 
 <table>
@@ -2788,17 +3075,20 @@ for testing.</p>
             <td>
                 <code><a class='link' href='#TargetControl_Reboot_Response'>TargetControl_Reboot_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TargetControl_Reboot_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TargetRebootError'>TargetRebootError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Tracing_StartRecording_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Tracing_StartRecording_Result data-text="Tracing_StartRecording_Result"}
 *Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=53)*
+
 
 
 <table>
@@ -2807,17 +3097,20 @@ for testing.</p>
             <td>
                 <code><a class='link' href='#Tracing_StartRecording_Response'>Tracing_StartRecording_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Tracing_StartRecording_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RecordingError'>RecordingError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Tracing_StopRecording_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Tracing_StopRecording_Result data-text="Tracing_StopRecording_Result"}
 *Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=59)*
+
 
 
 <table>
@@ -2826,13 +3119,15 @@ for testing.</p>
             <td>
                 <code><a class='link' href='#Tracing_StopRecording_Response'>Tracing_StopRecording_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Tracing_StopRecording_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RecordingError'>RecordingError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -2846,11 +3141,13 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ListFields.COMPONENTS">
             <td>COMPONENTS</td>
             <td>1</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -2864,7 +3161,8 @@ Type: <code>uint32</code>
                     <code>32</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_BUILD_VERSION_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/version.fidl;l=7">MAX_BUILD_VERSION_LENGTH</a></td>
@@ -2872,7 +3170,8 @@ Type: <code>uint32</code>
                     <code>100</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_GIT_COMMIT_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/version.fidl;l=6">MAX_GIT_COMMIT_LENGTH</a></td>
@@ -2880,7 +3179,8 @@ Type: <code>uint32</code>
                     <code>40</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_NAME">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=8">MAX_NAME</a></td>
@@ -2888,7 +3188,8 @@ Type: <code>uint32</code>
                     <code>255</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_PATH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=9">MAX_PATH</a></td>
@@ -2896,7 +3197,8 @@ Type: <code>uint32</code>
                     <code>4095</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_REPOS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=10">MAX_REPOS</a></td>
@@ -2904,7 +3206,8 @@ Type: <code>uint32</code>
                     <code>512</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_SERVICE_NAME_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=9">MAX_SERVICE_NAME_SIZE</a></td>
@@ -2912,7 +3215,8 @@ Type: <code>uint32</code>
                     <code>255</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

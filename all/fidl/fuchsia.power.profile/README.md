@@ -5,12 +5,14 @@
 # fuchsia.power.profile
 
 
+
 ## **PROTOCOLS**
 
 ## Watcher {#Watcher}
 *Defined in [fuchsia.power.profile/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.profile/profile.fidl;l=24)*
 
 <p>Protocol for observing changes to the system power profile.</p>
+
 
 ### Watch {#Watcher.Watch}
 
@@ -20,6 +22,7 @@ profile, while subsequent calls will only return a new <code>profile</code> as t
 changes. This follows the
 <a href="https://fuchsia.dev/fuchsia-src/concepts/api/fidl#hanging-get">hanging get</a> pattern. Any
 errors are considered fatal and will result in the channel being closed.</p>
+
 
 #### Request {#Watcher.Watch_Request}
 <table>
@@ -53,12 +56,14 @@ Type: <code>uint32</code>
 <p>System power profiles that may be returned by [Watcher.Watch].</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Profile.IDLE">
             <td><code>IDLE</code></td>
             <td><code>1</code></td>
             <td><p>There is no active work in the system. On a system that supports it, the device may be put
 into a lower-power or suspended state at any time.</p>
+
 </td>
         </tr><tr id="Profile.BACKGROUND_ACTIVE">
             <td><code>BACKGROUND_ACTIVE</code></td>
@@ -66,12 +71,14 @@ into a lower-power or suspended state at any time.</p>
             <td><p>Some background activity is occurring that should prevent the system from dropping into a
 non-running or suspended state (example: downloading an OTA, performing a backup, or
 CPU-based hotword monitoring).</p>
+
 </td>
         </tr><tr id="Profile.USER_ACTIVE">
             <td><code>USER_ACTIVE</code></td>
             <td><code>3</code></td>
             <td><p>The device is providing some user-visible experience such as running an app in the
 foreground or streaming audio, or has recently received interaction from a user.</p>
+
 </td>
         </tr></table>
 

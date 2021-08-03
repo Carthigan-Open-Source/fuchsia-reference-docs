@@ -5,6 +5,7 @@
 # banjo.examples.interface
 
 
+
 ## **PROTOCOLS**
 
 ## Baker {#Baker}
@@ -12,9 +13,11 @@
 
 <p>Protocol for a baker who outsources all of it's baking duties to others.</p>
 
+
 ### DeRegister {#Baker.DeRegister}
 
 <p>De-registers a cookie maker device when it's no longer available.</p>
+
 
 #### Request {#Baker.DeRegister_Request}
 <table>
@@ -30,6 +33,7 @@
 ### Register {#Baker.Register}
 
 <p>Registers a cookie maker device which the baker can use.</p>
+
 
 #### Request {#Baker.Register_Request}
 <table>
@@ -52,10 +56,12 @@
 
 <p>An interface for a device that's able to create and deliver cookies!</p>
 
+
 ### Bake {#CookieMaker.Bake}
 
 <p>Asynchonously bakes a cookie.
 Must only be called after preping finishes.</p>
+
 
 #### Request {#CookieMaker.Bake_Request}
 <table>
@@ -88,6 +94,7 @@ Must only be called after preping finishes.</p>
 <p>Synchronously deliver a cookie.
 Must be called only after Bake finishes.</p>
 
+
 #### Request {#CookieMaker.Deliver_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -112,6 +119,7 @@ Must be called only after Bake finishes.</p>
 ### Prep {#CookieMaker.Prep}
 
 <p>Asynchonously preps a cookie.</p>
+
 
 #### Request {#CookieMaker.Prep_Request}
 <table>
@@ -150,21 +158,25 @@ Type: <code>uint32</code>
 <p>Types of cookies CookieMaker can prep.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CookieKind.Chocolate">
             <td><code>Chocolate</code></td>
             <td><code>0</code></td>
             <td><p>Universal favorite.</p>
+
 </td>
         </tr><tr id="CookieKind.Gingerbread">
             <td><code>Gingerbread</code></td>
             <td><code>1</code></td>
             <td><p>Holiday favorite.</p>
+
 </td>
         </tr><tr id="CookieKind.Snickerdoodle">
             <td><code>Snickerdoodle</code></td>
             <td><code>2</code></td>
             <td><p>Test-writer's favorite.</p>
+
 </td>
         </tr></table>
 

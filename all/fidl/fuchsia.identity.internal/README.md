@@ -5,6 +5,7 @@
 # fuchsia.identity.internal
 
 
+
 ## **PROTOCOLS**
 
 ## AccountHandlerContext {#AccountHandlerContext}
@@ -15,6 +16,7 @@ an AccountHandler needs to perform its role in the system.</p>
 <p>This service is supplied into the namespace of AccountHandler by the
 component that launches it (i.e. the AccountManager).</p>
 
+
 ### GetOauth {#AccountHandlerContext.GetOauth}
 
 <p>Connects to the <code>Oauth</code> implementation for a particular service provider,
@@ -22,6 +24,7 @@ launching it if necessary.</p>
 <p><code>auth_provider_type</code> An OAuth identity provider matching a configuration
 set in an AuthProviderConfig.auth_provider_type
 <code>oauth</code> The server end of an <code>Oauth</code> channel</p>
+
 
 #### Request {#AccountHandlerContext.GetOauth_Request}
 <table>
@@ -58,6 +61,7 @@ configuration set in an
 AuthProviderConfig.auth_provider_type
 <code>oauth_open_id_connect</code> The server end of an <code>OauthOpenIDConnect</code> channel</p>
 
+
 #### Request {#AccountHandlerContext.GetOauthOpenIdConnect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -93,6 +97,7 @@ configuration set in an
 AuthProviderConfig.auth_provider_type
 <code>open_id_connect</code> The server end of an <code>OpenIDConnect</code> channel</p>
 
+
 #### Request {#AccountHandlerContext.GetOpenIdConnect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -126,6 +131,7 @@ auth mechanism ID, launching the associated Authenticator if necessary.</p>
 <p><code>auth_mechanism_id</code> An identifier matching an authentication mechanism
 configured by the account system.
 <code>storage_unlock_mechanism</code> The server end of an <code>StorageUnlockMechanism</code> channel</p>
+
 
 #### Request {#AccountHandlerContext.GetStorageUnlockAuthMechanism_Request}
 <table>
@@ -220,6 +226,7 @@ persistent on this device, then it is saved to disk.</li>
 terminate.</li>
 </ul>
 
+
 ### CreateAccount {#AccountHandlerControl.CreateAccount}
 
 <p>Creates a completely new Fuchsia account, optionally protecting the
@@ -231,6 +238,7 @@ mechanism will be created for storage
 unlock.</p>
 <p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the <code>Uninitialized</code>
 state.</p>
+
 
 #### Request {#AccountHandlerControl.CreateAccount_Request}
 <table>
@@ -265,6 +273,7 @@ device using <code>PerformAccountTransfer</code>.</p>
 <p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the <code>Initialized</code>
 state.</p>
 
+
 #### Request {#AccountHandlerControl.EncryptAccountData_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -297,6 +306,7 @@ for use.</p>
 <p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the <code>Transferred</code>
 state.</p>
 
+
 #### Request {#AccountHandlerControl.FinalizeAccountTransfer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -324,6 +334,7 @@ authentication on this account
 <code>account</code> The server end of an <code>Account</code> channel</p>
 <p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the <code>Initialized</code>
 state.</p>
+
 
 #### Request {#AccountHandlerControl.GetAccount_Request}
 <table>
@@ -365,6 +376,7 @@ states.</p>
 <p>Fails with FAILED_PRECONDITION if the AccountHandler is not in one of
 <code>Transferred</code> or <code>Initialized</code> states.</p>
 
+
 #### Request {#AccountHandlerControl.GetGlobalIdHash_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -398,6 +410,7 @@ with this account on this device.</p>
 <p>Fails with FAILED_PRECONDITION is the AccountHandler is not in one of
 <code>PendingTransfer</code>, <code>Transferred</code>, or <code>Initialized</code> states.</p>
 
+
 #### Request {#AccountHandlerControl.GetPublicKey_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -419,6 +432,7 @@ with this account on this device.</p>
 <p>Reach the <code>Locked</code> state, closing any open <code>Account</code> and <code>Persona</code> channels for the account.</p>
 <p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the <code>Initialized</code> or
 <code>Locked</code> state.</p>
+
 
 #### Request {#AccountHandlerControl.LockAccount_Request}
 <table>
@@ -450,6 +464,7 @@ using <code>EncryptAccountData</code>.</p>
 <p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the
 <code>PendingTransfer</code> state.</p>
 
+
 #### Request {#AccountHandlerControl.PerformAccountTransfer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -477,6 +492,7 @@ using <code>EncryptAccountData</code>.</p>
 <p>This moves the AccountHandler from the <code>Uninitialized</code> state to the <code>Locked</code> state.</p>
 <p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the <code>Uninitialized</code>
 state.</p>
+
 
 #### Request {#AccountHandlerControl.Preload_Request}
 <table>
@@ -519,6 +535,7 @@ with a call to <code>FinalizeAccountTransfer</code>.</li>
 <p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the <code>Uninitialized</code>
 state.</p>
 
+
 #### Request {#AccountHandlerControl.PrepareForAccountTransfer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -548,6 +565,7 @@ credentials fails. If false, any revocation failure will result
 in an error and the account will remain. In this case, a subset
 of the credentials may have been deleted.</p>
 
+
 #### Request {#AccountHandlerControl.RemoveAccount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -575,6 +593,7 @@ of the credentials may have been deleted.</p>
 receiver responds by closing its handle, the caller may terminate the
 component if it hasn't already exited.</p>
 
+
 #### Request {#AccountHandlerControl.Terminate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -591,6 +610,7 @@ necessary.</p>
 <li>FAILED_PRECONDITION if the AccountHandler is not in the <code>Locked</code> or <code>Initialized</code> state.</li>
 <li>FAILED_AUTH_ATTEMPT if the authentication attempt failed.</li>
 </ul>
+
 
 #### Request {#AccountHandlerControl.UnlockAccount_Request}
 <table>
@@ -617,12 +637,14 @@ necessary.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### AccountHandlerContext_GetOauth_Response  {#AccountHandlerContext_GetOauth_Response data-text="AccountHandlerContext_GetOauth_Response"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=290)*
+
 
 
 
@@ -635,12 +657,14 @@ necessary.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### AccountHandlerContext_GetStorageUnlockAuthMechanism_Response  {#AccountHandlerContext_GetStorageUnlockAuthMechanism_Response data-text="AccountHandlerContext_GetStorageUnlockAuthMechanism_Response"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=325)*
+
 
 
 
@@ -653,6 +677,7 @@ necessary.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -662,19 +687,22 @@ necessary.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountHandlerControl_EncryptAccountData_Response.encrypted_account_data">
             <td><code>encrypted_account_data</code></td>
             <td>
                 <code><a class='link' href='#EncryptedAccountData'>EncryptedAccountData</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### AccountHandlerControl_FinalizeAccountTransfer_Response  {#AccountHandlerControl_FinalizeAccountTransfer_Response data-text="AccountHandlerControl_FinalizeAccountTransfer_Response"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=176)*
+
 
 
 
@@ -687,6 +715,7 @@ necessary.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -696,13 +725,15 @@ necessary.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountHandlerControl_GetGlobalIdHash_Response.id_hash">
             <td><code>id_hash</code></td>
             <td>
                 <code><a class='link' href='#GlobalIdHash'>GlobalIdHash</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -712,19 +743,22 @@ necessary.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountHandlerControl_GetPublicKey_Response.public_key">
             <td><code>public_key</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.kms/'>fuchsia.kms</a>/<a class='link' href='../fuchsia.kms/#PublicKey'>PublicKey</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### AccountHandlerControl_LockAccount_Response  {#AccountHandlerControl_LockAccount_Response data-text="AccountHandlerControl_LockAccount_Response"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=118)*
+
 
 
 
@@ -737,12 +771,14 @@ necessary.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### AccountHandlerControl_Preload_Response  {#AccountHandlerControl_Preload_Response data-text="AccountHandlerControl_Preload_Response"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=104)*
+
 
 
 
@@ -755,6 +791,7 @@ necessary.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -764,12 +801,14 @@ necessary.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### AccountHandlerControl_UnlockAccount_Response  {#AccountHandlerControl_UnlockAccount_Response data-text="AccountHandlerControl_UnlockAccount_Response"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=112)*
+
 
 
 
@@ -791,6 +830,7 @@ necessary.</p>
 <p>Contents of an account, used for serialization during account transfer.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="AccountData.global_id">
@@ -800,6 +840,7 @@ necessary.</p>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#GlobalAccountId'>GlobalAccountId</a></code>
             </td>
             <td><p>A globally unique identifier for the account.</p>
+
 </td>
         </tr></table>
 
@@ -811,23 +852,27 @@ necessary.</p>
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=314)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountHandlerContext_GetOauthOpenIdConnect_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountHandlerContext_GetOauthOpenIdConnect_Response'>AccountHandlerContext_GetOauthOpenIdConnect_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AccountHandlerContext_GetOauthOpenIdConnect_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### AccountHandlerContext_GetOauth_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AccountHandlerContext_GetOauth_Result data-text="AccountHandlerContext_GetOauth_Result"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=290)*
+
 
 
 <table>
@@ -836,17 +881,20 @@ necessary.</p>
             <td>
                 <code><a class='link' href='#AccountHandlerContext_GetOauth_Response'>AccountHandlerContext_GetOauth_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AccountHandlerContext_GetOauth_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### AccountHandlerContext_GetOpenIdConnect_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AccountHandlerContext_GetOpenIdConnect_Result data-text="AccountHandlerContext_GetOpenIdConnect_Result"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=302)*
+
 
 
 <table>
@@ -855,17 +903,20 @@ necessary.</p>
             <td>
                 <code><a class='link' href='#AccountHandlerContext_GetOpenIdConnect_Response'>AccountHandlerContext_GetOpenIdConnect_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AccountHandlerContext_GetOpenIdConnect_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### AccountHandlerContext_GetStorageUnlockAuthMechanism_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AccountHandlerContext_GetStorageUnlockAuthMechanism_Result data-text="AccountHandlerContext_GetStorageUnlockAuthMechanism_Result"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=325)*
+
 
 
 <table>
@@ -874,17 +925,20 @@ necessary.</p>
             <td>
                 <code><a class='link' href='#AccountHandlerContext_GetStorageUnlockAuthMechanism_Response'>AccountHandlerContext_GetStorageUnlockAuthMechanism_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AccountHandlerContext_GetStorageUnlockAuthMechanism_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### AccountHandlerControl_CreateAccount_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AccountHandlerControl_CreateAccount_Result data-text="AccountHandlerControl_CreateAccount_Result"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=96)*
+
 
 
 <table>
@@ -893,17 +947,20 @@ necessary.</p>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_CreateAccount_Response'>AccountHandlerControl_CreateAccount_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AccountHandlerControl_CreateAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### AccountHandlerControl_EncryptAccountData_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AccountHandlerControl_EncryptAccountData_Result data-text="AccountHandlerControl_EncryptAccountData_Result"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=194)*
+
 
 
 <table>
@@ -912,17 +969,20 @@ necessary.</p>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_EncryptAccountData_Response'>AccountHandlerControl_EncryptAccountData_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AccountHandlerControl_EncryptAccountData_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### AccountHandlerControl_FinalizeAccountTransfer_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AccountHandlerControl_FinalizeAccountTransfer_Result data-text="AccountHandlerControl_FinalizeAccountTransfer_Result"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=176)*
+
 
 
 <table>
@@ -931,17 +991,20 @@ necessary.</p>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_FinalizeAccountTransfer_Response'>AccountHandlerControl_FinalizeAccountTransfer_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AccountHandlerControl_FinalizeAccountTransfer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### AccountHandlerControl_GetAccount_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AccountHandlerControl_GetAccount_Result data-text="AccountHandlerControl_GetAccount_Result"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=230)*
+
 
 
 <table>
@@ -950,17 +1013,20 @@ necessary.</p>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_GetAccount_Response'>AccountHandlerControl_GetAccount_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AccountHandlerControl_GetAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### AccountHandlerControl_GetGlobalIdHash_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AccountHandlerControl_GetGlobalIdHash_Result data-text="AccountHandlerControl_GetGlobalIdHash_Result"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=264)*
+
 
 
 <table>
@@ -969,17 +1035,20 @@ necessary.</p>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_GetGlobalIdHash_Response'>AccountHandlerControl_GetGlobalIdHash_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AccountHandlerControl_GetGlobalIdHash_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### AccountHandlerControl_GetPublicKey_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AccountHandlerControl_GetPublicKey_Result data-text="AccountHandlerControl_GetPublicKey_Result"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=243)*
+
 
 
 <table>
@@ -988,17 +1057,20 @@ necessary.</p>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_GetPublicKey_Response'>AccountHandlerControl_GetPublicKey_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AccountHandlerControl_GetPublicKey_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### AccountHandlerControl_LockAccount_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AccountHandlerControl_LockAccount_Result data-text="AccountHandlerControl_LockAccount_Result"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=118)*
+
 
 
 <table>
@@ -1007,17 +1079,20 @@ necessary.</p>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_LockAccount_Response'>AccountHandlerControl_LockAccount_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AccountHandlerControl_LockAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### AccountHandlerControl_PerformAccountTransfer_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AccountHandlerControl_PerformAccountTransfer_Result data-text="AccountHandlerControl_PerformAccountTransfer_Result"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=164)*
+
 
 
 <table>
@@ -1026,17 +1101,20 @@ necessary.</p>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_PerformAccountTransfer_Response'>AccountHandlerControl_PerformAccountTransfer_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AccountHandlerControl_PerformAccountTransfer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### AccountHandlerControl_Preload_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AccountHandlerControl_Preload_Result data-text="AccountHandlerControl_Preload_Result"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=104)*
+
 
 
 <table>
@@ -1045,17 +1123,20 @@ necessary.</p>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_Preload_Response'>AccountHandlerControl_Preload_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AccountHandlerControl_Preload_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### AccountHandlerControl_PrepareForAccountTransfer_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AccountHandlerControl_PrepareForAccountTransfer_Result data-text="AccountHandlerControl_PrepareForAccountTransfer_Result"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=143)*
+
 
 
 <table>
@@ -1064,17 +1145,20 @@ necessary.</p>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_PrepareForAccountTransfer_Response'>AccountHandlerControl_PrepareForAccountTransfer_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AccountHandlerControl_PrepareForAccountTransfer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### AccountHandlerControl_RemoveAccount_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AccountHandlerControl_RemoveAccount_Result data-text="AccountHandlerControl_RemoveAccount_Result"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=211)*
+
 
 
 <table>
@@ -1083,17 +1167,20 @@ necessary.</p>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_RemoveAccount_Response'>AccountHandlerControl_RemoveAccount_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AccountHandlerControl_RemoveAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### AccountHandlerControl_UnlockAccount_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AccountHandlerControl_UnlockAccount_Result data-text="AccountHandlerControl_UnlockAccount_Result"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=112)*
+
 
 
 <table>
@@ -1102,13 +1189,15 @@ necessary.</p>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_UnlockAccount_Response'>AccountHandlerControl_UnlockAccount_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AccountHandlerControl_UnlockAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1124,7 +1213,8 @@ necessary.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="HASH_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=12">HASH_SIZE</a></td>
@@ -1132,7 +1222,8 @@ necessary.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>
@@ -1147,16 +1238,19 @@ necessary.</p>
             <td>
                 <code>vector</code>[<code>16000</code>]</td>
             <td><p>Encrypted form of AccountData.</p>
+
 </td>
         </tr><tr id="GlobalIdHash">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=14">GlobalIdHash</a></td>
             <td>
                 <code>array</code>[<code><a class='link' href='#HASH_SIZE'>HASH_SIZE</a></code>]</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="HashSalt">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=15">HashSalt</a></td>
             <td>
                 <code>array</code>[<code><a class='link' href='#HASH_SALT_SIZE'>HASH_SALT_SIZE</a></code>]</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

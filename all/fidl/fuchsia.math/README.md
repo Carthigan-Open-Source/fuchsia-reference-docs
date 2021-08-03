@@ -7,6 +7,7 @@
 
 
 
+
 ## **STRUCTS**
 
 ### Inset  {#Inset data-text="Inset"}
@@ -18,6 +19,7 @@ specify the characteristics of the vector space, including orientation and
 units.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Inset.top">
             <td><code>top</code></td>
@@ -26,6 +28,7 @@ units.</p>
             </td>
             <td><p>The amount to move the top edge of the rectangle towards the center of
 the rectangle.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Inset.right">
@@ -35,6 +38,7 @@ the rectangle.</p>
             </td>
             <td><p>The amount to move the right edge of the rectangle towards the center of
 the rectangle.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Inset.bottom">
@@ -44,6 +48,7 @@ the rectangle.</p>
             </td>
             <td><p>The amount to move the bottom edge of the rectangle towards the center
 of the rectangle.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Inset.left">
@@ -53,6 +58,7 @@ of the rectangle.</p>
             </td>
             <td><p>The amount to move the left edge of the rectangle towards the center of
 the rectangle.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -67,6 +73,7 @@ specify the characteristics of the vector space, including orientation and
 units.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InsetF.top">
             <td><code>top</code></td>
@@ -75,6 +82,7 @@ units.</p>
             </td>
             <td><p>The amount to move the top edge of the rectangle towards the center of
 the rectangle.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="InsetF.right">
@@ -84,6 +92,7 @@ the rectangle.</p>
             </td>
             <td><p>The amount to move the right edge of the rectangle towards the center of
 the rectangle.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="InsetF.bottom">
@@ -93,6 +102,7 @@ the rectangle.</p>
             </td>
             <td><p>The amount to move the bottom edge of the rectangle towards the center
 of the rectangle.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="InsetF.left">
@@ -102,6 +112,7 @@ of the rectangle.</p>
             </td>
             <td><p>The amount to move the left edge of the rectangle towards the center of
 the rectangle.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -116,6 +127,7 @@ specify the characteristics of the vector space, including orientation and
 units.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Point.x">
             <td><code>x</code></td>
@@ -123,6 +135,7 @@ units.</p>
                 <code>int32</code>
             </td>
             <td><p>The number of units along the x-axis.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Point.y">
@@ -131,6 +144,7 @@ units.</p>
                 <code>int32</code>
             </td>
             <td><p>The number of units along the y-axis.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -145,6 +159,7 @@ specify the characteristics of the vector space, including orientation and
 units.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Point3F.x">
             <td><code>x</code></td>
@@ -152,6 +167,7 @@ units.</p>
                 <code>float32</code>
             </td>
             <td><p>The number of units along the x-axis.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Point3F.y">
@@ -160,6 +176,7 @@ units.</p>
                 <code>float32</code>
             </td>
             <td><p>The number of units along the y-axis.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Point3F.z">
@@ -168,6 +185,7 @@ units.</p>
                 <code>float32</code>
             </td>
             <td><p>The number of units along the z-axis.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -182,6 +200,7 @@ specify the characteristics of the vector space, including orientation and
 units.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PointF.x">
             <td><code>x</code></td>
@@ -189,6 +208,7 @@ units.</p>
                 <code>float32</code>
             </td>
             <td><p>The number of units along the x-axis.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PointF.y">
@@ -197,6 +217,7 @@ units.</p>
                 <code>float32</code>
             </td>
             <td><p>The number of units along the y-axis.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -216,6 +237,7 @@ specify the characteristics of the vector space, including orientation and
 units.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RRectF.x">
             <td><code>x</code></td>
@@ -223,6 +245,7 @@ units.</p>
                 <code>float32</code>
             </td>
             <td><p>The location of the origin of the region in the x-axis.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RRectF.y">
@@ -231,6 +254,7 @@ units.</p>
                 <code>float32</code>
             </td>
             <td><p>The location of the origin of the region in the y-axis.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RRectF.width">
@@ -242,6 +266,7 @@ units.</p>
 <p>If <code>width</code> is positive, the region includes x values starting at <code>x</code> and
 increasing along the x-axis. If <code>width</code> is negative, the region includes
 x values starting at <code>x</code> and decreasing along the x-axis.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RRectF.height">
@@ -253,6 +278,7 @@ x values starting at <code>x</code> and decreasing along the x-axis.</p>
 <p>If <code>height</code> is positive, the region includes y values starting at <code>y</code>
 and increasing along the y-axis. If <code>height</code> is negative, the region
 includes y values starting at <code>y</code> and decreasing along the y-axis.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RRectF.top_left_radius_x">
@@ -263,6 +289,7 @@ includes y values starting at <code>y</code> and decreasing along the y-axis.</p
             <td><p>The radius of the quarter ellipse in the top-left corner along the
 x-axis.</p>
 <p>Must not be negative.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RRectF.top_left_radius_y">
@@ -273,6 +300,7 @@ x-axis.</p>
             <td><p>The radius of the quarter ellipse in the top-left corner along the
 y-axis.</p>
 <p>Must not be negative.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RRectF.top_right_radius_x">
@@ -283,6 +311,7 @@ y-axis.</p>
             <td><p>The radius of the quarter ellipse in the top-right corner along the
 x-axis.</p>
 <p>Must not be negative.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RRectF.top_right_radius_y">
@@ -293,6 +322,7 @@ x-axis.</p>
             <td><p>The radius of the quarter ellipse in the top-right corner along the
 y-axis.</p>
 <p>Must not be negative.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RRectF.bottom_left_radius_x">
@@ -303,6 +333,7 @@ y-axis.</p>
             <td><p>The radius of the quarter ellipse in the bottom-left corner along the
 x-axis.</p>
 <p>Must not be negative.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RRectF.bottom_left_radius_y">
@@ -313,6 +344,7 @@ x-axis.</p>
             <td><p>The radius of the quarter ellipse in the bottom-left corner along the
 y-axis.</p>
 <p>Must not be negative.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RRectF.bottom_right_radius_x">
@@ -323,6 +355,7 @@ y-axis.</p>
             <td><p>The radius of the quarter ellipse in the bottom-right corner along the
 x-axis.</p>
 <p>Must not be negative.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RRectF.bottom_right_radius_y">
@@ -333,6 +366,7 @@ x-axis.</p>
             <td><p>The radius of the quarter ellipse in the bottom-right corner along the
 y-axis.</p>
 <p>Must not be negative.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -348,6 +382,7 @@ specify the characteristics of the vector space, including orientation and
 units.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rect.x">
             <td><code>x</code></td>
@@ -355,6 +390,7 @@ units.</p>
                 <code>int32</code>
             </td>
             <td><p>The location of the origin of the rectangle in the x-axis.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Rect.y">
@@ -363,6 +399,7 @@ units.</p>
                 <code>int32</code>
             </td>
             <td><p>The location of the origin of the rectangle in the y-axis.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Rect.width">
@@ -374,6 +411,7 @@ units.</p>
 <p>If <code>width</code> is positive, the region includes x values starting at <code>x</code> and
 increasing along the x-axis. If <code>width</code> is negative, the region includes
 x values starting at <code>x</code> and decreasing along the x-axis.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Rect.height">
@@ -385,6 +423,7 @@ x values starting at <code>x</code> and decreasing along the x-axis.</p>
 <p>If <code>height</code> is positive, the region includes y values starting at <code>y</code>
 and increasing along the y-axis. If <code>height</code> is negative, the region
 includes y values starting at <code>y</code> and decreasing along the y-axis.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -400,6 +439,7 @@ specify the characteristics of the vector space, including orientation and
 units.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RectF.x">
             <td><code>x</code></td>
@@ -407,6 +447,7 @@ units.</p>
                 <code>float32</code>
             </td>
             <td><p>The location of the origin of the rectangle in the x-axis.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RectF.y">
@@ -415,6 +456,7 @@ units.</p>
                 <code>float32</code>
             </td>
             <td><p>The location of the origin of the rectangle in the y-axis.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RectF.width">
@@ -426,6 +468,7 @@ units.</p>
 <p>If <code>width</code> is positive, the region includes x values starting at <code>x</code> and
 increasing along the x-axis. If <code>width</code> is negative, the region includes
 x values starting at <code>x</code> and decreasing along the x-axis.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RectF.height">
@@ -437,6 +480,7 @@ x values starting at <code>x</code> and decreasing along the x-axis.</p>
 <p>If <code>height</code> is positive, the region includes y values starting at <code>y</code>
 and increasing along the y-axis. If <code>height</code> is negative, the region
 includes y values starting at <code>y</code> and decreasing along the y-axis.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -454,6 +498,7 @@ semantics. Protocols that use this type should specify whether negative
 dimensions are meaningful, and, if they are meaningful, what they mean.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Size.width">
             <td><code>width</code></td>
@@ -461,6 +506,7 @@ dimensions are meaningful, and, if they are meaningful, what they mean.</p>
                 <code>int32</code>
             </td>
             <td><p>The distance along the x-axis.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Size.height">
@@ -469,6 +515,7 @@ dimensions are meaningful, and, if they are meaningful, what they mean.</p>
                 <code>int32</code>
             </td>
             <td><p>The distance along the y-axis.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -487,6 +534,7 @@ semantics. Protocols that use this type should specify whether negative
 dimensions are meaningful, and, if they are meaningful, what they mean.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SizeF.width">
             <td><code>width</code></td>
@@ -494,6 +542,7 @@ dimensions are meaningful, and, if they are meaningful, what they mean.</p>
                 <code>float32</code>
             </td>
             <td><p>The distance along the x-axis.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SizeF.height">
@@ -502,6 +551,7 @@ dimensions are meaningful, and, if they are meaningful, what they mean.</p>
                 <code>float32</code>
             </td>
             <td><p>The distance along the y-axis.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -517,6 +567,7 @@ specify the characteristics of the vector space, including orientation and
 units.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SizeU.width">
             <td><code>width</code></td>
@@ -524,6 +575,7 @@ units.</p>
                 <code>uint32</code>
             </td>
             <td><p>The distance along the x-axis.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SizeU.height">
@@ -532,6 +584,7 @@ units.</p>
                 <code>uint32</code>
             </td>
             <td><p>The distance along the y-axis.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -545,6 +598,7 @@ units.</p>
 coordinates. For example, a point located at (x, y, z) in the cartesian
 space is transformed by <code>M</code> to a point located at (x'/w', y'/w', z'/w'),
 where <code>(x', y', z', w') = M (x, y, z, 1)</code>.</p>
+
 
 
 <table>
@@ -562,6 +616,7 @@ m n o p
 </code></pre>
 <p>then the entries in this array are
 <code>(a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p)</code>.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -576,20 +631,23 @@ specify the characteristics of the vector space, including orientation and
 units.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Vec.x">
             <td><code>x</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Vec.y">
             <td><code>y</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

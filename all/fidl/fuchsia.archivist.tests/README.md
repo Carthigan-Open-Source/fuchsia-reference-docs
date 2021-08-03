@@ -5,13 +5,16 @@
 # fuchsia.archivist.tests
 
 
+
 ## **PROTOCOLS**
 
 ## SocketPuppet {#SocketPuppet}
 *Defined in [fuchsia.archivist.tests/socket_puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/archivist/tests/v2/components/fidl/socket_puppet.test.fidl;l=14)*
 
 
+
 ### ConnectToLogSink {#SocketPuppet.ConnectToLogSink}
+
 
 
 #### Request {#SocketPuppet.ConnectToLogSink_Request}
@@ -26,6 +29,7 @@
     </table>
 
 ### EmitPacket {#SocketPuppet.EmitPacket}
+
 
 
 #### Request {#SocketPuppet.EmitPacket_Request}
@@ -48,9 +52,11 @@
 *Defined in [fuchsia.archivist.tests/socket_puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/archivist/tests/v2/components/fidl/socket_puppet.test.fidl;l=7)*
 
 
+
 ### ControlPuppet {#SocketPuppetController.ControlPuppet}
 
 <p>Send a puppet client to the controller. This channel is closed after this call.</p>
+
 
 #### Request {#SocketPuppetController.ControlPuppet_Request}
 <table>

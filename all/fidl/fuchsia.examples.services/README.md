@@ -5,6 +5,7 @@
 # fuchsia.examples.services
 
 
+
 ## **PROTOCOLS**
 
 ## ReadOnlyAccount {#ReadOnlyAccount}
@@ -12,9 +13,11 @@
 
 <p>Provides read-only access to a bank account.</p>
 
+
 ### GetBalance {#ReadOnlyAccount.GetBalance}
 
 <p>Returns the bank account's current balance in cents.</p>
+
 
 #### Request {#ReadOnlyAccount.GetBalance_Request}
 <table>
@@ -35,6 +38,7 @@
 ### GetOwner {#ReadOnlyAccount.GetOwner}
 
 <p>Returns the bank account owner's name.</p>
+
 
 #### Request {#ReadOnlyAccount.GetOwner_Request}
 <table>
@@ -57,9 +61,11 @@
 
 <p>Provides read-write access to a bank account.</p>
 
+
 ### Credit {#ReadWriteAccount.Credit}
 
 <p>Deposits <code>amount</code> cents to the bank account.</p>
+
 
 #### Request {#ReadWriteAccount.Credit_Request}
 <table>
@@ -81,6 +87,7 @@
 
 <p>Withdraws <code>amount</code> cents from the bank account.
 Returns false if the account had insufficient funds.</p>
+
 
 #### Request {#ReadWriteAccount.Debit_Request}
 <table>
@@ -107,6 +114,7 @@ Returns false if the account had insufficient funds.</p>
 
 <p>Returns the bank account's current balance in cents.</p>
 
+
 #### Request {#ReadWriteAccount.GetBalance_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -126,6 +134,7 @@ Returns false if the account had insufficient funds.</p>
 ### GetOwner {#ReadWriteAccount.GetOwner}
 
 <p>Returns the bank account owner's name.</p>
+
 
 #### Request {#ReadWriteAccount.GetOwner_Request}
 <table>

@@ -11,12 +11,14 @@
 
 
 
+
 ## **TABLES**
 
 ### ComponentDiagnostics [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentDiagnostics data-text="ComponentDiagnostics"}
 
 
 *Defined in [fuchsia.diagnostics.types/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.types/component.fidl;l=37)*
+
 
 
 
@@ -28,13 +30,15 @@
             <td>
                 <code><a class='link' href='#ComponentTasks'>ComponentTasks</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ComponentTasks [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentTasks data-text="ComponentTasks"}
 
 
 *Defined in [fuchsia.diagnostics.types/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.types/component.fidl;l=18)*
+
 
 
 
@@ -46,14 +50,16 @@
             <td>
                 <code><a class='link' href='#Task'>Task</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ComponentTasks.parent_task">
             <td>2</td>
             <td><code>parent_task</code></td>
             <td>
                 <code><a class='link' href='#Task'>Task</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -64,25 +70,29 @@
 *Defined in [fuchsia.diagnostics.types/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.types/component.fidl;l=9)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Task.job">
             <td><code>job</code></td>
             <td>
                 <code>handle&lt;job&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Task.process">
             <td><code>process</code></td>
             <td>
                 <code>handle&lt;process&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Task.thread">
             <td><code>thread</code></td>
             <td>
                 <code>handle&lt;thread&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

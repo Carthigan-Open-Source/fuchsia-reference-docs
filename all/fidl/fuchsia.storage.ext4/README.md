@@ -5,10 +5,12 @@
 # fuchsia.storage.ext4
 
 
+
 ## **PROTOCOLS**
 
 ## Server {#Server}
 *Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=194)*
+
 
 
 ### MountVmo {#Server.MountVmo}
@@ -35,6 +37,7 @@ returned.  Note that you may pipeline requests to the
 case of an error one of the other values will be returned
 and the <code>root</code> connection will be closed.</li>
 </ul>
+
 
 #### Request {#Server.MountVmo_Request}
 <table>
@@ -76,6 +79,7 @@ and the <code>root</code> connection will be closed.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BadDirectory.path">
             <td><code>path</code></td>
@@ -83,6 +87,7 @@ and the <code>root</code> connection will be closed.</li>
                 <code>string[1024]</code>
             </td>
             <td><p>Path of directory.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -94,6 +99,7 @@ and the <code>root</code> connection will be closed.</li>
 <p>Directory entry has bad type value.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BadEntryType.value">
             <td><code>value</code></td>
@@ -101,6 +107,7 @@ and the <code>root</code> connection will be closed.</li>
                 <code>uint8</code>
             </td>
             <td><p>Type value.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -111,6 +118,7 @@ and the <code>root</code> connection will be closed.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BadFile.path">
             <td><code>path</code></td>
@@ -118,6 +126,7 @@ and the <code>root</code> connection will be closed.</li>
                 <code>string[1024]</code>
             </td>
             <td><p>Path of file.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -129,6 +138,7 @@ and the <code>root</code> connection will be closed.</li>
 <p>Feature Incompatible flag has banned flags.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BannedFeatureIncompat.value">
             <td><code>value</code></td>
@@ -136,6 +146,7 @@ and the <code>root</code> connection will be closed.</li>
                 <code>uint32</code>
             </td>
             <td><p>Bitwise flags that are banned.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -146,6 +157,7 @@ and the <code>root</code> connection will be closed.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockNumberOutOfBounds.block_number">
             <td><code>block_number</code></td>
@@ -153,6 +165,7 @@ and the <code>root</code> connection will be closed.</li>
                 <code>uint64</code>
             </td>
             <td><p>Block number.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -163,6 +176,7 @@ and the <code>root</code> connection will be closed.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockSizeInvalid.block_size">
             <td><code>block_size</code></td>
@@ -170,6 +184,7 @@ and the <code>root</code> connection will be closed.</li>
                 <code>uint32</code>
             </td>
             <td><p>Block size.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -177,6 +192,7 @@ and the <code>root</code> connection will be closed.</li>
 
 ### DirEntry2NonUtf8  {#DirEntry2NonUtf8 data-text="DirEntry2NonUtf8"}
 *Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=73)*
+
 
 
 
@@ -188,6 +204,7 @@ and the <code>root</code> connection will be closed.</li>
             </td>
             <td><p>Data that was unable to be converted into UTF-8.
 Limiting to 255 to match with the max filename length.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -198,6 +215,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExtentUnexpectedLength.size">
             <td><code>size</code></td>
@@ -205,6 +223,7 @@ Limiting to 255 to match with the max filename length.</p>
                 <code>uint64</code>
             </td>
             <td><p>Size received.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ExtentUnexpectedLength.expected">
@@ -213,6 +232,7 @@ Limiting to 255 to match with the max filename length.</p>
                 <code>uint64</code>
             </td>
             <td><p>Size expected.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -223,6 +243,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Incompatible.msg">
             <td><code>msg</code></td>
@@ -230,6 +251,7 @@ Limiting to 255 to match with the max filename length.</p>
                 <code>string[1024]</code>
             </td>
             <td><p>Message stating what is wrong.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -240,6 +262,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InvalidAddress.position">
             <td><code>position</code></td>
@@ -247,6 +270,7 @@ Limiting to 255 to match with the max filename length.</p>
                 <code>uint64</code>
             </td>
             <td><p>Byte position in filesystem image.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="InvalidAddress.direction">
@@ -255,6 +279,7 @@ Limiting to 255 to match with the max filename length.</p>
                 <code><a class='link' href='#OutOfBoundsDirection'>OutOfBoundsDirection</a></code>
             </td>
             <td><p>Direction of out of bounds.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="InvalidAddress.bound">
@@ -263,6 +288,7 @@ Limiting to 255 to match with the max filename length.</p>
                 <code>uint64</code>
             </td>
             <td><p>Boundary that was exceeded.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -273,6 +299,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InvalidBlockGroupDesc.position">
             <td><code>position</code></td>
@@ -280,6 +307,7 @@ Limiting to 255 to match with the max filename length.</p>
                 <code>uint64</code>
             </td>
             <td><p>Byte position in filesystem image.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -290,6 +318,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InvalidDirEntry2.position">
             <td><code>position</code></td>
@@ -297,6 +326,7 @@ Limiting to 255 to match with the max filename length.</p>
                 <code>uint64</code>
             </td>
             <td><p>Byte position in filesystem image.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -307,6 +337,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InvalidExtent.position">
             <td><code>position</code></td>
@@ -314,6 +345,7 @@ Limiting to 255 to match with the max filename length.</p>
                 <code>uint64</code>
             </td>
             <td><p>Byte position in filesystem image.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -321,6 +353,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 ### InvalidExtentHeader  {#InvalidExtentHeader data-text="InvalidExtentHeader"}
 *Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=47)*
+
 
 
 
@@ -333,6 +366,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InvalidExtentHeaderMagic.value">
             <td><code>value</code></td>
@@ -340,6 +374,7 @@ Limiting to 255 to match with the max filename length.</p>
                 <code>uint16</code>
             </td>
             <td><p>Magic number.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -350,6 +385,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InvalidINode.inode_number">
             <td><code>inode_number</code></td>
@@ -357,6 +393,7 @@ Limiting to 255 to match with the max filename length.</p>
                 <code>uint32</code>
             </td>
             <td><p>INode number.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -367,6 +404,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InvalidInputPath.path">
             <td><code>path</code></td>
@@ -374,6 +412,7 @@ Limiting to 255 to match with the max filename length.</p>
                 <code>string[1024]</code>
             </td>
             <td><p>Not implemented. Will be empty string.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -384,6 +423,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InvalidSuperBlock.position">
             <td><code>position</code></td>
@@ -391,6 +431,7 @@ Limiting to 255 to match with the max filename length.</p>
                 <code>uint64</code>
             </td>
             <td><p>Byte position in filesystem image.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -401,6 +442,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InvalidSuperBlockMagic.value">
             <td><code>value</code></td>
@@ -408,6 +450,7 @@ Limiting to 255 to match with the max filename length.</p>
                 <code>uint16</code>
             </td>
             <td><p>Magic number.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -418,6 +461,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PathNotFound.path">
             <td><code>path</code></td>
@@ -425,6 +469,7 @@ Limiting to 255 to match with the max filename length.</p>
                 <code>string[1024]</code>
             </td>
             <td><p>Path given.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -434,6 +479,7 @@ Limiting to 255 to match with the max filename length.</p>
 *Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=129)*
 
 <p>Use <code>InvalidAddress</code> instead.</p>
+<p><b>DEPRECATED </b></p>
 
 
 <table>
@@ -443,6 +489,7 @@ Limiting to 255 to match with the max filename length.</p>
                 <code>uint64</code>
             </td>
             <td><p>Byte position in filesystem image.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ReaderOutOfBounds.size">
@@ -451,6 +498,7 @@ Limiting to 255 to match with the max filename length.</p>
                 <code>uint64</code>
             </td>
             <td><p>Size of image.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -461,6 +509,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReaderReadError.position">
             <td><code>position</code></td>
@@ -468,6 +517,7 @@ Limiting to 255 to match with the max filename length.</p>
                 <code>uint64</code>
             </td>
             <td><p>Byte position in filesystem image.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -479,6 +529,7 @@ Limiting to 255 to match with the max filename length.</p>
 <p>Feature Incompatible flag has missing flags.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RequiredFeatureIncompat.value">
             <td><code>value</code></td>
@@ -486,6 +537,7 @@ Limiting to 255 to match with the max filename length.</p>
                 <code>uint32</code>
             </td>
             <td><p>Bitwise flags that are missing.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -493,6 +545,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 ### Success  {#Success data-text="Success"}
 *Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=15)*
+
 
 
 
@@ -511,15 +564,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OutOfBoundsDirection.BELOW">
             <td><code>BELOW</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="OutOfBoundsDirection.ABOVE">
             <td><code>ABOVE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -533,6 +589,7 @@ Type: <code>uint32</code>
 
 <p>Result of an <a class='link' href='#Ext4Server.MountVmo'>Ext4Server.MountVmo</a> call.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MountVmoResult.success">
             <td><code>success</code></td>
@@ -541,6 +598,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>The server has managed to read the image far enough to load the
 root directory and none of the early validation checks have failed.</p>
+
 </td>
         </tr><tr id="MountVmoResult.vmo_read_failure">
             <td><code>vmo_read_failure</code></td>
@@ -548,13 +606,15 @@ root directory and none of the early validation checks have failed.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
             <td><p>Error reading the VMO.</p>
+
 </td>
         </tr><tr id="MountVmoResult.parse_error">
             <td><code>parse_error</code></td>
             <td>
                 <code><a class='link' href='#ParseError'>ParseError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ParseError [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ParseError data-text="ParseError"}
@@ -563,145 +623,169 @@ root directory and none of the early validation checks have failed.</p>
 <p>Sub-result of an <a class='link' href='#Ext4Server.MountVmo'>Ext4Server.MountVmo</a> call denoting the actual error
 that occurred in the reader.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ParseError.invalid_super_block">
             <td><code>invalid_super_block</code></td>
             <td>
                 <code><a class='link' href='#InvalidSuperBlock'>InvalidSuperBlock</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.invalid_super_block_magic">
             <td><code>invalid_super_block_magic</code></td>
             <td>
                 <code><a class='link' href='#InvalidSuperBlockMagic'>InvalidSuperBlockMagic</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.block_number_out_of_bounds">
             <td><code>block_number_out_of_bounds</code></td>
             <td>
                 <code><a class='link' href='#BlockNumberOutOfBounds'>BlockNumberOutOfBounds</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.block_size_invalid">
             <td><code>block_size_invalid</code></td>
             <td>
                 <code><a class='link' href='#BlockSizeInvalid'>BlockSizeInvalid</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.invalid_block_group_desc">
             <td><code>invalid_block_group_desc</code></td>
             <td>
                 <code><a class='link' href='#InvalidBlockGroupDesc'>InvalidBlockGroupDesc</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.invalid_inode">
             <td><code>invalid_inode</code></td>
             <td>
                 <code><a class='link' href='#InvalidINode'>InvalidINode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.invalid_extent_header">
             <td><code>invalid_extent_header</code></td>
             <td>
                 <code><a class='link' href='#InvalidExtentHeader'>InvalidExtentHeader</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.invalid_extent_header_magic">
             <td><code>invalid_extent_header_magic</code></td>
             <td>
                 <code><a class='link' href='#InvalidExtentHeaderMagic'>InvalidExtentHeaderMagic</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.invalid_extent">
             <td><code>invalid_extent</code></td>
             <td>
                 <code><a class='link' href='#InvalidExtent'>InvalidExtent</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.extent_unexpected_length">
             <td><code>extent_unexpected_length</code></td>
             <td>
                 <code><a class='link' href='#ExtentUnexpectedLength'>ExtentUnexpectedLength</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.invalid_dir_entry_2">
             <td><code>invalid_dir_entry_2</code></td>
             <td>
                 <code><a class='link' href='#InvalidDirEntry2'>InvalidDirEntry2</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.dir_entry_2_non_utf8">
             <td><code>dir_entry_2_non_utf8</code></td>
             <td>
                 <code><a class='link' href='#DirEntry2NonUtf8'>DirEntry2NonUtf8</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.invalid_input_path">
             <td><code>invalid_input_path</code></td>
             <td>
                 <code><a class='link' href='#InvalidInputPath'>InvalidInputPath</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.path_not_found">
             <td><code>path_not_found</code></td>
             <td>
                 <code><a class='link' href='#PathNotFound'>PathNotFound</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.bad_entry_type">
             <td><code>bad_entry_type</code></td>
             <td>
                 <code><a class='link' href='#BadEntryType'>BadEntryType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.incompatible">
             <td><code>incompatible</code></td>
             <td>
                 <code><a class='link' href='#Incompatible'>Incompatible</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.bad_file">
             <td><code>bad_file</code></td>
             <td>
                 <code><a class='link' href='#BadFile'>BadFile</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.bad_directory">
             <td><code>bad_directory</code></td>
             <td>
                 <code><a class='link' href='#BadDirectory'>BadDirectory</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.reader_read_error">
             <td><code>reader_read_error</code></td>
             <td>
                 <code><a class='link' href='#ReaderReadError'>ReaderReadError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.reader_out_of_bounds">
             <td><code>reader_out_of_bounds</code></td>
             <td>
                 <code><a class='link' href='#ReaderOutOfBounds'>ReaderOutOfBounds</a></code>
             </td>
-            <td></td>
+            <td><p><b>DEPRECATED </b></p>
+</td>
         </tr><tr id="ParseError.required_feature_incompat">
             <td><code>required_feature_incompat</code></td>
             <td>
                 <code><a class='link' href='#RequiredFeatureIncompat'>RequiredFeatureIncompat</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.banned_feature_incompat">
             <td><code>banned_feature_incompat</code></td>
             <td>
                 <code><a class='link' href='#BannedFeatureIncompat'>BannedFeatureIncompat</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ParseError.invalid_address">
             <td><code>invalid_address</code></td>
             <td>
                 <code><a class='link' href='#InvalidAddress'>InvalidAddress</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

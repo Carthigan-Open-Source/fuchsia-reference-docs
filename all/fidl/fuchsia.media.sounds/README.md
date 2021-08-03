@@ -5,12 +5,14 @@
 # fuchsia.media.sounds
 
 
+
 ## **PROTOCOLS**
 
 ## Player {#Player}
 *Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=13)*
 
 <p>Allows clients to play fire-and-forget sounds.</p>
+
 
 ### AddSoundBuffer {#Player.AddSoundBuffer}
 
@@ -19,6 +21,7 @@ maintained for the client. The service will retain a handle to the buffer's VMO 
 sound is removed and is no longer playing or until the connection is closed.</p>
 <p>If <code>id</code> identifies an existing sound in the collection, the service will close the
 connection.</p>
+
 
 #### Request {#Player.AddSoundBuffer_Request}
 <table>
@@ -49,6 +52,7 @@ If <code>id</code> identifies an existing sound in the collection, the service w
 connection. Returns the duration of the sound or an error status returned from an I/O
 operation.</p>
 <p>Currently, only PCM WAV files and Ogg/Opus files are supported.</p>
+
 
 #### Request {#Player.AddSoundFromFile_Request}
 <table>
@@ -84,6 +88,7 @@ If <code>id</code> doesn't identify an existing sound in the collection, the met
 <code>PlaySoundError.NO_SUCH_SOUND</code>. The most recent <code>PlaySound</code> call for a given valid id can
 be stopped using <code>StopPlayingSound</code>, in which case, this method returns
 <code>PlaySoundError.STOPPED</code>.</p>
+
 
 #### Request {#Player.PlaySound_Request}
 <table>
@@ -121,6 +126,7 @@ This is tolerated so that clients don't have to wait for the response from
 <p>Removing an unneeded sound frees the resources associated with that sound, principally
 the VMO required to store the uncompressed sound.</p>
 
+
 #### Request {#Player.RemoveSound_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -139,6 +145,7 @@ the VMO required to store the uncompressed sound.</p>
 <code>PlaySound</code> for that sound. If <code>id</code> doesn't identify an existing sound in the collection
 or if the sound is not currently playing, this method does nothing. If more than one
 <code>PlaySound</code> method is currently pending for that sound, only the most recent is stopped.</p>
+
 
 #### Request {#Player.StopPlayingSound_Request}
 <table>
@@ -161,19 +168,22 @@ or if the sound is not currently playing, this method does nothing. If more than
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Player_AddSoundFromFile_Response.duration">
             <td><code>duration</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Player_PlaySound_Response  {#Player_PlaySound_Response data-text="Player_PlaySound_Response"}
 *Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=61)*
+
 
 
 
@@ -193,21 +203,25 @@ Type: <code>uint32</code>
 <p>Error type for <code>Player.PlaySound</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PlaySoundError.NO_SUCH_SOUND">
             <td><code>NO_SUCH_SOUND</code></td>
             <td><code>1</code></td>
             <td><p>The <code>id</code> passed to <code>PlaySound</code> is not recognized.</p>
+
 </td>
         </tr><tr id="PlaySoundError.RENDERER_FAILED">
             <td><code>RENDERER_FAILED</code></td>
             <td><code>2</code></td>
             <td><p>Underlying audio renderer failed.</p>
+
 </td>
         </tr><tr id="PlaySoundError.STOPPED">
             <td><code>STOPPED</code></td>
             <td><code>3</code></td>
             <td><p>Playback of the sound was interrupted by a |StopPlayingSound| method call.</p>
+
 </td>
         </tr></table>
 
@@ -221,23 +235,27 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=23)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Player_AddSoundFromFile_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Player_AddSoundFromFile_Response'>Player_AddSoundFromFile_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Player_AddSoundFromFile_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Player_PlaySound_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Player_PlaySound_Result data-text="Player_PlaySound_Result"}
 *Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=61)*
+
 
 
 <table>
@@ -246,13 +264,15 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Player_PlaySound_Response'>Player_PlaySound_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Player_PlaySound_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PlaySoundError'>PlaySoundError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

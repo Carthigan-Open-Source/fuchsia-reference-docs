@@ -11,12 +11,14 @@
 
 
 
+
 ## **TABLES**
 
 ### Metadata  {#Metadata data-text="Metadata"}
 
 
 *Defined in [fuchsia.hardware.gpu.amlogic/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpu.amlogic/metadata.fidl;l=8)*
+
 
 
 
@@ -28,7 +30,8 @@
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -47,6 +50,7 @@
                 </td>
                 <td><code>uint32</code></td>
             <td><p>&quot;AMM&quot;</p>
+
 </td>
         </tr>
     

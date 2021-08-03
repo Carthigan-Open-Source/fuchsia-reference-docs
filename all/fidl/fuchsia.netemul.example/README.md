@@ -5,6 +5,7 @@
 # fuchsia.netemul.example
 
 
+
 ## **PROTOCOLS**
 
 ## Counter {#Counter}
@@ -12,9 +13,11 @@
 
 <p>Sample interface that keeps a stateful integer counter starting at zero</p>
 
+
 ### Increment {#Counter.Increment}
 
 <p>Increments internal counter by one and returns new counter value</p>
+
 
 #### Request {#Counter.Increment_Request}
 <table>

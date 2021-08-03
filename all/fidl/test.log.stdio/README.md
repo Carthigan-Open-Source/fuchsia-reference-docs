@@ -5,6 +5,7 @@
 # test.log.stdio
 
 
+
 ## **PROTOCOLS**
 
 ## StdioPuppet {#StdioPuppet}
@@ -14,9 +15,11 @@
 a puppet to write logs to stdio. This allows the controller to verify stdio
 piping.</p>
 
+
 ### WritelnStderr {#StdioPuppet.WritelnStderr}
 
 <p>Writes |line| to stderr, appending a newline character.</p>
+
 
 #### Request {#StdioPuppet.WritelnStderr_Request}
 <table>
@@ -33,6 +36,7 @@ piping.</p>
 ### WritelnStdout {#StdioPuppet.WritelnStdout}
 
 <p>Writes |line| to stdout, appending a newline character.</p>
+
 
 #### Request {#StdioPuppet.WritelnStdout_Request}
 <table>

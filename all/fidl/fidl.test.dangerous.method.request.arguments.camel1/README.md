@@ -5,13 +5,16 @@
 # fidl.test.dangerous.method.request.arguments.camel1
 
 
+
 ## **PROTOCOLS**
 
 ## DangerousRequestArguments {#DangerousRequestArguments}
 *Defined in [fidl.test.dangerous.method.request.arguments.camel1/fidl.test.dangerous.method.request.arguments.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.method.request.arguments.camel1.test.fidl;l=7)*
 
 
+
 ### Method0 {#DangerousRequestArguments.Method0}
+
 
 
 #### Request {#DangerousRequestArguments.Method0_Request}
@@ -29,6 +32,7 @@
 ### Method1 {#DangerousRequestArguments.Method1}
 
 
+
 #### Request {#DangerousRequestArguments.Method1_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -42,6 +46,7 @@
 
 
 ### Method10 {#DangerousRequestArguments.Method10}
+
 
 
 #### Request {#DangerousRequestArguments.Method10_Request}
@@ -59,6 +64,7 @@
 ### Method11 {#DangerousRequestArguments.Method11}
 
 
+
 #### Request {#DangerousRequestArguments.Method11_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -72,6 +78,7 @@
 
 
 ### Method12 {#DangerousRequestArguments.Method12}
+
 
 
 #### Request {#DangerousRequestArguments.Method12_Request}
@@ -89,6 +96,7 @@
 ### Method13 {#DangerousRequestArguments.Method13}
 
 
+
 #### Request {#DangerousRequestArguments.Method13_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -102,6 +110,7 @@
 
 
 ### Method14 {#DangerousRequestArguments.Method14}
+
 
 
 #### Request {#DangerousRequestArguments.Method14_Request}
@@ -119,6 +128,7 @@
 ### Method15 {#DangerousRequestArguments.Method15}
 
 
+
 #### Request {#DangerousRequestArguments.Method15_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -132,6 +142,7 @@
 
 
 ### Method16 {#DangerousRequestArguments.Method16}
+
 
 
 #### Request {#DangerousRequestArguments.Method16_Request}
@@ -149,6 +160,7 @@
 ### Method17 {#DangerousRequestArguments.Method17}
 
 
+
 #### Request {#DangerousRequestArguments.Method17_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -162,6 +174,7 @@
 
 
 ### Method18 {#DangerousRequestArguments.Method18}
+
 
 
 #### Request {#DangerousRequestArguments.Method18_Request}
@@ -179,6 +192,7 @@
 ### Method19 {#DangerousRequestArguments.Method19}
 
 
+
 #### Request {#DangerousRequestArguments.Method19_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -192,6 +206,7 @@
 
 
 ### Method2 {#DangerousRequestArguments.Method2}
+
 
 
 #### Request {#DangerousRequestArguments.Method2_Request}
@@ -209,6 +224,7 @@
 ### Method20 {#DangerousRequestArguments.Method20}
 
 
+
 #### Request {#DangerousRequestArguments.Method20_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -222,6 +238,7 @@
 
 
 ### Method21 {#DangerousRequestArguments.Method21}
+
 
 
 #### Request {#DangerousRequestArguments.Method21_Request}
@@ -239,6 +256,7 @@
 ### Method22 {#DangerousRequestArguments.Method22}
 
 
+
 #### Request {#DangerousRequestArguments.Method22_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -252,6 +270,7 @@
 
 
 ### Method23 {#DangerousRequestArguments.Method23}
+
 
 
 #### Request {#DangerousRequestArguments.Method23_Request}
@@ -269,6 +288,7 @@
 ### Method24 {#DangerousRequestArguments.Method24}
 
 
+
 #### Request {#DangerousRequestArguments.Method24_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -282,6 +302,7 @@
 
 
 ### Method25 {#DangerousRequestArguments.Method25}
+
 
 
 #### Request {#DangerousRequestArguments.Method25_Request}
@@ -299,6 +320,7 @@
 ### Method26 {#DangerousRequestArguments.Method26}
 
 
+
 #### Request {#DangerousRequestArguments.Method26_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -312,6 +334,7 @@
 
 
 ### Method27 {#DangerousRequestArguments.Method27}
+
 
 
 #### Request {#DangerousRequestArguments.Method27_Request}
@@ -329,6 +352,7 @@
 ### Method28 {#DangerousRequestArguments.Method28}
 
 
+
 #### Request {#DangerousRequestArguments.Method28_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -342,6 +366,7 @@
 
 
 ### Method29 {#DangerousRequestArguments.Method29}
+
 
 
 #### Request {#DangerousRequestArguments.Method29_Request}
@@ -359,6 +384,7 @@
 ### Method3 {#DangerousRequestArguments.Method3}
 
 
+
 #### Request {#DangerousRequestArguments.Method3_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -372,6 +398,7 @@
 
 
 ### Method30 {#DangerousRequestArguments.Method30}
+
 
 
 #### Request {#DangerousRequestArguments.Method30_Request}
@@ -389,6 +416,7 @@
 ### Method31 {#DangerousRequestArguments.Method31}
 
 
+
 #### Request {#DangerousRequestArguments.Method31_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -402,6 +430,7 @@
 
 
 ### Method32 {#DangerousRequestArguments.Method32}
+
 
 
 #### Request {#DangerousRequestArguments.Method32_Request}
@@ -419,6 +448,7 @@
 ### Method33 {#DangerousRequestArguments.Method33}
 
 
+
 #### Request {#DangerousRequestArguments.Method33_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -432,6 +462,7 @@
 
 
 ### Method34 {#DangerousRequestArguments.Method34}
+
 
 
 #### Request {#DangerousRequestArguments.Method34_Request}
@@ -449,6 +480,7 @@
 ### Method35 {#DangerousRequestArguments.Method35}
 
 
+
 #### Request {#DangerousRequestArguments.Method35_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -462,6 +494,7 @@
 
 
 ### Method36 {#DangerousRequestArguments.Method36}
+
 
 
 #### Request {#DangerousRequestArguments.Method36_Request}
@@ -479,6 +512,7 @@
 ### Method37 {#DangerousRequestArguments.Method37}
 
 
+
 #### Request {#DangerousRequestArguments.Method37_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -492,6 +526,7 @@
 
 
 ### Method38 {#DangerousRequestArguments.Method38}
+
 
 
 #### Request {#DangerousRequestArguments.Method38_Request}
@@ -509,6 +544,7 @@
 ### Method39 {#DangerousRequestArguments.Method39}
 
 
+
 #### Request {#DangerousRequestArguments.Method39_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -522,6 +558,7 @@
 
 
 ### Method4 {#DangerousRequestArguments.Method4}
+
 
 
 #### Request {#DangerousRequestArguments.Method4_Request}
@@ -539,6 +576,7 @@
 ### Method40 {#DangerousRequestArguments.Method40}
 
 
+
 #### Request {#DangerousRequestArguments.Method40_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -552,6 +590,7 @@
 
 
 ### Method41 {#DangerousRequestArguments.Method41}
+
 
 
 #### Request {#DangerousRequestArguments.Method41_Request}
@@ -569,6 +608,7 @@
 ### Method42 {#DangerousRequestArguments.Method42}
 
 
+
 #### Request {#DangerousRequestArguments.Method42_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -582,6 +622,7 @@
 
 
 ### Method43 {#DangerousRequestArguments.Method43}
+
 
 
 #### Request {#DangerousRequestArguments.Method43_Request}
@@ -599,6 +640,7 @@
 ### Method44 {#DangerousRequestArguments.Method44}
 
 
+
 #### Request {#DangerousRequestArguments.Method44_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -612,6 +654,7 @@
 
 
 ### Method45 {#DangerousRequestArguments.Method45}
+
 
 
 #### Request {#DangerousRequestArguments.Method45_Request}
@@ -629,6 +672,7 @@
 ### Method46 {#DangerousRequestArguments.Method46}
 
 
+
 #### Request {#DangerousRequestArguments.Method46_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -642,6 +686,7 @@
 
 
 ### Method47 {#DangerousRequestArguments.Method47}
+
 
 
 #### Request {#DangerousRequestArguments.Method47_Request}
@@ -659,6 +704,7 @@
 ### Method48 {#DangerousRequestArguments.Method48}
 
 
+
 #### Request {#DangerousRequestArguments.Method48_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -672,6 +718,7 @@
 
 
 ### Method49 {#DangerousRequestArguments.Method49}
+
 
 
 #### Request {#DangerousRequestArguments.Method49_Request}
@@ -689,6 +736,7 @@
 ### Method5 {#DangerousRequestArguments.Method5}
 
 
+
 #### Request {#DangerousRequestArguments.Method5_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -702,6 +750,7 @@
 
 
 ### Method50 {#DangerousRequestArguments.Method50}
+
 
 
 #### Request {#DangerousRequestArguments.Method50_Request}
@@ -719,6 +768,7 @@
 ### Method51 {#DangerousRequestArguments.Method51}
 
 
+
 #### Request {#DangerousRequestArguments.Method51_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -732,6 +782,7 @@
 
 
 ### Method52 {#DangerousRequestArguments.Method52}
+
 
 
 #### Request {#DangerousRequestArguments.Method52_Request}
@@ -749,6 +800,7 @@
 ### Method53 {#DangerousRequestArguments.Method53}
 
 
+
 #### Request {#DangerousRequestArguments.Method53_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -762,6 +814,7 @@
 
 
 ### Method54 {#DangerousRequestArguments.Method54}
+
 
 
 #### Request {#DangerousRequestArguments.Method54_Request}
@@ -779,6 +832,7 @@
 ### Method6 {#DangerousRequestArguments.Method6}
 
 
+
 #### Request {#DangerousRequestArguments.Method6_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -792,6 +846,7 @@
 
 
 ### Method7 {#DangerousRequestArguments.Method7}
+
 
 
 #### Request {#DangerousRequestArguments.Method7_Request}
@@ -809,6 +864,7 @@
 ### Method8 {#DangerousRequestArguments.Method8}
 
 
+
 #### Request {#DangerousRequestArguments.Method8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -822,6 +878,7 @@
 
 
 ### Method9 {#DangerousRequestArguments.Method9}
+
 
 
 #### Request {#DangerousRequestArguments.Method9_Request}
@@ -859,6 +916,7 @@
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.method.request.arguments.camel1.test.fidl;l=6">argtype</a></td>
             <td>
                 <code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

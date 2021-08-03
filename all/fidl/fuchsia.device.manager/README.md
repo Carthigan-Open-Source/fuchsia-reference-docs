@@ -5,6 +5,7 @@
 # fuchsia.device.manager
 
 
+
 ## **PROTOCOLS**
 
 ## Administrator {#Administrator}
@@ -12,10 +13,12 @@
 
 <p>Provides administration services for the device manager service and the device tree it controls.</p>
 
+
 ### Suspend {#Administrator.Suspend}
 
 <p>Ask all devices to enter the suspend state indicated by <code>flags</code>. Flags should be some
 combination of <code>DEVICE_SUSPEND_FLAG_*</code> from the DDK.</p>
+
 
 #### Request {#Administrator.Suspend_Request}
 <table>
@@ -52,6 +55,7 @@ the exited fshost. This function will not return until the devices are
 suspended. If there are no devices that live in storage, this function
 will immediatetly return.</p>
 
+
 #### Request {#Administrator.UnregisterSystemStorageForShutdown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -74,11 +78,13 @@ will immediatetly return.</p>
 <p>Interface for drivers in driver host to coordinate with the driver
 manager.</p>
 
+
 ### AddCompositeDevice {#Coordinator.AddCompositeDevice}
 
 <p>Adds the given composite device.  This causes the devcoordinator to try to match the
 fragments against the existing device tree, and to monitor all new device additions
 in order to find the fragments as they are created.</p>
+
 
 #### Request {#Coordinator.AddCompositeDevice_Request}
 <table>
@@ -115,6 +121,7 @@ as its primary protocol id.  <code>args</code> should only be used for shadowed 
 and will be forwarded to the shadow device. <code>client_remote</code>, if present,
 will be passed to the device as an open connection for the client.
 On success, the returned <code>local_device_id</code> is the identifier assigned by devmgr.</p>
+
 
 #### Request {#Coordinator.AddDevice_Request}
 <table>
@@ -191,6 +198,7 @@ On success, the returned <code>local_device_id</code> is the identifier assigned
 
 <p>Add metadata blob associated with this device and the given key.</p>
 
+
 #### Request {#Coordinator.AddMetadata_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -222,6 +230,7 @@ On success, the returned <code>local_device_id</code> is the identifier assigned
 <p>Attempt to bind a driver against this device.  If <code>driver_path</code> is null,
 this will initiate the driver matching algorithm.</p>
 
+
 #### Request {#Coordinator.BindDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -246,6 +255,7 @@ this will initiate the driver matching algorithm.</p>
 ### GetMetadata {#Coordinator.GetMetadata}
 
 <p>Retrieve the metadata blob associated with this device and the given key.</p>
+
 
 #### Request {#Coordinator.GetMetadata_Request}
 <table>
@@ -272,6 +282,7 @@ this will initiate the driver matching algorithm.</p>
 
 <p>Retrieve the metadata size associated with this device and the given key.</p>
 
+
 #### Request {#Coordinator.GetMetadataSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -297,6 +308,7 @@ this will initiate the driver matching algorithm.</p>
 
 <p>Returns the topological path of this device.</p>
 
+
 #### Request {#Coordinator.GetTopologicalPath_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -316,6 +328,7 @@ this will initiate the driver matching algorithm.</p>
 ### LoadFirmware {#Coordinator.LoadFirmware}
 
 <p>Requests that the firmware at the given path be loaded and returned.</p>
+
 
 #### Request {#Coordinator.LoadFirmware_Request}
 <table>
@@ -350,6 +363,7 @@ requesting device, associates it with the device at <code>device_path</code>.  I
 the device at <code>device_path</code> is not a child of the requesting device AND
 the requesting device is not running in the sys devhost, then this will
 fail.</p>
+
 
 #### Request {#Coordinator.PublishMetadata_Request}
 <table>
@@ -390,6 +404,7 @@ each device hook in nanoseconds.
 Returns whether the compatibility tests started, and does not convey
 anything about the status of the test.</p>
 
+
 #### Request {#Coordinator.RunCompatibilityTests_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -417,6 +432,7 @@ anything about the status of the test.</p>
 and the unbinding of its children.
 If <code>unbind_self</code> is true, the unbind hook for this device will also be called.</p>
 
+
 #### Request {#Coordinator.ScheduleRemove_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -433,6 +449,7 @@ If <code>unbind_self</code> is true, the unbind hook for this device will also b
 
 <p>Requests the devcoordinator schedule the unbinding of this device's children.</p>
 
+
 #### Request {#Coordinator.ScheduleUnbindChildren_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -448,10 +465,12 @@ If <code>unbind_self</code> is true, the unbind hook for this device will also b
 how much data they want. Use the returned <code>written</code> value to read the data, no string
 termination is guaranteed.</p>
 
+
 ### DumpBindingProperties {#DebugDumper.DumpBindingProperties}
 
 <p>Print all devices and their binding properties into <code>output</code>, returns bytes <code>written</code>
 and bytes <code>available</code> to write.</p>
+
 
 #### Request {#DebugDumper.DumpBindingProperties_Request}
 <table>
@@ -488,6 +507,7 @@ and bytes <code>available</code> to write.</p>
 
 <p>Print information about all drivers into <code>output</code>, returns bytes <code>written</code> and bytes <code>available</code> to write.</p>
 
+
 #### Request {#DebugDumper.DumpDrivers_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -522,6 +542,7 @@ and bytes <code>available</code> to write.</p>
 ### DumpTree {#DebugDumper.DumpTree}
 
 <p>Print device tree into <code>output</code>, returns bytes <code>written</code> and bytes <code>available</code> to write.</p>
+
 
 #### Request {#DebugDumper.DumpTree_Request}
 <table>
@@ -559,6 +580,7 @@ and bytes <code>available</code> to write.</p>
 
 <p>Protocol for controlling devices in a devhost process from the devcoordinator</p>
 
+
 ### BindDriver {#DeviceController.BindDriver}
 
 <p>Bind the requested driver to this device.  <code>driver_path</code> is informational,
@@ -567,6 +589,7 @@ each time they use a <code>driver</code> VMO with the same contents. Returns a <
 and optionally a channel to the driver's test output. <code>test_output</code> will be
 not present unless the driver is configured to run its run_unit_tests hook, in
 which case the other end of the channel will have been passed to the driver.</p>
+
 
 #### Request {#DeviceController.BindDriver_Request}
 <table>
@@ -605,6 +628,7 @@ which case the other end of the channel will have been passed to the driver.</p>
 invoked <code>ScheduleRemove</code>. This is a special case that can be removed
 once <code>device_remove</code> invokes <code>unbind</code>.</p>
 
+
 #### Request {#DeviceController.CompleteRemoval_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -625,6 +649,7 @@ once <code>device_remove</code> invokes <code>unbind</code>.</p>
 
 <p>Give this device a channel to its shadow in another process.</p>
 
+
 #### Request {#DeviceController.ConnectProxy_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -640,6 +665,7 @@ once <code>device_remove</code> invokes <code>unbind</code>.</p>
 ### Init {#DeviceController.Init}
 
 <p>Ask devhost to call the device init hook.</p>
+
 
 #### Request {#DeviceController.Init_Request}
 <table>
@@ -660,6 +686,7 @@ once <code>device_remove</code> invokes <code>unbind</code>.</p>
 ### Open {#DeviceController.Open}
 
 <p>See fuchsia.io.Directory/Open for information.</p>
+
 
 #### Request {#DeviceController.Open_Request}
 <table>
@@ -693,6 +720,7 @@ once <code>device_remove</code> invokes <code>unbind</code>.</p>
 <p>Ask devhost to resume this device, using the target system state indicated by
 'target_system_state'.</p>
 
+
 #### Request {#DeviceController.Resume_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -717,6 +745,7 @@ once <code>device_remove</code> invokes <code>unbind</code>.</p>
 ### Suspend {#DeviceController.Suspend}
 
 <p>Ask devhost to suspend this device, using the target state indicated by <code>flags</code>.</p>
+
 
 #### Request {#DeviceController.Suspend_Request}
 <table>
@@ -744,6 +773,7 @@ once <code>device_remove</code> invokes <code>unbind</code>.</p>
 <p>Ask devhost to unbind this device. On success, the remote end of this
 interface channel will close instead of returning a result.</p>
 
+
 #### Request {#DeviceController.Unbind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -766,12 +796,14 @@ interface channel will close instead of returning a result.</p>
 <p>This protocol represents watching a specific class of devices. Each client
 that connects will be able to poll <code>NextDevice</code> to be able to get all devices.</p>
 
+
 ### NextDevice {#DeviceWatcher.NextDevice}
 
 <p>A Hanging-Get API that returns the next device. This will not return until
 there is a new device available. Call this repeatedly to get all devices.
 If there is already an outstanding request then calling this again will return
 ZX_ERR_ALREADY_BOUND.</p>
+
 
 #### Request {#DeviceWatcher.NextDevice_Request}
 <table>
@@ -794,6 +826,7 @@ ZX_ERR_ALREADY_BOUND.</p>
 
 <p>Protocol for controlling a driver host process from the driver manager</p>
 
+
 ### CreateCompositeDevice {#DriverHostController.CreateCompositeDevice}
 
 <p>Introduce a composite device that has the given name and properties.
@@ -803,6 +836,7 @@ will match the original composite creation request.  The new device will
 communicate with devcoordinator via <code>rpc</code>.</p>
 <p><code>local_device_id</code> will be a unique value within the device's devhost, identifying
 the resulting composite device.</p>
+
 
 #### Request {#DriverHostController.CreateCompositeDevice_Request}
 <table>
@@ -859,6 +893,7 @@ to create the Platform Bus, in which case it will be a channel to a
 fuchsia.boot.Items protocol.</p>
 <p><code>local_device_id</code> will be a unique value within the device's devhost</p>
 
+
 #### Request {#DriverHostController.CreateDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -907,6 +942,7 @@ fuchsia.boot.Items protocol.</p>
 and claims to support the given <code>protocol_id</code>.  This device will communicate
 with the devcoordinator via <code>coordinator</code>. Implements DeviceController on device_controller_rpc</p>
 
+
 #### Request {#DriverHostController.CreateDeviceStub_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -939,6 +975,7 @@ with the devcoordinator via <code>coordinator</code>. Implements DeviceControlle
 <p>Request to restart the driver host. Also restarts all children devices and drivers and
 rebinds them once the Driver Host has restarted.</p>
 
+
 #### Request {#DriverHostController.Restart_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -961,6 +998,7 @@ rebinds them once the Driver Host has restarted.</p>
 <p>Provides protocol for managing driver manager and all the devices during a
 system state transition.</p>
 
+
 ### SetTerminationSystemState {#SystemStateTransition.SetTerminationSystemState}
 
 <p>Sets and updates the termination SystemPowerState of driver_manager.
@@ -971,6 +1009,7 @@ Returns ZX_ERR_INVALID_ARGS if the system power state is not a shutdown/reboot
 state(POWEROFF, REBOOT, REBOOT_BOOTLOADER, REBOOT_RECOVERY, MEXEC)
 Returns ZX_ERR_BAD_STATE if driver_manager is unable to save the state.
 Each time the api is called the termination state is updated and cached.</p>
+
 
 #### Request {#SystemStateTransition.SetTerminationSystemState_Request}
 <table>
@@ -1002,6 +1041,7 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BindInstruction.op">
             <td><code>op</code></td>
@@ -1009,6 +1049,7 @@ Each time the api is called the termination state is updated and cached.</p>
                 <code>uint32</code>
             </td>
             <td><p>bitfield that encodes the operation and execution conditions</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BindInstruction.arg">
@@ -1017,6 +1058,7 @@ Each time the api is called the termination state is updated and cached.</p>
                 <code>uint32</code>
             </td>
             <td><p>bitfield that encodes the arguments</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BindInstruction.debug">
@@ -1025,6 +1067,7 @@ Each time the api is called the termination state is updated and cached.</p>
                 <code>uint32</code>
             </td>
             <td><p>bitfield that encodes debugging information</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1036,54 +1079,62 @@ Each time the api is called the termination state is updated and cached.</p>
 <p>Composite device parts and properties</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CompositeDeviceDescriptor.props">
             <td><code>props</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DeviceProperty'>DeviceProperty</a>&gt;[256]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CompositeDeviceDescriptor.str_props">
             <td><code>str_props</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DeviceStrProperty'>DeviceStrProperty</a>&gt;[256]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CompositeDeviceDescriptor.fragments">
             <td><code>fragments</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DeviceFragment'>DeviceFragment</a>&gt;[16]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CompositeDeviceDescriptor.primary_fragment_index">
             <td><code>primary_fragment_index</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CompositeDeviceDescriptor.spawn_colocated">
             <td><code>spawn_colocated</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CompositeDeviceDescriptor.metadata">
             <td><code>metadata</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DeviceMetadata'>DeviceMetadata</a>&gt;[32]?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Coordinator_AddCompositeDevice_Response  {#Coordinator_AddCompositeDevice_Response data-text="Coordinator_AddCompositeDevice_Response"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=359)*
+
 
 
 
@@ -1096,19 +1147,22 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Coordinator_AddDevice_Response.local_device_id">
             <td><code>local_device_id</code></td>
             <td>
                 <code><a class='link' href='#LocalDeviceId'>LocalDeviceId</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Coordinator_AddMetadata_Response  {#Coordinator_AddMetadata_Response data-text="Coordinator_AddMetadata_Response"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=340)*
+
 
 
 
@@ -1121,6 +1175,7 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -1130,13 +1185,15 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Coordinator_GetMetadataSize_Response.size">
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1146,13 +1203,15 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Coordinator_GetMetadata_Response.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[8192]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1162,13 +1221,15 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Coordinator_GetTopologicalPath_Response.path">
             <td><code>path</code></td>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1178,26 +1239,30 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Coordinator_LoadFirmware_Response.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Coordinator_LoadFirmware_Response.size">
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Coordinator_PublishMetadata_Response  {#Coordinator_PublishMetadata_Response data-text="Coordinator_PublishMetadata_Response"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=351)*
+
 
 
 
@@ -1210,13 +1275,15 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Coordinator_RunCompatibilityTests_Response.status">
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#CompatibilityTestStatus'>CompatibilityTestStatus</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1226,12 +1293,14 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### DeviceController_Unbind_Response  {#DeviceController_Unbind_Response data-text="DeviceController_Unbind_Response"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=160)*
+
 
 
 
@@ -1245,20 +1314,23 @@ Each time the api is called the termination state is updated and cached.</p>
 <p>A piece of a composite device</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceFragment.name">
             <td><code>name</code></td>
             <td>
                 <code>string[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceFragment.parts">
             <td><code>parts</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DeviceFragmentPart'>DeviceFragmentPart</a>&gt;[16]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1269,13 +1341,15 @@ Each time the api is called the termination state is updated and cached.</p>
 <p>A part of a description of a DeviceFragment</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceFragmentPart.match_program">
             <td><code>match_program</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#BindInstruction'>BindInstruction</a>&gt;[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1286,20 +1360,23 @@ Each time the api is called the termination state is updated and cached.</p>
 <p>Metadata that can be added to a device</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceMetadata.key">
             <td><code>key</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceMetadata.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[8192]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1310,27 +1387,31 @@ Each time the api is called the termination state is updated and cached.</p>
 <p>This has the same structure as zx_device_prop_t.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceProperty.id">
             <td><code>id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceProperty.reserved">
             <td><code>reserved</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceProperty.value">
             <td><code>value</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1340,20 +1421,23 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DevicePropertyList.props">
             <td><code>props</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DeviceProperty'>DeviceProperty</a>&gt;[256]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DevicePropertyList.str_props">
             <td><code>str_props</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DeviceStrProperty'>DeviceStrProperty</a>&gt;[256]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1363,20 +1447,23 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceStrProperty.key">
             <td><code>key</code></td>
             <td>
                 <code>string[255]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceStrProperty.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#PropertyValue'>PropertyValue</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1386,13 +1473,15 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceWatcher_NextDevice_Response.device">
             <td><code>device</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1402,26 +1491,30 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Fragment.name">
             <td><code>name</code></td>
             <td>
                 <code>string[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Fragment.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#LocalDeviceId'>LocalDeviceId</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### SystemStateTransition_SetTerminationSystemState_Response  {#SystemStateTransition_SetTerminationSystemState_Response data-text="SystemStateTransition_SetTerminationSystemState_Response"}
 *Defined in [fuchsia.device.manager/system-state-transition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/system-state-transition.fidl;l=23)*
+
 
 
 
@@ -1441,35 +1534,43 @@ Type: <code>uint32</code>
 <p>A enum of CompatibilityTestStatus</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CompatibilityTestStatus.OK">
             <td><code>OK</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CompatibilityTestStatus.ERR_BIND_NO_DDKADD">
             <td><code>ERR_BIND_NO_DDKADD</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CompatibilityTestStatus.ERR_BIND_TIMEOUT">
             <td><code>ERR_BIND_TIMEOUT</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CompatibilityTestStatus.ERR_UNBIND_NO_DDKREMOVE">
             <td><code>ERR_UNBIND_NO_DDKREMOVE</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CompatibilityTestStatus.ERR_UNBIND_TIMEOUT">
             <td><code>ERR_UNBIND_TIMEOUT</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CompatibilityTestStatus.ERR_SUSPEND_DDKREMOVE">
             <td><code>ERR_SUSPEND_DDKREMOVE</code></td>
             <td><code>6</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CompatibilityTestStatus.ERR_INTERNAL">
             <td><code>ERR_INTERNAL</code></td>
             <td><code>7</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1482,23 +1583,27 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=359)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Coordinator_AddCompositeDevice_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Coordinator_AddCompositeDevice_Response'>Coordinator_AddCompositeDevice_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Coordinator_AddCompositeDevice_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Coordinator_AddDevice_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Coordinator_AddDevice_Result data-text="Coordinator_AddDevice_Result"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=283)*
+
 
 
 <table>
@@ -1507,17 +1612,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Coordinator_AddDevice_Response'>Coordinator_AddDevice_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Coordinator_AddDevice_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Coordinator_AddMetadata_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Coordinator_AddMetadata_Result data-text="Coordinator_AddMetadata_Result"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=340)*
+
 
 
 <table>
@@ -1526,17 +1634,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Coordinator_AddMetadata_Response'>Coordinator_AddMetadata_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Coordinator_AddMetadata_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Coordinator_BindDevice_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Coordinator_BindDevice_Result data-text="Coordinator_BindDevice_Result"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=303)*
+
 
 
 <table>
@@ -1545,17 +1656,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Coordinator_BindDevice_Response'>Coordinator_BindDevice_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Coordinator_BindDevice_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Coordinator_GetMetadataSize_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Coordinator_GetMetadataSize_Result data-text="Coordinator_GetMetadataSize_Result"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=329)*
+
 
 
 <table>
@@ -1564,17 +1678,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Coordinator_GetMetadataSize_Response'>Coordinator_GetMetadataSize_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Coordinator_GetMetadataSize_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Coordinator_GetMetadata_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Coordinator_GetMetadata_Result data-text="Coordinator_GetMetadata_Result"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=322)*
+
 
 
 <table>
@@ -1583,17 +1700,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Coordinator_GetMetadata_Response'>Coordinator_GetMetadata_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Coordinator_GetMetadata_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Coordinator_GetTopologicalPath_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Coordinator_GetTopologicalPath_Result data-text="Coordinator_GetTopologicalPath_Result"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=306)*
+
 
 
 <table>
@@ -1602,17 +1722,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Coordinator_GetTopologicalPath_Response'>Coordinator_GetTopologicalPath_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Coordinator_GetTopologicalPath_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Coordinator_LoadFirmware_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Coordinator_LoadFirmware_Result data-text="Coordinator_LoadFirmware_Result"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=314)*
+
 
 
 <table>
@@ -1621,17 +1744,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Coordinator_LoadFirmware_Response'>Coordinator_LoadFirmware_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Coordinator_LoadFirmware_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Coordinator_PublishMetadata_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Coordinator_PublishMetadata_Result data-text="Coordinator_PublishMetadata_Result"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=351)*
+
 
 
 <table>
@@ -1640,17 +1766,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Coordinator_PublishMetadata_Response'>Coordinator_PublishMetadata_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Coordinator_PublishMetadata_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Coordinator_RunCompatibilityTests_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Coordinator_RunCompatibilityTests_Result data-text="Coordinator_RunCompatibilityTests_Result"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=368)*
+
 
 
 <table>
@@ -1659,17 +1788,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Coordinator_RunCompatibilityTests_Response'>Coordinator_RunCompatibilityTests_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Coordinator_RunCompatibilityTests_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### DeviceController_CompleteRemoval_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DeviceController_CompleteRemoval_Result data-text="DeviceController_CompleteRemoval_Result"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=165)*
+
 
 
 <table>
@@ -1678,17 +1810,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#DeviceController_CompleteRemoval_Response'>DeviceController_CompleteRemoval_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DeviceController_CompleteRemoval_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### DeviceController_Unbind_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DeviceController_Unbind_Result data-text="DeviceController_Unbind_Result"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=160)*
+
 
 
 <table>
@@ -1697,17 +1832,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#DeviceController_Unbind_Response'>DeviceController_Unbind_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DeviceController_Unbind_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### DeviceWatcher_NextDevice_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceWatcher_NextDevice_Result data-text="DeviceWatcher_NextDevice_Result"}
 *Defined in [fuchsia.device.manager/device-watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/device-watcher.fidl;l=15)*
+
 
 
 <table>
@@ -1716,17 +1854,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#DeviceWatcher_NextDevice_Response'>DeviceWatcher_NextDevice_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DeviceWatcher_NextDevice_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### PropertyValue [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PropertyValue data-text="PropertyValue"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=18)*
+
 
 
 <table>
@@ -1735,23 +1876,27 @@ Type: <code>uint32</code>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PropertyValue.str_value">
             <td><code>str_value</code></td>
             <td>
                 <code>string[255]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PropertyValue.bool_value">
             <td><code>bool_value</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SystemStateTransition_SetTerminationSystemState_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SystemStateTransition_SetTerminationSystemState_Result data-text="SystemStateTransition_SetTerminationSystemState_Result"}
 *Defined in [fuchsia.device.manager/system-state-transition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/system-state-transition.fidl;l=23)*
+
 
 
 <table>
@@ -1760,13 +1905,15 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#SystemStateTransition_SetTerminationSystemState_Response'>SystemStateTransition_SetTerminationSystemState_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SystemStateTransition_SetTerminationSystemState_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1781,16 +1928,19 @@ Type: <code>uint32</code>
 <p>Bit flags for device add configuration</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AddDeviceConfig.ALLOW_MULTI_COMPOSITE">
             <td>ALLOW_MULTI_COMPOSITE</td>
             <td>1</td>
             <td><p>Device can be a fragment in multiple composite devices</p>
+
 </td>
         </tr><tr id="AddDeviceConfig.SKIP_AUTOBIND">
             <td>SKIP_AUTOBIND</td>
             <td>4</td>
             <td><p>Device should not trigger the auto-bind mechanism</p>
+
 </td>
         </tr></table>
 
@@ -1805,7 +1955,8 @@ Type: <code>uint32</code>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="DEVICE_ARGS_MAX">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=57">DEVICE_ARGS_MAX</a></td>
@@ -1814,6 +1965,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of bytes in a device arguments string.</p>
+
 </td>
         </tr>
     <tr id="DEVICE_FRAGMENT_PARTS_MAX">
@@ -1823,6 +1975,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of parts that a composite device fragment can have</p>
+
 </td>
         </tr>
     <tr id="DEVICE_FRAGMENT_PART_INSTRUCTIONS_MAX">
@@ -1832,6 +1985,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of instructions in the match program of a device fragment part</p>
+
 </td>
         </tr>
     <tr id="DEVICE_NAME_MAX">
@@ -1841,6 +1995,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>This definition must match <code>ZX_DEVICE_NAME_MAX</code> and is checked by a static assert.</p>
+
 </td>
         </tr>
     <tr id="DEVICE_PATH_MAX">
@@ -1850,6 +2005,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of bytes in a path</p>
+
 </td>
         </tr>
     <tr id="FRAGMENTS_MAX">
@@ -1859,6 +2015,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of fragments that a composite device can have</p>
+
 </td>
         </tr>
     <tr id="FRAGMENT_NAME_MAX">
@@ -1867,7 +2024,8 @@ Type: <code>uint32</code>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="METADATA_BYTES_MAX">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=60">METADATA_BYTES_MAX</a></td>
@@ -1876,6 +2034,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of bytes in a metadata payload</p>
+
 </td>
         </tr>
     <tr id="METADATA_MAX">
@@ -1885,6 +2044,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of metadata that can be added to a device</p>
+
 </td>
         </tr>
     <tr id="PROPERTIES_MAX">
@@ -1894,6 +2054,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of properties that can be attached to a device</p>
+
 </td>
         </tr>
     <tr id="STR_LENGTH_MAX">
@@ -1903,6 +2064,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum length of a string property key and value.</p>
+
 </td>
         </tr>
     <tr id="STR_PROPERTIES_MAX">
@@ -1912,6 +2074,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of string properties that can be attached to a device</p>
+
 </td>
         </tr>
     <tr id="SUSPEND_FLAG_MEXEC">
@@ -1920,7 +2083,8 @@ Type: <code>uint32</code>
                     <code>3705406208</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="SUSPEND_FLAG_POWEROFF">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/administrator.fidl;l=13">SUSPEND_FLAG_POWEROFF</a></td>
@@ -1928,7 +2092,8 @@ Type: <code>uint32</code>
                     <code>3705405952</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="SUSPEND_FLAG_REBOOT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/administrator.fidl;l=10">SUSPEND_FLAG_REBOOT</a></td>
@@ -1937,6 +2102,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>All available suspend flags</p>
+
 </td>
         </tr>
     <tr id="SUSPEND_FLAG_REBOOT_BOOTLOADER">
@@ -1945,7 +2111,8 @@ Type: <code>uint32</code>
                     <code>3705405697</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="SUSPEND_FLAG_REBOOT_RECOVERY">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/administrator.fidl;l=12">SUSPEND_FLAG_REBOOT_RECOVERY</a></td>
@@ -1953,7 +2120,8 @@ Type: <code>uint32</code>
                     <code>3705405698</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="SUSPEND_FLAG_SUSPEND_RAM">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/administrator.fidl;l=15">SUSPEND_FLAG_SUSPEND_RAM</a></td>
@@ -1961,7 +2129,8 @@ Type: <code>uint32</code>
                     <code>3705406464</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>
@@ -1975,6 +2144,7 @@ Type: <code>uint32</code>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=47">LocalDeviceId</a></td>
             <td>
                 <code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

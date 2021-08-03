@@ -5,6 +5,7 @@
 # test.time
 
 
+
 ## **PROTOCOLS**
 
 ## TimeSourceControl {#TimeSourceControl}
@@ -15,11 +16,13 @@ launches and establishes a time source channel to the dev time source. This prot
 the dev time source to pass a channel to delegate the implementation of the connection to the
 test component.</p>
 
+
 ### ConnectPushSource {#TimeSourceControl.ConnectPushSource}
 
 <p>Forward a PushSource connection.
 TODO(satsukiu): possibly add an enum signifying the role (primary, monitor) of the
 connecting PushSource.</p>
+
 
 #### Request {#TimeSourceControl.ConnectPushSource_Request}
 <table>

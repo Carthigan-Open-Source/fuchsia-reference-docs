@@ -5,6 +5,7 @@
 # fuchsia.test.hub
 
 
+
 ## **PROTOCOLS**
 
 ## HubReport {#HubReport}
@@ -13,10 +14,12 @@
 <p>A protocol used in testing by a component instance to propagate its view of
 hub directory to the integration test.</p>
 
+
 ### ListDirectory {#HubReport.ListDirectory}
 
 <p>Returns a list of the entiries within the directories specified by the
 provided path.</p>
+
 
 #### Request {#HubReport.ListDirectory_Request}
 <table>
@@ -42,6 +45,7 @@ provided path.</p>
 ### ReportFileContent {#HubReport.ReportFileContent}
 
 <p>Returns the content of the file specified by the provided path.</p>
+
 
 #### Request {#HubReport.ReportFileContent_Request}
 <table>
@@ -89,6 +93,7 @@ provided path.</p>
                 <td><code>uint64</code></td>
             <td><p>The maximum number of entries to report within a directory in tests.
 This capacity is currently set somewhat arbitrarily.</p>
+
 </td>
         </tr>
     

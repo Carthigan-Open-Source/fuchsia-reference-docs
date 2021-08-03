@@ -5,15 +5,18 @@
 # fuchsia.device.environment.test
 
 
+
 ## **PROTOCOLS**
 
 ## TestDevice {#TestDevice}
 *Defined in [fuchsia.device.environment.test/environment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-environment-test/environment.test.fidl;l=6)*
 
 
+
 ### GetServiceList {#TestDevice.GetServiceList}
 
 <p>Returns a list of all services available under /svc/.</p>
+
 
 #### Request {#TestDevice.GetServiceList_Request}
 <table>

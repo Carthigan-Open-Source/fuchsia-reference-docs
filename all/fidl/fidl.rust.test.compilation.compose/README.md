@@ -5,13 +5,16 @@
 # fidl.rust.test.compilation.compose
 
 
+
 ## **PROTOCOLS**
 
 ## TestComposeInterface {#TestComposeInterface}
 *Defined in [fidl.rust.test.compilation.compose/compilation_compose.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/compilation_tests/compilation_compose.test.fidl;l=8)*
 
 
+
 ### TestErrorMethod {#TestComposeInterface.TestErrorMethod}
+
 
 
 #### Request {#TestComposeInterface.TestErrorMethod_Request}
@@ -36,6 +39,7 @@
         </tr></table>
 
 ### TestMethod {#TestComposeInterface.TestMethod}
+
 
 
 #### Request {#TestComposeInterface.TestMethod_Request}
@@ -64,6 +68,7 @@
 
 
 
+
 #### Response {#TestComposeInterface.TestNameClashesEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -85,6 +90,7 @@
         </tr></table>
 
 ### TestNameClashesOneWay {#TestComposeInterface.TestNameClashesOneWay}
+
 
 
 #### Request {#TestComposeInterface.TestNameClashesOneWay_Request}
@@ -110,6 +116,7 @@
 
 
 ### TestNameClashesTwoWay {#TestComposeInterface.TestNameClashesTwoWay}
+
 
 
 #### Request {#TestComposeInterface.TestNameClashesTwoWay_Request}
@@ -156,6 +163,7 @@
 ### TestNewMethod {#TestComposeInterface.TestNewMethod}
 
 
+
 #### Request {#TestComposeInterface.TestNewMethod_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -178,6 +186,7 @@
         </tr></table>
 
 ### TestNullableXUnion {#TestComposeInterface.TestNullableXUnion}
+
 
 
 #### Request {#TestComposeInterface.TestNullableXUnion_Request}
@@ -211,13 +220,15 @@
 <p>Same type name as the one we have a dep on.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Result.ensure_that_type_named_result_compiles">
             <td><code>ensure_that_type_named_result_compiles</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

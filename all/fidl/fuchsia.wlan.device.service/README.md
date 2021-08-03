@@ -5,13 +5,16 @@
 # fuchsia.wlan.device.service
 
 
+
 ## **PROTOCOLS**
 
 ## DeviceMonitor {#DeviceMonitor}
 *Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=163)*
 
 
+
 ### ClearCountry {#DeviceMonitor.ClearCountry}
+
 
 
 #### Request {#DeviceMonitor.ClearCountry_Request}
@@ -36,6 +39,7 @@
         </tr></table>
 
 ### CreateIface {#DeviceMonitor.CreateIface}
+
 
 
 #### Request {#DeviceMonitor.CreateIface_Request}
@@ -67,6 +71,7 @@
 ### DestroyIface {#DeviceMonitor.DestroyIface}
 
 
+
 #### Request {#DeviceMonitor.DestroyIface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -89,6 +94,7 @@
         </tr></table>
 
 ### GetCountry {#DeviceMonitor.GetCountry}
+
 
 
 #### Request {#DeviceMonitor.GetCountry_Request}
@@ -115,6 +121,7 @@
 ### GetDevPath {#DeviceMonitor.GetDevPath}
 
 
+
 #### Request {#DeviceMonitor.GetDevPath_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -137,6 +144,7 @@
         </tr></table>
 
 ### GetSupportedMacRoles {#DeviceMonitor.GetSupportedMacRoles}
+
 
 
 #### Request {#DeviceMonitor.GetSupportedMacRoles_Request}
@@ -163,6 +171,7 @@
 ### ListPhys {#DeviceMonitor.ListPhys}
 
 
+
 #### Request {#DeviceMonitor.ListPhys_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -180,6 +189,7 @@
         </tr></table>
 
 ### SetCountry {#DeviceMonitor.SetCountry}
+
 
 
 #### Request {#DeviceMonitor.SetCountry_Request}
@@ -206,6 +216,7 @@
 ### WatchDevices {#DeviceMonitor.WatchDevices}
 
 
+
 #### Request {#DeviceMonitor.WatchDevices_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -222,7 +233,9 @@
 *Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=106)*
 
 
+
 ### AddIface {#DeviceService.AddIface}
+
 
 
 #### Request {#DeviceService.AddIface_Request}
@@ -254,6 +267,7 @@
 ### GetApSme {#DeviceService.GetApSme}
 
 
+
 #### Request {#DeviceService.GetApSme_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -281,6 +295,7 @@
         </tr></table>
 
 ### GetClientSme {#DeviceService.GetClientSme}
+
 
 
 #### Request {#DeviceService.GetClientSme_Request}
@@ -312,6 +327,7 @@
 ### GetIfaceStats {#DeviceService.GetIfaceStats}
 
 
+
 #### Request {#DeviceService.GetIfaceStats_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -339,6 +355,7 @@
         </tr></table>
 
 ### GetMeshSme {#DeviceService.GetMeshSme}
+
 
 
 #### Request {#DeviceService.GetMeshSme_Request}
@@ -370,6 +387,7 @@
 ### GetMinstrelList {#DeviceService.GetMinstrelList}
 
 
+
 #### Request {#DeviceService.GetMinstrelList_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -397,6 +415,7 @@
         </tr></table>
 
 ### GetMinstrelStats {#DeviceService.GetMinstrelStats}
+
 
 
 #### Request {#DeviceService.GetMinstrelStats_Request}
@@ -433,6 +452,7 @@
 ### ListIfaces {#DeviceService.ListIfaces}
 
 
+
 #### Request {#DeviceService.ListIfaces_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -450,6 +470,7 @@
         </tr></table>
 
 ### QueryIface {#DeviceService.QueryIface}
+
 
 
 #### Request {#DeviceService.QueryIface_Request}
@@ -482,7 +503,9 @@
 *Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=90)*
 
 
+
 ### OnIfaceAdded {#DeviceWatcher.OnIfaceAdded}
+
 
 
 
@@ -502,6 +525,7 @@
 
 
 
+
 #### Response {#DeviceWatcher.OnIfaceRemoved_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -517,6 +541,7 @@
 
 
 
+
 #### Response {#DeviceWatcher.OnPhyAdded_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -528,6 +553,7 @@
         </tr></table>
 
 ### OnPhyRemoved {#DeviceWatcher.OnPhyRemoved}
+
 
 
 
@@ -551,27 +577,31 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddIfaceRequest.phy_id">
             <td><code>phy_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AddIfaceRequest.assigned_iface_id">
             <td><code>assigned_iface_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AddIfaceRequest.iface">
             <td><code>iface</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.mlme/'>fuchsia.wlan.mlme</a>/<a class='link' href='../fuchsia.wlan.mlme/#MLME'>MLME</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -581,13 +611,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddIfaceResponse.iface_id">
             <td><code>iface_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -597,13 +629,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ClearCountryRequest.phy_id">
             <td><code>phy_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -613,27 +647,31 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateIfaceRequest.phy_id">
             <td><code>phy_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateIfaceRequest.role">
             <td><code>role</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.device/'>fuchsia.wlan.device</a>/<a class='link' href='../fuchsia.wlan.device/#MacRole'>MacRole</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="CreateIfaceRequest.mac_addr">
             <td><code>mac_addr</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[6]?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -643,13 +681,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateIfaceResponse.iface_id">
             <td><code>iface_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -659,13 +699,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DestroyIfaceRequest.iface_id">
             <td><code>iface_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -675,13 +717,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceMonitor_GetCountry_Response.resp">
             <td><code>resp</code></td>
             <td>
                 <code><a class='link' href='#GetCountryResponse'>GetCountryResponse</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -691,13 +735,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GetCountryResponse.alpha2">
             <td><code>alpha2</code></td>
             <td>
                 <code>uint8[2]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -707,13 +753,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IfaceListItem.iface_id">
             <td><code>iface_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -723,13 +771,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ListIfacesResponse.ifaces">
             <td><code>ifaces</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#IfaceListItem'>IfaceListItem</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -739,13 +789,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ListPhysResponse.phys">
             <td><code>phys</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PhyListItem'>PhyListItem</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -755,26 +807,30 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PhyListItem.phy_id">
             <td><code>phy_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PhyListItem.path">
             <td><code>path</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### QueryIfaceResponse  {#QueryIfaceResponse data-text="QueryIfaceResponse"}
 *Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=34)*
+
 
 
 
@@ -785,6 +841,7 @@
                 <code><a class='link' href='../fuchsia.wlan.device/'>fuchsia.wlan.device</a>/<a class='link' href='../fuchsia.wlan.device/#MacRole'>MacRole</a></code>
             </td>
             <td><p>The role the iface is currently operating in, e.g., client role.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="QueryIfaceResponse.id">
@@ -793,6 +850,7 @@
                 <code>uint16</code>
             </td>
             <td><p>The iface's global ID.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="QueryIfaceResponse.phy_id">
@@ -801,6 +859,7 @@
                 <code>uint16</code>
             </td>
             <td><p>Iface's PHY ID.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="QueryIfaceResponse.phy_assigned_id">
@@ -809,6 +868,7 @@
                 <code>uint16</code>
             </td>
             <td><p>Local ID assigned by this iface's PHY.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="QueryIfaceResponse.mac_addr">
@@ -817,6 +877,7 @@
                 <code>uint8[6]</code>
             </td>
             <td><p>The iface's MAC.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="QueryIfaceResponse.driver_features">
@@ -825,6 +886,7 @@
                 <code>vector&lt;<a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#DriverFeature'>DriverFeature</a>&gt;[32]</code>
             </td>
             <td><p>The driver features supported on this iface.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -835,13 +897,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QueryPhyRequest.phy_id">
             <td><code>phy_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -851,13 +915,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QueryPhyResponse.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.device/'>fuchsia.wlan.device</a>/<a class='link' href='../fuchsia.wlan.device/#PhyInfo'>PhyInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -867,20 +933,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetCountryRequest.phy_id">
             <td><code>phy_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetCountryRequest.alpha2">
             <td><code>alpha2</code></td>
             <td>
                 <code>uint8[2]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -897,19 +966,22 @@
 *Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=183)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceMonitor_GetCountry_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DeviceMonitor_GetCountry_Response'>DeviceMonitor_GetCountry_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DeviceMonitor_GetCountry_Result.err">
             <td><code>err</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

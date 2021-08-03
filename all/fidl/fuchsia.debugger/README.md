@@ -5,16 +5,19 @@
 # fuchsia.debugger
 
 
+
 ## **PROTOCOLS**
 
 ## DebugAgent {#DebugAgent}
 *Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=9)*
 
 
+
 ### Connect {#DebugAgent.Connect}
 
 <p>Hand the debug agent a socket that connects it to the debugger. This
 will return ZX_ERR_ALREADY_BOUND if a connection already exists.</p>
+
 
 #### Request {#DebugAgent.Connect_Request}
 <table>

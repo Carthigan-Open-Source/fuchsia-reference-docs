@@ -5,6 +5,7 @@
 # fuchsia.ui.views
 
 
+
 ## **PROTOCOLS**
 
 ## Focuser {#Focuser}
@@ -13,6 +14,7 @@
 <p>A method of programmatically transferring view focus.</p>
 <p>The protocol client has implicit access to a requestor ViewRef, which is
 used as the basis for request authority.</p>
+
 
 ### RequestFocus {#Focuser.RequestFocus}
 
@@ -34,6 +36,7 @@ FocusEvent in time.</p>
 <li>if <code>view_ref</code>'s view is not hittable or may not receive focus
 etc. A denied request is indicated with a Error.</li>
 </ul>
+
 
 #### Request {#Focuser.RequestFocus_Request}
 <table>
@@ -125,6 +128,7 @@ as <code>fuchsia.ui.Scenic</code> and <code>fuchsia.ui.SessionListener</code>.</
 <p>See also: <code>fuchsia.intl.PropertyProvider</code>, <code>fuchsia.accessibility.PropertyProvider</code>.</p>
 <p>TODO(fxbug.dev/24402): Migrate all implementations of <code>ViewProvider</code> to use <code>View</code>.</p>
 
+
 ### Present {#View.Present}
 
 <p>Provides the View with an attachment point to Scenic's scene graph.</p>
@@ -137,6 +141,7 @@ newly-created View resource using a <code>fuchsia.ui.gfx.AddChildCmd</code>.</p>
 had already been called before), then it should terminate the connection
 with an error.</p>
 <p>TODO(fxbug.dev/24470): Allow re-parenting <code>View</code>s with a new <code>Present()</code> call.</p>
+
 
 #### Request {#View.Present_Request}
 <table>
@@ -160,6 +165,7 @@ protocol itself does not accept a ViewRef parameter. Clients, both trusted
 or otherwise, need access to view-focus state, so the protocol is
 deliberately minimal. Possession of a ViewRef (and this protocol) does not
 grant the power to learn about a ViewRef's focus state.</p>
+
 
 ### Watch {#ViewRefFocused.Watch}
 
@@ -187,6 +193,7 @@ focus-related services appropriately, such as IME.</p>
 <p>Flow control: The caller is allowed at most one in-flight |Watch| call
 at at time: subsequent |Watch| calls must wait until the acknowledgment
 returns. Non-compliance results in channel closure.</p>
+
 
 #### Request {#ViewRefFocused.Watch_Request}
 <table>
@@ -218,6 +225,7 @@ depending on view tree topology.  As such, &quot;installed&quot; cannot imply
 &quot;currently connected to view tree&quot;; even a hypothetical
 &quot;ViewRefConnected&quot; protocol is fundamentally racy.</p>
 
+
 ### Watch {#ViewRefInstalled.Watch}
 
 <p>Sets up a callback to fire when the requested |view_ref| is installed.</p>
@@ -235,6 +243,7 @@ determine ViewRef validity by listening for ZX_EVENTPAIR_PEER_CLOSED.</li>
 ViewRefs. There is at most one response per call back to the client.</p>
 <p>Note: Prior to installation, this |Watch| call is kept alive as long as
 the ViewRef is valid.</p>
+
 
 #### Request {#ViewRefInstalled.Watch_Request}
 <table>
@@ -266,6 +275,7 @@ the ViewRef is valid.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -281,13 +291,15 @@ global scene graph.  Each <code>ViewHolderToken</code> has exactly one correspon
 a <code>View</code> resource using the corresponding <code>ViewToken</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewHolderToken.value">
             <td><code>value</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -309,6 +321,7 @@ This convenience struct allows a protocol author to describe this traveling
 pair as one argument. It improves readability and reduces mishandling.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewIdentityOnCreation.view_ref">
             <td><code>view_ref</code></td>
@@ -316,6 +329,7 @@ pair as one argument. It improves readability and reduces mishandling.</p>
                 <code><a class='link' href='#ViewRef'>ViewRef</a></code>
             </td>
             <td><p>Stable identifier for the view to be created.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ViewIdentityOnCreation.view_ref_control">
@@ -324,6 +338,7 @@ pair as one argument. It improves readability and reduces mishandling.</p>
                 <code><a class='link' href='#ViewRefControl'>ViewRefControl</a></code>
             </td>
             <td><p>A mechanism for lifecycle notification.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -350,13 +365,15 @@ considered as &quot;in-focus&quot; down the View hierarchy. When a View is destr
 Scenic signals to all FocusChain holders that the ViewRef is now invalid.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewRef.reference">
             <td><code>reference</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -378,19 +395,22 @@ not remove or modify the ViewRefControl's capabilities; otherwise the View
 is not created.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewRefControl.reference">
             <td><code>reference</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### ViewRefInstalled_Watch_Response  {#ViewRefInstalled_Watch_Response data-text="ViewRefInstalled_Watch_Response"}
 *Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=42)*
+
 
 
 
@@ -409,13 +429,15 @@ creating a <code>View</code> resource using this token.  The other client must a
 create a <code>ViewHolder</code> resource using the corresponding <code>ViewHolderToken</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewToken.value">
             <td><code>value</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -432,11 +454,13 @@ Type: <code>uint32</code>
 <p>Problematic situations that occur on Focuser.RequestFocus.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.DENIED">
             <td><code>DENIED</code></td>
             <td><code>1</code></td>
             <td><p>Value returned when RequestFocus is denied.</p>
+
 </td>
         </tr></table>
 
@@ -448,11 +472,13 @@ Type: <code>uint32</code>
 <p>A collection of error codes related to |ViewRefInstalled|.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ViewRefInstalledError.INVALID_VIEW_REF">
             <td><code>INVALID_VIEW_REF</code></td>
             <td><code>1</code></td>
             <td><p>The ViewRef being watched is invalid, or has become invalid.</p>
+
 </td>
         </tr></table>
 
@@ -468,6 +494,7 @@ Type: <code>uint32</code>
 <p>A ViewRef's state of focus.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="FocusState.focused">
@@ -478,6 +505,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>Describes if a ViewRef has gained focus (true), or lost focus (false).</p>
 <p>Required field.</p>
+
 </td>
         </tr></table>
 
@@ -491,17 +519,20 @@ Type: <code>uint32</code>
 <p>DO NOT USE - Retained for ABI stability in fuchsia.ui.scenic.Command</p>
 <p>DO NOT USE</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Command.empty">
             <td><code>empty</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Focuser_RequestFocus_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Focuser_RequestFocus_Result data-text="Focuser_RequestFocus_Result"}
 *Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=38)*
+
 
 
 <table>
@@ -510,17 +541,20 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Focuser_RequestFocus_Response'>Focuser_RequestFocus_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Focuser_RequestFocus_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ViewRefInstalled_Watch_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ViewRefInstalled_Watch_Result data-text="ViewRefInstalled_Watch_Result"}
 *Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=42)*
+
 
 
 <table>
@@ -529,13 +563,15 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#ViewRefInstalled_Watch_Response'>ViewRefInstalled_Watch_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ViewRefInstalled_Watch_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ViewRefInstalledError'>ViewRefInstalledError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

@@ -5,6 +5,7 @@
 # fuchsia.tracing.provider
 
 
+
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
@@ -15,6 +16,7 @@ with the <code>TraceRegistry</code> to participate in tracing.</p>
 <p>See //zircon/system/ulib/trace-provider/ for a C++ implementation of
 this interface which can easily be configured by an application.</p>
 
+
 ### Initialize {#Provider.Initialize}
 
 <p>Initialize tracing and prepare for writing trace records for events in
@@ -22,6 +24,7 @@ the specified <code>categories</code> into <code>buffer</code> using <code>fifo<
 Tracing hasn't started yet, a <code>Start()</code> call is still required.</p>
 <p>At most one trace can be active at a time. Subsequent <code>Initialize()</code>
 requests received prior to a <code>Terminate()</code> call must be ignored.</p>
+
 
 #### Request {#Provider.Initialize_Request}
 <table>
@@ -41,6 +44,7 @@ requests received prior to a <code>Terminate()</code> call must be ignored.</p>
 <p>If tracing has already started the provider must ignore the request.</p>
 <p>There is no result. The provider must send a <code>TRACE_PROVIDER_STARTED</code>
 packet on <code>fifo</code> to indicate success/failure of starting.</p>
+
 
 #### Request {#Provider.Start_Request}
 <table>
@@ -63,6 +67,7 @@ buffer, it must send a <code>TRACE_PROVIDER_STOPPED</code> packet on <code>fifo<
 Note that multiple <code>Start,Stop</code> requests can be received between
 <code>Initialize,Terminate</code>.</p>
 
+
 #### Request {#Provider.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -77,6 +82,7 @@ Note that multiple <code>Start,Stop</code> requests can be received between
 After tracing has fully terminated the provider must close both
 <code>buffer</code> and <code>fifo</code> to indicate to the trace manager that tracing is
 finished.</p>
+
 
 #### Request {#Provider.Terminate_Request}
 <table>
@@ -93,6 +99,7 @@ the tracing system.
 Note that one property of this interface is that once registration is made
 the provider can drop this connection.</p>
 
+
 ### RegisterProvider {#Registry.RegisterProvider}
 
 <p>Registers the trace provider.
@@ -101,6 +108,7 @@ returns that the provider is actually registered.
 To unregister, simply close the Provider pipe.
 <code>pid</code> is the process id of the provider, <code>name</code> is the name of the
 provider. Both of these are used in logging and diagnostic messages.</p>
+
 
 #### Request {#Registry.RegisterProvider_Request}
 <table>
@@ -135,6 +143,7 @@ wishes to not drop trace records before Start() is received.
 To unregister, simply close the Provider pipe.
 <code>pid</code> is the process id of the provider, <code>name</code> is the name of the
 provider. Both of these are used in logging and diagnostic messages.</p>
+
 
 #### Request {#Registry.RegisterProviderSynchronously_Request}
 <table>
@@ -182,6 +191,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
 <p>Trace provider configuration.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProviderConfig.buffering_mode">
             <td><code>buffering_mode</code></td>
@@ -189,6 +199,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
                 <code><a class='link' href='#BufferingMode'>BufferingMode</a></code>
             </td>
             <td><p><code>buffering_mode</code> specifies what happens when the buffer fills.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ProviderConfig.buffer">
@@ -197,6 +208,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
                 <code>handle&lt;vmo&gt;</code>
             </td>
             <td><p>The buffer to write trace records into.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ProviderConfig.fifo">
@@ -208,6 +220,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
 must assume the trace manager has terminated abnormally (since <code>Stop</code>
 was not received as usual) and stop tracing automatically, discarding
 any in-flight trace data.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ProviderConfig.categories">
@@ -216,6 +229,7 @@ any in-flight trace data.</p>
                 <code>vector&lt;string&gt;[100]</code>
             </td>
             <td><p>What trace categories to collect data for.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -227,6 +241,7 @@ any in-flight trace data.</p>
 <p>Additional options to control tracing at start.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartOptions.buffer_disposition">
             <td><code>buffer_disposition</code></td>
@@ -236,6 +251,7 @@ any in-flight trace data.</p>
             <td><p>Whether and how to clear the buffer when starting data collection.
 This allows, for example, multiple Start/Stop trace runs to be
 collected in the same buffer.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="StartOptions.additional_categories">
@@ -245,6 +261,7 @@ collected in the same buffer.</p>
             </td>
             <td><p>The trace categories to add to the initial set provided in
 <code>ProviderConfig</code>.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -269,6 +286,7 @@ the trace data like events); this is the portion that, for example, is
 discarded in circular buffering mode when the (non-durable) buffer fills.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BufferDisposition.CLEAR_ENTIRE">
             <td><code>CLEAR_ENTIRE</code></td>
@@ -279,6 +297,7 @@ from prior to this point will become invalid - the underlying data
 will be gone. To prevent this save buffer contents before clearing.</p>
 <p>This is typically used when buffer contents were saved after the
 preceding Stop.</p>
+
 </td>
         </tr><tr id="BufferDisposition.CLEAR_NONDURABLE">
             <td><code>CLEAR_NONDURABLE</code></td>
@@ -287,6 +306,7 @@ preceding Stop.</p>
 portion.</p>
 <p>This is typically used when buffer contents were not saved after the
 preceding Stop and the current contents are to be discarded.</p>
+
 </td>
         </tr><tr id="BufferDisposition.RETAIN">
             <td><code>RETAIN</code></td>
@@ -295,6 +315,7 @@ preceding Stop and the current contents are to be discarded.</p>
 trace run left off.</p>
 <p>This is typically used when buffer contents were not saved after the
 preceding Stop and the current contents are to be retained.</p>
+
 </td>
         </tr></table>
 
@@ -306,6 +327,7 @@ Type: <code>uint8</code>
 <p>The trace buffering mode.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BufferingMode.ONESHOT">
             <td><code>ONESHOT</code></td>
@@ -314,12 +336,14 @@ Type: <code>uint8</code>
 buffer fills the provider just keeps dropping records, keeping a count,
 and then when tracing stops the header is updated to record final
 state.</p>
+
 </td>
         </tr><tr id="BufferingMode.CIRCULAR">
             <td><code>CIRCULAR</code></td>
             <td><code>2</code></td>
             <td><p>In circular mode, the buffer is continually written to until tracing
 stops. When the buffer fills older records are discarded as needed.</p>
+
 </td>
         </tr><tr id="BufferingMode.STREAMING">
             <td><code>STREAMING</code></td>
@@ -331,6 +355,7 @@ of the buffer. When the buffer is saved, the manager responds via the
 provided fifo. If trace manager hasn't saved the buffer in time, and
 the other buffer fills, then the provider is required to drop records
 until space becomes available.</p>
+
 </td>
         </tr></table>
 
@@ -352,6 +377,7 @@ until space becomes available.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum length of a category name.</p>
+
 </td>
         </tr>
     <tr id="MAX_NUM_CATEGORIES">
@@ -361,6 +387,7 @@ until space becomes available.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of categories supported.</p>
+
 </td>
         </tr>
     <tr id="MAX_PROVIDER_NAME_LENGTH">
@@ -370,6 +397,7 @@ until space becomes available.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum length of a provider's name.</p>
+
 </td>
         </tr>
     

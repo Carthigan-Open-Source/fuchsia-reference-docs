@@ -5,6 +5,7 @@
 # fuchsia.component.runner
 
 
+
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
@@ -63,6 +64,7 @@ failures by terminating the component runner's job to ensure system
 stability.</li>
 </ul>
 
+
 ### Kill {#ComponentController.Kill}
 
 <p>Stop this component instance immediately.</p>
@@ -72,6 +74,7 @@ closes, component manager considers this component instance to be
 Stopped and the component's namespace will be torn down.</p>
 <p>In some cases Kill() may be issued before Stop(), but that is not
 guaranteed.</p>
+
 
 #### Request {#ComponentController.Kill_Request}
 <table>
@@ -87,6 +90,7 @@ guaranteed.</p>
 component is publishing diagnostics about the runtime of the
 component. The component manager may optionally expose this data
 to clients.</p>
+
 
 
 
@@ -108,6 +112,7 @@ connection with an epitaph. After the connection
 closes, component manager considers this component instance to be
 Stopped and the component's namespace will be torn down.</p>
 
+
 #### Request {#ComponentController.Stop_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -124,6 +129,7 @@ environment for other components.</p>
 <p>Note: The component manager is the only intended direct client of this
 interface.</p>
 
+
 ### Start {#ComponentRunner.Start}
 
 <p>Start running a component instance described by <code>start_info</code>.</p>
@@ -133,6 +139,7 @@ lifetime of the newly started component instance.</p>
 protocol. In the event of an error, the runner must ensure that
 resources are cleaned up.</p>
 <p>Errors:</p>
+
 
 #### Request {#ComponentRunner.Start_Request}
 <table>
@@ -171,6 +178,7 @@ resources are cleaned up.</p>
 composed inside a vector.  See <code>ComponentStartInfo.ns</code> for more details.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ComponentNamespaceEntry.path">
@@ -181,6 +189,7 @@ composed inside a vector.  See <code>ComponentStartInfo.ns</code> for more detai
             </td>
             <td><p>The mount point for the directory, including a
 leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config/data&quot;.</p>
+
 </td>
         </tr><tr id="ComponentNamespaceEntry.directory">
             <td>2</td>
@@ -189,6 +198,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>The directory mounted at the above <code>path</code>.</p>
+
 </td>
         </tr></table>
 
@@ -198,6 +208,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
 *Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=55)*
 
 <p>Parameters for starting a new component instance.</p>
+
 
 
 <table>
@@ -211,6 +222,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
             <td><p>The resolved URL of the component.</p>
 <p>This is the canonical URL obtained by the component resolver after
 following redirects and resolving relative paths.</p>
+
 </td>
         </tr><tr id="ComponentStartInfo.program">
             <td>2</td>
@@ -220,6 +232,7 @@ following redirects and resolving relative paths.</p>
             </td>
             <td><p>The component's program declaration.
 This information originates from <code>ComponentDecl.program</code>.</p>
+
 </td>
         </tr><tr id="ComponentStartInfo.ns">
             <td>3</td>
@@ -245,6 +258,7 @@ binaries, libraries, and other assets.</li>
 <p>The mount points specified in each entry must be unique and
 non-overlapping. For example, [{&quot;/foo&quot;, ..}, {&quot;/foo/bar&quot;, ..}] is
 invalid.</p>
+
 </td>
         </tr><tr id="ComponentStartInfo.outgoing_dir">
             <td>4</td>
@@ -253,6 +267,7 @@ invalid.</p>
                 <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
             <td><p>The directory this component serves.</p>
+
 </td>
         </tr><tr id="ComponentStartInfo.runtime_dir">
             <td>5</td>
@@ -262,6 +277,7 @@ invalid.</p>
             </td>
             <td><p>The directory served by the runner to present runtime information about
 the component.</p>
+
 </td>
         </tr><tr id="ComponentStartInfo.numbered_handles">
             <td>6</td>
@@ -272,6 +288,7 @@ the component.</p>
             <td><p>The numbered handles that were passed to the component.</p>
 <p>If the component does not support numbered handles, the runner is expected
 to close the handles.</p>
+
 </td>
         </tr></table>
 
@@ -290,7 +307,8 @@ to close the handles.</p>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_NAMESPACE_COUNT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=13">MAX_NAMESPACE_COUNT</a></td>
@@ -298,7 +316,8 @@ to close the handles.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

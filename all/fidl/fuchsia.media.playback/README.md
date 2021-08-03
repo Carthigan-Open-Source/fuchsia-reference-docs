@@ -5,6 +5,7 @@
 # fuchsia.media.playback
 
 
+
 ## **PROTOCOLS**
 
 ## ElementarySource {#ElementarySource}
@@ -12,12 +13,14 @@
 
 <p><code>Source</code> variant for providing elementary streams directly to the player.</p>
 
+
 ### AddBinding {#ElementarySource.AddBinding}
 
 <p>Adds a new binding to this <code>ElementarySource</code>. By using this method,
 the client can obtain an additional channel through which to communicate
 to this <code>ElementarySource</code> even after a channel is consumed by a call to
 <code>SourceManager.SetSource</code>.</p>
+
 
 #### Request {#ElementarySource.AddBinding_Request}
 <table>
@@ -41,6 +44,7 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
 <code>ticks_per_second_denominator</code> should be 1. To use units of frames for
 48k audio, <code>ticks_per_second_numerator</code> should be 48000 and
 <code>ticks_per_second_denominator</code> should be 1.</p>
+
 
 #### Request {#ElementarySource.AddStream_Request}
 <table>
@@ -74,6 +78,7 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
 
 
 
+
 #### Response {#ElementarySource.OnStatusChanged_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -89,9 +94,11 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
 
 <p>Plays media.</p>
 
+
 ### AddBinding {#Player.AddBinding}
 
 <p>Adds a new binding to this player.</p>
+
 
 #### Request {#Player.AddBinding_Request}
 <table>
@@ -109,6 +116,7 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
 
 <p>Binds to the gain control for this player.</p>
 
+
 #### Request {#Player.BindGainControl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -125,6 +133,7 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
 
 <p>Cancels a pending transition, returning the source. If no transition is
 pending, the request channel is closed.</p>
+
 
 #### Request {#Player.CancelSourceTransition_Request}
 <table>
@@ -145,6 +154,7 @@ streams to the player. duration_ns, can_pause, can_seek and metadata are
 all included in the SourceStatus and, when the <code>ElementarySource</code> is used by
 the player, in the <code>PlayerStatus</code> as well. <code>can_pause</code> and <code>can_seek</code>, when
 false, constrain the capabilities of the player.</p>
+
 
 #### Request {#Player.CreateElementarySource_Request}
 <table>
@@ -182,6 +192,7 @@ false, constrain the capabilities of the player.</p>
 
 <p>Creates a source that reads from a file.</p>
 
+
 #### Request {#Player.CreateFileSource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -202,6 +213,7 @@ false, constrain the capabilities of the player.</p>
 ### CreateReaderSource {#Player.CreateReaderSource}
 
 <p>Creates a source that reads from a <code>SeekingReader</code>.</p>
+
 
 #### Request {#Player.CreateReaderSource_Request}
 <table>
@@ -224,6 +236,7 @@ false, constrain the capabilities of the player.</p>
 
 <p>Creates a video view.</p>
 
+
 #### Request {#Player.CreateView_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -243,6 +256,7 @@ changes thereafter.</p>
 
 
 
+
 #### Response {#Player.OnStatusChanged_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -257,6 +271,7 @@ changes thereafter.</p>
 
 <p>Pauses playback.</p>
 
+
 #### Request {#Player.Pause_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -268,6 +283,7 @@ changes thereafter.</p>
 
 <p>Starts playback.</p>
 
+
 #### Request {#Player.Play_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -278,6 +294,7 @@ changes thereafter.</p>
 ### Seek {#Player.Seek}
 
 <p>Seeks to the specified position, specified in nanoseconds.</p>
+
 
 #### Request {#Player.Seek_Request}
 <table>
@@ -294,6 +311,7 @@ changes thereafter.</p>
 ### SetFileSource {#Player.SetFileSource}
 
 <p>Sets a file channel to read from.</p>
+
 
 #### Request {#Player.SetFileSource_Request}
 <table>
@@ -313,6 +331,7 @@ changes thereafter.</p>
 <code>timeline_function</code> field of <code>PlayerStatus</code> indicates the actual rate when the player
 is playing.</p>
 
+
 #### Request {#Player.SetPlaybackRate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -329,6 +348,7 @@ is playing.</p>
 
 <p>Sets the source for this player to use. If source is null, the player
 becomes idle.</p>
+
 
 #### Request {#Player.SetSource_Request}
 <table>
@@ -348,6 +368,7 @@ becomes idle.</p>
 reaches transition_pts. The new source starts playback at start_pts. If
 a transition is already pending, it will be discarded in favor of the new
 transition.</p>
+
 
 #### Request {#Player.TransitionToSource_Request}
 <table>
@@ -375,7 +396,9 @@ transition.</p>
 *Defined in [fuchsia.media.playback/seeking_reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/seeking_reader.fidl;l=10)*
 
 
+
 ### Describe {#SeekingReader.Describe}
+
 
 
 #### Request {#SeekingReader.Describe_Request}
@@ -405,6 +428,7 @@ transition.</p>
         </tr></table>
 
 ### ReadAt {#SeekingReader.ReadAt}
+
 
 
 #### Request {#SeekingReader.ReadAt_Request}
@@ -438,7 +462,9 @@ transition.</p>
 
 <p>A source of content that may be used by a player.</p>
 
+
 ### OnStatusChanged {#Source.OnStatusChanged}
+
 
 
 
@@ -458,10 +484,12 @@ transition.</p>
 
 <p>Manages sources on behalf of a Player.</p>
 
+
 ### CancelSourceTransition {#SourceManager.CancelSourceTransition}
 
 <p>Cancels a pending transition, returning the source. If no transition is
 pending, the request channel is closed.</p>
+
 
 #### Request {#SourceManager.CancelSourceTransition_Request}
 <table>
@@ -482,6 +510,7 @@ streams to the player. duration_ns, can_pause, can_seek and metadata are
 all included in the SourceStatus and, when the <code>ElementarySource</code> is used by
 the player, in the <code>PlayerStatus</code> as well. <code>can_pause</code> and <code>can_seek</code>, when
 false, constrain the capabilities of the player.</p>
+
 
 #### Request {#SourceManager.CreateElementarySource_Request}
 <table>
@@ -519,6 +548,7 @@ false, constrain the capabilities of the player.</p>
 
 <p>Creates a source that reads from a file.</p>
 
+
 #### Request {#SourceManager.CreateFileSource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -539,6 +569,7 @@ false, constrain the capabilities of the player.</p>
 ### CreateReaderSource {#SourceManager.CreateReaderSource}
 
 <p>Creates a source that reads from a <code>SeekingReader</code>.</p>
+
 
 #### Request {#SourceManager.CreateReaderSource_Request}
 <table>
@@ -562,6 +593,7 @@ false, constrain the capabilities of the player.</p>
 <p>Sets the source for this player to use. If source is null, the player
 becomes idle.</p>
 
+
 #### Request {#SourceManager.SetSource_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -580,6 +612,7 @@ becomes idle.</p>
 reaches transition_pts. The new source starts playback at start_pts. If
 a transition is already pending, it will be discarded in favor of the new
 transition.</p>
+
 
 #### Request {#SourceManager.TransitionToSource_Request}
 <table>
@@ -613,6 +646,7 @@ transition.</p>
 <p>Player status information.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PlayerStatus.duration">
             <td><code>duration</code></td>
@@ -620,6 +654,7 @@ transition.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
             <td><p>Duration of the content.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PlayerStatus.can_pause">
@@ -628,6 +663,7 @@ transition.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether the player can pause.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PlayerStatus.can_seek">
@@ -636,6 +672,7 @@ transition.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether the player can seek.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PlayerStatus.has_audio">
@@ -644,6 +681,7 @@ transition.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether the source has an audio stream.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PlayerStatus.has_video">
@@ -652,6 +690,7 @@ transition.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether the source has a video stream.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PlayerStatus.ready">
@@ -663,6 +702,7 @@ transition.</p>
 <code>SetFileSource</code> or <code>SourceManager.SetSource</code> is called, this value is
 false until the player is fully prepared to play the content from the
 source.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PlayerStatus.metadata">
@@ -670,7 +710,8 @@ source.</p>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#Metadata'>Metadata</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PlayerStatus.problem">
             <td><code>problem</code></td>
@@ -678,6 +719,7 @@ source.</p>
                 <code><a class='link' href='#Problem'>Problem</a>?</code>
             </td>
             <td><p>Indicates a problem preventing intended operation.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PlayerStatus.audio_connected">
@@ -688,6 +730,7 @@ source.</p>
             <td><p>Indicates whether an audio stream is currently connected for rendering.
 This value will be false if <code>has_audio</code> is false or if the audio stream
 type isn't supported.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PlayerStatus.video_connected">
@@ -698,6 +741,7 @@ type isn't supported.</p>
             <td><p>Indicates whether a video stream is currently connected for rendering.
 This value will be false if <code>has_video</code> is false or if the video stream
 type isn't supported.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PlayerStatus.video_size">
@@ -707,6 +751,7 @@ type isn't supported.</p>
             </td>
             <td><p>Size of the video currently being produced. This value will be null if
 the video size is currently unknown.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PlayerStatus.pixel_aspect_ratio">
@@ -716,6 +761,7 @@ the video size is currently unknown.</p>
             </td>
             <td><p>Relative dimensions of a video pixel. This value will be null if the
 pixel aspect ratio is currently unknown.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PlayerStatus.timeline_function">
@@ -725,6 +771,7 @@ pixel aspect ratio is currently unknown.</p>
             </td>
             <td><p>Function translating local time to presentation time. This value will be
 null if the timeline function is currently undefined.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PlayerStatus.end_of_stream">
@@ -733,6 +780,7 @@ null if the timeline function is currently undefined.</p>
                 <code>bool</code>
             </td>
             <td><p>Indicates whether presentation for all streams has reached end-of-stream.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -752,6 +800,7 @@ issue that caused it to be exposed is resolved. By design, there is no
 general means of dismissing a problem.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Problem.type">
             <td><code>type</code></td>
@@ -759,6 +808,7 @@ general means of dismissing a problem.</p>
                 <code>string</code>
             </td>
             <td><p>The type of problem. This is a string for extensibility.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Problem.details">
@@ -767,6 +817,7 @@ general means of dismissing a problem.</p>
                 <code>string?</code>
             </td>
             <td><p>Type-dependent details.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -778,6 +829,7 @@ general means of dismissing a problem.</p>
 <p>Source status information.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SourceStatus.duration">
             <td><code>duration</code></td>
@@ -785,6 +837,7 @@ general means of dismissing a problem.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
             <td><p>Duration of the content.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SourceStatus.can_pause">
@@ -793,6 +846,7 @@ general means of dismissing a problem.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether the source can pause.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SourceStatus.can_seek">
@@ -801,6 +855,7 @@ general means of dismissing a problem.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether the source can seek.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SourceStatus.has_audio">
@@ -809,6 +864,7 @@ general means of dismissing a problem.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether the source has an audio stream.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SourceStatus.has_video">
@@ -817,6 +873,7 @@ general means of dismissing a problem.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether the source has a video stream.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SourceStatus.ready">
@@ -826,6 +883,7 @@ general means of dismissing a problem.</p>
             </td>
             <td><p>Indicates whether the source is ready. A true value signals that the
 content has been probed and there are no known problems with it.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SourceStatus.metadata">
@@ -834,6 +892,7 @@ content has been probed and there are no known problems with it.</p>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#Metadata'>Metadata</a>?</code>
             </td>
             <td><p>Describes the media.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SourceStatus.problem">
@@ -843,6 +902,7 @@ content has been probed and there are no known problems with it.</p>
             </td>
             <td><p>Indicates a problem preventing intended operation. A null value
 indicates that the source is functioning as intended.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -865,37 +925,43 @@ indicates that the source is functioning as intended.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=25">PROBLEM_ASSET_NOT_FOUND</a></td>
             <td><code>fuchsia.media.playback.AssetNotFound</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="PROBLEM_AUDIO_ENCODING_NOT_SUPPORTED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=27">PROBLEM_AUDIO_ENCODING_NOT_SUPPORTED</a></td>
             <td><code>fuchsia.media.playback.AudioEncodingNotSupported</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="PROBLEM_CONNECTION_FAILED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=31">PROBLEM_CONNECTION_FAILED</a></td>
             <td><code>fuchsia.media.playback.ConnectionFailed</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="PROBLEM_CONTAINER_NOT_SUPPORTED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=26">PROBLEM_CONTAINER_NOT_SUPPORTED</a></td>
             <td><code>fuchsia.media.playback.ContainerNotSupported</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="PROBLEM_INTERNAL">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=24">PROBLEM_INTERNAL</a></td>
             <td><code>fuchsia.media.playback.Internal</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="PROBLEM_VIDEO_ENCODING_NOT_SUPPORTED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=29">PROBLEM_VIDEO_ENCODING_NOT_SUPPORTED</a></td>
             <td><code>fuchsia.media.playback.VideoEncodingNotSupported</code></td>
                     <td><code>String</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="UNKNOWN_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/seeking_reader.fidl;l=33">UNKNOWN_SIZE</a></td>
@@ -905,6 +971,7 @@ indicates that the source is functioning as intended.</p>
                 <td><code>uint64</code></td>
             <td><p>Distinguished value for the <code>size</code> value returned by <code>SeekingReader.Describe</code>
 Indicating that the size isn't known.</p>
+
 </td>
         </tr>
     

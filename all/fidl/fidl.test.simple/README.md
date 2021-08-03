@@ -5,15 +5,18 @@
 # fidl.test.simple
 
 
+
 ## **PROTOCOLS**
 
 ## Simple {#Simple}
 *Defined in [fidl.test.simple/simple.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/system/ulib/fidl-async/test/simple.test.fidl;l=6)*
 
 
+
 ### Close {#Simple.Close}
 
 <p>Never actually replies.  Just closes instead.</p>
+
 
 #### Request {#Simple.Close_Request}
 <table>
@@ -34,6 +37,7 @@
 ### Echo {#Simple.Echo}
 
 <p>Replies with the value requested.</p>
+
 
 #### Request {#Simple.Echo_Request}
 <table>

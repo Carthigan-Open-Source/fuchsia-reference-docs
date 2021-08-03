@@ -5,13 +5,16 @@
 # fuchsia.hardware.power.sensor
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
 *Defined in [fuchsia.hardware.power.sensor/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.sensor/sensor.fidl;l=7)*
 
 
+
 ### GetPowerWatts {#Device.GetPowerWatts}
+
 
 
 #### Request {#Device.GetPowerWatts_Request}
@@ -31,6 +34,7 @@
         </tr></table>
 
 ### GetVoltageVolts {#Device.GetVoltageVolts}
+
 
 
 #### Request {#Device.GetVoltageVolts_Request}
@@ -53,10 +57,12 @@
 *Defined in [fuchsia.hardware.power.sensor/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.power.sensor/sensor.fidl;l=9)*
 
 
+
 ### ConnectServer {#PowerSensor.ConnectServer}
 
 <p>Tells the driver to start listening for fuchsia.hardware.power.sensor messages on server.
 See sdk/fidl/fuchsia.hardware.power.sensor/sensor.fidl.</p>
+
 
 #### Request {#PowerSensor.ConnectServer_Request}
 <table>
@@ -88,13 +94,15 @@ See sdk/fidl/fuchsia.hardware.power.sensor/sensor.fidl.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetPowerWatts_Response.power">
             <td><code>power</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -104,13 +112,15 @@ See sdk/fidl/fuchsia.hardware.power.sensor/sensor.fidl.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetVoltageVolts_Response.voltage">
             <td><code>voltage</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -127,23 +137,27 @@ See sdk/fidl/fuchsia.hardware.power.sensor/sensor.fidl.</p>
 *Defined in [fuchsia.hardware.power.sensor/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.sensor/sensor.fidl;l=8)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetPowerWatts_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetPowerWatts_Response'>Device_GetPowerWatts_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_GetPowerWatts_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_GetVoltageVolts_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_GetVoltageVolts_Result data-text="Device_GetVoltageVolts_Result"}
 *Defined in [fuchsia.hardware.power.sensor/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.sensor/sensor.fidl;l=11)*
+
 
 
 <table>
@@ -152,13 +166,15 @@ See sdk/fidl/fuchsia.hardware.power.sensor/sensor.fidl.</p>
             <td>
                 <code><a class='link' href='#Device_GetVoltageVolts_Response'>Device_GetVoltageVolts_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_GetVoltageVolts_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

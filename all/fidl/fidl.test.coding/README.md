@@ -7,10 +7,12 @@
 
 
 
+
 ## **STRUCTS**
 
 ### BoolStruct  {#BoolStruct data-text="BoolStruct"}
 *Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=205)*
+
 
 
 
@@ -20,7 +22,8 @@
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -30,13 +33,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int16BitsStruct.bits">
             <td><code>bits</code></td>
             <td>
                 <code><a class='link' href='#Int16Bits'>Int16Bits</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -46,13 +51,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int16EnumStruct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#Int16Enum'>Int16Enum</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -62,13 +69,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int32BitsStruct.bits">
             <td><code>bits</code></td>
             <td>
                 <code><a class='link' href='#Int32Bits'>Int32Bits</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -78,13 +87,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int32EnumStruct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#Int32Enum'>Int32Enum</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -94,13 +105,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int64EnumStruct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#Int64Enum'>Int64Enum</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -110,13 +123,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int8EnumStruct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#Int8Enum'>Int8Enum</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -126,13 +141,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IntStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -142,13 +159,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LLCPPStyleUnionStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#LLCPPStyleUnion'>LLCPPStyleUnion</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -158,13 +177,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OptionalBoolStruct.inner">
             <td><code>inner</code></td>
             <td>
                 <code><a class='link' href='#BoolStruct'>BoolStruct</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -174,13 +195,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RecursiveOptional.inner">
             <td><code>inner</code></td>
             <td>
                 <code><a class='link' href='#RecursiveOptional'>RecursiveOptional</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -190,13 +213,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SampleNullableXUnionStruct.opt_xu">
             <td><code>opt_xu</code></td>
             <td>
                 <code><a class='link' href='#SampleXUnion'>SampleXUnion</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -206,13 +231,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SampleStrictXUnionStruct.xu">
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#SampleStrictXUnion'>SampleStrictXUnion</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -222,13 +249,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SampleXUnionStruct.xu">
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#SampleXUnion'>SampleXUnion</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -238,13 +267,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StringStruct.str">
             <td><code>str</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -254,13 +285,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint16EnumStruct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#Uint16Enum'>Uint16Enum</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -270,13 +303,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint32EnumStruct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#Uint32Enum'>Uint32Enum</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -286,13 +321,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint32VectorStruct.vec">
             <td><code>vec</code></td>
             <td>
                 <code>vector&lt;uint32&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -302,13 +339,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint64EnumStruct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#Uint64Enum'>Uint64Enum</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -318,13 +357,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint8EnumStruct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#Uint8Enum'>Uint8Enum</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -340,19 +381,23 @@ Type: <code>int16</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Int16Enum.VALID_MIN">
             <td><code>VALID_MIN</code></td>
             <td><code>-32768</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Int16Enum.VALID_MAX">
             <td><code>VALID_MAX</code></td>
             <td><code>32767</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Int16Enum.VALID_42">
             <td><code>VALID_42</code></td>
             <td><code>42</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Int32Enum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Int32Enum}
@@ -362,19 +407,23 @@ Type: <code>int32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Int32Enum.VALID_MIN">
             <td><code>VALID_MIN</code></td>
             <td><code>-2147483648</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Int32Enum.VALID_MAX">
             <td><code>VALID_MAX</code></td>
             <td><code>2147483647</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Int32Enum.VALID_42">
             <td><code>VALID_42</code></td>
             <td><code>42</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Int64Enum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Int64Enum}
@@ -384,19 +433,23 @@ Type: <code>int64</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Int64Enum.VALID_MIN">
             <td><code>VALID_MIN</code></td>
             <td><code>-9223372036854775808</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Int64Enum.VALID_MAX">
             <td><code>VALID_MAX</code></td>
             <td><code>9223372036854775807</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Int64Enum.VALID_42">
             <td><code>VALID_42</code></td>
             <td><code>42</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Int8Enum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Int8Enum}
@@ -406,19 +459,23 @@ Type: <code>int8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Int8Enum.VALID_MIN">
             <td><code>VALID_MIN</code></td>
             <td><code>-128</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Int8Enum.VALID_MAX">
             <td><code>VALID_MAX</code></td>
             <td><code>127</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Int8Enum.VALID_42">
             <td><code>VALID_42</code></td>
             <td><code>42</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Uint16Enum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Uint16Enum}
@@ -428,19 +485,23 @@ Type: <code>uint16</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Uint16Enum.VALID_MIN">
             <td><code>VALID_MIN</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Uint16Enum.VALID_MAX">
             <td><code>VALID_MAX</code></td>
             <td><code>65535</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Uint16Enum.VALID_42">
             <td><code>VALID_42</code></td>
             <td><code>42</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Uint32Enum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Uint32Enum}
@@ -450,19 +511,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Uint32Enum.VALID_MIN">
             <td><code>VALID_MIN</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Uint32Enum.VALID_MAX">
             <td><code>VALID_MAX</code></td>
             <td><code>4294967295</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Uint32Enum.VALID_42">
             <td><code>VALID_42</code></td>
             <td><code>42</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Uint64Enum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Uint64Enum}
@@ -472,19 +537,23 @@ Type: <code>uint64</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Uint64Enum.VALID_MIN">
             <td><code>VALID_MIN</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Uint64Enum.VALID_MAX">
             <td><code>VALID_MAX</code></td>
             <td><code>18446744073709551615</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Uint64Enum.VALID_42">
             <td><code>VALID_42</code></td>
             <td><code>42</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Uint8Enum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Uint8Enum}
@@ -494,19 +563,23 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Uint8Enum.VALID_MIN">
             <td><code>VALID_MIN</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Uint8Enum.VALID_MAX">
             <td><code>VALID_MAX</code></td>
             <td><code>255</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Uint8Enum.VALID_42">
             <td><code>VALID_42</code></td>
             <td><code>42</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -520,6 +593,7 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="NewerSimpleTable.x">
@@ -528,55 +602,63 @@ Type: <code>uint8</code>
             <td>
                 <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NewerSimpleTable.">
             <td>2</td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NewerSimpleTable.">
             <td>3</td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NewerSimpleTable.">
             <td>4</td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NewerSimpleTable.y">
             <td>5</td>
             <td><code>y</code></td>
             <td>
                 <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NewerSimpleTable.z">
             <td>6</td>
             <td><code>z</code></td>
             <td>
                 <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NewerSimpleTable.">
             <td>7</td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### OlderSimpleTable  {#OlderSimpleTable data-text="OlderSimpleTable"}
 
 
 *Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=31)*
+
 
 
 
@@ -588,20 +670,23 @@ Type: <code>uint8</code>
             <td>
                 <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="OlderSimpleTable.">
             <td>2</td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### RecursiveTable  {#RecursiveTable data-text="RecursiveTable"}
 
 
 *Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=201)*
+
 
 
 
@@ -613,13 +698,15 @@ Type: <code>uint8</code>
             <td>
                 <code><a class='link' href='#RecursiveOptional'>RecursiveOptional</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ResourceSimpleTable [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ResourceSimpleTable data-text="ResourceSimpleTable"}
 
 
 *Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=23)*
+
 
 
 
@@ -631,41 +718,47 @@ Type: <code>uint8</code>
             <td>
                 <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceSimpleTable.">
             <td>2</td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceSimpleTable.">
             <td>3</td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceSimpleTable.">
             <td>4</td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ResourceSimpleTable.y">
             <td>5</td>
             <td><code>y</code></td>
             <td>
                 <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SimpleTable  {#SimpleTable data-text="SimpleTable"}
 
 
 *Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=15)*
+
 
 
 
@@ -677,35 +770,40 @@ Type: <code>uint8</code>
             <td>
                 <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SimpleTable.">
             <td>2</td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SimpleTable.">
             <td>3</td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SimpleTable.">
             <td>4</td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SimpleTable.y">
             <td>5</td>
             <td><code>y</code></td>
             <td>
                 <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -716,17 +814,20 @@ Type: <code>uint8</code>
 *Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=76)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LLCPPStyleUnion.primitive">
             <td><code>primitive</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SampleStrictXUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SampleStrictXUnion data-text="SampleStrictXUnion"}
 *Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=58)*
+
 
 
 <table>
@@ -735,23 +836,27 @@ Type: <code>uint8</code>
             <td>
                 <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SampleStrictXUnion.st">
             <td><code>st</code></td>
             <td>
                 <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SampleStrictXUnion.raw_int">
             <td><code>raw_int</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SampleUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SampleUnion data-text="SampleUnion"}
 *Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=46)*
+
 
 
 <table>
@@ -760,23 +865,27 @@ Type: <code>uint8</code>
             <td>
                 <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SampleUnion.st">
             <td><code>st</code></td>
             <td>
                 <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SampleUnion.raw_int">
             <td><code>raw_int</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SampleXUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SampleXUnion data-text="SampleXUnion"}
 *Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=52)*
+
 
 
 <table>
@@ -785,19 +894,22 @@ Type: <code>uint8</code>
             <td>
                 <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SampleXUnion.st">
             <td><code>st</code></td>
             <td>
                 <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SampleXUnion.raw_int">
             <td><code>raw_int</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -811,19 +923,23 @@ Type: <code>uint16</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Int16Bits.BIT_1">
             <td>BIT_1</td>
             <td>1</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Int16Bits.BIT_3">
             <td>BIT_3</td>
             <td>4</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Int16Bits.BIT_5">
             <td>BIT_5</td>
             <td>16</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Int32Bits [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Int32Bits}
@@ -833,19 +949,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Int32Bits.BIT_7">
             <td>BIT_7</td>
             <td>64</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Int32Bits.BIT_12">
             <td>BIT_12</td>
             <td>2048</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Int32Bits.BIT_27">
             <td>BIT_27</td>
             <td>67108864</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

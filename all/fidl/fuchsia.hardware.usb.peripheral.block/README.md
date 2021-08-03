@@ -5,6 +5,7 @@
 # fuchsia.hardware.usb.peripheral.block
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
@@ -14,12 +15,14 @@
 This allows for integration testing of USB mass storage devices
 both with and without caches.</p>
 
+
 ### DisableWritebackCache {#Device.DisableWritebackCache}
 
 <p>Disables writeback caching. This requires the device to be disconnected at the time
 of the call. Calling it when the device is connected will result in undefined behavior.
 Disabling this cache will cause any writes to be written immediately to non-volatile storage
 before returning to the caller.</p>
+
 
 #### Request {#Device.DisableWritebackCache_Request}
 <table>
@@ -43,6 +46,7 @@ before returning to the caller.</p>
 to be disconnected at the time of the call. Calling it when the device is connected
 will result in undefined behavior.
 All writes will be buffered until a BLOCK_OP_FLUSH is received.</p>
+
 
 #### Request {#Device.EnableWritebackCache_Request}
 <table>
@@ -69,6 +73,7 @@ If report is set to true, the device will report its cache capability correctly 
 host. If set to false, the writeback caching capabilities will NOT be reported.
 This can be used to test host drivers to ensure that they respond properly
 when the device does not report its caching capabilities.</p>
+
 
 #### Request {#Device.SetWritebackCacheReported_Request}
 <table>

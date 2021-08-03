@@ -5,6 +5,7 @@
 # fuchsia.sessionmanager
 
 
+
 ## **PROTOCOLS**
 
 ## Startup {#Startup}
@@ -17,7 +18,9 @@ session manager (i.e., allow a &quot;weak&quot; dependency on session manager in
 <p>See src/sys/startup/main.cc for how the protocol is used, and a more elaborate
 explanation.</p>
 
+
 ### LaunchSessionManager {#Startup.LaunchSessionManager}
+
 
 
 #### Request {#Startup.LaunchSessionManager_Request}

@@ -5,10 +5,12 @@
 # fuchsia.hardware.radar
 
 
+
 ## **PROTOCOLS**
 
 ## RadarBurstReader {#RadarBurstReader}
 *Defined in [fuchsia.hardware.radar/radar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.radar/radar.fidl;l=62)*
+
 
 
 ### GetBurstSize {#RadarBurstReader.GetBurstSize}
@@ -18,6 +20,7 @@ should use this size to create VMOs to be registered by the driver.</p>
 <ul>
 <li>response <code>burst_size</code> the size of each radar burst in bytes.</li>
 </ul>
+
 
 #### Request {#RadarBurstReader.GetBurstSize_Request}
 <table>
@@ -84,6 +87,7 @@ time the burst was received.</li>
 
 
 
+
 #### Response {#RadarBurstReader.OnBurst_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -138,6 +142,7 @@ assumed to be at least the burst size, and the sizes of <code>vmo_ids</code> and
 </li>
 </ul>
 
+
 #### Request {#RadarBurstReader.RegisterVmos_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -168,6 +173,7 @@ assumed to be at least the burst size, and the sizes of <code>vmo_ids</code> and
 
 <p>Tells the driver to start sending bursts via <code>OnBurst()</code>.</p>
 
+
 #### Request {#RadarBurstReader.StartBursts_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -183,6 +189,7 @@ The driver may wait for a single burst read to complete, but will not
 access any of the client’s VMOs or call its observer after replying.</p>
 <p>Note that already inflight <code>OnBurst()</code> bursts may still be received by
 the client.</p>
+
 
 #### Request {#RadarBurstReader.StopBursts_Request}
 <table>
@@ -202,6 +209,7 @@ client must not access the VMO after calling this.</p>
 <ul>
 <li>request <code>vmo_id</code> the ID of the VMO to return to the driver.</li>
 </ul>
+
 
 #### Request {#RadarBurstReader.UnlockVmo_Request}
 <table>
@@ -242,6 +250,7 @@ requested VMOs.</p>
 </li>
 </ul>
 
+
 #### Request {#RadarBurstReader.UnregisterVmos_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -269,6 +278,7 @@ requested VMOs.</p>
 <p>The main protocol implemented by radar drivers. Clients use this protocol to
 establish a <code>RadarBurstReader</code> connection with the driver.</p>
 
+
 ### Connect {#RadarBurstReaderProvider.Connect}
 
 <ul>
@@ -282,6 +292,7 @@ provided server channel.
 <code>ALREADY_BOUND</code>: Another client has already established a
 <code>RadarBurstReader</code> connection with the driver.</li>
 </ul>
+
 
 #### Request {#RadarBurstReaderProvider.Connect_Request}
 <table>
@@ -313,26 +324,30 @@ provided server channel.
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Burst.vmo_id">
             <td><code>vmo_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Burst.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### RadarBurstReaderProvider_Connect_Response  {#RadarBurstReaderProvider_Connect_Response data-text="RadarBurstReaderProvider_Connect_Response"}
 *Defined in [fuchsia.hardware.radar/radar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.radar/radar.fidl;l=170)*
+
 
 
 
@@ -345,19 +360,22 @@ provided server channel.
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadarBurstReader_OnBurst_Response.burst">
             <td><code>burst</code></td>
             <td>
                 <code><a class='link' href='#Burst'>Burst</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### RadarBurstReader_RegisterVmos_Response  {#RadarBurstReader_RegisterVmos_Response data-text="RadarBurstReader_RegisterVmos_Response"}
 *Defined in [fuchsia.hardware.radar/radar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.radar/radar.fidl;l=91)*
+
 
 
 
@@ -370,13 +388,15 @@ provided server channel.
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadarBurstReader_UnregisterVmos_Response.vmos">
             <td><code>vmos</code></td>
             <td>
                 <code>vector&lt;vmo&gt;[300]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -392,16 +412,19 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StatusCode.UNSPECIFIED">
             <td><code>UNSPECIFIED</code></td>
             <td><code>0</code></td>
             <td><p>An unspecified error occurred (generally should not be used).</p>
+
 </td>
         </tr><tr id="StatusCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>1</code></td>
             <td><p>The request completed successfully.</p>
+
 </td>
         </tr><tr id="StatusCode.ALREADY_BOUND">
             <td><code>ALREADY_BOUND</code></td>
@@ -409,58 +432,69 @@ Type: <code>uint32</code>
             <td><p><code>Connect()</code> was called but the driver is busy handling another client.
 The other client will have to close its channel for the driver to become
 available again.</p>
+
 </td>
         </tr><tr id="StatusCode.BIND_ERROR">
             <td><code>BIND_ERROR</code></td>
             <td><code>3</code></td>
             <td><p><code>Connect()</code> encountered an error trying to bind to the provided server
 channel.</p>
+
 </td>
         </tr><tr id="StatusCode.INVALID_ARGS">
             <td><code>INVALID_ARGS</code></td>
             <td><code>4</code></td>
             <td><p>The vectors passed to <code>RegisterVmos()</code> did not have the same size.</p>
+
 </td>
         </tr><tr id="StatusCode.VMO_BAD_HANDLE">
             <td><code>VMO_BAD_HANDLE</code></td>
             <td><code>5</code></td>
             <td><p>A VMO handle was invalid.</p>
+
 </td>
         </tr><tr id="StatusCode.VMO_ALREADY_REGISTERED">
             <td><code>VMO_ALREADY_REGISTERED</code></td>
             <td><code>6</code></td>
             <td><p>A VMO was already registered with this ID.</p>
+
 </td>
         </tr><tr id="StatusCode.VMO_NOT_FOUND">
             <td><code>VMO_NOT_FOUND</code></td>
             <td><code>7</code></td>
             <td><p>No registered VMO was found for the given ID.</p>
+
 </td>
         </tr><tr id="StatusCode.VMO_ACCESS_DENIED">
             <td><code>VMO_ACCESS_DENIED</code></td>
             <td><code>8</code></td>
             <td><p>A client VMO could not be written to or mapped due to insufficient
 permissions.</p>
+
 </td>
         </tr><tr id="StatusCode.VMO_TOO_SMALL">
             <td><code>VMO_TOO_SMALL</code></td>
             <td><code>9</code></td>
             <td><p>A client VMO was smaller than the burst size (see <code>GetBurstSize()</code>).</p>
+
 </td>
         </tr><tr id="StatusCode.OUT_OF_VMOS">
             <td><code>OUT_OF_VMOS</code></td>
             <td><code>10</code></td>
             <td><p>A burst was received, but no unlocked VMOs are available.</p>
+
 </td>
         </tr><tr id="StatusCode.SENSOR_TIMEOUT">
             <td><code>SENSOR_TIMEOUT</code></td>
             <td><code>11</code></td>
             <td><p>A burst was not received within the expected window.</p>
+
 </td>
         </tr><tr id="StatusCode.SENSOR_ERROR">
             <td><code>SENSOR_ERROR</code></td>
             <td><code>12</code></td>
             <td><p>An unspecified driver or sensor error was encountered.</p>
+
 </td>
         </tr></table>
 
@@ -474,23 +508,27 @@ permissions.</p>
 *Defined in [fuchsia.hardware.radar/radar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.radar/radar.fidl;l=170)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RadarBurstReaderProvider_Connect_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RadarBurstReaderProvider_Connect_Response'>RadarBurstReaderProvider_Connect_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RadarBurstReaderProvider_Connect_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#StatusCode'>StatusCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### RadarBurstReader_OnBurst_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RadarBurstReader_OnBurst_Result data-text="RadarBurstReader_OnBurst_Result"}
 *Defined in [fuchsia.hardware.radar/radar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.radar/radar.fidl;l=145)*
+
 
 
 <table>
@@ -499,17 +537,20 @@ permissions.</p>
             <td>
                 <code><a class='link' href='#RadarBurstReader_OnBurst_Response'>RadarBurstReader_OnBurst_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RadarBurstReader_OnBurst_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#StatusCode'>StatusCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### RadarBurstReader_RegisterVmos_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RadarBurstReader_RegisterVmos_Result data-text="RadarBurstReader_RegisterVmos_Result"}
 *Defined in [fuchsia.hardware.radar/radar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.radar/radar.fidl;l=91)*
+
 
 
 <table>
@@ -518,17 +559,20 @@ permissions.</p>
             <td>
                 <code><a class='link' href='#RadarBurstReader_RegisterVmos_Response'>RadarBurstReader_RegisterVmos_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RadarBurstReader_RegisterVmos_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#StatusCode'>StatusCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### RadarBurstReader_UnregisterVmos_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RadarBurstReader_UnregisterVmos_Result data-text="RadarBurstReader_UnregisterVmos_Result"}
 *Defined in [fuchsia.hardware.radar/radar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.radar/radar.fidl;l=108)*
+
 
 
 <table>
@@ -537,13 +581,15 @@ permissions.</p>
             <td>
                 <code><a class='link' href='#RadarBurstReader_UnregisterVmos_Response'>RadarBurstReader_UnregisterVmos_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RadarBurstReader_UnregisterVmos_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#StatusCode'>StatusCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -562,6 +608,7 @@ permissions.</p>
             <td><p>Arbitrary limit on the number of VMOs in one call to <code>RegisterVmos()</code> or
 <code>UnregisterVmos()</code>; enough for ten seconds of radar data for the existing
 driver.</p>
+
 </td>
         </tr>
     

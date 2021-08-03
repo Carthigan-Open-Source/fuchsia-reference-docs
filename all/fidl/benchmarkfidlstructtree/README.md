@@ -7,10 +7,12 @@
 
 
 
+
 ## **STRUCTS**
 
 ### StructTree1  {#StructTree1 data-text="StructTree1"}
 *Defined in [benchmarkfidlstructtree/benchmarkfidlstructtree_struct_tree.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructtree_struct_tree.gen.test.fidl;l=8)*
+
 
 
 
@@ -20,14 +22,16 @@
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StructTree1.b">
             <td><code>b</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -37,20 +41,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructTree2.left">
             <td><code>left</code></td>
             <td>
                 <code><a class='link' href='#StructTree1'>StructTree1</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StructTree2.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#StructTree1'>StructTree1</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -60,20 +67,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructTree3.left">
             <td><code>left</code></td>
             <td>
                 <code><a class='link' href='#StructTree2'>StructTree2</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StructTree3.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#StructTree2'>StructTree2</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -83,20 +93,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructTree4.left">
             <td><code>left</code></td>
             <td>
                 <code><a class='link' href='#StructTree3'>StructTree3</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StructTree4.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#StructTree3'>StructTree3</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -106,20 +119,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructTree5.left">
             <td><code>left</code></td>
             <td>
                 <code><a class='link' href='#StructTree4'>StructTree4</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StructTree5.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#StructTree4'>StructTree4</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -129,20 +145,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructTree6.left">
             <td><code>left</code></td>
             <td>
                 <code><a class='link' href='#StructTree5'>StructTree5</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StructTree6.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#StructTree5'>StructTree5</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -152,20 +171,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructTree7.left">
             <td><code>left</code></td>
             <td>
                 <code><a class='link' href='#StructTree6'>StructTree6</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StructTree7.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#StructTree6'>StructTree6</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -175,20 +197,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructTree8.left">
             <td><code>left</code></td>
             <td>
                 <code><a class='link' href='#StructTree7'>StructTree7</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StructTree8.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#StructTree7'>StructTree7</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

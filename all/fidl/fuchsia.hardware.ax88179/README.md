@@ -5,6 +5,7 @@
 # fuchsia.hardware.ax88179
 
 
+
 ## **PROTOCOLS**
 
 ## Hooks {#Hooks}
@@ -12,7 +13,9 @@
 
 <p>Test helper for asix-88179-function to explicitly control online.</p>
 
+
 ### SetOnline {#Hooks.SetOnline}
+
 
 
 #### Request {#Hooks.SetOnline_Request}

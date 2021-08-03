@@ -5,6 +5,7 @@
 # fuchsia.scenic.snapshot
 
 
+
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
@@ -13,9 +14,11 @@
 <p>Snapshot loader exported by <code>ViewProvider</code> to load snapshots into views
 created from it.</p>
 
+
 ### Load {#Loader.Load}
 
 <p>Load the snapshot from the Vmo buffer payload.</p>
+
 
 #### Request {#Loader.Load_Request}
 <table>

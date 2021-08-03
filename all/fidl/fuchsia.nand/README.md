@@ -5,6 +5,7 @@
 # fuchsia.nand
 
 
+
 ## **PROTOCOLS**
 
 ## Broker {#Broker}
@@ -15,7 +16,9 @@ ever talking to the nand device, and all higher level clients have disconnected.
 access to raw nand is restricted from the system during production where nand-broker is not
 present.</p>
 
+
 ### Erase {#Broker.Erase}
+
 
 
 #### Request {#Broker.Erase_Request}
@@ -42,6 +45,7 @@ present.</p>
 ### GetInfo {#Broker.GetInfo}
 
 
+
 #### Request {#Broker.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -64,6 +68,7 @@ present.</p>
         </tr></table>
 
 ### Read {#Broker.Read}
+
 
 
 #### Request {#Broker.Read_Request}
@@ -93,6 +98,7 @@ present.</p>
         </tr></table>
 
 ### Write {#Broker.Write}
+
 
 
 #### Request {#Broker.Write_Request}
@@ -125,55 +131,63 @@ present.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BrokerRequestData.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BrokerRequestData.length">
             <td><code>length</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BrokerRequestData.offset_nand">
             <td><code>offset_nand</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BrokerRequestData.offset_data_vmo">
             <td><code>offset_data_vmo</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BrokerRequestData.offset_oob_vmo">
             <td><code>offset_oob_vmo</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BrokerRequestData.data_vmo">
             <td><code>data_vmo</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BrokerRequestData.oob_vmo">
             <td><code>oob_vmo</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

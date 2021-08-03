@@ -5,6 +5,7 @@
 # fuchsia.testing.sl4f
 
 
+
 ## **PROTOCOLS**
 
 ## FacadeIterator {#FacadeIterator}
@@ -13,7 +14,9 @@
 <p>Implemented by a backend component hosting one or more facades. Used to acquire the list of
 facades hosted by a <code>FacadeProvider</code> instance.</p>
 
+
 ### GetNext {#FacadeIterator.GetNext}
+
 
 
 #### Request {#FacadeIterator.GetNext_Request}
@@ -40,10 +43,12 @@ a signel <code>FacadeProvider</code> instance.
 NOTE: The current implementation uses ComponentsV1 and only supports a single <code>FacadeProvider</code>
 instance. This is intended to change and may result in changes to the protocol.</p>
 
+
 ### Cleanup {#FacadeProvider.Cleanup}
 
 <p>Cleans up any resources and transient state associated with SL4F facades hosted by this
 <code>FacadeProvider</code>. Returns on completion.</p>
+
 
 #### Request {#FacadeProvider.Cleanup_Request}
 <table>
@@ -59,6 +64,7 @@ instance. This is intended to change and may result in changes to the protocol.<
 ### Execute {#FacadeProvider.Execute}
 
 <p>Executes 'command' on 'facade'. Returns an optional result JSON blob and error string.</p>
+
 
 #### Request {#FacadeProvider.Execute_Request}
 <table>
@@ -100,6 +106,7 @@ instance. This is intended to change and may result in changes to the protocol.<
 
 <p>Connect to a <code>FacadeIterator</code> to obtain the list of facades hosted by this <code>FacadeProvider</code>.</p>
 
+
 #### Request {#FacadeProvider.GetFacades_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -115,6 +122,7 @@ instance. This is intended to change and may result in changes to the protocol.<
 ### Print {#FacadeProvider.Print}
 
 <p>Prints the state of all facades hosted by this <code>FacadeProvider</code>. Returns on completion.</p>
+
 
 #### Request {#FacadeProvider.Print_Request}
 <table>

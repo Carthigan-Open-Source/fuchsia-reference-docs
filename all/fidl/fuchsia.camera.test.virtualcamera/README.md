@@ -5,6 +5,7 @@
 # fuchsia.camera.test.virtualcamera
 
 
+
 ## **PROTOCOLS**
 
 ## VirtualCameraDevice {#VirtualCameraDevice}
@@ -13,7 +14,9 @@
 <p>This interface provides a way for test clients to set up fake streams
 using the 'virtual' camera.</p>
 
+
 ### AddStreamConfig {#VirtualCameraDevice.AddStreamConfig}
+
 
 
 #### Request {#VirtualCameraDevice.AddStreamConfig_Request}
@@ -34,6 +37,7 @@ using the 'virtual' camera.</p>
 
 
 ### AddToDeviceWatcher {#VirtualCameraDevice.AddToDeviceWatcher}
+
 
 
 #### Request {#VirtualCameraDevice.AddToDeviceWatcher_Request}
@@ -61,6 +65,7 @@ using the 'virtual' camera.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -76,11 +81,13 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.ALREADY_ADDED_TO_DEVICE_WATCHER">
             <td><code>ALREADY_ADDED_TO_DEVICE_WATCHER</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -94,6 +101,7 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamConfig.width">
@@ -102,14 +110,16 @@ Type: <code>uint32</code>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StreamConfig.height">
             <td>2</td>
             <td><code>height</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -120,19 +130,22 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=26)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="VirtualCameraDevice_AddToDeviceWatcher_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#VirtualCameraDevice_AddToDeviceWatcher_Response'>VirtualCameraDevice_AddToDeviceWatcher_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="VirtualCameraDevice_AddToDeviceWatcher_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

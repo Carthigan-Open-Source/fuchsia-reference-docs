@@ -5,6 +5,7 @@
 # fuchsia.netemul.environment
 
 
+
 ## **PROTOCOLS**
 
 ## ManagedEnvironment {#ManagedEnvironment}
@@ -14,9 +15,11 @@
 Typically this interface will be used by the root runner
 to setup the testing environment.</p>
 
+
 ### AddDevice {#ManagedEnvironment.AddDevice}
 
 <p>Exposes new virtual device <code>device</code> for all components within this environment</p>
+
 
 #### Request {#ManagedEnvironment.AddDevice_Request}
 <table>
@@ -33,6 +36,7 @@ to setup the testing environment.</p>
 ### ConnectToService {#ManagedEnvironment.ConnectToService}
 
 <p>Connects to a service named <code>name</code> provided by this environment.</p>
+
 
 #### Request {#ManagedEnvironment.ConnectToService_Request}
 <table>
@@ -55,6 +59,7 @@ to setup the testing environment.</p>
 
 <p>Creates a nested managed environment.</p>
 
+
 #### Request {#ManagedEnvironment.CreateChildEnvironment_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -76,6 +81,7 @@ to setup the testing environment.</p>
 
 <p>Gets the managed launcher for the environment.</p>
 
+
 #### Request {#ManagedEnvironment.GetLauncher_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -91,6 +97,7 @@ to setup the testing environment.</p>
 ### RemoveDevice {#ManagedEnvironment.RemoveDevice}
 
 <p>Removes virtual device mounted at <code>path</code> (relative to /vdev)</p>
+
 
 #### Request {#ManagedEnvironment.RemoveDevice_Request}
 <table>
@@ -114,6 +121,7 @@ to setup the testing environment.</p>
 <p>A single service to be launched in managed environment.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LaunchService.name">
             <td><code>name</code></td>
@@ -121,6 +129,7 @@ to setup the testing environment.</p>
                 <code>string</code>
             </td>
             <td><p>Service name.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="LaunchService.url">
@@ -129,6 +138,7 @@ to setup the testing environment.</p>
                 <code>string</code>
             </td>
             <td><p>Service launch url (fuchsia component url).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="LaunchService.arguments">
@@ -137,6 +147,7 @@ to setup the testing environment.</p>
                 <code>vector&lt;string&gt;</code>
             </td>
             <td><p>Service launch arguments</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -149,6 +160,7 @@ to setup the testing environment.</p>
 Virtual devices are mounted on /vdev.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VirtualDevice.path">
             <td><code>path</code></td>
@@ -156,6 +168,7 @@ Virtual devices are mounted on /vdev.</p>
                 <code>string</code>
             </td>
             <td><p>Relative path to /vdev.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="VirtualDevice.device">
@@ -164,6 +177,7 @@ Virtual devices are mounted on /vdev.</p>
                 <code><a class='link' href='../fuchsia.netemul.network/'>fuchsia.netemul.network</a>/<a class='link' href='../fuchsia.netemul.network/#DeviceProxy'>DeviceProxy</a></code>
             </td>
             <td><p>Virtual device server.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -183,6 +197,7 @@ Virtual devices are mounted on /vdev.</p>
 <p>Options used to create environment.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="EnvironmentOptions.name">
@@ -193,6 +208,7 @@ Virtual devices are mounted on /vdev.</p>
             </td>
             <td><p>Environment name, for debugging purposes.
 If none provided, a random name will be generated.</p>
+
 </td>
         </tr><tr id="EnvironmentOptions.services">
             <td>2</td>
@@ -204,6 +220,7 @@ If none provided, a random name will be generated.</p>
 If none provided, no additional services will be registered.
 However, a ManagedEnvironment may still register some default
 services.</p>
+
 </td>
         </tr><tr id="EnvironmentOptions.devices">
             <td>3</td>
@@ -213,6 +230,7 @@ services.</p>
             </td>
             <td><p>Devices to make available.
 If none provided, no devices will be made available.</p>
+
 </td>
         </tr><tr id="EnvironmentOptions.inherit_parent_launch_services">
             <td>4</td>
@@ -222,6 +240,7 @@ If none provided, no devices will be made available.</p>
             </td>
             <td><p>Whether to inherit service launch options from parent environment.
 If none provided, assume false.</p>
+
 </td>
         </tr><tr id="EnvironmentOptions.logger_options">
             <td>5</td>
@@ -231,6 +250,7 @@ If none provided, assume false.</p>
             </td>
             <td><p>Logger Options.
 If none provided, log printing is disabled by default.</p>
+
 </td>
         </tr></table>
 
@@ -242,6 +262,7 @@ If none provided, log printing is disabled by default.</p>
 <p>Logger specific options for a created environment</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="LoggerOptions.enabled">
@@ -251,6 +272,7 @@ If none provided, log printing is disabled by default.</p>
                 <code>bool</code>
             </td>
             <td><p>Enable printing logs.</p>
+
 </td>
         </tr><tr id="LoggerOptions.klogs_enabled">
             <td>2</td>
@@ -259,6 +281,7 @@ If none provided, log printing is disabled by default.</p>
                 <code>bool</code>
             </td>
             <td><p>Enable kernel logs (no effect if <code>enabled</code> is false).</p>
+
 </td>
         </tr><tr id="LoggerOptions.filter_options">
             <td>3</td>
@@ -271,6 +294,7 @@ The LogFilterOptions will be passed directly to the <code>Listen</code>
 function of the fuchsia.logger.Log service without any
 modification. If none provided, assume null. See <code>Listen</code> of
 fuchsia.logger.Log for more information.</p>
+
 </td>
         </tr><tr id="LoggerOptions.syslog_output">
             <td>4</td>
@@ -281,6 +305,7 @@ fuchsia.logger.Log for more information.</p>
             <td><p>Use the parent environment's syslog for output, only enriching
 tags with environment names. If false or not provided,
 environment logs are printed to stdout.</p>
+
 </td>
         </tr></table>
 

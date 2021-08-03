@@ -5,13 +5,16 @@
 # fidl.test.dartbindingstest
 
 
+
 ## **PROTOCOLS**
 
 ## HandleRightsTestServer {#HandleRightsTestServer}
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=232)*
 
 
+
 ### SendChannel {#HandleRightsTestServer.SendChannel}
+
 
 
 #### Request {#HandleRightsTestServer.SendChannel_Request}
@@ -27,6 +30,7 @@
 
 
 ### SendEvent {#HandleRightsTestServer.SendEvent}
+
 
 
 #### Request {#HandleRightsTestServer.SendEvent_Request}
@@ -45,7 +49,9 @@
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=279)*
 
 
+
 ### Ping {#SimpleServer.Ping}
+
 
 
 #### Request {#SimpleServer.Ping_Request}
@@ -63,7 +69,9 @@
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=64)*
 
 
+
 ### CloseConnection {#TestServer.CloseConnection}
+
 
 
 #### Request {#TestServer.CloseConnection_Request}
@@ -79,6 +87,7 @@
 
 
 ### CloseConnectionWithEpitaph {#TestServer.CloseConnectionWithEpitaph}
+
 
 
 #### Request {#TestServer.CloseConnectionWithEpitaph_Request}
@@ -99,6 +108,7 @@
 
 
 ### EchoChannelAsEvent {#TestServer.EchoChannelAsEvent}
+
 
 
 #### Request {#TestServer.EchoChannelAsEvent_Request}
@@ -127,12 +137,14 @@
 
 
 
+
 #### Response {#TestServer.EmptyEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### EventEvent {#TestServer.EventEvent}
+
 
 
 #### Request {#TestServer.EventEvent_Request}
@@ -152,6 +164,7 @@
 
 
 
+
 #### Response {#TestServer.MultipleEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -167,12 +180,14 @@
 
 
 
+
 #### Response {#TestServer.NeverEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
 ### OneWayExampleBits {#TestServer.OneWayExampleBits}
+
 
 
 #### Request {#TestServer.OneWayExampleBits_Request}
@@ -190,6 +205,7 @@
 ### OneWayExampleTable {#TestServer.OneWayExampleTable}
 
 
+
 #### Request {#TestServer.OneWayExampleTable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -203,6 +219,7 @@
 
 
 ### OneWayExampleXunion {#TestServer.OneWayExampleXunion}
+
 
 
 #### Request {#TestServer.OneWayExampleXunion_Request}
@@ -220,6 +237,7 @@
 ### OneWayNoArgs {#TestServer.OneWayNoArgs}
 
 
+
 #### Request {#TestServer.OneWayNoArgs_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -228,6 +246,7 @@
 
 
 ### OneWayStringArg {#TestServer.OneWayStringArg}
+
 
 
 #### Request {#TestServer.OneWayStringArg_Request}
@@ -243,6 +262,7 @@
 
 
 ### OneWayThreeArgs {#TestServer.OneWayThreeArgs}
+
 
 
 #### Request {#TestServer.OneWayThreeArgs_Request}
@@ -270,6 +290,7 @@
 ### ReceivedOneWayExampleBits {#TestServer.ReceivedOneWayExampleBits}
 
 
+
 #### Request {#TestServer.ReceivedOneWayExampleBits_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -287,6 +308,7 @@
         </tr></table>
 
 ### ReceivedOneWayExampleTable {#TestServer.ReceivedOneWayExampleTable}
+
 
 
 #### Request {#TestServer.ReceivedOneWayExampleTable_Request}
@@ -308,6 +330,7 @@
 ### ReceivedOneWayExampleXunion {#TestServer.ReceivedOneWayExampleXunion}
 
 
+
 #### Request {#TestServer.ReceivedOneWayExampleXunion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -325,6 +348,7 @@
         </tr></table>
 
 ### ReceivedOneWayNoArgs {#TestServer.ReceivedOneWayNoArgs}
+
 
 
 #### Request {#TestServer.ReceivedOneWayNoArgs_Request}
@@ -346,6 +370,7 @@
 ### ReceivedOneWayString {#TestServer.ReceivedOneWayString}
 
 
+
 #### Request {#TestServer.ReceivedOneWayString_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -363,6 +388,7 @@
         </tr></table>
 
 ### ReceivedOneWayThreeArgs {#TestServer.ReceivedOneWayThreeArgs}
+
 
 
 #### Request {#TestServer.ReceivedOneWayThreeArgs_Request}
@@ -394,6 +420,7 @@
 ### ReplySlowly {#TestServer.ReplySlowly}
 
 
+
 #### Request {#TestServer.ReplySlowly_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -421,6 +448,7 @@
         </tr></table>
 
 ### ReplyWithErrorEnumMore {#TestServer.ReplyWithErrorEnumMore}
+
 
 
 #### Request {#TestServer.ReplyWithErrorEnumMore_Request}
@@ -457,6 +485,7 @@
 ### ReplyWithErrorEnumOne {#TestServer.ReplyWithErrorEnumOne}
 
 
+
 #### Request {#TestServer.ReplyWithErrorEnumOne_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -486,6 +515,7 @@
 ### ReplyWithErrorEnumZero {#TestServer.ReplyWithErrorEnumZero}
 
 
+
 #### Request {#TestServer.ReplyWithErrorEnumZero_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -508,6 +538,7 @@
         </tr></table>
 
 ### ReplyWithErrorMore {#TestServer.ReplyWithErrorMore}
+
 
 
 #### Request {#TestServer.ReplyWithErrorMore_Request}
@@ -544,6 +575,7 @@
 ### ReplyWithErrorOne {#TestServer.ReplyWithErrorOne}
 
 
+
 #### Request {#TestServer.ReplyWithErrorOne_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -573,6 +605,7 @@
 ### ReplyWithErrorZero {#TestServer.ReplyWithErrorZero}
 
 
+
 #### Request {#TestServer.ReplyWithErrorZero_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -597,6 +630,7 @@
 ### SendEmptyEvent {#TestServer.SendEmptyEvent}
 
 
+
 #### Request {#TestServer.SendEmptyEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -605,6 +639,7 @@
 
 
 ### SendEvent {#TestServer.SendEvent}
+
 
 
 #### Request {#TestServer.SendEvent_Request}
@@ -620,6 +655,7 @@
 
 
 ### SendMultipleEvents {#TestServer.SendMultipleEvents}
+
 
 
 #### Request {#TestServer.SendMultipleEvents_Request}
@@ -642,6 +678,7 @@
 ### SendStringEvent {#TestServer.SendStringEvent}
 
 
+
 #### Request {#TestServer.SendStringEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -655,6 +692,7 @@
 
 
 ### SendThreeArgEvent {#TestServer.SendThreeArgEvent}
+
 
 
 #### Request {#TestServer.SendThreeArgEvent_Request}
@@ -684,6 +722,7 @@
 
 
 
+
 #### Response {#TestServer.StringEvent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -695,6 +734,7 @@
         </tr></table>
 
 ### ThreeArgEvent {#TestServer.ThreeArgEvent}
+
 
 
 
@@ -722,6 +762,7 @@
 ### TwoWayNoArgs {#TestServer.TwoWayNoArgs}
 
 
+
 #### Request {#TestServer.TwoWayNoArgs_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -734,6 +775,7 @@
     </table>
 
 ### TwoWayOneHandleArg {#TestServer.TwoWayOneHandleArg}
+
 
 
 #### Request {#TestServer.TwoWayOneHandleArg_Request}
@@ -760,6 +802,7 @@
 ### TwoWayStringArg {#TestServer.TwoWayStringArg}
 
 
+
 #### Request {#TestServer.TwoWayStringArg_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -782,6 +825,7 @@
         </tr></table>
 
 ### TwoWayThreeArgs {#TestServer.TwoWayThreeArgs}
+
 
 
 #### Request {#TestServer.TwoWayThreeArgs_Request}
@@ -828,6 +872,7 @@
 ### TwoWayTwoHandleArgs {#TestServer.TwoWayTwoHandleArgs}
 
 
+
 #### Request {#TestServer.TwoWayTwoHandleArgs_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -868,13 +913,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChannelWithDefaultRights.c">
             <td><code>c</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -884,19 +931,22 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChannelWithReducedRights.c">
             <td><code>c</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### EmptyStruct  {#EmptyStruct data-text="EmptyStruct"}
 *Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=6)*
+
 
 
 
@@ -909,27 +959,31 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExampleStruct.foo">
             <td><code>foo</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ExampleStruct.bar">
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ExampleStruct.baz">
             <td><code>baz</code></td>
             <td>
                 <code>vector&lt;uint8&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -939,27 +993,31 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleStruct.foo">
             <td><code>foo</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="HandleStruct.bar">
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="HandleStruct.baz">
             <td><code>baz</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -969,13 +1027,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int64Struct.x">
             <td><code>x</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -985,27 +1045,31 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NoHandleStruct.foo">
             <td><code>foo</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="NoHandleStruct.bar">
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="NoHandleStruct.baz">
             <td><code>baz</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1015,27 +1079,31 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NumberHandleNumber.n1">
             <td><code>n1</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="NumberHandleNumber.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="NumberHandleNumber.n2">
             <td><code>n2</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1045,27 +1113,31 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestEmptyStructSandwich.before">
             <td><code>before</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TestEmptyStructSandwich.es">
             <td><code>es</code></td>
             <td>
                 <code><a class='link' href='#EmptyStruct'>EmptyStruct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TestEmptyStructSandwich.after">
             <td><code>after</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1075,27 +1147,31 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestInlineXUnionInStruct.before">
             <td><code>before</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TestInlineXUnionInStruct.xu">
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#SampleXUnion'>SampleXUnion</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TestInlineXUnionInStruct.after">
             <td><code>after</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1105,27 +1181,31 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestOptionalXUnionInStruct.before">
             <td><code>before</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TestOptionalXUnionInStruct.xu">
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#SampleXUnion'>SampleXUnion</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TestOptionalXUnionInStruct.after">
             <td><code>after</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1135,20 +1215,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestServer_ReplyWithErrorEnumMore_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TestServer_ReplyWithErrorEnumMore_Response.other_value">
             <td><code>other_value</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1158,19 +1241,22 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestServer_ReplyWithErrorEnumOne_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### TestServer_ReplyWithErrorEnumZero_Response  {#TestServer_ReplyWithErrorEnumZero_Response data-text="TestServer_ReplyWithErrorEnumZero_Response"}
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=193)*
+
 
 
 
@@ -1183,20 +1269,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestServer_ReplyWithErrorMore_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TestServer_ReplyWithErrorMore_Response.other_value">
             <td><code>other_value</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1206,19 +1295,22 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestServer_ReplyWithErrorOne_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### TestServer_ReplyWithErrorZero_Response  {#TestServer_ReplyWithErrorZero_Response data-text="TestServer_ReplyWithErrorZero_Response"}
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=175)*
+
 
 
 
@@ -1231,13 +1323,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestSimpleTable.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1247,20 +1341,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestString3.a">
             <td><code>a</code></td>
             <td>
                 <code>[2]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TestString3.b">
             <td><code>b</code></td>
             <td>
                 <code>[2]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1270,13 +1367,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestStringWithBound.a">
             <td><code>a</code></td>
             <td>
                 <code>string[8]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1286,13 +1385,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestTableWithStringAndVector.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#TableWithStringAndVector'>TableWithStringAndVector</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1302,13 +1403,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestXUnionInTable.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#XUnionInTable'>XUnionInTable</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1324,19 +1427,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EnumOne.ONE">
             <td><code>ONE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="EnumOne.TWO">
             <td><code>TWO</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="EnumOne.THREE">
             <td><code>THREE</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### EnumTwo [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EnumTwo}
@@ -1346,19 +1453,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EnumTwo.ONE">
             <td><code>ONE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="EnumTwo.TWO">
             <td><code>TWO</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="EnumTwo.THREE">
             <td><code>THREE</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### FlexibleEnumFour [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleEnumFour}
@@ -1368,23 +1479,28 @@ Type: <code>int32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlexibleEnumFour.ONE">
             <td><code>ONE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleEnumFour.TWO">
             <td><code>TWO</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleEnumFour.THREE">
             <td><code>THREE</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleEnumFour.CUSTOM_UNKNOWN">
             <td><code>CUSTOM_UNKNOWN</code></td>
             <td><code>-123</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### FlexibleEnumThree [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleEnumThree}
@@ -1394,19 +1510,23 @@ Type: <code>uint64</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlexibleEnumThree.ONE">
             <td><code>ONE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleEnumThree.TWO">
             <td><code>TWO</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleEnumThree.THREE">
             <td><code>THREE</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1420,6 +1540,7 @@ Type: <code>uint64</code>
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ExampleTable.foo">
@@ -1428,27 +1549,31 @@ Type: <code>uint64</code>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExampleTable.bar">
             <td>2</td>
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExampleTable.baz">
             <td>3</td>
             <td><code>baz</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SimpleTable  {#SimpleTable data-text="SimpleTable"}
 
 
 *Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=14)*
+
 
 
 
@@ -1460,41 +1585,47 @@ Type: <code>uint64</code>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SimpleTable.">
             <td>2</td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SimpleTable.">
             <td>3</td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SimpleTable.">
             <td>4</td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SimpleTable.y">
             <td>5</td>
             <td><code>y</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TableWithStringAndVector  {#TableWithStringAndVector data-text="TableWithStringAndVector"}
 
 
 *Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=26)*
+
 
 
 
@@ -1506,27 +1637,31 @@ Type: <code>uint64</code>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TableWithStringAndVector.bar">
             <td>2</td>
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TableWithStringAndVector.baz">
             <td>3</td>
             <td><code>baz</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### XUnionInTable  {#XUnionInTable data-text="XUnionInTable"}
 
 
 *Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=65)*
+
 
 
 
@@ -1538,21 +1673,24 @@ Type: <code>uint64</code>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="XUnionInTable.xu">
             <td>2</td>
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#SampleXUnion'>SampleXUnion</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="XUnionInTable.after">
             <td>3</td>
             <td><code>after</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1563,35 +1701,41 @@ Type: <code>uint64</code>
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=45)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ExampleStrictXunion.foo">
             <td><code>foo</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExampleStrictXunion.bar">
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExampleStrictXunion.baz">
             <td><code>baz</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExampleStrictXunion.with_handle">
             <td><code>with_handle</code></td>
             <td>
                 <code><a class='link' href='#NumberHandleNumber'>NumberHandleNumber</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ExampleXunion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ExampleXunion data-text="ExampleXunion"}
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=38)*
+
 
 
 <table>
@@ -1600,29 +1744,34 @@ Type: <code>uint64</code>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExampleXunion.bar">
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExampleXunion.baz">
             <td><code>baz</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExampleXunion.with_handle">
             <td><code>with_handle</code></td>
             <td>
                 <code><a class='link' href='#NumberHandleNumber'>NumberHandleNumber</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SampleXUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SampleXUnion data-text="SampleXUnion"}
 *Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=47)*
+
 
 
 <table>
@@ -1631,23 +1780,27 @@ Type: <code>uint64</code>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SampleXUnion.su">
             <td><code>su</code></td>
             <td>
                 <code><a class='link' href='#SimpleUnion'>SimpleUnion</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SampleXUnion.st">
             <td><code>st</code></td>
             <td>
                 <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SimpleUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SimpleUnion data-text="SimpleUnion"}
 *Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=36)*
+
 
 
 <table>
@@ -1656,29 +1809,34 @@ Type: <code>uint64</code>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SimpleUnion.i64">
             <td><code>i64</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SimpleUnion.s">
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#Int64Struct'>Int64Struct</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SimpleUnion.str">
             <td><code>str</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TestServer_ReplyWithErrorEnumMore_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestServer_ReplyWithErrorEnumMore_Result data-text="TestServer_ReplyWithErrorEnumMore_Result"}
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=204)*
+
 
 
 <table>
@@ -1687,17 +1845,20 @@ Type: <code>uint64</code>
             <td>
                 <code><a class='link' href='#TestServer_ReplyWithErrorEnumMore_Response'>TestServer_ReplyWithErrorEnumMore_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TestServer_ReplyWithErrorEnumMore_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#EnumOne'>EnumOne</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TestServer_ReplyWithErrorEnumOne_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestServer_ReplyWithErrorEnumOne_Result data-text="TestServer_ReplyWithErrorEnumOne_Result"}
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=197)*
+
 
 
 <table>
@@ -1706,17 +1867,20 @@ Type: <code>uint64</code>
             <td>
                 <code><a class='link' href='#TestServer_ReplyWithErrorEnumOne_Response'>TestServer_ReplyWithErrorEnumOne_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TestServer_ReplyWithErrorEnumOne_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#EnumOne'>EnumOne</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TestServer_ReplyWithErrorEnumZero_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestServer_ReplyWithErrorEnumZero_Result data-text="TestServer_ReplyWithErrorEnumZero_Result"}
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=193)*
+
 
 
 <table>
@@ -1725,17 +1889,20 @@ Type: <code>uint64</code>
             <td>
                 <code><a class='link' href='#TestServer_ReplyWithErrorEnumZero_Response'>TestServer_ReplyWithErrorEnumZero_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TestServer_ReplyWithErrorEnumZero_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#EnumOne'>EnumOne</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TestServer_ReplyWithErrorMore_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestServer_ReplyWithErrorMore_Result data-text="TestServer_ReplyWithErrorMore_Result"}
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=186)*
+
 
 
 <table>
@@ -1744,17 +1911,20 @@ Type: <code>uint64</code>
             <td>
                 <code><a class='link' href='#TestServer_ReplyWithErrorMore_Response'>TestServer_ReplyWithErrorMore_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TestServer_ReplyWithErrorMore_Result.err">
             <td><code>err</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TestServer_ReplyWithErrorOne_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestServer_ReplyWithErrorOne_Result data-text="TestServer_ReplyWithErrorOne_Result"}
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=179)*
+
 
 
 <table>
@@ -1763,17 +1933,20 @@ Type: <code>uint64</code>
             <td>
                 <code><a class='link' href='#TestServer_ReplyWithErrorOne_Response'>TestServer_ReplyWithErrorOne_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TestServer_ReplyWithErrorOne_Result.err">
             <td><code>err</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TestServer_ReplyWithErrorZero_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TestServer_ReplyWithErrorZero_Result data-text="TestServer_ReplyWithErrorZero_Result"}
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=175)*
+
 
 
 <table>
@@ -1782,17 +1955,20 @@ Type: <code>uint64</code>
             <td>
                 <code><a class='link' href='#TestServer_ReplyWithErrorZero_Response'>TestServer_ReplyWithErrorZero_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="TestServer_ReplyWithErrorZero_Result.err">
             <td><code>err</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### UnionOne [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionOne data-text="UnionOne"}
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=267)*
+
 
 
 <table>
@@ -1801,23 +1977,27 @@ Type: <code>uint64</code>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="UnionOne.bar">
             <td><code>bar</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="UnionOne.baz">
             <td><code>baz</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### UnionTwo [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionTwo data-text="UnionTwo"}
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=273)*
+
 
 
 <table>
@@ -1826,19 +2006,22 @@ Type: <code>uint64</code>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="UnionTwo.bar">
             <td><code>bar</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="UnionTwo.baz">
             <td><code>baz</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1852,19 +2035,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ExampleBits.MEMBER_A">
             <td>MEMBER_A</td>
             <td>2</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExampleBits.MEMBER_B">
             <td>MEMBER_B</td>
             <td>4</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExampleBits.MEMBER_C">
             <td>MEMBER_C</td>
             <td>8</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### FlexibleBits [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleBits}
@@ -1874,15 +2061,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlexibleBits.ONE">
             <td>ONE</td>
             <td>1</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FlexibleBits.TWO">
             <td>TWO</td>
             <td>2</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

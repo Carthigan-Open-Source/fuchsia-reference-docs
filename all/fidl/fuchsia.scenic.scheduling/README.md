@@ -7,10 +7,12 @@
 
 
 
+
 ## **STRUCTS**
 
 ### FramePresentedInfo  {#FramePresentedInfo data-text="FramePresentedInfo"}
 *Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl;l=54)*
+
 
 
 
@@ -23,6 +25,7 @@
             <td><p>The time the frame was presented to the user. This value was captured
 after the fact, differentiating it from the <code>presentation_time</code>s
 included in <code>FuturePresentationTimes</code>.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FramePresentedInfo.presentation_infos">
@@ -32,6 +35,7 @@ included in <code>FuturePresentationTimes</code>.</p>
             </td>
             <td><p>The presentation informations for each Present2() that comprised the
 content of this frame. These are ordered by present submission order.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FramePresentedInfo.num_presents_allowed">
@@ -40,6 +44,7 @@ content of this frame. These are ordered by present submission order.</p>
                 <code>uint64</code>
             </td>
             <td><p>The number of times remaining that the client can call <code>Present2</code>.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -50,6 +55,7 @@ content of this frame. These are ordered by present submission order.</p>
 
 <p>The data type returned in <code>fuchsia.ui.scenic::RequestPresentationTimes</code>. See
 that method description for more information.</p>
+
 
 
 <table>
@@ -63,6 +69,7 @@ intends to let the client's work be presented over the next few frames.
 These values may change after they are queried.</p>
 <p>Clients who wish to minimize latency should use these values to schedule
 their work accordingly.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FuturePresentationTimes.remaining_presents_in_flight_allowed">
@@ -75,6 +82,7 @@ client calls Present() when this number is zero, the session will be
 shut down.</p>
 <p>This value is decremented every Present() call, and is incremented every
 OnFramePresented() event.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -95,6 +103,7 @@ OnFramePresented() event.</p>
 <code>CLOCK_MONOTONIC</code> timebase.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="PresentReceivedInfo.present_received_time">
@@ -104,6 +113,7 @@ OnFramePresented() event.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>The time Scenic receives the Present2 call.</p>
+
 </td>
         </tr><tr id="PresentReceivedInfo.latched_time">
             <td>2</td>
@@ -113,6 +123,7 @@ OnFramePresented() event.</p>
             </td>
             <td><p>The time Scenic latched the Present2 call to. This is guaranteed to be
 greater than the <code>present_received_time</code>.</p>
+
 </td>
         </tr></table>
 
@@ -123,6 +134,7 @@ greater than the <code>present_received_time</code>.</p>
 
 <p>The times we predict for a future presentation, expressed in nanoseconds in
 the <code>CLOCK_MONOTONIC</code> timebase.</p>
+
 
 
 <table>
@@ -138,6 +150,7 @@ and render a new frame. Clients should aim to have all  commands sent
 and acquire fences reached in order to have their  content be
 presented at the corresponding <code>presentation_time</code>. The <code>latch_point</code>
 is guaranteed to be less than <code>presentation_time</code>.</p>
+
 </td>
         </tr><tr id="PresentationInfo.presentation_time">
             <td>2</td>
@@ -147,6 +160,7 @@ is guaranteed to be less than <code>presentation_time</code>.</p>
             </td>
             <td><p>The time in which the enqueued operations submitted before <code>latch_point</code>
 take visible effect. This time is usually but not necessarily vsync.</p>
+
 </td>
         </tr></table>
 
