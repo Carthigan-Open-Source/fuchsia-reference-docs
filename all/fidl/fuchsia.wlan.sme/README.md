@@ -508,8 +508,8 @@
             <td>
 </td>
             <td>No default</td>
-        </tr><tr id="BssInfo.bss_desc">
-            <td><code>bss_desc</code></td>
+        </tr><tr id="BssInfo.bss_description">
+            <td><code>bss_description</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#BssDescription'>BssDescription</a></code>
             </td>
@@ -552,8 +552,8 @@
             <td>
 </td>
             <td>No default</td>
-        </tr><tr id="ConnectRequest.bss_desc">
-            <td><code>bss_desc</code></td>
+        </tr><tr id="ConnectRequest.bss_description">
+            <td><code>bss_description</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#BssDescription'>BssDescription</a></code>
             </td>

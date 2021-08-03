@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## ResponseListener {#ResponseListener}
-*Defined in [test.touch/response_listener.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/tests/integration_input_tests/touch/response_listener.test.fidl;l=25)*
+*Defined in [test.touch/response_listener.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/tests/integration_input_tests/touch/response_listener.test.fidl;l=28)*
 
 <p>A test-specific scheme to gather signal from the client-under-test.</p>
 
@@ -87,6 +87,14 @@
             </td>
             <td><p>The number of physical pixels, per logical pixel, as reported by the client.</p>
 
+</td>
+        </tr><tr id="PointerData.component_name">
+            <td>5</td>
+            <td><code>component_name</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td>
 </td>
         </tr></table>
 
