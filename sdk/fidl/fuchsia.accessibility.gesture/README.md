@@ -5,6 +5,7 @@
 # fuchsia.accessibility.gesture
 
 
+
 ## **PROTOCOLS**
 
 ## Listener {#Listener}
@@ -23,6 +24,7 @@ Because those gestures can conflict with assistive technology gestures,
 accessibility services offer some alternative ones which can be bound to the
 UI actions.</p>
 
+
 ### OnGesture {#Listener.OnGesture}
 
 <p>When accessibility services detect a gesture, the listener is informed
@@ -33,6 +35,7 @@ to be spoken. The message is expected to be localized, matching the
 same locale that the UI component is displaying its content.
 If the utterance is empty, it is assumed that no spoken output is
 necessary to describe the result of the action.</p>
+
 
 #### Request {#Listener.OnGesture_Request}
 <table>
@@ -65,6 +68,7 @@ necessary to describe the result of the action.</p>
 
 <p>An interface for registering a listener of accessibility gestures.</p>
 
+
 ### Register {#ListenerRegistry.Register}
 
 <p>A UI registers itself to start listening for accessibility gestures
@@ -74,6 +78,7 @@ This registry honors the last Register() call, and a previous listener
 is closed.
 In case of any failure, the channel of the listener is closed with an
 epitaph.</p>
+
 
 #### Request {#ListenerRegistry.Register_Request}
 <table>
@@ -107,26 +112,31 @@ Type: <code>uint32</code>
 <p>Gestures types that accessibility offers to a UI component for listening.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Type.THREE_FINGER_SWIPE_UP">
             <td><code>THREE_FINGER_SWIPE_UP</code></td>
             <td><code>1</code></td>
             <td><p>A three-finger swipe up.</p>
+
 </td>
         </tr><tr id="Type.THREE_FINGER_SWIPE_DOWN">
             <td><code>THREE_FINGER_SWIPE_DOWN</code></td>
             <td><code>2</code></td>
             <td><p>A three-finger swipe down.</p>
+
 </td>
         </tr><tr id="Type.THREE_FINGER_SWIPE_RIGHT">
             <td><code>THREE_FINGER_SWIPE_RIGHT</code></td>
             <td><code>3</code></td>
             <td><p>A three-finger swipe right.</p>
+
 </td>
         </tr><tr id="Type.THREE_FINGER_SWIPE_LEFT">
             <td><code>THREE_FINGER_SWIPE_LEFT</code></td>
             <td><code>4</code></td>
             <td><p>A three-finger swipe left.</p>
+
 </td>
         </tr></table>
 
@@ -148,6 +158,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>Maximum size of a returned utterance.</p>
+
 </td>
         </tr>
     

@@ -5,6 +5,7 @@
 # fuchsia.ui.accessibility.view
 
 
+
 ## **PROTOCOLS**
 
 ## Registry {#Registry}
@@ -12,6 +13,7 @@
 
 <p>Registry allows a privileged client to create an accessibility ViewHolder
 as a child of the root view in the scene graph.</p>
+
 
 ### CreateAccessibilityViewHolder {#Registry.CreateAccessibilityViewHolder}
 
@@ -37,6 +39,7 @@ Session.</p>
 <li>ZX_ERR_INVALID_ARGS, if the provided <code>ViewRef</code> is invalid.</li>
 <li>ZX_ERR_PEER_CLOSED, if Scenic fails creating the accessibility <code>ViewHolder</code>.</li>
 </ul>
+
 
 #### Request {#Registry.CreateAccessibilityViewHolder_Request}
 <table>

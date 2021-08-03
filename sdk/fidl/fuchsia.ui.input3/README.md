@@ -5,6 +5,7 @@
 # fuchsia.ui.input3
 
 
+
 ## **PROTOCOLS**
 
 ## KeyEventInjector {#KeyEventInjector}
@@ -33,6 +34,7 @@ and <code>DispatchKey3()</code></li>
 <p>Products should take care to limit access to this protocol, as events injected
 with this protocol are indistinguishable from those coming from physical devices.</p>
 
+
 ### Inject {#KeyEventInjector.Inject}
 
 <p>Inject an event into the keyboard subsystem.</p>
@@ -43,6 +45,7 @@ and the consumer reported that it <code>HANDLED</code> the event</li>
 <li><code>NOT_HANDLED</code> if the keyboard subsystem did not deliever the event to
 any consumers, or no consumer reported that it <code>HANDLED</code> the event.</li>
 </ul>
+
 
 #### Request {#KeyEventInjector.Inject_Request}
 <table>
@@ -71,6 +74,7 @@ any consumers, or no consumer reported that it <code>HANDLED</code> the event.</
 <p>Components may request this service from their namespace to be notified of
 physical key events.</p>
 
+
 ### AddListener {#Keyboard.AddListener}
 
 <p>Add a key event listener for the specified View.
@@ -79,6 +83,7 @@ should respond with a <code>Status</code>.</p>
 <p>The client calling <code>AddListener</code> should keep the connection to <code>Keyboard</code> alive
 for as long as the events from <code>KeyboardListener</code> need to be received.  Dropping the
 connection to the <code>Keyboard</code> protocol will terminate <code>KeyboardListener</code> as well.</p>
+
 
 #### Request {#Keyboard.AddListener_Request}
 <table>
@@ -106,6 +111,7 @@ connection to the <code>Keyboard</code> protocol will terminate <code>KeyboardLi
 
 <p>Client should implement this protocol to get notified of key events.</p>
 
+
 ### OnKeyEvent {#KeyboardListener.OnKeyEvent}
 
 <p>Called when a key event takes place, such as key press or release.
@@ -117,6 +123,7 @@ Clients that do not acknowledge their events will eventually be disconnected.
 Notification is only dispatched when the View is focused (ViewRef is on FocusChain).
 Parent Views receive the notification first, child Views last.
 Returning <code>HANDLED</code> will stop event propagation to other clients and listeners.</p>
+
 
 #### Request {#KeyboardListener.OnKeyEvent_Request}
 <table>
@@ -155,16 +162,19 @@ Type: <code>uint32</code>
 <p>Return type for clients key events listener.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KeyEventStatus.HANDLED">
             <td><code>HANDLED</code></td>
             <td><code>1</code></td>
             <td><p>The key event was handled and its further propagation should be stopped.</p>
+
 </td>
         </tr><tr id="KeyEventStatus.NOT_HANDLED">
             <td><code>NOT_HANDLED</code></td>
             <td><code>2</code></td>
             <td><p>The key event wasn't handled and should be delivered to other clients or listeners.</p>
+
 </td>
         </tr></table>
 
@@ -176,16 +186,19 @@ Type: <code>uint32</code>
 <p>Type of the keyboard key input event.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KeyEventType.PRESSED">
             <td><code>PRESSED</code></td>
             <td><code>1</code></td>
             <td><p>Key is pressed down.</p>
+
 </td>
         </tr><tr id="KeyEventType.RELEASED">
             <td><code>RELEASED</code></td>
             <td><code>2</code></td>
             <td><p>Key is released.</p>
+
 </td>
         </tr><tr id="KeyEventType.SYNC">
             <td><code>SYNC</code></td>
@@ -193,6 +206,7 @@ Type: <code>uint32</code>
             <td><p>Key was pressed while the client wasn't able to receive it, e.g new device connected
 with a key held down or before system was started.
 Client should not handle this as a key press.</p>
+
 </td>
         </tr><tr id="KeyEventType.CANCEL">
             <td><code>CANCEL</code></td>
@@ -200,6 +214,7 @@ Client should not handle this as a key press.</p>
             <td><p>Key was released while the client wasn't able to receive it, e.g device was disconnected
 or focus lost.
 Client should not handle this as a key release.</p>
+
 </td>
         </tr></table>
 
@@ -213,23 +228,27 @@ Type: <code>uint32</code>
 https://www.w3.org/TR/uievents-key/#named-key-attribute-values</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NonPrintableKey.ENTER">
             <td><code>ENTER</code></td>
             <td><code>49</code></td>
             <td><p>The Enter or ↵ key, to activate current selection or accept current input.
 This key value is also used for the Return (Macintosh numpad) key.</p>
+
 </td>
         </tr><tr id="NonPrintableKey.TAB">
             <td><code>TAB</code></td>
             <td><code>50</code></td>
             <td><p>The Horizontal Tabulation Tab key.</p>
+
 </td>
         </tr><tr id="NonPrintableKey.BACKSPACE">
             <td><code>BACKSPACE</code></td>
             <td><code>65</code></td>
             <td><p>Delete the character immediately preceding the cursor (i.e. the
 character to the left for LTR languages).</p>
+
 </td>
         </tr></table>
 
@@ -246,6 +265,7 @@ character to the left for LTR languages).</p>
 At least one of <code>key</code> and <code>key_meaning</code>  must be set for a valid event.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyEvent.timestamp">
@@ -255,6 +275,7 @@ At least one of <code>key</code> and <code>key_meaning</code>  must be set for a
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>Time in nanoseconds when the event was recorded, in the <code>CLOCK_MONOTONIC</code> time base.</p>
+
 </td>
         </tr><tr id="KeyEvent.type">
             <td>2</td>
@@ -263,6 +284,7 @@ At least one of <code>key</code> and <code>key_meaning</code>  must be set for a
                 <code><a class='link' href='#KeyEventType'>KeyEventType</a></code>
             </td>
             <td><p>Type of event.</p>
+
 </td>
         </tr><tr id="KeyEvent.key">
             <td>3</td>
@@ -273,6 +295,7 @@ At least one of <code>key</code> and <code>key_meaning</code>  must be set for a
             <td><p>Identifies the key ignoring modifiers, layout, prior key events, etc. This is called
 the &quot;physical key&quot; on some platforms. In cases where the key event did not originate
 from a physical keyboard (e.g. onscreen keyboard) this field may be empty.</p>
+
 </td>
         </tr><tr id="KeyEvent.modifiers">
             <td>4</td>
@@ -297,6 +320,7 @@ Event sequence is as follows:</p>
 <li>type: Released, key: CapsLock, modifiers: None</li>
 <li>type: Released, key: A, modifiers: None</li>
 </ol>
+
 </td>
         </tr><tr id="KeyEvent.key_meaning">
             <td>5</td>
@@ -305,6 +329,7 @@ Event sequence is as follows:</p>
                 <code><a class='link' href='#KeyMeaning'>KeyMeaning</a></code>
             </td>
             <td><p>Meaning of the key.</p>
+
 </td>
         </tr></table>
 
@@ -319,6 +344,7 @@ Event sequence is as follows:</p>
 by this event, or an enum representing a key that corresponds to whitespace or
 is otherwise unprintable.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeyMeaning.codepoint">
             <td><code>codepoint</code></td>
@@ -331,6 +357,7 @@ is otherwise unprintable.</p>
 <li>In Rust, this corresponds to a <code>char</code>.</li>
 <li>In C and C++, this corresponds to ICU's UChar32.</li>
 </ul>
+
 </td>
         </tr><tr id="KeyMeaning.non_printable_key">
             <td><code>non_printable_key</code></td>
@@ -338,6 +365,7 @@ is otherwise unprintable.</p>
                 <code><a class='link' href='#NonPrintableKey'>NonPrintableKey</a></code>
             </td>
             <td><p>The meaning of the key for key events with no corresponding symbol.</p>
+
 </td>
         </tr></table>
 
@@ -354,21 +382,25 @@ Type: <code>uint64</code>
 of other keys when used in combination with them.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Modifiers.CAPS_LOCK">
             <td>CAPS_LOCK</td>
             <td>1</td>
             <td><p>Applies when the <code>CAPS_LOCK</code> modifier is locked.</p>
+
 </td>
         </tr><tr id="Modifiers.NUM_LOCK">
             <td>NUM_LOCK</td>
             <td>2</td>
             <td><p>Applies when the <code>NUM_LOCK</code> modifier is locked.</p>
+
 </td>
         </tr><tr id="Modifiers.SCROLL_LOCK">
             <td>SCROLL_LOCK</td>
             <td>4</td>
             <td><p>Applies when the <code>SCROLL_LOCK</code> modifier is locked.</p>
+
 </td>
         </tr></table>
 

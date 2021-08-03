@@ -5,6 +5,7 @@
 # fuchsia.settings.policy
 
 
+
 ## **PROTOCOLS**
 
 ## VolumePolicyController {#VolumePolicyController}
@@ -14,6 +15,7 @@
 fuchsia.settings.Audio API.</p>
 <p>Policies are automatically persisted across reboots and take effect again on
 boot.</p>
+
 
 ### AddPolicy {#VolumePolicyController.AddPolicy}
 
@@ -29,6 +31,7 @@ closed.</p>
 <p>Adding a policy will immediately adjust the audio setting values if they
 don't yet conform to the policy, such as reducing the volume if it's
 greater than a specified maximum volume.</p>
+
 
 #### Request {#VolumePolicyController.AddPolicy_Request}
 <table>
@@ -61,6 +64,7 @@ greater than a specified maximum volume.</p>
 <p>Gets a list of volume policy properties, including possible transforms
 and active policies for the property.</p>
 
+
 #### Request {#VolumePolicyController.GetProperties_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -81,6 +85,7 @@ and active policies for the property.</p>
 
 <p>Removes a policy with the given policy id.</p>
 <p>Any client of this API can remove policies set by any other client.</p>
+
 
 #### Request {#VolumePolicyController.RemovePolicy_Request}
 <table>
@@ -112,19 +117,22 @@ and active policies for the property.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VolumePolicyController_AddPolicy_Response.policy_id">
             <td><code>policy_id</code></td>
             <td>
                 <code><a class='link' href='#PolicyId'>PolicyId</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### VolumePolicyController_RemovePolicy_Response  {#VolumePolicyController_RemovePolicy_Response data-text="VolumePolicyController_RemovePolicy_Response"}
 *Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=51)*
+
 
 
 
@@ -144,11 +152,13 @@ Type: <code>uint32</code>
 <p>Common error code used across policies.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.FAILED">
             <td><code>FAILED</code></td>
             <td><code>1</code></td>
             <td><p>Generic internal failure.</p>
+
 </td>
         </tr><tr id="Error.UNKNOWN_POLICY">
             <td><code>UNKNOWN_POLICY</code></td>
@@ -156,6 +166,7 @@ Type: <code>uint32</code>
             <td><p>The specified policy ID is not known.</p>
 <p>This may happen if another client removed a policy between a Get call
 and a RemovePolicy call.</p>
+
 </td>
         </tr><tr id="Error.INVALID_POLICY">
             <td><code>INVALID_POLICY</code></td>
@@ -163,6 +174,7 @@ and a RemovePolicy call.</p>
             <td><p>The specified policy contradicts an existing policy.</p>
 <p>This may happen if another client added a policy between a Get call
 and an AddPolicy call.</p>
+
 </td>
         </tr></table>
 
@@ -175,6 +187,7 @@ Type: <code>uint8</code>
 <p>A transform is an operation that is applied to a policy property when the
 fuchsia.settings.Audio API is used. Multiple transforms of the same time can
 be active for a single property.</p>
+
 
 
 <table>
@@ -197,6 +210,7 @@ the max volume limit is 0.8 and the min volume limit is 0.2, the lowest
 possible external volume is 0.25, since 0.2 is 25% of 0.8. The min range
 is not transparent to clients to prevent the confusion of volume being
 at 0% but still being able to hear audio.</p>
+
 </td>
         </tr><tr id="Transform.MIN">
             <td><code>MIN</code></td>
@@ -210,6 +224,7 @@ volume will stay above the specified minimum level.</p>
 volume level. If a maximum volume policy is set, the minimum that
 clients of fuchsia.settings.Audio will see is higher. See the
 documentation of the MAX volume transform for more information.</p>
+
 </td>
         </tr></table>
 
@@ -225,6 +240,7 @@ documentation of the MAX volume transform for more information.</p>
 <p>Definition for a policy that is applied to the fuchsia.settings.Audio API.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Policy.policy_id">
@@ -235,6 +251,7 @@ documentation of the MAX volume transform for more information.</p>
             </td>
             <td><p>Unique identifier for this policy.</p>
 <p>Returned from AddPolicy and also used by RemovePolicy.</p>
+
 </td>
         </tr><tr id="Policy.parameters">
             <td>2</td>
@@ -243,6 +260,7 @@ documentation of the MAX volume transform for more information.</p>
                 <code><a class='link' href='#PolicyParameters'>PolicyParameters</a></code>
             </td>
             <td><p>Parameters for this policy.</p>
+
 </td>
         </tr></table>
 
@@ -255,6 +273,7 @@ documentation of the MAX volume transform for more information.</p>
 transforms applied to it.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Property.target">
@@ -265,6 +284,7 @@ transforms applied to it.</p>
             </td>
             <td><p>Unique aspect of settings that this property controls.</p>
 <p>Only one property may control any given target.</p>
+
 </td>
         </tr><tr id="Property.available_transforms">
             <td>2</td>
@@ -273,6 +293,7 @@ transforms applied to it.</p>
                 <code>vector&lt;<a class='link' href='#Transform'>Transform</a>&gt;</code>
             </td>
             <td><p>List of available transform types for this property.</p>
+
 </td>
         </tr><tr id="Property.active_policies">
             <td>3</td>
@@ -281,6 +302,7 @@ transforms applied to it.</p>
                 <code>vector&lt;<a class='link' href='#Policy'>Policy</a>&gt;</code>
             </td>
             <td><p>List of active policies for this property.</p>
+
 </td>
         </tr></table>
 
@@ -288,6 +310,7 @@ transforms applied to it.</p>
 
 
 *Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=141)*
+
 
 
 
@@ -300,6 +323,7 @@ transforms applied to it.</p>
                 <code>float32</code>
             </td>
             <td><p>A volume between 0.0 and 1.0 inclusive.</p>
+
 </td>
         </tr></table>
 
@@ -314,6 +338,7 @@ transforms applied to it.</p>
 <p>The chosen union field implies the type of transform that the arguments
 apply to.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PolicyParameters.min">
             <td><code>min</code></td>
@@ -322,6 +347,7 @@ apply to.</p>
             </td>
             <td><p>This parameter should be included for the MIN transform and specifies
 the volume level to clamp the audio stream to.</p>
+
 </td>
         </tr><tr id="PolicyParameters.max">
             <td><code>max</code></td>
@@ -330,6 +356,7 @@ the volume level to clamp the audio stream to.</p>
             </td>
             <td><p>This parameter should be included for the MAX transform and specifies
 the volume level to clamp the audio stream to.</p>
+
 </td>
         </tr></table>
 
@@ -338,6 +365,7 @@ the volume level to clamp the audio stream to.</p>
 
 <p>Specifies what aspect of the settings a property controls.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Target.stream">
             <td><code>stream</code></td>
@@ -345,11 +373,13 @@ the volume level to clamp the audio stream to.</p>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage'>AudioRenderUsage</a></code>
             </td>
             <td><p>An audio stream that can have policies applied to it.</p>
+
 </td>
         </tr></table>
 
 ### VolumePolicyController_AddPolicy_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#VolumePolicyController_AddPolicy_Result data-text="VolumePolicyController_AddPolicy_Result"}
 *Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=42)*
+
 
 
 <table>
@@ -358,17 +388,20 @@ the volume level to clamp the audio stream to.</p>
             <td>
                 <code><a class='link' href='#VolumePolicyController_AddPolicy_Response'>VolumePolicyController_AddPolicy_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="VolumePolicyController_AddPolicy_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### VolumePolicyController_RemovePolicy_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#VolumePolicyController_RemovePolicy_Result data-text="VolumePolicyController_RemovePolicy_Result"}
 *Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=51)*
+
 
 
 <table>
@@ -377,13 +410,15 @@ the volume level to clamp the audio stream to.</p>
             <td>
                 <code><a class='link' href='#VolumePolicyController_RemovePolicy_Response'>VolumePolicyController_RemovePolicy_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="VolumePolicyController_RemovePolicy_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -399,6 +434,7 @@ the volume level to clamp the audio stream to.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=8">PolicyId</a></td>
             <td>
                 <code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

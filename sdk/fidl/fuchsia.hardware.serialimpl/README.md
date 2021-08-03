@@ -5,15 +5,18 @@
 # fuchsia.hardware.serialimpl
 
 
+
 ## **PROTOCOLS**
 
 ## SerialImpl {#SerialImpl}
 *Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serialimpl/serial-impl.fidl;l=28)*
 
 
+
 ### Config {#SerialImpl.Config}
 
 <p>Configures the given serial port.</p>
+
 
 #### Request {#SerialImpl.Config_Request}
 <table>
@@ -44,6 +47,7 @@
 ### Enable {#SerialImpl.Enable}
 
 
+
 #### Request {#SerialImpl.Enable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -66,6 +70,7 @@
         </tr></table>
 
 ### GetInfo {#SerialImpl.GetInfo}
+
 
 
 #### Request {#SerialImpl.GetInfo_Request}
@@ -92,6 +97,7 @@
 ### Read {#SerialImpl.Read}
 
 
+
 #### Request {#SerialImpl.Read_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -116,6 +122,7 @@
 ### SetNotifyCallback {#SerialImpl.SetNotifyCallback}
 
 
+
 #### Request {#SerialImpl.SetNotifyCallback_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -138,6 +145,7 @@
         </tr></table>
 
 ### Write {#SerialImpl.Write}
+
 
 
 #### Request {#SerialImpl.Write_Request}
@@ -174,7 +182,9 @@ This may be called from an interrupt thread it should just signal another thread
 and return as soon as possible. In particular, it may not be safe to make protocol calls
 from these callbacks.</p>
 
+
 ### Callback {#SerialNotify.Callback}
+
 
 
 #### Request {#SerialNotify.Callback_Request}
@@ -208,15 +218,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SerialState.READABLE">
             <td><code>READABLE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SerialState.WRITABLE">
             <td><code>WRITABLE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

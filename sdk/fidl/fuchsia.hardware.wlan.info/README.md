@@ -7,10 +7,12 @@
 
 
 
+
 ## **STRUCTS**
 
 ### WlanAssocCtx  {#WlanAssocCtx data-text="WlanAssocCtx"}
 *Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=161)*
+
 
 
 
@@ -20,35 +22,40 @@
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanAssocCtx.aid">
             <td><code>aid</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanAssocCtx.listen_interval">
             <td><code>listen_interval</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanAssocCtx.phy">
             <td><code>phy</code></td>
             <td>
                 <code><a class='link' href='#WlanPhyType'>WlanPhyType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanAssocCtx.channel">
             <td><code>channel</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanChannel'>WlanChannel</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanAssocCtx.qos">
             <td><code>qos</code></td>
@@ -56,6 +63,7 @@
                 <code>bool</code>
             </td>
             <td><p>QoS capable and parameters</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanAssocCtx.wmm_params">
@@ -64,6 +72,7 @@
                 <code><a class='link' href='#WlanWmmParams'>WlanWmmParams</a></code>
             </td>
             <td><p>WFA WMM v1.2, 2.2.2</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanAssocCtx.rates_cnt">
@@ -73,6 +82,7 @@
             </td>
             <td><p>Coincatenation of SupportedRates and ExtendedSupportedRates
 IEEE Std 802.11-2016, 9.4.2.3 &amp; 9.4.2.13</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanAssocCtx.rates">
@@ -80,7 +90,8 @@ IEEE Std 802.11-2016, 9.4.2.3 &amp; 9.4.2.13</p>
             <td>
                 <code>uint8[263]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanAssocCtx.capability_info">
             <td><code>capability_info</code></td>
@@ -88,6 +99,7 @@ IEEE Std 802.11-2016, 9.4.2.3 &amp; 9.4.2.13</p>
                 <code>uint16</code>
             </td>
             <td><p>IEEE Std 802.11-2016, 9.4.1.4</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanAssocCtx.has_ht_cap">
@@ -98,6 +110,7 @@ IEEE Std 802.11-2016, 9.4.2.3 &amp; 9.4.2.13</p>
             <td><p>IEEE Std 802.11-2016, 9.4.2.56, 57
 Rx MCS Bitmask in Supported MCS Set field represents the set of MCS
 the peer can receive at from this device, considering this device's Tx capability.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanAssocCtx.ht_cap">
@@ -105,21 +118,24 @@ the peer can receive at from this device, considering this device's Tx capabilit
             <td>
                 <code><a class='link' href='../ddk.hw.wlan.ieee80211/'>ddk.hw.wlan.ieee80211</a>/<a class='link' href='../ddk.hw.wlan.ieee80211/#Ieee80211HtCapabilities'>Ieee80211HtCapabilities</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanAssocCtx.has_ht_op">
             <td><code>has_ht_op</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanAssocCtx.ht_op">
             <td><code>ht_op</code></td>
             <td>
                 <code><a class='link' href='#WlanHtOp'>WlanHtOp</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanAssocCtx.has_vht_cap">
             <td><code>has_vht_cap</code></td>
@@ -127,6 +143,7 @@ the peer can receive at from this device, considering this device's Tx capabilit
                 <code>bool</code>
             </td>
             <td><p>IEEE Std 802.11-2016, 9.4.2.158, 159</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanAssocCtx.vht_cap">
@@ -134,21 +151,24 @@ the peer can receive at from this device, considering this device's Tx capabilit
             <td>
                 <code><a class='link' href='../ddk.hw.wlan.ieee80211/'>ddk.hw.wlan.ieee80211</a>/<a class='link' href='../ddk.hw.wlan.ieee80211/#Ieee80211VhtCapabilities'>Ieee80211VhtCapabilities</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanAssocCtx.has_vht_op">
             <td><code>has_vht_op</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanAssocCtx.vht_op">
             <td><code>vht_op</code></td>
             <td>
                 <code><a class='link' href='#WlanVhtOp'>WlanVhtOp</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -158,13 +178,15 @@ the peer can receive at from this device, considering this device's Tx capabilit
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanHtOp.primary_channel">
             <td><code>primary_channel</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanHtOp.head">
             <td><code>head</code></td>
@@ -187,6 +209,7 @@ the peer can receive at from this device, considering this device's Tx capabilit
 <li>Dual Beacon: 1 bit</li>
 <li>Dual CTS Protection: 1 bit</li>
 </ul>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanHtOp.tail">
@@ -202,6 +225,7 @@ the peer can receive at from this device, considering this device's Tx capabilit
 <li>PCO Phase: 1 bit</li>
 <li>Reserved: 4 bits</li>
 </ul>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanHtOp.rx_mcs_head">
@@ -209,21 +233,24 @@ the peer can receive at from this device, considering this device's Tx capabilit
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanHtOp.rx_mcs_tail">
             <td><code>rx_mcs_tail</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanHtOp.tx_mcs">
             <td><code>tx_mcs</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -233,34 +260,39 @@ the peer can receive at from this device, considering this device's Tx capabilit
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanVhtOp.vht_cbw">
             <td><code>vht_cbw</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanVhtOp.center_freq_seg0">
             <td><code>center_freq_seg0</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanVhtOp.center_freq_seg1">
             <td><code>center_freq_seg1</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanVhtOp.basic_mcs">
             <td><code>basic_mcs</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -269,6 +301,7 @@ the peer can receive at from this device, considering this device's Tx capabilit
 *Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=135)*
 
 <p>WFA WMM v1.2, 2.2.2</p>
+
 
 
 <table>
@@ -280,6 +313,7 @@ the peer can receive at from this device, considering this device's Tx capabilit
             <td><p>Lower bound of contention window in exponential form
 <code>cw_min = 2^(ecw_min) - 1</code>. The unit for contention window is &quot;slot time&quot;, which
 is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanWmmAcParams.ecw_max">
@@ -290,6 +324,7 @@ is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
             <td><p>Upper bound of contention window in exponential form
 <code>cw_max = 2^(ecw_max) - 1</code>. The unit for contention window is &quot;slot time&quot;, which
 is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanWmmAcParams.aifsn">
@@ -298,6 +333,7 @@ is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
                 <code>uint8</code>
             </td>
             <td><p>Arbitration Interframe Spacing Number (control wait time between sending each frame)</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanWmmAcParams.txop_limit">
@@ -306,6 +342,7 @@ is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
                 <code>uint16</code>
             </td>
             <td><p>TXOP limit in unit of 32 microseconds</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanWmmAcParams.acm">
@@ -314,6 +351,7 @@ is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
                 <code>bool</code>
             </td>
             <td><p>Whether admission control is mandatory</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -324,41 +362,47 @@ is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanWmmParams.apsd">
             <td><code>apsd</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanWmmParams.ac_be_params">
             <td><code>ac_be_params</code></td>
             <td>
                 <code><a class='link' href='#WlanWmmAcParams'>WlanWmmAcParams</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanWmmParams.ac_bk_params">
             <td><code>ac_bk_params</code></td>
             <td>
                 <code><a class='link' href='#WlanWmmAcParams'>WlanWmmAcParams</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanWmmParams.ac_vi_params">
             <td><code>ac_vi_params</code></td>
             <td>
                 <code><a class='link' href='#WlanWmmAcParams'>WlanWmmAcParams</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanWmmParams.ac_vo_params">
             <td><code>ac_vo_params</code></td>
             <td>
                 <code><a class='link' href='#WlanWmmAcParams'>WlanWmmAcParams</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -376,23 +420,28 @@ Type: <code>uint32</code>
 WFA WMM v1.2, 2.2.2 Table 6</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanAc.BACKGROUND">
             <td><code>BACKGROUND</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanAc.BEST_EFFORT">
             <td><code>BEST_EFFORT</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanAc.VIDEO">
             <td><code>VIDEO</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanAc.VOICE">
             <td><code>VOICE</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WlanGi [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanGi}
@@ -403,31 +452,37 @@ Type: <code>uint8</code>
 <p>Guard Interval</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanGi.G_800NS">
             <td><code>G_800NS</code></td>
             <td><code>1</code></td>
             <td><p>all 802.11 phy</p>
+
 </td>
         </tr><tr id="WlanGi.G_400NS">
             <td><code>G_400NS</code></td>
             <td><code>2</code></td>
             <td><p>802.11n/ac</p>
+
 </td>
         </tr><tr id="WlanGi.G_200NS">
             <td><code>G_200NS</code></td>
             <td><code>4</code></td>
             <td><p>802.11n/ac</p>
+
 </td>
         </tr><tr id="WlanGi.G_3200NS">
             <td><code>G_3200NS</code></td>
             <td><code>16</code></td>
             <td><p>802.11ax</p>
+
 </td>
         </tr><tr id="WlanGi.G_1600NS">
             <td><code>G_1600NS</code></td>
             <td><code>32</code></td>
             <td><p>802.11ax</p>
+
 </td>
         </tr></table>
 
@@ -438,23 +493,28 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanKeyType.PAIRWISE">
             <td><code>PAIRWISE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanKeyType.GROUP">
             <td><code>GROUP</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanKeyType.IGTK">
             <td><code>IGTK</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanKeyType.PEER">
             <td><code>PEER</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WlanPhyType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanPhyType}
@@ -464,36 +524,43 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanPhyType.DSSS">
             <td><code>DSSS</code></td>
             <td><code>1</code></td>
             <td><p>IEEE 802.11 for 1, 2 Mbps.</p>
+
 </td>
         </tr><tr id="WlanPhyType.CCK">
             <td><code>CCK</code></td>
             <td><code>2</code></td>
             <td><p>IEEE 802.11 for 5.5, 11 Mbps. ERP-CCK.</p>
+
 </td>
         </tr><tr id="WlanPhyType.ERP">
             <td><code>ERP</code></td>
             <td><code>4</code></td>
             <td><p>IEEE 802.11g, 1, 2, 5,5, 11, 12, 24 Mbps + [6, 54] Mbps.</p>
+
 </td>
         </tr><tr id="WlanPhyType.HT">
             <td><code>HT</code></td>
             <td><code>8</code></td>
             <td><p>IEEE 802.11n.</p>
+
 </td>
         </tr><tr id="WlanPhyType.VHT">
             <td><code>VHT</code></td>
             <td><code>16</code></td>
             <td><p>IEEE 802.11ac.</p>
+
 </td>
         </tr><tr id="WlanPhyType.HEW">
             <td><code>HEW</code></td>
             <td><code>32</code></td>
             <td><p>IEEE 802.11ax.</p>
+
 </td>
         </tr></table>
 
@@ -504,32 +571,39 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanRxInfoValid.PHY">
             <td><code>PHY</code></td>
             <td><code>1</code></td>
             <td><p>Bits 6-31 reserved</p>
+
 </td>
         </tr><tr id="WlanRxInfoValid.DATA_RATE">
             <td><code>DATA_RATE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanRxInfoValid.CHAN_WIDTH">
             <td><code>CHAN_WIDTH</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanRxInfoValid.MCS">
             <td><code>MCS</code></td>
             <td><code>8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanRxInfoValid.RSSI">
             <td><code>RSSI</code></td>
             <td><code>16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanRxInfoValid.SNR">
             <td><code>SNR</code></td>
             <td><code>32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -549,7 +623,8 @@ Type: <code>uint32</code>
                     <code>32</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WLAN_GI__200NS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=87">WLAN_GI__200NS</a></td>
@@ -557,7 +632,8 @@ Type: <code>uint32</code>
                     <code>4</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WLAN_GI__3200NS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=88">WLAN_GI__3200NS</a></td>
@@ -565,7 +641,8 @@ Type: <code>uint32</code>
                     <code>16</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WLAN_GI__400NS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=86">WLAN_GI__400NS</a></td>
@@ -573,7 +650,8 @@ Type: <code>uint32</code>
                     <code>2</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WLAN_GI__800NS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=85">WLAN_GI__800NS</a></td>
@@ -581,7 +659,8 @@ Type: <code>uint32</code>
                     <code>1</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WLAN_MAC_MAX_EXT_RATES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=159">WLAN_MAC_MAX_EXT_RATES</a></td>
@@ -589,7 +668,8 @@ Type: <code>uint32</code>
                     <code>255</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WLAN_MAC_MAX_RATES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=160">WLAN_MAC_MAX_RATES</a></td>
@@ -597,7 +677,8 @@ Type: <code>uint32</code>
                     <code>263</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WLAN_MAC_MAX_SUPP_RATES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=158">WLAN_MAC_MAX_SUPP_RATES</a></td>
@@ -611,6 +692,7 @@ reflect the parameters safe to use within an association
 Many parameters do not distinguish Rx capability from Tx capability.
 In those cases, a capability is commonly applied to both Rx and Tx.
 Some parameters are distinctively for Rx only, and some are Tx only.</p>
+
 </td>
         </tr>
     <tr id="WLAN_PHY_TYPE_OFDM">
@@ -619,7 +701,8 @@ Some parameters are distinctively for Rx only, and some are Tx only.</p>
                     <code>4</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

@@ -5,15 +5,18 @@
 # fuchsia.hardware.wlanphyimpl
 
 
+
 ## **PROTOCOLS**
 
 ## WlanphyImpl {#WlanphyImpl}
 *Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=46)*
 
 
+
 ### ClearCountry {#WlanphyImpl.ClearCountry}
 
 <p>Set device to a world-safe country</p>
+
 
 #### Request {#WlanphyImpl.ClearCountry_Request}
 <table>
@@ -37,6 +40,7 @@
 Some common error codes are:
 ZX_ERR_NO_RESOURCES: maximum number of interfaces have already been created
 ZX_ERR_NOT_SUPPORTED: device does not support the specified role</p>
+
 
 #### Request {#WlanphyImpl.CreateIface_Request}
 <table>
@@ -68,6 +72,7 @@ ZX_ERR_NOT_SUPPORTED: device does not support the specified role</p>
 
 <p>Destroy the interface with the matching id.</p>
 
+
 #### Request {#WlanphyImpl.DestroyIface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -94,6 +99,7 @@ ZX_ERR_NOT_SUPPORTED: device does not support the specified role</p>
 <p>Read currently configured country. Implementations are advised to read the
 country directly from the firmware, where possible.</p>
 
+
 #### Request {#WlanphyImpl.GetCountry_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -119,6 +125,7 @@ country directly from the firmware, where possible.</p>
 
 <p>Get information about the capabilities of the physical device.</p>
 
+
 #### Request {#WlanphyImpl.Query_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -143,6 +150,7 @@ country directly from the firmware, where possible.</p>
 ### SetCountry {#WlanphyImpl.SetCountry}
 
 <p>Set country with a WlanphyCountry</p>
+
 
 #### Request {#WlanphyImpl.SetCountry_Request}
 <table>
@@ -175,6 +183,7 @@ country directly from the firmware, where possible.</p>
 <p>Parameters to create an interface.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanphyImplCreateIfaceReq.role">
             <td><code>role</code></td>
@@ -183,6 +192,7 @@ country directly from the firmware, where possible.</p>
             </td>
             <td><p>The station role for this interface. A device may support multiple roles,
 but an interface is instantiated with a single role.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanphyImplCreateIfaceReq.mlme_channel">
@@ -191,6 +201,7 @@ but an interface is instantiated with a single role.</p>
                 <code>handle&lt;channel&gt;</code>
             </td>
             <td><p>A handle to the direct MLME channel, if supported by the driver.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanphyImplCreateIfaceReq.has_init_mac_addr">
@@ -199,6 +210,7 @@ but an interface is instantiated with a single role.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether this iface creation request come with an initial MAC address.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanphyImplCreateIfaceReq.init_mac_addr">
@@ -207,6 +219,7 @@ but an interface is instantiated with a single role.</p>
                 <code>uint8[6]</code>
             </td>
             <td><p>The initial mac address set from configuration layer.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -218,6 +231,7 @@ but an interface is instantiated with a single role.</p>
 <p>Info about this WLAN PHY.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanphyImplInfo.supported_mac_roles">
             <td><code>supported_mac_roles</code></td>
@@ -226,6 +240,7 @@ but an interface is instantiated with a single role.</p>
             </td>
             <td><p>Bitmask for MAC roles supported. For an interface, this will be a single
 value.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -243,6 +258,7 @@ value.</p>
 *Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=36)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="WlanphyCountry.alpha2">
             <td><code>alpha2</code></td>
@@ -252,13 +268,15 @@ value.</p>
             <td><p>ISO Alpha-2 takes two octet alphabet characters.
 This needs to be expanded if at least one WLAN device driver or firmware
 requires more than two octets.</p>
+
 </td>
         </tr><tr id="WlanphyCountry.val">
             <td><code>val</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -274,7 +292,8 @@ requires more than two octets.</p>
                     <code>2</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

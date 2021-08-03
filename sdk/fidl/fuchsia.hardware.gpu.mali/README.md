@@ -5,6 +5,7 @@
 # fuchsia.hardware.gpu.mali
 
 
+
 ## **PROTOCOLS**
 
 ## ArmMali {#ArmMali}
@@ -12,10 +13,12 @@
 
 <p>Low-level protocol between ARM Mali GPU driver and low-level SoC driver.</p>
 
+
 ### EnterProtectedMode {#ArmMali.EnterProtectedMode}
 
 <p>Cause the GPU to enter protected mode. All buses must be idle and the L2
 cache cleared before executing this command.</p>
+
 
 #### Request {#ArmMali.EnterProtectedMode_Request}
 <table>
@@ -39,6 +42,7 @@ cache cleared before executing this command.</p>
 StartExitProtectedMode. The RESET_COMPLETED bit in the GPU_IRQ_RAWSTAT
 register must be set while this is called.</p>
 
+
 #### Request {#ArmMali.FinishExitProtectedMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -56,6 +60,7 @@ register must be set while this is called.</p>
         </tr></table>
 
 ### GetProperties {#ArmMali.GetProperties}
+
 
 
 #### Request {#ArmMali.GetProperties_Request}
@@ -82,6 +87,7 @@ able to access any memory after this command is complete and will be
 reset. The driver must wait for the reset to complete then call
 FinishExitProtectedMode().</p>
 
+
 #### Request {#ArmMali.StartExitProtectedMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -107,13 +113,15 @@ FinishExitProtectedMode().</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MaliProperties.supports_protected_mode">
             <td><code>supports_protected_mode</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MaliProperties.use_protected_mode_callbacks">
             <td><code>use_protected_mode_callbacks</code></td>
@@ -123,6 +131,7 @@ FinishExitProtectedMode().</p>
             <td><p>If true, the driver should use Enter/StartExit/FinishExit protected mode
 callbacks rather than entering protected mode directly with register
 writes.</p>
+
 </td>
             <td>No default</td>
         </tr>

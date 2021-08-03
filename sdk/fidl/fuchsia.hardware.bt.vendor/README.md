@@ -5,6 +5,7 @@
 # fuchsia.hardware.bt.vendor
 
 
+
 ## **PROTOCOLS**
 
 ## BtVendor {#BtVendor}
@@ -13,12 +14,14 @@
 <p>The BtVendor protocol may be implemented by vendor drivers to support feature interrogation
 and vendor command encoding.</p>
 
+
 ### EncodeCommand {#BtVendor.EncodeCommand}
 
 <p>Encodes the vendor HCI command <code>command</code> using <code>params</code> and returns the encoded command as
 a buffer. <code>params</code> must contain the parameter struct for the specified command, as
 documented in <code>BtVendorCommand</code>.
 Returns an error status if the command is not supported or the paramaters are invalid.</p>
+
 
 #### Request {#BtVendor.EncodeCommand_Request}
 <table>
@@ -55,6 +58,7 @@ Returns an error status if the command is not supported or the paramaters are in
 
 <p>Returns bitmask of the features the vendor supports.</p>
 
+
 #### Request {#BtVendor.GetFeatures_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -80,20 +84,23 @@ Returns an error status if the command is not supported or the paramaters are in
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BtVendorSetAclPriorityParams.connection_handle">
             <td><code>connection_handle</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BtVendorSetAclPriorityParams.priority">
             <td><code>priority</code></td>
             <td>
                 <code><a class='link' href='#BtVendorAclPriority'>BtVendorAclPriority</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BtVendorSetAclPriorityParams.direction">
             <td><code>direction</code></td>
@@ -102,6 +109,7 @@ Returns an error status if the command is not supported or the paramaters are in
             </td>
             <td><p>The direction data should be prioritized in. May not be supported by all
 vendors. Ignored when priority is normal.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -118,15 +126,18 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BtVendorAclDirection.SOURCE">
             <td><code>SOURCE</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="BtVendorAclDirection.SINK">
             <td><code>SINK</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### BtVendorAclPriority [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BtVendorAclPriority}
@@ -136,15 +147,18 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BtVendorAclPriority.NORMAL">
             <td><code>NORMAL</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="BtVendorAclPriority.HIGH">
             <td><code>HIGH</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### BtVendorCommand [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BtVendorCommand}
@@ -154,12 +168,14 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BtVendorCommand.SET_ACL_PRIORITY">
             <td><code>SET_ACL_PRIORITY</code></td>
             <td><code>0</code></td>
             <td><p>Marks a connection as normal or high priority.
 Parameters: <code>BtVendorSetAclPriorityParams</code></p>
+
 </td>
         </tr></table>
 
@@ -171,11 +187,13 @@ Type: <code>uint32</code>
 <p>Bitmask of features supported by the vendor.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BtVendorFeatures.SET_ACL_PRIORITY_COMMAND">
             <td><code>SET_ACL_PRIORITY_COMMAND</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -188,13 +206,15 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.hardware.bt.vendor/bt-vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.vendor/bt-vendor.fidl;l=36)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BtVendorParams.set_acl_priority">
             <td><code>set_acl_priority</code></td>
             <td>
                 <code><a class='link' href='#BtVendorSetAclPriorityParams'>BtVendorSetAclPriorityParams</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -212,6 +232,7 @@ Type: <code>uint32</code>
                 <td><code>uint16</code></td>
             <td><p>The maximum buffer length an encoded command might require.
 Update when adding new commands that might require a larger buffer.</p>
+
 </td>
         </tr>
     

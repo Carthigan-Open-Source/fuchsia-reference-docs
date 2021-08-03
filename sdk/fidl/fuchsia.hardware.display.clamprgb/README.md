@@ -5,6 +5,7 @@
 # fuchsia.hardware.display.clamprgb
 
 
+
 ## **PROTOCOLS**
 
 ## DisplayClampRgbImpl {#DisplayClampRgbImpl}
@@ -15,9 +16,11 @@ clamped in order to reduce backlight bleeding. This API is not guaranteed to be 
 and future support for this API is not guaranteed. This protocol should not be included as
 part of the SDK.</p>
 
+
 ### SetMinimumRgb {#DisplayClampRgbImpl.SetMinimumRgb}
 
 <p>Set the minimum value of rgb channels. Value range [0 255] inclusive</p>
+
 
 #### Request {#DisplayClampRgbImpl.SetMinimumRgb_Request}
 <table>

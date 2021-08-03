@@ -5,12 +5,14 @@
 # fuchsia.update.verify
 
 
+
 ## **PROTOCOLS**
 
 ## BlobfsVerifier {#BlobfsVerifier}
 *Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=28)*
 
 <p>An update verifier to determine if Blobfs is working as expected.</p>
+
 
 ### Verify {#BlobfsVerifier.Verify}
 
@@ -23,6 +25,7 @@ If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> sho
 <ul>
 <li>response a <a class='link' href='#VerifyError'>VerifyError</a> describing why the verification failed.</li>
 </ul>
+
 
 #### Request {#BlobfsVerifier.Verify_Request}
 <table>
@@ -54,6 +57,7 @@ separate protocol because in the future, we may add more verifiers.</p>
 <p>This is unrelated to the verification in verified execution.</p>
 <p>TODO(fxbug.dev/55846) migrate to services design.</p>
 
+
 ### Verify {#Verifier.Verify}
 
 <p>Verifies the update we just applied does not compromise an OTA dependency.
@@ -65,6 +69,7 @@ If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> sho
 <ul>
 <li>response a <a class='link' href='#VerifyError'>VerifyError</a> describing why the verification failed.</li>
 </ul>
+
 
 #### Request {#Verifier.Verify_Request}
 <table>
@@ -96,6 +101,7 @@ If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> sho
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -112,11 +118,13 @@ Type: <code>uint32</code>
 <p>A problem occured when doing an update verification.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="VerifyError.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -131,6 +139,7 @@ Type: <code>uint32</code>
 <p>A configuration for an update verification.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
@@ -143,19 +152,22 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=23)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Verifier_Verify_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Verifier_Verify_Response'>Verifier_Verify_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Verifier_Verify_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#VerifyError'>VerifyError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

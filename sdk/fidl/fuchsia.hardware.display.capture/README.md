@@ -5,10 +5,12 @@
 # fuchsia.hardware.display.capture
 
 
+
 ## **PROTOCOLS**
 
 ## DisplayCaptureImpl {#DisplayCaptureImpl}
 *Defined in [fuchsia.hardware.display.capture/display-capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.capture/display-capture.fidl;l=18)*
+
 
 
 ### ImportImageForCapture {#DisplayCaptureImpl.ImportImageForCapture}
@@ -18,6 +20,7 @@ Importing the VMO usually involves pinning the VMO and updating display
 controller hardware registers with the physical address of the VMO to be
 used for capture. Returns out_capture_handle which maps to the allocated
 resource</p>
+
 
 #### Request {#DisplayCaptureImpl.ImportImageForCapture_Request}
 <table>
@@ -54,6 +57,7 @@ resource</p>
 
 <p>Returns true if capture is completed. False otherwise.</p>
 
+
 #### Request {#DisplayCaptureImpl.IsCaptureCompleted_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -75,6 +79,7 @@ resource</p>
 <p>Releases resources allocated by capture_handle.
 Releasing resources from an active capture is not allowed and will cause
 unexpected behavior.</p>
+
 
 #### Request {#DisplayCaptureImpl.ReleaseCapture_Request}
 <table>
@@ -102,6 +107,7 @@ unexpected behavior.</p>
 <p>The function will only be called once, and it will be called before any other
 functions are called.</p>
 
+
 #### Request {#DisplayCaptureImpl.SetDisplayCaptureInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -128,6 +134,7 @@ Drivers should not leave display hardware in this unexpected state.
 Drivers are expected to stop and/or abort capture if no valid
 image is being displayed.</p>
 
+
 #### Request {#DisplayCaptureImpl.StartCapture_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -153,7 +160,9 @@ image is being displayed.</p>
 *Defined in [fuchsia.hardware.display.capture/display-capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.capture/display-capture.fidl;l=12)*
 
 
+
 ### OnCaptureComplete {#DisplayCaptureInterface.OnCaptureComplete}
+
 
 
 #### Request {#DisplayCaptureInterface.OnCaptureComplete_Request}
@@ -190,6 +199,7 @@ image is being displayed.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.capture/display-capture.fidl;l=8">ZxUnownedHandle</a></td>
             <td>
                 <code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

@@ -5,12 +5,14 @@
 # fuchsia.memorypressure
 
 
+
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
 *Defined in [fuchsia.memorypressure/memorypressure.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memorypressure/memorypressure.fidl;l=46)*
 
 <p>Registration protocol</p>
+
 
 ### RegisterWatcher {#Provider.RegisterWatcher}
 
@@ -25,6 +27,7 @@ A low client count will help minimize system churn due to a large number of
 memory pressure messages in transit at the same time.
 Also, the more context a job has, the better equipped it will be to react to
 memory pressure by controlling the behavior of children jobs in its tree.</p>
+
 
 #### Request {#Provider.RegisterWatcher_Request}
 <table>
@@ -43,6 +46,7 @@ memory pressure by controlling the behavior of children jobs in its tree.</p>
 
 <p>Watcher protocol
 To be implemented by clients who wish to be notified on memory pressure level changes.</p>
+
 
 ### OnLevelChanged {#Watcher.OnLevelChanged}
 
@@ -82,6 +86,7 @@ needs to be taken.</p>
 </li>
 </ol>
 
+
 #### Request {#Watcher.OnLevelChanged_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -114,6 +119,7 @@ Type: <code>uint32</code>
 <p>Indicates the memory pressure level.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Level.NORMAL">
             <td><code>NORMAL</code></td>
@@ -124,6 +130,7 @@ unrestricted.</p>
 <p>However, clients should take care to not proactively re-create caches on a
 transition back to the NORMAL level, causing a memory spike that immediately
 pushes the level over to WARNING again.</p>
+
 </td>
         </tr><tr id="Level.WARNING">
             <td><code>WARNING</code></td>
@@ -137,6 +144,7 @@ and non-essential memory allocations.</p>
 order to reclaim memory, and ensure that it does not cause visible
 performance degradation. There exists some memory pressure, but not enough
 to justify trading off user responsiveness to reclaim memory.</p>
+
 </td>
         </tr><tr id="Level.CRITICAL">
             <td><code>CRITICAL</code></td>
@@ -149,6 +157,7 @@ memory pressure.</p>
 <p>Clients may undertake expensive work to reclaim memory if required, since
 failing to do so might result in termination. The client might decide that a
 performance hit is a fair tradeoff in this case.</p>
+
 </td>
         </tr></table>
 

@@ -5,6 +5,7 @@
 # fuchsia.wlan.devmgr
 
 
+
 ## **PROTOCOLS**
 
 ## IsolatedDevmgr {#IsolatedDevmgr}
@@ -14,6 +15,7 @@
 <p>IsolatedDevmgr is a wrapper around a fuchsia.io.Directory node that is provided by
 an isolated devmgr component instance (//src/lib/isolated_devmgr). If injected into a test
 components, it represents the devfs (/dev) served by devmgr, in a real environment.</p>
+
 
 ### AddInotifyFilter {#IsolatedDevmgr.AddInotifyFilter}
 
@@ -39,6 +41,7 @@ to help the client correlate filter with events on this filter.</p>
 have a different server end of the socket and there will be a single client end per
 inotify instance on inotify init.</li>
 </ul>
+
 
 #### Request {#IsolatedDevmgr.AddInotifyFilter_Request}
 <table>
@@ -95,6 +98,7 @@ example, another connection might hold a conflicting lock type.</li>
 to acquire the given type of lock.</li>
 </ul>
 
+
 #### Request {#IsolatedDevmgr.AdvisoryLock_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -136,6 +140,7 @@ Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
 
+
 #### Request {#IsolatedDevmgr.Clone_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -157,6 +162,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
+
 
 #### Request {#IsolatedDevmgr.Close_Request}
 <table>
@@ -180,6 +186,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 
+
 #### Request {#IsolatedDevmgr.Describe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -200,6 +207,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
+
 
 #### Request {#IsolatedDevmgr.GetAttr_Request}
 <table>
@@ -228,6 +236,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 access to it at a later point in time.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#IsolatedDevmgr.GetToken_Request}
 <table>
@@ -260,6 +269,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#IsolatedDevmgr.Link_Request}
 <table>
@@ -299,6 +309,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 This method has the same functionality as GetFlags for File and is
 meant as an in-progress replacement.</p>
 
+
 #### Request {#IsolatedDevmgr.NodeGetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -331,6 +342,7 @@ Supported flags which can be turned on / off:</p>
 This method has the same functionality as SetFlags for File and is
 meant as an in-progress replacement.</p>
 
+
 #### Request {#IsolatedDevmgr.NodeSetFlags_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -358,6 +370,7 @@ meant as an in-progress replacement.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
 object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
 (the same as would be returned by <code>Describe</code>).</p>
+
 
 
 
@@ -403,6 +416,7 @@ OPEN_FLAG_NOT_DIRECTORY flags, even if an object is not being created. If an obj
 being created, <code>mode</code> is otherwise ignored. If an object is being created and the mode
 type is not set, a directory will be created if OPEN_FLAG_DIRECTORY is set (explicitly or
 implicitly), or otherwise a server chosen object type.</p>
+
 
 #### Request {#IsolatedDevmgr.Open_Request}
 <table>
@@ -453,6 +467,7 @@ offset which is updated on subsequent calls to ReadDirents.</p>
 <p>This method does not require any rights, since one could always probe for
 directory contents by triggering name conflicts during file creation.</p>
 
+
 #### Request {#IsolatedDevmgr.ReadDirents_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -488,6 +503,7 @@ Returning &quot;/&quot; at the end of either string implies that it must be a
 directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#IsolatedDevmgr.Rename_Request}
 <table>
@@ -540,6 +556,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 </li>
 </ul>
 
+
 #### Request {#IsolatedDevmgr.Rename2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -576,6 +593,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <p>Resets the directory seek offset.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
 
+
 #### Request {#IsolatedDevmgr.Rewind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -598,6 +616,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#IsolatedDevmgr.SetAttr_Request}
 <table>
@@ -629,6 +648,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
+
 
 #### Request {#IsolatedDevmgr.Sync_Request}
 <table>
@@ -670,6 +690,7 @@ allow writable access.
 <p>Other errors may be returned for filesystem-specific reasons.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
 
 #### Request {#IsolatedDevmgr.Unlink_Request}
 <table>
@@ -718,6 +739,7 @@ directory was found.</li>
 <li><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></li>
 </ul>
 
+
 #### Request {#IsolatedDevmgr.Unlink2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -760,6 +782,7 @@ watcher request channel.</p>
 <p>Mask specifies a bitmask of events to observe.
 Options must be zero; it is reserved.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
+
 
 #### Request {#IsolatedDevmgr.Watch_Request}
 <table>

@@ -5,6 +5,7 @@
 # fuchsia.update
 
 
+
 ## **PROTOCOLS**
 
 ## CommitStatusProvider {#CommitStatusProvider}
@@ -21,6 +22,7 @@ update is committed, this means:</p>
 <p>Until the update is committed, the system retains the prior version of the OS.
 That way, if we discover the newly written version is bad (e.g. it cannot itself
 update), then the system can fall back to the previous committed version.</p>
+
 
 ### IsCurrentSystemCommitted {#CommitStatusProvider.IsCurrentSystemCommitted}
 
@@ -40,6 +42,7 @@ EventPairs will observe the <code>ZX_EVENTPAIR_PEER_CLOSED</code> signal.</li>
 <ul>
 <li>response <code>event</code> an EventPair with rights <code>ZX_RIGHTS_BASIC</code>.</li>
 </ul>
+
 
 #### Request {#CommitStatusProvider.IsCurrentSystemCommitted_Request}
 <table>
@@ -65,6 +68,7 @@ update, or follow the status of ongoing updates.</p>
 <p>The Manager provides a mechanism for checking for updates via the
 <a class='link' href='#Manager.CheckNow'>Manager.CheckNow</a> message.</p>
 
+
 ### CheckNow {#Manager.CheckNow}
 
 <p>Immediately check for an update, and optionally track the state and
@@ -89,6 +93,7 @@ closed.</p>
 <li>error If an update check cannot be started, an error will be returned.
 The <a class='link' href='#Monitor'>Monitor</a>, if provided, will not receive any notifications.</li>
 </ul>
+
 
 #### Request {#Manager.CheckNow_Request}
 <table>
@@ -136,6 +141,7 @@ method roughly daily.</p>
 update was pending reboot.</li>
 </ul>
 
+
 #### Request {#Manager.PerformPendingReboot_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -160,6 +166,7 @@ update was pending reboot.</li>
 should implement this protocol and provide the client end to
 <a class='link' href='#Manager.CheckNow'>Manager.CheckNow</a>.</p>
 
+
 ### OnState {#Monitor.OnState}
 
 <p>Receives a status update for this update check.</p>
@@ -181,6 +188,7 @@ the <code>OnState()</code> requests in a timely manner.</p>
 <li>response        The implementation is ready to receive the next
 <a class='link' href='#State'>State</a> from the <a class='link' href='#Manager'>Manager</a>.</li>
 </ul>
+
 
 #### Request {#Monitor.OnState_Request}
 <table>
@@ -207,6 +215,7 @@ the <code>OnState()</code> requests in a timely manner.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -224,6 +233,7 @@ Type: <code>uint32</code>
 check for an update.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CheckNotStartedReason.INTERNAL">
             <td><code>INTERNAL</code></td>
@@ -232,6 +242,7 @@ check for an update.</p>
 is not expected to be able to do something meaningful about this error,
 except to try again later (after an appropriate delay and back-off in
 the event of multiple errors.</p>
+
 </td>
         </tr><tr id="CheckNotStartedReason.INVALID_OPTIONS">
             <td><code>INVALID_OPTIONS</code></td>
@@ -239,12 +250,14 @@ the event of multiple errors.</p>
             <td><p>If there are required arguments or options (or option values in
 conflict), provided via the CheckOptions table to CheckNow, this error
 will be returned.</p>
+
 </td>
         </tr><tr id="CheckNotStartedReason.ALREADY_IN_PROGRESS">
             <td><code>ALREADY_IN_PROGRESS</code></td>
             <td><code>3</code></td>
             <td><p>There was already another update check in progress when this request was
 made.  A new update check will not be started.</p>
+
 </td>
         </tr><tr id="CheckNotStartedReason.THROTTLED">
             <td><code>THROTTLED</code></td>
@@ -255,6 +268,7 @@ updates have been made by clients in a short period of time.</p>
 happen at a more frequent rate than the fuchsia.update.Manager will do
 them.</p>
 <p>If a client attempts to abuse this, it will be throttled.</p>
+
 </td>
         </tr></table>
 
@@ -266,6 +280,7 @@ Type: <code>uint32</code>
 <p>Who or what initiated the update check.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Initiator.USER">
             <td><code>USER</code></td>
@@ -274,12 +289,14 @@ Type: <code>uint32</code>
 otherwise blocked and waiting for the result of this update check.  This
 SHOULD only be used when there is a UI element or flow that a user has
 interacted with which has initiated this update check.</p>
+
 </td>
         </tr><tr id="Initiator.SERVICE">
             <td><code>SERVICE</code></td>
             <td><code>2</code></td>
             <td><p>The update check was initiated by a service, not a user-facing aspect
 of the system.</p>
+
 </td>
         </tr></table>
 
@@ -292,6 +309,7 @@ Type: <code>uint32</code>
 is deferred.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InstallationDeferralReason.CURRENT_SYSTEM_NOT_COMMITTED">
             <td><code>CURRENT_SYSTEM_NOT_COMMITTED</code></td>
@@ -300,6 +318,7 @@ is deferred.</p>
 committed. Consumers are encouraged to use the <a class='link' href='#CommitStatusProvider'>CommitStatusProvider</a>
 to determine when to retry the update check such that the update will
 be installed.</p>
+
 </td>
         </tr></table>
 
@@ -315,6 +334,7 @@ be installed.</p>
 <p>Configuration options for an update check.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="CheckOptions.initiator">
@@ -326,6 +346,7 @@ be installed.</p>
             <td><p>Who or what initiated this update attempt.  This is taken as input to
 Policy, and may influence how the update check is performed.</p>
 <p><strong>This is a required field.</strong></p>
+
 </td>
         </tr><tr id="CheckOptions.allow_attaching_to_existing_update_check">
             <td>2</td>
@@ -338,6 +359,7 @@ attach a Monitor to that in-progress update instead of failing this
 request to check for updates.  This may convert situations that would
 have resulted in the ALREADY_IN_PROGRESS to be treated as non-error
 cases.</p>
+
 </td>
         </tr></table>
 
@@ -348,6 +370,7 @@ cases.</p>
 
 <p>This is the set of data associated with <code>checking_for_updates</code>.
 (currently none)</p>
+
 
 
 <table>
@@ -364,6 +387,7 @@ state.
 (currently none)</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
@@ -377,6 +401,7 @@ state.
 <code>installation_deferred_by_policy</code> state.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="InstallationDeferredData.update">
@@ -385,14 +410,16 @@ state.
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InstallationDeferredData.deferral_reason">
             <td>2</td>
             <td><code>deferral_reason</code></td>
             <td>
                 <code><a class='link' href='#InstallationDeferralReason'>InstallationDeferralReason</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### InstallationErrorData  {#InstallationErrorData data-text="InstallationErrorData"}
@@ -404,6 +431,7 @@ state.
 (currently none)</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="InstallationErrorData.update">
@@ -412,14 +440,16 @@ state.
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InstallationErrorData.installation_progress">
             <td>2</td>
             <td><code>installation_progress</code></td>
             <td>
                 <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### InstallationProgress  {#InstallationProgress data-text="InstallationProgress"}
@@ -428,6 +458,7 @@ state.
 *Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=251)*
 
 <p>This describes the progress installing the update that has been made so far.</p>
+
 
 
 <table>
@@ -439,6 +470,7 @@ state.
                 <code>float32</code>
             </td>
             <td><p>The fraction [0-1.0f] of the installation that has been completed.</p>
+
 </td>
         </tr></table>
 
@@ -455,6 +487,7 @@ an update:</p>
 </ul>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="InstallingData.update">
@@ -463,14 +496,16 @@ an update:</p>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InstallingData.installation_progress">
             <td>2</td>
             <td><code>installation_progress</code></td>
             <td>
                 <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### NoUpdateAvailableData  {#NoUpdateAvailableData data-text="NoUpdateAvailableData"}
@@ -480,6 +515,7 @@ an update:</p>
 
 <p>This is the set of data associated with the <code>no_update_available</code> state.
 (currently none)</p>
+
 
 
 <table>
@@ -494,6 +530,7 @@ an update:</p>
 <p>This describes the update that is available to be installed.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="UpdateInfo.version_available">
@@ -505,6 +542,7 @@ an update:</p>
             <td><p>A string that describes the version that is available.  This may be
 either a semantic version (A.B.C.D) or an opaque hash.  Clients MUST
 not attempt to inspect this value, it is for display purposes only.</p>
+
 </td>
         </tr><tr id="UpdateInfo.download_size">
             <td>2</td>
@@ -513,6 +551,7 @@ not attempt to inspect this value, it is for display purposes only.</p>
                 <code>uint64</code>
             </td>
             <td><p>The total number of bytes that may be downloaded to apply this update.</p>
+
 </td>
         </tr></table>
 
@@ -524,19 +563,22 @@ not attempt to inspect this value, it is for display purposes only.</p>
 *Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=33)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Manager_CheckNow_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Manager_CheckNow_Response'>Manager_CheckNow_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Manager_CheckNow_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#CheckNotStartedReason'>CheckNotStartedReason</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### State [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#State data-text="State"}
@@ -568,6 +610,7 @@ them.</p>
                                  +---------------------------------+
 </code></pre>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="State.checking_for_updates">
             <td><code>checking_for_updates</code></td>
@@ -581,6 +624,7 @@ them.</p>
 <li><code>error_checking_for_update</code> on error</li>
 <li><code>update_deferred_by_policy</code> update is available but deferred by policy</li>
 </ul>
+
 </td>
         </tr><tr id="State.error_checking_for_update">
             <td><code>error_checking_for_update</code></td>
@@ -590,6 +634,7 @@ them.</p>
             <td><p>The Manager encountered an error while checking for the existence of a
 a new update.</p>
 <p><strong>This is a terminal state</strong></p>
+
 </td>
         </tr><tr id="State.no_update_available">
             <td><code>no_update_available</code></td>
@@ -598,6 +643,7 @@ a new update.</p>
             </td>
             <td><p>There is not update available at this time.</p>
 <p><strong>This is a terminal state</strong></p>
+
 </td>
         </tr><tr id="State.installation_deferred_by_policy">
             <td><code>installation_deferred_by_policy</code></td>
@@ -607,6 +653,7 @@ a new update.</p>
             <td><p>The Manager has found an available update but is not acting on it at
 this time due to policy restrictions.</p>
 <p><strong>This is a terminal state</strong></p>
+
 </td>
         </tr><tr id="State.installing_update">
             <td><code>installing_update</code></td>
@@ -619,6 +666,7 @@ this time due to policy restrictions.</p>
 <li><code>waiting_for_reboot</code> on success</li>
 <li><code>installation_error</code> on error</li>
 </ul>
+
 </td>
         </tr><tr id="State.waiting_for_reboot">
             <td><code>waiting_for_reboot</code></td>
@@ -631,6 +679,7 @@ this time due to policy restrictions.</p>
 <li>(none, the device reboots)</li>
 </ul>
 <p><strong>This is a terminal state</strong></p>
+
 </td>
         </tr><tr id="State.installation_error">
             <td><code>installation_error</code></td>
@@ -639,6 +688,7 @@ this time due to policy restrictions.</p>
             </td>
             <td><p>The Manager encountered an update in the installation of the update.</p>
 <p><strong>This is a terminal state</strong></p>
+
 </td>
         </tr></table>
 
@@ -657,6 +707,7 @@ this time due to policy restrictions.</p>
                 <td><code>uint32</code></td>
             <td><p>This is the maximum length of a version string that will be returned by the
 protocol</p>
+
 </td>
         </tr>
     

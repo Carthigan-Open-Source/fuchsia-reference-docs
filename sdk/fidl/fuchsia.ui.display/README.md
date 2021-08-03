@@ -5,6 +5,7 @@
 # fuchsia.ui.display
 
 
+
 ## **PROTOCOLS**
 
 ## DisplayListener {#DisplayListener}
@@ -12,10 +13,12 @@
 
 <p>Display Listener protocol implemented by clients.</p>
 
+
 ### OnDisplayAdded {#DisplayListener.OnDisplayAdded}
 
 <p>Called when displays are added. This method will also be called when
 the listener is registered for any connected displays.</p>
+
 
 #### Request {#DisplayListener.OnDisplayAdded_Request}
 <table>
@@ -35,6 +38,7 @@ the listener is registered for any connected displays.</p>
 <p>New clients should assume they do not have ownership of the display
 until informed otherwise by this method. Ownership can be lost and
 gained more than once.</p>
+
 
 #### Request {#DisplayListener.OnDisplayOwnershipChanged_Request}
 <table>
@@ -57,6 +61,7 @@ gained more than once.</p>
 
 <p>Called when displays are removed.</p>
 
+
 #### Request {#DisplayListener.OnDisplayRemoved_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -77,7 +82,9 @@ displays and allows changing of display configuration. Every display is
 associated with a DisplayRef which can also be used as a parameter to other
 apis (e.g. Scenic).</p>
 
+
 ### AddDisplayListener {#DisplayManager.AddDisplayListener}
+
 
 
 #### Request {#DisplayManager.AddDisplayListener_Request}
@@ -105,13 +112,15 @@ operations on displays in the DisplayManager protocol and other protocols
 (like Scenic).</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisplayRef.reference">
             <td><code>reference</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -129,6 +138,7 @@ operations on displays in the DisplayManager protocol and other protocols
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Info.display_ref">
@@ -137,28 +147,32 @@ operations on displays in the DisplayManager protocol and other protocols
             <td>
                 <code><a class='link' href='#DisplayRef'>DisplayRef</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Info.modes">
             <td>2</td>
             <td><code>modes</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.hardware.display/'>fuchsia.hardware.display</a>/<a class='link' href='../fuchsia.hardware.display/#Mode'>Mode</a>&gt;[256]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Info.manufacturer_name">
             <td>3</td>
             <td><code>manufacturer_name</code></td>
             <td>
                 <code><a class='link' href='#DisplayIdentifier'>DisplayIdentifier</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Info.monitor_name">
             <td>4</td>
             <td><code>monitor_name</code></td>
             <td>
                 <code><a class='link' href='#DisplayIdentifier'>DisplayIdentifier</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -176,7 +190,8 @@ operations on displays in the DisplayManager protocol and other protocols
                     <code>1024</code>
                 </td>
                 <td><code>int32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="IDENTIFIER_MAX_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display/display_manager.fidl;l=24">IDENTIFIER_MAX_LEN</a></td>
@@ -184,7 +199,8 @@ operations on displays in the DisplayManager protocol and other protocols
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MODES_MAX_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display/display_manager.fidl;l=19">MODES_MAX_LEN</a></td>
@@ -192,7 +208,8 @@ operations on displays in the DisplayManager protocol and other protocols
                     <code>256</code>
                 </td>
                 <td><code>int32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MODE_INTERLACED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display/display_manager.fidl;l=22">MODE_INTERLACED</a></td>
@@ -200,7 +217,8 @@ operations on displays in the DisplayManager protocol and other protocols
                     <code>1</code>
                 </td>
                 <td><code>int32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>
@@ -214,6 +232,7 @@ operations on displays in the DisplayManager protocol and other protocols
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.display/display_manager.fidl;l=25">DisplayIdentifier</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#IDENTIFIER_MAX_LEN'>IDENTIFIER_MAX_LEN</a></code>]</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

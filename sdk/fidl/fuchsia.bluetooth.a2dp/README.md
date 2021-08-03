@@ -5,12 +5,14 @@
 # fuchsia.bluetooth.a2dp
 
 
+
 ## **PROTOCOLS**
 
 ## AudioMode {#AudioMode}
 *Defined in [fuchsia.bluetooth.a2dp/audio_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.a2dp/audio_mode.fidl;l=17)*
 
 <p>A protocol for specifying which A2DP role this device should operate.</p>
+
 
 ### SetRole {#AudioMode.SetRole}
 
@@ -25,6 +27,7 @@ the previous profile have initiated or completed the process of closing.</li>
 </ol>
 <p>If the role cannot be set due to an internal error, the server will close
 the channel.</p>
+
 
 #### Request {#AudioMode.SetRole_Request}
 <table>
@@ -59,16 +62,19 @@ Type: <code>uint32</code>
 A2DP v1.3.2 profile specification, section 2.2.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Role.SOURCE">
             <td><code>SOURCE</code></td>
             <td><code>1</code></td>
             <td><p>Act as a source of digital audio streams, sending audio to peers.</p>
+
 </td>
         </tr><tr id="Role.SINK">
             <td><code>SINK</code></td>
             <td><code>2</code></td>
             <td><p>Act as a sink of digital audio streams and play audio sent from peers.</p>
+
 </td>
         </tr></table>
 

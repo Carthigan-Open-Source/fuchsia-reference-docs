@@ -5,6 +5,7 @@
 # fuchsia.ui.focus
 
 
+
 ## **PROTOCOLS**
 
 ## FocusChainListener {#FocusChainListener}
@@ -12,11 +13,13 @@
 
 <p>A FocusChainListener receives an updated FocusChain when focus changes.</p>
 
+
 ### OnFocusChange {#FocusChainListener.OnFocusChange}
 
 <p>Sent when a focus change occurs.  Since <code>focus_chain</code> may contain an
 empty update, every handler MUST respond to the message even
 if its contents are not immediately useful.</p>
+
 
 #### Request {#FocusChainListener.OnFocusChange_Request}
 <table>
@@ -39,7 +42,9 @@ if its contents are not immediately useful.</p>
 
 <p>A FocusChainListenerRegistry allows listening to FocusChain updates.</p>
 
+
 ### Register {#FocusChainListenerRegistry.Register}
+
 
 
 #### Request {#FocusChainListenerRegistry.Register_Request}
@@ -74,6 +79,7 @@ if its contents are not immediately useful.</p>
 captures global information about the scene graph.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="FocusChain.focus_chain">
@@ -98,6 +104,7 @@ receive a <code>ZX_EVENTPAIR_PEER_CLOSED</code> signal on the corresponding
 <h2>Invalidation.</h2>
 <p>A FocusChain is invalid if any one if its ViewRefs is
 invalid.</p>
+
 </td>
         </tr></table>
 

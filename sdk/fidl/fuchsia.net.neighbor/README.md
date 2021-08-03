@@ -39,12 +39,14 @@ messages. If a DoS of ARP/NDP packets reaches this API, the damage had
 already been done. Once the packets reach the control plane, they are
 processed by the networking stack where the DoS would first manifest.</p>
 
+
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
 *Defined in [fuchsia.net.neighbor/neighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=84)*
 
 <p>Modify the neighbor table and related interface configuration.</p>
+
 
 ### AddEntry {#Controller.AddEntry}
 
@@ -62,6 +64,7 @@ communicating with the neighbor.</li>
 <li>error <code>ZX_ERR_NOT_SUPPORTED</code> if <code>interface</code> does not keep a neighbor
 table (e.g. point-to-point links).</li>
 </ul>
+
 
 #### Request {#Controller.AddEntry_Request}
 <table>
@@ -108,6 +111,7 @@ entries to be deleted.</li>
 table (e.g. point-to-point links).</li>
 </ul>
 
+
 #### Request {#Controller.ClearEntries_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -148,6 +152,7 @@ entry to be deleted.</li>
 <li>error <code>ZX_ERR_NOT_SUPPORTED</code> if <code>interface</code> does not keep a neighbor
 table (e.g. point-to-point links).</li>
 </ul>
+
 
 #### Request {#Controller.RemoveEntry_Request}
 <table>
@@ -196,6 +201,7 @@ see <a class='link' href='#UnreachabilityConfig'>UnreachabilityConfig</a> for th
 constraints.</li>
 </ul>
 
+
 #### Request {#Controller.UpdateUnreachabilityConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -237,6 +243,7 @@ an EntryIterator. This snapshot consists of <code>existing</code> entries follow
 an <a class='link' href='#IdleEvent'>IdleEvent</a>. No other types of events will be sent before an
 <a class='link' href='#IdleEvent'>IdleEvent</a>.</p>
 
+
 ### GetNext {#EntryIterator.GetNext}
 
 <p>Take items from the iterator. If no items are available, block until one
@@ -255,6 +262,7 @@ a queue and will receive responses in FIFO order.</p>
 <li>response <code>events</code> a list of events that occurred since the last
 invocation of this method.</li>
 </ul>
+
 
 #### Request {#EntryIterator.GetNext_Request}
 <table>
@@ -277,6 +285,7 @@ invocation of this method.</li>
 
 <p>Inspect the neighbor table and related interface configuration.</p>
 
+
 ### GetUnreachabilityConfig {#View.GetUnreachabilityConfig}
 
 <p>View the current configurations of an interface.</p>
@@ -290,6 +299,7 @@ invocation of this method.</li>
 <ul>
 <li>error <code>ZX_ERR_NOT_FOUND</code> if <code>interface</code> does not exist.</li>
 </ul>
+
 
 #### Request {#View.GetUnreachabilityConfig_Request}
 <table>
@@ -327,6 +337,7 @@ and optionally watching for state changes.</p>
 <li>request <code>options</code> modifies the behavior of the <a class='link' href='#EntryIterator'>EntryIterator</a>.</li>
 </ul>
 
+
 #### Request {#View.OpenEntryIterator_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -353,12 +364,14 @@ and optionally watching for state changes.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Controller_ClearEntries_Response  {#Controller_ClearEntries_Response data-text="Controller_ClearEntries_Response"}
 *Defined in [fuchsia.net.neighbor/neighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=127)*
+
 
 
 
@@ -371,12 +384,14 @@ and optionally watching for state changes.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Controller_UpdateUnreachabilityConfig_Response  {#Controller_UpdateUnreachabilityConfig_Response data-text="Controller_UpdateUnreachabilityConfig_Response"}
 *Defined in [fuchsia.net.neighbor/neighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=150)*
+
 
 
 
@@ -391,6 +406,7 @@ and optionally watching for state changes.</p>
 items to yield.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -400,13 +416,15 @@ items to yield.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="View_GetUnreachabilityConfig_Response.config">
             <td><code>config</code></td>
             <td>
                 <code><a class='link' href='#UnreachabilityConfig'>UnreachabilityConfig</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -431,18 +449,21 @@ implementation-independent by using a set of generic terminology.</p>
 `---------------------------+-------------+------------------------'</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EntryState.INCOMPLETE">
             <td><code>INCOMPLETE</code></td>
             <td><code>1</code></td>
             <td><p>Reachability is in the process of being confirmed for a newly created,
 non-static entry.</p>
+
 </td>
         </tr><tr id="EntryState.REACHABLE">
             <td><code>REACHABLE</code></td>
             <td><code>2</code></td>
             <td><p>Positive reachability has been confirmed; the path to the neighbor is
 functioning properly.</p>
+
 </td>
         </tr><tr id="EntryState.STALE">
             <td><code>STALE</code></td>
@@ -455,6 +476,7 @@ confirmation was received.</li>
 <li>Received a reachability confirmation from a neighbor with a
 different MAC address than the one cached.</li>
 </ol>
+
 </td>
         </tr><tr id="EntryState.DELAY">
             <td><code>DELAY</code></td>
@@ -463,6 +485,7 @@ different MAC address than the one cached.</li>
 <p>This state is an optimization that gives non-Neighbor-Discovery related
 protocols time to confirm reachability after the last confirmation of
 reachability has expired due to lack of recent traffic.</p>
+
 </td>
         </tr><tr id="EntryState.PROBE">
             <td><code>PROBE</code></td>
@@ -470,6 +493,7 @@ reachability has expired due to lack of recent traffic.</p>
             <td><p>A reachability confirmation is actively sought by periodically
 retransmitting reachability probes until a reachability confirmation is
 received, or until the maximum number of probes has been sent.</p>
+
 </td>
         </tr><tr id="EntryState.STATIC">
             <td><code>STATIC</code></td>
@@ -477,6 +501,7 @@ received, or until the maximum number of probes has been sent.</p>
             <td><p>Static entries are explicitly added with <a class='link' href='#Controller.AddEntry'>Controller.AddEntry</a>. They
 do not expire and are not deleted until explicitly removed with
 <a class='link' href='#Controller.RemoveEntry'>Controller.RemoveEntry</a>.</p>
+
 </td>
         </tr><tr id="EntryState.UNREACHABLE">
             <td><code>UNREACHABLE</code></td>
@@ -484,6 +509,7 @@ do not expire and are not deleted until explicitly removed with
             <td><p>Negative reachability has been confirmed; the path to the neighbor may
 not be functioning properly. A reachability confirmation was not received
 after transmitting the maximum number of reachability probes.</p>
+
 </td>
         </tr></table>
 
@@ -509,6 +535,7 @@ always <a class='link' href='#EntryState.STATIC'>EntryState.STATIC</a>.</li>
 </ol>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Entry.interface">
@@ -518,6 +545,7 @@ always <a class='link' href='#EntryState.STATIC'>EntryState.STATIC</a>.</li>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
             <td><p>Identifier for the interface used for communicating with the neighbor.</p>
+
 </td>
         </tr><tr id="Entry.neighbor">
             <td>2</td>
@@ -526,6 +554,7 @@ always <a class='link' href='#EntryState.STATIC'>EntryState.STATIC</a>.</li>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
             <td><p>IP address of the neighbor.</p>
+
 </td>
         </tr><tr id="Entry.state">
             <td>3</td>
@@ -535,6 +564,7 @@ always <a class='link' href='#EntryState.STATIC'>EntryState.STATIC</a>.</li>
             </td>
             <td><p>State of the entry within the Neighbor Unreachability Detection (NUD)
 state machine defined by RFC 4861 section 7.3.</p>
+
 </td>
         </tr><tr id="Entry.mac">
             <td>4</td>
@@ -544,6 +574,7 @@ state machine defined by RFC 4861 section 7.3.</p>
             </td>
             <td><p>MAC address of the neighboring device's network interface controller.
 Absent for dynamic entries in <a class='link' href='#EntryState.INCOMPLETE'>EntryState.INCOMPLETE</a>.</p>
+
 </td>
         </tr><tr id="Entry.updated_at">
             <td>5</td>
@@ -552,6 +583,7 @@ Absent for dynamic entries in <a class='link' href='#EntryState.INCOMPLETE'>Entr
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>Timestamp when this entry has changed <code>state</code>.</p>
+
 </td>
         </tr></table>
 
@@ -561,6 +593,7 @@ Absent for dynamic entries in <a class='link' href='#EntryState.INCOMPLETE'>Entr
 *Defined in [fuchsia.net.neighbor/entry-iterator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl;l=7)*
 
 <p>Options for modifying the behavior of an <a class='link' href='#EntryIterator'>EntryIterator</a>.</p>
+
 
 
 <table>
@@ -585,6 +618,7 @@ of generic terminology.</p>
 `---------------------------+--------------+------------------------'</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="UnreachabilityConfig.base_reachable_time">
@@ -604,6 +638,7 @@ synchronize with each other.</p>
 <p>After this time, an entry will transition from REACHABLE to STALE state.</p>
 <p>Referred to as &quot;BaseReachableTime&quot; by RFC 4861.</p>
 <p>Must be greater than 0.</p>
+
 </td>
         </tr><tr id="UnreachabilityConfig.learn_base_reachable_time">
             <td>2</td>
@@ -613,6 +648,7 @@ synchronize with each other.</p>
             </td>
             <td><p>Learn <a class='link' href='#base_reachable_time'>base_reachable_time</a> during runtime from the neighbor discovery
 protocol, if supported.</p>
+
 </td>
         </tr><tr id="UnreachabilityConfig.min_random_factor">
             <td>3</td>
@@ -625,6 +661,7 @@ time.</p>
 <p>See <a class='link' href='#base_reachable_time'>base_reachable_time</a> for more information on computing the
 reachable time.</p>
 <p>Must be greater than 0.</p>
+
 </td>
         </tr><tr id="UnreachabilityConfig.max_random_factor">
             <td>4</td>
@@ -637,6 +674,7 @@ time.</p>
 <p>See <a class='link' href='#base_reachable_time'>base_reachable_time</a> for more information on computing the
 reachable time.</p>
 <p>Must be greater than or equal to <a class='link' href='#min_random_factor'>min_random_factor</a>.</p>
+
 </td>
         </tr><tr id="UnreachabilityConfig.retransmit_timer">
             <td>5</td>
@@ -648,6 +686,7 @@ reachable time.</p>
 state.</p>
 <p>Referred to as &quot;RetransTimer&quot; by RFC 4861.</p>
 <p>Must be greater than 0.</p>
+
 </td>
         </tr><tr id="UnreachabilityConfig.learn_retransmit_timer">
             <td>6</td>
@@ -657,6 +696,7 @@ state.</p>
             </td>
             <td><p>Learn <a class='link' href='#retransmit_timer'>retransmit_timer</a> during runtime from the neighbor discovery
 protocol, if supported.</p>
+
 </td>
         </tr><tr id="UnreachabilityConfig.delay_first_probe_time">
             <td>7</td>
@@ -669,6 +709,7 @@ reconfirm reachability after entering the DELAY state. After this time,
 a reachability probe will be sent and the entry will transition to the
 PROBE state.</p>
 <p>Must be greater than 0.</p>
+
 </td>
         </tr><tr id="UnreachabilityConfig.max_multicast_probes">
             <td>8</td>
@@ -680,6 +721,7 @@ PROBE state.</p>
 reachability and deleting the entry from the INCOMPLETE state.</p>
 <p>Referred to as &quot;MAX_MULTICAST_SOLICIT&quot; by RFC 4861.</p>
 <p>Must be greater than 0.</p>
+
 </td>
         </tr><tr id="UnreachabilityConfig.max_unicast_probes">
             <td>9</td>
@@ -692,6 +734,7 @@ retransmissions from within the PROBE state should cease and the entry
 SHOULD be deleted.</p>
 <p>Referred to as &quot;MAX_UNICAST_SOLICIT&quot; by RFC 4861.</p>
 <p>Must be greater than 0.</p>
+
 </td>
         </tr><tr id="UnreachabilityConfig.max_anycast_delay_time">
             <td>10</td>
@@ -701,6 +744,7 @@ SHOULD be deleted.</p>
             </td>
             <td><p>If the target address is an anycast address, the stack SHOULD delay
 sending a response for a random time between 0 and this duration.</p>
+
 </td>
         </tr><tr id="UnreachabilityConfig.max_reachability_confirmations">
             <td>11</td>
@@ -712,6 +756,7 @@ sending a response for a random time between 0 and this duration.</p>
 confirmations messages to all-nodes multicast address when a node
 determines its link-layer address has changed.</p>
 <p>Referred to as &quot;MAX_NEIGHBOR_ADVERTISEMENT&quot; by RFC 4861.</p>
+
 </td>
         </tr></table>
 
@@ -723,23 +768,27 @@ determines its link-layer address has changed.</p>
 *Defined in [fuchsia.net.neighbor/neighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=100)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_AddEntry_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_AddEntry_Response'>Controller_AddEntry_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Controller_AddEntry_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Controller_ClearEntries_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_ClearEntries_Result data-text="Controller_ClearEntries_Result"}
 *Defined in [fuchsia.net.neighbor/neighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=127)*
+
 
 
 <table>
@@ -748,17 +797,20 @@ determines its link-layer address has changed.</p>
             <td>
                 <code><a class='link' href='#Controller_ClearEntries_Response'>Controller_ClearEntries_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Controller_ClearEntries_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Controller_RemoveEntry_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_RemoveEntry_Result data-text="Controller_RemoveEntry_Result"}
 *Defined in [fuchsia.net.neighbor/neighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=114)*
+
 
 
 <table>
@@ -767,17 +819,20 @@ determines its link-layer address has changed.</p>
             <td>
                 <code><a class='link' href='#Controller_RemoveEntry_Response'>Controller_RemoveEntry_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Controller_RemoveEntry_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Controller_UpdateUnreachabilityConfig_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_UpdateUnreachabilityConfig_Result data-text="Controller_UpdateUnreachabilityConfig_Result"}
 *Defined in [fuchsia.net.neighbor/neighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=150)*
+
 
 
 <table>
@@ -786,19 +841,22 @@ determines its link-layer address has changed.</p>
             <td>
                 <code><a class='link' href='#Controller_UpdateUnreachabilityConfig_Response'>Controller_UpdateUnreachabilityConfig_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Controller_UpdateUnreachabilityConfig_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### EntryIteratorItem [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#EntryIteratorItem data-text="EntryIteratorItem"}
 *Defined in [fuchsia.net.neighbor/entry-iterator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl;l=43)*
 
 <p>Items returned from <a class='link' href='#EntryIterator.GetNext'>EntryIterator.GetNext</a>.</p>
+
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EntryIteratorItem.existing">
@@ -808,6 +866,7 @@ determines its link-layer address has changed.</p>
             </td>
             <td><p>An existing entry in the neighbor table. Does not indicate that an event
 occurred.</p>
+
 </td>
         </tr><tr id="EntryIteratorItem.idle">
             <td><code>idle</code></td>
@@ -815,6 +874,7 @@ occurred.</p>
                 <code><a class='link' href='#IdleEvent'>IdleEvent</a></code>
             </td>
             <td><p>Event indicating the iterator will no longer return <code>existing</code> items.</p>
+
 </td>
         </tr><tr id="EntryIteratorItem.added">
             <td><code>added</code></td>
@@ -822,6 +882,7 @@ occurred.</p>
                 <code><a class='link' href='#Entry'>Entry</a></code>
             </td>
             <td><p>Event indicating an entry has been added into the neighbor table.</p>
+
 </td>
         </tr><tr id="EntryIteratorItem.changed">
             <td><code>changed</code></td>
@@ -829,6 +890,7 @@ occurred.</p>
                 <code><a class='link' href='#Entry'>Entry</a></code>
             </td>
             <td><p>Event indicating an entry has changed.</p>
+
 </td>
         </tr><tr id="EntryIteratorItem.removed">
             <td><code>removed</code></td>
@@ -836,11 +898,13 @@ occurred.</p>
                 <code><a class='link' href='#Entry'>Entry</a></code>
             </td>
             <td><p>Event indicating an entry has been removed from the neighbor table.</p>
+
 </td>
         </tr></table>
 
 ### View_GetUnreachabilityConfig_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#View_GetUnreachabilityConfig_Result data-text="View_GetUnreachabilityConfig_Result"}
 *Defined in [fuchsia.net.neighbor/neighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=77)*
+
 
 
 <table>
@@ -849,13 +913,15 @@ occurred.</p>
             <td>
                 <code><a class='link' href='#View_GetUnreachabilityConfig_Response'>View_GetUnreachabilityConfig_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="View_GetUnreachabilityConfig_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -873,6 +939,7 @@ occurred.</p>
                 <td><code>int64</code></td>
             <td><p>Default value for <a class='link' href='#UnreachabilityConfig.base_reachable_time'>UnreachabilityConfig.base_reachable_time</a> as
 recommended by RFC 4861 section 10.</p>
+
 </td>
         </tr>
     <tr id="DEFAULT_DELAY_FIRST_PROBE_TIME">
@@ -884,6 +951,7 @@ recommended by RFC 4861 section 10.</p>
             <td><p>Default value for <a class='link' href='#UnreachabilityConfig.delay_first_probe_time'>UnreachabilityConfig.delay_first_probe_time</a> as
 recommended by RFC
 4861 section 10.</p>
+
 </td>
         </tr>
     <tr id="DEFAULT_MAX_ANYCAST_DELAY_TIME">
@@ -894,6 +962,7 @@ recommended by RFC
                 <td><code>int64</code></td>
             <td><p>Default value for <a class='link' href='#UnreachabilityConfig.max_anycast_delay_time'>UnreachabilityConfig.max_anycast_delay_time</a> as
 recommended by RFC 4861 section 10.</p>
+
 </td>
         </tr>
     <tr id="DEFAULT_MAX_MULTICAST_PROBES">
@@ -904,6 +973,7 @@ recommended by RFC 4861 section 10.</p>
                 <td><code>uint32</code></td>
             <td><p>Default value for <a class='link' href='#UnreachabilityConfig.max_multicast_probes'>UnreachabilityConfig.max_multicast_probes</a> as
 recommended by RFC 4861 section 10.</p>
+
 </td>
         </tr>
     <tr id="DEFAULT_MAX_RANDOM_FACTOR">
@@ -914,6 +984,7 @@ recommended by RFC 4861 section 10.</p>
                 <td><code>float32</code></td>
             <td><p>Default value for <a class='link' href='#UnreachabilityConfig.max_random_factor'>UnreachabilityConfig.max_random_factor</a> as recommended
 by RFC 4861 section 10.</p>
+
 </td>
         </tr>
     <tr id="DEFAULT_MAX_REACHABILITY_CONFIRMATIONS">
@@ -924,6 +995,7 @@ by RFC 4861 section 10.</p>
                 <td><code>uint32</code></td>
             <td><p>Default value for <a class='link' href='#UnreachabilityConfig.max_reachability_confirmations'>UnreachabilityConfig.max_reachability_confirmations</a> as
 recommended by RFC 4861 section 10.</p>
+
 </td>
         </tr>
     <tr id="DEFAULT_MAX_UNICAST_PROBES">
@@ -934,6 +1006,7 @@ recommended by RFC 4861 section 10.</p>
                 <td><code>uint32</code></td>
             <td><p>Default value for <a class='link' href='#UnreachabilityConfig.max_unicast_probes'>UnreachabilityConfig.max_unicast_probes</a> as
 recommended by RFC 4861 section 10.</p>
+
 </td>
         </tr>
     <tr id="DEFAULT_MIN_RANDOM_FACTOR">
@@ -944,6 +1017,7 @@ recommended by RFC 4861 section 10.</p>
                 <td><code>float32</code></td>
             <td><p>Default value for <a class='link' href='#UnreachabilityConfig.min_random_factor'>UnreachabilityConfig.min_random_factor</a> as recommended
 by RFC 4861 section 10.</p>
+
 </td>
         </tr>
     <tr id="DEFAULT_RETRANSMIT_TIMER">
@@ -954,6 +1028,7 @@ by RFC 4861 section 10.</p>
                 <td><code>int64</code></td>
             <td><p>Default value for <a class='link' href='#UnreachabilityConfig.retransmit_timer'>UnreachabilityConfig.retransmit_timer</a> as recommended
 by RFC 4861 section 10.</p>
+
 </td>
         </tr>
     <tr id="MAX_ITEM_BATCH_SIZE">
@@ -964,6 +1039,7 @@ by RFC 4861 section 10.</p>
                 <td><code>uint64</code></td>
             <td><p>The maximum number of <a class='link' href='#EntryIteratorItem'>EntryIteratorItem</a> returned in a
 <a class='link' href='#EntryIterator.GetNext'>EntryIterator.GetNext</a> response.</p>
+
 </td>
         </tr>
     

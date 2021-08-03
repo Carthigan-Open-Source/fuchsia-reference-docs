@@ -5,6 +5,7 @@
 # fuchsia.devicesettings
 
 
+
 ## **PROTOCOLS**
 
 ## DeviceSettingsManager {#DeviceSettingsManager}
@@ -12,7 +13,9 @@
 
 <p>Manager interface used to manage settings</p>
 
+
 ### GetInteger {#DeviceSettingsManager.GetInteger}
+
 
 
 #### Request {#DeviceSettingsManager.GetInteger_Request}
@@ -42,6 +45,7 @@
         </tr></table>
 
 ### GetString {#DeviceSettingsManager.GetString}
+
 
 
 #### Request {#DeviceSettingsManager.GetString_Request}
@@ -74,6 +78,7 @@
 
 <p>Returns false on database error and true on success.</p>
 
+
 #### Request {#DeviceSettingsManager.SetInteger_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -103,6 +108,7 @@
 ### SetString {#DeviceSettingsManager.SetString}
 
 <p>Returns false on database error and true on success.</p>
+
 
 #### Request {#DeviceSettingsManager.SetString_Request}
 <table>
@@ -135,6 +141,7 @@
 <p>Register a watcher to be called when a setting changes
 Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
 
+
 #### Request {#DeviceSettingsManager.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -166,7 +173,9 @@ Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
 
 <p>A watcher for device settings changes</p>
 
+
 ### OnChangeSettings {#DeviceSettingsWatcher.OnChangeSettings}
+
 
 
 #### Request {#DeviceSettingsWatcher.OnChangeSettings_Request}
@@ -196,31 +205,38 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Status.ok">
             <td><code>ok</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Status.errNotSet">
             <td><code>errNotSet</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Status.errInvalidSetting">
             <td><code>errInvalidSetting</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Status.errRead">
             <td><code>errRead</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Status.errIncorrectType">
             <td><code>errIncorrectType</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Status.errUnknown">
             <td><code>errUnknown</code></td>
             <td><code>6</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ValueType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ValueType}
@@ -230,15 +246,18 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ValueType.number">
             <td><code>number</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ValueType.text">
             <td><code>text</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

@@ -5,6 +5,7 @@
 # fuchsia.intl
 
 
+
 ## **PROTOCOLS**
 
 ## PropertyProvider {#PropertyProvider}
@@ -17,9 +18,11 @@ may choose to pass along the service that it received from its parent to its own
 override it and apply additional customizations.</p>
 <p>See also <code>fuchsia.ui.views.View</code>.</p>
 
+
 ### GetProfile {#PropertyProvider.GetProfile}
 
 <p>Gets the user's internationalization profile.</p>
+
 
 #### Request {#PropertyProvider.GetProfile_Request}
 <table>
@@ -43,6 +46,7 @@ override it and apply additional customizations.</p>
 
 
 
+
 #### Response {#PropertyProvider.OnChange_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -58,6 +62,7 @@ override it and apply additional customizations.</p>
 <p>Typed identifier for a single calendar system. Currently consists only of a calendar ID.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CalendarId.id">
             <td><code>id</code></td>
@@ -70,6 +75,7 @@ https://unicode.org/repos/cldr/trunk/common/bcp47/calendar.xml).</p>
 <p>Examples:
 &quot;und-u-ca-gregory&quot;
 &quot;und-u-ca-islamic&quot;</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -81,6 +87,7 @@ https://unicode.org/repos/cldr/trunk/common/bcp47/calendar.xml).</p>
 <p>Typed identifier for a single Locale, which is a set of internationalization-related properties.</p>
 <p>Most APIs that consume locales will probably want to accept a vector of locales to account for
 priority.</p>
+
 
 
 <table>
@@ -102,6 +109,7 @@ American English
 French, with 12-hour clock
 &quot;ar-EG-u-fw-mon-nu-latn&quot;
 Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -113,6 +121,7 @@ Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday<
 <p>Typed identifier for a time zone.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TimeZoneId.id">
             <td><code>id</code></td>
@@ -120,6 +129,7 @@ Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday<
                 <code>string</code>
             </td>
             <td><p>Time zone ID from tzdata, e.g. &quot;America/New_York&quot;. See https://www.iana.org/time-zones.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -137,16 +147,19 @@ Type: <code>uint32</code>
 <p>Selection of <a href="https://en.wikipedia.org/wiki/Degree_(temperature)">temperature units</a>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TemperatureUnit.CELSIUS">
             <td><code>CELSIUS</code></td>
             <td><code>0</code></td>
             <td><p>The temperature should be formatted to show temperature in degrees Celsius.</p>
+
 </td>
         </tr><tr id="TemperatureUnit.FAHRENHEIT">
             <td><code>FAHRENHEIT</code></td>
             <td><code>1</code></td>
             <td><p>The temperature should be formatted to show temperature in degrees Fahrenheit.</p>
+
 </td>
         </tr></table>
 
@@ -166,6 +179,7 @@ settings, a synthesis of user settings and app-specific overrides, or anywhere e
 first-day-of-week, time zone) are denormalized into the locale IDs in <code>locales</code>.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Profile.locales">
@@ -177,6 +191,7 @@ first-day-of-week, time zone) are denormalized into the locale IDs in <code>loca
             <td><p>Ranked list of locales (in descending order of preference).  The vector will always 
 be set, and always contain at least one element. For example,
 locales = [ LocaleId(&quot;en-US&quot;) ] is valid, but locales = [], or locales = <unset> is not.</p>
+
 </td>
         </tr><tr id="Profile.calendars">
             <td>2</td>
@@ -190,6 +205,7 @@ in <code>locales</code>.
 The vector will always be set, and always contain at least one element.
 The list allows multiple ranked preferences, and is intended for use
 by applications that can display multiple calendar systems.</p>
+
 </td>
         </tr><tr id="Profile.time_zones">
             <td>3</td>
@@ -205,6 +221,7 @@ a world clock.
 The vector will always be set, and always contain at least one element.
 On Fuchsia, the default time zone is always <code>DEFAULT_TIME_ZONE_ID</code> when
 no more specific time zones have been defined or selected.</p>
+
 </td>
         </tr><tr id="Profile.temperature_unit">
             <td>4</td>
@@ -215,6 +232,7 @@ no more specific time zones have been defined or selected.</p>
             <td><p>Selected temperature unit. The unit is always reported: if there is no
 setting in the current environment, the default value of CELSIUS is
 used.</p>
+
 </td>
         </tr></table>
 
@@ -224,6 +242,7 @@ used.</p>
 *Defined in [fuchsia.intl/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/intl.fidl;l=7)*
 
 <p>Typed identifier for a regulatory domain as specified in the IEEE 802.11 standard.</p>
+
 
 
 <table>
@@ -236,6 +255,7 @@ used.</p>
             </td>
             <td><p>ISO 3166-1 alpha-2, a two-letter code representing a domain of operation.
 (https://www.iso.org/publication/PUB500001.html)</p>
+
 </td>
         </tr></table>
 
@@ -253,6 +273,7 @@ used.</p>
             <td><code>UTC</code></td>
                     <td><code>String</code></td>
             <td><p>This is the time zone reported when no time zones have been set.</p>
+
 </td>
         </tr>
     

@@ -5,13 +5,16 @@
 # fuchsia.hardware.gdc
 
 
+
 ## **PROTOCOLS**
 
 ## Gdc {#Gdc}
 *Defined in [fuchsia.hardware.gdc/gdc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gdc/gdc.fidl;l=16)*
 
 
+
 ### InitTask {#Gdc.InitTask}
+
 
 
 #### Request {#Gdc.InitTask_Request}
@@ -83,6 +86,7 @@
 ### ProcessFrame {#Gdc.ProcessFrame}
 
 
+
 #### Request {#Gdc.ProcessFrame_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -117,6 +121,7 @@
 ### ReleaseFrame {#Gdc.ReleaseFrame}
 
 
+
 #### Request {#Gdc.ReleaseFrame_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -137,6 +142,7 @@
 ### RemoveTask {#Gdc.RemoveTask}
 
 
+
 #### Request {#Gdc.RemoveTask_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -150,6 +156,7 @@
 
 
 ### SetOutputResolution {#Gdc.SetOutputResolution}
+
 
 
 #### Request {#Gdc.SetOutputResolution_Request}
@@ -187,20 +194,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GdcConfigInfo.config_vmo">
             <td><code>config_vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="GdcConfigInfo.size">
             <td><code>size</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

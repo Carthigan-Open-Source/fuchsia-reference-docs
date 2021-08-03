@@ -10,6 +10,7 @@
 
 
 
+
 ## **ENUMS**
 
 ### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
@@ -20,11 +21,13 @@ Type: <code>uint32</code>
 <p>Describes possible errors.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.GENERAL_ERROR">
             <td><code>GENERAL_ERROR</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

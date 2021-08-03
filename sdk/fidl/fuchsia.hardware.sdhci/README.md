@@ -5,13 +5,16 @@
 # fuchsia.hardware.sdhci
 
 
+
 ## **PROTOCOLS**
 
 ## Sdhci {#Sdhci}
 *Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdhci/sdhci.fidl;l=38)*
 
 
+
 ### GetBaseClock {#Sdhci.GetBaseClock}
+
 
 
 #### Request {#Sdhci.GetBaseClock_Request}
@@ -34,6 +37,7 @@
 
 <p>Gets a handle to the bus transaction initiator for the device. The caller
 receives ownership of the handle.</p>
+
 
 #### Request {#Sdhci.GetBti_Request}
 <table>
@@ -64,6 +68,7 @@ receives ownership of the handle.</p>
 ### GetInterrupt {#Sdhci.GetInterrupt}
 
 
+
 #### Request {#Sdhci.GetInterrupt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -88,6 +93,7 @@ receives ownership of the handle.</p>
 ### GetMmio {#Sdhci.GetMmio}
 
 <p>mmio size minus offset must be at least 512 bytes as per the SDHCI specification.</p>
+
 
 #### Request {#Sdhci.GetMmio_Request}
 <table>
@@ -119,6 +125,7 @@ receives ownership of the handle.</p>
 
 <p>returns device quirks</p>
 
+
 #### Request {#Sdhci.GetQuirks_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -143,6 +150,7 @@ receives ownership of the handle.</p>
 ### HwReset {#Sdhci.HwReset}
 
 <p>platform specific HW reset</p>
+
 
 #### Request {#Sdhci.HwReset_Request}
 <table>
@@ -170,6 +178,7 @@ Type: <code>uint64</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SdhciQuirk.STRIP_RESPONSE_CRC">
             <td><code>STRIP_RESPONSE_CRC</code></td>
@@ -180,6 +189,7 @@ The BCM controller checks the CRC for us and strips it off in the
 process.
 The higher level stack expects 136B responses to be packed in a
 certain way so we shift all the fields back to their proper offsets.</p>
+
 </td>
         </tr><tr id="SdhciQuirk.NO_DMA">
             <td><code>NO_DMA</code></td>
@@ -188,6 +198,7 @@ certain way so we shift all the fields back to their proper offsets.</p>
 perform transfers against the SD card. Normally we would use SDMA or
 ADMA (if the part supported it). Since this part doesn't appear to
 support either, we just use PIO.</p>
+
 </td>
         </tr><tr id="SdhciQuirk.STRIP_RESPONSE_CRC_PRESERVE_ORDER">
             <td><code>STRIP_RESPONSE_CRC_PRESERVE_ORDER</code></td>
@@ -196,16 +207,19 @@ support either, we just use PIO.</p>
 and 1 reserved bit. Some controllers strip off the CRC.
 The higher level stack expects 136B responses to be packed in a certain way
 so we shift all the fields back to their proper offsets.</p>
+
 </td>
         </tr><tr id="SdhciQuirk.NON_STANDARD_TUNING">
             <td><code>NON_STANDARD_TUNING</code></td>
             <td><code>8</code></td>
             <td><p>The controller uses a tuning process that does not follow the SDHCI specification.</p>
+
 </td>
         </tr><tr id="SdhciQuirk.NO_DDR">
             <td><code>NO_DDR</code></td>
             <td><code>16</code></td>
             <td><p>Don't use DDR modes even if the SDHCI capabilites register indicates it is supported.</p>
+
 </td>
         </tr><tr id="SdhciQuirk.USE_DMA_BOUNDARY_ALIGNMENT">
             <td><code>USE_DMA_BOUNDARY_ALIGNMENT</code></td>
@@ -213,6 +227,7 @@ so we shift all the fields back to their proper offsets.</p>
             <td><p>Prevent DMA buffers from crossing boundaries specified by dma_boundary_alignment. For
 example, a boundary alignment of 0x10000 will cause buffers crossing 64K boundaries to be
 split across multiple descriptors.</p>
+
 </td>
         </tr></table>
 

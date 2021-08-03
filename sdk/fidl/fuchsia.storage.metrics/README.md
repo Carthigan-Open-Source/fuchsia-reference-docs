@@ -7,10 +7,12 @@
 
 
 
+
 ## **STRUCTS**
 
 ### CallStat  {#CallStat data-text="CallStat"}
 *Defined in [fuchsia.storage.metrics/storage-metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.storage.metrics/storage-metrics.fidl;l=41)*
+
 
 
 
@@ -25,6 +27,7 @@ seperately as successful commands may generate completely different stats
 than failed commands - a write() to read-only file handle may fail
 in nanoseconds and if the stats tracked together, it will skew the
 numbers.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="CallStat.failure">
@@ -32,7 +35,8 @@ numbers.</p>
             <td>
                 <code><a class='link' href='#CallStatRaw'>CallStatRaw</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -45,6 +49,7 @@ succeeded. Unless specified otherwise , time units are in nanoseconds and
 data transferred is in bytes</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CallStatRaw.minimum_latency">
             <td><code>minimum_latency</code></td>
@@ -52,6 +57,7 @@ data transferred is in bytes</p>
                 <code>uint64</code>
             </td>
             <td><p>Minimum time taken by a request to be served.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="CallStatRaw.maximum_latency">
@@ -60,6 +66,7 @@ data transferred is in bytes</p>
                 <code>uint64</code>
             </td>
             <td><p>Maximum time taken by a request to be served.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="CallStatRaw.total_time_spent">
@@ -68,6 +75,7 @@ data transferred is in bytes</p>
                 <code>uint64</code>
             </td>
             <td><p>Total time spent to serve requests.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="CallStatRaw.total_calls">
@@ -76,6 +84,7 @@ data transferred is in bytes</p>
                 <code>uint64</code>
             </td>
             <td><p>Total number of calls.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="CallStatRaw.bytes_transferred">
@@ -97,6 +106,7 @@ and it is NOT number of bytes requested by the caller.
 On failure:
 On failure, bytes_transferred is the number of bytes requested by the
 caller.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -107,6 +117,7 @@ caller.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FsMetrics.create">
             <td><code>create</code></td>
@@ -114,6 +125,7 @@ caller.</p>
                 <code><a class='link' href='#CallStat'>CallStat</a></code>
             </td>
             <td><p>Call stats for create</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FsMetrics.read">
@@ -122,6 +134,7 @@ caller.</p>
                 <code><a class='link' href='#CallStat'>CallStat</a></code>
             </td>
             <td><p>Call stats for read</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FsMetrics.write">
@@ -130,6 +143,7 @@ caller.</p>
                 <code><a class='link' href='#CallStat'>CallStat</a></code>
             </td>
             <td><p>Call stats for write</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FsMetrics.truncate">
@@ -138,6 +152,7 @@ caller.</p>
                 <code><a class='link' href='#CallStat'>CallStat</a></code>
             </td>
             <td><p>Call stats for truncate</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FsMetrics.unlink">
@@ -146,6 +161,7 @@ caller.</p>
                 <code><a class='link' href='#CallStat'>CallStat</a></code>
             </td>
             <td><p>Call stats for unlink</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FsMetrics.rename">
@@ -154,6 +170,7 @@ caller.</p>
                 <code><a class='link' href='#CallStat'>CallStat</a></code>
             </td>
             <td><p>Call stats for rename</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FsMetrics.lookup">
@@ -162,6 +179,7 @@ caller.</p>
                 <code><a class='link' href='#CallStat'>CallStat</a></code>
             </td>
             <td><p>Call stats for directory lookups</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FsMetrics.open">
@@ -171,6 +189,7 @@ caller.</p>
             </td>
             <td><p>Call stats for open. This may or may
 not include directory lookup during open</p>
+
 </td>
             <td>No default</td>
         </tr>

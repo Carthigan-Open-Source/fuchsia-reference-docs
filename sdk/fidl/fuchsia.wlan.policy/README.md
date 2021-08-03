@@ -5,6 +5,7 @@
 # fuchsia.wlan.policy
 
 
+
 ## **PROTOCOLS**
 
 ## AccessPointController {#AccessPointController}
@@ -14,10 +15,12 @@
 includes whether the device will act as an access point and provide a wlan
 network for other co-located devices.</p>
 
+
 ### StartAccessPoint {#AccessPointController.StartAccessPoint}
 
 <p>Enables wlan to initiate AccessPoint operation using the provided network
 configuration, connectivity mode and band.</p>
+
 
 #### Request {#AccessPointController.StartAccessPoint_Request}
 <table>
@@ -54,6 +57,7 @@ configuration, connectivity mode and band.</p>
 
 <p>Deactivate AccessPoint operation for a specified network configuration.</p>
 
+
 #### Request {#AccessPointController.StopAccessPoint_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -79,6 +83,7 @@ configuration, connectivity mode and band.</p>
 
 <p>Deactivates all AccessPoints currently operating on the device.</p>
 
+
 #### Request {#AccessPointController.StopAllAccessPoints_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -92,9 +97,11 @@ configuration, connectivity mode and band.</p>
 <p>The AccessPointListener API provides a mechanism for callers to receive state change
 updates about wlan access point operation.</p>
 
+
 ### GetListener {#AccessPointListener.GetListener}
 
 <p>Registration for callers to receive wlan access point (ap) mode state updates.</p>
+
 
 #### Request {#AccessPointListener.GetListener_Request}
 <table>
@@ -119,6 +126,7 @@ applications to change wlan state without explicit user control.</p>
 paradigm by limiting the number of controlling applications.  A single caller
 at a time is permitted to make API calls that impact wlan state.</p>
 
+
 ### GetController {#AccessPointProvider.GetController}
 
 <p>Control channel used by a single caller to trigger wlan access point (ap) mode
@@ -126,6 +134,7 @@ state changes.  The caller also provides a channel to receive wlan ap updates.
 Only one caller can have the control channel open at a time.  Attempts to
 register as a controller while there is an active control registration
 will result in the new caller's provided channel being closed.</p>
+
 
 #### Request {#AccessPointProvider.GetController_Request}
 <table>
@@ -149,6 +158,7 @@ will result in the new caller's provided channel being closed.</p>
 
 <p>AccessPoint operation status changes along with associated connection status.</p>
 
+
 ### OnAccessPointStateUpdate {#AccessPointStateUpdates.OnAccessPointStateUpdate}
 
 <p>Updates registered listeners with the current summary of wlan access point
@@ -157,6 +167,7 @@ access point networks - both the number of access points and their
 individual activity.  Registered listeners are responsible for deciding
 what information has changed (this is dependent on when they last
 acknowledged the update).</p>
+
 
 #### Request {#AccessPointStateUpdates.OnAccessPointStateUpdate_Request}
 <table>
@@ -183,6 +194,7 @@ configuration changes.</p>
 <p>Individual calls provided by the API are triggered after registering with
 the wlan ClientProvider via the OpenControlChannel call.</p>
 
+
 ### Connect {#ClientController.Connect}
 
 <p>Request to attempt a connection to the specified network.  The target of the
@@ -193,6 +205,7 @@ request will be attempted, an acknowledgment status will be returned.  Updates
 to the connection status are disseminated via the ClientStateUpdates protocol.
 If the connect attempt fails, the service will fall back to default behavior
 with scanning and connecting via network selection.</p>
+
 
 #### Request {#ClientController.Connect_Request}
 <table>
@@ -219,6 +232,7 @@ with scanning and connecting via network selection.</p>
 
 <p>Retrieve the currently saved networks using the provided iterator.</p>
 
+
 #### Request {#ClientController.GetSavedNetworks_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -236,6 +250,7 @@ with scanning and connecting via network selection.</p>
 <p>Removes a saved network configuration, if one exists.  This method will
 automatically trigger a disconnection if the NetworkConfig was used to
 establish the connection.</p>
+
 
 #### Request {#ClientController.RemoveNetwork_Request}
 <table>
@@ -265,6 +280,7 @@ entries for the same NetworkIdentifier can exist if the credentials are
 different.  If a caller attempts to save a NetworkConfig with the same
 NetworkIdentifier and same Credentials as a previously saved network
 the method will effectively be a no-op.</p>
+
 
 #### Request {#ClientController.SaveNetwork_Request}
 <table>
@@ -296,6 +312,7 @@ notified via a status update in the ScanResultIterator.
 In the current implementation, client connections must be started for a scan
 to be performed.</p>
 
+
 #### Request {#ClientController.ScanForNetworks_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -314,6 +331,7 @@ to be performed.</p>
 to saved networks or acting on incoming calls triggering connections).
 Depending on the underlying capabilities of the device, this call may impact
 other device operation (for example, acting as an access point).</p>
+
 
 #### Request {#ClientController.StartClientConnections_Request}
 <table>
@@ -335,6 +353,7 @@ other device operation (for example, acting as an access point).</p>
 
 <p>Tears down any existing connections to wlan networks and disables initiation of
 new connections.</p>
+
 
 #### Request {#ClientController.StopClientConnections_Request}
 <table>
@@ -358,9 +377,11 @@ new connections.</p>
 <p>The ClientListener API provides a mechanism for callers to receive state change
 updates about wlan operation.</p>
 
+
 ### GetListener {#ClientListener.GetListener}
 
 <p>Registration for callers to receive wlan client mode state updates.</p>
+
 
 #### Request {#ClientListener.GetListener_Request}
 <table>
@@ -385,6 +406,7 @@ state without explicit user control.</p>
 paradigm by limiting the number of controlling applications.  A single caller
 at a time is permitted to make API calls that impact wlan state.</p>
 
+
 ### GetController {#ClientProvider.GetController}
 
 <p>Control channel used by a single caller to trigger wlan client mode state
@@ -392,6 +414,7 @@ changes.  The caller also provides a channel to receive wlan updates.
 Only one caller can have the control channel open at a time.  Attempts to
 register as a controller while there is an active control registration
 will result in the new caller's provided channel being closed.</p>
+
 
 #### Request {#ClientProvider.GetController_Request}
 <table>
@@ -421,12 +444,14 @@ attempt information.  The connection and network related calls are based on
 NetworkIdentifier to allow multiple simultaneous connections on supporting
 devices.</p>
 
+
 ### OnClientStateUpdate {#ClientStateUpdates.OnClientStateUpdate}
 
 <p>Updates registered listeners with the current summary of wlan client state.
 This will be called when there is any change to the state and the
 registered listeners are responsible for deciding what information has
 changed (since this is dependent on when they last acknowledged the update).</p>
+
 
 #### Request {#ClientStateUpdates.OnClientStateUpdate_Request}
 <table>
@@ -449,9 +474,11 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 
 <p>Iterator used by callers to retrieve saved network information.</p>
 
+
 ### GetNext {#NetworkConfigIterator.GetNext}
 
 <p>Method allowing the next block of saved networks to be handled.</p>
+
 
 #### Request {#NetworkConfigIterator.GetNext_Request}
 <table>
@@ -476,12 +503,14 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 will be closed after the scan is complete and results are returned or fails due
 to an error.</p>
 
+
 ### GetNext {#ScanResultIterator.GetNext}
 
 <p>Allows caller to request the next set of scan results.  When all scan results
 have been handled, GetNext will return an empty vector and the channel will
 be closed.  If an error is encountered during the scan, it will be returned
 after all scan results have been retrieved.</p>
+
 
 #### Request {#ScanResultIterator.GetNext_Request}
 <table>
@@ -508,12 +537,14 @@ after all scan results have been retrieved.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### ClientController_SaveNetwork_Response  {#ClientController_SaveNetwork_Response data-text="ClientController_SaveNetwork_Response"}
 *Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=78)*
+
 
 
 
@@ -525,6 +556,7 @@ after all scan results have been retrieved.</p>
 *Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=67)*
 
 <p>Empty struct used in place of optional values.</p>
+
 
 
 <table>
@@ -539,6 +571,7 @@ the (mostly) human recognizable name and the security type.  The security type i
 to distinguish between different network protection (or lack thereof) types.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetworkIdentifier.ssid">
             <td><code>ssid</code></td>
@@ -546,6 +579,7 @@ to distinguish between different network protection (or lack thereof) types.</p>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
             </td>
             <td><p>Network name, often used by users to choose between networks in the UI.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="NetworkIdentifier.type">
@@ -554,6 +588,7 @@ to distinguish between different network protection (or lack thereof) types.</p>
                 <code><a class='link' href='#SecurityType'>SecurityType</a></code>
             </td>
             <td><p>Protection type (or not) for the network.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -564,13 +599,15 @@ to distinguish between different network protection (or lack thereof) types.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanResultIterator_GetNext_Response.scan_results">
             <td><code>scan_results</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ScanResult'>ScanResult</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -590,22 +627,26 @@ and deprecated protocols may explicitly be unsupported due to security and
 privacy concerns.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Compatibility.SUPPORTED">
             <td><code>SUPPORTED</code></td>
             <td><code>1</code></td>
             <td><p>Denotes that the network is supported and connections can be attempted (given
 appropriate credentials when required).</p>
+
 </td>
         </tr><tr id="Compatibility.DISALLOWED_INSECURE">
             <td><code>DISALLOWED_INSECURE</code></td>
             <td><code>2</code></td>
             <td><p>The network uses a deprecated security protocol and is explicitly not supported.</p>
+
 </td>
         </tr><tr id="Compatibility.DISALLOWED_NOT_SUPPORTED">
             <td><code>DISALLOWED_NOT_SUPPORTED</code></td>
             <td><code>3</code></td>
             <td><p>The network uses a currently unsupported security protocol.</p>
+
 </td>
         </tr></table>
 
@@ -617,27 +658,32 @@ Type: <code>uint32</code>
 <p>Connection states used to update registered wlan observers.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConnectionState.FAILED">
             <td><code>FAILED</code></td>
             <td><code>1</code></td>
             <td><p>The connection attempt was terminated due to an error.</p>
+
 </td>
         </tr><tr id="ConnectionState.DISCONNECTED">
             <td><code>DISCONNECTED</code></td>
             <td><code>2</code></td>
             <td><p>The network is disconnected.</p>
+
 </td>
         </tr><tr id="ConnectionState.CONNECTING">
             <td><code>CONNECTING</code></td>
             <td><code>3</code></td>
             <td><p>The device is attempting a connection to a network.</p>
+
 </td>
         </tr><tr id="ConnectionState.CONNECTED">
             <td><code>CONNECTED</code></td>
             <td><code>4</code></td>
             <td><p>The connection is now established.  Note: This does not make any guarantees
 about higher level network reachability.</p>
+
 </td>
         </tr></table>
 
@@ -649,18 +695,21 @@ Type: <code>uint32</code>
 <p>Connectivity operating mode for the access point.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConnectivityMode.LOCAL_ONLY">
             <td><code>LOCAL_ONLY</code></td>
             <td><code>1</code></td>
             <td><p>Allows for connectivity between co-located devices.  Local only access points do not
 forward traffic to other network connections.</p>
+
 </td>
         </tr><tr id="ConnectivityMode.UNRESTRICTED">
             <td><code>UNRESTRICTED</code></td>
             <td><code>2</code></td>
             <td><p>Allows for full connectivity with traffic potentially being forwarded
 to other network connections (ex., tethering mode).</p>
+
 </td>
         </tr></table>
 
@@ -672,16 +721,19 @@ Type: <code>uint32</code>
 <p>Disconnect and connection attempt failure status codes</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DisconnectStatus.TIMED_OUT">
             <td><code>TIMED_OUT</code></td>
             <td><code>1</code></td>
             <td><p>The requested connection attempt failed due to timeout.</p>
+
 </td>
         </tr><tr id="DisconnectStatus.CREDENTIALS_FAILED">
             <td><code>CREDENTIALS_FAILED</code></td>
             <td><code>2</code></td>
             <td><p>The requested connection attempt failed due to suspected credential failure.</p>
+
 </td>
         </tr><tr id="DisconnectStatus.CONNECTION_STOPPED">
             <td><code>CONNECTION_STOPPED</code></td>
@@ -690,6 +742,7 @@ Type: <code>uint32</code>
 service on this device.  This can be the result of wlan connections being
 disabled, network configuration being removed or a connection attempt to a
 different network (as examples).</p>
+
 </td>
         </tr><tr id="DisconnectStatus.CONNECTION_FAILED">
             <td><code>CONNECTION_FAILED</code></td>
@@ -698,6 +751,7 @@ different network (as examples).</p>
 explicitly triggered disconnect by the device (or user).  Examples
 of unexpected disconnections include: an underlying error (driver,
 firmware, etc.), beacon loss, access point failure.</p>
+
 </td>
         </tr></table>
 
@@ -709,39 +763,48 @@ Type: <code>uint32</code>
 <p>Potential error cases for saving and removing network configurations.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NetworkConfigChangeError.GENERAL_ERROR">
             <td><code>GENERAL_ERROR</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NetworkConfigChangeError.NETWORK_CONFIG_MISSING_FIELD_ERROR">
             <td><code>NETWORK_CONFIG_MISSING_FIELD_ERROR</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NetworkConfigChangeError.NETWORK_CONFIG_WRITE_ERROR">
             <td><code>NETWORK_CONFIG_WRITE_ERROR</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NetworkConfigChangeError.SSID_EMPTY_ERROR">
             <td><code>SSID_EMPTY_ERROR</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NetworkConfigChangeError.SSID_EXCEEDS_MAX_LEN_ERROR">
             <td><code>SSID_EXCEEDS_MAX_LEN_ERROR</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NetworkConfigChangeError.CREDENTIAL_LEN_ERROR">
             <td><code>CREDENTIAL_LEN_ERROR</code></td>
             <td><code>6</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NetworkConfigChangeError.INVALID_SECURITY_CREDENTIAL_ERROR">
             <td><code>INVALID_SECURITY_CREDENTIAL_ERROR</code></td>
             <td><code>7</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NetworkConfigChangeError.UNSUPPORTED_CREDENTIAL_ERROR">
             <td><code>UNSUPPORTED_CREDENTIAL_ERROR</code></td>
             <td><code>8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### OperatingBand [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OperatingBand}
@@ -752,21 +815,25 @@ Type: <code>uint32</code>
 <p>Operating band for wlan control request and status updates.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OperatingBand.ANY">
             <td><code>ANY</code></td>
             <td><code>1</code></td>
             <td><p>Allows for band switching depending on device operating mode and environment.</p>
+
 </td>
         </tr><tr id="OperatingBand.ONLY_2_4GHZ">
             <td><code>ONLY_2_4GHZ</code></td>
             <td><code>2</code></td>
             <td><p>Restricted to 2.4 GHz bands only.</p>
+
 </td>
         </tr><tr id="OperatingBand.ONLY_5GHZ">
             <td><code>ONLY_5GHZ</code></td>
             <td><code>3</code></td>
             <td><p>Restricted to 5 GHz bands only.</p>
+
 </td>
         </tr></table>
 
@@ -778,6 +845,7 @@ Type: <code>uint32</code>
 <p>Current detailed operating state for an access point.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OperatingState.FAILED">
             <td><code>FAILED</code></td>
@@ -785,16 +853,19 @@ Type: <code>uint32</code>
             <td><p>Access point operation failed.  Access points that enter the failed state will
 have one update informing registered listeners of the failure and then an
 additional update with the access point removed from the list.</p>
+
 </td>
         </tr><tr id="OperatingState.STARTING">
             <td><code>STARTING</code></td>
             <td><code>2</code></td>
             <td><p>Access point operation is starting up.</p>
+
 </td>
         </tr><tr id="OperatingState.ACTIVE">
             <td><code>ACTIVE</code></td>
             <td><code>3</code></td>
             <td><p>Access point operation is active.</p>
+
 </td>
         </tr></table>
 
@@ -806,17 +877,20 @@ Type: <code>uint32</code>
 <p>Wlan scan error codes.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ScanErrorCode.GENERAL_ERROR">
             <td><code>GENERAL_ERROR</code></td>
             <td><code>1</code></td>
             <td><p>Unexpected scan error without a specific cause.</p>
+
 </td>
         </tr><tr id="ScanErrorCode.CANCELLED">
             <td><code>CANCELLED</code></td>
             <td><code>2</code></td>
             <td><p>Scan was cancelled and stopped.  This can happen due to operating state changes,
 higher priority operations or conflicting requests.</p>
+
 </td>
         </tr></table>
 
@@ -830,27 +904,33 @@ for the mechanism of the connection, but is primarily used to map the target net
 to proper scan results.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SecurityType.NONE">
             <td><code>NONE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SecurityType.WEP">
             <td><code>WEP</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SecurityType.WPA">
             <td><code>WPA</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SecurityType.WPA2">
             <td><code>WPA2</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SecurityType.WPA3">
             <td><code>WPA3</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WlanClientState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanClientState}
@@ -861,15 +941,18 @@ Type: <code>uint32</code>
 <p>Wlan operating state for client connections</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanClientState.CONNECTIONS_DISABLED">
             <td><code>CONNECTIONS_DISABLED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanClientState.CONNECTIONS_ENABLED">
             <td><code>CONNECTIONS_ENABLED</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -885,6 +968,7 @@ Type: <code>uint32</code>
 information about any connected clients.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="AccessPointState.state">
@@ -894,6 +978,7 @@ information about any connected clients.</p>
                 <code><a class='link' href='#OperatingState'>OperatingState</a></code>
             </td>
             <td><p>Current access point operating state</p>
+
 </td>
         </tr><tr id="AccessPointState.mode">
             <td>2</td>
@@ -902,6 +987,7 @@ information about any connected clients.</p>
                 <code><a class='link' href='#ConnectivityMode'>ConnectivityMode</a></code>
             </td>
             <td><p>Requested operating connectivity mode</p>
+
 </td>
         </tr><tr id="AccessPointState.band">
             <td>3</td>
@@ -910,6 +996,7 @@ information about any connected clients.</p>
                 <code><a class='link' href='#OperatingBand'>OperatingBand</a></code>
             </td>
             <td><p>Access point operating band.</p>
+
 </td>
         </tr><tr id="AccessPointState.frequency">
             <td>4</td>
@@ -918,6 +1005,7 @@ information about any connected clients.</p>
                 <code>uint32</code>
             </td>
             <td><p>Access point operating frequency (in MHz).</p>
+
 </td>
         </tr><tr id="AccessPointState.clients">
             <td>5</td>
@@ -926,6 +1014,7 @@ information about any connected clients.</p>
                 <code><a class='link' href='#ConnectedClientInformation'>ConnectedClientInformation</a></code>
             </td>
             <td><p>Information about connected clients</p>
+
 </td>
         </tr><tr id="AccessPointState.id">
             <td>6</td>
@@ -934,6 +1023,7 @@ information about any connected clients.</p>
                 <code><a class='link' href='#NetworkIdentifier'>NetworkIdentifier</a></code>
             </td>
             <td><p>Identifying information of the access point whose state has changed.</p>
+
 </td>
         </tr></table>
 
@@ -945,6 +1035,7 @@ information about any connected clients.</p>
 <p>Information for a particular ScanResult entry.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Bss.bssid">
@@ -954,6 +1045,7 @@ information about any connected clients.</p>
                 <code>uint8[6]</code>
             </td>
             <td><p>MAC address for the AP interface.</p>
+
 </td>
         </tr><tr id="Bss.rssi">
             <td>2</td>
@@ -962,6 +1054,7 @@ information about any connected clients.</p>
                 <code>int8</code>
             </td>
             <td><p>Calculated received signal strength for the beacon/probe response.</p>
+
 </td>
         </tr><tr id="Bss.frequency">
             <td>3</td>
@@ -970,6 +1063,7 @@ information about any connected clients.</p>
                 <code>uint32</code>
             </td>
             <td><p>Operating frequency for this network (in MHz).</p>
+
 </td>
         </tr><tr id="Bss.timestamp_nanos">
             <td>4</td>
@@ -978,6 +1072,7 @@ information about any connected clients.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>Realtime timestamp for this scan result entry.</p>
+
 </td>
         </tr></table>
 
@@ -991,6 +1086,7 @@ device will attempt to connect to access points (when applicable), any existing
 connections and active connection attempts and their outcomes.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ClientStateSummary.state">
@@ -1000,6 +1096,7 @@ connections and active connection attempts and their outcomes.</p>
                 <code><a class='link' href='#WlanClientState'>WlanClientState</a></code>
             </td>
             <td><p>State indicating whether wlan will attempt to connect to networks or not.</p>
+
 </td>
         </tr><tr id="ClientStateSummary.networks">
             <td>2</td>
@@ -1008,6 +1105,7 @@ connections and active connection attempts and their outcomes.</p>
                 <code>vector&lt;<a class='link' href='#NetworkState'>NetworkState</a>&gt;</code>
             </td>
             <td><p>Active connections, connection attempts or failed connections.</p>
+
 </td>
         </tr></table>
 
@@ -1020,6 +1118,7 @@ connections and active connection attempts and their outcomes.</p>
 connected clients.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ConnectedClientInformation.count">
@@ -1029,6 +1128,7 @@ connected clients.</p>
                 <code>uint8</code>
             </td>
             <td><p>Number of connected clients</p>
+
 </td>
         </tr></table>
 
@@ -1040,6 +1140,7 @@ connected clients.</p>
 <p>Network information used to establish a connection.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="NetworkConfig.id">
@@ -1049,6 +1150,7 @@ connected clients.</p>
                 <code><a class='link' href='#NetworkIdentifier'>NetworkIdentifier</a></code>
             </td>
             <td><p>Identifier used to represent a specific network. No guarantee for uniqueness.</p>
+
 </td>
         </tr><tr id="NetworkConfig.credential">
             <td>2</td>
@@ -1057,6 +1159,7 @@ connected clients.</p>
                 <code><a class='link' href='#Credential'>Credential</a></code>
             </td>
             <td><p>Information needed to join a network.</p>
+
 </td>
         </tr></table>
 
@@ -1068,6 +1171,7 @@ connected clients.</p>
 <p>Information about current network connections and attempts.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="NetworkState.id">
@@ -1077,6 +1181,7 @@ connected clients.</p>
                 <code><a class='link' href='#NetworkIdentifier'>NetworkIdentifier</a></code>
             </td>
             <td><p>Network id for the current connection (or attempt).</p>
+
 </td>
         </tr><tr id="NetworkState.state">
             <td>2</td>
@@ -1085,6 +1190,7 @@ connected clients.</p>
                 <code><a class='link' href='#ConnectionState'>ConnectionState</a></code>
             </td>
             <td><p>Current state for the connection.</p>
+
 </td>
         </tr><tr id="NetworkState.status">
             <td>3</td>
@@ -1093,6 +1199,7 @@ connected clients.</p>
                 <code><a class='link' href='#DisconnectStatus'>DisconnectStatus</a></code>
             </td>
             <td><p>Extra information for debugging or Settings display</p>
+
 </td>
         </tr></table>
 
@@ -1106,6 +1213,7 @@ network name, security type, detected access point information and network
 compatibility information.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ScanResult.id">
@@ -1116,6 +1224,7 @@ compatibility information.</p>
             </td>
             <td><p>Network properties used to distinguish between networks and to group
 individual APs.</p>
+
 </td>
         </tr><tr id="ScanResult.entries">
             <td>2</td>
@@ -1124,6 +1233,7 @@ individual APs.</p>
                 <code>vector&lt;<a class='link' href='#Bss'>Bss</a>&gt;</code>
             </td>
             <td><p>Individual access points offering the specified network.</p>
+
 </td>
         </tr><tr id="ScanResult.compatibility">
             <td>3</td>
@@ -1132,6 +1242,7 @@ individual APs.</p>
                 <code><a class='link' href='#Compatibility'>Compatibility</a></code>
             </td>
             <td><p>Indication if the detected network is supported by the implementation.</p>
+
 </td>
         </tr></table>
 
@@ -1143,23 +1254,27 @@ individual APs.</p>
 *Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=85)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ClientController_RemoveNetwork_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ClientController_RemoveNetwork_Response'>ClientController_RemoveNetwork_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ClientController_RemoveNetwork_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#NetworkConfigChangeError'>NetworkConfigChangeError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ClientController_SaveNetwork_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ClientController_SaveNetwork_Result data-text="ClientController_SaveNetwork_Result"}
 *Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=78)*
+
 
 
 <table>
@@ -1168,19 +1283,22 @@ individual APs.</p>
             <td>
                 <code><a class='link' href='#ClientController_SaveNetwork_Response'>ClientController_SaveNetwork_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ClientController_SaveNetwork_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#NetworkConfigChangeError'>NetworkConfigChangeError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Credential [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Credential data-text="Credential"}
 *Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=42)*
 
 <p>Information used to verify access to a target network.</p>
+
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Credential.none">
@@ -1189,6 +1307,7 @@ individual APs.</p>
                 <code><a class='link' href='#Empty'>Empty</a></code>
             </td>
             <td><p>The network does not use credentials (open networks).</p>
+
 </td>
         </tr><tr id="Credential.password">
             <td><code>password</code></td>
@@ -1196,6 +1315,7 @@ individual APs.</p>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td><p>Plaintext password (handled as binary data).</p>
+
 </td>
         </tr><tr id="Credential.psk">
             <td><code>psk</code></td>
@@ -1203,11 +1323,13 @@ individual APs.</p>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td><p>Hash representation of the network passphrase (handled as binary data).</p>
+
 </td>
         </tr></table>
 
 ### ScanResultIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ScanResultIterator_GetNext_Result data-text="ScanResultIterator_GetNext_Result"}
 *Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=115)*
+
 
 
 <table>
@@ -1216,13 +1338,15 @@ individual APs.</p>
             <td>
                 <code><a class='link' href='#ScanResultIterator_GetNext_Response'>ScanResultIterator_GetNext_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ScanResultIterator_GetNext_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ScanErrorCode'>ScanErrorCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

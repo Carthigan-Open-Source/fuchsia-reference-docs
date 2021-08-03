@@ -5,6 +5,7 @@
 # fuchsia.mediacodec
 
 
+
 ## **PROTOCOLS**
 
 ## CodecFactory {#CodecFactory}
@@ -15,6 +16,7 @@
 media::StreamProcessor instances for decoders and encoders.</p>
 <p>The interface methods don't attempt to homogenize all codec types,
 preferring to have a separate dedicated message for decoders.</p>
+
 
 ### AttachLifetimeTracking {#CodecFactory.AttachLifetimeTracking}
 
@@ -60,6 +62,7 @@ bits on either end of the eventpair or its peer.</p>
 have ZX_RIGHT_DUPLICATE (and must have ZX_RIGHT_TRANSFER to transfer
 without causing CodecFactory channel failure).</p>
 
+
 #### Request {#CodecFactory.AttachLifetimeTracking_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -90,6 +93,7 @@ CreateDecoder_Params params;
 CreateDecoder(params, decoder_request);</p>
 <p>See use_media_decoder code for more detail.</p>
 
+
 #### Request {#CodecFactory.CreateDecoder_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -119,6 +123,7 @@ status here because finding the Codec is allowed to be fully async, so
 we don't necessarily yet know on return from this method which Codec
 will be selected, if any.</p>
 
+
 #### Request {#CodecFactory.CreateEncoder_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -146,6 +151,7 @@ main CodecFactory connects to the driver-local CodecFactory.</p>
 
 
 
+
 #### Response {#CodecFactory.OnCodecList_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -165,6 +171,7 @@ main CodecFactory connects to the driver-local CodecFactory.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CodecDescription.codec_type">
             <td><code>codec_type</code></td>
@@ -172,6 +179,7 @@ main CodecFactory connects to the driver-local CodecFactory.</p>
                 <code><a class='link' href='#CodecType'>CodecType</a></code>
             </td>
             <td><p>Decoder or encoder.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="CodecDescription.mime_type">
@@ -181,6 +189,7 @@ main CodecFactory connects to the driver-local CodecFactory.</p>
             </td>
             <td><p>The mime type of the compressed format.  For decoders this is the mime
 type of the input.  For encoders, this is the mime type of the output.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="CodecDescription.can_stream_bytes_input">
@@ -191,6 +200,7 @@ type of the input.  For encoders, this is the mime type of the output.</p>
             <td><p>For each of these fields, the default is the most-capable setting, but
 if a codec doesn't support the most-capable behavior, then the codec
 must override the default.</p>
+
 </td>
             <td>true</td>
         </tr><tr id="CodecDescription.can_find_start">
@@ -198,35 +208,40 @@ must override the default.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>true</td>
         </tr><tr id="CodecDescription.can_re_sync">
             <td><code>can_re_sync</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>true</td>
         </tr><tr id="CodecDescription.will_report_all_detected_errors">
             <td><code>will_report_all_detected_errors</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>true</td>
         </tr><tr id="CodecDescription.is_hw">
             <td><code>is_hw</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>true</td>
         </tr><tr id="CodecDescription.split_header_handling">
             <td><code>split_header_handling</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>true</td>
         </tr>
 </table>
@@ -242,15 +257,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CodecType.DECODER">
             <td><code>DECODER</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CodecType.ENCODER">
             <td><code>ENCODER</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SecureMemoryMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SecureMemoryMode}
@@ -265,15 +283,18 @@ should be written with this in mind.  For example, in C++, having a
 warnings/errors when a new value is added.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SecureMemoryMode.OFF">
             <td><code>OFF</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SecureMemoryMode.ON">
             <td><code>ON</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -284,6 +305,7 @@ warnings/errors when a new value is added.</p>
 
 
 *Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=29)*
+
 
 
 
@@ -305,6 +327,7 @@ by AAC spec.
 audio/sbc
 input_details.oob_bytes must be Codec Specific Information Elements
 for SBC as defined by the A2DP spec.</p>
+
 </td>
         </tr><tr id="CreateDecoder_Params.promise_separate_access_units_on_input">
             <td>2</td>
@@ -321,6 +344,7 @@ propagate timestamp values.</p>
 <p>This must be true when creating a video encoder, or the CodecFactory
 channel will close.</p>
 <p>If not set, interpreted as false.</p>
+
 </td>
         </tr><tr id="CreateDecoder_Params.require_can_stream_bytes_input">
             <td>3</td>
@@ -345,6 +369,7 @@ will close.</p>
 separate AUs.  This means the client cannot have parts of two separate AUs
 in the same packet, unless require_can_stream_bytes_input is true.</p>
 <p>If not set, interpreted as false.</p>
+
 </td>
         </tr><tr id="CreateDecoder_Params.require_can_find_start">
             <td>4</td>
@@ -360,6 +385,7 @@ require_can_find_start without require_can_stream_bytes_input is invalid.</p>
 the client must start the first packet with the start of an AU, but can
 send a stream of bytes after that.</p>
 <p>If not set, interpreted as false.</p>
+
 </td>
         </tr><tr id="CreateDecoder_Params.require_can_re_sync">
             <td>5</td>
@@ -375,6 +401,7 @@ able to handle damaged input without closing the Codec channel.  Such a
 Codec is encouraged, but not required, to also satisfy requirements of
 require_report_all_detected_errors.</p>
 <p>If not set, interpreted as false.</p>
+
 </td>
         </tr><tr id="CreateDecoder_Params.require_report_all_detected_errors">
             <td>6</td>
@@ -410,6 +437,7 @@ the codec will set error_detected_* bools to true when appropriate.</p>
 <p>Regardless of this setting, not all timestamp_ish values provided on input
 are guaranteed to show up on output.</p>
 <p>If not set, interpreted as false.</p>
+
 </td>
         </tr><tr id="CreateDecoder_Params.require_hw">
             <td>7</td>
@@ -420,6 +448,7 @@ are guaranteed to show up on output.</p>
             <td><p>If true, require that the returned codec is HW-accelerated.  See also
 <code>require_sw</code>.</p>
 <p>If not set, interpreted as false.</p>
+
 </td>
         </tr><tr id="CreateDecoder_Params.permit_lack_of_split_header_handling">
             <td>8</td>
@@ -452,6 +481,7 @@ default value of false here a codec that can't properly handle split
 headers.  This is not an attempt at a mechanism to fully work around a
 codec that doesn't handle split headers.</p>
 <p>If not set, interpreted as false.</p>
+
 </td>
         </tr><tr id="CreateDecoder_Params.secure_output_mode">
             <td>9</td>
@@ -464,6 +494,7 @@ must reject non-secure buffers on output.</p>
 <p>If set to OFF or not set, the created decoder will reject secure buffers
 on output by closing the StreamProcessor channel.</p>
 <p>If secure_input_mode ON, secure_output_mode must also be ON.</p>
+
 </td>
         </tr><tr id="CreateDecoder_Params.secure_input_mode">
             <td>10</td>
@@ -476,6 +507,7 @@ reject non-secure buffers on input.</p>
 <p>If set to OFF or not set, the created decoder will reject secure buffers
 on input by closing the StreamProcessor channel.</p>
 <p>If secure_input_mode ON, secure_output_mode must also be ON.</p>
+
 </td>
         </tr><tr id="CreateDecoder_Params.require_sw">
             <td>11</td>
@@ -490,6 +522,7 @@ is not recommended for performance-sensitive scenarios.  Also, some
 builds may lack a SW-based decoder for some formats.  See also
 <code>require_hw</code>.</p>
 <p>If not set, interpreted as false.</p>
+
 </td>
         </tr></table>
 
@@ -499,6 +532,7 @@ builds may lack a SW-based decoder for some formats.  See also
 *Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=223)*
 
 <p>Parameters used to request an encoder.</p>
+
 
 
 <table>
@@ -513,6 +547,7 @@ builds may lack a SW-based decoder for some formats.  See also
 <p>This field should be a raw mime_type (e.g. 'video/raw') and uncompressed
 format details for the encoder to use when reading buffers.</p>
 <p>To be elibigible an encoder must support the input format.</p>
+
 </td>
         </tr><tr id="CreateEncoder_Params.require_hw">
             <td>2</td>
@@ -522,6 +557,7 @@ format details for the encoder to use when reading buffers.</p>
             </td>
             <td><p>If true, require that the returned codec is HW-accelerated.</p>
 <p>If not set, interpreted as false.</p>
+
 </td>
         </tr></table>
 
@@ -541,6 +577,7 @@ format details for the encoder to use when reading buffers.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Constrain the length of the codec list.</p>
+
 </td>
         </tr>
     <tr id="CODEC_FACTORY_LIFETIME_TRACKING_EVENTPAIR_PER_CREATE_MAX">
@@ -552,6 +589,7 @@ format details for the encoder to use when reading buffers.</p>
             <td><p>More than this many calls to AttachLifetimeTracking()
 without a Create{X}() call will result in CodecFactory channel closing from
 the server end.</p>
+
 </td>
         </tr>
     <tr id="CODEC_FACTORY_MAX_MIME_TYPE_LENGTH">
@@ -561,6 +599,7 @@ the server end.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Constrain the mime_type to a size that won't cause problems.</p>
+
 </td>
         </tr>
     

@@ -5,6 +5,7 @@
 # fuchsia.ui.brightness
 
 
+
 ## **PROTOCOLS**
 
 ## ColorAdjustmentHandler {#ColorAdjustmentHandler}
@@ -14,9 +15,11 @@
 The UI component that controls brightness and screen tint uses this protocol to request changes
 to the screen's color adjustment matrix.</p>
 
+
 ### SetColorAdjustment {#ColorAdjustmentHandler.SetColorAdjustment}
 
 <p>Called when the color adjustment  has changed.</p>
+
 
 #### Request {#ColorAdjustmentHandler.SetColorAdjustment_Request}
 <table>
@@ -35,9 +38,11 @@ to the screen's color adjustment matrix.</p>
 
 <p>Control provides an interface to manage the brightness component.</p>
 
+
 ### GetMaxAbsoluteBrightness {#Control.GetMaxAbsoluteBrightness}
 
 <p>Gets the maximum supported backlight brightness in nits, if known.</p>
+
 
 #### Request {#Control.GetMaxAbsoluteBrightness_Request}
 <table>
@@ -60,6 +65,7 @@ to the screen's color adjustment matrix.</p>
 <p>Turns the auto-brightness mode on.
 SetManualBrightness will turn it off.</p>
 
+
 #### Request {#Control.SetAutoBrightness_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -72,6 +78,7 @@ SetManualBrightness will turn it off.</p>
 <p>Sets the brightness adjustment.
 This will change the brightness curve by the factor of the adjustment.
 The adjustment is in the range of -1.0 to 1.0.</p>
+
 
 #### Request {#Control.SetAutoBrightnessAdjustment_Request}
 <table>
@@ -92,6 +99,7 @@ This will override the built-in brightness curve.
 The default brightness curve will be used if the table is empty.
 The connection will be closed if table errors are detected.</p>
 
+
 #### Request {#Control.SetBrightnessTable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -111,6 +119,7 @@ Used by e.g. Settings to set manual brightness using a slider
 Value is in the range 0.0 to 1.0 representing min to max and
 will be clamped if out of range.</p>
 
+
 #### Request {#Control.SetManualBrightness_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -127,6 +136,7 @@ will be clamped if out of range.</p>
 
 <p>Set manual brightness specifying the duration over which the
 target brightness will be set.</p>
+
 
 #### Request {#Control.SetManualBrightnessSmooth_Request}
 <table>
@@ -150,6 +160,7 @@ target brightness will be set.</p>
 <p>Requests the current auto-brightness mode.
 This call implements the Hanging Get protocol.</p>
 
+
 #### Request {#Control.WatchAutoBrightness_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -170,6 +181,7 @@ This call implements the Hanging Get protocol.</p>
 
 <p>Gets the current auto brightness adjustment.
 This call implements the Hanging Get protocol.</p>
+
 
 #### Request {#Control.WatchAutoBrightnessAdjustment_Request}
 <table>
@@ -193,6 +205,7 @@ This call implements the Hanging Get protocol.</p>
 This result is valid for both manual and auto-brightness modes
 and is typically used to show the current brightness on a slider.
 This call implements the Hanging Get protocol.</p>
+
 
 #### Request {#Control.WatchCurrentBrightness_Request}
 <table>
@@ -221,20 +234,23 @@ This call implements the Hanging Get protocol.</p>
 Ambient_lux and nits must be positive values.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BrightnessPoint.ambient_lux">
             <td><code>ambient_lux</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BrightnessPoint.display_nits">
             <td><code>display_nits</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -246,13 +262,15 @@ Ambient_lux and nits must be positive values.</p>
 The ambient_lux values must be monotonically increasing.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BrightnessTable.points">
             <td><code>points</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#BrightnessPoint'>BrightnessPoint</a>&gt;[50]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -262,13 +280,15 @@ The ambient_lux values must be monotonically increasing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Control_GetMaxAbsoluteBrightness_Response.max_brightness">
             <td><code>max_brightness</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -287,6 +307,7 @@ The ambient_lux values must be monotonically increasing.</p>
 <p>The table for screen color tint adjustments.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ColorAdjustmentTable.matrix">
@@ -298,6 +319,7 @@ The ambient_lux values must be monotonically increasing.</p>
             <td><p>3x3 Matrix in row-major form which will be used by root presenter
 to apply color adjustment.
 This field may be omitted to disable color adjustment.</p>
+
 </td>
         </tr></table>
 
@@ -309,19 +331,22 @@ This field may be omitted to disable color adjustment.</p>
 *Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=70)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Control_GetMaxAbsoluteBrightness_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Control_GetMaxAbsoluteBrightness_Response'>Control_GetMaxAbsoluteBrightness_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Control_GetMaxAbsoluteBrightness_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -339,6 +364,7 @@ This field may be omitted to disable color adjustment.</p>
                 <code>float32</code></td>
             <td><p>A normalized relative brightness adjustment in the range
 0.0 (off/minimum) to 1.0 (maximum).</p>
+
 </td>
         </tr></table>
 

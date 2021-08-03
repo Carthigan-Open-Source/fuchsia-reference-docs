@@ -5,6 +5,7 @@
 # fuchsia.device.test
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
@@ -12,9 +13,11 @@
 
 <p>Interface for controlling a device created via RootDevice.CreateDevice</p>
 
+
 ### Destroy {#Device.Destroy}
 
 <p>Unload this device.</p>
+
 
 #### Request {#Device.Destroy_Request}
 <table>
@@ -28,6 +31,7 @@
 <p>Execute the tests for this device. Returns the status from the test. If
 used as part of the Device protocol then Test output will be streamed to
 the socket set by SetOutputSocket().</p>
+
 
 #### Request {#Device.RunTests_Request}
 <table>
@@ -54,6 +58,7 @@ the socket set by SetOutputSocket().</p>
 
 <p>Set a channel for the test to use in a test-specific manner.</p>
 
+
 #### Request {#Device.SetChannel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -69,6 +74,7 @@ the socket set by SetOutputSocket().</p>
 ### SetOutputSocket {#Device.SetOutputSocket}
 
 <p>Set a socket to stream test output to.</p>
+
 
 #### Request {#Device.SetOutputSocket_Request}
 <table>
@@ -87,12 +93,14 @@ the socket set by SetOutputSocket().</p>
 
 <p>Interface for creating devices within a devhost.</p>
 
+
 ### CreateDevice {#RootDevice.CreateDevice}
 
 <p>Create a device with the given <code>name</code> that is a child of this device.
 If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p>
 <p>If <code>device_request</code> is given, it is connected to the newly created device.</p>
 <p>On success, <code>path</code> will be the filesystem path of the new device.</p>
+
 
 #### Request {#RootDevice.CreateDevice_Request}
 <table>
@@ -129,11 +137,13 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
 *Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=23)*
 
 
+
 ### RunTests {#Test.RunTests}
 
 <p>Execute the tests for this device. Returns the status from the test. If
 used as part of the Device protocol then Test output will be streamed to
 the socket set by SetOutputSocket().</p>
+
 
 #### Request {#Test.RunTests_Request}
 <table>
@@ -166,6 +176,7 @@ the socket set by SetOutputSocket().</p>
 <p>Returns the result summary of a test run</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestReport.test_count">
             <td><code>test_count</code></td>
@@ -173,6 +184,7 @@ the socket set by SetOutputSocket().</p>
                 <code>uint32</code>
             </td>
             <td><p>Total number of tests</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TestReport.success_count">
@@ -181,6 +193,7 @@ the socket set by SetOutputSocket().</p>
                 <code>uint32</code>
             </td>
             <td><p>Number of successful tests</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TestReport.failure_count">
@@ -189,6 +202,7 @@ the socket set by SetOutputSocket().</p>
                 <code>uint32</code>
             </td>
             <td><p>Number of failed tests</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -212,6 +226,7 @@ the socket set by SetOutputSocket().</p>
             <td><code>/dev/sys/test/test</code></td>
                     <td><code>String</code></td>
             <td><p>The path which can be used to open the control device</p>
+
 </td>
         </tr>
     <tr id="MAX_DEVICE_NAME_LEN">
@@ -221,6 +236,7 @@ the socket set by SetOutputSocket().</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum device name len.  This value must match <code>ZX_DEVICE_NAME_MAX</code>.</p>
+
 </td>
         </tr>
     <tr id="MAX_DEVICE_PATH_LEN">
@@ -230,6 +246,7 @@ the socket set by SetOutputSocket().</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum device path len</p>
+
 </td>
         </tr>
     

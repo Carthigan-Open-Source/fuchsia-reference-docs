@@ -5,12 +5,14 @@
 # fuchsia.diagnostics
 
 
+
 ## **PROTOCOLS**
 
 ## ArchiveAccessor {#ArchiveAccessor}
 *Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=147)*
 
 <p>Outer protocol for interacting with the different diagnostics data sources.</p>
+
 
 ### StreamDiagnostics {#ArchiveAccessor.StreamDiagnostics}
 
@@ -43,6 +45,7 @@ specifies how to configure the stream.</p>
 </li>
 </ul>
 
+
 #### Request {#ArchiveAccessor.StreamDiagnostics_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -65,6 +68,7 @@ specifies how to configure the stream.</p>
 
 <p>Conceptually, a directory iterator, where each element in the iterator is a single
 complete file that can be concatenated with other results.</p>
+
 
 ### GetNext {#BatchIterator.GetNext}
 
@@ -92,6 +96,7 @@ dropped, but future calls to GetNext will provide new subsets of
 FormattedDataHierarchies.</li>
 </ul>
 
+
 #### Request {#BatchIterator.GetNext_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -117,13 +122,15 @@ FormattedDataHierarchies.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BatchIterator_GetNext_Response.batch">
             <td><code>batch</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#FormattedContent'>FormattedContent</a>&gt;[64]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -133,6 +140,7 @@ FormattedDataHierarchies.</li>
 
 <p>A selector defining a set of nodes to match, and on those matched nodes a set of named
 properties to match.</p>
+
 
 
 <table>
@@ -152,6 +160,7 @@ root/a/b/<em>/d
 will match all nodes named d which are below some child of node b.
 root/a/b/c</em>
 will match all nodes below b which start with the character &quot;c&quot;.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PropertySelector.target_properties">
@@ -163,6 +172,7 @@ will match all nodes below b which start with the character &quot;c&quot;.</p>
 string-named properties on a node in a data hierarchy.</p>
 <p>target_properties supports wildcarding, which will match against all properties
 on any node matched by node_path.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -173,6 +183,7 @@ on any node matched by node_path.</p>
 
 <p>A selector defining a set of nodes to match, for which the entire subtree including
 those nodes are selected.</p>
+
 
 
 <table>
@@ -192,6 +203,7 @@ root/a/b/<em>/d
 will match all nodes named d which are below some child of node b.
 root/a/b/c</em>
 will match all nodes below b which start with the character &quot;c&quot;.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -208,21 +220,25 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DataType.INSPECT">
             <td><code>INSPECT</code></td>
             <td><code>1</code></td>
             <td><p>Complete inspect hierarchies on the system.</p>
+
 </td>
         </tr><tr id="DataType.LIFECYCLE">
             <td><code>LIFECYCLE</code></td>
             <td><code>2</code></td>
             <td><p>Start|Stop|Running|DiagnosticsReady events on the system.</p>
+
 </td>
         </tr><tr id="DataType.LOGS">
             <td><code>LOGS</code></td>
             <td><code>3</code></td>
             <td><p>Log streams on the system.</p>
+
 </td>
         </tr></table>
 
@@ -235,17 +251,20 @@ Type: <code>uint32</code>
 Reader results.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Format.JSON">
             <td><code>JSON</code></td>
             <td><code>1</code></td>
             <td><p>Dump read results per the Diagnostics Json
 Schema specifications.</p>
+
 </td>
         </tr><tr id="Format.TEXT">
             <td><code>TEXT</code></td>
             <td><code>2</code></td>
             <td><p>Dump read results per the Iquery text specifications.</p>
+
 </td>
         </tr></table>
 
@@ -258,11 +277,13 @@ Type: <code>uint32</code>
 to the client over the result iterator.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ReaderError.IO">
             <td><code>IO</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Severity [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Severity}
@@ -273,36 +294,43 @@ Type: <code>uint8</code>
 <p>The severity of a given record.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Severity.TRACE">
             <td><code>TRACE</code></td>
             <td><code>16</code></td>
             <td><p>Trace records include detailed information about program execution.</p>
+
 </td>
         </tr><tr id="Severity.DEBUG">
             <td><code>DEBUG</code></td>
             <td><code>32</code></td>
             <td><p>Debug records include development-facing information about program execution.</p>
+
 </td>
         </tr><tr id="Severity.INFO">
             <td><code>INFO</code></td>
             <td><code>48</code></td>
             <td><p>Info records include general information about program execution. (default)</p>
+
 </td>
         </tr><tr id="Severity.WARN">
             <td><code>WARN</code></td>
             <td><code>64</code></td>
             <td><p>Warning records include information about potentially problematic operations.</p>
+
 </td>
         </tr><tr id="Severity.ERROR">
             <td><code>ERROR</code></td>
             <td><code>80</code></td>
             <td><p>Error records include information about failed operations.</p>
+
 </td>
         </tr><tr id="Severity.FATAL">
             <td><code>FATAL</code></td>
             <td><code>96</code></td>
             <td><p>Fatal records convey information about operations which cause a program's termination.</p>
+
 </td>
         </tr></table>
 
@@ -314,12 +342,14 @@ Type: <code>uint8</code>
 <p>Enum specifying the modes by which a user can connect to and stream diagnostics metrics.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StreamMode.SNAPSHOT">
             <td><code>SNAPSHOT</code></td>
             <td><code>1</code></td>
             <td><p>The stream will serve a snapshot of the diagnostics data at the time of
 connection, then end.</p>
+
 </td>
         </tr><tr id="StreamMode.SNAPSHOT_THEN_SUBSCRIBE">
             <td><code>SNAPSHOT_THEN_SUBSCRIBE</code></td>
@@ -327,12 +357,14 @@ connection, then end.</p>
             <td><p>The stream will serve a snapshot of the diagnostics data at the time of
 connection, then subsequent calls to the stream will hang until
 new diagnostics data is available.</p>
+
 </td>
         </tr><tr id="StreamMode.SUBSCRIBE">
             <td><code>SUBSCRIBE</code></td>
             <td><code>3</code></td>
             <td><p>Calls to the stream will hang until new diagnostics data is available. Between calls to
 the stream, newly arrived data is buffered.</p>
+
 </td>
         </tr></table>
 
@@ -363,6 +395,7 @@ core/**
 The recursive wildcard is only allowed as the final segment of the selector.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ComponentSelector.moniker_segments">
@@ -377,6 +410,7 @@ is aware of.</p>
 <p>There must be at least one StringSelector provided, which
 specifies the component names that are matched by
 the current selector.</p>
+
 </td>
         </tr></table>
 
@@ -387,6 +421,7 @@ the current selector.</p>
 
 <p>Interest expresses the scope of clients' desired diagnostics data,
 e.g. for filtering messages or controlling their generation.</p>
+
 
 
 <table>
@@ -400,6 +435,7 @@ e.g. for filtering messages or controlling their generation.</p>
             <td><p>Minimum desired severity. Components should include records at or
 above this severity.</p>
 <p>If not present, interpreted as Severity.INFO.</p>
+
 </td>
         </tr></table>
 
@@ -409,6 +445,7 @@ above this severity.</p>
 *Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=88)*
 
 <p>Parameters which configure a diagnostics stream's performance properties.</p>
+
 
 
 <table>
@@ -424,6 +461,7 @@ the batch iterator for a diagnostics stream. If this value is set for a stream
 configured in subscribe mode, the stream will terminate when the max size has
 been reached.
 NOTE: OPTIONAL</p>
+
 </td>
         </tr><tr id="PerformanceConfiguration.batch_retrieval_timeout_seconds">
             <td>2</td>
@@ -439,6 +477,7 @@ If not provided, then PER_COMPONENT_ASYNC_TIMEOUT_SECONDS as defined in
 https://fuchsia.googlesource.com/fuchsia/+/refs/heads/master/src/diagnostics/archivist/src/constants.rs
 will be used.
 NOTE: OPTIONAL</p>
+
 </td>
         </tr></table>
 
@@ -461,6 +500,7 @@ realm1/realm2/echo.cmx:root/active_users:user_count</p>
 </code></pre>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Selector.component_selector">
@@ -471,6 +511,7 @@ realm1/realm2/echo.cmx:root/active_users:user_count</p>
             </td>
             <td><p>The selector defining a pattern of component monikers to match
 against.</p>
+
 </td>
         </tr><tr id="Selector.tree_selector">
             <td>2</td>
@@ -481,6 +522,7 @@ against.</p>
             <td><p>The selector defining data hierarchy properties to match against
 within the data hierarchies owned by components matched by
 <code>component_selector</code>.</p>
+
 </td>
         </tr></table>
 
@@ -490,6 +532,7 @@ within the data hierarchies owned by components matched by
 *Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=108)*
 
 <p>Parameters needed to configure a stream of diagnostics information.</p>
+
 
 
 <table>
@@ -503,6 +546,7 @@ within the data hierarchies owned by components matched by
             <td><p>A [fuchsia.diagnostics/DataType] that specifies the diagnostics data type
 to stream to the client.
 NOTE: REQUIRED</p>
+
 </td>
         </tr><tr id="StreamParameters.stream_mode">
             <td>2</td>
@@ -513,6 +557,7 @@ NOTE: REQUIRED</p>
             <td><p>A [fuchsia.diagnostics/StreamMode] that specifies how the
 streaming server provides streamed results.
 NOTE: REQUIRED</p>
+
 </td>
         </tr><tr id="StreamParameters.format">
             <td>3</td>
@@ -523,6 +568,7 @@ NOTE: REQUIRED</p>
             <td><p>A [fuchsia.diagnostics/Format] that specifies how to format the returned
 diagnostics data.
 NOTE: REQUIRED</p>
+
 </td>
         </tr><tr id="StreamParameters.client_selector_configuration">
             <td>4</td>
@@ -534,6 +580,7 @@ NOTE: REQUIRED</p>
 connection. The client can request a specific subset of data using a vector
 of provided selectors, or can specify that they want all available data.
 NOTE: REQUIRED</p>
+
 </td>
         </tr><tr id="StreamParameters.batch_retrieval_timeout_seconds">
             <td>5</td>
@@ -549,6 +596,7 @@ If not provided, then PER_COMPONENT_ASYNC_TIMEOUT_SECONDS as defined in
 https://fuchsia.googlesource.com/fuchsia/+/refs/heads/master/src/diagnostics/archivist/src/constants.rs
 will be used.
 NOTE: OPTIONAL</p>
+
 </td>
         </tr><tr id="StreamParameters.performance_configuration">
             <td>6</td>
@@ -558,6 +606,7 @@ NOTE: OPTIONAL</p>
             </td>
             <td><p>Parameters which configure a diagnostics stream's performance properties.
 NOTE: OPTIONAL</p>
+
 </td>
         </tr></table>
 
@@ -569,23 +618,27 @@ NOTE: OPTIONAL</p>
 *Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=198)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BatchIterator_GetNext_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BatchIterator_GetNext_Response'>BatchIterator_GetNext_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="BatchIterator_GetNext_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ReaderError'>ReaderError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ClientSelectorConfiguration [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ClientSelectorConfiguration data-text="ClientSelectorConfiguration"}
 *Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=76)*
+
 
 
 <table>
@@ -597,6 +650,7 @@ NOTE: OPTIONAL</p>
             <td><p>A vector of [fuchsia.diagnostics/SelectorArgument] which
 provide additional filters to scope data streams with. An empty vector is considered
 a misconfiguration and will result in an epitaph signaling incorrect parameters.</p>
+
 </td>
         </tr><tr id="ClientSelectorConfiguration.select_all">
             <td><code>select_all</code></td>
@@ -605,6 +659,7 @@ a misconfiguration and will result in an epitaph signaling incorrect parameters.
             </td>
             <td><p>select_all must be true if set, and specifies that the client wants to retrieve
 all data that their connection is able to expose.</p>
+
 </td>
         </tr></table>
 
@@ -614,6 +669,7 @@ all data that their connection is able to expose.</p>
 <p>A fidl union containing a complete hierarchy of structured diagnostics
 data, such that the content can be parsed into a file by itself.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FormattedContent.json">
             <td><code>json</code></td>
@@ -622,6 +678,7 @@ data, such that the content can be parsed into a file by itself.</p>
             </td>
             <td><p>A diagnostics schema encoded as json.
 The VMO will contain up to 1mb of diagnostics data.</p>
+
 </td>
         </tr><tr id="FormattedContent.text">
             <td><code>text</code></td>
@@ -630,6 +687,7 @@ The VMO will contain up to 1mb of diagnostics data.</p>
             </td>
             <td><p>A diagnostics schema encoded as text.
 The VMO will contain up to 1mb of diagnostics data.</p>
+
 </td>
         </tr></table>
 
@@ -639,6 +697,7 @@ The VMO will contain up to 1mb of diagnostics data.</p>
 <p>Argument used for Archive selectors, can be either the pre-parsed
 fidl struct or string representation.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SelectorArgument.structured_selector">
             <td><code>structured_selector</code></td>
@@ -647,6 +706,7 @@ fidl struct or string representation.</p>
             </td>
             <td><p>A Selector defining a pattern-matcher which selects for components within a hierarchy
 and properties in a data hierarchy namespaced by component.</p>
+
 </td>
         </tr><tr id="SelectorArgument.raw_selector">
             <td><code>raw_selector</code></td>
@@ -659,6 +719,7 @@ and properties in a data hierarchy namespaced by component.
 NOTE: All StringSelectors parsed from the raw_selector will be interpreted in
 string_pattern mode, giving significance to special characters.
 See https://fuchsia.dev/fuchsia-src/reference/diagnostics/selectors for more information</p>
+
 </td>
         </tr></table>
 
@@ -667,6 +728,7 @@ See https://fuchsia.dev/fuchsia-src/reference/diagnostics/selectors for more inf
 
 <p>StringSelector is an union defining different ways to describe a pattern to match
 strings against.</p>
+
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StringSelector.string_pattern">
@@ -690,6 +752,7 @@ in the middle.</p>
 <p>In addition, the &quot;**&quot; literal is treated as a special sequence that may match
 multiple levels in a component selector only. See |ComponentSelector| for
 details.</p>
+
 </td>
         </tr><tr id="StringSelector.exact_match">
             <td><code>exact_match</code></td>
@@ -698,6 +761,7 @@ details.</p>
             </td>
             <td><p>This is a provided string that defines an exact string to match against. No
 characters are treated as special, or carry special syntax.</p>
+
 </td>
         </tr></table>
 
@@ -707,6 +771,7 @@ characters are treated as special, or carry special syntax.</p>
 <p>TreeSelector represents a selection request on a hierarchy of named nodes, with
 named properties on those nodes.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TreeSelector.subtree_selector">
             <td><code>subtree_selector</code></td>
@@ -715,6 +780,7 @@ named properties on those nodes.</p>
             </td>
             <td><p>A selector defining a set of nodes to match, for which the entire subtree including
 those nodes are selected.</p>
+
 </td>
         </tr><tr id="TreeSelector.property_selector">
             <td><code>property_selector</code></td>
@@ -723,6 +789,7 @@ those nodes are selected.</p>
             </td>
             <td><p>A selector defining a set of nodes to match, and on those matched nodes a set of named
 propperties to match.</p>
+
 </td>
         </tr></table>
 
@@ -741,6 +808,7 @@ propperties to match.</p>
                 <td><code>uint16</code></td>
             <td><p>The size 64 was chosen because entries in batches are handles to
 VMOs and there is a limit of 64 handles per fidl message.</p>
+
 </td>
         </tr>
     <tr id="MAXIMUM_RAW_SELECTOR_LENGTH">
@@ -751,6 +819,7 @@ VMOs and there is a limit of 64 handles per fidl message.</p>
                 <td><code>uint16</code></td>
             <td><p>The size bound of 1024 is a reasonably low size restriction that meets most
 canonical selectors we've ecountered.</p>
+
 </td>
         </tr>
     <tr id="MAX_DATA_HIERARCHY_DEPTH">
@@ -759,7 +828,8 @@ canonical selectors we've ecountered.</p>
                     <code>100</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_MONIKER_SEGMENTS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=12">MAX_MONIKER_SEGMENTS</a></td>
@@ -767,7 +837,8 @@ canonical selectors we've ecountered.</p>
                     <code>25</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_STRING_SELECTOR_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=8">MAX_STRING_SELECTOR_LENGTH</a></td>
@@ -775,7 +846,8 @@ canonical selectors we've ecountered.</p>
                     <code>100</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

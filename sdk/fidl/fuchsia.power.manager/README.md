@@ -5,6 +5,7 @@
 # fuchsia.power.manager
 
 
+
 ## **PROTOCOLS**
 
 ## DriverManagerRegistration {#DriverManagerRegistration}
@@ -12,6 +13,7 @@
 
 <p>Protocol for the Driver Manager to register the required protocol instances with the
 Power Manager.</p>
+
 
 ### Register {#DriverManagerRegistration.Register}
 
@@ -31,6 +33,7 @@ Driver Manager.</li>
 <li>error a [fuchsia.power.manager.Error] value indicating the reason (if any) that Register
 failed.</li>
 </ul>
+
 
 #### Request {#DriverManagerRegistration.Register_Request}
 <table>
@@ -67,6 +70,7 @@ failed.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -83,16 +87,19 @@ Type: <code>uint32</code>
 <p>Error codes for the DriverManagerRegistration protocol.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RegistrationError.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>0</code></td>
             <td><p>The component encountered an unspecified error while performing the operation.</p>
+
 </td>
         </tr><tr id="RegistrationError.INVALID_HANDLE">
             <td><code>INVALID_HANDLE</code></td>
             <td><code>1</code></td>
             <td><p>At least one handle provided was invalid.</p>
+
 </td>
         </tr></table>
 
@@ -106,19 +113,22 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.power.manager/register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.manager/register.fidl;l=48)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DriverManagerRegistration_Register_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DriverManagerRegistration_Register_Response'>DriverManagerRegistration_Register_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DriverManagerRegistration_Register_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RegistrationError'>RegistrationError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

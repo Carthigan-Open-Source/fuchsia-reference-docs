@@ -5,15 +5,18 @@
 # fuchsia.hardware.block.partition
 
 
+
 ## **PROTOCOLS**
 
 ## BlockPartition {#BlockPartition}
 *Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=29)*
 
 
+
 ### GetGuid {#BlockPartition.GetGuid}
 
 <p>Get a GUID of the partition (if one exists).</p>
+
 
 #### Request {#BlockPartition.GetGuid_Request}
 <table>
@@ -45,6 +48,7 @@
 
 <p>Get the name of the partition (if one exists).</p>
 
+
 #### Request {#BlockPartition.GetName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -72,9 +76,11 @@
 <p>Partition describes a region of one or more block devices, labelled
 with distinguishing identifiers.</p>
 
+
 ### AttachVmo {#Partition.AttachVmo}
 
 <p>Attaches a VMO to the currently running FIFO server.</p>
+
 
 #### Request {#Partition.AttachVmo_Request}
 <table>
@@ -113,6 +119,7 @@ the server automatically cleans up all resources anyway. In this case,
 however, the client will have no guarantee that the next invocation of
 &quot;GetFifo&quot; will return a connection successfully.</p>
 
+
 #### Request {#Partition.CloseFifo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -132,6 +139,7 @@ however, the client will have no guarantee that the next invocation of
 ### GetFifo {#Partition.GetFifo}
 
 <p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
+
 
 #### Request {#Partition.GetFifo_Request}
 <table>
@@ -157,6 +165,7 @@ however, the client will have no guarantee that the next invocation of
 ### GetInfo {#Partition.GetInfo}
 
 <p>Get information about the underlying block device.</p>
+
 
 #### Request {#Partition.GetInfo_Request}
 <table>
@@ -184,6 +193,7 @@ however, the client will have no guarantee that the next invocation of
 <p>Gets the instance GUID of the partition (if one exists).
 If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
+
 #### Request {#Partition.GetInstanceGuid_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -210,6 +220,7 @@ If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 <p>Gets the name of the partition (if one exists).
 If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
+
 #### Request {#Partition.GetName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -235,6 +246,7 @@ If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
 <p>Returns stats about the block device on the provided buffer and optionally
 clears the counters.</p>
+
 
 #### Request {#Partition.GetStats_Request}
 <table>
@@ -267,6 +279,7 @@ clears the counters.</p>
 <p>Gets the type GUID of the partition (if one exists).
 If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
+
 #### Request {#Partition.GetTypeGuid_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -294,6 +307,7 @@ If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 <p>WARNING: This is only added for parity with block device ioctls;
 this is going to move into the device FIDL API.</p>
 
+
 #### Request {#Partition.RebindDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -320,34 +334,39 @@ this is going to move into the device FIDL API.</p>
 <p>A Globally Unique Identifier (GUID) used to distinguish partitions.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GUID.data1">
             <td><code>data1</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="GUID.data2">
             <td><code>data2</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="GUID.data3">
             <td><code>data3</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="GUID.data4">
             <td><code>data4</code></td>
             <td>
                 <code>uint8[8]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -359,13 +378,15 @@ this is going to move into the device FIDL API.</p>
 a partition.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GUID.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8[16]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -381,15 +402,18 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GUIDType.TYPE">
             <td><code>TYPE</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="GUIDType.INSTANCE">
             <td><code>INSTANCE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -410,6 +434,7 @@ Type: <code>uint8</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The length of a GUID, in bytes.</p>
+
 </td>
         </tr>
     <tr id="GUID_LENGTH">
@@ -418,7 +443,8 @@ Type: <code>uint8</code>
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_PARTITION_NAME_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=12">MAX_PARTITION_NAME_LENGTH</a></td>
@@ -427,6 +453,7 @@ Type: <code>uint8</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum length of a partition entry name, in bytes.</p>
+
 </td>
         </tr>
     <tr id="NAME_LENGTH">
@@ -435,7 +462,8 @@ Type: <code>uint8</code>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

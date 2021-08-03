@@ -5,6 +5,7 @@
 # fuchsia.lowpan.device
 
 
+
 ## **PROTOCOLS**
 
 ## BeaconInfoStream {#BeaconInfoStream}
@@ -14,11 +15,13 @@
 <p>Closing the client end of an instance of this protocol will effectively
 cancel the scan operation.</p>
 
+
 ### Next {#BeaconInfoStream.Next}
 
 <p>Called to fetch the next set of received beacons.</p>
 <p>The last set will have zero items. Once all received
 beacons have been returned, this channel will close.</p>
+
 
 #### Request {#BeaconInfoStream.Next_Request}
 <table>
@@ -40,9 +43,11 @@ beacons have been returned, this channel will close.</p>
 *Defined in [fuchsia.lowpan.device/device_counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_counters.fidl;l=6)*
 
 
+
 ### Get {#Counters.Get}
 
 <p>Returns a snapshot of the counters without resetting the counters.</p>
+
 
 #### Request {#Counters.Get_Request}
 <table>
@@ -64,6 +69,7 @@ beacons have been returned, this channel will close.</p>
 
 <p>Resets all of the counters to zero returning the counter values
 immediately prior.</p>
+
 
 #### Request {#Counters.Reset_Request}
 <table>
@@ -90,10 +96,12 @@ monitor the device.</p>
 <p>Note that aspects of the device that deal with PII must
 be monitored and controlled via the <code>DeviceExtra</code> protocol.</p>
 
+
 ### GetSupportedChannels {#Device.GetSupportedChannels}
 
 <p>Returns a vector of information about the
 channels supported by this interface.</p>
+
 
 #### Request {#Device.GetSupportedChannels_Request}
 <table>
@@ -117,6 +125,7 @@ channels supported by this interface.</p>
 <p>LoWPAN devices typically only support a single network type,
 but some devices may support more than one. Up to <code>MAX_NETWORK_TYPES</code>
 network types may be returned.</p>
+
 
 #### Request {#Device.GetSupportedNetworkTypes_Request}
 <table>
@@ -151,6 +160,7 @@ assuming it wasn't already empty.</li>
 </ul>
 <p>If the interface was not previously provisioned,
 calling this method does nothing.</p>
+
 
 #### Request {#Device.LeaveNetwork_Request}
 <table>
@@ -189,6 +199,7 @@ The resulting change in state can be monitored via <code>WatchDeviceState()</cod
 Any error that prevents the operation from completing successfully
 will result in the protocol being closed.</p>
 
+
 #### Request {#Device.ProvisionNetwork_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -218,6 +229,7 @@ The resulting change in state can be monitored via <code>WatchDeviceState()</cod
 Any error that prevents the operation from completing successfully
 will result in the protocol being closed.</p>
 
+
 #### Request {#Device.SetActive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -244,6 +256,7 @@ and returns the delta against the device's internal state.</p>
 the latest and most accurate state values, even if several changes
 had happened in-between calls.</p>
 
+
 #### Request {#Device.WatchDeviceState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -268,6 +281,7 @@ had happened in-between calls.</p>
 monitor aspects of the LoWPAN device that can, either
 directly or indirectly, leak PII or cryptographic keys.</p>
 
+
 ### FormNetwork {#DeviceExtra.FormNetwork}
 
 <p>Forms a new network with the given provisioning parameters.</p>
@@ -286,6 +300,7 @@ the <code>ProvisioningMonitor</code> protocol instance. The operation
 may be cancelled by closing the <code>ProvisioningMonitor</code>.</p>
 <p>Calling this method will cause any current form, join, or
 commission operation to be canceled.</p>
+
 
 #### Request {#DeviceExtra.FormNetwork_Request}
 <table>
@@ -311,6 +326,7 @@ commission operation to be canceled.</p>
 to <code>ProvisionNetwork</code>, <code>JoinNetwork</code>, or <code>FormNetwork</code>. If the
 device is not provisioned (for example, by calling <code>LeaveNetwork()</code>)
 then this method returns nothing.</p>
+
 
 #### Request {#DeviceExtra.GetCredential_Request}
 <table>
@@ -340,6 +356,7 @@ the <code>ProvisioningMonitor</code> protocol instance. The operation
 may be cancelled by closing the <code>ProvisioningMonitor</code>.</p>
 <p>Calling this method will cause any current form, join, or
 commission operation to be canceled.</p>
+
 
 #### Request {#DeviceExtra.JoinNetwork_Request}
 <table>
@@ -376,6 +393,7 @@ in progress.</p>
 energy for a location and thus be used to determine or refine coarse
 location information.</p>
 
+
 #### Request {#DeviceExtra.StartEnergyScan_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -409,6 +427,7 @@ network packets should be expected to be dropped while a scan is
 in progress.</p>
 <p>A <code>NetworkScanner</code> instance could be used to expose coarse
 location information.</p>
+
 
 #### Request {#DeviceExtra.StartNetworkScan_Request}
 <table>
@@ -449,6 +468,7 @@ following calls:</p>
 <li><code>DeviceExtra.FormNetwork()</code></li>
 </ul>
 
+
 #### Request {#DeviceExtra.WatchIdentity_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -473,6 +493,7 @@ do not expose PII.</p>
 <p>Note that methods that deal with PII are located in the
 <code>DeviceRouteExtra</code> protocol.</p>
 
+
 ### RegisterExternalRoute {#DeviceRoute.RegisterExternalRoute}
 
 <p>Registers an external route to be advertised on the
@@ -488,6 +509,7 @@ closed with the epitaph <code>ZX_ERR_INVALID_ARGUMENT</code>.</p>
 <p>If registering a new external route and the maximum number of
 external routes has already been registered, this channel will
 be closed with the epitaph <code>ZX_ERR_NO_RESOURCES</code>.</p>
+
 
 #### Request {#DeviceRoute.RegisterExternalRoute_Request}
 <table>
@@ -521,6 +543,7 @@ closed with the epitaph <code>ZX_ERR_INVALID_ARGS</code>.</p>
 on-mesh prefixes has already been registered, this channel will
 be closed with the epitaph <code>ZX_ERR_NO_RESOURCES</code>.</p>
 
+
 #### Request {#DeviceRoute.RegisterOnMeshPrefix_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -544,6 +567,7 @@ be closed with the epitaph <code>ZX_ERR_NO_RESOURCES</code>.</p>
 been removed locally.</p>
 <p>If the given external route was not previously registered,
 no action is taken.</p>
+
 
 #### Request {#DeviceRoute.UnregisterExternalRoute_Request}
 <table>
@@ -569,6 +593,7 @@ been removed locally.</p>
 <p>If the given mesh prefix was not previously registered,
 no action is taken.</p>
 
+
 #### Request {#DeviceRoute.UnregisterOnMeshPrefix_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -593,9 +618,11 @@ expose PII.</p>
 <p>Note that methods that do not deal with PII are located in the
 <code>DeviceRoute</code> protocol.</p>
 
+
 ### GetLocalExternalRoutes {#DeviceRouteExtra.GetLocalExternalRoutes}
 
 <p>Returns a vector containing all of the locally added external routes.</p>
+
 
 #### Request {#DeviceRouteExtra.GetLocalExternalRoutes_Request}
 <table>
@@ -616,6 +643,7 @@ expose PII.</p>
 ### GetLocalOnMeshPrefixes {#DeviceRouteExtra.GetLocalOnMeshPrefixes}
 
 <p>Returns a vector containing all of the locally added on-mesh prefixes.</p>
+
 
 #### Request {#DeviceRouteExtra.GetLocalOnMeshPrefixes_Request}
 <table>
@@ -638,10 +666,12 @@ expose PII.</p>
 
 <p>Protocol representing a LoWPAN driver instance.</p>
 
+
 ### GetProtocols {#Driver.GetProtocols}
 
 <p>Request protocols to control this device.
 Unsupported protocols are closed.</p>
+
 
 #### Request {#Driver.GetProtocols_Request}
 <table>
@@ -661,10 +691,12 @@ Unsupported protocols are closed.</p>
 <p>Protocol for returning the results of an energy scan operation.</p>
 <p>Closing the protocol will cancel the associated scan operation.</p>
 
+
 ### Next {#EnergyScanResultStream.Next}
 
 <p>Called to fetch the next set of energy scan results.</p>
 <p>The last set will have zero items and the protocol will be closed.</p>
+
 
 #### Request {#EnergyScanResultStream.Next_Request}
 <table>
@@ -688,9 +720,11 @@ Unsupported protocols are closed.</p>
 <p>Protocol for discovering and resolving LoWPAN interfaces and their
 associated control protocol instances.</p>
 
+
 ### GetDevices {#Lookup.GetDevices}
 
 <p>Returns the list of all registered LoWPAN device interface names.</p>
+
 
 #### Request {#Lookup.GetDevices_Request}
 <table>
@@ -712,6 +746,7 @@ associated control protocol instances.</p>
 
 <p>Looks up the LoWPAN <code>Device</code> for the given interface name.</p>
 <p>The name of the interface can be learned by calling <code>GetDevices()</code>.</p>
+
 
 #### Request {#Lookup.LookupDevice_Request}
 <table>
@@ -760,6 +795,7 @@ removed and a new device instance started in its place. However, while
 the client should be able to handle this condition, it should not depend
 on the server will always have this behavior.</p>
 
+
 #### Request {#Lookup.WatchDevices_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -783,6 +819,7 @@ on the server will always have this behavior.</p>
 <p>If there was a problem with the arguments passed to the originating
 function (Join/Form) then the channel will be closed with <code>ZX_ERR_INVALID_ARGS</code>.</p>
 
+
 ### WatchProgress {#ProvisioningMonitor.WatchProgress}
 
 <p>Call this method to receive an update on the provisioning progress.</p>
@@ -793,6 +830,7 @@ changes.</p>
 the documentation for <code>ProvisionError</code> details on error handling.</p>
 <p>Once the method has either returned an identity or indicated a <code>ProvisionError</code>,
 the ProvisioningMonitor will close with <code>ZX_OK</code>.</p>
+
 
 #### Request {#ProvisioningMonitor.WatchProgress_Request}
 <table>
@@ -816,10 +854,12 @@ the ProvisioningMonitor will close with <code>ZX_OK</code>.</p>
 <p>Protocol for registering LoWPAN interfaces and their
 associated control protocols with the LoWPAN service.</p>
 
+
 ### RegisterDevice {#Register.RegisterDevice}
 
 <p>Registers the given LoWPAN device with the LoWPAN Service
 using the given interface name.</p>
+
 
 #### Request {#Register.RegisterDevice_Request}
 <table>
@@ -858,26 +898,30 @@ using the given interface name.</p>
 by the LoWPAN service.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceChanges.removed">
             <td><code>removed</code></td>
             <td>
                 <code>vector&lt;string&gt;[8]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceChanges.added">
             <td><code>added</code></td>
             <td>
                 <code>vector&lt;string&gt;[8]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Lookup_LookupDevice_Response  {#Lookup_LookupDevice_Response data-text="Lookup_LookupDevice_Response"}
 *Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=80)*
+
 
 
 
@@ -890,19 +934,22 @@ by the LoWPAN service.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProvisioningMonitor_WatchProgress_Response.progress">
             <td><code>progress</code></td>
             <td>
                 <code><a class='link' href='#ProvisioningProgress'>ProvisioningProgress</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Register_RegisterDevice_Response  {#Register_RegisterDevice_Response data-text="Register_RegisterDevice_Response"}
 *Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=123)*
+
 
 
 
@@ -923,6 +970,7 @@ Type: <code>int32</code>
 <p>Returned by <code>ProvisioningMonitor.WatchProgress()</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ProvisionError.CREDENTIAL_REJECTED">
             <td><code>CREDENTIAL_REJECTED</code></td>
@@ -930,24 +978,28 @@ Type: <code>int32</code>
             <td><p>Provisioning did not successfully complete because the
 credential was rejected. For example, the key was incorrect.</p>
 <p>This may be interpreted as an argument error.</p>
+
 </td>
         </tr><tr id="ProvisionError.NETWORK_NOT_FOUND">
             <td><code>NETWORK_NOT_FOUND</code></td>
             <td><code>2</code></td>
             <td><p>Provisioning did not successfully complete because the
 no peers on the requested network are in range.</p>
+
 </td>
         </tr><tr id="ProvisionError.NETWORK_ALREADY_EXISTS">
             <td><code>NETWORK_ALREADY_EXISTS</code></td>
             <td><code>3</code></td>
             <td><p>Forming a new network did not successfully complete because the
 a peer with the requested network identity is in range.</p>
+
 </td>
         </tr><tr id="ProvisionError.CANCELED">
             <td><code>CANCELED</code></td>
             <td><code>4</code></td>
             <td><p>This operation was canceled due to an incompatible operation
 being started before this one was finished.</p>
+
 </td>
         </tr></table>
 
@@ -959,21 +1011,25 @@ Type: <code>int8</code>
 <p>Route preference, as described in RFC4191.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RoutePreference.LOW">
             <td><code>LOW</code></td>
             <td><code>-1</code></td>
             <td><p>Low route preference.</p>
+
 </td>
         </tr><tr id="RoutePreference.MEDIUM">
             <td><code>MEDIUM</code></td>
             <td><code>0</code></td>
             <td><p>Medium route preference.</p>
+
 </td>
         </tr><tr id="RoutePreference.HIGH">
             <td><code>HIGH</code></td>
             <td><code>1</code></td>
             <td><p>High route preference.</p>
+
 </td>
         </tr></table>
 
@@ -984,6 +1040,7 @@ Type: <code>int32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ServiceError.INVALID_ARGUMENT">
             <td><code>INVALID_ARGUMENT</code></td>
@@ -991,27 +1048,32 @@ Type: <code>int32</code>
             <td><p>One of the arguments to this method was invalid.</p>
 <p>This error is only returned if none of the other
 error codes would be a better description.</p>
+
 </td>
         </tr><tr id="ServiceError.DEVICE_NOT_FOUND">
             <td><code>DEVICE_NOT_FOUND</code></td>
             <td><code>2</code></td>
             <td><p>A device with this interface name has not been registered.</p>
+
 </td>
         </tr><tr id="ServiceError.DEVICE_ALREADY_EXISTS">
             <td><code>DEVICE_ALREADY_EXISTS</code></td>
             <td><code>3</code></td>
             <td><p>A device with this interface name has already been registered.</p>
+
 </td>
         </tr><tr id="ServiceError.INVALID_INTERFACE_NAME">
             <td><code>INVALID_INTERFACE_NAME</code></td>
             <td><code>4</code></td>
             <td><p>The given interface name was invalid.</p>
 <p>See the documentation for <code>InterfaceName</code> for more details.</p>
+
 </td>
         </tr><tr id="ServiceError.TOO_MANY_DEVICES">
             <td><code>TOO_MANY_DEVICES</code></td>
             <td><code>5</code></td>
             <td><p>Too many LoWPAN devices have already been registered.</p>
+
 </td>
         </tr></table>
 
@@ -1028,6 +1090,7 @@ error codes would be a better description.</p>
 <p>May be empty if no counters are supported.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="AllCounters.mac_tx">
@@ -1037,6 +1100,7 @@ error codes would be a better description.</p>
                 <code><a class='link' href='#MacCounters'>MacCounters</a></code>
             </td>
             <td><p>MAC Counters for TX</p>
+
 </td>
         </tr><tr id="AllCounters.mac_rx">
             <td>2</td>
@@ -1045,6 +1109,7 @@ error codes would be a better description.</p>
                 <code><a class='link' href='#MacCounters'>MacCounters</a></code>
             </td>
             <td><p>MAC Counters for RX</p>
+
 </td>
         </tr></table>
 
@@ -1061,6 +1126,7 @@ invocation of <code>WatchDeviceState()</code>, after which future
 invocations of that method will return deltas.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="DeviceState.connectivity_state">
@@ -1072,6 +1138,7 @@ invocations of that method will return deltas.</p>
             <td><p>LoWPAN Connectivity State</p>
 <p>This field describes the current level of connectivity being
 provided by this device.</p>
+
 </td>
         </tr><tr id="DeviceState.role">
             <td>2</td>
@@ -1082,6 +1149,7 @@ provided by this device.</p>
             <td><p>LoWPAN Role</p>
 <p>This field describes the current role this device is taking
 on the current network.</p>
+
 </td>
         </tr></table>
 
@@ -1091,6 +1159,7 @@ on the current network.</p>
 *Defined in [fuchsia.lowpan.device/energy_scanner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/energy_scanner.fidl;l=20)*
 
 <p>Describes the parameters of an energy scan.</p>
+
 
 
 <table>
@@ -1103,6 +1172,7 @@ on the current network.</p>
             </td>
             <td><p>Subset of channels to scan.</p>
 <p>If unspecified, all channels will be scanned.</p>
+
 </td>
         </tr><tr id="EnergyScanParameters.dwell_time_ms">
             <td>2</td>
@@ -1124,6 +1194,7 @@ clamped to the closest valid value, so setting a value of zero
 will always request the smallest energy scan duration the
 device is capable of.</p>
 <p>If unspecified, a dwell time of approximately 500ms will be used.</p>
+
 </td>
         </tr></table>
 
@@ -1135,6 +1206,7 @@ device is capable of.</p>
 <p>Describes the result from one channel of an energy scan.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="EnergyScanResult.channel_index">
@@ -1143,7 +1215,8 @@ device is capable of.</p>
             <td>
                 <code><a class='link' href='#ChannelIndex'>ChannelIndex</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="EnergyScanResult.max_rssi">
             <td>2</td>
             <td><code>max_rssi</code></td>
@@ -1151,6 +1224,7 @@ device is capable of.</p>
                 <code>int32</code>
             </td>
             <td><p>The maximum RSSI detected on this channel.</p>
+
 </td>
         </tr><tr id="EnergyScanResult.min_rssi">
             <td>3</td>
@@ -1159,6 +1233,7 @@ device is capable of.</p>
                 <code>int32</code>
             </td>
             <td><p>The minimum RSSI detected on this channel.</p>
+
 </td>
         </tr></table>
 
@@ -1171,6 +1246,7 @@ device is capable of.</p>
 <p>Informed by the Thread 1.1.1 Specification, section 5.13.3.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ExternalRoute.subnet">
@@ -1180,6 +1256,7 @@ device is capable of.</p>
                 <code><a class='link' href='../fuchsia.lowpan/'>fuchsia.lowpan</a>/<a class='link' href='../fuchsia.lowpan/#Ipv6Subnet'>Ipv6Subnet</a></code>
             </td>
             <td><p>Subnet for route. Required.</p>
+
 </td>
         </tr><tr id="ExternalRoute.route_preference">
             <td>2</td>
@@ -1192,6 +1269,7 @@ to other devices offering the same external route. If not present,
 <code>MEDIUM</code> preference is assumed.</p>
 <p>Based on <code>R_preference</code> from Section 5.13.3 of the Thread 1.1.1
 Specification.</p>
+
 </td>
         </tr><tr id="ExternalRoute.stable">
             <td>3</td>
@@ -1205,6 +1283,7 @@ be <code>false</code>.</p>
 <p>The Thread specification defines <code>MIN_STABLE_LIFETIME</code> as 168 hours.</p>
 <p>Based on <code>R_stable</code> from Section 5.13.3 of the Thread 1.1.1
 Specification.</p>
+
 </td>
         </tr></table>
 
@@ -1217,6 +1296,7 @@ Specification.</p>
 <p>Some counters are only valid for RX or TX.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="MacCounters.total">
@@ -1226,6 +1306,7 @@ Specification.</p>
                 <code>uint32</code>
             </td>
             <td><p>The total number of frames</p>
+
 </td>
         </tr><tr id="MacCounters.unicast">
             <td>2</td>
@@ -1234,6 +1315,7 @@ Specification.</p>
                 <code>uint32</code>
             </td>
             <td><p>The total number of unicast frames</p>
+
 </td>
         </tr><tr id="MacCounters.broadcast">
             <td>3</td>
@@ -1242,6 +1324,7 @@ Specification.</p>
                 <code>uint32</code>
             </td>
             <td><p>The total number of broadcast frames</p>
+
 </td>
         </tr><tr id="MacCounters.ack_requested">
             <td>4</td>
@@ -1250,6 +1333,7 @@ Specification.</p>
                 <code>uint32</code>
             </td>
             <td><p>The number of frames with ack request</p>
+
 </td>
         </tr><tr id="MacCounters.acked">
             <td>5</td>
@@ -1258,6 +1342,7 @@ Specification.</p>
                 <code>uint32</code>
             </td>
             <td><p>The number of frames that were acked</p>
+
 </td>
         </tr><tr id="MacCounters.no_ack_requested">
             <td>6</td>
@@ -1266,6 +1351,7 @@ Specification.</p>
                 <code>uint32</code>
             </td>
             <td><p>The number of frames without ack request</p>
+
 </td>
         </tr><tr id="MacCounters.data">
             <td>7</td>
@@ -1274,6 +1360,7 @@ Specification.</p>
                 <code>uint32</code>
             </td>
             <td><p>The number of data frames</p>
+
 </td>
         </tr><tr id="MacCounters.data_poll">
             <td>8</td>
@@ -1282,6 +1369,7 @@ Specification.</p>
                 <code>uint32</code>
             </td>
             <td><p>The number of data poll frames</p>
+
 </td>
         </tr><tr id="MacCounters.beacon">
             <td>9</td>
@@ -1290,6 +1378,7 @@ Specification.</p>
                 <code>uint32</code>
             </td>
             <td><p>The number of beacon frames</p>
+
 </td>
         </tr><tr id="MacCounters.beacon_request">
             <td>10</td>
@@ -1298,6 +1387,7 @@ Specification.</p>
                 <code>uint32</code>
             </td>
             <td><p>The number of beacon request frames</p>
+
 </td>
         </tr><tr id="MacCounters.other">
             <td>11</td>
@@ -1306,6 +1396,7 @@ Specification.</p>
                 <code>uint32</code>
             </td>
             <td><p>The number of other types of frames</p>
+
 </td>
         </tr><tr id="MacCounters.address_filtered">
             <td>12</td>
@@ -1315,6 +1406,7 @@ Specification.</p>
             </td>
             <td><p>The number of frames filtered by address filter (allowlist
 or denylist).</p>
+
 </td>
         </tr><tr id="MacCounters.retries">
             <td>13</td>
@@ -1324,6 +1416,7 @@ or denylist).</p>
             </td>
             <td><p>The number of retransmission attempts.
 TX only.</p>
+
 </td>
         </tr><tr id="MacCounters.direct_max_retry_expiry">
             <td>14</td>
@@ -1333,6 +1426,7 @@ TX only.</p>
             </td>
             <td><p>The number of expired retransmission retries for direct message.
 TX only.</p>
+
 </td>
         </tr><tr id="MacCounters.indirect_max_retry_expiry">
             <td>15</td>
@@ -1342,6 +1436,7 @@ TX only.</p>
             </td>
             <td><p>The number of expired retransmission retries for indirect message
 TX only.</p>
+
 </td>
         </tr><tr id="MacCounters.dest_addr_filtered">
             <td>16</td>
@@ -1351,6 +1446,7 @@ TX only.</p>
             </td>
             <td><p>The number of received frames filtered by destination check.
 RX only.</p>
+
 </td>
         </tr><tr id="MacCounters.duplicated">
             <td>17</td>
@@ -1360,6 +1456,7 @@ RX only.</p>
             </td>
             <td><p>The number of received duplicated frames.
 RX only.</p>
+
 </td>
         </tr><tr id="MacCounters.err_no_frame">
             <td>18</td>
@@ -1369,6 +1466,7 @@ RX only.</p>
             </td>
             <td><p>The number of received frames with no or malformed content.
 RX only.</p>
+
 </td>
         </tr><tr id="MacCounters.err_unknown_neighbor">
             <td>19</td>
@@ -1378,6 +1476,7 @@ RX only.</p>
             </td>
             <td><p>The number of received frames from unknown neighbor.
 RX only.</p>
+
 </td>
         </tr><tr id="MacCounters.err_invalid_src_addr">
             <td>20</td>
@@ -1387,6 +1486,7 @@ RX only.</p>
             </td>
             <td><p>The number of received frames whose source address is invalid.
 RX only.</p>
+
 </td>
         </tr><tr id="MacCounters.err_sec">
             <td>21</td>
@@ -1396,6 +1496,7 @@ RX only.</p>
             </td>
             <td><p>The number of received frames with security error.
 RX only.</p>
+
 </td>
         </tr><tr id="MacCounters.err_fcs">
             <td>22</td>
@@ -1405,6 +1506,7 @@ RX only.</p>
             </td>
             <td><p>The number of received frames with FCS error.
 RX only.</p>
+
 </td>
         </tr><tr id="MacCounters.err_cca">
             <td>23</td>
@@ -1414,6 +1516,7 @@ RX only.</p>
             </td>
             <td><p>The number of CCA failures.
 TX only.</p>
+
 </td>
         </tr><tr id="MacCounters.err_abort">
             <td>24</td>
@@ -1423,6 +1526,7 @@ TX only.</p>
             </td>
             <td><p>The number of frame transmission failures due to abort error.
 TX only.</p>
+
 </td>
         </tr><tr id="MacCounters.err_busy_channel">
             <td>25</td>
@@ -1432,6 +1536,7 @@ TX only.</p>
             </td>
             <td><p>The number of frames that were dropped due to a busy channel.
 TX only.</p>
+
 </td>
         </tr><tr id="MacCounters.err_other">
             <td>26</td>
@@ -1440,6 +1545,7 @@ TX only.</p>
                 <code>uint32</code>
             </td>
             <td><p>The number of frames that encountered some other error.</p>
+
 </td>
         </tr></table>
 
@@ -1449,6 +1555,7 @@ TX only.</p>
 *Defined in [fuchsia.lowpan.device/network_scanner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/network_scanner.fidl;l=23)*
 
 <p>Describes the parameters of a network scan.</p>
+
 
 
 <table>
@@ -1461,6 +1568,7 @@ TX only.</p>
             </td>
             <td><p>Subset of channels to scan.</p>
 <p>If unspecified, all channels will be scanned.</p>
+
 </td>
         </tr><tr id="NetworkScanParameters.tx_power_dbm">
             <td>2</td>
@@ -1477,6 +1585,7 @@ the highest available transmit power that is less than
 the specified transmit power. If the desired transmit
 power is lower than the lowest transmit power supported
 by the hardware, then that will be used instead.</p>
+
 </td>
         </tr></table>
 
@@ -1489,6 +1598,7 @@ by the hardware, then that will be used instead.</p>
 <p>Informed by the Thread 1.1.1 Specification, section 5.13.2.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="OnMeshPrefix.subnet">
@@ -1498,6 +1608,7 @@ by the hardware, then that will be used instead.</p>
                 <code><a class='link' href='../fuchsia.lowpan/'>fuchsia.lowpan</a>/<a class='link' href='../fuchsia.lowpan/#Ipv6Subnet'>Ipv6Subnet</a></code>
             </td>
             <td><p>Subnet to advertise for devices to use on the network. Required.</p>
+
 </td>
         </tr><tr id="OnMeshPrefix.default_route_preference">
             <td>2</td>
@@ -1511,6 +1622,7 @@ route should be given relative to other devices offering default
 routes. If not present, no default route is advertised.</p>
 <p>Based on <code>P_default</code> and <code>P_preference</code> from Section 5.13.2 of the
 Thread 1.1.1 Specification.</p>
+
 </td>
         </tr><tr id="OnMeshPrefix.stable">
             <td>3</td>
@@ -1524,6 +1636,7 @@ be <code>false</code>.</p>
 <p>The Thread specification defines <code>MIN_STABLE_LIFETIME</code> as 168 hours.</p>
 <p>Based on <code>P_stable</code> from Section 5.13.2 of the
 Thread 1.1.1 Specification.</p>
+
 </td>
         </tr><tr id="OnMeshPrefix.slaac_preferred">
             <td>4</td>
@@ -1537,6 +1650,7 @@ addresses using this prefix. If not present, assumed to be <code>false</code>.</
 <a href="https://tools.ietf.org/html/rfc4862">RFC4862</a>.</p>
 <p>Based on <code>P_slaac_preferred</code> from Section 5.13.2 of the
 Thread 1.1.1 Specification.</p>
+
 </td>
         </tr><tr id="OnMeshPrefix.slaac_valid">
             <td>5</td>
@@ -1550,6 +1664,7 @@ this prefix. If not present, assumed to be <code>false</code>.</p>
 <a href="https://tools.ietf.org/html/rfc4862">RFC4862</a>.</p>
 <p>Based on <code>P_slaac_valid</code> from Section 5.13.2 of the
 Thread 1.1.1 Specification.</p>
+
 </td>
         </tr></table>
 
@@ -1562,6 +1677,7 @@ Thread 1.1.1 Specification.</p>
 and <code>Driver.GetProtocols()</code>.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Protocols.device">
@@ -1570,49 +1686,56 @@ and <code>Driver.GetProtocols()</code>.</p>
             <td>
                 <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Protocols.device_extra">
             <td>2</td>
             <td><code>device_extra</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#DeviceExtra'>DeviceExtra</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Protocols.device_test">
             <td>3</td>
             <td><code>device_test</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.lowpan.test/'>fuchsia.lowpan.test</a>/<a class='link' href='../fuchsia.lowpan.test/#DeviceTest'>DeviceTest</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Protocols.device_route">
             <td>4</td>
             <td><code>device_route</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#DeviceRoute'>DeviceRoute</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Protocols.device_route_extra">
             <td>5</td>
             <td><code>device_route_extra</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#DeviceRouteExtra'>DeviceRouteExtra</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Protocols.counters">
             <td>6</td>
             <td><code>counters</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#Counters'>Counters</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Protocols.thread_legacy_joining">
             <td>7</td>
             <td><code>thread_legacy_joining</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.lowpan.thread/'>fuchsia.lowpan.thread</a>/<a class='link' href='../fuchsia.lowpan.thread/#LegacyJoining'>LegacyJoining</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1623,23 +1746,27 @@ and <code>Driver.GetProtocols()</code>.</p>
 *Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=80)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Lookup_LookupDevice_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Lookup_LookupDevice_Response'>Lookup_LookupDevice_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Lookup_LookupDevice_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ServiceError'>ServiceError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ProvisioningMonitor_WatchProgress_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ProvisioningMonitor_WatchProgress_Result data-text="ProvisioningMonitor_WatchProgress_Result"}
 *Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl;l=58)*
+
 
 
 <table>
@@ -1648,13 +1775,15 @@ and <code>Driver.GetProtocols()</code>.</p>
             <td>
                 <code><a class='link' href='#ProvisioningMonitor_WatchProgress_Response'>ProvisioningMonitor_WatchProgress_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ProvisioningMonitor_WatchProgress_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ProvisionError'>ProvisionError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ProvisioningProgress [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ProvisioningProgress data-text="ProvisioningProgress"}
@@ -1663,6 +1792,7 @@ and <code>Driver.GetProtocols()</code>.</p>
 <p>Indicates the current status of the form/join operation.</p>
 <p>Returned by <code>ProvisioningMonitor.WatchProgress()</code>.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ProvisioningProgress.progress">
             <td><code>progress</code></td>
@@ -1670,6 +1800,7 @@ and <code>Driver.GetProtocols()</code>.</p>
                 <code>float32</code>
             </td>
             <td><p>Approximate percent complete indication for a user interface.</p>
+
 </td>
         </tr><tr id="ProvisioningProgress.identity">
             <td><code>identity</code></td>
@@ -1677,11 +1808,13 @@ and <code>Driver.GetProtocols()</code>.</p>
                 <code><a class='link' href='../fuchsia.lowpan/'>fuchsia.lowpan</a>/<a class='link' href='../fuchsia.lowpan/#Identity'>Identity</a></code>
             </td>
             <td><p>The final Identity when the operation has completed successfully.</p>
+
 </td>
         </tr></table>
 
 ### Register_RegisterDevice_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Register_RegisterDevice_Result data-text="Register_RegisterDevice_Result"}
 *Defined in [fuchsia.lowpan.device/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=123)*
+
 
 
 <table>
@@ -1690,13 +1823,15 @@ and <code>Driver.GetProtocols()</code>.</p>
             <td>
                 <code><a class='link' href='#Register_RegisterDevice_Response'>Register_RegisterDevice_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Register_RegisterDevice_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ServiceError'>ServiceError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1712,7 +1847,8 @@ and <code>Driver.GetProtocols()</code>.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_LOWPAN_DEVICES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=9">MAX_LOWPAN_DEVICES</a></td>
@@ -1720,7 +1856,8 @@ and <code>Driver.GetProtocols()</code>.</p>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_NETWORK_TYPES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/misc.fidl;l=19">MAX_NETWORK_TYPES</a></td>
@@ -1734,6 +1871,7 @@ device can support.</p>
 and maybe one day a device might support two. Sixteen was chosen because it's
 large enough to account for any failure of imagination, yet small enough to not
 cause system stability issues.</p>
+
 </td>
         </tr>
     <tr id="MAX_ON_MESH_PREFIXES">
@@ -1742,7 +1880,8 @@ cause system stability issues.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_STREAM_SET_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/misc.fidl;l=10">MAX_STREAM_SET_SIZE</a></td>
@@ -1752,6 +1891,7 @@ cause system stability issues.</p>
                 <td><code>uint16</code></td>
             <td><p>The maximum number of items that can be returned at one
 time by a scan stream.</p>
+
 </td>
         </tr>
     
@@ -1767,6 +1907,7 @@ time by a scan stream.</p>
             <td>
                 <code>uint16</code></td>
             <td><p>Type for describing a channel index.</p>
+
 </td>
         </tr><tr id="InterfaceName">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/service.fidl;l=17">InterfaceName</a></td>
@@ -1776,12 +1917,14 @@ time by a scan stream.</p>
 <p>Interface names must satisfy the following regular expression:</p>
 <pre><code> ^[a-z_][-_.+0-9a-z]{1,31}$
 </code></pre>
+
 </td>
         </tr><tr id="JoinerSecret">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/misc.fidl;l=25">JoinerSecret</a></td>
             <td>
                 <code>vector</code>[<code>32</code>]</td>
             <td><p>Used with <code>DeviceExtra.CommissionNetwork()</code>.</p>
+
 </td>
         </tr></table>
 

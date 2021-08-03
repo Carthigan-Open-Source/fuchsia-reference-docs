@@ -5,6 +5,7 @@
 # fuchsia.modular
 
 
+
 ## **PROTOCOLS**
 
 ## Agent {#Agent}
@@ -35,6 +36,7 @@ may exit itself, or is killed by framework after a timeout.</p>
 <li>fuchsia.modular.Lifecycle for how Components get lifecycle events.</li>
 </ul>
 
+
 ### Connect {#Agent.Connect}
 
 <p>Called when some component tries to connect to this agent. <code>requestor_url</code>
@@ -54,6 +56,7 @@ the new module's name, as provided by the parent module. In the case of (1), the
 path is the concatenation of StoryCommand.AddMod/mod_name and
 StoryCommand.AddMod/surface_relation_parent.</p>
 <p>The full path is encoded into <code>requestor_url</code> as escape_colons(module_path).join(':').</p>
+
 
 #### Request {#Agent.Connect_Request}
 <table>
@@ -80,10 +83,12 @@ tell the framework that it is still interested in keeping this Agent running.</p
 <p>The system counts AgentController connections and terminates this Agent if
 the count goes to zero.</p>
 
+
 ## ComponentContext {#ComponentContext}
 *Defined in [fuchsia.modular/component_context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/component_context.fidl;l=11)*
 
 <p>Provided to all component instances in their incoming namespace.</p>
+
 
 ### DeprecatedConnectToAgent {#ComponentContext.DeprecatedConnectToAgent}
 
@@ -92,6 +97,7 @@ to connect to services provided by agents. See
 /docs/concepts/modular/guide/how_to_write_an_agent_cc.md for an example.</p>
 <p>Used to start an agent in the user scope if it isn't already running, and
 connect to it.</p>
+
 
 #### Request {#ComponentContext.DeprecatedConnectToAgent_Request}
 <table>
@@ -131,6 +137,7 @@ specified, and an agent for the <code>request.service_name</code> is not found</
 the agent (either specified or discovered)</li>
 </ul>
 
+
 #### Request {#ComponentContext.DeprecatedConnectToAgentService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -148,12 +155,14 @@ the agent (either specified or discovered)</li>
 
 <p>An interface implemented by applications that wish to terminate gracefully.</p>
 
+
 ### Terminate {#Lifecycle.Terminate}
 
 <p>The client of this application has requested that this application
 terminate gracefully.</p>
 <p>If the application does not terminate itself in a timely manner, the client
 may forcibly terminate the application.</p>
+
 
 #### Request {#Lifecycle.Terminate_Request}
 <table>
@@ -168,11 +177,13 @@ may forcibly terminate the application.</p>
 <p>This interface is exposed to all Module instances in a story. It allows to
 create Link instances and run more Module instances.</p>
 
+
 ### RemoveSelfFromStory {#ModuleContext.RemoveSelfFromStory}
 
 <p>When a module calls [RemoveSelfFromStory()] the framework will stop the
 module and remove it from the story. If there are no more running modules
 in the story the story will be deleted.</p>
+
 
 #### Request {#ModuleContext.RemoveSelfFromStory_Request}
 <table>
@@ -188,11 +199,14 @@ in the story the story will be deleted.</p>
 an ongoing activity to the framework. It is provided to Modules via
 ModuleContext.StartOngoingActivity().</p>
 
+
 ## PuppetMaster {#PuppetMaster}
 *Defined in [fuchsia.modular/puppet_master.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/puppet_master.fidl;l=51)*
 
 
+
 ### ControlStory {#PuppetMaster.ControlStory}
+
 
 
 #### Request {#PuppetMaster.ControlStory_Request}
@@ -215,6 +229,7 @@ ModuleContext.StartOngoingActivity().</p>
 ### DeleteStory {#PuppetMaster.DeleteStory}
 
 
+
 #### Request {#PuppetMaster.DeleteStory_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -232,6 +247,7 @@ ModuleContext.StartOngoingActivity().</p>
     </table>
 
 ### GetStories {#PuppetMaster.GetStories}
+
 
 
 #### Request {#PuppetMaster.GetStories_Request}
@@ -256,9 +272,11 @@ ModuleContext.StartOngoingActivity().</p>
 <p>A capability, typically offered from <code>sessionmgr</code> to select child components,
 allowing them to request the session to be restarted.</p>
 
+
 ### Restart {#SessionRestartController.Restart}
 
 <p>Requests to cleanly terminate and then immediately restart the session.</p>
+
 
 #### Request {#SessionRestartController.Restart_Request}
 <table>
@@ -274,11 +292,13 @@ allowing them to request the session to be restarted.</p>
 sessionmgr to hand to the session shell views of stories, or to notify that
 the view of a story is about to be closed.</p>
 
+
 ### AttachView {#SessionShell.AttachView}
 
 <p>Displays the given story view. The story this view belongs to is
 identified by <code>view_id.story_id</code>.
 DEPRECATED.  For transitional purposes only.</p>
+
 
 #### Request {#SessionShell.AttachView_Request}
 <table>
@@ -298,6 +318,7 @@ DEPRECATED.  For transitional purposes only.</p>
 
 
 ### AttachView2 {#SessionShell.AttachView2}
+
 
 
 #### Request {#SessionShell.AttachView2_Request}
@@ -333,6 +354,7 @@ terminated, or the session shell is stopped because it's replaced by
 another session shell, DetachView() will <em>not</em> be called at all, and the
 shell will rather observe a call to Lifecycle.Terminate().</p>
 
+
 #### Request {#SessionShell.DetachView_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -356,7 +378,9 @@ shell will rather observe a call to Lifecycle.Terminate().</p>
 creator in a way that is more explicit about the services that are
 offered than a generic <code>ServiceProvider</code>.</p>
 
+
 ### GetComponentContext {#SessionShellContext.GetComponentContext}
+
 
 
 #### Request {#SessionShellContext.GetComponentContext_Request}
@@ -374,6 +398,7 @@ offered than a generic <code>ServiceProvider</code>.</p>
 ### GetPresentation {#SessionShellContext.GetPresentation}
 
 
+
 #### Request {#SessionShellContext.GetPresentation_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -387,6 +412,7 @@ offered than a generic <code>ServiceProvider</code>.</p>
 
 
 ### GetStoryProvider {#SessionShellContext.GetStoryProvider}
+
 
 
 #### Request {#SessionShellContext.GetStoryProvider_Request}
@@ -405,6 +431,7 @@ offered than a generic <code>ServiceProvider</code>.</p>
 
 <p>Deprecated: Equivalent to Restart().</p>
 
+
 #### Request {#SessionShellContext.Logout_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -415,6 +442,7 @@ offered than a generic <code>ServiceProvider</code>.</p>
 ### Restart {#SessionShellContext.Restart}
 
 <p>Restarts the session.</p>
+
 
 #### Request {#SessionShellContext.Restart_Request}
 <table>
@@ -431,10 +459,12 @@ story. Created by StoryProvider.</p>
 <p>If <code>StoryController</code> is closed, the <code>StoryState</code> associated with this story
 does not change.</p>
 
+
 ### Annotate {#StoryController.Annotate}
 
 <p>Attach the <code>annotations</code> to the story.</p>
 <p>Existing annotations with the same key will be overwritten.</p>
+
 
 #### Request {#StoryController.Annotate_Request}
 <table>
@@ -461,6 +491,7 @@ does not change.</p>
 
 <p>Gets information associated with the story.</p>
 
+
 #### Request {#StoryController.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -485,6 +516,7 @@ does not change.</p>
 ### GetInfo2 {#StoryController.GetInfo2}
 
 <p>For transition purposes only.</p>
+
 
 #### Request {#StoryController.GetInfo2_Request}
 <table>
@@ -513,6 +545,7 @@ does not change.</p>
 When the story starts, if not yet running, the view of the newly started
 story shell will be passed in a call to SessionShell.AttachView().</p>
 
+
 #### Request {#StoryController.RequestStart_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -526,6 +559,7 @@ story shell will be passed in a call to SessionShell.AttachView().</p>
 requests are pending when this request is issued, the request is queued
 until the Start() requests complete. Before stopping the story, a snapshot
 of the story will be taken and saved. Returns when the story is stopped.</p>
+
 
 #### Request {#StoryController.Stop_Request}
 <table>
@@ -543,6 +577,7 @@ of the story will be taken and saved. Returns when the story is stopped.</p>
 <p>Registers a watcher for changes of the story state.</p>
 <p>Note that stories can stop themselves at any time and it is advisable
 for the holder of a StoryController to provide a watcher.</p>
+
 
 #### Request {#StoryController.Watch_Request}
 <table>
@@ -564,11 +599,13 @@ operate on stories for the user.</p>
 <p>Closing a <code>StoryProvider</code> connection has no effect on the state of the
 framework.</p>
 
+
 ### GetController {#StoryProvider.GetController}
 
 <p>Obtains a controller for a previously created story identified by its story
 ID. Obtaining the controller doesn't run it yet. If the story doesn't
 exist, the interface request is closed.</p>
+
 
 #### Request {#StoryProvider.GetController_Request}
 <table>
@@ -592,6 +629,7 @@ exist, the interface request is closed.</p>
 <p>Returns a list of existing stories. If <code>watcher</code> is provided, the client will
 be notified of story changes (new stories, deleted stories, runtime
 state changes).</p>
+
 
 #### Request {#StoryProvider.GetStories_Request}
 <table>
@@ -617,6 +655,7 @@ state changes).</p>
 ### GetStories2 {#StoryProvider.GetStories2}
 
 <p>For transition purposes only.</p>
+
 
 #### Request {#StoryProvider.GetStories2_Request}
 <table>
@@ -644,6 +683,7 @@ state changes).</p>
 <p>Requests detailed information about the given story. If the story doesn't
 exist, returns null.</p>
 
+
 #### Request {#StoryProvider.GetStoryInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -668,6 +708,7 @@ exist, returns null.</p>
 ### GetStoryInfo2 {#StoryProvider.GetStoryInfo2}
 
 <p>For transition purposes only.</p>
+
 
 #### Request {#StoryProvider.GetStoryInfo2_Request}
 <table>
@@ -695,6 +736,7 @@ exist, returns null.</p>
 <p>Registers a watcher for changes in the story collection.
 DEPRECATED: In favor of GetStories().</p>
 
+
 #### Request {#StoryProvider.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -711,6 +753,7 @@ DEPRECATED: In favor of GetStories().</p>
 *Defined in [fuchsia.modular/story_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/story_provider.fidl;l=62)*
 
 <p>Implemented by clients of StoryProvider.</p>
+
 
 ### OnChange {#StoryProviderWatcher.OnChange}
 
@@ -733,6 +776,7 @@ current device.</p>
 on this device and was not yet started on the current device. It's RUNNING
 when the story is started on the current device.</p>
 <p><code>story_visibility_state</code> is deprecated and will always have a value of DEFAULT.</p>
+
 
 #### Request {#StoryProviderWatcher.OnChange_Request}
 <table>
@@ -759,6 +803,7 @@ when the story is started on the current device.</p>
 ### OnChange2 {#StoryProviderWatcher.OnChange2}
 
 <p>For transition purposes only.</p>
+
 
 #### Request {#StoryProviderWatcher.OnChange2_Request}
 <table>
@@ -789,6 +834,7 @@ have originated on this or on another device.</p>
 <p>If the story is running on this device at the time it is deleted,
 OnChange() will not be called first.</p>
 
+
 #### Request {#StoryProviderWatcher.OnDelete_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -805,12 +851,14 @@ OnChange() will not be called first.</p>
 *Defined in [fuchsia.modular/puppet_master.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/puppet_master.fidl;l=81)*
 
 
+
 ### Annotate {#StoryPuppetMaster.Annotate}
 
 <p>Attach the <code>annotations</code> to the story. If the story does not yet exist,
 it will be created.</p>
 <p>Existing annotations with the same key will be overwritten, or
 deleted if new value is null.</p>
+
 
 #### Request {#StoryPuppetMaster.Annotate_Request}
 <table>
@@ -836,6 +884,7 @@ deleted if new value is null.</p>
 ### Enqueue {#StoryPuppetMaster.Enqueue}
 
 
+
 #### Request {#StoryPuppetMaster.Enqueue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -849,6 +898,7 @@ deleted if new value is null.</p>
 
 
 ### Execute {#StoryPuppetMaster.Execute}
+
 
 
 #### Request {#StoryPuppetMaster.Execute_Request}
@@ -874,6 +924,7 @@ deleted if new value is null.</p>
 first call, and on subsequent calls returns the full set of
 annotations once they are updated.</p>
 <p>Returns AnnotationError.NOT_FOUND if the story does not exist.</p>
+
 
 #### Request {#StoryPuppetMaster.WatchAnnotations_Request}
 <table>
@@ -903,6 +954,7 @@ shell may be implemented as a flutter component.</p>
 <p>Teardown may occur via the session shell calling StoryController.Stop(), the
 sessionmgr being terminated, or by the system shutting down.</p>
 
+
 ### AddSurface {#StoryShell.AddSurface}
 
 <p>Adds a new Surface and its corresponding view to be displayed by the
@@ -911,6 +963,7 @@ to layout will be added later. Also, interface to influence life cycle and
 focus is obviously missing.
 <code>view_connection</code> the new view and the associated Surface ID.
 <code>surface_info</code> metadata relating to the Surface.</p>
+
 
 #### Request {#StoryShell.AddSurface_Request}
 <table>
@@ -933,6 +986,7 @@ focus is obviously missing.
 
 <p>DEPRECATED.  For transition purposes only.</p>
 
+
 #### Request {#StoryShell.AddSurface2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -953,6 +1007,7 @@ focus is obviously missing.
 ### AddSurface3 {#StoryShell.AddSurface3}
 
 <p>For transition purposes only.</p>
+
 
 #### Request {#StoryShell.AddSurface3_Request}
 <table>
@@ -975,6 +1030,7 @@ focus is obviously missing.
 
 <p>Defocuses the surface with surface_id, dismissing it to the background.</p>
 
+
 #### Request {#StoryShell.DefocusSurface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -995,6 +1051,7 @@ focus is obviously missing.
 
 <p>Focuses the surface with surface_id, bringing it to the foreground.</p>
 
+
 #### Request {#StoryShell.FocusSurface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1008,6 +1065,7 @@ focus is obviously missing.
 
 
 ### Initialize {#StoryShell.Initialize}
+
 
 
 #### Request {#StoryShell.Initialize_Request}
@@ -1031,6 +1089,7 @@ EXPERIMENTAL</p>
 
 
 
+
 #### Response {#StoryShell.OnSurfaceFocused_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1047,6 +1106,7 @@ EXPERIMENTAL</p>
 final. The Surface is removed from the graph. If necessary, the
 associated Surface is defocused. There is no expectation that
 DefocusSurface is called before this.</p>
+
 
 #### Request {#StoryShell.RemoveSurface_Request}
 <table>
@@ -1070,6 +1130,7 @@ This includes the <code>view_holder_token</code> inside the connection.</p>
 <p>E.g called when an intent resolves to a module that is known by the
 caller to already be running, to update associated metadata.</p>
 
+
 #### Request {#StoryShell.UpdateSurface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1091,6 +1152,7 @@ caller to already be running, to update associated metadata.</p>
 
 <p>DEPRECATED.  For transition purposes only.</p>
 
+
 #### Request {#StoryShell.UpdateSurface2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1111,6 +1173,7 @@ caller to already be running, to update associated metadata.</p>
 ### UpdateSurface3 {#StoryShell.UpdateSurface3}
 
 <p>For transition purposes only.</p>
+
 
 #### Request {#StoryShell.UpdateSurface3_Request}
 <table>
@@ -1134,6 +1197,7 @@ caller to already be running, to update associated metadata.</p>
 
 <p>The story shell receives this protocol upon initialization.</p>
 
+
 ## StoryShellFactory {#StoryShellFactory}
 *Defined in [fuchsia.modular/story_shell_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/story_shell_factory.fidl;l=10)*
 
@@ -1141,9 +1205,11 @@ caller to already be running, to update associated metadata.</p>
 This is intended to be implemented by session shells that want to implement
 StoryShell functionality themselves.</p>
 
+
 ### AttachStory {#StoryShellFactory.AttachStory}
 
 <p>Requests a StoryShell for the story with the given <code>story_id</code>.</p>
+
 
 #### Request {#StoryShellFactory.AttachStory_Request}
 <table>
@@ -1167,6 +1233,7 @@ StoryShell functionality themselves.</p>
 <p>Instructs the session shell to teardown the story shell with the given <code>story_id</code>.
 This will be called before the story is stopped.</p>
 
+
 #### Request {#StoryShellFactory.DetachStory_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1188,9 +1255,11 @@ This will be called before the story is stopped.</p>
 
 <p>Implemented by the client calling StoryController.Watch().</p>
 
+
 ### OnModuleAdded {#StoryWatcher.OnModuleAdded}
 
 <p>DEPRECATED</p>
+
 
 #### Request {#StoryWatcher.OnModuleAdded_Request}
 <table>
@@ -1208,6 +1277,7 @@ This will be called before the story is stopped.</p>
 
 <p>DEPRECATED</p>
 
+
 #### Request {#StoryWatcher.OnModuleFocused_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -1224,6 +1294,7 @@ This will be called before the story is stopped.</p>
 
 <p>Called with the current state right after registration, and subsequently
 when the state changes.</p>
+
 
 #### Request {#StoryWatcher.OnStateChange_Request}
 <table>
@@ -1248,6 +1319,7 @@ when the state changes.</p>
 <code>mod_name</code> already exists in the story, the mod is updated.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddMod.mod_name">
             <td><code>mod_name</code></td>
@@ -1261,6 +1333,7 @@ inside the framework, they are vector<a href="string:MAX">string:MAX</a>:MAX her
 <p>Clients should treat the full vector as a single opaque value.</p>
 <p>Clients should provide <code>mod_name_transitional</code> instead.
 If both are provided, <code>mod_name</code> is ignored.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="AddMod.mod_name_transitional">
@@ -1271,6 +1344,7 @@ If both are provided, <code>mod_name</code> is ignored.</p>
             <td><p>The name of the mod within the story. This should be used instead of
 <code>mod_name</code>. If provided, it is equivalent to passing <code>mod_name</code> with
 a single item. If both are provided, <code>mod_name</code> is ignored.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="AddMod.intent">
@@ -1278,7 +1352,8 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
             <td>
                 <code><a class='link' href='#Intent'>Intent</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AddMod.surface_relation">
             <td><code>surface_relation</code></td>
@@ -1287,6 +1362,7 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
             </td>
             <td><p><code>surface_relation</code> defines the visual relationship between this mod and the
 mod at <code>surface_parent_mod_name</code>.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="AddMod.surface_parent_mod_name">
@@ -1294,7 +1370,8 @@ mod at <code>surface_parent_mod_name</code>.</p>
             <td>
                 <code>vector&lt;string&gt;?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1305,6 +1382,7 @@ mod at <code>surface_parent_mod_name</code>.</p>
 <p>A user-defined annotation for a story or module.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Annotation.key">
             <td><code>key</code></td>
@@ -1312,6 +1390,7 @@ mod at <code>surface_parent_mod_name</code>.</p>
                 <code><a class='link' href='#AnnotationKey'>AnnotationKey</a></code>
             </td>
             <td><p>An identfier for this annotation.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Annotation.value">
@@ -1320,6 +1399,7 @@ mod at <code>surface_parent_mod_name</code>.</p>
                 <code><a class='link' href='#AnnotationValue'>AnnotationValue</a>?</code>
             </td>
             <td><p>The contents of this annotation.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1330,27 +1410,31 @@ mod at <code>surface_parent_mod_name</code>.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExecuteResult.status">
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#ExecuteStatus'>ExecuteStatus</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ExecuteResult.story_id">
             <td><code>story_id</code></td>
             <td>
                 <code>string?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ExecuteResult.error_message">
             <td><code>error_message</code></td>
             <td>
                 <code>string?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1362,6 +1446,7 @@ mod at <code>surface_parent_mod_name</code>.</p>
 in Fuchsia. For details please see docs/intent.md.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Intent.action">
             <td><code>action</code></td>
@@ -1370,6 +1455,7 @@ in Fuchsia. For details please see docs/intent.md.</p>
             </td>
             <td><p>The name of the action represented by this Intent.</p>
 <p>This is nullable for backwards compatibility.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Intent.handler">
@@ -1379,6 +1465,7 @@ in Fuchsia. For details please see docs/intent.md.</p>
             </td>
             <td><p>An explicit handler for the Intent. Specified as the component URL of the
 module.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Intent.parameters">
@@ -1387,6 +1474,7 @@ module.</p>
                 <code>vector&lt;<a class='link' href='#IntentParameter'>IntentParameter</a>&gt;?</code>
             </td>
             <td><p>NON-FUNCTIONAL: <code>parameters</code> is no longer supported but must remain for ABI compatibility.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1398,6 +1486,7 @@ module.</p>
 <p>This struct is used to describe an intent that a module is able to handle.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IntentFilter.action">
             <td><code>action</code></td>
@@ -1405,6 +1494,7 @@ module.</p>
                 <code>string</code>
             </td>
             <td><p>The action this module is able to handle.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="IntentFilter.parameter_constraints">
@@ -1414,6 +1504,7 @@ module.</p>
             </td>
             <td><p>Includes the name and types of entities for the parameters required to
 execute specified [action].</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="IntentFilter.action_display">
@@ -1422,6 +1513,7 @@ execute specified [action].</p>
                 <code><a class='link' href='#ActionDisplay'>ActionDisplay</a></code>
             </td>
             <td><p>Defines presentation properties for suggestions of this action.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1435,6 +1527,7 @@ A struct representing a parameter that is passed to the handler of an Intent's
 Action.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IntentParameter.name">
             <td><code>name</code></td>
@@ -1443,6 +1536,7 @@ Action.</p>
             </td>
             <td><p>The name of the parameter. The handler (i.e. selected mod) will be provided
 with the data for this parameter under a link called <code>name</code>.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="IntentParameter.data">
@@ -1451,6 +1545,7 @@ with the data for this parameter under a link called <code>name</code>.</p>
                 <code><a class='link' href='#IntentParameterData'>IntentParameterData</a></code>
             </td>
             <td><p>The data that will be passed to the intent handler.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1460,6 +1555,7 @@ with the data for this parameter under a link called <code>name</code>.</p>
 *Defined in [fuchsia.modular/module_manifest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/module_manifest.fidl;l=7)*
 
 <p>Metadata that define the runtime properties of a Module.</p>
+
 
 
 <table>
@@ -1472,6 +1568,7 @@ with the data for this parameter under a link called <code>name</code>.</p>
 file can be found.
 TODO(fxbug.dev/16039): Extract a module's URL from its cmx manifest instead of
 here.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ModuleManifest.suggestion_headline">
@@ -1481,6 +1578,7 @@ here.</p>
             </td>
             <td><p>A human-readable string:MAX that can be used when suggesting this Module.
 DEPRECATED.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ModuleManifest.intent_filters">
@@ -1489,6 +1587,7 @@ DEPRECATED.</p>
                 <code>vector&lt;<a class='link' href='#IntentFilter'>IntentFilter</a>&gt;?</code>
             </td>
             <td><p>A list of intents that this module is able to handle.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ModuleManifest.composition_pattern">
@@ -1497,6 +1596,7 @@ DEPRECATED.</p>
                 <code>string?</code>
             </td>
             <td><p>Identifies the pattern with which to compose this module with others.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ModuleManifest.placeholder_color">
@@ -1505,6 +1605,7 @@ DEPRECATED.</p>
                 <code>string?</code>
             </td>
             <td><p>Defines the color of the placeholder widget used while the module loads.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1515,13 +1616,15 @@ DEPRECATED.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ParameterConstraint.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ParameterConstraint.type">
             <td><code>type</code></td>
@@ -1529,6 +1632,7 @@ DEPRECATED.</p>
                 <code>string</code>
             </td>
             <td><p>The entity type that is valid for this parameter.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1540,6 +1644,7 @@ DEPRECATED.</p>
 <p>Removes the mod under <code>mod_name</code> from the story.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoveMod.mod_name">
             <td><code>mod_name</code></td>
@@ -1549,6 +1654,7 @@ DEPRECATED.</p>
             <td><p>The name of the mod within the story.</p>
 <p>Clients should provide <code>mod_name_transitional</code> instead.
 If both are provided, <code>mod_name</code> is ignored.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="RemoveMod.mod_name_transitional">
@@ -1559,6 +1665,7 @@ If both are provided, <code>mod_name</code> is ignored.</p>
             <td><p>The name of the mod within the story. This should be used instead of
 <code>mod_name</code>. If provided, it is equivalent to passing <code>mod_name</code> with
 a single item. If both are provided, <code>mod_name</code> is ignored.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1566,6 +1673,7 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 
 ### StoryController_Annotate_Response  {#StoryController_Annotate_Response data-text="StoryController_Annotate_Response"}
 *Defined in [fuchsia.modular/story_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/story_controller.fidl;l=49)*
+
 
 
 
@@ -1579,6 +1687,7 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 <p>Information about a story as provided to the SessionShell.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StoryInfo.url">
             <td><code>url</code></td>
@@ -1587,6 +1696,7 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
             </td>
             <td><p>URL of the first module run in this story. This module is free to
 run more modules in the story. Used for display purposes only.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="StoryInfo.id">
@@ -1595,6 +1705,7 @@ run more modules in the story. Used for display purposes only.</p>
                 <code>string</code>
             </td>
             <td><p>The ID of the Story, used to reference it in method arguments.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="StoryInfo.last_focus_time">
@@ -1605,6 +1716,7 @@ run more modules in the story. Used for display purposes only.</p>
             <td><p>Wallclock time when the story was last focused. A UTC time in
 nanoseconds since UNIX epoch (1970-01-01 00:00).</p>
 <p>A value of zero means the story has never been focused.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="StoryInfo.extra">
@@ -1614,6 +1726,7 @@ nanoseconds since UNIX epoch (1970-01-01 00:00).</p>
             </td>
             <td><p>Data the SessionShell wants to keep associated with this Story, like
 title, a color, or a display rank.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1624,26 +1737,30 @@ title, a color, or a display rank.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StoryInfoExtraEntry.key">
             <td><code>key</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StoryInfoExtraEntry.value">
             <td><code>value</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### StoryOptions  {#StoryOptions data-text="StoryOptions"}
 *Defined in [fuchsia.modular/story_options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/story_options.fidl;l=6)*
+
 
 
 
@@ -1655,6 +1772,7 @@ title, a color, or a display rank.</p>
             </td>
             <td><p>Whether or not the story will be hidden on a call to
 StoryProvider#GetStories.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1662,6 +1780,7 @@ StoryProvider#GetStories.</p>
 
 ### StoryPuppetMaster_Annotate_Response  {#StoryPuppetMaster_Annotate_Response data-text="StoryPuppetMaster_Annotate_Response"}
 *Defined in [fuchsia.modular/puppet_master.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/puppet_master.fidl;l=107)*
+
 
 
 
@@ -1674,13 +1793,15 @@ StoryProvider#GetStories.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StoryPuppetMaster_WatchAnnotations_Response.annotations">
             <td><code>annotations</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[100]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1691,6 +1812,7 @@ StoryProvider#GetStories.</p>
 <p>Contains metadata for a Surface.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SurfaceInfo.parent_id">
             <td><code>parent_id</code></td>
@@ -1698,6 +1820,7 @@ StoryProvider#GetStories.</p>
                 <code>string</code>
             </td>
             <td><p>ID of the view that is parent of this Surface.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SurfaceInfo.surface_relation">
@@ -1707,6 +1830,7 @@ StoryProvider#GetStories.</p>
             </td>
             <td><p>The relationship between the parent Surface and this new Surface. Used
 for layout optimization.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SurfaceInfo.module_manifest">
@@ -1715,6 +1839,7 @@ for layout optimization.</p>
                 <code><a class='link' href='#ModuleManifest'>ModuleManifest</a>?</code>
             </td>
             <td><p>Information about the module populates the view.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SurfaceInfo.module_source">
@@ -1724,6 +1849,7 @@ for layout optimization.</p>
             </td>
             <td><p>How the Surface was generated. By an action internal to the story or by
 an external action.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1736,6 +1862,7 @@ an external action.</p>
 Provides information to the StoryShell for layout optimization.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SurfaceRelation.arrangement">
             <td><code>arrangement</code></td>
@@ -1743,6 +1870,7 @@ Provides information to the StoryShell for layout optimization.</p>
                 <code><a class='link' href='#SurfaceArrangement'>SurfaceArrangement</a></code>
             </td>
             <td><p>Advice on arranging these surfaces on the screen together.</p>
+
 </td>
             <td><a class='link' href='#SurfaceArrangement.NONE'>SurfaceArrangement.NONE</a></td>
         </tr><tr id="SurfaceRelation.dependency">
@@ -1751,6 +1879,7 @@ Provides information to the StoryShell for layout optimization.</p>
                 <code><a class='link' href='#SurfaceDependency'>SurfaceDependency</a></code>
             </td>
             <td><p>Advice for dismissal of surfaces to be linked.</p>
+
 </td>
             <td><a class='link' href='#SurfaceDependency.NONE'>SurfaceDependency.NONE</a></td>
         </tr><tr id="SurfaceRelation.emphasis">
@@ -1760,6 +1889,7 @@ Provides information to the StoryShell for layout optimization.</p>
             </td>
             <td><p>Relative emphasis of the child surface, relative to the parent.
 Influences relative areas of surfaces on screen.</p>
+
 </td>
             <td>1</td>
         </tr>
@@ -1771,6 +1901,7 @@ Influences relative areas of surfaces on screen.</p>
 <p>A pair mapping a surface ID to a view (via <code>view_holder_token</code>).</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewConnection.surface_id">
             <td><code>surface_id</code></td>
@@ -1778,6 +1909,7 @@ Influences relative areas of surfaces on screen.</p>
                 <code>string</code>
             </td>
             <td><p>The ID for the surface</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ViewConnection.view_holder_token">
@@ -1786,6 +1918,7 @@ Influences relative areas of surfaces on screen.</p>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewHolderToken'>ViewHolderToken</a></code>
             </td>
             <td><p>Token for embedding the new view corresponding to the surface.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1797,6 +1930,7 @@ Influences relative areas of surfaces on screen.</p>
 <p>DEPRECATED, for transition purposes only.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewConnection2.surface_id">
             <td><code>surface_id</code></td>
@@ -1804,6 +1938,7 @@ Influences relative areas of surfaces on screen.</p>
                 <code>string</code>
             </td>
             <td><p>The ID for the surface</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ViewConnection2.view_holder_token">
@@ -1812,6 +1947,7 @@ Influences relative areas of surfaces on screen.</p>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewHolderToken'>ViewHolderToken</a></code>
             </td>
             <td><p>Token for embedding the new view corresponding to the surface.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1827,13 +1963,15 @@ identification of the same story across interfaces.</p>
 the identifier without changing the <code>SessionShell</code> API itself.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewIdentifier.story_id">
             <td><code>story_id</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1850,18 +1988,21 @@ Type: <code>uint32</code>
 <p>Error returned from calls to Annotate().</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AnnotationError.VALUE_TOO_BIG">
             <td><code>VALUE_TOO_BIG</code></td>
             <td><code>1</code></td>
             <td><p>The <code>AnnotationValue.buffer</code> size exceeds the maximum length,
 <code>MAX_ANNOTATION_VALUE_BUFFER_LENGTH_BYTES</code>.</p>
+
 </td>
         </tr><tr id="AnnotationError.TOO_MANY_ANNOTATIONS">
             <td><code>TOO_MANY_ANNOTATIONS</code></td>
             <td><code>2</code></td>
             <td><p>The total number of annotations on the story or module being annotated
 exceeds <code>MAX_ANNOTATIONS_PER_STORY</code> or <code>MAX_ANNOTATIONS_PER_MODULE</code>.</p>
+
 </td>
         </tr><tr id="AnnotationError.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
@@ -1870,6 +2011,7 @@ exceeds <code>MAX_ANNOTATIONS_PER_STORY</code> or <code>MAX_ANNOTATIONS_PER_MODU
 by, for example, waiting, or creating the missing resource automatically.
 This error may be returned by StoryPuppetMaster.AnnotateModule(), which
 can wait for a missing Module, but requires the Module's Story exist.</p>
+
 </td>
         </tr></table>
 
@@ -1880,11 +2022,13 @@ Type: <code>int32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConfigureStoryError.ERR_STORY_ALREADY_CREATED">
             <td><code>ERR_STORY_ALREADY_CREATED</code></td>
             <td><code>1</code></td>
             <td><p>The story cannot be (re)configured because it was already created.</p>
+
 </td>
         </tr></table>
 
@@ -1895,41 +2039,50 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ExecuteStatus.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExecuteStatus.INVALID_COMMAND">
             <td><code>INVALID_COMMAND</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExecuteStatus.INVALID_STORY_ID">
             <td><code>INVALID_STORY_ID</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExecuteStatus.STORY_MUST_HAVE_MODS">
             <td><code>STORY_MUST_HAVE_MODS</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExecuteStatus.INVALID_MOD">
             <td><code>INVALID_MOD</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExecuteStatus.NO_MODULES_FOUND">
             <td><code>NO_MODULES_FOUND</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExecuteStatus.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>6</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ModuleSource [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ModuleSource}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.modular/module_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/module_data.fidl;l=60)*
+
 
 
 
@@ -1940,12 +2093,14 @@ Type: <code>uint32</code>
             <td><p>Module that was added to the story from within the story by another
 module using ModuleContext.AddModuleToStory() or
 ModuleContext.EmbedModule().</p>
+
 </td>
         </tr><tr id="ModuleSource.EXTERNAL">
             <td><code>EXTERNAL</code></td>
             <td><code>1</code></td>
             <td><p>Module that was added to the story from outside the story using
 PuppetMaster.</p>
+
 </td>
         </tr></table>
 
@@ -1969,23 +2124,27 @@ them) are:</p>
 RUNNING  -&gt; ERROR       application exits</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ModuleState.RUNNING">
             <td><code>RUNNING</code></td>
             <td><code>2</code></td>
             <td><p>Module instance was created.</p>
+
 </td>
         </tr><tr id="ModuleState.STOPPED">
             <td><code>STOPPED</code></td>
             <td><code>4</code></td>
             <td><p>Module instance is stopped after Module.Stop(). No further transitions are
 to be expected.</p>
+
 </td>
         </tr><tr id="ModuleState.ERROR">
             <td><code>ERROR</code></td>
             <td><code>5</code></td>
             <td><p>Connection to the Module instance was closed without Stop() request. No
 further transitions are to be expected.</p>
+
 </td>
         </tr></table>
 
@@ -1996,19 +2155,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OngoingActivityType.UNSPECIFIED">
             <td><code>UNSPECIFIED</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="OngoingActivityType.VIDEO">
             <td><code>VIDEO</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="OngoingActivityType.AUDIO">
             <td><code>AUDIO</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### StoryState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StoryState}
@@ -2025,23 +2188,27 @@ RUNNING  -&gt; STOPPING
 STOPPING -&gt; STOPPED</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StoryState.RUNNING">
             <td><code>RUNNING</code></td>
             <td><code>1</code></td>
             <td><p>Story was started using StoryController.Start().</p>
+
 </td>
         </tr><tr id="StoryState.STOPPING">
             <td><code>STOPPING</code></td>
             <td><code>2</code></td>
             <td><p>Story is in the middle of stopping after StoryController.Stop() was
 called.</p>
+
 </td>
         </tr><tr id="StoryState.STOPPED">
             <td><code>STOPPED</code></td>
             <td><code>3</code></td>
             <td><p>Story was not yet run, or Story was stopped after StoryController.Stop()
 was called.</p>
+
 </td>
         </tr></table>
 
@@ -2052,15 +2219,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StoryVisibilityState.DEFAULT">
             <td><code>DEFAULT</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StoryVisibilityState.IMMERSIVE">
             <td><code>IMMERSIVE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### StoryVisualState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StoryVisualState}
@@ -2071,19 +2241,23 @@ Type: <code>uint32</code>
 <p>Defines the visual state of the Story shell.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StoryVisualState.MINIMIZED">
             <td><code>MINIMIZED</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StoryVisualState.MAXIMIZED">
             <td><code>MAXIMIZED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StoryVisualState.MAXIMIZED_OVERLAYED">
             <td><code>MAXIMIZED_OVERLAYED</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SurfaceArrangement [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SurfaceArrangement}
@@ -2094,16 +2268,19 @@ Type: <code>uint32</code>
 <p>Expresses arrangement type.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SurfaceArrangement.NONE">
             <td><code>NONE</code></td>
             <td><code>0</code></td>
             <td><p>No arrangement specified.</p>
+
 </td>
         </tr><tr id="SurfaceArrangement.COPRESENT">
             <td><code>COPRESENT</code></td>
             <td><code>1</code></td>
             <td><p>Desire to present simultaneously.</p>
+
 </td>
         </tr><tr id="SurfaceArrangement.SEQUENTIAL">
             <td><code>SEQUENTIAL</code></td>
@@ -2111,12 +2288,14 @@ Type: <code>uint32</code>
             <td><p>The parent prefers to not be presented simultaneously with its child.
 (The child may still become part of a simultaneous presentation depending
 on the relationships between it and subsequently added surfaces).</p>
+
 </td>
         </tr><tr id="SurfaceArrangement.ONTOP">
             <td><code>ONTOP</code></td>
             <td><code>3</code></td>
             <td><p>Place this surface on top of and obscuring the parent surface. This is a
 complete replacement, not a modal or inset presentation.</p>
+
 </td>
         </tr></table>
 
@@ -2128,17 +2307,20 @@ Type: <code>uint32</code>
 <p>Links surface dismissal.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SurfaceDependency.NONE">
             <td><code>NONE</code></td>
             <td><code>0</code></td>
             <td><p>No dependency specified.</p>
+
 </td>
         </tr><tr id="SurfaceDependency.DEPENDENT">
             <td><code>DEPENDENT</code></td>
             <td><code>1</code></td>
             <td><p>Child is dependent on parent.
 If parent is dismissed, child is dismissed as well.</p>
+
 </td>
         </tr></table>
 
@@ -2154,6 +2336,7 @@ If parent is dismissed, child is dismissed as well.</p>
 <p>Defines how a suggestion of an action will be presented.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ActionDisplay.display_info">
@@ -2165,6 +2348,7 @@ If parent is dismissed, child is dismissed as well.</p>
             <td><p>Defines presentation fields for a suggestion. The string:MAX fields might be
 templated and will be filled from data in <code>parameter_mapping</code>.
 For example: &quot;Listen to $artistName&quot;</p>
+
 </td>
         </tr><tr id="ActionDisplay.parameter_mapping">
             <td>2</td>
@@ -2176,6 +2360,7 @@ For example: &quot;Listen to $artistName&quot;</p>
 In the example above, we would map name=artistName to the intent field
 artist.name where artist is the intent parameter name and name a field
 of it.</p>
+
 </td>
         </tr></table>
 
@@ -2187,6 +2372,7 @@ of it.</p>
 <p>Used by ComponentContext.ConnectToAgentService</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="AgentServiceRequest.service_name">
@@ -2196,6 +2382,7 @@ of it.</p>
                 <code>string</code>
             </td>
             <td><p>The name of the requested service.</p>
+
 </td>
         </tr><tr id="AgentServiceRequest.channel">
             <td>2</td>
@@ -2204,6 +2391,7 @@ of it.</p>
                 <code>handle&lt;channel&gt;</code>
             </td>
             <td><p>The channel that will be used to communicate with the requested service.</p>
+
 </td>
         </tr><tr id="AgentServiceRequest.handler">
             <td>3</td>
@@ -2214,6 +2402,7 @@ of it.</p>
             <td><p>The component URL of the Agent that is to provide the specified service.
 If no handler is specified, the framework will perform resolution to
 find an appropriate handler.</p>
+
 </td>
         </tr><tr id="AgentServiceRequest.agent_controller">
             <td>4</td>
@@ -2223,6 +2412,7 @@ find an appropriate handler.</p>
             </td>
             <td><p>The AgentController handle is optional. If provided, the channel
 will be kept open until the agent providing <code>service_name</code> is terminated.</p>
+
 </td>
         </tr></table>
 
@@ -2234,6 +2424,7 @@ will be kept open until the agent providing <code>service_name</code> is termina
 <p>Presentation information about the suggestion.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="DisplayInfo.title">
@@ -2243,6 +2434,7 @@ will be kept open until the agent providing <code>service_name</code> is termina
                 <code>string</code>
             </td>
             <td><p>The title of the suggestion.</p>
+
 </td>
         </tr><tr id="DisplayInfo.subtitle">
             <td>2</td>
@@ -2251,6 +2443,7 @@ will be kept open until the agent providing <code>service_name</code> is termina
                 <code>string</code>
             </td>
             <td><p>A subtitle for the suggestion.</p>
+
 </td>
         </tr><tr id="DisplayInfo.icon">
             <td>3</td>
@@ -2259,6 +2452,7 @@ will be kept open until the agent providing <code>service_name</code> is termina
                 <code>string</code>
             </td>
             <td><p>A url from which to fetch the icon of the suggestion.</p>
+
 </td>
         </tr></table>
 
@@ -2270,6 +2464,7 @@ will be kept open until the agent providing <code>service_name</code> is termina
 <p>Information about a Module instance in a story.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ModuleData.module_url">
@@ -2279,6 +2474,7 @@ will be kept open until the agent providing <code>service_name</code> is termina
                 <code>string</code>
             </td>
             <td><p>The URL of the Module binary.</p>
+
 </td>
         </tr><tr id="ModuleData.module_path">
             <td>2</td>
@@ -2289,6 +2485,7 @@ will be kept open until the agent providing <code>service_name</code> is termina
             <td><p>The named path leading up to this Module instance. The last name in this
 array is the name by which the Module was started by the parent Module
 instance calling StartModule().</p>
+
 </td>
         </tr><tr id="ModuleData.">
             <td>3</td>
@@ -2296,7 +2493,8 @@ instance calling StartModule().</p>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ModuleData.module_source">
             <td>4</td>
             <td><code>module_source</code></td>
@@ -2306,6 +2504,7 @@ instance calling StartModule().</p>
             <td><p>The way in which this Module instance was first started in the story,
 either by request from another Module instance (INTERNAL) or by request
 from outside the story (i.e. by suggestion from an agent - EXTERNAL).</p>
+
 </td>
         </tr><tr id="ModuleData.surface_relation">
             <td>5</td>
@@ -2317,6 +2516,7 @@ from outside the story (i.e. by suggestion from an agent - EXTERNAL).</p>
 The same is used when re-inflating the Module instance when the story is
 resumed. A SurfaceRelation value of null represents an embedded Module
 instance (started by EmbedModule()) that is not managed by the story shell.</p>
+
 </td>
         </tr><tr id="ModuleData.module_deleted">
             <td>6</td>
@@ -2326,6 +2526,7 @@ instance (started by EmbedModule()) that is not managed by the story shell.</p>
             </td>
             <td><p>True if this module was removed from its story either through
 ModuleController.Stop() or ModuleContext.RemoveSelfFromStory().</p>
+
 </td>
         </tr><tr id="ModuleData.intent">
             <td>7</td>
@@ -2339,6 +2540,7 @@ the initial module of a story. For those the field may be null.</p>
 <p>TODO(thatguy,mesch): This field should now always be set, so make it
 required once the framework is cleaned up enough to guarantee this
 statement.</p>
+
 </td>
         </tr><tr id="ModuleData.is_embedded">
             <td>8</td>
@@ -2349,6 +2551,7 @@ statement.</p>
             <td><p>If true, this module was started by a parent module using
 ModuleContext.EmbedModule(), and its view is not managed by the
 StoryShell.</p>
+
 </td>
         </tr><tr id="ModuleData.annotations">
             <td>9</td>
@@ -2358,6 +2561,7 @@ StoryShell.</p>
             </td>
             <td><p>Collection of user-defined key-value attributes that describe this surface (module).</p>
 <p>The <code>Annotation.value</code> field of each <code>Annotation</code> is always set.</p>
+
 </td>
         </tr><tr id="ModuleData.additional_services">
             <td>10</td>
@@ -2367,6 +2571,7 @@ StoryShell.</p>
             </td>
             <td><p>Services passed to the module.</p>
 <p>This is only set for modules that represent elements.</p>
+
 </td>
         </tr></table>
 
@@ -2378,6 +2583,7 @@ StoryShell.</p>
 <p>Defines pairs that will be replaced in the DisplayInfo.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ParameterMapping.name">
@@ -2387,6 +2593,7 @@ StoryShell.</p>
                 <code>string</code>
             </td>
             <td><p>The name of the variable to be replaced in the template.</p>
+
 </td>
         </tr><tr id="ParameterMapping.parameter_property">
             <td>2</td>
@@ -2398,6 +2605,7 @@ StoryShell.</p>
 <code>PARAMETER_PROPERTY</code> = string:MAX | string:MAX . <code>PARAMETER_PROPERTY</code>
 The first string:MAX in the dot-separated string:MAX is the name of the intent
 parameter and the following are nested subfields.</p>
+
 </td>
         </tr></table>
 
@@ -2410,6 +2618,7 @@ parameter and the following are nested subfields.</p>
 For transition purposes only.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="StoryInfo2.id">
@@ -2419,6 +2628,7 @@ For transition purposes only.</p>
                 <code>string</code>
             </td>
             <td><p>The ID of the Story, used to reference it in method arguments.</p>
+
 </td>
         </tr><tr id="StoryInfo2.last_focus_time">
             <td>2</td>
@@ -2429,6 +2639,7 @@ For transition purposes only.</p>
             <td><p>Wallclock time when the story was last focused. A UTC time in
 nanoseconds since UNIX epoch (1970-01-01 00:00).</p>
 <p>A value of zero means the story has never been focused.</p>
+
 </td>
         </tr><tr id="StoryInfo2.annotations">
             <td>3</td>
@@ -2439,6 +2650,7 @@ nanoseconds since UNIX epoch (1970-01-01 00:00).</p>
             <td><p>Collection of user-defined key-value attributes that describe
 this story.</p>
 <p>The <code>Annotation.value</code> field of each <code>Annotation</code> is always set.</p>
+
 </td>
         </tr></table>
 
@@ -2450,6 +2662,7 @@ this story.</p>
 <p>Contains metadata for a Surface.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="SurfaceInfo2.parent_id">
@@ -2459,6 +2672,7 @@ this story.</p>
                 <code>string</code>
             </td>
             <td><p>ID of the view that is parent of this Surface.</p>
+
 </td>
         </tr><tr id="SurfaceInfo2.surface_relation">
             <td>2</td>
@@ -2468,6 +2682,7 @@ this story.</p>
             </td>
             <td><p>The relationship between the parent Surface and this new Surface. Used
 for layout optimization.</p>
+
 </td>
         </tr><tr id="SurfaceInfo2.module_manifest">
             <td>3</td>
@@ -2476,6 +2691,7 @@ for layout optimization.</p>
                 <code><a class='link' href='#ModuleManifest'>ModuleManifest</a></code>
             </td>
             <td><p>Information about the module populates the view.</p>
+
 </td>
         </tr><tr id="SurfaceInfo2.module_source">
             <td>4</td>
@@ -2485,6 +2701,7 @@ for layout optimization.</p>
             </td>
             <td><p>How the Surface was generated. By an action internal to the story or by
 an external action.</p>
+
 </td>
         </tr><tr id="SurfaceInfo2.annotations">
             <td>5</td>
@@ -2494,6 +2711,7 @@ an external action.</p>
             </td>
             <td><p>Collection of user-defined key-value attributes that describe this surface (module).</p>
 <p>The <code>Annotation.value</code> field of each <code>Annotation</code> is always set.</p>
+
 </td>
         </tr><tr id="SurfaceInfo2.view_ref">
             <td>6</td>
@@ -2502,6 +2720,7 @@ an external action.</p>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
             </td>
             <td><p>The view ref associated with the surface, if one is present.</p>
+
 </td>
         </tr></table>
 
@@ -2518,25 +2737,29 @@ user-defined, and not enforced by the framework.</p>
 <p>The size of <code>buffer</code> is limited to
 <code>MAX_ANNOTATION_VALUE_BUFFER_LENGTH_BYTES</code> bytes.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AnnotationValue.text">
             <td><code>text</code></td>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AnnotationValue.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[1024]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AnnotationValue.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### IntentParameterData [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#IntentParameterData data-text="IntentParameterData"}
@@ -2544,6 +2767,7 @@ user-defined, and not enforced by the framework.</p>
 
 <p>NON-FUNCTIONAL: <code>IntentParameterData</code> is no longer supported but must remain defined for
 <code>IntentParameter</code>'s ABI compatibility.</p>
+
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="IntentParameterData.entity_reference">
@@ -2554,6 +2778,7 @@ user-defined, and not enforced by the framework.</p>
             <td><p>Set this if you already have an Entity reference at runtime.
 Entity.getTypes() will be used to set the constraints for this noun during
 resolution.</p>
+
 </td>
         </tr><tr id="IntentParameterData.json">
             <td><code>json</code></td>
@@ -2565,6 +2790,7 @@ object with a &quot;@type&quot; attribute and other associated data.  TODO(thatg
 We need to decide if we want to keep this in place, or deprecate this
 eventually and move entirely to using Entity references.</p>
 <p>DEPRECATED: Use <code>entity_reference</code>.</p>
+
 </td>
         </tr><tr id="IntentParameterData.entity_type">
             <td><code>entity_type</code></td>
@@ -2578,6 +2804,7 @@ is also useful in the cases where the noun has a 'direction' of type
 'direction').</p>
 <p>Only one entry in <code>entity_type</code> must match the constraint specified by
 the Module for the constraint to be considered satisfied.</p>
+
 </td>
         </tr></table>
 
@@ -2592,19 +2819,22 @@ can be performed on a story by components outside the modular framework. All com
 operations to watchers of a story (through SessionWatcher) as are used
 to control a story.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StoryCommand.">
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StoryCommand.add_mod">
             <td><code>add_mod</code></td>
             <td>
                 <code><a class='link' href='#AddMod'>AddMod</a></code>
             </td>
             <td><p>Adds a Mod.</p>
+
 </td>
         </tr><tr id="StoryCommand.remove_mod">
             <td><code>remove_mod</code></td>
@@ -2612,29 +2842,34 @@ to control a story.</p>
                 <code><a class='link' href='#RemoveMod'>RemoveMod</a></code>
             </td>
             <td><p>Removes an existing Mod.</p>
+
 </td>
         </tr><tr id="StoryCommand.">
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StoryCommand.">
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StoryCommand.">
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### StoryController_Annotate_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StoryController_Annotate_Result data-text="StoryController_Annotate_Result"}
 *Defined in [fuchsia.modular/story_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/story_controller.fidl;l=49)*
+
 
 
 <table>
@@ -2643,17 +2878,20 @@ to control a story.</p>
             <td>
                 <code><a class='link' href='#StoryController_Annotate_Response'>StoryController_Annotate_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StoryController_Annotate_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#AnnotationError'>AnnotationError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### StoryPuppetMaster_Annotate_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StoryPuppetMaster_Annotate_Result data-text="StoryPuppetMaster_Annotate_Result"}
 *Defined in [fuchsia.modular/puppet_master.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/puppet_master.fidl;l=107)*
+
 
 
 <table>
@@ -2662,17 +2900,20 @@ to control a story.</p>
             <td>
                 <code><a class='link' href='#StoryPuppetMaster_Annotate_Response'>StoryPuppetMaster_Annotate_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StoryPuppetMaster_Annotate_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#AnnotationError'>AnnotationError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### StoryPuppetMaster_WatchAnnotations_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StoryPuppetMaster_WatchAnnotations_Result data-text="StoryPuppetMaster_WatchAnnotations_Result"}
 *Defined in [fuchsia.modular/puppet_master.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/puppet_master.fidl;l=116)*
+
 
 
 <table>
@@ -2681,13 +2922,15 @@ to control a story.</p>
             <td>
                 <code><a class='link' href='#StoryPuppetMaster_WatchAnnotations_Response'>StoryPuppetMaster_WatchAnnotations_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StoryPuppetMaster_WatchAnnotations_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#AnnotationError'>AnnotationError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -2704,6 +2947,7 @@ to control a story.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of annotations on a single module.</p>
+
 </td>
         </tr>
     <tr id="MAX_ANNOTATIONS_PER_STORY">
@@ -2713,6 +2957,7 @@ to control a story.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of annotations on a single story.</p>
+
 </td>
         </tr>
     <tr id="MAX_ANNOTATIONS_PER_UPDATE">
@@ -2724,6 +2969,7 @@ to control a story.</p>
             <td><p>Maximum number of annotations that can be passed to either method
 Annotate() AnnotateModule() in fuchsia.modular protocols that support
 annotations.</p>
+
 </td>
         </tr>
     <tr id="MAX_ANNOTATION_KEY_LENGTH">
@@ -2733,6 +2979,7 @@ annotations.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum length of <a class='link' href='#AnnotationKey'>AnnotationKey</a>.</p>
+
 </td>
         </tr>
     <tr id="MAX_ANNOTATION_VALUE_BUFFER_LENGTH_BYTES">
@@ -2744,6 +2991,7 @@ annotations.</p>
             <td><p>Maximum length of the <a class='link' href='#AnnotationValue.buffer'>AnnotationValue.buffer</a> field, in
 bytes.</p>
 <p>Does not apply to other fields; see <a class='link' href='#MAX_ANNOTATION_VALUE_LENGTH'>MAX_ANNOTATION_VALUE_LENGTH</a>.</p>
+
 </td>
         </tr>
     <tr id="MAX_ANNOTATION_VALUE_LENGTH">
@@ -2754,6 +3002,7 @@ bytes.</p>
                 <td><code>uint32</code></td>
             <td><p>Maximum length of <a class='link' href='#AnnotationValue'>AnnotationValue</a> fields:
 <code>text</code> and <code>bytes</code>.</p>
+
 </td>
         </tr>
     
@@ -2769,6 +3018,7 @@ bytes.</p>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_ANNOTATION_KEY_LENGTH'>MAX_ANNOTATION_KEY_LENGTH</a></code>]</td>
             <td><p>An identifier for an <a class='link' href='#Annotation'>Annotation</a>.</p>
+
 </td>
         </tr></table>
 

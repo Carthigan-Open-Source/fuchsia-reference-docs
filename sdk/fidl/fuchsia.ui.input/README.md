@@ -5,6 +5,7 @@
 # fuchsia.ui.input
 
 
+
 ## **PROTOCOLS**
 
 ## ImeService {#ImeService}
@@ -12,7 +13,9 @@
 
 <p>The service provided by an IME</p>
 
+
 ### GetInputMethodEditor {#ImeService.GetInputMethodEditor}
+
 
 
 #### Request {#ImeService.GetInputMethodEditor_Request}
@@ -50,6 +53,7 @@
 ### HideKeyboard {#ImeService.HideKeyboard}
 
 
+
 #### Request {#ImeService.HideKeyboard_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -58,6 +62,7 @@
 
 
 ### ShowKeyboard {#ImeService.ShowKeyboard}
+
 
 
 #### Request {#ImeService.ShowKeyboard_Request}
@@ -73,7 +78,9 @@
 <p>Onscreen keyboard containers connect to this to know when a keyboard
 should be shown or hidden.</p>
 
+
 ### OnKeyboardVisibilityChanged {#ImeVisibilityService.OnKeyboardVisibilityChanged}
+
 
 
 
@@ -92,9 +99,11 @@ should be shown or hidden.</p>
 *Defined in [fuchsia.ui.input/input_device_registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_device_registry.fidl;l=19)*
 
 
+
 ### DispatchReport {#InputDevice.DispatchReport}
 
 <p>Dispatch an <code>InputReport</code> from the device <code>token</code></p>
+
 
 #### Request {#InputDevice.DispatchReport_Request}
 <table>
@@ -115,9 +124,11 @@ should be shown or hidden.</p>
 <p>Input devices can describe their capabilities using <code>DeviceDescriptor</code>
 and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
+
 ### RegisterDevice {#InputDeviceRegistry.RegisterDevice}
 
 <p>Register a device with the capabilities described by <code>DeviceDescriptor</code></p>
+
 
 #### Request {#InputDeviceRegistry.RegisterDevice_Request}
 <table>
@@ -141,7 +152,9 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 <p>A interface for interacting with a text input control.</p>
 
+
 ### DispatchKey3 {#InputMethodEditor.DispatchKey3}
+
 
 
 #### Request {#InputMethodEditor.DispatchKey3_Request}
@@ -168,6 +181,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 ### Hide {#InputMethodEditor.Hide}
 
 
+
 #### Request {#InputMethodEditor.Hide_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -176,6 +190,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 ### InjectInput {#InputMethodEditor.InjectInput}
+
 
 
 #### Request {#InputMethodEditor.InjectInput_Request}
@@ -193,6 +208,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 ### SetKeyboardType {#InputMethodEditor.SetKeyboardType}
 
 
+
 #### Request {#InputMethodEditor.SetKeyboardType_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -206,6 +222,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 ### SetState {#InputMethodEditor.SetState}
+
 
 
 #### Request {#InputMethodEditor.SetState_Request}
@@ -223,6 +240,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 ### Show {#InputMethodEditor.Show}
 
 
+
 #### Request {#InputMethodEditor.Show_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -235,7 +253,9 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 <p>An interface to receive information from <code>TextInputService</code>.</p>
 
+
 ### DidUpdateState {#InputMethodEditorClient.DidUpdateState}
+
 
 
 #### Request {#InputMethodEditorClient.DidUpdateState_Request}
@@ -258,6 +278,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 ### OnAction {#InputMethodEditorClient.OnAction}
 
 
+
 #### Request {#InputMethodEditorClient.OnAction_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -276,7 +297,9 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 <p>A method of obtaining global pointer events, regardless of view focus.
 DEPRECATED: Do not add new uses of this protocol.</p>
 
+
 ### OnPointerEvent {#PointerCaptureListener.OnPointerEvent}
+
 
 
 #### Request {#PointerCaptureListener.OnPointerEvent_Request}
@@ -302,9 +325,11 @@ DEPRECATED: Do not add new uses of this protocol.</p>
 captured pointer events.
 DEPRECATED: Do not add new uses of this protocol.</p>
 
+
 ### RegisterListener {#PointerCaptureListenerRegistry.RegisterListener}
 
 <p>This protocol will be subsumed by gesture disambiguation.</p>
+
 
 #### Request {#PointerCaptureListenerRegistry.RegisterListener_Request}
 <table>
@@ -341,27 +366,31 @@ DEPRECATED: Do not add new uses of this protocol.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Axis.range">
             <td><code>range</code></td>
             <td>
                 <code><a class='link' href='#Range'>Range</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Axis.resolution">
             <td><code>resolution</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>1</td>
         </tr><tr id="Axis.scale">
             <td><code>scale</code></td>
             <td>
                 <code><a class='link' href='#AxisScale'>AxisScale</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td><a class='link' href='#AxisScale.LINEAR'>AxisScale.LINEAR</a></td>
         </tr>
 </table>
@@ -371,27 +400,31 @@ DEPRECATED: Do not add new uses of this protocol.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AxisF.range">
             <td><code>range</code></td>
             <td>
                 <code><a class='link' href='#RangeF'>RangeF</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AxisF.resolution">
             <td><code>resolution</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>1</td>
         </tr><tr id="AxisF.scale">
             <td><code>scale</code></td>
             <td>
                 <code><a class='link' href='#AxisScale'>AxisScale</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td><a class='link' href='#AxisScale.LINEAR'>AxisScale.LINEAR</a></td>
         </tr>
 </table>
@@ -401,55 +434,63 @@ DEPRECATED: Do not add new uses of this protocol.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceDescriptor.device_info">
             <td><code>device_info</code></td>
             <td>
                 <code><a class='link' href='#DeviceInfo'>DeviceInfo</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceDescriptor.keyboard">
             <td><code>keyboard</code></td>
             <td>
                 <code><a class='link' href='#KeyboardDescriptor'>KeyboardDescriptor</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceDescriptor.media_buttons">
             <td><code>media_buttons</code></td>
             <td>
                 <code><a class='link' href='#MediaButtonsDescriptor'>MediaButtonsDescriptor</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceDescriptor.mouse">
             <td><code>mouse</code></td>
             <td>
                 <code><a class='link' href='#MouseDescriptor'>MouseDescriptor</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceDescriptor.stylus">
             <td><code>stylus</code></td>
             <td>
                 <code><a class='link' href='#StylusDescriptor'>StylusDescriptor</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceDescriptor.touchscreen">
             <td><code>touchscreen</code></td>
             <td>
                 <code><a class='link' href='#TouchscreenDescriptor'>TouchscreenDescriptor</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceDescriptor.sensor">
             <td><code>sensor</code></td>
             <td>
                 <code><a class='link' href='#SensorDescriptor'>SensorDescriptor</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -459,40 +500,46 @@ DEPRECATED: Do not add new uses of this protocol.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceInfo.vendor_id">
             <td><code>vendor_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.product_id">
             <td><code>product_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.version">
             <td><code>version</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeviceInfo.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### FocusEvent  {#FocusEvent data-text="FocusEvent"}
 *Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=146)*
+
 
 
 
@@ -504,6 +551,7 @@ DEPRECATED: Do not add new uses of this protocol.</p>
             </td>
             <td><p>Time the event was delivered. The time is in nanoseconds and corresponds
 to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FocusEvent.focused">
@@ -512,6 +560,7 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether the view has gained input focused or not.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -522,62 +571,71 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InputReport.event_time">
             <td><code>event_time</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="InputReport.keyboard">
             <td><code>keyboard</code></td>
             <td>
                 <code><a class='link' href='#KeyboardReport'>KeyboardReport</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="InputReport.media_buttons">
             <td><code>media_buttons</code></td>
             <td>
                 <code><a class='link' href='#MediaButtonsReport'>MediaButtonsReport</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="InputReport.mouse">
             <td><code>mouse</code></td>
             <td>
                 <code><a class='link' href='#MouseReport'>MouseReport</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="InputReport.stylus">
             <td><code>stylus</code></td>
             <td>
                 <code><a class='link' href='#StylusReport'>StylusReport</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="InputReport.touchscreen">
             <td><code>touchscreen</code></td>
             <td>
                 <code><a class='link' href='#TouchscreenReport'>TouchscreenReport</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="InputReport.sensor">
             <td><code>sensor</code></td>
             <td>
                 <code><a class='link' href='#SensorReport'>SensorReport</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="InputReport.trace_id">
             <td><code>trace_id</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
         </tr>
 </table>
@@ -587,13 +645,15 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeyboardDescriptor.keys">
             <td><code>keys</code></td>
             <td>
                 <code>vector&lt;uint32&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -613,6 +673,7 @@ available.</p>
 <p>DEPRECATED: Will be removed in favor of <code>fuchsia.ui.input.KeyEvent</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeyboardEvent.event_time">
             <td><code>event_time</code></td>
@@ -621,6 +682,7 @@ available.</p>
             </td>
             <td><p>Time the event was delivered. The time is in nanoseconds and corresponds
 to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="KeyboardEvent.device_id">
@@ -628,14 +690,16 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="KeyboardEvent.phase">
             <td><code>phase</code></td>
             <td>
                 <code><a class='link' href='#KeyboardEventPhase'>KeyboardEventPhase</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="KeyboardEvent.hid_usage">
             <td><code>hid_usage</code></td>
@@ -644,6 +708,7 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
             </td>
             <td><p>Keyboard HID Usage
 See https://www.usb.org/sites/default/files/documents/hut1_12v2.pdf</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="KeyboardEvent.code_point">
@@ -654,6 +719,7 @@ See https://www.usb.org/sites/default/files/documents/hut1_12v2.pdf</p>
             <td><p>The unicode code point represented by this key event, if any.
 Dead keys are represented as Unicode combining characters.</p>
 <p>If there is no unicode code point, this value is zero.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="KeyboardEvent.modifiers">
@@ -663,6 +729,7 @@ Dead keys are represented as Unicode combining characters.</p>
             </td>
             <td><p>Key modifiers as defined by the different kModifier constants such as
 <code>kModifierCapsLock</code> currently pressed</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -673,13 +740,15 @@ Dead keys are represented as Unicode combining characters.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeyboardReport.pressed_keys">
             <td><code>pressed_keys</code></td>
             <td>
                 <code>vector&lt;uint32&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -689,13 +758,15 @@ Dead keys are represented as Unicode combining characters.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MediaButtonsDescriptor.buttons">
             <td><code>buttons</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -708,48 +779,55 @@ Each bool in the report represents a single button where true means the button
 is being pressed. A single report should be sent on every state change.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MediaButtonsReport.volume_up">
             <td><code>volume_up</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MediaButtonsReport.volume_down">
             <td><code>volume_down</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MediaButtonsReport.mic_mute">
             <td><code>mic_mute</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MediaButtonsReport.reset">
             <td><code>reset</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MediaButtonsReport.pause">
             <td><code>pause</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MediaButtonsReport.camera_disable">
             <td><code>camera_disable</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -759,41 +837,47 @@ is being pressed. A single report should be sent on every state change.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MouseDescriptor.rel_x">
             <td><code>rel_x</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MouseDescriptor.rel_y">
             <td><code>rel_y</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MouseDescriptor.vscroll">
             <td><code>vscroll</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MouseDescriptor.hscroll">
             <td><code>hscroll</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MouseDescriptor.buttons">
             <td><code>buttons</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -803,41 +887,47 @@ is being pressed. A single report should be sent on every state change.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MouseReport.rel_x">
             <td><code>rel_x</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MouseReport.rel_y">
             <td><code>rel_y</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MouseReport.rel_hscroll">
             <td><code>rel_hscroll</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MouseReport.rel_vscroll">
             <td><code>rel_vscroll</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="MouseReport.pressed_buttons">
             <td><code>pressed_buttons</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -851,6 +941,7 @@ ADD (-&gt; HOVER) -&gt; DOWN -&gt; MOVE -&gt; UP (-&gt; HOVER) -&gt; REMOVE</p>
 <p>At any point after the initial ADD, a transition to CANCEL is also possible.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PointerEvent.event_time">
             <td><code>event_time</code></td>
@@ -859,6 +950,7 @@ ADD (-&gt; HOVER) -&gt; DOWN -&gt; MOVE -&gt; UP (-&gt; HOVER) -&gt; REMOVE</p>
             </td>
             <td><p>Time the event was delivered. The time is in nanoseconds and corresponds
 to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PointerEvent.device_id">
@@ -866,28 +958,32 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PointerEvent.pointer_id">
             <td><code>pointer_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PointerEvent.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#PointerEventType'>PointerEventType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PointerEvent.phase">
             <td><code>phase</code></td>
             <td>
                 <code><a class='link' href='#PointerEventPhase'>PointerEventPhase</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PointerEvent.x">
             <td><code>x</code></td>
@@ -895,6 +991,7 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
                 <code>float32</code>
             </td>
             <td><p><code>x</code> and <code>y</code> are in the coordinate system of the View.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="PointerEvent.y">
@@ -902,21 +999,24 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PointerEvent.radius_major">
             <td><code>radius_major</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
         </tr><tr id="PointerEvent.radius_minor">
             <td><code>radius_minor</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
         </tr><tr id="PointerEvent.buttons">
             <td><code>buttons</code></td>
@@ -925,6 +1025,7 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
             </td>
             <td><p>Currently pressed buttons as defined the kButton constants such as
 <code>kMousePrimaryButton</code></p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -935,20 +1036,23 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Range.min">
             <td><code>min</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Range.max">
             <td><code>max</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -958,20 +1062,23 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RangeF.min">
             <td><code>min</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="RangeF.max">
             <td><code>max</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -981,20 +1088,23 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SendKeyboardInputCmd.compositor_id">
             <td><code>compositor_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SendKeyboardInputCmd.keyboard_event">
             <td><code>keyboard_event</code></td>
             <td>
                 <code><a class='link' href='#KeyboardEvent'>KeyboardEvent</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1004,20 +1114,23 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SendPointerInputCmd.compositor_id">
             <td><code>compositor_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SendPointerInputCmd.pointer_event">
             <td><code>pointer_event</code></td>
             <td>
                 <code><a class='link' href='#PointerEvent'>PointerEvent</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1027,55 +1140,63 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SensorDescriptor.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#SensorType'>SensorType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SensorDescriptor.loc">
             <td><code>loc</code></td>
             <td>
                 <code><a class='link' href='#SensorLocation'>SensorLocation</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SensorDescriptor.min_sampling_freq">
             <td><code>min_sampling_freq</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SensorDescriptor.max_sampling_freq">
             <td><code>max_sampling_freq</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SensorDescriptor.fifo_max_event_count">
             <td><code>fifo_max_event_count</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SensorDescriptor.phys_min">
             <td><code>phys_min</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SensorDescriptor.phys_max">
             <td><code>phys_max</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1089,13 +1210,15 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
 <p>By default, Scenic will <em>not</em> deliver hard keyboard events to a client.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetHardKeyboardDeliveryCmd.delivery_request">
             <td><code>delivery_request</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1106,13 +1229,15 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
 <p>Obsolete. This command is a no-op.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetParallelDispatchCmd.parallel_dispatch">
             <td><code>parallel_dispatch</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1122,41 +1247,47 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StylusDescriptor.x">
             <td><code>x</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StylusDescriptor.y">
             <td><code>y</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StylusDescriptor.pressure">
             <td><code>pressure</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StylusDescriptor.is_invertible">
             <td><code>is_invertible</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>false</td>
         </tr><tr id="StylusDescriptor.buttons">
             <td><code>buttons</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1166,55 +1297,63 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StylusReport.x">
             <td><code>x</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StylusReport.y">
             <td><code>y</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StylusReport.pressure">
             <td><code>pressure</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StylusReport.is_in_contact">
             <td><code>is_in_contact</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StylusReport.in_range">
             <td><code>in_range</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StylusReport.is_inverted">
             <td><code>is_inverted</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="StylusReport.pressed_buttons">
             <td><code>pressed_buttons</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1225,6 +1364,7 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
 <p>The current text, selection, and composing state for editing a run of text.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TextInputState.revision">
             <td><code>revision</code></td>
@@ -1232,6 +1372,7 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
                 <code>uint32</code>
             </td>
             <td><p>Current state revision to avoid race conditions.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TextInputState.text">
@@ -1240,6 +1381,7 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
                 <code>string</code>
             </td>
             <td><p>The current text being edited.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TextInputState.selection">
@@ -1248,6 +1390,7 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
                 <code><a class='link' href='#TextSelection'>TextSelection</a></code>
             </td>
             <td><p>The range of text that is currently selected.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TextInputState.composing">
@@ -1256,6 +1399,7 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
                 <code><a class='link' href='#TextRange'>TextRange</a></code>
             </td>
             <td><p>The range of text that is still being composed.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1270,6 +1414,7 @@ for legacy reasons. These text input APIs will eventually be replaced by
 fuchsia.ui.text, which uses code points instead.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TextRange.start">
             <td><code>start</code></td>
@@ -1278,6 +1423,7 @@ fuchsia.ui.text, which uses code points instead.</p>
             </td>
             <td><p>The index of the first UTF-16 code unit in the range.</p>
 <p>If <code>start</code> and <code>end</code> are both -1, the text range is empty.</p>
+
 </td>
             <td>-1</td>
         </tr><tr id="TextRange.end">
@@ -1287,6 +1433,7 @@ fuchsia.ui.text, which uses code points instead.</p>
             </td>
             <td><p>The next index after the last UTF-16 code unit in this range.</p>
 <p>If <code>start</code> and <code>end</code> are both -1, the text range is empty.</p>
+
 </td>
             <td>-1</td>
         </tr>
@@ -1303,6 +1450,7 @@ fuchsia.ui.text, which uses code points instead.</p>
 comparing base and extent.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TextSelection.base">
             <td><code>base</code></td>
@@ -1311,6 +1459,7 @@ comparing base and extent.</p>
             </td>
             <td><p>The offset at which the selection originates, as measured in UTF-16 code units.</p>
 <p>Might be larger than, smaller than, or equal to extent.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TextSelection.extent">
@@ -1323,6 +1472,7 @@ comparing base and extent.</p>
 value that changes. Similarly, if the current theme paints a caret on one
 side of the selection, this is the location at which to paint the caret.</p>
 <p>Might be larger than, smaller than, or equal to base.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TextSelection.affinity">
@@ -1333,6 +1483,7 @@ side of the selection, this is the location at which to paint the caret.</p>
             <td><p>If the text range is collapsed and has more than one visual location
 (e.g., occurs at a line break), which of the two locations to use when
 painting the caret.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1343,41 +1494,47 @@ painting the caret.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Touch.finger_id">
             <td><code>finger_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Touch.x">
             <td><code>x</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Touch.y">
             <td><code>y</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Touch.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Touch.height">
             <td><code>height</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1387,27 +1544,31 @@ painting the caret.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TouchscreenDescriptor.x">
             <td><code>x</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TouchscreenDescriptor.y">
             <td><code>y</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="TouchscreenDescriptor.max_finger_id">
             <td><code>max_finger_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1417,13 +1578,15 @@ painting the caret.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TouchscreenReport.touches">
             <td><code>touches</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Touch'>Touch</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1439,15 +1602,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AxisScale.LINEAR">
             <td><code>LINEAR</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="AxisScale.LOGARITHMIC">
             <td><code>LOGARITHMIC</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### InputMethodAction [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#InputMethodAction}
@@ -1457,39 +1623,48 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InputMethodAction.UNSPECIFIED">
             <td><code>UNSPECIFIED</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InputMethodAction.NONE">
             <td><code>NONE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InputMethodAction.GO">
             <td><code>GO</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InputMethodAction.SEARCH">
             <td><code>SEARCH</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InputMethodAction.SEND">
             <td><code>SEND</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InputMethodAction.NEXT">
             <td><code>NEXT</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InputMethodAction.DONE">
             <td><code>DONE</code></td>
             <td><code>6</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InputMethodAction.PREVIOUS">
             <td><code>PREVIOUS</code></td>
             <td><code>7</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### KeyboardEventPhase [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#KeyboardEventPhase}
@@ -1499,26 +1674,31 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KeyboardEventPhase.PRESSED">
             <td><code>PRESSED</code></td>
             <td><code>0</code></td>
             <td><p>When key is pressed down.</p>
+
 </td>
         </tr><tr id="KeyboardEventPhase.RELEASED">
             <td><code>RELEASED</code></td>
             <td><code>1</code></td>
             <td><p>When key is released.</p>
+
 </td>
         </tr><tr id="KeyboardEventPhase.CANCELLED">
             <td><code>CANCELLED</code></td>
             <td><code>2</code></td>
             <td><p>This key <code>PRESSED</code> is not directed to this input client anymore.</p>
+
 </td>
         </tr><tr id="KeyboardEventPhase.REPEAT">
             <td><code>REPEAT</code></td>
             <td><code>3</code></td>
             <td><p>Whether this is an automatically generated key repeat</p>
+
 </td>
         </tr></table>
 
@@ -1529,29 +1709,35 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KeyboardType.TEXT">
             <td><code>TEXT</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="KeyboardType.NUMBER">
             <td><code>NUMBER</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="KeyboardType.PHONE">
             <td><code>PHONE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="KeyboardType.DATETIME">
             <td><code>DATETIME</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### PointerEventPhase [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PointerEventPhase}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=69)*
+
 
 
 
@@ -1562,12 +1748,14 @@ Type: <code>uint32</code>
             <td><p>The device has started tracking the pointer.</p>
 <p>For example, the pointer might be hovering above the device, having not yet
 made contact with the surface of the device.</p>
+
 </td>
         </tr><tr id="PointerEventPhase.HOVER">
             <td><code>HOVER</code></td>
             <td><code>1</code></td>
             <td><p>The pointer has moved with respect to the device while not in contact with
 the device.</p>
+
 </td>
         </tr><tr id="PointerEventPhase.DOWN">
             <td><code>DOWN</code></td>
@@ -1575,12 +1763,14 @@ the device.</p>
             <td><p>The pointer has made contact with the device.</p>
 <p>For <code>MOUSE</code> devices, this is triggered when the primary button is pressed
 down to emulate a touch on the screen.</p>
+
 </td>
         </tr><tr id="PointerEventPhase.MOVE">
             <td><code>MOVE</code></td>
             <td><code>3</code></td>
             <td><p>The pointer has moved with respect to the device while in contact with the
 device.</p>
+
 </td>
         </tr><tr id="PointerEventPhase.UP">
             <td><code>UP</code></td>
@@ -1588,6 +1778,7 @@ device.</p>
             <td><p>The pointer has stopped making contact with the device.</p>
 <p>For <code>MOUSE</code> devices, this is triggered when the primary button is
 released.</p>
+
 </td>
         </tr><tr id="PointerEventPhase.REMOVE">
             <td><code>REMOVE</code></td>
@@ -1595,11 +1786,13 @@ released.</p>
             <td><p>The device is no longer tracking the pointer.</p>
 <p>For example, the pointer might have drifted out of the device's hover
 detection range or might have been disconnected from the system entirely.</p>
+
 </td>
         </tr><tr id="PointerEventPhase.CANCEL">
             <td><code>CANCEL</code></td>
             <td><code>6</code></td>
             <td><p>The input from the pointer is no longer directed towards this receiver.</p>
+
 </td>
         </tr></table>
 
@@ -1610,26 +1803,31 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PointerEventType.TOUCH">
             <td><code>TOUCH</code></td>
             <td><code>0</code></td>
             <td><p>A touch-based pointer device.</p>
+
 </td>
         </tr><tr id="PointerEventType.STYLUS">
             <td><code>STYLUS</code></td>
             <td><code>1</code></td>
             <td><p>A pointer device with a stylus.</p>
+
 </td>
         </tr><tr id="PointerEventType.INVERTED_STYLUS">
             <td><code>INVERTED_STYLUS</code></td>
             <td><code>2</code></td>
             <td><p>A pointer device with a stylus that has been inverted.</p>
+
 </td>
         </tr><tr id="PointerEventType.MOUSE">
             <td><code>MOUSE</code></td>
             <td><code>3</code></td>
             <td><p>A pointer device without a stylus.</p>
+
 </td>
         </tr></table>
 
@@ -1640,19 +1838,23 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SensorLocation.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SensorLocation.BASE">
             <td><code>BASE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SensorLocation.LID">
             <td><code>LID</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SensorType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SensorType}
@@ -1662,23 +1864,28 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SensorType.ACCELEROMETER">
             <td><code>ACCELEROMETER</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SensorType.GYROSCOPE">
             <td><code>GYROSCOPE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SensorType.MAGNETOMETER">
             <td><code>MAGNETOMETER</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SensorType.LIGHTMETER">
             <td><code>LIGHTMETER</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### TextAffinity [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TextAffinity}
@@ -1694,6 +1901,7 @@ affinity disambiguates between those cases. (Something similar happens with
 between runs of bidirectional text.)</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TextAffinity.UPSTREAM">
             <td><code>UPSTREAM</code></td>
@@ -1701,6 +1909,7 @@ between runs of bidirectional text.)</p>
             <td><p>The position has affinity for the upstream side of the text position.</p>
 <p>For example, if the offset of the text position is a line break, the
 position represents the end of the first line.</p>
+
 </td>
         </tr><tr id="TextAffinity.DOWNSTREAM">
             <td><code>DOWNSTREAM</code></td>
@@ -1708,6 +1917,7 @@ position represents the end of the first line.</p>
             <td><p>The position has affinity for the downstream side of the text position.</p>
 <p>For example, if the offset of the text position is a line break, the
 position represents the start of the second line.</p>
+
 </td>
         </tr></table>
 
@@ -1722,6 +1932,7 @@ position represents the start of the second line.</p>
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="MediaButtonsEvent.volume">
@@ -1730,28 +1941,32 @@ position represents the start of the second line.</p>
             <td>
                 <code>int8</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MediaButtonsEvent.mic_mute">
             <td>2</td>
             <td><code>mic_mute</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MediaButtonsEvent.pause">
             <td>3</td>
             <td><code>pause</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MediaButtonsEvent.camera_disable">
             <td>4</td>
             <td><code>camera_disable</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1762,6 +1977,7 @@ position represents the start of the second line.</p>
 *Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=6)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Command.send_keyboard_input">
             <td><code>send_keyboard_input</code></td>
@@ -1770,19 +1986,22 @@ position represents the start of the second line.</p>
             </td>
             <td><p>Commands for conveying input events to a <code>Session</code>.
 Structs defined in input_events.fidl.</p>
+
 </td>
         </tr><tr id="Command.send_pointer_input">
             <td><code>send_pointer_input</code></td>
             <td>
                 <code><a class='link' href='#SendPointerInputCmd'>SendPointerInputCmd</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Command.set_hard_keyboard_delivery">
             <td><code>set_hard_keyboard_delivery</code></td>
             <td>
                 <code><a class='link' href='#SetHardKeyboardDeliveryCmd'>SetHardKeyboardDeliveryCmd</a></code>
             </td>
             <td><p>Command to enable/disable delivery of hard keyboard events.</p>
+
 </td>
         </tr><tr id="Command.set_parallel_dispatch">
             <td><code>set_parallel_dispatch</code></td>
@@ -1790,6 +2009,7 @@ Structs defined in input_events.fidl.</p>
                 <code><a class='link' href='#SetParallelDispatchCmd'>SetParallelDispatchCmd</a></code>
             </td>
             <td><p>Obsolete. This command is a no-op.</p>
+
 </td>
         </tr></table>
 
@@ -1798,29 +2018,34 @@ Structs defined in input_events.fidl.</p>
 
 <p>This union does not include MediaButtonsEvent because it's processed differently.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="InputEvent.pointer">
             <td><code>pointer</code></td>
             <td>
                 <code><a class='link' href='#PointerEvent'>PointerEvent</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InputEvent.keyboard">
             <td><code>keyboard</code></td>
             <td>
                 <code><a class='link' href='#KeyboardEvent'>KeyboardEvent</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InputEvent.focus">
             <td><code>focus</code></td>
             <td>
                 <code><a class='link' href='#FocusEvent'>FocusEvent</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SensorReport [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SensorReport data-text="SensorReport"}
 *Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=216)*
+
 
 
 <table>
@@ -1829,13 +2054,15 @@ Structs defined in input_events.fidl.</p>
             <td>
                 <code>int16[3]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SensorReport.scalar">
             <td><code>scalar</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -1851,7 +2078,8 @@ Structs defined in input_events.fidl.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kMicMute">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=17">kMicMute</a></td>
@@ -1859,7 +2087,8 @@ Structs defined in input_events.fidl.</p>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kModifierAlt">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=17">kModifierAlt</a></td>
@@ -1867,7 +2096,8 @@ Structs defined in input_events.fidl.</p>
                     <code>96</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kModifierCapsLock">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=8">kModifierCapsLock</a></td>
@@ -1875,7 +2105,8 @@ Structs defined in input_events.fidl.</p>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kModifierControl">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=14">kModifierControl</a></td>
@@ -1883,7 +2114,8 @@ Structs defined in input_events.fidl.</p>
                     <code>24</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kModifierLeftAlt">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=15">kModifierLeftAlt</a></td>
@@ -1891,7 +2123,8 @@ Structs defined in input_events.fidl.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kModifierLeftControl">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=12">kModifierLeftControl</a></td>
@@ -1899,7 +2132,8 @@ Structs defined in input_events.fidl.</p>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kModifierLeftShift">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=9">kModifierLeftShift</a></td>
@@ -1907,7 +2141,8 @@ Structs defined in input_events.fidl.</p>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kModifierLeftSuper">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=18">kModifierLeftSuper</a></td>
@@ -1915,7 +2150,8 @@ Structs defined in input_events.fidl.</p>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kModifierNone">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=7">kModifierNone</a></td>
@@ -1924,6 +2160,7 @@ Structs defined in input_events.fidl.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Keyboard modifiers</p>
+
 </td>
         </tr>
     <tr id="kModifierRightAlt">
@@ -1932,7 +2169,8 @@ Structs defined in input_events.fidl.</p>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kModifierRightControl">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=13">kModifierRightControl</a></td>
@@ -1940,7 +2178,8 @@ Structs defined in input_events.fidl.</p>
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kModifierRightShift">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=10">kModifierRightShift</a></td>
@@ -1948,7 +2187,8 @@ Structs defined in input_events.fidl.</p>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kModifierRightSuper">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=19">kModifierRightSuper</a></td>
@@ -1956,7 +2196,8 @@ Structs defined in input_events.fidl.</p>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kModifierShift">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=11">kModifierShift</a></td>
@@ -1964,7 +2205,8 @@ Structs defined in input_events.fidl.</p>
                     <code>6</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kModifierSuper">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=20">kModifierSuper</a></td>
@@ -1972,7 +2214,8 @@ Structs defined in input_events.fidl.</p>
                     <code>384</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kMouseButtonPrimary">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=7">kMouseButtonPrimary</a></td>
@@ -1981,6 +2224,7 @@ Structs defined in input_events.fidl.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Common mouse buttons report constants</p>
+
 </td>
         </tr>
     <tr id="kMouseButtonSecondary">
@@ -1989,7 +2233,8 @@ Structs defined in input_events.fidl.</p>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kMouseButtonTertiary">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=9">kMouseButtonTertiary</a></td>
@@ -1997,7 +2242,8 @@ Structs defined in input_events.fidl.</p>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kMousePrimaryButton">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=23">kMousePrimaryButton</a></td>
@@ -2006,6 +2252,7 @@ Structs defined in input_events.fidl.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Mouse buttons</p>
+
 </td>
         </tr>
     <tr id="kMouseSecondaryButton">
@@ -2014,7 +2261,8 @@ Structs defined in input_events.fidl.</p>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kMouseTertiaryButton">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=25">kMouseTertiaryButton</a></td>
@@ -2022,7 +2270,8 @@ Structs defined in input_events.fidl.</p>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kPause">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=19">kPause</a></td>
@@ -2030,7 +2279,8 @@ Structs defined in input_events.fidl.</p>
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kReset">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=18">kReset</a></td>
@@ -2038,7 +2288,8 @@ Structs defined in input_events.fidl.</p>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kStylusBarrel">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=12">kStylusBarrel</a></td>
@@ -2047,6 +2298,7 @@ Structs defined in input_events.fidl.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Common stylus buttons report constants</p>
+
 </td>
         </tr>
     <tr id="kStylusPrimaryButton">
@@ -2056,6 +2308,7 @@ Structs defined in input_events.fidl.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Stylus buttons</p>
+
 </td>
         </tr>
     <tr id="kStylusSecondaryButton">
@@ -2064,7 +2317,8 @@ Structs defined in input_events.fidl.</p>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kVolumeDown">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=16">kVolumeDown</a></td>
@@ -2072,7 +2326,8 @@ Structs defined in input_events.fidl.</p>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="kVolumeUp">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=15">kVolumeUp</a></td>
@@ -2081,6 +2336,7 @@ Structs defined in input_events.fidl.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Used as mask bits (2^N) against ButtonDescriptor.buttons.</p>
+
 </td>
         </tr>
     

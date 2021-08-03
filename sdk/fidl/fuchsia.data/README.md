@@ -7,6 +7,7 @@
 
 
 
+
 ## **STRUCTS**
 
 ### DictionaryEntry  {#DictionaryEntry data-text="DictionaryEntry"}
@@ -15,20 +16,23 @@
 <p>A key/value pair in a <code>Dictionary</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DictionaryEntry.key">
             <td><code>key</code></td>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DictionaryEntry.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#DictionaryValue'>DictionaryValue</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -48,6 +52,7 @@
 Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Dictionary.entries">
@@ -56,7 +61,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#DictionaryEntry'>DictionaryEntry</a>&gt;[1024]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -68,19 +74,22 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 <p>A dictionary's value is a string, or a list of strings.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DictionaryValue.str">
             <td><code>str</code></td>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DictionaryValue.str_vec">
             <td><code>str_vec</code></td>
             <td>
                 <code>vector&lt;string&gt;[1024]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -96,7 +105,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
                     <code>1024</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_NUM_ENTRIES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.data/data.fidl;l=8">MAX_NUM_ENTRIES</a></td>
@@ -104,7 +114,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
                     <code>1024</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_NUM_VALUE_ITEMS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.data/data.fidl;l=7">MAX_NUM_VALUE_ITEMS</a></td>
@@ -112,7 +123,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
                     <code>1024</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_VALUE_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.data/data.fidl;l=10">MAX_VALUE_LENGTH</a></td>
@@ -120,7 +132,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
                     <code>1024</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

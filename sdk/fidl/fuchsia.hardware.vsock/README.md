@@ -5,13 +5,16 @@
 # fuchsia.hardware.vsock
 
 
+
 ## **PROTOCOLS**
 
 ## Callbacks {#Callbacks}
 *Defined in [fuchsia.hardware.vsock/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vsock/vsock.fidl;l=21)*
 
 
+
 ### Request {#Callbacks.Request}
+
 
 
 #### Request {#Callbacks.Request_Request}
@@ -29,6 +32,7 @@
 ### Response {#Callbacks.Response}
 
 
+
 #### Request {#Callbacks.Response_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -42,6 +46,7 @@
 
 
 ### Rst {#Callbacks.Rst}
+
 
 
 #### Request {#Callbacks.Rst_Request}
@@ -59,6 +64,7 @@
 ### SendVmoComplete {#Callbacks.SendVmoComplete}
 
 
+
 #### Request {#Callbacks.SendVmoComplete_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -74,6 +80,7 @@
 ### Shutdown {#Callbacks.Shutdown}
 
 
+
 #### Request {#Callbacks.Shutdown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -87,6 +94,7 @@
 
 
 ### TransportReset {#Callbacks.TransportReset}
+
 
 
 #### Request {#Callbacks.TransportReset_Request}
@@ -109,7 +117,9 @@
 *Defined in [fuchsia.hardware.vsock/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vsock/vsock.fidl;l=58)*
 
 
+
 ### GetCid {#Device.GetCid}
+
 
 
 #### Request {#Device.GetCid_Request}
@@ -129,6 +139,7 @@
         </tr></table>
 
 ### SendRequest {#Device.SendRequest}
+
 
 
 #### Request {#Device.SendRequest_Request}
@@ -160,6 +171,7 @@
 ### SendResponse {#Device.SendResponse}
 
 
+
 #### Request {#Device.SendResponse_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -189,6 +201,7 @@
 ### SendRst {#Device.SendRst}
 
 
+
 #### Request {#Device.SendRst_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -213,6 +226,7 @@
 ### SendShutdown {#Device.SendShutdown}
 
 
+
 #### Request {#Device.SendShutdown_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -235,6 +249,7 @@
         </tr></table>
 
 ### SendVmo {#Device.SendVmo}
+
 
 
 #### Request {#Device.SendVmo_Request}
@@ -276,6 +291,7 @@
 ### Start {#Device.Start}
 
 
+
 #### Request {#Device.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -306,27 +322,31 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Addr.local_port">
             <td><code>local_port</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Addr.remote_cid">
             <td><code>remote_cid</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Addr.remote_port">
             <td><code>remote_port</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

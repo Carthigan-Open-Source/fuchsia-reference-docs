@@ -5,13 +5,16 @@
 # fuchsia.hardware.usb.request
 
 
+
 ## **PROTOCOLS**
 
 ## UsbRequestCompleteCallback {#UsbRequestCompleteCallback}
 *Defined in [fuchsia.hardware.usb.request/usb-request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.request/usb-request.fidl;l=95)*
 
 
+
 ### Callback {#UsbRequestCompleteCallback.Callback}
+
 
 
 #### Request {#UsbRequestCompleteCallback.Callback_Request}
@@ -40,6 +43,7 @@
 <p>Should be set by the requestor.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbHeader.frame">
             <td><code>frame</code></td>
@@ -47,6 +51,7 @@
                 <code>uint64</code>
             </td>
             <td><p>Frame number for scheduling isochronous transfers.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="UsbHeader.device_id">
@@ -54,7 +59,8 @@
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="UsbHeader.ep_address">
             <td><code>ep_address</code></td>
@@ -62,6 +68,7 @@
                 <code>uint8</code>
             </td>
             <td><p>bEndpointAddress from endpoint descriptor.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="UsbHeader.length">
@@ -70,6 +77,7 @@
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#off'>off</a></code>
             </td>
             <td><p>Number of bytes to transfer.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="UsbHeader.send_zlp">
@@ -78,6 +86,7 @@
                 <code>bool</code>
             </td>
             <td><p>Send zero length packet if length is multiple of max packet size.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -88,13 +97,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbRequest.header">
             <td><code>header</code></td>
             <td>
                 <code><a class='link' href='#UsbHeader'>UsbHeader</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="UsbRequest.setup">
             <td><code>setup</code></td>
@@ -102,6 +113,7 @@
                 <code><a class='link' href='../fuchsia.hardware.usb.descriptor/'>fuchsia.hardware.usb.descriptor</a>/<a class='link' href='../fuchsia.hardware.usb.descriptor/#UsbSetup'>UsbSetup</a></code>
             </td>
             <td><p>For control transactions.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="UsbRequest.vmo_handle">
@@ -110,6 +122,7 @@
                 <code>handle&lt;vmo&gt;</code>
             </td>
             <td><p>VMO handle for payload.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="UsbRequest.size">
@@ -117,7 +130,8 @@
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="UsbRequest.offset">
             <td><code>offset</code></td>
@@ -125,6 +139,7 @@
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#off'>off</a></code>
             </td>
             <td><p>Offset of the start of data from first page address of the vmo.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="UsbRequest.virt">
@@ -134,6 +149,7 @@
             </td>
             <td><p>Mapped address of the first page of the vmo.
 Add offset to get actual data.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="UsbRequest.pmt">
@@ -141,7 +157,8 @@ Add offset to get actual data.</p>
             <td>
                 <code>handle&lt;handle&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="UsbRequest.phys">
             <td><code>phys</code></td>
@@ -149,6 +166,7 @@ Add offset to get actual data.</p>
                 <code>vector&lt;uint64&gt;</code>
             </td>
             <td><p>Phys addresses of the payload.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="UsbRequest.sg">
@@ -156,14 +174,16 @@ Add offset to get actual data.</p>
             <td>
                 <code>vector&lt;<a class='link' href='../ddk.hw.physiter/'>ddk.hw.physiter</a>/<a class='link' href='../ddk.hw.physiter/#SgEntry'>SgEntry</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="UsbRequest.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#UsbResponse'>UsbResponse</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="UsbRequest.release_frees">
             <td><code>release_frees</code></td>
@@ -171,6 +191,7 @@ Add offset to get actual data.</p>
                 <code>bool</code>
             </td>
             <td><p>usb_request_release() frees the request if this is true.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="UsbRequest.alloc_size">
@@ -178,7 +199,8 @@ Add offset to get actual data.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="UsbRequest.cb_on_error_only">
             <td><code>cb_on_error_only</code></td>
@@ -196,6 +218,7 @@ Due to this, the requester may receive additional callbacks on top of those requ
 <p>If the requester receives a callback, they should check the response's
 |silent_completions_count| to know how many consecutive requests prior to this one
 (in relation to queue order for the endpoint) have completed successfully.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="UsbRequest.direct">
@@ -207,6 +230,7 @@ Due to this, the requester may receive additional callbacks on top of those requ
 in interrupt context. It will NOT be safe to block in any callbacks, and all layers
 should take the most direct path to route the packet to the requesting driver from
 hardware.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="UsbRequest.reset">
@@ -215,6 +239,7 @@ hardware.</p>
                 <code>bool</code>
             </td>
             <td><p>If true, resets an endpoint and does not transfer any data.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="UsbRequest.reset_address">
@@ -223,6 +248,7 @@ hardware.</p>
                 <code>uint8</code>
             </td>
             <td><p>The address of the endpoint to reset.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -235,6 +261,7 @@ hardware.</p>
 (Filled in by processor before |UsbRequestComplete()| is called)</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbResponse.status">
             <td><code>status</code></td>
@@ -243,6 +270,7 @@ hardware.</p>
             </td>
             <td><p>Status of transaction.
 ZX_ERR_IO_INVALID indicates that the device stalled the transfer.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="UsbResponse.actual">
@@ -251,6 +279,7 @@ ZX_ERR_IO_INVALID indicates that the device stalled the transfer.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#off'>off</a></code>
             </td>
             <td><p>Number of bytes actually transferred (on success).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="UsbResponse.silent_completions_count">
@@ -262,6 +291,7 @@ ZX_ERR_IO_INVALID indicates that the device stalled the transfer.</p>
 request.
 This only needs to be checked if the client has set |cb_on_error_only| on any requests,
 otherwise it will always be zero.</p>
+
 </td>
             <td>No default</td>
         </tr>

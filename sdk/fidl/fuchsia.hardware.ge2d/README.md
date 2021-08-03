@@ -5,13 +5,16 @@
 # fuchsia.hardware.ge2d
 
 
+
 ## **PROTOCOLS**
 
 ## Ge2d {#Ge2d}
 *Defined in [fuchsia.hardware.ge2d/ge2d.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ge2d/ge2d.fidl;l=40)*
 
 
+
 ### InitTaskInPlaceWaterMark {#Ge2d.InitTaskInPlaceWaterMark}
+
 
 
 #### Request {#Ge2d.InitTaskInPlaceWaterMark_Request}
@@ -71,6 +74,7 @@
         </tr></table>
 
 ### InitTaskResize {#Ge2d.InitTaskResize}
+
 
 
 #### Request {#Ge2d.InitTaskResize_Request}
@@ -142,6 +146,7 @@
 ### InitTaskWaterMark {#Ge2d.InitTaskWaterMark}
 
 
+
 #### Request {#Ge2d.InitTaskWaterMark_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -206,6 +211,7 @@
 ### ProcessFrame {#Ge2d.ProcessFrame}
 
 
+
 #### Request {#Ge2d.ProcessFrame_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -240,6 +246,7 @@
 ### ReleaseFrame {#Ge2d.ReleaseFrame}
 
 
+
 #### Request {#Ge2d.ReleaseFrame_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -260,6 +267,7 @@
 ### RemoveTask {#Ge2d.RemoveTask}
 
 
+
 #### Request {#Ge2d.RemoveTask_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -273,6 +281,7 @@
 
 
 ### SetCropRect {#Ge2d.SetCropRect}
+
 
 
 #### Request {#Ge2d.SetCropRect_Request}
@@ -293,6 +302,7 @@
 
 
 ### SetInputAndOutputResolution {#Ge2d.SetInputAndOutputResolution}
+
 
 
 #### Request {#Ge2d.SetInputAndOutputResolution_Request}
@@ -322,6 +332,7 @@
         </tr></table>
 
 ### SetOutputResolution {#Ge2d.SetOutputResolution}
+
 
 
 #### Request {#Ge2d.SetOutputResolution_Request}
@@ -359,20 +370,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ResizeInfo.crop">
             <td><code>crop</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.camera/'>fuchsia.hardware.camera</a>/<a class='link' href='../fuchsia.hardware.camera/#Rect'>Rect</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ResizeInfo.output_rotation">
             <td><code>output_rotation</code></td>
             <td>
                 <code><a class='link' href='#Ge2dRotation'>Ge2dRotation</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -382,41 +396,47 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WaterMarkInfo.loc_x">
             <td><code>loc_x</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WaterMarkInfo.loc_y">
             <td><code>loc_y</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WaterMarkInfo.wm_image_format">
             <td><code>wm_image_format</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#ImageFormat_2'>ImageFormat_2</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WaterMarkInfo.watermark_vmo">
             <td><code>watermark_vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WaterMarkInfo.global_alpha">
             <td><code>global_alpha</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -432,27 +452,33 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Ge2dRotation.ROTATION_0">
             <td><code>ROTATION_0</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Ge2dRotation.ROTATION_90">
             <td><code>ROTATION_90</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Ge2dRotation.ROTATION_180">
             <td><code>ROTATION_180</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Ge2dRotation.ROTATION_270">
             <td><code>ROTATION_270</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Ge2dRotation.MAX">
             <td><code>MAX</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

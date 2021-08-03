@@ -5,6 +5,7 @@
 # fuchsia.telephony.snoop
 
 
+
 ## **PROTOCOLS**
 
 ## Publisher {#Publisher}
@@ -12,7 +13,9 @@
 
 <p>Protocol for forwarding messages to Snooper.</p>
 
+
 ### SendMessage {#Publisher.SendMessage}
+
 
 
 #### Request {#Publisher.SendMessage_Request}
@@ -32,9 +35,11 @@
 
 <p>Protocol for forwarding Message from Snooper.</p>
 
+
 ### GetDeviceNum {#Snooper.GetDeviceNum}
 
 <p>Get number of devices that connect to Snooper.</p>
+
 
 #### Request {#Snooper.GetDeviceNum_Request}
 <table>
@@ -58,6 +63,7 @@
 
 
 
+
 #### Response {#Snooper.OnMessage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -77,34 +83,39 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QmiMessage.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="QmiMessage.direction">
             <td><code>direction</code></td>
             <td>
                 <code><a class='link' href='#Direction'>Direction</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="QmiMessage.is_partial_copy">
             <td><code>is_partial_copy</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="QmiMessage.opaque_bytes">
             <td><code>opaque_bytes</code></td>
             <td>
                 <code>uint8[256]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -120,15 +131,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Direction.FROM_MODEM">
             <td><code>FROM_MODEM</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Direction.TO_MODEM">
             <td><code>TO_MODEM</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -141,13 +155,15 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.telephony.snoop/tel-snoop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.telephony.snoop/tel-snoop.fidl;l=21)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Message.qmi_message">
             <td><code>qmi_message</code></td>
             <td>
                 <code><a class='link' href='#QmiMessage'>QmiMessage</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

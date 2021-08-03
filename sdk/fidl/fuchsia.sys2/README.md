@@ -5,6 +5,7 @@
 # fuchsia.sys2
 
 
+
 ## **PROTOCOLS**
 
 ## ChildIterator {#ChildIterator}
@@ -12,11 +13,13 @@
 
 <p>A protocol to iterate over the list of children in a realm.</p>
 
+
 ### Next {#ChildIterator.Next}
 
 <p>Advance the iterator and return the next batch of children.</p>
 <p>Returns a vector of <code>ChildRef</code>. Returns an empty vector when there are
 no more children.</p>
+
 
 #### Request {#ChildIterator.Next_Request}
 <table>
@@ -47,6 +50,7 @@ in your realm's manifest.  (TODO: explain in more detail)</p>
 <p>Note: The component manager is the only intended direct client of this
 interface.</p>
 
+
 ### Resolve {#ComponentResolver.Resolve}
 
 <p>Resolves a component with the given URL.</p>
@@ -54,6 +58,7 @@ interface.</p>
 <p>If successful, returns information about the component
 that was resolved.</p>
 <p>On failure, returns a <code>ResolverError</code> error.</p>
+
 
 #### Request {#ComponentResolver.Resolve_Request}
 <table>
@@ -83,6 +88,7 @@ that was resolved.</p>
 koid along with other information is stored. This protocol can be used to
 retrieve that stored information.</p>
 
+
 ### FindComponentByThreadKoid {#CrashIntrospect.FindComponentByThreadKoid}
 
 <p>Given a thread koid, returns the information that was stored when the
@@ -91,6 +97,7 @@ ELF runner observed a crash from that thread.</p>
 minutes have passed, whichever comes first.</p>
 <p>If there is no information available on the given thread koid,
 <code>zx::Status::NOT_FOUND</code> is returned.</p>
+
 
 #### Request {#CrashIntrospect.FindComponentByThreadKoid_Request}
 <table>
@@ -118,6 +125,7 @@ minutes have passed, whichever comes first.</p>
 
 <p>Subscribe to events in component manager.</p>
 
+
 ### Subscribe {#EventSource.Subscribe}
 
 <p>Subscribes to the events of the provided EventTypes.</p>
@@ -128,6 +136,7 @@ to expect the registered types.</p>
 <li><code>RESOURCE_UNAVAILABLE</code> when the component hasn't been granted the capability to subscribe
 to some event in the requested <code>events</code>.</li>
 </ul>
+
 
 #### Request {#EventSource.Subscribe_Request}
 <table>
@@ -166,6 +175,7 @@ Errors:</p>
 or has already been taken.</li>
 </ul>
 
+
 #### Request {#EventSource.TakeStaticEventStream_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -193,7 +203,9 @@ or has already been taken.</li>
 <p>Listener for events on the component hierarchy. The server won't wait for the client
 to handle the request before sending more events.</p>
 
+
 ### OnEvent {#EventStream.OnEvent}
+
 
 
 #### Request {#EventStream.OnEvent_Request}
@@ -213,9 +225,11 @@ to handle the request before sending more events.</p>
 
 <p>Every Event supports this basic handler to allow resumption.</p>
 
+
 ### Resume {#Handler.Resume}
 
 <p>Resumes/unblocks from an event.</p>
+
 
 #### Request {#Handler.Resume_Request}
 <table>
@@ -234,12 +248,14 @@ to handle the request before sending more events.</p>
 <p>A protocol exposed in a component's hub to allow component tools
 to resolve, bind, stop component manifests.</p>
 
+
 ### Bind {#LifecycleController.Bind}
 
 <p>Binds to the component designated by the provided relative moniker
 relative to the component to which the protocol is scoped.</p>
 <p>The function returns once the component is successfully bound, or the
 operation fails.</p>
+
 
 #### Request {#LifecycleController.Bind_Request}
 <table>
@@ -269,6 +285,7 @@ relative to the component to which the protocol is scoped.</p>
 <p>The function returns once the component successfully resolves, or the
 operation fails.</p>
 
+
 #### Request {#LifecycleController.Resolve_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -296,6 +313,7 @@ operation fails.</p>
 relative to the component to which the protocol is scoped.</p>
 <p>The function returns once the component successfully stops, or the
 operation fails.</p>
+
 
 #### Request {#LifecycleController.Stop_Request}
 <table>
@@ -331,6 +349,7 @@ binding to its children.</p>
 <p>The component manager provides this service to components that use
 <code>fuchsia.sys2.Realm</code>.</p>
 
+
 ### BindChild {#Realm.BindChild}
 
 <p>Binds to a child component instance, causing it to start running if it
@@ -356,6 +375,7 @@ starting it.</li>
 <li><code>INSTANCE_CANNOT_RESOLVE</code>: <code>child</code>'s component declaration failed to resolve.</li>
 <li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
 </ul>
+
 
 #### Request {#Realm.BindChild_Request}
 <table>
@@ -400,6 +420,7 @@ in a <code>SingleRun</code> collection.</li>
 <li><code>NO_SPACE</code>: Could not allocate storage for the new instance.</li>
 <li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
 </ul>
+
 
 #### Request {#Realm.CreateChild_Request}
 <table>
@@ -448,6 +469,7 @@ to a dynamic instance.</li>
 <li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
 </ul>
 
+
 #### Request {#Realm.DestroyChild_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -484,6 +506,7 @@ does not have <code>ZX_RIGHT_WAIT</code>.</li>
 <li>If <code>iter</code> does not have standard channel rights, this function may
 return <code>ACCESS_DENIED</code> or component manager may close <code>iter</code>.</li>
 </ul>
+
 
 #### Request {#Realm.ListChildren_Request}
 <table>
@@ -532,6 +555,7 @@ successfully returns, it may return <code>INSTANCE_NOT_FOUND</code>.</p>
 <li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
 </ul>
 
+
 #### Request {#Realm.OpenExposedDir_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -562,10 +586,12 @@ successfully returns, it may return <code>INSTANCE_NOT_FOUND</code>.</p>
 *Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=10)*
 
 
+
 ### DeleteComponentStorage {#StorageAdmin.DeleteComponentStorage}
 
 <p>Deletes the contents of the storage for this component. Does not delete the component's
 subdirectory itself from the backing directory.</p>
+
 
 #### Request {#StorageAdmin.DeleteComponentStorage_Request}
 <table>
@@ -592,6 +618,7 @@ subdirectory itself from the backing directory.</p>
 
 <p>Opens the isolated directory for the given component. The open request will fail if
 the given component's storage has not been provisioned yet.</p>
+
 
 #### Request {#StorageAdmin.OpenComponentStorage_Request}
 <table>
@@ -626,11 +653,13 @@ the given component's storage has not been provisioned yet.</p>
 <p>An interface implemented by ComponentManager that requests the
 ComponentManager stop all components and exit.</p>
 
+
 ### Shutdown {#SystemController.Shutdown}
 
 <p>Stop all components, return an empty result, close this protocol's
 channel, and exit ComponentManager. If this is the root ComponentManager
 is exited we expect the system will reboot.</p>
+
 
 #### Request {#SystemController.Shutdown_Request}
 <table>
@@ -654,9 +683,11 @@ its notion of <em>roughly</em>, and may provide a configuration API to tune this
 has a <code>WorkId</code> that is unique with respect to scheduled work items belonging to the same
 component instance.</p>
 
+
 ### CancelWork {#WorkScheduler.CancelWork}
 
 <p>Cancel the scheduled work item specified by <code>work_id</code>.</p>
+
 
 #### Request {#WorkScheduler.CancelWork_Request}
 <table>
@@ -684,6 +715,7 @@ component instance.</p>
 <p>Schedule a new work item identified by <code>work_id</code>. The work item is to be scheduled roughly
 at the time corresponding to <code>work_request.start</code>. When <code>work_request.period</code> is specified,
 reschedule work roughly every <code>work_request.period</code> until the the work item is canceled.</p>
+
 
 #### Request {#WorkScheduler.ScheduleWork_Request}
 <table>
@@ -722,11 +754,13 @@ would be scheduled in the next <code>batch_period</code>, at which point it will
 deadline. This strategy ensures that each work item is dispatched approximately within
 <code>batch_period</code> of its deadline.</p>
 
+
 ### GetBatchPeriod {#WorkSchedulerControl.GetBatchPeriod}
 
 <p>Get the current period between <code>WorkScheduler</code> attempts to dispatch a batch of work.
 <code>batch_period</code> is a non-negative 64-bit integer in the range [0, 2^63-1], representing a
 number of nanoseconds between dispatching batches of work.</p>
+
 
 #### Request {#WorkSchedulerControl.GetBatchPeriod_Request}
 <table>
@@ -749,6 +783,7 @@ number of nanoseconds between dispatching batches of work.</p>
 <p>Set the current period between <code>WorkScheduler</code> attempts to batch and dispatch a batch of
 work. <code>batch_period</code> is a non-negative 64-bit integer in the range [0, 2^63-1], representing
 a number of nanoseconds between dispatching batches of work.</p>
+
 
 #### Request {#WorkSchedulerControl.SetBatchPeriod_Request}
 <table>
@@ -780,7 +815,9 @@ the scheduled work item identified by <code>work_id</code>.</p>
 <p>Note: The intent of exposing this service is to expose it to the <code>WorkScheduler</code> service
 provider (i.e., the framework) and no one else.</p>
 
+
 ### DoWork {#Worker.DoWork}
+
 
 
 #### Request {#Worker.DoWork_Request}
@@ -814,13 +851,15 @@ provider (i.e., the framework) and no one else.</p>
 <p>A reference to a capability declared in this component.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CapabilityRef.name">
             <td><code>name</code></td>
             <td>
                 <code>string[100]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -829,6 +868,7 @@ provider (i.e., the framework) and no one else.</p>
 *Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=30)*
 
 <p>A reference to one of the component's child instances.</p>
+
 
 
 <table>
@@ -840,6 +880,7 @@ provider (i.e., the framework) and no one else.</p>
             <td><p>The name assigned to the child by its parent. If <code>collection</code> is set,
 <code>name</code> is scoped to <code>collection</code> and the child is a dynamic instance.
 Required.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ChildRef.collection">
@@ -850,6 +891,7 @@ Required.</p>
             <td><p>The collection <code>name</code> belongs to. If omitted, <code>name</code> references a static
 instance. This field must be omitted if the <code>ChildRef</code> is being used in
 a component declaration. Optional.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -861,13 +903,15 @@ a component declaration. Optional.</p>
 <p>A reference to one of the component's collections.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CollectionRef.name">
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -877,13 +921,15 @@ a component declaration. Optional.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ComponentResolver_Resolve_Response.component">
             <td><code>component</code></td>
             <td>
                 <code><a class='link' href='#Component'>Component</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -893,13 +939,15 @@ a component declaration. Optional.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CrashIntrospect_FindComponentByThreadKoid_Response.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#ComponentCrashInfo'>ComponentCrashInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -908,6 +956,7 @@ a component declaration. Optional.</p>
 *Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=27)*
 
 <p>A reference to the environment's debug capabilities.</p>
+
 
 
 <table>
@@ -920,26 +969,30 @@ a component declaration. Optional.</p>
 <p>A key/value pair in an <code>Object</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Entry.key">
             <td><code>key</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Entry.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### EventSource_Subscribe_Response  {#EventSource_Subscribe_Response data-text="EventSource_Subscribe_Response"}
 *Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=311)*
+
 
 
 
@@ -952,13 +1005,15 @@ a component declaration. Optional.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EventSource_TakeStaticEventStream_Response.server_end">
             <td><code>server_end</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#EventStream'>EventStream</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -969,12 +1024,14 @@ a component declaration. Optional.</p>
 <p>A reference to the component framework itself.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### LifecycleController_Bind_Response  {#LifecycleController_Bind_Response data-text="LifecycleController_Bind_Response"}
 *Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=28)*
+
 
 
 
@@ -987,12 +1044,14 @@ a component declaration. Optional.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### LifecycleController_Stop_Response  {#LifecycleController_Stop_Response data-text="LifecycleController_Stop_Response"}
 *Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=38)*
+
 
 
 
@@ -1007,13 +1066,15 @@ a component declaration. Optional.</p>
 Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Object.entries">
             <td><code>entries</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Entry'>Entry</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1024,12 +1085,14 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 <p>A reference to a component's parent instance.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Realm_BindChild_Response  {#Realm_BindChild_Response data-text="Realm_BindChild_Response"}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=48)*
+
 
 
 
@@ -1042,12 +1105,14 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Realm_DestroyChild_Response  {#Realm_DestroyChild_Response data-text="Realm_DestroyChild_Response"}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=109)*
+
 
 
 
@@ -1060,12 +1125,14 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Realm_OpenExposedDir_Response  {#Realm_OpenExposedDir_Response data-text="Realm_OpenExposedDir_Response"}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=72)*
+
 
 
 
@@ -1079,12 +1146,14 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 <p>A reference to the component itself.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### StorageAdmin_DeleteComponentStorage_Response  {#StorageAdmin_DeleteComponentStorage_Response data-text="StorageAdmin_DeleteComponentStorage_Response"}
 *Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=24)*
+
 
 
 
@@ -1098,13 +1167,15 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 <p>A vector is a sequence of values.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Vector.values">
             <td><code>values</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Value'>Value</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1114,19 +1185,22 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WorkSchedulerControl_GetBatchPeriod_Response.batch_period">
             <td><code>batch_period</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### WorkSchedulerControl_SetBatchPeriod_Response  {#WorkSchedulerControl_SetBatchPeriod_Response data-text="WorkSchedulerControl_SetBatchPeriod_Response"}
 *Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=88)*
+
 
 
 
@@ -1139,6 +1213,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -1148,12 +1223,14 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Worker_DoWork_Response  {#Worker_DoWork_Response data-text="Worker_DoWork_Response"}
 *Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=65)*
+
 
 
 
@@ -1173,11 +1250,13 @@ Type: <code>uint32</code>
 <p>Describes the type of dependency implied by the capability.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DependencyType.STRONG">
             <td><code>STRONG</code></td>
             <td><code>1</code></td>
             <td><p>A strong dependency which may be required by components that use it.</p>
+
 </td>
         </tr><tr id="DependencyType.WEAK">
             <td><code>WEAK</code></td>
@@ -1185,12 +1264,14 @@ Type: <code>uint32</code>
             <td><p>A weak dependency which is allowed to form a cycle. Components that use
 a weak dependency must support the dependency being unavailable at
 arbitrary times.</p>
+
 </td>
         </tr><tr id="DependencyType.WEAK_FOR_MIGRATION">
             <td><code>WEAK_FOR_MIGRATION</code></td>
             <td><code>3</code></td>
             <td><p>A weak dependency specifically used to mark cyclic dependencies from
 migrated v1 components.</p>
+
 </td>
         </tr></table>
 
@@ -1202,23 +1283,27 @@ Type: <code>uint32</code>
 <p>The durability of component instances created in a collection.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Durability.PERSISTENT">
             <td><code>PERSISTENT</code></td>
             <td><code>1</code></td>
             <td><p>An instance exists until either it or its parent is destroyed.</p>
+
 </td>
         </tr><tr id="Durability.TRANSIENT">
             <td><code>TRANSIENT</code></td>
             <td><code>2</code></td>
             <td><p>An instance exists until either its parent instance is stopped
 or it is explicitly destroyed.</p>
+
 </td>
         </tr><tr id="Durability.SINGLE_RUN">
             <td><code>SINGLE_RUN</code></td>
             <td><code>3</code></td>
             <td><p>An instance is started upon creation and is immediately destroyed when
 it stops.</p>
+
 </td>
         </tr></table>
 
@@ -1230,17 +1315,20 @@ Type: <code>uint32</code>
 <p>Specifies how a declared environment's initial set of properties are assigned.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EnvironmentExtends.NONE">
             <td><code>NONE</code></td>
             <td><code>0</code></td>
             <td><p>The environment has no initial set of properties.</p>
+
 </td>
         </tr><tr id="EnvironmentExtends.REALM">
             <td><code>REALM</code></td>
             <td><code>1</code></td>
             <td><p>The environment's initial set of properties are inherited from its realm.
 Inherited properties include any fields defined in <code>EnvironmentDecl</code>.</p>
+
 </td>
         </tr></table>
 
@@ -1252,17 +1340,20 @@ Type: <code>uint32</code>
 <p>Describes the consumption mode of an event.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventMode.ASYNC">
             <td><code>ASYNC</code></td>
             <td><code>0</code></td>
             <td><p>The event source dispatches the event and doesn't wait for the listener
 to handle it.</p>
+
 </td>
         </tr><tr id="EventMode.SYNC">
             <td><code>SYNC</code></td>
             <td><code>1</code></td>
             <td><p>The event source awaits the listener to notify it that it's done handling the event.</p>
+
 </td>
         </tr></table>
 
@@ -1276,12 +1367,14 @@ They are FIDL versions of the EventType enum in hooks.rs and have
 the same meaning.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventType.CAPABILITY_REQUESTED">
             <td><code>CAPABILITY_REQUESTED</code></td>
             <td><code>1</code></td>
             <td><p>A capability provided by this component has been requested. The event
 payload carries the request channel.</p>
+
 </td>
         </tr><tr id="EventType.CAPABILITY_ROUTED">
             <td><code>CAPABILITY_ROUTED</code></td>
@@ -1289,17 +1382,20 @@ payload carries the request channel.</p>
             <td><p>A capability is being requested by a component and its routing
 has also been determined.
 The event propagation system is used to supply the capability being requested.</p>
+
 </td>
         </tr><tr id="EventType.PURGED">
             <td><code>PURGED</code></td>
             <td><code>3</code></td>
             <td><p>An instance was purged successfully. The instance is stopped and no longer
 exists in the parent's realm.</p>
+
 </td>
         </tr><tr id="EventType.DIRECTORY_READY">
             <td><code>DIRECTORY_READY</code></td>
             <td><code>4</code></td>
             <td><p>A directory exposed to the framework by a component is available.</p>
+
 </td>
         </tr><tr id="EventType.DISCOVERED">
             <td><code>DISCOVERED</code></td>
@@ -1308,6 +1404,7 @@ exists in the parent's realm.</p>
 of components. Dispatched for dynamic children when they're created, for static
 children when their parent is resolved, and for the root when the component manager
 starts.</p>
+
 </td>
         </tr><tr id="EventType.DESTROYED">
             <td><code>DESTROYED</code></td>
@@ -1316,29 +1413,34 @@ starts.</p>
 this point. The instance still exists in the parent's realm but will soon be removed.
 The instance is considered destroyed when this event is received.
 TODO(fxbug.dev/39417): Ensure the instance is stopped before this event.</p>
+
 </td>
         </tr><tr id="EventType.RESOLVED">
             <td><code>RESOLVED</code></td>
             <td><code>7</code></td>
             <td><p>An instance's declaration was resolved successfully for the first time.</p>
+
 </td>
         </tr><tr id="EventType.STARTED">
             <td><code>STARTED</code></td>
             <td><code>8</code></td>
             <td><p>This instance has started, according to component manager. However, if this is an
 executable component, the runner has further work to do to launch the component.</p>
+
 </td>
         </tr><tr id="EventType.STOPPED">
             <td><code>STOPPED</code></td>
             <td><code>9</code></td>
             <td><p>An instance was stopped successfully.
 This event must occur before Purged.</p>
+
 </td>
         </tr><tr id="EventType.RUNNING">
             <td><code>RUNNING</code></td>
             <td><code>10</code></td>
             <td><p>If requested, this event is dispatched on subscription and indicates
 that the instance has already started and is still running.</p>
+
 </td>
         </tr></table>
 
@@ -1351,11 +1453,13 @@ Type: <code>uint32</code>
 unexpectedly.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OnTerminate.NONE">
             <td><code>NONE</code></td>
             <td><code>0</code></td>
             <td><p>No action, the default</p>
+
 </td>
         </tr><tr id="OnTerminate.REBOOT">
             <td><code>REBOOT</code></td>
@@ -1363,6 +1467,7 @@ unexpectedly.</p>
             <td><p>Trigger a graceful system reboot if the component terminates for any
 reason. This is a specialized feature gated by Component Framework
 security policy.</p>
+
 </td>
         </tr></table>
 
@@ -1374,46 +1479,55 @@ Type: <code>uint32</code>
 <p>The possible error conditions returned by ComponentResolver.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ResolverError.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>1</code></td>
             <td><p>An unexpected error occurred.</p>
+
 </td>
         </tr><tr id="ResolverError.IO">
             <td><code>IO</code></td>
             <td><code>2</code></td>
             <td><p>A general IO error occurred.</p>
+
 </td>
         </tr><tr id="ResolverError.INVALID_ARGS">
             <td><code>INVALID_ARGS</code></td>
             <td><code>3</code></td>
             <td><p>The component URL was malformed.</p>
+
 </td>
         </tr><tr id="ResolverError.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
             <td><code>4</code></td>
             <td><p>The repository specified in the URL is unsupported.</p>
+
 </td>
         </tr><tr id="ResolverError.MANIFEST_NOT_FOUND">
             <td><code>MANIFEST_NOT_FOUND</code></td>
             <td><code>5</code></td>
             <td><p>The component manifest was not found.</p>
+
 </td>
         </tr><tr id="ResolverError.PACKAGE_NOT_FOUND">
             <td><code>PACKAGE_NOT_FOUND</code></td>
             <td><code>6</code></td>
             <td><p>The component's package was not found.</p>
+
 </td>
         </tr><tr id="ResolverError.NO_SPACE">
             <td><code>NO_SPACE</code></td>
             <td><code>7</code></td>
             <td><p>Insufficient space on device to store component's package.</p>
+
 </td>
         </tr><tr id="ResolverError.RESOURCE_UNAVAILABLE">
             <td><code>RESOURCE_UNAVAILABLE</code></td>
             <td><code>8</code></td>
             <td><p>The component is temporarily unavailable.</p>
+
 </td>
         </tr></table>
 
@@ -1425,11 +1539,13 @@ Type: <code>uint32</code>
 <p>Describes under what conditions the component may be started.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StartupMode.LAZY">
             <td><code>LAZY</code></td>
             <td><code>0</code></td>
             <td><p>Start component instance only when another instance binds to it.</p>
+
 </td>
         </tr><tr id="StartupMode.EAGER">
             <td><code>EAGER</code></td>
@@ -1437,6 +1553,7 @@ Type: <code>uint32</code>
             <td><p>Start component instance as soon as parent starts. This mode is only
 supported for statically declared children -- a dynamic instance may only be
 started by binding to it.</p>
+
 </td>
         </tr></table>
 
@@ -1448,6 +1565,7 @@ Type: <code>uint32</code>
 <p>Declares which identifier to use to key a component's isolated storage directory.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StorageId.STATIC_INSTANCE_ID">
             <td><code>STATIC_INSTANCE_ID</code></td>
@@ -1455,6 +1573,7 @@ Type: <code>uint32</code>
             <td><p>Isolated storage directories are keyed using a component's instance ID specified in the
 component ID index. Components which are not listed in the index cannot use or open this
 storage capability.</p>
+
 </td>
         </tr><tr id="StorageId.STATIC_INSTANCE_ID_OR_MONIKER">
             <td><code>STATIC_INSTANCE_ID_OR_MONIKER</code></td>
@@ -1462,6 +1581,7 @@ storage capability.</p>
             <td><p>Isolated storage directories are keyed using a component's instance ID if one is specified
 in the component ID index. Otherwise, a component's relative moniker from the storage
 capability is used to key its isolated storage directory.</p>
+
 </td>
         </tr></table>
 
@@ -1477,6 +1597,7 @@ capability is used to key its isolated storage directory.</p>
 <p>Error payload for CapabilityRequested events</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="CapabilityRequestedError.name">
@@ -1486,6 +1607,7 @@ capability is used to key its isolated storage directory.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of the capability being requested.</p>
+
 </td>
         </tr></table>
 
@@ -1497,6 +1619,7 @@ capability is used to key its isolated storage directory.</p>
 <p>Payload for CapabilityRequested events</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="CapabilityRequestedPayload.name">
@@ -1506,6 +1629,7 @@ capability is used to key its isolated storage directory.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of the capability.</p>
+
 </td>
         </tr><tr id="CapabilityRequestedPayload.capability">
             <td>2</td>
@@ -1515,6 +1639,7 @@ capability is used to key its isolated storage directory.</p>
             </td>
             <td><p>A handle to the server end of the channel to host
 capability.</p>
+
 </td>
         </tr></table>
 
@@ -1526,6 +1651,7 @@ capability.</p>
 <p>Error payload for CapabilityRouted events</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="CapabilityRoutedError.name">
@@ -1535,6 +1661,7 @@ capability.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name of the capability being requested.</p>
+
 </td>
         </tr></table>
 
@@ -1546,6 +1673,7 @@ capability.</p>
 <p>Payload for CapabilityRouted events</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="CapabilityRoutedPayload.name">
@@ -1555,6 +1683,7 @@ capability.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name of capability being requested.</p>
+
 </td>
         </tr></table>
 
@@ -1564,6 +1693,7 @@ capability.</p>
 *Defined in [fuchsia.sys2/child_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/child_decl.fidl;l=10)*
 
 <p>Statically declares a child component instance.</p>
+
 
 
 <table>
@@ -1577,6 +1707,7 @@ capability.</p>
             <td><p>The name assigned to the child by its parent.</p>
 <p>Must be non-empty, unique among all siblings, and contain only the
 following characters: [a-z0-9-_.].</p>
+
 </td>
         </tr><tr id="ChildDecl.url">
             <td>2</td>
@@ -1586,6 +1717,7 @@ following characters: [a-z0-9-_.].</p>
             </td>
             <td><p>The child component's URL.</p>
 <p>Must be non-empty and a well-formed URL.</p>
+
 </td>
         </tr><tr id="ChildDecl.startup">
             <td>3</td>
@@ -1594,6 +1726,7 @@ following characters: [a-z0-9-_.].</p>
                 <code><a class='link' href='#StartupMode'>StartupMode</a></code>
             </td>
             <td><p>The startup mode for the component instance.</p>
+
 </td>
         </tr><tr id="ChildDecl.environment">
             <td>4</td>
@@ -1605,6 +1738,7 @@ following characters: [a-z0-9-_.].</p>
 <p>Must be non-empty, reference an environment defined in the containing
 <code>ComponentDecl</code>, and contain only the following characters:
 [a-z0-9-_.].</p>
+
 </td>
         </tr><tr id="ChildDecl.on_terminate">
             <td>5</td>
@@ -1614,6 +1748,7 @@ following characters: [a-z0-9-_.].</p>
             </td>
             <td><p>The action to take if this component instance terminates unexpectedly.</p>
 <p>May be unset, in which case defaults to <code>NONE</code>.</p>
+
 </td>
         </tr></table>
 
@@ -1623,6 +1758,7 @@ following characters: [a-z0-9-_.].</p>
 *Defined in [fuchsia.sys2/collection_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/collection_decl.fidl;l=9)*
 
 <p>Statically declares a component instance collection.</p>
+
 
 
 <table>
@@ -1635,6 +1771,7 @@ following characters: [a-z0-9-_.].</p>
             </td>
             <td><p>The name of the collection. Instances created in the collection are
 scoped to this name.</p>
+
 </td>
         </tr><tr id="CollectionDecl.durability">
             <td>2</td>
@@ -1643,6 +1780,7 @@ scoped to this name.</p>
                 <code><a class='link' href='#Durability'>Durability</a></code>
             </td>
             <td><p>The durability of instances in the collection.</p>
+
 </td>
         </tr><tr id="CollectionDecl.environment">
             <td>3</td>
@@ -1654,6 +1792,7 @@ scoped to this name.</p>
 <p>Must be non-empty, reference an environment defined in the containing
 <code>ComponentDecl</code>, and contain only the following characters:
 [a-z0-9-_.].</p>
+
 </td>
         </tr></table>
 
@@ -1667,6 +1806,7 @@ scoped to this name.</p>
 content, and relevant metadata.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Component.resolved_url">
@@ -1678,6 +1818,7 @@ content, and relevant metadata.</p>
             <td><p>The resolved URL of the component.
 This is the canonical URL obtained by the component resolver after
 following redirects and resolving relative paths.</p>
+
 </td>
         </tr><tr id="Component.decl">
             <td>2</td>
@@ -1688,6 +1829,7 @@ following redirects and resolving relative paths.</p>
             <td><p>Binary representation of the component's declaration (<code>fuchsia.sys2.ComponentDecl</code>).
 This information is typically obtained from the component's manifest
 or generated by the component resolver.</p>
+
 </td>
         </tr><tr id="Component.package">
             <td>3</td>
@@ -1705,6 +1847,7 @@ applications.</p>
 <p>Most runners, including but not limited to the builtin ELF runner,
 require the package's directory connection to have OPEN_RIGHT_EXECUTABLE
 rights in order to run the resolved component.</p>
+
 </td>
         </tr></table>
 
@@ -1716,6 +1859,7 @@ rights in order to run the resolved component.</p>
 <p>Information stored when a thread crashes.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ComponentCrashInfo.url">
@@ -1724,7 +1868,8 @@ rights in order to run the resolved component.</p>
             <td>
                 <code>string[4096]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ComponentDecl  {#ComponentDecl data-text="ComponentDecl"}
@@ -1738,6 +1883,7 @@ if it has one or may be generated at runtime by a component resolver for
 those that don't.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ComponentDecl.program">
@@ -1748,6 +1894,7 @@ those that don't.</p>
             </td>
             <td><p>Information about the program to run when the component is executed.
 Omitted for non-executable components.</p>
+
 </td>
         </tr><tr id="ComponentDecl.uses">
             <td>2</td>
@@ -1759,6 +1906,7 @@ Omitted for non-executable components.</p>
 capabilities offered to the component that are installed in its incoming
 namespace.</p>
 <p>The used capabilities must be unique and non-overlapping.</p>
+
 </td>
         </tr><tr id="ComponentDecl.exposes">
             <td>3</td>
@@ -1770,6 +1918,7 @@ namespace.</p>
 capabilities that are made visible to the parent. The parent
 may <code>offer</code> these capabilities to its children, but not <code>use</code> them.</p>
 <p>The exposed capabilities must be unique and non-overlapping.</p>
+
 </td>
         </tr><tr id="ComponentDecl.offers">
             <td>4</td>
@@ -1781,6 +1930,7 @@ may <code>offer</code> these capabilities to its children, but not <code>use</co
 of capabilities that the given children may <code>use</code>, which may come from a
 child, the parent, or the component's own outgoing namespace.</p>
 <p>The offered capabilities must be unique and non-overlapping.</p>
+
 </td>
         </tr><tr id="ComponentDecl.capabilities">
             <td>5</td>
@@ -1789,6 +1939,7 @@ child, the parent, or the component's own outgoing namespace.</p>
                 <code>vector&lt;<a class='link' href='#CapabilityDecl'>CapabilityDecl</a>&gt;</code>
             </td>
             <td><p>List of capabilities defined by the component.</p>
+
 </td>
         </tr><tr id="ComponentDecl.children">
             <td>6</td>
@@ -1798,6 +1949,7 @@ child, the parent, or the component's own outgoing namespace.</p>
             </td>
             <td><p>The component's statically instantiated children. The children must have
 unique names.</p>
+
 </td>
         </tr><tr id="ComponentDecl.collections">
             <td>7</td>
@@ -1806,6 +1958,7 @@ unique names.</p>
                 <code>vector&lt;<a class='link' href='#CollectionDecl'>CollectionDecl</a>&gt;</code>
             </td>
             <td><p>The component's collections. The collections must have unique names.</p>
+
 </td>
         </tr><tr id="ComponentDecl.environments">
             <td>8</td>
@@ -1816,6 +1969,7 @@ unique names.</p>
             <td><p>List of environments created by this component.
 Environments are assigned to children and control aspects of a child component's
 runtime.</p>
+
 </td>
         </tr><tr id="ComponentDecl.facets">
             <td>9</td>
@@ -1824,6 +1978,7 @@ runtime.</p>
                 <code><a class='link' href='#Object'>Object</a></code>
             </td>
             <td><p>Additional metadata about the component.</p>
+
 </td>
         </tr></table>
 
@@ -1831,6 +1986,7 @@ runtime.</p>
 
 
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=130)*
+
 
 
 
@@ -1848,6 +2004,7 @@ handles will result in an error. This argument is only supported for components
 in a collection with <code>SingleRun</code> durability.</p>
 <p>If the runner for the component does not support the numbered handles it is
 expected to close the handles.</p>
+
 </td>
         </tr></table>
 
@@ -1863,6 +2020,7 @@ it available to any component in the environment that uses it with
 https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="DebugProtocolRegistration.source">
@@ -1873,6 +2031,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must be
 <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+
 </td>
         </tr><tr id="DebugProtocolRegistration.source_name">
             <td>2</td>
@@ -1881,6 +2040,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name identifying the protocol being offered.</p>
+
 </td>
         </tr><tr id="DebugProtocolRegistration.target_name">
             <td>3</td>
@@ -1889,6 +2049,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name by which the capability is being offered.</p>
+
 </td>
         </tr></table>
 
@@ -1898,6 +2059,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 *Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=165)*
 
 <p>Error payload for Destroyed events.</p>
+
 
 
 <table>
@@ -1910,6 +2072,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 *Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=238)*
 
 <p>Payload for Destroyed events.</p>
+
 
 
 <table>
@@ -1926,6 +2089,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="DirectoryDecl.name">
@@ -1935,6 +2099,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of this directory.</p>
+
 </td>
         </tr><tr id="DirectoryDecl.source_path">
             <td>2</td>
@@ -1943,6 +2108,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
                 <code>string[1024]</code>
             </td>
             <td><p>The path to the directory in the component's outgoing directory.</p>
+
 </td>
         </tr><tr id="DirectoryDecl.rights">
             <td>3</td>
@@ -1951,6 +2117,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
                 <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Rights'>Rights</a></code>
             </td>
             <td><p>The maximum rights that can be set by a component using this directory.</p>
+
 </td>
         </tr></table>
 
@@ -1962,6 +2129,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 <p>Error payload for DirectoryReady events</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="DirectoryReadyError.name">
@@ -1971,6 +2139,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of the capability.</p>
+
 </td>
         </tr></table>
 
@@ -1982,6 +2151,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 <p>Payload for DirectoryReady events</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="DirectoryReadyPayload.name">
@@ -1991,6 +2161,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of the capability.</p>
+
 </td>
         </tr><tr id="DirectoryReadyPayload.node">
             <td>2</td>
@@ -1999,6 +2170,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
             </td>
             <td><p>Channel to the directory capability.</p>
+
 </td>
         </tr></table>
 
@@ -2008,6 +2180,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 *Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=150)*
 
 <p>Error payload for Discovered events.</p>
+
 
 
 <table>
@@ -2022,6 +2195,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 <p>Payload for Discovered events.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
@@ -2034,6 +2208,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 <p>Declares an environment which configures a realm.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="EnvironmentDecl.name">
@@ -2043,6 +2218,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of this environment.</p>
+
 </td>
         </tr><tr id="EnvironmentDecl.extends">
             <td>2</td>
@@ -2051,6 +2227,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
                 <code><a class='link' href='#EnvironmentExtends'>EnvironmentExtends</a></code>
             </td>
             <td><p>Specifies how the initial state of this environment is constructed.</p>
+
 </td>
         </tr><tr id="EnvironmentDecl.runners">
             <td>3</td>
@@ -2061,6 +2238,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
             <td><p>List of runners available in this environment.</p>
 <p>This list determines the total set of runners that are available for any
 component in the environment to use.</p>
+
 </td>
         </tr><tr id="EnvironmentDecl.resolvers">
             <td>4</td>
@@ -2072,6 +2250,7 @@ component in the environment to use.</p>
 These registrations determine how components are resolved in the realm.
 If the component URL scheme does not match any of these resolvers, URL resolution
 is delegated to the parent environment, if this environment <code>extends</code> from <code>REALM</code>.</p>
+
 </td>
         </tr><tr id="EnvironmentDecl.debug_capabilities">
             <td>5</td>
@@ -2084,6 +2263,7 @@ is delegated to the parent environment, if this environment <code>extends</code>
 with a <code>use</code> declaration with <code>source == debug</code>.  Only capabilities
 intended to support development should be declared here, and they are
 only allowed if explicitly included in the component manager allowlist.</p>
+
 </td>
         </tr><tr id="EnvironmentDecl.stop_timeout_ms">
             <td>6</td>
@@ -2093,6 +2273,7 @@ only allowed if explicitly included in the component manager allowlist.</p>
             </td>
             <td><p>The duration in milliseconds that the component will have to stop before
 it is killed.</p>
+
 </td>
         </tr></table>
 
@@ -2104,6 +2285,7 @@ it is killed.</p>
 <p>Contains all information about a single event</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Event.header">
@@ -2113,6 +2295,7 @@ it is killed.</p>
                 <code><a class='link' href='#EventHeader'>EventHeader</a></code>
             </td>
             <td><p>Information about the component for which this event was generated.</p>
+
 </td>
         </tr><tr id="Event.event_result">
             <td>2</td>
@@ -2121,6 +2304,7 @@ it is killed.</p>
                 <code><a class='link' href='#EventResult'>EventResult</a></code>
             </td>
             <td><p>Optional payload for some event types</p>
+
 </td>
         </tr><tr id="Event.handler">
             <td>3</td>
@@ -2130,6 +2314,7 @@ it is killed.</p>
             </td>
             <td><p>Handler for resuming from event
 This will be absent if this is an async event.</p>
+
 </td>
         </tr></table>
 
@@ -2139,6 +2324,7 @@ This will be absent if this is an async event.</p>
 *Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=88)*
 
 <p>Corresponds to an error that occurred during a state transition.</p>
+
 
 
 <table>
@@ -2152,6 +2338,7 @@ This will be absent if this is an async event.</p>
             <td><p>A string describing the error that occurred.
 TODO(fxbug.dev/49792): We should be sending structured errors, and not simply strings.
 This is a placeholder pending further internal component manager refactors.</p>
+
 </td>
         </tr><tr id="EventError.error_payload">
             <td>2</td>
@@ -2160,6 +2347,7 @@ This is a placeholder pending further internal component manager refactors.</p>
                 <code><a class='link' href='#EventErrorPayload'>EventErrorPayload</a></code>
             </td>
             <td><p>The error payload of the event if any.</p>
+
 </td>
         </tr></table>
 
@@ -2171,6 +2359,7 @@ This is a placeholder pending further internal component manager refactors.</p>
 <p>A head providing metadata about a target component instance.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="EventHeader.event_type">
@@ -2180,6 +2369,7 @@ This is a placeholder pending further internal component manager refactors.</p>
                 <code><a class='link' href='#EventType'>EventType</a></code>
             </td>
             <td><p>Event type corresponding to the event</p>
+
 </td>
         </tr><tr id="EventHeader.moniker">
             <td>2</td>
@@ -2188,6 +2378,7 @@ This is a placeholder pending further internal component manager refactors.</p>
                 <code>string[4096]</code>
             </td>
             <td><p>Relative moniker identifying the component instance. Relative to the scope of the event.</p>
+
 </td>
         </tr><tr id="EventHeader.component_url">
             <td>3</td>
@@ -2196,6 +2387,7 @@ This is a placeholder pending further internal component manager refactors.</p>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
             <td><p>URL used to resolve the component.</p>
+
 </td>
         </tr><tr id="EventHeader.timestamp">
             <td>4</td>
@@ -2204,6 +2396,7 @@ This is a placeholder pending further internal component manager refactors.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>Time when the event occurred.</p>
+
 </td>
         </tr></table>
 
@@ -2215,6 +2408,7 @@ This is a placeholder pending further internal component manager refactors.</p>
 <p>Indicates the event name to subscribe to with a given event mode.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="EventSubscription.event_name">
@@ -2223,7 +2417,8 @@ This is a placeholder pending further internal component manager refactors.</p>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="EventSubscription.mode">
             <td>2</td>
             <td><code>mode</code></td>
@@ -2231,6 +2426,7 @@ This is a placeholder pending further internal component manager refactors.</p>
                 <code><a class='link' href='#EventMode'>EventMode</a></code>
             </td>
             <td><p>The event mode with which to subscribe to the event names above.</p>
+
 </td>
         </tr></table>
 
@@ -2243,6 +2439,7 @@ This is a placeholder pending further internal component manager refactors.</p>
 directory exposed by the component or one of its children at runtime.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeDirectoryDecl.source">
@@ -2253,6 +2450,7 @@ directory exposed by the component or one of its children at runtime.</p>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must
 be <code>self</code> or <code>child</code>.</p>
+
 </td>
         </tr><tr id="ExposeDirectoryDecl.source_name">
             <td>2</td>
@@ -2262,6 +2460,7 @@ be <code>self</code> or <code>child</code>.</p>
             </td>
             <td><p>Name identifying the directory, by which it was presented to this
 component.</p>
+
 </td>
         </tr><tr id="ExposeDirectoryDecl.target">
             <td>3</td>
@@ -2271,6 +2470,7 @@ component.</p>
             </td>
             <td><p>The destination to which the directory is exposed: either the component's realm or the
 framework.</p>
+
 </td>
         </tr><tr id="ExposeDirectoryDecl.target_name">
             <td>4</td>
@@ -2279,6 +2479,7 @@ framework.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name by which the capability is being exposed.</p>
+
 </td>
         </tr><tr id="ExposeDirectoryDecl.rights">
             <td>5</td>
@@ -2288,6 +2489,7 @@ framework.</p>
             </td>
             <td><p>The maximum rights that can be set by a component using this directory,
 required iff <code>source == self</code>.</p>
+
 </td>
         </tr><tr id="ExposeDirectoryDecl.subdir">
             <td>6</td>
@@ -2296,6 +2498,7 @@ required iff <code>source == self</code>.</p>
                 <code>string[1024]</code>
             </td>
             <td><p>The subdirectory of this directory to expose instead of the root. Optional.</p>
+
 </td>
         </tr></table>
 
@@ -2310,6 +2513,7 @@ a protocol exposed by the component or one of its children at runtime.</p>
 https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeProtocolDecl.source">
@@ -2320,6 +2524,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must
 be <code>self</code> or <code>child</code>.</p>
+
 </td>
         </tr><tr id="ExposeProtocolDecl.source_name">
             <td>2</td>
@@ -2329,6 +2534,7 @@ be <code>self</code> or <code>child</code>.</p>
             </td>
             <td><p>Name identifying the protocol, by which it was presented to this
 component.</p>
+
 </td>
         </tr><tr id="ExposeProtocolDecl.target">
             <td>3</td>
@@ -2338,6 +2544,7 @@ component.</p>
             </td>
             <td><p>The destination to which the protocol is exposed: either the component's
 realm or the framework.</p>
+
 </td>
         </tr><tr id="ExposeProtocolDecl.target_name">
             <td>4</td>
@@ -2346,6 +2553,7 @@ realm or the framework.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name by which the capability is being exposed.</p>
+
 </td>
         </tr></table>
 
@@ -2358,6 +2566,7 @@ realm or the framework.</p>
 resolver exposed by the component or one of its children at runtime.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeResolverDecl.source">
@@ -2368,6 +2577,7 @@ resolver exposed by the component or one of its children at runtime.</p>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must
 be <code>self</code> or <code>child</code>.</p>
+
 </td>
         </tr><tr id="ExposeResolverDecl.source_name">
             <td>2</td>
@@ -2376,6 +2586,7 @@ be <code>self</code> or <code>child</code>.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of the resolver, by which it was presented to this component.</p>
+
 </td>
         </tr><tr id="ExposeResolverDecl.target">
             <td>3</td>
@@ -2385,6 +2596,7 @@ be <code>self</code> or <code>child</code>.</p>
             </td>
             <td><p>The destination to which the resolver is exposed: either the component's realm or the
 framework.</p>
+
 </td>
         </tr><tr id="ExposeResolverDecl.target_name">
             <td>4</td>
@@ -2393,6 +2605,7 @@ framework.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name by which the capability is being exposed.</p>
+
 </td>
         </tr></table>
 
@@ -2405,6 +2618,7 @@ framework.</p>
 runner exposed by the component or one of its children at runtime.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeRunnerDecl.source">
@@ -2415,6 +2629,7 @@ runner exposed by the component or one of its children at runtime.</p>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must
 be <code>self</code> or <code>child</code>.</p>
+
 </td>
         </tr><tr id="ExposeRunnerDecl.source_name">
             <td>2</td>
@@ -2423,6 +2638,7 @@ be <code>self</code> or <code>child</code>.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of the runner, by which it was presented to this component.</p>
+
 </td>
         </tr><tr id="ExposeRunnerDecl.target">
             <td>3</td>
@@ -2432,6 +2648,7 @@ be <code>self</code> or <code>child</code>.</p>
             </td>
             <td><p>The destination to which the runner is exposed: either the component's realm or the
 framework.</p>
+
 </td>
         </tr><tr id="ExposeRunnerDecl.target_name">
             <td>4</td>
@@ -2440,6 +2657,7 @@ framework.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name by which the capability is being exposed.</p>
+
 </td>
         </tr></table>
 
@@ -2454,6 +2672,7 @@ service exposed by the component or one of its children at runtime.</p>
 https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeServiceDecl.source">
@@ -2464,6 +2683,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must
 be <code>self</code> or <code>child</code>.</p>
+
 </td>
         </tr><tr id="ExposeServiceDecl.source_name">
             <td>2</td>
@@ -2473,6 +2693,7 @@ be <code>self</code> or <code>child</code>.</p>
             </td>
             <td><p>Name identifying the service, by which it was presented to this
 component.</p>
+
 </td>
         </tr><tr id="ExposeServiceDecl.target">
             <td>3</td>
@@ -2482,6 +2703,7 @@ component.</p>
             </td>
             <td><p>The destination to which the service is exposed: either the component's realm or the
 framework.</p>
+
 </td>
         </tr><tr id="ExposeServiceDecl.target_name">
             <td>4</td>
@@ -2490,6 +2712,7 @@ framework.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name by which the capability is being exposed.</p>
+
 </td>
         </tr></table>
 
@@ -2503,6 +2726,7 @@ may have been offered by the component's containing realm, the component
 itself, or one of its other children.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferDirectoryDecl.source">
@@ -2513,6 +2737,7 @@ itself, or one of its other children.</p>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must be
 <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+
 </td>
         </tr><tr id="OfferDirectoryDecl.source_name">
             <td>2</td>
@@ -2521,6 +2746,7 @@ itself, or one of its other children.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name identifying the directory being offered.</p>
+
 </td>
         </tr><tr id="OfferDirectoryDecl.target">
             <td>3</td>
@@ -2530,6 +2756,7 @@ itself, or one of its other children.</p>
             </td>
             <td><p>Reference to the target of the capability. Must be <code>child</code> or
 <code>collection</code>.</p>
+
 </td>
         </tr><tr id="OfferDirectoryDecl.target_name">
             <td>4</td>
@@ -2538,6 +2765,7 @@ itself, or one of its other children.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name by which the capability is being offered.</p>
+
 </td>
         </tr><tr id="OfferDirectoryDecl.rights">
             <td>5</td>
@@ -2547,6 +2775,7 @@ itself, or one of its other children.</p>
             </td>
             <td><p>The maximum rights that can be set by a component using this directory,
 required iff <code>source == self</code>.</p>
+
 </td>
         </tr><tr id="OfferDirectoryDecl.subdir">
             <td>6</td>
@@ -2555,6 +2784,7 @@ required iff <code>source == self</code>.</p>
                 <code>string[1024]</code>
             </td>
             <td><p>The subdirectory of this directory to offer instead of the root. Optional.</p>
+
 </td>
         </tr><tr id="OfferDirectoryDecl.dependency_type">
             <td>7</td>
@@ -2565,6 +2795,7 @@ required iff <code>source == self</code>.</p>
             <td><p>The dependency type this offer represents. A component which recieves a
 weak offer must support the offered capability being unavailable at any
 point.</p>
+
 </td>
         </tr></table>
 
@@ -2576,6 +2807,7 @@ point.</p>
 <p>Declares an event offered by a component.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferEventDecl.source">
@@ -2585,6 +2817,7 @@ point.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the event. Must be <code>parent</code>.</p>
+
 </td>
         </tr><tr id="OfferEventDecl.source_name">
             <td>2</td>
@@ -2593,6 +2826,7 @@ point.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name of the event being offered.</p>
+
 </td>
         </tr><tr id="OfferEventDecl.target">
             <td>3</td>
@@ -2601,6 +2835,7 @@ point.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>Reference to the target of the event. Must be <code>child</code> or <code>collection</code>.</p>
+
 </td>
         </tr><tr id="OfferEventDecl.target_name">
             <td>4</td>
@@ -2609,6 +2844,7 @@ point.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name under which the event is being offered.</p>
+
 </td>
         </tr><tr id="OfferEventDecl.mode">
             <td>5</td>
@@ -2617,6 +2853,7 @@ point.</p>
                 <code><a class='link' href='#EventMode'>EventMode</a></code>
             </td>
             <td><p>The mode offered for the event.</p>
+
 </td>
         </tr><tr id="OfferEventDecl.filter">
             <td>6</td>
@@ -2626,6 +2863,7 @@ point.</p>
             </td>
             <td><p>Filter for the event. The structure of the filter depends on the event type. May be absent
 for some events.</p>
+
 </td>
         </tr></table>
 
@@ -2641,6 +2879,7 @@ component itself, or one of its other children.</p>
 https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferProtocolDecl.source">
@@ -2651,6 +2890,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must be
 <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+
 </td>
         </tr><tr id="OfferProtocolDecl.source_name">
             <td>2</td>
@@ -2659,6 +2899,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name identifying the protocol being offered.</p>
+
 </td>
         </tr><tr id="OfferProtocolDecl.target">
             <td>3</td>
@@ -2667,6 +2908,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>Reference to the target. Must be <code>child</code> or <code>collection</code>.</p>
+
 </td>
         </tr><tr id="OfferProtocolDecl.target_name">
             <td>4</td>
@@ -2675,6 +2917,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name by which the capability is being offered.</p>
+
 </td>
         </tr><tr id="OfferProtocolDecl.dependency_type">
             <td>5</td>
@@ -2685,6 +2928,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             <td><p>The dependency type this offer represents. A component which recieves a
 weak offer must support the offered capability being unavailable at any
 point.</p>
+
 </td>
         </tr></table>
 
@@ -2698,6 +2942,7 @@ may have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferResolverDecl.source">
@@ -2708,6 +2953,7 @@ or one of its other children.</p>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must be
 <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+
 </td>
         </tr><tr id="OfferResolverDecl.source_name">
             <td>2</td>
@@ -2716,6 +2962,7 @@ or one of its other children.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name of the resolver being offered.</p>
+
 </td>
         </tr><tr id="OfferResolverDecl.target">
             <td>3</td>
@@ -2725,6 +2972,7 @@ or one of its other children.</p>
             </td>
             <td><p>Reference to the target of the capability. Must be <code>child</code> or
 <code>collection</code>.</p>
+
 </td>
         </tr><tr id="OfferResolverDecl.target_name">
             <td>4</td>
@@ -2733,6 +2981,7 @@ or one of its other children.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name under which the capability is being offered.</p>
+
 </td>
         </tr></table>
 
@@ -2746,6 +2995,7 @@ have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferRunnerDecl.source">
@@ -2756,6 +3006,7 @@ or one of its other children.</p>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must be
 <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+
 </td>
         </tr><tr id="OfferRunnerDecl.source_name">
             <td>2</td>
@@ -2764,6 +3015,7 @@ or one of its other children.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name of the runner being offered.</p>
+
 </td>
         </tr><tr id="OfferRunnerDecl.target">
             <td>3</td>
@@ -2773,6 +3025,7 @@ or one of its other children.</p>
             </td>
             <td><p>Reference to the target of the capability. Must be <code>child</code> or
 <code>collection</code>.</p>
+
 </td>
         </tr><tr id="OfferRunnerDecl.target_name">
             <td>4</td>
@@ -2781,6 +3034,7 @@ or one of its other children.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name under which the capability is being offered.</p>
+
 </td>
         </tr></table>
 
@@ -2796,6 +3050,7 @@ or one of its other children.</p>
 https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferServiceDecl.source">
@@ -2806,6 +3061,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must be
 <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+
 </td>
         </tr><tr id="OfferServiceDecl.source_name">
             <td>2</td>
@@ -2814,6 +3070,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name identifying the service being offered.</p>
+
 </td>
         </tr><tr id="OfferServiceDecl.target">
             <td>3</td>
@@ -2822,6 +3079,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>Reference to the target. Must be <code>child</code> or <code>collection</code>.</p>
+
 </td>
         </tr><tr id="OfferServiceDecl.target_name">
             <td>4</td>
@@ -2830,6 +3088,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name under which the capability is being offered.</p>
+
 </td>
         </tr></table>
 
@@ -2843,6 +3102,7 @@ such as meta storage offered by the component's containing realm or cache
 storage offered by the component itself.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferStorageDecl.source_name">
@@ -2852,6 +3112,7 @@ storage offered by the component itself.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of the storage capability being offered</p>
+
 </td>
         </tr><tr id="OfferStorageDecl.source">
             <td>2</td>
@@ -2860,6 +3121,7 @@ storage offered by the component itself.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The source of the storage capability. Must be <code>parent</code> or <code>storage</code>.</p>
+
 </td>
         </tr><tr id="OfferStorageDecl.target">
             <td>3</td>
@@ -2869,6 +3131,7 @@ storage offered by the component itself.</p>
             </td>
             <td><p>Reference to the target of the capability. Must be <code>child</code> or
 <code>collection</code>.</p>
+
 </td>
         </tr><tr id="OfferStorageDecl.target_name">
             <td>4</td>
@@ -2877,6 +3140,7 @@ storage offered by the component itself.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name the storage capability is being offered as</p>
+
 </td>
         </tr></table>
 
@@ -2889,6 +3153,7 @@ storage offered by the component itself.</p>
 <p>This object provides access to a package's content and relevant metadata.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Package.package_url">
@@ -2898,6 +3163,7 @@ storage offered by the component itself.</p>
                 <code>string</code>
             </td>
             <td><p>The URL of the package itself.</p>
+
 </td>
         </tr><tr id="Package.package_dir">
             <td>2</td>
@@ -2906,6 +3172,7 @@ storage offered by the component itself.</p>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>The package's content directory.</p>
+
 </td>
         </tr></table>
 
@@ -2921,6 +3188,7 @@ use and pass runner-specific program information to it.</p>
 https://fuchsia.dev/fuchsia-src/glossary#runner</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ProgramDecl.runner">
@@ -2932,6 +3200,7 @@ https://fuchsia.dev/fuchsia-src/glossary#runner</p>
             <td><p>The name of the runner to use to run the component. Must match a
 <code>RunnerRegistration</code> in the component's environment.</p>
 <p>This may be absent if a <code>UseRunnerDecl</code> is set instead.</p>
+
 </td>
         </tr><tr id="ProgramDecl.info">
             <td>2</td>
@@ -2944,6 +3213,7 @@ component manager provides the contents of this dictionary to the runner
 when executing this program.</p>
 <p>For instance, this might contain a path to the program's executable
 image, or program arguments.</p>
+
 </td>
         </tr></table>
 
@@ -2957,6 +3227,7 @@ image, or program arguments.</p>
 https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ProtocolDecl.name">
@@ -2966,6 +3237,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of this protocol.</p>
+
 </td>
         </tr><tr id="ProtocolDecl.source_path">
             <td>2</td>
@@ -2974,6 +3246,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
                 <code>string[1024]</code>
             </td>
             <td><p>The path to the protocol in the component's outgoing directory.</p>
+
 </td>
         </tr></table>
 
@@ -2983,6 +3256,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 *Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=153)*
 
 <p>Error payload for Purged events.</p>
+
 
 
 <table>
@@ -2997,6 +3271,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 <p>Payload for Purged events.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
@@ -3009,6 +3284,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 <p>Error payload for Resolved events.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
@@ -3019,6 +3295,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 *Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=241)*
 
 <p>Payload for Resolved events.</p>
+
 
 
 <table>
@@ -3034,6 +3311,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 See <code>fuchsia.sys2.ComponentResolver</code> for the protocol resolvers are expected to implement.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ResolverDecl.name">
@@ -3044,6 +3322,7 @@ See <code>fuchsia.sys2.ComponentResolver</code> for the protocol resolvers are e
             </td>
             <td><p>The name of this resolver.
 Must be non-empty, unique among resolvers declared in the same <code>ComponentDecl</code>.</p>
+
 </td>
         </tr><tr id="ResolverDecl.source_path">
             <td>2</td>
@@ -3052,6 +3331,7 @@ Must be non-empty, unique among resolvers declared in the same <code>ComponentDe
                 <code>string[1024]</code>
             </td>
             <td><p>The path to the resolver protocol in the component's outgoing directory</p>
+
 </td>
         </tr></table>
 
@@ -3063,6 +3343,7 @@ Must be non-empty, unique among resolvers declared in the same <code>ComponentDe
 <p>A mapping of URL scheme to resolver name.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ResolverRegistration.resolver">
@@ -3072,6 +3353,7 @@ Must be non-empty, unique among resolvers declared in the same <code>ComponentDe
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of the resolver.</p>
+
 </td>
         </tr><tr id="ResolverRegistration.source">
             <td>2</td>
@@ -3081,6 +3363,7 @@ Must be non-empty, unique among resolvers declared in the same <code>ComponentDe
             </td>
             <td><p>The provider of the capability relative to the component itself. Must be
 <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+
 </td>
         </tr><tr id="ResolverRegistration.scheme">
             <td>3</td>
@@ -3092,6 +3375,7 @@ Must be non-empty, unique among resolvers declared in the same <code>ComponentDe
 Only one resolver may be registered to a particular URL scheme.
 The URL scheme must start with a lowercase ASCII letter (a-z), and may contain
 lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</code>.</p>
+
 </td>
         </tr></table>
 
@@ -3101,6 +3385,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
 *Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=94)*
 
 <p>Declares a runner capability backed by a service.</p>
+
 
 
 <table>
@@ -3113,6 +3398,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
             </td>
             <td><p>The name of this runner.
 Must be non-empty, unique among runners declared in the same <code>ComponentDecl</code>.</p>
+
 </td>
         </tr><tr id="RunnerDecl.source_path">
             <td>2</td>
@@ -3121,6 +3407,7 @@ Must be non-empty, unique among runners declared in the same <code>ComponentDecl
                 <code>string[1024]</code>
             </td>
             <td><p>The path to the runner protocol in the component's outgoing directory.</p>
+
 </td>
         </tr></table>
 
@@ -3130,6 +3417,7 @@ Must be non-empty, unique among runners declared in the same <code>ComponentDecl
 *Defined in [fuchsia.sys2/environment_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl;l=51)*
 
 <p>A repository of the runners available in an environment.</p>
+
 
 
 <table>
@@ -3142,6 +3430,7 @@ Must be non-empty, unique among runners declared in the same <code>ComponentDecl
             </td>
             <td><p>The name of the runner capability as it's exposed to, offered, or
 defined by this component.</p>
+
 </td>
         </tr><tr id="RunnerRegistration.source">
             <td>2</td>
@@ -3151,6 +3440,7 @@ defined by this component.</p>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must be
 <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+
 </td>
         </tr><tr id="RunnerRegistration.target_name">
             <td>3</td>
@@ -3159,6 +3449,7 @@ defined by this component.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name by which the runner is made available in this environment.</p>
+
 </td>
         </tr></table>
 
@@ -3170,6 +3461,7 @@ defined by this component.</p>
 <p>Error payload for Running events.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="RunningError.started_timestamp">
@@ -3179,6 +3471,7 @@ defined by this component.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>Time when the component started.</p>
+
 </td>
         </tr></table>
 
@@ -3190,6 +3483,7 @@ defined by this component.</p>
 <p>Payload for Running events.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="RunningPayload.started_timestamp">
@@ -3199,6 +3493,7 @@ defined by this component.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>Time when the component started.</p>
+
 </td>
         </tr></table>
 
@@ -3212,6 +3507,7 @@ defined by this component.</p>
 https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ServiceDecl.name">
@@ -3221,6 +3517,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of this service.</p>
+
 </td>
         </tr><tr id="ServiceDecl.source_path">
             <td>2</td>
@@ -3229,6 +3526,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
                 <code>string[1024]</code>
             </td>
             <td><p>The path to the service in the component's outgoing directory.</p>
+
 </td>
         </tr></table>
 
@@ -3238,6 +3536,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 *Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=168)*
 
 <p>Error payload for Started events.</p>
+
 
 
 <table>
@@ -3252,6 +3551,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 <p>Payload for Started events.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
@@ -3262,6 +3562,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 *Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=171)*
 
 <p>Error payload for Stopped events.</p>
+
 
 
 <table>
@@ -3276,6 +3577,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 <p>Payload for Stopped events.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="StoppedPayload.status">
@@ -3288,6 +3590,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 protocol channel. This is the exit status of the component. The
 possible status values and their meaning are described in the definition
 of the ComponentController protocol.</p>
+
 </td>
         </tr></table>
 
@@ -3300,6 +3603,7 @@ of the ComponentController protocol.</p>
 or meta storage can be offered.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="StorageDecl.name">
@@ -3309,6 +3613,7 @@ or meta storage can be offered.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of this storage</p>
+
 </td>
         </tr><tr id="StorageDecl.source">
             <td>2</td>
@@ -3318,6 +3623,7 @@ or meta storage can be offered.</p>
             </td>
             <td><p>The provider of the backing directory capability relative to the
 component itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+
 </td>
         </tr><tr id="StorageDecl.backing_dir">
             <td>3</td>
@@ -3327,6 +3633,7 @@ component itself. Must be <code>parent</code>, <code>self</code>, or <code>child
             </td>
             <td><p>The name of the directory capability from <code>source</code> that backs the
 storage.</p>
+
 </td>
         </tr><tr id="StorageDecl.subdir">
             <td>4</td>
@@ -3335,6 +3642,7 @@ storage.</p>
                 <code>string[1024]</code>
             </td>
             <td><p>The subdirectory of the source directory that will back the storage</p>
+
 </td>
         </tr><tr id="StorageDecl.storage_id">
             <td>5</td>
@@ -3345,6 +3653,7 @@ storage.</p>
             <td><p>This enum determines how to key a component's isolated storage directory.
 Each option corresponds to a different key'ing strategy.
 This field is required.</p>
+
 </td>
         </tr></table>
 
@@ -3354,6 +3663,7 @@ This field is required.</p>
 *Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=81)*
 
 <p>Declares a directory used by a component, which was offered to it.</p>
+
 
 
 <table>
@@ -3366,6 +3676,7 @@ This field is required.</p>
             </td>
             <td><p>The provider of the directory relative to the component itself. Must
 be <code>parent</code> or <code>framework</code>.</p>
+
 </td>
         </tr><tr id="UseDirectoryDecl.source_name">
             <td>2</td>
@@ -3375,6 +3686,7 @@ be <code>parent</code> or <code>framework</code>.</p>
             </td>
             <td><p>Name identifying the directory, by which it was presented to this
 component.</p>
+
 </td>
         </tr><tr id="UseDirectoryDecl.target_path">
             <td>3</td>
@@ -3385,6 +3697,7 @@ component.</p>
             <td><p>The path where the capability should be installed in the component's
 namespace.</p>
 <p>Must be an absolute path starting with /.</p>
+
 </td>
         </tr><tr id="UseDirectoryDecl.rights">
             <td>4</td>
@@ -3393,6 +3706,7 @@ namespace.</p>
                 <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Rights'>Rights</a></code>
             </td>
             <td><p>The rights required by the component to use this directory.</p>
+
 </td>
         </tr><tr id="UseDirectoryDecl.subdir">
             <td>5</td>
@@ -3401,6 +3715,7 @@ namespace.</p>
                 <code>string[1024]</code>
             </td>
             <td><p>The subdirectory of this directory to use instead of the root. Optional.</p>
+
 </td>
         </tr><tr id="UseDirectoryDecl.dependency_type">
             <td>6</td>
@@ -3415,6 +3730,7 @@ capability from the same child, must mark the dependency as <code>weak</code>.  
 any point. Taking a strong dependency on a child's capability will
 cause this the child to shut down before its parent. When using a weak
 dependency, the parent shuts down before the child.</p>
+
 </td>
         </tr></table>
 
@@ -3426,6 +3742,7 @@ dependency, the parent shuts down before the child.</p>
 <p>Declares an event used by a component, which was offered to it.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="UseEventDecl.source">
@@ -3435,6 +3752,7 @@ dependency, the parent shuts down before the child.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the event. Must be |realm| or |framework|.</p>
+
 </td>
         </tr><tr id="UseEventDecl.source_name">
             <td>2</td>
@@ -3443,6 +3761,7 @@ dependency, the parent shuts down before the child.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name identifying the event which was presented to this component.</p>
+
 </td>
         </tr><tr id="UseEventDecl.target_name">
             <td>3</td>
@@ -3451,6 +3770,7 @@ dependency, the parent shuts down before the child.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name which the component will use to refer to this event.</p>
+
 </td>
         </tr><tr id="UseEventDecl.filter">
             <td>4</td>
@@ -3460,6 +3780,7 @@ dependency, the parent shuts down before the child.</p>
             </td>
             <td><p>Filter for the event. The structure of the filter depends on the event type. May be absent
 for some events.</p>
+
 </td>
         </tr><tr id="UseEventDecl.mode">
             <td>5</td>
@@ -3468,6 +3789,7 @@ for some events.</p>
                 <code><a class='link' href='#EventMode'>EventMode</a></code>
             </td>
             <td><p>The mode that the event can use.</p>
+
 </td>
         </tr><tr id="UseEventDecl.dependency_type">
             <td>6</td>
@@ -3482,6 +3804,7 @@ capability from the same child, must mark the dependency as <code>weak</code>.  
 any point. Taking a strong dependency on a child's capability will
 cause this the child to shut down before its parent. When using a weak
 dependency, the parent shuts down before the child.</p>
+
 </td>
         </tr></table>
 
@@ -3493,6 +3816,7 @@ dependency, the parent shuts down before the child.</p>
 <p>Declares a static EventStream used by a component.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="UseEventStreamDecl.name">
@@ -3502,6 +3826,7 @@ dependency, the parent shuts down before the child.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of the event stream.</p>
+
 </td>
         </tr><tr id="UseEventStreamDecl.subscriptions">
             <td>2</td>
@@ -3511,6 +3836,7 @@ dependency, the parent shuts down before the child.</p>
             </td>
             <td><p>The set of events to which this EventStream is subscribed.
 Note: This vector must be non-empty.</p>
+
 </td>
         </tr></table>
 
@@ -3524,6 +3850,7 @@ Note: This vector must be non-empty.</p>
 protocol.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="UseProtocolDecl.source">
@@ -3534,6 +3861,7 @@ protocol.</p>
             </td>
             <td><p>The provider of the protocol relative to the component itself.
 Must be <code>parent</code>, <code>framework</code>, <code>debug</code> or <code>capability</code>.</p>
+
 </td>
         </tr><tr id="UseProtocolDecl.source_name">
             <td>2</td>
@@ -3543,6 +3871,7 @@ Must be <code>parent</code>, <code>framework</code>, <code>debug</code> or <code
             </td>
             <td><p>Name identifying the protocol, by which it was presented to this
 component.</p>
+
 </td>
         </tr><tr id="UseProtocolDecl.target_path">
             <td>3</td>
@@ -3553,6 +3882,7 @@ component.</p>
             <td><p>The path where the capability should be installed in the component's
 namespace.</p>
 <p>Must be an absolute path starting with /.</p>
+
 </td>
         </tr><tr id="UseProtocolDecl.dependency_type">
             <td>4</td>
@@ -3567,6 +3897,7 @@ capability from the same child, must mark the dependency as <code>weak</code>.  
 any point. Taking a strong dependency on a child's capability will
 cause this the child to shut down before its parent. When using a weak
 dependency, the parent shuts down before the child.</p>
+
 </td>
         </tr></table>
 
@@ -3580,6 +3911,7 @@ dependency, the parent shuts down before the child.</p>
 https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="UseServiceDecl.source">
@@ -3590,6 +3922,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
             </td>
             <td><p>The provider of the service relative to the component itself. Must
 be <code>parent</code> or <code>framework</code>.</p>
+
 </td>
         </tr><tr id="UseServiceDecl.source_name">
             <td>2</td>
@@ -3599,6 +3932,7 @@ be <code>parent</code> or <code>framework</code>.</p>
             </td>
             <td><p>Name identifying the service, by which it was presented to this
 component.</p>
+
 </td>
         </tr><tr id="UseServiceDecl.target_path">
             <td>3</td>
@@ -3609,6 +3943,7 @@ component.</p>
             <td><p>The path where the capability should be installed in the component's
 namespace.</p>
 <p>Must be an absolute path starting with /.</p>
+
 </td>
         </tr><tr id="UseServiceDecl.dependency_type">
             <td>4</td>
@@ -3623,6 +3958,7 @@ capability from the same child, must mark the dependency as <code>weak</code>.  
 any point. Taking a strong dependency on a child's capability will
 cause this the child to shut down before its parent. When using a weak
 dependency, the parent shuts down before the child.</p>
+
 </td>
         </tr></table>
 
@@ -3632,6 +3968,7 @@ dependency, the parent shuts down before the child.</p>
 *Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=114)*
 
 <p>Declares storage used by a component, which was offered to it.</p>
+
 
 
 <table>
@@ -3644,6 +3981,7 @@ dependency, the parent shuts down before the child.</p>
             </td>
             <td><p>Name identifying the storage, by which it was presented to this
 component.</p>
+
 </td>
         </tr><tr id="UseStorageDecl.target_path">
             <td>2</td>
@@ -3654,6 +3992,7 @@ component.</p>
             <td><p>The path where the capability should be installed in the component's
 namespace.</p>
 <p>Must be an absolute path starting with /.</p>
+
 </td>
         </tr></table>
 
@@ -3665,6 +4004,7 @@ namespace.</p>
 <p>Parameters for a new piece of work to be scheduled.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="WorkRequest.start">
@@ -3674,6 +4014,7 @@ namespace.</p>
                 <code><a class='link' href='#Start'>Start</a></code>
             </td>
             <td><p>Time when corresponding work item should be <em>first</em> scheduled.</p>
+
 </td>
         </tr><tr id="WorkRequest.period">
             <td>2</td>
@@ -3684,6 +4025,7 @@ namespace.</p>
             <td><p>Delay between repeated schedulings of corresponding work item. This is left unspecified for
 one-shot work that should not repeat. Repeating work items are rescheduled indefinitely
 until it is canceled.</p>
+
 </td>
         </tr></table>
 
@@ -3696,47 +4038,55 @@ until it is canceled.</p>
 
 <p>Declares a capability defined by this component.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CapabilityDecl.service">
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#ServiceDecl'>ServiceDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CapabilityDecl.protocol">
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#ProtocolDecl'>ProtocolDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CapabilityDecl.directory">
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#DirectoryDecl'>DirectoryDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CapabilityDecl.storage">
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#StorageDecl'>StorageDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CapabilityDecl.runner">
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#RunnerDecl'>RunnerDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CapabilityDecl.resolver">
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#ResolverDecl'>ResolverDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ComponentResolver_Resolve_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentResolver_Resolve_Result data-text="ComponentResolver_Resolve_Result"}
 *Defined in [fuchsia.sys2/component_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/runtime/component_resolver.fidl;l=30)*
+
 
 
 <table>
@@ -3745,17 +4095,20 @@ until it is canceled.</p>
             <td>
                 <code><a class='link' href='#ComponentResolver_Resolve_Response'>ComponentResolver_Resolve_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ComponentResolver_Resolve_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ResolverError'>ResolverError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### CrashIntrospect_FindComponentByThreadKoid_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#CrashIntrospect_FindComponentByThreadKoid_Result data-text="CrashIntrospect_FindComponentByThreadKoid_Result"}
 *Defined in [fuchsia.sys2/crash_records.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/crash_records.fidl;l=31)*
+
 
 
 <table>
@@ -3764,13 +4117,15 @@ until it is canceled.</p>
             <td>
                 <code><a class='link' href='#CrashIntrospect_FindComponentByThreadKoid_Response'>CrashIntrospect_FindComponentByThreadKoid_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CrashIntrospect_FindComponentByThreadKoid_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### DebugRegistration [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DebugRegistration data-text="DebugRegistration"}
@@ -3778,19 +4133,22 @@ until it is canceled.</p>
 
 <p>Declares a capability registered in the debug section of an environment.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DebugRegistration.protocol">
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#DebugProtocolRegistration'>DebugProtocolRegistration</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### EventErrorPayload [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#EventErrorPayload data-text="EventErrorPayload"}
 *Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=99)*
 
 <p>Encapsulates additional data for some event errors.</p>
+
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventErrorPayload.capability_requested">
@@ -3799,6 +4157,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#CapabilityRequestedError'>CapabilityRequestedError</a></code>
             </td>
             <td><p>Payload for CapabilityRequested events</p>
+
 </td>
         </tr><tr id="EventErrorPayload.capability_routed">
             <td><code>capability_routed</code></td>
@@ -3806,6 +4165,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#CapabilityRoutedError'>CapabilityRoutedError</a></code>
             </td>
             <td><p>Payload for CapabilityRouted events</p>
+
 </td>
         </tr><tr id="EventErrorPayload.purged">
             <td><code>purged</code></td>
@@ -3813,6 +4173,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#PurgedError'>PurgedError</a></code>
             </td>
             <td><p>Payload for Purged events.</p>
+
 </td>
         </tr><tr id="EventErrorPayload.directory_ready">
             <td><code>directory_ready</code></td>
@@ -3820,6 +4181,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#DirectoryReadyError'>DirectoryReadyError</a></code>
             </td>
             <td><p>Payload for DirectoryReady events</p>
+
 </td>
         </tr><tr id="EventErrorPayload.discovered">
             <td><code>discovered</code></td>
@@ -3827,6 +4189,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#DiscoveredError'>DiscoveredError</a></code>
             </td>
             <td><p>Payload for Discovered events.</p>
+
 </td>
         </tr><tr id="EventErrorPayload.destroyed">
             <td><code>destroyed</code></td>
@@ -3834,6 +4197,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#DestroyedError'>DestroyedError</a></code>
             </td>
             <td><p>Payload for Destroyed events.</p>
+
 </td>
         </tr><tr id="EventErrorPayload.resolved">
             <td><code>resolved</code></td>
@@ -3841,6 +4205,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#ResolvedError'>ResolvedError</a></code>
             </td>
             <td><p>Payload for Resolved events</p>
+
 </td>
         </tr><tr id="EventErrorPayload.running">
             <td><code>running</code></td>
@@ -3848,6 +4213,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#RunningError'>RunningError</a></code>
             </td>
             <td><p>Payload for Running events</p>
+
 </td>
         </tr><tr id="EventErrorPayload.started">
             <td><code>started</code></td>
@@ -3855,6 +4221,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#StartedError'>StartedError</a></code>
             </td>
             <td><p>Payload for Started events</p>
+
 </td>
         </tr><tr id="EventErrorPayload.stopped">
             <td><code>stopped</code></td>
@@ -3862,6 +4229,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#StoppedError'>StoppedError</a></code>
             </td>
             <td><p>Payload for Stopped events</p>
+
 </td>
         </tr></table>
 
@@ -3870,6 +4238,7 @@ until it is canceled.</p>
 
 <p>Encapsulates additional data/protocols for some event types.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventPayload.capability_requested">
             <td><code>capability_requested</code></td>
@@ -3877,6 +4246,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#CapabilityRequestedPayload'>CapabilityRequestedPayload</a></code>
             </td>
             <td><p>Payload for CapabilityRequested events</p>
+
 </td>
         </tr><tr id="EventPayload.capability_routed">
             <td><code>capability_routed</code></td>
@@ -3884,6 +4254,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#CapabilityRoutedPayload'>CapabilityRoutedPayload</a></code>
             </td>
             <td><p>Payload for CapabilityRouted events</p>
+
 </td>
         </tr><tr id="EventPayload.purged">
             <td><code>purged</code></td>
@@ -3891,6 +4262,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#PurgedPayload'>PurgedPayload</a></code>
             </td>
             <td><p>Payload for Purged events.</p>
+
 </td>
         </tr><tr id="EventPayload.directory_ready">
             <td><code>directory_ready</code></td>
@@ -3898,6 +4270,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#DirectoryReadyPayload'>DirectoryReadyPayload</a></code>
             </td>
             <td><p>Payload for DirectoryReady events</p>
+
 </td>
         </tr><tr id="EventPayload.discovered">
             <td><code>discovered</code></td>
@@ -3905,6 +4278,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#DiscoveredPayload'>DiscoveredPayload</a></code>
             </td>
             <td><p>Payload for Discovered events.</p>
+
 </td>
         </tr><tr id="EventPayload.destroyed">
             <td><code>destroyed</code></td>
@@ -3912,6 +4286,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#DestroyedPayload'>DestroyedPayload</a></code>
             </td>
             <td><p>Payload for Destroyed events.</p>
+
 </td>
         </tr><tr id="EventPayload.resolved">
             <td><code>resolved</code></td>
@@ -3919,6 +4294,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#ResolvedPayload'>ResolvedPayload</a></code>
             </td>
             <td><p>Payload for Resolved events</p>
+
 </td>
         </tr><tr id="EventPayload.running">
             <td><code>running</code></td>
@@ -3926,6 +4302,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#RunningPayload'>RunningPayload</a></code>
             </td>
             <td><p>Payload for Running events</p>
+
 </td>
         </tr><tr id="EventPayload.started">
             <td><code>started</code></td>
@@ -3933,6 +4310,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#StartedPayload'>StartedPayload</a></code>
             </td>
             <td><p>Payload for Started events</p>
+
 </td>
         </tr><tr id="EventPayload.stopped">
             <td><code>stopped</code></td>
@@ -3940,6 +4318,7 @@ until it is canceled.</p>
                 <code><a class='link' href='#StoppedPayload'>StoppedPayload</a></code>
             </td>
             <td><p>Payload for Stopped events</p>
+
 </td>
         </tr></table>
 
@@ -3947,6 +4326,7 @@ until it is canceled.</p>
 *Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=77)*
 
 <p>Describes the result of a state transition.</p>
+
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventResult.payload">
@@ -3956,6 +4336,7 @@ until it is canceled.</p>
             </td>
             <td><p>The payload of the event if the state transition described by the event
 succeeds.</p>
+
 </td>
         </tr><tr id="EventResult.error">
             <td><code>error</code></td>
@@ -3964,11 +4345,13 @@ succeeds.</p>
             </td>
             <td><p>The error that caused the state transition described by the event to
 fail.</p>
+
 </td>
         </tr></table>
 
 ### EventSource_Subscribe_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#EventSource_Subscribe_Result data-text="EventSource_Subscribe_Result"}
 *Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=311)*
+
 
 
 <table>
@@ -3977,17 +4360,20 @@ fail.</p>
             <td>
                 <code><a class='link' href='#EventSource_Subscribe_Response'>EventSource_Subscribe_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="EventSource_Subscribe_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### EventSource_TakeStaticEventStream_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EventSource_TakeStaticEventStream_Result data-text="EventSource_TakeStaticEventStream_Result"}
 *Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=321)*
+
 
 
 <table>
@@ -3996,13 +4382,15 @@ fail.</p>
             <td>
                 <code><a class='link' href='#EventSource_TakeStaticEventStream_Response'>EventSource_TakeStaticEventStream_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="EventSource_TakeStaticEventStream_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ExposeDecl [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ExposeDecl data-text="ExposeDecl"}
@@ -4011,41 +4399,48 @@ fail.</p>
 <p>Declares a capability exposed to either a component's containing realm or to the framework.
 For example, a legacy service exposed by the component at runtime.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ExposeDecl.service">
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#ExposeServiceDecl'>ExposeServiceDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExposeDecl.protocol">
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#ExposeProtocolDecl'>ExposeProtocolDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExposeDecl.directory">
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#ExposeDirectoryDecl'>ExposeDirectoryDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExposeDecl.runner">
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#ExposeRunnerDecl'>ExposeRunnerDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExposeDecl.resolver">
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#ExposeResolverDecl'>ExposeResolverDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### LifecycleController_Bind_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LifecycleController_Bind_Result data-text="LifecycleController_Bind_Result"}
 *Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=28)*
+
 
 
 <table>
@@ -4054,17 +4449,20 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
                 <code><a class='link' href='#LifecycleController_Bind_Response'>LifecycleController_Bind_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LifecycleController_Bind_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### LifecycleController_Resolve_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LifecycleController_Resolve_Result data-text="LifecycleController_Resolve_Result"}
 *Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=19)*
+
 
 
 <table>
@@ -4073,17 +4471,20 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
                 <code><a class='link' href='#LifecycleController_Resolve_Response'>LifecycleController_Resolve_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LifecycleController_Resolve_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### LifecycleController_Stop_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LifecycleController_Stop_Result data-text="LifecycleController_Stop_Result"}
 *Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=38)*
+
 
 
 <table>
@@ -4092,13 +4493,15 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
                 <code><a class='link' href='#LifecycleController_Stop_Response'>LifecycleController_Stop_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LifecycleController_Stop_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### OfferDecl [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#OfferDecl data-text="OfferDecl"}
@@ -4108,53 +4511,62 @@ For example, a legacy service exposed by the component at runtime.</p>
 may have been offered by the component's containing realm, the component
 itself, or one of its other children.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="OfferDecl.service">
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#OfferServiceDecl'>OfferServiceDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="OfferDecl.protocol">
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#OfferProtocolDecl'>OfferProtocolDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="OfferDecl.directory">
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#OfferDirectoryDecl'>OfferDirectoryDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="OfferDecl.storage">
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#OfferStorageDecl'>OfferStorageDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="OfferDecl.runner">
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#OfferRunnerDecl'>OfferRunnerDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="OfferDecl.resolver">
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#OfferResolverDecl'>OfferResolverDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="OfferDecl.event">
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#OfferEventDecl'>OfferEventDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Realm_BindChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_BindChild_Result data-text="Realm_BindChild_Result"}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=48)*
+
 
 
 <table>
@@ -4163,17 +4575,20 @@ itself, or one of its other children.</p>
             <td>
                 <code><a class='link' href='#Realm_BindChild_Response'>Realm_BindChild_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Realm_BindChild_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Realm_CreateChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_CreateChild_Result data-text="Realm_CreateChild_Result"}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=93)*
+
 
 
 <table>
@@ -4182,17 +4597,20 @@ itself, or one of its other children.</p>
             <td>
                 <code><a class='link' href='#Realm_CreateChild_Response'>Realm_CreateChild_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Realm_CreateChild_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Realm_DestroyChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_DestroyChild_Result data-text="Realm_DestroyChild_Result"}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=109)*
+
 
 
 <table>
@@ -4201,17 +4619,20 @@ itself, or one of its other children.</p>
             <td>
                 <code><a class='link' href='#Realm_DestroyChild_Response'>Realm_DestroyChild_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Realm_DestroyChild_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Realm_ListChildren_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_ListChildren_Result data-text="Realm_ListChildren_Result"}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=127)*
+
 
 
 <table>
@@ -4220,17 +4641,20 @@ itself, or one of its other children.</p>
             <td>
                 <code><a class='link' href='#Realm_ListChildren_Response'>Realm_ListChildren_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Realm_ListChildren_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Realm_OpenExposedDir_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_OpenExposedDir_Result data-text="Realm_OpenExposedDir_Result"}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=72)*
+
 
 
 <table>
@@ -4239,13 +4663,15 @@ itself, or one of its other children.</p>
             <td>
                 <code><a class='link' href='#Realm_OpenExposedDir_Response'>Realm_OpenExposedDir_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Realm_OpenExposedDir_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Ref [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Ref data-text="Ref"}
@@ -4254,55 +4680,64 @@ itself, or one of its other children.</p>
 <p>A reference to a capability source or destination relative to this
 component.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Ref.parent">
             <td><code>parent</code></td>
             <td>
                 <code><a class='link' href='#ParentRef'>ParentRef</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Ref.self">
             <td><code>self</code></td>
             <td>
                 <code><a class='link' href='#SelfRef'>SelfRef</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Ref.child">
             <td><code>child</code></td>
             <td>
                 <code><a class='link' href='#ChildRef'>ChildRef</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Ref.collection">
             <td><code>collection</code></td>
             <td>
                 <code><a class='link' href='#CollectionRef'>CollectionRef</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Ref.framework">
             <td><code>framework</code></td>
             <td>
                 <code><a class='link' href='#FrameworkRef'>FrameworkRef</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Ref.capability">
             <td><code>capability</code></td>
             <td>
                 <code><a class='link' href='#CapabilityRef'>CapabilityRef</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Ref.debug">
             <td><code>debug</code></td>
             <td>
                 <code><a class='link' href='#DebugRef'>DebugRef</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Start [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Start data-text="Start"}
 *Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=13)*
 
 <p>Different ways to specify when to schedule a work item for the first time.</p>
+
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Start.delay">
@@ -4311,6 +4746,7 @@ component.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
             <td><p>A non-negative delay to wait before scheduling work.</p>
+
 </td>
         </tr><tr id="Start.monotonic_time">
             <td><code>monotonic_time</code></td>
@@ -4319,11 +4755,13 @@ component.</p>
             </td>
             <td><p>A fixed point in time to start scheduling work, interpreted like <code>ZX_CLOCK_MONOTONIC</code>:
 number of nanoseconds since the system was powered on.</p>
+
 </td>
         </tr></table>
 
 ### StorageAdmin_DeleteComponentStorage_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_DeleteComponentStorage_Result data-text="StorageAdmin_DeleteComponentStorage_Result"}
 *Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=24)*
+
 
 
 <table>
@@ -4332,13 +4770,15 @@ number of nanoseconds since the system was powered on.</p>
             <td>
                 <code><a class='link' href='#StorageAdmin_DeleteComponentStorage_Response'>StorageAdmin_DeleteComponentStorage_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StorageAdmin_DeleteComponentStorage_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### UseDecl [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UseDecl data-text="UseDecl"}
@@ -4346,43 +4786,50 @@ number of nanoseconds since the system was powered on.</p>
 
 <p>Declares a capability used by a component, which was offered to it.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UseDecl.service">
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#UseServiceDecl'>UseServiceDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="UseDecl.protocol">
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#UseProtocolDecl'>UseProtocolDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="UseDecl.directory">
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#UseDirectoryDecl'>UseDirectoryDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="UseDecl.storage">
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#UseStorageDecl'>UseStorageDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="UseDecl.event">
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#UseEventDecl'>UseEventDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="UseDecl.event_stream">
             <td><code>event_stream</code></td>
             <td>
                 <code><a class='link' href='#UseEventStreamDecl'>UseEventStreamDecl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Value [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
@@ -4390,47 +4837,55 @@ number of nanoseconds since the system was powered on.</p>
 
 <p>A value is a boolean, integer, float, string, vector, or object.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Value.bit">
             <td><code>bit</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.inum">
             <td><code>inum</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.fnum">
             <td><code>fnum</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.str">
             <td><code>str</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.vec">
             <td><code>vec</code></td>
             <td>
                 <code><a class='link' href='#Vector'>Vector</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Value.obj">
             <td><code>obj</code></td>
             <td>
                 <code><a class='link' href='#Object'>Object</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WorkSchedulerControl_GetBatchPeriod_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#WorkSchedulerControl_GetBatchPeriod_Result data-text="WorkSchedulerControl_GetBatchPeriod_Result"}
 *Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=80)*
+
 
 
 <table>
@@ -4439,17 +4894,20 @@ number of nanoseconds since the system was powered on.</p>
             <td>
                 <code><a class='link' href='#WorkSchedulerControl_GetBatchPeriod_Response'>WorkSchedulerControl_GetBatchPeriod_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WorkSchedulerControl_GetBatchPeriod_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WorkSchedulerControl_SetBatchPeriod_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#WorkSchedulerControl_SetBatchPeriod_Result data-text="WorkSchedulerControl_SetBatchPeriod_Result"}
 *Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=88)*
+
 
 
 <table>
@@ -4458,17 +4916,20 @@ number of nanoseconds since the system was powered on.</p>
             <td>
                 <code><a class='link' href='#WorkSchedulerControl_SetBatchPeriod_Response'>WorkSchedulerControl_SetBatchPeriod_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WorkSchedulerControl_SetBatchPeriod_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WorkScheduler_CancelWork_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#WorkScheduler_CancelWork_Result data-text="WorkScheduler_CancelWork_Result"}
 *Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=52)*
+
 
 
 <table>
@@ -4477,17 +4938,20 @@ number of nanoseconds since the system was powered on.</p>
             <td>
                 <code><a class='link' href='#WorkScheduler_CancelWork_Response'>WorkScheduler_CancelWork_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WorkScheduler_CancelWork_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WorkScheduler_ScheduleWork_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#WorkScheduler_ScheduleWork_Result data-text="WorkScheduler_ScheduleWork_Result"}
 *Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=47)*
+
 
 
 <table>
@@ -4496,17 +4960,20 @@ number of nanoseconds since the system was powered on.</p>
             <td>
                 <code><a class='link' href='#WorkScheduler_ScheduleWork_Response'>WorkScheduler_ScheduleWork_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WorkScheduler_ScheduleWork_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Worker_DoWork_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Worker_DoWork_Result data-text="Worker_DoWork_Result"}
 *Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=65)*
+
 
 
 <table>
@@ -4515,13 +4982,15 @@ number of nanoseconds since the system was powered on.</p>
             <td>
                 <code><a class='link' href='#Worker_DoWork_Response'>Worker_DoWork_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Worker_DoWork_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -4539,6 +5008,7 @@ number of nanoseconds since the system was powered on.</p>
                 <td><code>uint64</code></td>
             <td><p>The maximum string length of a capability ID.
 This value is currently set arbitrarily.</p>
+
 </td>
         </tr>
     <tr id="MAX_ERROR_DESCRIPTION_LENGTH">
@@ -4548,6 +5018,7 @@ This value is currently set arbitrarily.</p>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>The maximum string length of an error description.</p>
+
 </td>
         </tr>
     <tr id="MAX_HANDLE_COUNT">
@@ -4557,6 +5028,7 @@ This value is currently set arbitrarily.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of handles that can be passed to a created component.</p>
+
 </td>
         </tr>
     <tr id="MAX_WORK_ID_LENGTH">
@@ -4565,7 +5037,8 @@ This value is currently set arbitrarily.</p>
                     <code>100</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>
@@ -4579,6 +5052,7 @@ This value is currently set arbitrarily.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=10">WorkId</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_WORK_ID_LENGTH'>MAX_WORK_ID_LENGTH</a></code>]</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

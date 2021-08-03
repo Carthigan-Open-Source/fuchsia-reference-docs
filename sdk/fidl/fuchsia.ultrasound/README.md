@@ -5,10 +5,12 @@
 # fuchsia.ultrasound
 
 
+
 ## **PROTOCOLS**
 
 ## Factory {#Factory}
 *Defined in [fuchsia.ultrasound/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ultrasound/factory.fidl;l=10)*
+
 
 
 ### CreateCapturer {#Factory.CreateCapturer}
@@ -37,6 +39,7 @@ configurable, but instead returned from <code>CreateCapturer</code>.</p>
 configurable, but instead returned from <code>CreateCapturer</code>.</p>
 </li>
 </ul>
+
 
 #### Request {#Factory.CreateCapturer_Request}
 <table>
@@ -90,6 +93,7 @@ configurable, but instead returned from <code>CreateRenderer</code>.</p>
 configurable, but instead returned from <code>CreateRenderer</code>.</p>
 </li>
 </ul>
+
 
 #### Request {#Factory.CreateRenderer_Request}
 <table>

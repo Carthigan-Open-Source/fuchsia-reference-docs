@@ -5,6 +5,7 @@
 # fuchsia.factory.lowpan
 
 
+
 ## **PROTOCOLS**
 
 ## FactoryDevice {#FactoryDevice}
@@ -15,6 +16,7 @@
 <p>This protocol is implemented by LoWPAN drivers and used by client tools that need to issue
 factory commands. It is obtained from calling <code>FactoryLookup.Lookup()</code>.</p>
 
+
 ### SendMfgCommand {#FactoryDevice.SendMfgCommand}
 
 <p>Send a proprietary manufacturing command to the device and return the response.</p>
@@ -24,6 +26,7 @@ typically only used during device manufacturing.</p>
 usage and format of the commands is dependent on the firmware on the LoWPAN device.</p>
 <p>When finished sending manufacturing commands, call <code>fuchsia.lowpan.test.DeviceTest.reset()</code>
 to return the device to normal behavior.</p>
+
 
 #### Request {#FactoryDevice.SendMfgCommand_Request}
 <table>
@@ -55,9 +58,11 @@ to return the device to normal behavior.</p>
 handling calls to <code>FactoryLookup.Lookup()</code>. It is registered with the service via
 a call to <code>FactoryRegister.Register()</code>.</p>
 
+
 ### GetFactoryDevice {#FactoryDriver.GetFactoryDevice}
 
 <p>Used to obtain a <code>FactoryDevice</code> protocol instance.</p>
+
 
 #### Request {#FactoryDriver.GetFactoryDevice_Request}
 <table>
@@ -78,9 +83,11 @@ a call to <code>FactoryRegister.Register()</code>.</p>
 <p>This protocol is implemented by the LoWPAN service and used by client tools that need to issue
 factory commands.</p>
 
+
 ### Lookup {#FactoryLookup.Lookup}
 
 <p>Connects the the associated <code>FactoryDevice</code> API for the given LoWPAN interface name.</p>
+
 
 #### Request {#FactoryLookup.Lookup_Request}
 <table>
@@ -114,12 +121,14 @@ factory commands.</p>
 <p>Protocol for registering the factory instance of a LoWPAN driver with the LoWPAN service.</p>
 <p>This protocol is implemented by the LoWPAN service and used by LoWPAN drivers.</p>
 
+
 ### Register {#FactoryRegister.Register}
 
 <p>Registers the given LoWPAN device factory API with the LoWPAN Service
 using the given interface name.</p>
 <p>The provided <code>FactoryDriver</code> will be used to connect requests made via
 <code>FactoryLookup.Lookup()</code> for <code>FactoryDevice</code>.</p>
+
 
 #### Request {#FactoryRegister.Register_Request}
 <table>
@@ -156,12 +165,14 @@ using the given interface name.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### FactoryRegister_Register_Response  {#FactoryRegister_Register_Response data-text="FactoryRegister_Register_Response"}
 *Defined in [fuchsia.factory.lowpan/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=75)*
+
 
 
 
@@ -181,23 +192,27 @@ using the given interface name.</p>
 *Defined in [fuchsia.factory.lowpan/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=45)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FactoryLookup_Lookup_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FactoryLookup_Lookup_Response'>FactoryLookup_Lookup_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FactoryLookup_Lookup_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ServiceError'>ServiceError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### FactoryRegister_Register_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FactoryRegister_Register_Result data-text="FactoryRegister_Register_Result"}
 *Defined in [fuchsia.factory.lowpan/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=75)*
+
 
 
 <table>
@@ -206,13 +221,15 @@ using the given interface name.</p>
             <td>
                 <code><a class='link' href='#FactoryRegister_Register_Response'>FactoryRegister_Register_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FactoryRegister_Register_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ServiceError'>ServiceError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -228,11 +245,13 @@ using the given interface name.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=8">InterfaceName</a></td>
             <td>
                 <code>string</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ServiceError">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=9">ServiceError</a></td>
             <td>
                 <code>fuchsia.lowpan.device/ServiceError</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

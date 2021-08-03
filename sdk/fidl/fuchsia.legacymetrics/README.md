@@ -5,6 +5,7 @@
 # fuchsia.legacymetrics
 
 
+
 ## **PROTOCOLS**
 
 ## MetricsRecorder {#MetricsRecorder}
@@ -16,6 +17,7 @@ unable to upload events, it will try persisting them for later re-upload.
 For similar behavior, see Chromium's MetricsService:
 https://chromium.googlesource.com/chromium/src.git/+/HEAD/components/metrics/metrics_service.cc</p>
 
+
 ### OnCloseSoon {#MetricsRecorder.OnCloseSoon}
 
 <p>Indicates that this service will close all connections soon. Upon
@@ -23,6 +25,7 @@ receiving this event, each client should call Record() once for any
 available metrics and close its connection to this sevice. Otherwise,
 this service will close all incoming connections after a predefined
 timeout starting from the moment it broadcasts this event.</p>
+
 
 
 
@@ -37,6 +40,7 @@ timeout starting from the moment it broadcasts this event.</p>
 provided metrics are successfully processed by the service. Clients
 should wait for a completion callback before sending subsequent Record()
 requests.</p>
+
 
 #### Request {#MetricsRecorder.Record_Request}
 <table>
@@ -63,27 +67,31 @@ requests.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HistogramBucket.min">
             <td><code>min</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="HistogramBucket.max">
             <td><code>max</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="HistogramBucket.count">
             <td><code>count</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -101,6 +109,7 @@ requests.</p>
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Histogram.name">
@@ -111,6 +120,7 @@ requests.</p>
             </td>
             <td><p>Required histogram identifier. See these guidelines for more info:
 https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md#naming-your-histogram</p>
+
 </td>
         </tr><tr id="Histogram.buckets">
             <td>2</td>
@@ -118,14 +128,16 @@ https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histogra
             <td>
                 <code>vector&lt;<a class='link' href='#HistogramBucket'>HistogramBucket</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Histogram.sum">
             <td>3</td>
             <td><code>sum</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ImplementationDefinedEvent  {#ImplementationDefinedEvent data-text="ImplementationDefinedEvent"}
@@ -135,6 +147,7 @@ https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histogra
 
 <p>A custom event defined by the MetricsRecorder service. Refer to your
 MetricsRecorder implementation for more details on the payload structure.</p>
+
 
 
 <table>
@@ -148,6 +161,7 @@ MetricsRecorder implementation for more details on the payload structure.</p>
             <td><p>Custom binary payload whose structure is defined by the MetricsRecorder
 implementation. For example, it can represent a custom event protocol
 buffer serialized to its wire format.</p>
+
 </td>
         </tr><tr id="ImplementationDefinedEvent.name">
             <td>2</td>
@@ -158,6 +172,7 @@ buffer serialized to its wire format.</p>
             <td><p>Event identifier required if it's not already included in binary <code>data</code>.
 This field takes precedence over any equivalent name included in binary
 <code>data</code>, if both are provided.</p>
+
 </td>
         </tr></table>
 
@@ -170,6 +185,7 @@ This field takes precedence over any equivalent name included in binary
 https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/actions/README.md</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="UserActionEvent.name">
@@ -178,7 +194,8 @@ https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/actions/
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="UserActionEvent.time">
             <td>2</td>
             <td><code>time</code></td>
@@ -187,6 +204,7 @@ https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/actions/
             </td>
             <td><p>Required timestamp of the event occurrence. See TimeTicks in
 https://cs.chromium.org/chromium/src/base/time/time.h</p>
+
 </td>
         </tr></table>
 
@@ -199,25 +217,29 @@ https://cs.chromium.org/chromium/src/base/time/time.h</p>
 
 <p>A single metric event to be recorded and sent to the UMA backend.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Event.user_action_event">
             <td><code>user_action_event</code></td>
             <td>
                 <code><a class='link' href='#UserActionEvent'>UserActionEvent</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Event.histogram">
             <td><code>histogram</code></td>
             <td>
                 <code><a class='link' href='#Histogram'>Histogram</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Event.impl_defined_event">
             <td><code>impl_defined_event</code></td>
             <td>
                 <code><a class='link' href='#ImplementationDefinedEvent'>ImplementationDefinedEvent</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

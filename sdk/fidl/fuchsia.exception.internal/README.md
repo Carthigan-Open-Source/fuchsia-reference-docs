@@ -5,6 +5,7 @@
 # fuchsia.exception.internal
 
 
+
 ## **PROTOCOLS**
 
 ## CrashReporter {#CrashReporter}
@@ -13,11 +14,13 @@
 <p>Internal protocol that allows exceptions.cmx to build crash reports and send them to the system
 crash reporter in an isolated process.</p>
 
+
 ### Send {#CrashReporter.Send}
 
 <p>A CrashReporter needs an optional exception, process, and thread so it can attempt to create
 a crash report with a minidump and annotations on the thread that crashed.</p>
 <p>Returns the moniker of the component that crashed, if available.</p>
+
 
 #### Request {#CrashReporter.Send_Request}
 <table>

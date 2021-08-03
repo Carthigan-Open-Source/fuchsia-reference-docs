@@ -5,6 +5,7 @@
 # fuchsia.vulkan.loader
 
 
+
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
@@ -12,11 +13,13 @@
 
 <p>Service to provide Vulkan libraries to the loader.</p>
 
+
 ### ConnectToDeviceFs {#Loader.ConnectToDeviceFs}
 
 <p>Connects to a FS serving fuchsia.io containing all device nodes
 potentially relevant to ICDs.  /dev/<devname> will be served under
 <devname> in this directory.</p>
+
 
 #### Request {#Loader.ConnectToDeviceFs_Request}
 <table>
@@ -38,6 +41,7 @@ See
 for a description of the manifest file format.  Manifests will always
 appear in this directory after the relevant device appears in
 <code>ConnectToDeviceFs()</code>.</p>
+
 
 #### Request {#Loader.ConnectToManifestFs_Request}
 <table>
@@ -61,6 +65,7 @@ appear in this directory after the relevant device appears in
 <p>Requests a client driver library with the given name from the Vulkan loader
 service. Returns a VMO suitable for loading as a dynamic library on
 success, a null handle on failure.</p>
+
 
 #### Request {#Loader.Get_Request}
 <table>
@@ -86,6 +91,7 @@ success, a null handle on failure.</p>
 ### GetSupportedFeatures {#Loader.GetSupportedFeatures}
 
 <p>Returns the set of features the loader service supports.</p>
+
 
 #### Request {#Loader.GetSupportedFeatures_Request}
 <table>
@@ -124,12 +130,14 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConnectToManifestOptions.WAIT_FOR_IDLE">
             <td>WAIT_FOR_IDLE</td>
             <td>1</td>
             <td><p>Wait for the loader to finish processing current ICD loading/unloading
 operations before completing the connection.</p>
+
 </td>
         </tr></table>
 
@@ -140,21 +148,25 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Features.GET">
             <td>GET</td>
             <td>1</td>
             <td><p>Implements Get().</p>
+
 </td>
         </tr><tr id="Features.CONNECT_TO_DEVICE_FS">
             <td>CONNECT_TO_DEVICE_FS</td>
             <td>2</td>
             <td><p>Implements ConnectToDeviceFs().</p>
+
 </td>
         </tr><tr id="Features.CONNECT_TO_MANIFEST_FS">
             <td>CONNECT_TO_MANIFEST_FS</td>
             <td>4</td>
             <td><p>Implements ConnectToManifestFs().</p>
+
 </td>
         </tr></table>
 

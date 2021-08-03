@@ -5,13 +5,16 @@
 # fidl.examples.echo
 
 
+
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
 *Defined in [fidl.examples.echo/echo.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/examples/fidl/services/echo.test.fidl;l=12)*
 
 
+
 ### EchoString {#Echo.EchoString}
+
 
 
 #### Request {#Echo.EchoString_Request}

@@ -5,10 +5,12 @@
 # fuchsia.scheduler
 
 
+
 ## **PROTOCOLS**
 
 ## ProfileProvider {#ProfileProvider}
 *Defined in [fuchsia.scheduler/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/profile.fidl;l=16)*
+
 
 
 ### GetCpuAffinityProfile {#ProfileProvider.GetCpuAffinityProfile}
@@ -16,6 +18,7 @@
 <p>Obtain a handle for a profile that sets CPU affinity.</p>
 <p>TODO(fxbug.dev/40858): This API will be deprecated and removed in the future, use
 SetProfileByRole instead.</p>
+
 
 #### Request {#ProfileProvider.GetCpuAffinityProfile_Request}
 <table>
@@ -48,6 +51,7 @@ SetProfileByRole instead.</p>
 <p>Obtain a deadline profile handle.</p>
 <p>TODO(fxbug.dev/40858): This API will be deprecated and removed in the future, use
 SetProfileByRole instead.</p>
+
 
 #### Request {#ProfileProvider.GetDeadlineProfile_Request}
 <table>
@@ -96,6 +100,7 @@ SetProfileByRole instead.</p>
 <p>TODO(fxbug.dev/40858): This API will be deprecated and removed in the future, use
 SetProfileByRole instead.</p>
 
+
 #### Request {#ProfileProvider.GetProfile_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -133,6 +138,7 @@ SetProfileByRole instead.</p>
 parameters of the profile are system dependent and may vary based on
 device-specific tuning and/or runtime system goals.</p>
 
+
 #### Request {#ProfileProvider.SetProfileByRole_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -168,13 +174,15 @@ device-specific tuning and/or runtime system goals.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CpuSet.mask">
             <td><code>mask</code></td>
             <td>
                 <code>uint64[8]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

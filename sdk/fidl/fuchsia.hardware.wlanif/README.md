@@ -5,13 +5,16 @@
 # fuchsia.hardware.wlanif
 
 
+
 ## **PROTOCOLS**
 
 ## WlanifImpl {#WlanifImpl}
 *Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=701)*
 
 
+
 ### AssocReq {#WlanifImpl.AssocReq}
+
 
 
 #### Request {#WlanifImpl.AssocReq_Request}
@@ -33,6 +36,7 @@
 ### AssocResp {#WlanifImpl.AssocResp}
 
 
+
 #### Request {#WlanifImpl.AssocResp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -50,6 +54,7 @@
     </table>
 
 ### AuthReq {#WlanifImpl.AuthReq}
+
 
 
 #### Request {#WlanifImpl.AuthReq_Request}
@@ -71,6 +76,7 @@
 ### AuthResp {#WlanifImpl.AuthResp}
 
 
+
 #### Request {#WlanifImpl.AuthResp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -88,6 +94,7 @@
     </table>
 
 ### DataQueueTx {#WlanifImpl.DataQueueTx}
+
 
 
 #### Request {#WlanifImpl.DataQueueTx_Request}
@@ -124,6 +131,7 @@
 ### DeauthReq {#WlanifImpl.DeauthReq}
 
 
+
 #### Request {#WlanifImpl.DeauthReq_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -141,6 +149,7 @@
     </table>
 
 ### DelKeysReq {#WlanifImpl.DelKeysReq}
+
 
 
 #### Request {#WlanifImpl.DelKeysReq_Request}
@@ -162,6 +171,7 @@
 ### DisassocReq {#WlanifImpl.DisassocReq}
 
 
+
 #### Request {#WlanifImpl.DisassocReq_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -179,6 +189,7 @@
     </table>
 
 ### EapolReq {#WlanifImpl.EapolReq}
+
 
 
 #### Request {#WlanifImpl.EapolReq_Request}
@@ -200,6 +211,7 @@
 ### JoinReq {#WlanifImpl.JoinReq}
 
 
+
 #### Request {#WlanifImpl.JoinReq_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -217,6 +229,7 @@
     </table>
 
 ### Query {#WlanifImpl.Query}
+
 
 
 #### Request {#WlanifImpl.Query_Request}
@@ -238,6 +251,7 @@
 ### ResetReq {#WlanifImpl.ResetReq}
 
 
+
 #### Request {#WlanifImpl.ResetReq_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -255,6 +269,7 @@
     </table>
 
 ### SaeFrameTx {#WlanifImpl.SaeFrameTx}
+
 
 
 #### Request {#WlanifImpl.SaeFrameTx_Request}
@@ -276,6 +291,7 @@
 ### SaeHandshakeResp {#WlanifImpl.SaeHandshakeResp}
 
 
+
 #### Request {#WlanifImpl.SaeHandshakeResp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -295,6 +311,7 @@
 ### SetKeysReq {#WlanifImpl.SetKeysReq}
 
 
+
 #### Request {#WlanifImpl.SetKeysReq_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -312,6 +329,7 @@
     </table>
 
 ### SetMulticastPromisc {#WlanifImpl.SetMulticastPromisc}
+
 
 
 #### Request {#WlanifImpl.SetMulticastPromisc_Request}
@@ -336,6 +354,7 @@
         </tr></table>
 
 ### Start {#WlanifImpl.Start}
+
 
 
 #### Request {#WlanifImpl.Start_Request}
@@ -367,6 +386,7 @@
 ### StartCaptureFrames {#WlanifImpl.StartCaptureFrames}
 
 
+
 #### Request {#WlanifImpl.StartCaptureFrames_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -391,6 +411,7 @@
 ### StartReq {#WlanifImpl.StartReq}
 
 
+
 #### Request {#WlanifImpl.StartReq_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -408,6 +429,7 @@
     </table>
 
 ### StartScan {#WlanifImpl.StartScan}
+
 
 
 #### Request {#WlanifImpl.StartScan_Request}
@@ -429,6 +451,7 @@
 ### StatsQueryReq {#WlanifImpl.StatsQueryReq}
 
 
+
 #### Request {#WlanifImpl.StatsQueryReq_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -441,6 +464,7 @@
     </table>
 
 ### Stop {#WlanifImpl.Stop}
+
 
 
 #### Request {#WlanifImpl.Stop_Request}
@@ -457,6 +481,7 @@
 ### StopCaptureFrames {#WlanifImpl.StopCaptureFrames}
 
 
+
 #### Request {#WlanifImpl.StopCaptureFrames_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -469,6 +494,7 @@
     </table>
 
 ### StopReq {#WlanifImpl.StopReq}
+
 
 
 #### Request {#WlanifImpl.StopReq_Request}
@@ -490,6 +516,7 @@
 ### WmmStatusReq {#WlanifImpl.WmmStatusReq}
 
 
+
 #### Request {#WlanifImpl.WmmStatusReq_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -505,7 +532,9 @@
 *Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=616)*
 
 
+
 ### AssocConf {#WlanifImplIfc.AssocConf}
+
 
 
 #### Request {#WlanifImplIfc.AssocConf_Request}
@@ -527,6 +556,7 @@
 ### AssocInd {#WlanifImplIfc.AssocInd}
 
 
+
 #### Request {#WlanifImplIfc.AssocInd_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -544,6 +574,7 @@
     </table>
 
 ### AuthConf {#WlanifImplIfc.AuthConf}
+
 
 
 #### Request {#WlanifImplIfc.AuthConf_Request}
@@ -565,6 +596,7 @@
 ### AuthInd {#WlanifImplIfc.AuthInd}
 
 
+
 #### Request {#WlanifImplIfc.AuthInd_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -582,6 +614,7 @@
     </table>
 
 ### DataRecv {#WlanifImplIfc.DataRecv}
+
 
 
 #### Request {#WlanifImplIfc.DataRecv_Request}
@@ -608,6 +641,7 @@
 ### DeauthConf {#WlanifImplIfc.DeauthConf}
 
 
+
 #### Request {#WlanifImplIfc.DeauthConf_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -625,6 +659,7 @@
     </table>
 
 ### DeauthInd {#WlanifImplIfc.DeauthInd}
+
 
 
 #### Request {#WlanifImplIfc.DeauthInd_Request}
@@ -646,6 +681,7 @@
 ### DisassocConf {#WlanifImplIfc.DisassocConf}
 
 
+
 #### Request {#WlanifImplIfc.DisassocConf_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -663,6 +699,7 @@
     </table>
 
 ### DisassocInd {#WlanifImplIfc.DisassocInd}
+
 
 
 #### Request {#WlanifImplIfc.DisassocInd_Request}
@@ -684,6 +721,7 @@
 ### EapolConf {#WlanifImplIfc.EapolConf}
 
 
+
 #### Request {#WlanifImplIfc.EapolConf_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -701,6 +739,7 @@
     </table>
 
 ### EapolInd {#WlanifImplIfc.EapolInd}
+
 
 
 #### Request {#WlanifImplIfc.EapolInd_Request}
@@ -722,6 +761,7 @@
 ### JoinConf {#WlanifImplIfc.JoinConf}
 
 
+
 #### Request {#WlanifImplIfc.JoinConf_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -739,6 +779,7 @@
     </table>
 
 ### OnChannelSwitch {#WlanifImplIfc.OnChannelSwitch}
+
 
 
 #### Request {#WlanifImplIfc.OnChannelSwitch_Request}
@@ -760,6 +801,7 @@
 ### OnPmkAvailable {#WlanifImplIfc.OnPmkAvailable}
 
 
+
 #### Request {#WlanifImplIfc.OnPmkAvailable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -777,6 +819,7 @@
     </table>
 
 ### OnScanEnd {#WlanifImplIfc.OnScanEnd}
+
 
 
 #### Request {#WlanifImplIfc.OnScanEnd_Request}
@@ -798,6 +841,7 @@
 ### OnScanResult {#WlanifImplIfc.OnScanResult}
 
 
+
 #### Request {#WlanifImplIfc.OnScanResult_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -815,6 +859,7 @@
     </table>
 
 ### OnWmmStatusResp {#WlanifImplIfc.OnWmmStatusResp}
+
 
 
 #### Request {#WlanifImplIfc.OnWmmStatusResp_Request}
@@ -841,6 +886,7 @@
 ### RelayCapturedFrame {#WlanifImplIfc.RelayCapturedFrame}
 
 
+
 #### Request {#WlanifImplIfc.RelayCapturedFrame_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -858,6 +904,7 @@
     </table>
 
 ### SaeFrameRx {#WlanifImplIfc.SaeFrameRx}
+
 
 
 #### Request {#WlanifImplIfc.SaeFrameRx_Request}
@@ -879,6 +926,7 @@
 ### SaeHandshakeInd {#WlanifImplIfc.SaeHandshakeInd}
 
 
+
 #### Request {#WlanifImplIfc.SaeHandshakeInd_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -896,6 +944,7 @@
     </table>
 
 ### SignalReport {#WlanifImplIfc.SignalReport}
+
 
 
 #### Request {#WlanifImplIfc.SignalReport_Request}
@@ -917,6 +966,7 @@
 ### StartConf {#WlanifImplIfc.StartConf}
 
 
+
 #### Request {#WlanifImplIfc.StartConf_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -936,6 +986,7 @@
 ### StatsQueryResp {#WlanifImplIfc.StatsQueryResp}
 
 
+
 #### Request {#WlanifImplIfc.StatsQueryResp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -953,6 +1004,7 @@
     </table>
 
 ### StopConf {#WlanifImplIfc.StopConf}
+
 
 
 #### Request {#WlanifImplIfc.StopConf_Request}
@@ -980,27 +1032,31 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeleteKeyDescriptor.key_id">
             <td><code>key_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeleteKeyDescriptor.key_type">
             <td><code>key_type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.wlan.info/'>fuchsia.hardware.wlan.info</a>/<a class='link' href='../fuchsia.hardware.wlan.info/#WlanKeyType'>WlanKeyType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="DeleteKeyDescriptor.address">
             <td><code>address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1010,55 +1066,63 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetKeyDescriptor.key">
             <td><code>key</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetKeyDescriptor.key_id">
             <td><code>key_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetKeyDescriptor.key_type">
             <td><code>key_type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.wlan.info/'>fuchsia.hardware.wlan.info</a>/<a class='link' href='../fuchsia.hardware.wlan.info/#WlanKeyType'>WlanKeyType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetKeyDescriptor.address">
             <td><code>address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetKeyDescriptor.rsc">
             <td><code>rsc</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetKeyDescriptor.cipher_suite_oui">
             <td><code>cipher_suite_oui</code></td>
             <td>
                 <code>uint8[3]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SetKeyDescriptor.cipher_suite_type">
             <td><code>cipher_suite_type</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1069,13 +1133,15 @@
 <p>Identifier for antenna.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAntennaId.freq">
             <td><code>freq</code></td>
             <td>
                 <code><a class='link' href='#WlanifAntennaFreq'>WlanifAntennaFreq</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAntennaId.index">
             <td><code>index</code></td>
@@ -1083,6 +1149,7 @@
                 <code>uint8</code>
             </td>
             <td><p>0 indexed antenna number of freq.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1093,13 +1160,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifApMlmeStats.not_used">
             <td><code>not_used</code></td>
             <td>
                 <code><a class='link' href='#WlanifPacketCounter'>WlanifPacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1109,34 +1178,39 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAssocConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#WlanAssocResult'>WlanAssocResult</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAssocConfirm.association_id">
             <td><code>association_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAssocConfirm.wmm_param_present">
             <td><code>wmm_param_present</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAssocConfirm.wmm_param">
             <td><code>wmm_param</code></td>
             <td>
                 <code>uint8[18]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1146,55 +1220,63 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAssocInd.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAssocInd.listen_interval">
             <td><code>listen_interval</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAssocInd.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#CSsid'>CSsid</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAssocInd.rsne_len">
             <td><code>rsne_len</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAssocInd.rsne">
             <td><code>rsne</code></td>
             <td>
                 <code>uint8[255]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAssocInd.vendor_ie_len">
             <td><code>vendor_ie_len</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAssocInd.vendor_ie">
             <td><code>vendor_ie</code></td>
             <td>
                 <code>uint8[510]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1204,41 +1286,47 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAssocReq.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAssocReq.rsne_len">
             <td><code>rsne_len</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAssocReq.rsne">
             <td><code>rsne</code></td>
             <td>
                 <code>uint8[255]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAssocReq.vendor_ie_len">
             <td><code>vendor_ie_len</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAssocReq.vendor_ie">
             <td><code>vendor_ie</code></td>
             <td>
                 <code>uint8[510]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1248,27 +1336,31 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAssocResp.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAssocResp.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#WlanAssocResult'>WlanAssocResult</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAssocResp.association_id">
             <td><code>association_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1278,27 +1370,31 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAuthConfirm.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAuthConfirm.auth_type">
             <td><code>auth_type</code></td>
             <td>
                 <code><a class='link' href='#WlanAuthType'>WlanAuthType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAuthConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#WlanAuthResult'>WlanAuthResult</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1308,20 +1404,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAuthInd.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAuthInd.auth_type">
             <td><code>auth_type</code></td>
             <td>
                 <code><a class='link' href='#WlanAuthType'>WlanAuthType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1331,34 +1430,39 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAuthReq.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAuthReq.auth_type">
             <td><code>auth_type</code></td>
             <td>
                 <code><a class='link' href='#WlanAuthType'>WlanAuthType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAuthReq.auth_failure_timeout">
             <td><code>auth_failure_timeout</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAuthReq.sae_password">
             <td><code>sae_password</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1368,26 +1472,30 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAuthResp.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifAuthResp.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#WlanAuthResult'>WlanAuthResult</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### WlanifBandCapabilities  {#WlanifBandCapabilities data-text="WlanifBandCapabilities"}
 *Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=362)*
+
 
 
 
@@ -1398,6 +1506,7 @@
                 <code>uint8</code>
             </td>
             <td><p>Values from enum Band (WLAN_BAND_*)</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanifBandCapabilities.num_rates">
@@ -1405,63 +1514,72 @@
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifBandCapabilities.rates">
             <td><code>rates</code></td>
             <td>
                 <code>uint16[12]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifBandCapabilities.base_frequency">
             <td><code>base_frequency</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifBandCapabilities.num_channels">
             <td><code>num_channels</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifBandCapabilities.channels">
             <td><code>channels</code></td>
             <td>
                 <code>uint8[64]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifBandCapabilities.ht_supported">
             <td><code>ht_supported</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifBandCapabilities.ht_caps">
             <td><code>ht_caps</code></td>
             <td>
                 <code><a class='link' href='../ddk.hw.wlan.ieee80211/'>ddk.hw.wlan.ieee80211</a>/<a class='link' href='../ddk.hw.wlan.ieee80211/#Ieee80211HtCapabilities'>Ieee80211HtCapabilities</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifBandCapabilities.vht_supported">
             <td><code>vht_supported</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifBandCapabilities.vht_caps">
             <td><code>vht_caps</code></td>
             <td>
                 <code><a class='link' href='../ddk.hw.wlan.ieee80211/'>ddk.hw.wlan.ieee80211</a>/<a class='link' href='../ddk.hw.wlan.ieee80211/#Ieee80211VhtCapabilities'>Ieee80211VhtCapabilities</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1471,13 +1589,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifCapturedFrameResult.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1487,13 +1607,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifChannelSwitchInfo.new_channel">
             <td><code>new_channel</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1503,55 +1625,63 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifClientMlmeStats.svc_msg">
             <td><code>svc_msg</code></td>
             <td>
                 <code><a class='link' href='#WlanifPacketCounter'>WlanifPacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifClientMlmeStats.data_frame">
             <td><code>data_frame</code></td>
             <td>
                 <code><a class='link' href='#WlanifPacketCounter'>WlanifPacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifClientMlmeStats.mgmt_frame">
             <td><code>mgmt_frame</code></td>
             <td>
                 <code><a class='link' href='#WlanifPacketCounter'>WlanifPacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifClientMlmeStats.tx_frame">
             <td><code>tx_frame</code></td>
             <td>
                 <code><a class='link' href='#WlanifPacketCounter'>WlanifPacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifClientMlmeStats.rx_frame">
             <td><code>rx_frame</code></td>
             <td>
                 <code><a class='link' href='#WlanifPacketCounter'>WlanifPacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifClientMlmeStats.assoc_data_rssi">
             <td><code>assoc_data_rssi</code></td>
             <td>
                 <code><a class='link' href='#WlanifRssiStats'>WlanifRssiStats</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifClientMlmeStats.beacon_rssi">
             <td><code>beacon_rssi</code></td>
             <td>
                 <code><a class='link' href='#WlanifRssiStats'>WlanifRssiStats</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifClientMlmeStats.noise_floor_histograms">
             <td><code>noise_floor_histograms</code></td>
@@ -1559,6 +1689,7 @@
                 <code>vector&lt;<a class='link' href='#WlanifNoiseFloorHistogram'>WlanifNoiseFloorHistogram</a>&gt;[8]</code>
             </td>
             <td><p>Noise floor histogram(s).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanifClientMlmeStats.rssi_histograms">
@@ -1567,6 +1698,7 @@
                 <code>vector&lt;<a class='link' href='#WlanifRssiHistogram'>WlanifRssiHistogram</a>&gt;[8]</code>
             </td>
             <td><p>Received signal strength indicator (RSSI) histogram(s).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanifClientMlmeStats.rx_rate_index_histograms">
@@ -1575,6 +1707,7 @@
                 <code>vector&lt;<a class='link' href='#WlanifRxRateIndexHistogram'>WlanifRxRateIndexHistogram</a>&gt;[8]</code>
             </td>
             <td><p>Received rate index histogram(s).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanifClientMlmeStats.snr_histograms">
@@ -1583,6 +1716,7 @@
                 <code>vector&lt;<a class='link' href='#WlanifSnrHistogram'>WlanifSnrHistogram</a>&gt;[8]</code>
             </td>
             <td><p>Signal to noise ratio (SNR) histogram(s).</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1593,20 +1727,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifCounter.count">
             <td><code>count</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifCounter.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1616,13 +1753,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDeauthConfirm.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1632,20 +1771,23 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDeauthIndication.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifDeauthIndication.reason_code">
             <td><code>reason_code</code></td>
             <td>
                 <code><a class='link' href='../ddk.hw.wlan.ieee80211/'>ddk.hw.wlan.ieee80211</a>/<a class='link' href='../ddk.hw.wlan.ieee80211/#ReasonCode'>ReasonCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifDeauthIndication.locally_initiated">
             <td><code>locally_initiated</code></td>
@@ -1654,6 +1796,7 @@
             </td>
             <td><p>locally_initiated is true if deauth is initiated from the device,
 and is false if it's initiated remotely (e.g. due to deauth frame)</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1664,20 +1807,23 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDeauthReq.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifDeauthReq.reason_code">
             <td><code>reason_code</code></td>
             <td>
                 <code><a class='link' href='../ddk.hw.wlan.ieee80211/'>ddk.hw.wlan.ieee80211</a>/<a class='link' href='../ddk.hw.wlan.ieee80211/#ReasonCode'>ReasonCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1687,20 +1833,23 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDelKeysReq.num_keys">
             <td><code>num_keys</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifDelKeysReq.keylist">
             <td><code>keylist</code></td>
             <td>
                 <code>[4]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1710,13 +1859,15 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDisassocConfirm.status">
             <td><code>status</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1726,20 +1877,23 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDisassocIndication.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifDisassocIndication.reason_code">
             <td><code>reason_code</code></td>
             <td>
                 <code><a class='link' href='../ddk.hw.wlan.ieee80211/'>ddk.hw.wlan.ieee80211</a>/<a class='link' href='../ddk.hw.wlan.ieee80211/#ReasonCode'>ReasonCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifDisassocIndication.locally_initiated">
             <td><code>locally_initiated</code></td>
@@ -1748,6 +1902,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
             </td>
             <td><p>locally_initiated is true if diassoc is initiated from the device,
 and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1758,20 +1913,23 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDisassocReq.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifDisassocReq.reason_code">
             <td><code>reason_code</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1781,34 +1939,39 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDispatcherStats.any_packet">
             <td><code>any_packet</code></td>
             <td>
                 <code><a class='link' href='#WlanifPacketCounter'>WlanifPacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifDispatcherStats.mgmt_frame">
             <td><code>mgmt_frame</code></td>
             <td>
                 <code><a class='link' href='#WlanifPacketCounter'>WlanifPacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifDispatcherStats.ctrl_frame">
             <td><code>ctrl_frame</code></td>
             <td>
                 <code><a class='link' href='#WlanifPacketCounter'>WlanifPacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifDispatcherStats.data_frame">
             <td><code>data_frame</code></td>
             <td>
                 <code><a class='link' href='#WlanifPacketCounter'>WlanifPacketCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1818,13 +1981,15 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifEapolConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#WlanEapolResult'>WlanEapolResult</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifEapolConfirm.dst_addr">
             <td><code>dst_addr</code></td>
@@ -1834,6 +1999,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
             <td><p>This value corresponds to the dst_addr in the EapolRequest we're confirming.
 IEEE 802.11-2016 does not include this field, but we need it to disambiguate
 if multiple EAPoL handshakes are ongoing.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1844,27 +2010,31 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifEapolIndication.src_addr">
             <td><code>src_addr</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifEapolIndication.dst_addr">
             <td><code>dst_addr</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifEapolIndication.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1874,27 +2044,31 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifEapolReq.src_addr">
             <td><code>src_addr</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifEapolReq.dst_addr">
             <td><code>dst_addr</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifEapolReq.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1905,6 +2079,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 <p>Histogram bucket.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifHistBucket.bucket_index">
             <td><code>bucket_index</code></td>
@@ -1913,6 +2088,7 @@ if multiple EAPoL handshakes are ongoing.</p>
             </td>
             <td><p>Index into a lookup table for each histogram type. The lookup table for each type is
 described below in the comments for each type.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanifHistBucket.num_samples">
@@ -1921,6 +2097,7 @@ described below in the comments for each type.</p>
                 <code>uint64</code>
             </td>
             <td><p>The count of samples in the bucket.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1931,13 +2108,15 @@ described below in the comments for each type.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifJoinConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#WlanJoinResult'>WlanJoinResult</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1947,41 +2126,47 @@ described below in the comments for each type.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifJoinReq.selected_bss">
             <td><code>selected_bss</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#BssDescription'>BssDescription</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifJoinReq.join_failure_timeout">
             <td><code>join_failure_timeout</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifJoinReq.nav_sync_delay">
             <td><code>nav_sync_delay</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifJoinReq.num_op_rates">
             <td><code>num_op_rates</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifJoinReq.op_rates">
             <td><code>op_rates</code></td>
             <td>
                 <code>uint8[12]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1991,20 +2176,23 @@ described below in the comments for each type.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifMlmeStats.tag">
             <td><code>tag</code></td>
             <td>
                 <code><a class='link' href='#WlanifMlmeStatsType'>WlanifMlmeStatsType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifMlmeStats.stats">
             <td><code>stats</code></td>
             <td>
                 <code><a class='link' href='#StatsUnion'>StatsUnion</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2015,13 +2203,15 @@ described below in the comments for each type.</p>
 <p>Histogram for noise floor samples.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifNoiseFloorHistogram.hist_scope">
             <td><code>hist_scope</code></td>
             <td>
                 <code><a class='link' href='#WlanifHistScope'>WlanifHistScope</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifNoiseFloorHistogram.antenna_id">
             <td><code>antenna_id</code></td>
@@ -2029,6 +2219,7 @@ described below in the comments for each type.</p>
                 <code><a class='link' href='#WlanifAntennaId'>WlanifAntennaId</a></code>
             </td>
             <td><p>If hist_scope is PER_ANTENNA, antenna_id must be provided.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanifNoiseFloorHistogram.noise_floor_samples">
@@ -2040,6 +2231,7 @@ described below in the comments for each type.</p>
 index into this list of dBm values: [-255, -254, ... -1]. For example, if
 noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_samples =
 50, that means there were 50 frames counted that had a noise floor of -90 dBm.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanifNoiseFloorHistogram.invalid_samples">
@@ -2048,6 +2240,7 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
                 <code>uint64</code>
             </td>
             <td><p>Count of invalid samples encountered, if any.</p>
+
 </td>
             <td>0</td>
         </tr>
@@ -2058,48 +2251,55 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifPacketCounter.in">
             <td><code>in</code></td>
             <td>
                 <code><a class='link' href='#WlanifCounter'>WlanifCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifPacketCounter.out">
             <td><code>out</code></td>
             <td>
                 <code><a class='link' href='#WlanifCounter'>WlanifCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifPacketCounter.drop">
             <td><code>drop</code></td>
             <td>
                 <code><a class='link' href='#WlanifCounter'>WlanifCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifPacketCounter.in_bytes">
             <td><code>in_bytes</code></td>
             <td>
                 <code><a class='link' href='#WlanifCounter'>WlanifCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifPacketCounter.out_bytes">
             <td><code>out_bytes</code></td>
             <td>
                 <code><a class='link' href='#WlanifCounter'>WlanifCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifPacketCounter.drop_bytes">
             <td><code>drop_bytes</code></td>
             <td>
                 <code><a class='link' href='#WlanifCounter'>WlanifCounter</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2109,20 +2309,23 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifPmkInfo.pmk">
             <td><code>pmk</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifPmkInfo.pmkid">
             <td><code>pmkid</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2132,13 +2335,15 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifQueryInfo.mac_addr">
             <td><code>mac_addr</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifQueryInfo.role">
             <td><code>role</code></td>
@@ -2146,6 +2351,7 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
                 <code><a class='link' href='../ddk.hw.wlan.wlaninfo/'>ddk.hw.wlan.wlaninfo</a>/<a class='link' href='../ddk.hw.wlan.wlaninfo/#WlanInfoMacRole'>WlanInfoMacRole</a></code>
             </td>
             <td><p>WLAN_MAC_ROLE_*</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanifQueryInfo.features">
@@ -2154,6 +2360,7 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
                 <code>uint32</code>
             </td>
             <td><p>WLANIF_FEATURE_*</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanifQueryInfo.num_bands">
@@ -2161,14 +2368,16 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifQueryInfo.bands">
             <td><code>bands</code></td>
             <td>
                 <code>[2]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifQueryInfo.driver_features">
             <td><code>driver_features</code></td>
@@ -2176,6 +2385,7 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
                 <code>uint32</code>
             </td>
             <td><p>WLAN_DRIVER_FEATURE_*</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -2186,20 +2396,23 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifResetReq.sta_address">
             <td><code>sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifResetReq.set_default_mib">
             <td><code>set_default_mib</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2210,13 +2423,15 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
 <p>Histogram for received signal strength indicator (RSSI).</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifRssiHistogram.hist_scope">
             <td><code>hist_scope</code></td>
             <td>
                 <code><a class='link' href='#WlanifHistScope'>WlanifHistScope</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifRssiHistogram.antenna_id">
             <td><code>antenna_id</code></td>
@@ -2224,6 +2439,7 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
                 <code><a class='link' href='#WlanifAntennaId'>WlanifAntennaId</a></code>
             </td>
             <td><p>If hist_scope is PER_ANTENNA, antenna_id must be provided.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanifRssiHistogram.rssi_samples">
@@ -2235,6 +2451,7 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
 into this list of dBm values: [-255, -254, ... -1]. For example, if rssi_samples
 contains a WlanifHistBucket with bucket_index = 225 and num_samples = 50, that means
 there were 50 frames counted that had a signal level of -30 dBm.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanifRssiHistogram.invalid_samples">
@@ -2243,6 +2460,7 @@ there were 50 frames counted that had a signal level of -30 dBm.</p>
                 <code>uint64</code>
             </td>
             <td><p>Count of invalid samples encountered, if any.</p>
+
 </td>
             <td>0</td>
         </tr>
@@ -2253,13 +2471,15 @@ there were 50 frames counted that had a signal level of -30 dBm.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifRssiStats.hist">
             <td><code>hist</code></td>
             <td>
                 <code>vector&lt;uint64&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2270,13 +2490,15 @@ there were 50 frames counted that had a signal level of -30 dBm.</p>
 <p>Histogram for received data rate.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifRxRateIndexHistogram.hist_scope">
             <td><code>hist_scope</code></td>
             <td>
                 <code><a class='link' href='#WlanifHistScope'>WlanifHistScope</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifRxRateIndexHistogram.antenna_id">
             <td><code>antenna_id</code></td>
@@ -2284,6 +2506,7 @@ there were 50 frames counted that had a signal level of -30 dBm.</p>
                 <code><a class='link' href='#WlanifAntennaId'>WlanifAntennaId</a></code>
             </td>
             <td><p>If hist_scope is PER_ANTENNA, antenna_id must be provided.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanifRxRateIndexHistogram.rx_rate_index_samples">
@@ -2314,6 +2537,7 @@ index into this lookup table:
 <p>For example, if rx_rate_index_samples contains a WlanifHistBucket with bucket_index = 75
 and num_samples = 50, that means there were 50 frames counted that had a rate corresponding
 to N-MCS 15 (BW40:SGI).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanifRxRateIndexHistogram.invalid_samples">
@@ -2322,6 +2546,7 @@ to N-MCS 15 (BW40:SGI).</p>
                 <code>uint64</code>
             </td>
             <td><p>Count of invalid samples encountered, if any.</p>
+
 </td>
             <td>0</td>
         </tr>
@@ -2334,34 +2559,39 @@ to N-MCS 15 (BW40:SGI).</p>
 frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSaeFrame.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifSaeFrame.status_code">
             <td><code>status_code</code></td>
             <td>
                 <code><a class='link' href='../ddk.hw.wlan.ieee80211/'>ddk.hw.wlan.ieee80211</a>/<a class='link' href='../ddk.hw.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifSaeFrame.seq_num">
             <td><code>seq_num</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifSaeFrame.sae_fields">
             <td><code>sae_fields</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2371,13 +2601,15 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSaeHandshakeInd.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2388,20 +2620,23 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 <p>This struct is sent from SME to wlanif, indicating the result of SAE handshake process.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSaeHandshakeResp.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifSaeHandshakeResp.status_code">
             <td><code>status_code</code></td>
             <td>
                 <code><a class='link' href='../ddk.hw.wlan.ieee80211/'>ddk.hw.wlan.ieee80211</a>/<a class='link' href='../ddk.hw.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2411,20 +2646,23 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifScanEnd.txn_id">
             <td><code>txn_id</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifScanEnd.code">
             <td><code>code</code></td>
             <td>
                 <code><a class='link' href='#WlanScanResult'>WlanScanResult</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2434,90 +2672,103 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifScanReq.txn_id">
             <td><code>txn_id</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifScanReq.bss_type_selector">
             <td><code>bss_type_selector</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#BssTypeSelector'>BssTypeSelector</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifScanReq.bssid">
             <td><code>bssid</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifScanReq.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#CSsid'>CSsid</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifScanReq.scan_type">
             <td><code>scan_type</code></td>
             <td>
                 <code><a class='link' href='#WlanScanType'>WlanScanType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifScanReq.probe_delay">
             <td><code>probe_delay</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifScanReq.num_channels">
             <td><code>num_channels</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifScanReq.channel_list">
             <td><code>channel_list</code></td>
             <td>
                 <code>uint8[64]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifScanReq.min_channel_time">
             <td><code>min_channel_time</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifScanReq.max_channel_time">
             <td><code>max_channel_time</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifScanReq.num_ssids">
             <td><code>num_ssids</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifScanReq.ssid_list">
             <td><code>ssid_list</code></td>
             <td>
                 <code>[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2527,20 +2778,23 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifScanResult.txn_id">
             <td><code>txn_id</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifScanResult.bss">
             <td><code>bss</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#BssDescription'>BssDescription</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2550,20 +2804,23 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSetKeysReq.num_keys">
             <td><code>num_keys</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifSetKeysReq.keylist">
             <td><code>keylist</code></td>
             <td>
                 <code>[4]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2573,20 +2830,23 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSignalReportIndication.rssi_dbm">
             <td><code>rssi_dbm</code></td>
             <td>
                 <code>int8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifSignalReportIndication.snr_db">
             <td><code>snr_db</code></td>
             <td>
                 <code>int8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2597,13 +2857,15 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 <p>Histogram for signal to noise ratio (SNR).</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSnrHistogram.hist_scope">
             <td><code>hist_scope</code></td>
             <td>
                 <code><a class='link' href='#WlanifHistScope'>WlanifHistScope</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifSnrHistogram.antenna_id">
             <td><code>antenna_id</code></td>
@@ -2611,6 +2873,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
                 <code><a class='link' href='#WlanifAntennaId'>WlanifAntennaId</a></code>
             </td>
             <td><p>If hist_scope is PER_ANTENNA, antenna_id must be provided.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanifSnrHistogram.snr_samples">
@@ -2622,6 +2885,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 into this list of dB values: [0, 1, ... 255]. For example, if snr_samples contains a
 WlanifHistBucket with value = 60 and num_samples = 50, that means there were 50 frames
 counted that had a SNR of 60 dB.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="WlanifSnrHistogram.invalid_samples">
@@ -2630,6 +2894,7 @@ counted that had a SNR of 60 dB.</p>
                 <code>uint64</code>
             </td>
             <td><p>Count of invalid samples encountered, if any.</p>
+
 </td>
             <td>0</td>
         </tr>
@@ -2640,13 +2905,15 @@ counted that had a SNR of 60 dB.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStartCaptureFramesReq.mgmt_frame_flags">
             <td><code>mgmt_frame_flags</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2656,20 +2923,23 @@ counted that had a SNR of 60 dB.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStartCaptureFramesResp.status">
             <td><code>status</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifStartCaptureFramesResp.supported_mgmt_frames">
             <td><code>supported_mgmt_frames</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2679,13 +2949,15 @@ counted that had a SNR of 60 dB.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStartConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#WlanStartResult'>WlanStartResult</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2695,69 +2967,79 @@ counted that had a SNR of 60 dB.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStartReq.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#CSsid'>CSsid</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifStartReq.bss_type">
             <td><code>bss_type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#BssType'>BssType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifStartReq.beacon_period">
             <td><code>beacon_period</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifStartReq.dtim_period">
             <td><code>dtim_period</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifStartReq.channel">
             <td><code>channel</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifStartReq.rsne_len">
             <td><code>rsne_len</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifStartReq.rsne">
             <td><code>rsne</code></td>
             <td>
                 <code>uint8[255]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifStartReq.vendor_ie_len">
             <td><code>vendor_ie_len</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifStartReq.vendor_ie">
             <td><code>vendor_ie</code></td>
             <td>
                 <code>uint8[510]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2767,20 +3049,23 @@ counted that had a SNR of 60 dB.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStats.dispatcher_stats">
             <td><code>dispatcher_stats</code></td>
             <td>
                 <code><a class='link' href='#WlanifDispatcherStats'>WlanifDispatcherStats</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanifStats.mlme_stats">
             <td><code>mlme_stats</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#WlanifMlmeStats'>WlanifMlmeStats</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2790,13 +3075,15 @@ counted that had a SNR of 60 dB.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStatsQueryResponse.stats">
             <td><code>stats</code></td>
             <td>
                 <code><a class='link' href='#WlanifStats'>WlanifStats</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2806,13 +3093,15 @@ counted that had a SNR of 60 dB.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStopConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#WlanStopResult'>WlanStopResult</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2822,13 +3111,15 @@ counted that had a SNR of 60 dB.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStopReq.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#CSsid'>CSsid</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2844,43 +3135,53 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanAssocResult.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanAssocResult.REFUSED_REASON_UNSPECIFIED">
             <td><code>REFUSED_REASON_UNSPECIFIED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanAssocResult.REFUSED_NOT_AUTHENTICATED">
             <td><code>REFUSED_NOT_AUTHENTICATED</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanAssocResult.REFUSED_CAPABILITIES_MISMATCH">
             <td><code>REFUSED_CAPABILITIES_MISMATCH</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanAssocResult.REFUSED_EXTERNAL_REASON">
             <td><code>REFUSED_EXTERNAL_REASON</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanAssocResult.REFUSED_AP_OUT_OF_MEMORY">
             <td><code>REFUSED_AP_OUT_OF_MEMORY</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanAssocResult.REFUSED_BASIC_RATES_MISMATCH">
             <td><code>REFUSED_BASIC_RATES_MISMATCH</code></td>
             <td><code>6</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanAssocResult.REJECTED_EMERGENCY_SERVICES_NOT_SUPPORTED">
             <td><code>REJECTED_EMERGENCY_SERVICES_NOT_SUPPORTED</code></td>
             <td><code>7</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanAssocResult.REFUSED_TEMPORARILY">
             <td><code>REFUSED_TEMPORARILY</code></td>
             <td><code>8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WlanAuthResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanAuthResult}
@@ -2890,31 +3191,38 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanAuthResult.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanAuthResult.REFUSED">
             <td><code>REFUSED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanAuthResult.ANTI_CLOGGING_TOKEN_REQUIRED">
             <td><code>ANTI_CLOGGING_TOKEN_REQUIRED</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanAuthResult.FINITE_CYCLIC_GROUP_NOT_SUPPORTED">
             <td><code>FINITE_CYCLIC_GROUP_NOT_SUPPORTED</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanAuthResult.REJECTED">
             <td><code>REJECTED</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanAuthResult.FAILURE_TIMEOUT">
             <td><code>FAILURE_TIMEOUT</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WlanAuthType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanAuthType}
@@ -2924,23 +3232,28 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanAuthType.OPEN_SYSTEM">
             <td><code>OPEN_SYSTEM</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanAuthType.SHARED_KEY">
             <td><code>SHARED_KEY</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanAuthType.FAST_BSS_TRANSITION">
             <td><code>FAST_BSS_TRANSITION</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanAuthType.SAE">
             <td><code>SAE</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WlanEapolResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanEapolResult}
@@ -2950,15 +3263,18 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanEapolResult.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanEapolResult.TRANSMISSION_FAILURE">
             <td><code>TRANSMISSION_FAILURE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WlanJoinResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanJoinResult}
@@ -2968,19 +3284,23 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanJoinResult.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanJoinResult.FAILURE_TIMEOUT">
             <td><code>FAILURE_TIMEOUT</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanJoinResult.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WlanMgmtCaptureFlag [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanMgmtCaptureFlag}
@@ -2994,63 +3314,78 @@ which management frame subtypes are supported for capture.</p>
 See IEEE Std 802.11-2016, 9.2.4.1.3, for value of each management frame subtype</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanMgmtCaptureFlag.ASSOC_REQ">
             <td><code>ASSOC_REQ</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanMgmtCaptureFlag.ASSOC_RESP">
             <td><code>ASSOC_RESP</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanMgmtCaptureFlag.REASSOC_REQ">
             <td><code>REASSOC_REQ</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanMgmtCaptureFlag.REASSOC_RESP">
             <td><code>REASSOC_RESP</code></td>
             <td><code>8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanMgmtCaptureFlag.PROBE_REQ">
             <td><code>PROBE_REQ</code></td>
             <td><code>16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanMgmtCaptureFlag.PROBE_RESP">
             <td><code>PROBE_RESP</code></td>
             <td><code>32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanMgmtCaptureFlag.TIMING_AD">
             <td><code>TIMING_AD</code></td>
             <td><code>64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanMgmtCaptureFlag.BEACON">
             <td><code>BEACON</code></td>
             <td><code>256</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanMgmtCaptureFlag.ATIM">
             <td><code>ATIM</code></td>
             <td><code>512</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanMgmtCaptureFlag.DISASSOC">
             <td><code>DISASSOC</code></td>
             <td><code>1024</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanMgmtCaptureFlag.AUTH">
             <td><code>AUTH</code></td>
             <td><code>2048</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanMgmtCaptureFlag.DEAUTH">
             <td><code>DEAUTH</code></td>
             <td><code>4096</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanMgmtCaptureFlag.ACTION">
             <td><code>ACTION</code></td>
             <td><code>8192</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanMgmtCaptureFlag.ACTION_NO_ACK">
             <td><code>ACTION_NO_ACK</code></td>
             <td><code>16384</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WlanScanResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanScanResult}
@@ -3060,31 +3395,38 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanScanResult.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanScanResult.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanScanResult.INVALID_ARGS">
             <td><code>INVALID_ARGS</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanScanResult.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanScanResult.SHOULD_WAIT">
             <td><code>SHOULD_WAIT</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanScanResult.CANCELED_BY_DRIVER_OR_FIRMWARE">
             <td><code>CANCELED_BY_DRIVER_OR_FIRMWARE</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WlanScanType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanScanType}
@@ -3094,15 +3436,18 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanScanType.ACTIVE">
             <td><code>ACTIVE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanScanType.PASSIVE">
             <td><code>PASSIVE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WlanStartResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanStartResult}
@@ -3112,23 +3457,28 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanStartResult.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanStartResult.BSS_ALREADY_STARTED_OR_JOINED">
             <td><code>BSS_ALREADY_STARTED_OR_JOINED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanStartResult.RESET_REQUIRED_BEFORE_START">
             <td><code>RESET_REQUIRED_BEFORE_START</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanStartResult.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WlanStopResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanStopResult}
@@ -3138,19 +3488,23 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanStopResult.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanStopResult.BSS_ALREADY_STOPPED">
             <td><code>BSS_ALREADY_STOPPED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanStopResult.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WlanifAntennaFreq [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanifAntennaFreq}
@@ -3161,16 +3515,19 @@ Type: <code>uint8</code>
 <p>Antenna frequency.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanifAntennaFreq.ANTENNA_2_G">
             <td><code>ANTENNA_2_G</code></td>
             <td><code>1</code></td>
             <td><p>2.4 GHz.</p>
+
 </td>
         </tr><tr id="WlanifAntennaFreq.ANTENNA_5_G">
             <td><code>ANTENNA_5_G</code></td>
             <td><code>2</code></td>
             <td><p>5 GHz.</p>
+
 </td>
         </tr></table>
 
@@ -3181,16 +3538,19 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanifFeature.DMA">
             <td><code>DMA</code></td>
             <td><code>1</code></td>
             <td><p>Supports DMA buffer transfer protocol</p>
+
 </td>
         </tr><tr id="WlanifFeature.SYNTH">
             <td><code>SYNTH</code></td>
             <td><code>2</code></td>
             <td><p>Synthetic (i.e., non-physical) device</p>
+
 </td>
         </tr></table>
 
@@ -3203,15 +3563,18 @@ Type: <code>uint8</code>
 data for just a single antenna.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanifHistScope.STATION">
             <td><code>STATION</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanifHistScope.PER_ANTENNA">
             <td><code>PER_ANTENNA</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### WlanifMlmeStatsType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanifMlmeStatsType}
@@ -3221,15 +3584,18 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanifMlmeStatsType.CLIENT">
             <td><code>CLIENT</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="WlanifMlmeStatsType.AP">
             <td><code>AP</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -3242,19 +3608,22 @@ Type: <code>uint8</code>
 *Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=582)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StatsUnion.client_mlme_stats">
             <td><code>client_mlme_stats</code></td>
             <td>
                 <code><a class='link' href='#WlanifClientMlmeStats'>WlanifClientMlmeStats</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="StatsUnion.ap_mlme_stats">
             <td><code>ap_mlme_stats</code></td>
             <td>
                 <code><a class='link' href='#WlanifApMlmeStats'>WlanifApMlmeStats</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -3273,6 +3642,7 @@ Type: <code>uint8</code>
             <td><p>For each histogram type (e.g. RSSI), there can be multiple histograms up to this limit. For
 example, an interface might have 1 histogram for station-wide RSSI, but also 1 for each of the
 antennas used by the interface.</p>
+
 </td>
         </tr>
     <tr id="WLANIF_MAX_NOISE_FLOOR_SAMPLES">
@@ -3285,6 +3655,7 @@ antennas used by the interface.</p>
 uses a vector to hold only non-empty buckets (a sparse histogram), with these constants as the
 max size of each vector.
 Noise floor values range from -255 to -1 dBm.</p>
+
 </td>
         </tr>
     <tr id="WLANIF_MAX_RSSI_SAMPLES">
@@ -3294,6 +3665,7 @@ Noise floor values range from -255 to -1 dBm.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>RSSI values range from -255 to -1 dBm.</p>
+
 </td>
         </tr>
     <tr id="WLANIF_MAX_RX_RATE_INDEX_SAMPLES">
@@ -3303,6 +3675,7 @@ Noise floor values range from -255 to -1 dBm.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>Size of RX_RATE_INDEX lookup table (see comments in RxRateIndexHistogram).</p>
+
 </td>
         </tr>
     <tr id="WLANIF_MAX_SNR_SAMPLES">
@@ -3312,6 +3685,7 @@ Noise floor values range from -255 to -1 dBm.</p>
                 </td>
                 <td><code>uint16</code></td>
             <td><p>SNR values range from 0 to 255 dB.</p>
+
 </td>
         </tr>
     <tr id="WLANIF_NUM_RATES_AC">
@@ -3321,6 +3695,7 @@ Noise floor values range from -255 to -1 dBm.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>The number of 802.11AC rates in the WlanifRxRateIndexHistogram lookup table.</p>
+
 </td>
         </tr>
     <tr id="WLANIF_NUM_RATES_B">
@@ -3330,6 +3705,7 @@ Noise floor values range from -255 to -1 dBm.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>The number of 802.11B rates in the WlanifRxRateIndexHistogram lookup table.</p>
+
 </td>
         </tr>
     <tr id="WLANIF_NUM_RATES_G">
@@ -3339,6 +3715,7 @@ Noise floor values range from -255 to -1 dBm.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>The number of 802.11G rates in the WlanifRxRateIndexHistogram lookup table.</p>
+
 </td>
         </tr>
     <tr id="WLANIF_NUM_RATES_N">
@@ -3348,6 +3725,7 @@ Noise floor values range from -255 to -1 dBm.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>The number of 802.11N rates in the WlanifRxRateIndexHistogram lookup table.</p>
+
 </td>
         </tr>
     <tr id="WLAN_IE_BODY_MAX_LEN">
@@ -3359,6 +3737,7 @@ Noise floor values range from -255 to -1 dBm.</p>
             <td><p>IEEE Std 802.11-2016, 9.4.2.25.1
 IEEE mentions that an element body maximum length is 255 octets in the RSN element
 section, but not in a dedicated section.</p>
+
 </td>
         </tr>
     <tr id="WLAN_MAX_KEYLIST_SIZE">
@@ -3367,7 +3746,8 @@ section, but not in a dedicated section.</p>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WLAN_MAX_OP_RATES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=53">WLAN_MAX_OP_RATES</a></td>
@@ -3375,7 +3755,8 @@ section, but not in a dedicated section.</p>
                     <code>12</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WLAN_MSDU_MAX_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=45">WLAN_MSDU_MAX_LEN</a></td>
@@ -3384,6 +3765,7 @@ section, but not in a dedicated section.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>IEEE Std 802.11-2016, Table 9-19</p>
+
 </td>
         </tr>
     <tr id="WLAN_SCAN_MAX_SSIDS_PER_REQUEST">
@@ -3392,7 +3774,8 @@ section, but not in a dedicated section.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WLAN_VIE_MAX_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=52">WLAN_VIE_MAX_LEN</a></td>
@@ -3400,7 +3783,8 @@ section, but not in a dedicated section.</p>
                     <code>510</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="WLAN_WMM_PARAM_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=26">WLAN_WMM_PARAM_LEN</a></td>
@@ -3411,6 +3795,7 @@ section, but not in a dedicated section.</p>
             <td><p>WFA WMM v1.2, 2.2.2 Table 5
 Length of the WMM Parameter Element body. This does not include IE and vendor IE headers,
 and only includes the QoS Info, reserved, and AC parameters fields.</p>
+
 </td>
         </tr>
     

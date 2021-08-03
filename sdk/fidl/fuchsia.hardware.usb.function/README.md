@@ -5,15 +5,18 @@
 # fuchsia.hardware.usb.function
 
 
+
 ## **PROTOCOLS**
 
 ## UsbFunction {#UsbFunction}
 *Defined in [fuchsia.hardware.usb.function/usb-function.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.function/usb-function.fidl;l=12)*
 
 
+
 ### AllocEp {#UsbFunction.AllocEp}
 
 <p>Allocates a unique endpoint descriptor number.</p>
+
 
 #### Request {#UsbFunction.AllocEp_Request}
 <table>
@@ -45,6 +48,7 @@
 
 <p>Allocates a unique interface descriptor number.</p>
 
+
 #### Request {#UsbFunction.AllocInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -69,6 +73,7 @@
 ### AllocStringDesc {#UsbFunction.AllocStringDesc}
 
 <p>Adds a string descriptor to the device configuration.</p>
+
 
 #### Request {#UsbFunction.AllocStringDesc_Request}
 <table>
@@ -100,6 +105,7 @@
 
 <p>Cancels all transactions currently queued on the specified endpoint.</p>
 
+
 #### Request {#UsbFunction.CancelAll_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -124,6 +130,7 @@
 ### ConfigEp {#UsbFunction.ConfigEp}
 
 <p>Configures an endpoint based on provided descriptors.</p>
+
 
 #### Request {#UsbFunction.ConfigEp_Request}
 <table>
@@ -155,6 +162,7 @@
 
 <p>Disables the specified endpoint.</p>
 
+
 #### Request {#UsbFunction.DisableEp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -180,6 +188,7 @@
 
 <p>Clears a stall condition for the specified endpoint.</p>
 
+
 #### Request {#UsbFunction.EpClearStall_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -204,6 +213,7 @@
 ### EpSetStall {#UsbFunction.EpSetStall}
 
 <p>Stalls the specified endpoint.</p>
+
 
 #### Request {#UsbFunction.EpSetStall_Request}
 <table>
@@ -231,6 +241,7 @@
 <p>Returns the size needed for a |usb_request_t|, including private storage needed by the
 HCI driver.</p>
 
+
 #### Request {#UsbFunction.GetRequestSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -250,6 +261,7 @@ HCI driver.</p>
 ### RequestQueue {#UsbFunction.RequestQueue}
 
 <p>Queues a USB request with the lower level driver.</p>
+
 
 #### Request {#UsbFunction.RequestQueue_Request}
 <table>
@@ -275,6 +287,7 @@ HCI driver.</p>
 ### SetInterface {#UsbFunction.SetInterface}
 
 <p>Registers callbacks to the USB function driver.</p>
+
 
 #### Request {#UsbFunction.SetInterface_Request}
 <table>
@@ -302,9 +315,11 @@ HCI driver.</p>
 
 <p>Interface implemented by the USB function driver.</p>
 
+
 ### Control {#UsbFunctionInterface.Control}
 
 <p>Callback for handling ep0 control requests.</p>
+
 
 #### Request {#UsbFunctionInterface.Control_Request}
 <table>
@@ -344,6 +359,7 @@ TODO(voydanoff) - descriptors will likely vary (different max packet sizes, etc)
 depending on whether we are in low/full, high or super speed mode.
 We will need to add a usb_speed_t argument to this callback.</p>
 
+
 #### Request {#UsbFunctionInterface.GetDescriptors_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -363,6 +379,7 @@ We will need to add a usb_speed_t argument to this callback.</p>
 ### GetDescriptorsSize {#UsbFunctionInterface.GetDescriptorsSize}
 
 <p>Returns the size of the descriptor list for the function.</p>
+
 
 #### Request {#UsbFunctionInterface.GetDescriptorsSize_Request}
 <table>
@@ -388,6 +405,7 @@ that selects a configuration that contains this function. In this case, the func
 should call usb_function_config_ep() to configure its endpoints.
 Called with configured == false when configuration is disabled or USB is disconnected.
 The function driver should then call usb_function_disable_ep() to disable its endpoints.</p>
+
 
 #### Request {#UsbFunctionInterface.SetConfigured_Request}
 <table>
@@ -420,6 +438,7 @@ The function driver should then call usb_function_disable_ep() to disable its en
 <p>Called to set an alternate setting for an interface due to a SET_INTERFACE control request.
 The function driver should call usb_function_config_ep() and/or usb_function_config_ep()
 to configure or disable the interface's endpoints as appropriate.</p>
+
 
 #### Request {#UsbFunctionInterface.SetInterface_Request}
 <table>

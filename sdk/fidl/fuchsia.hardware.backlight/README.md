@@ -5,16 +5,19 @@
 # fuchsia.hardware.backlight
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
 *Defined in [fuchsia.hardware.backlight/backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.backlight/backlight.fidl;l=21)*
 
 
+
 ### GetMaxAbsoluteBrightness {#Device.GetMaxAbsoluteBrightness}
 
 <p>Gets the maximum supported backlight brightness in nits, if known.
 Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
+
 
 #### Request {#Device.GetMaxAbsoluteBrightness_Request}
 <table>
@@ -37,6 +40,7 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
 <p>Gets the current normalized brightness scale as a percentage value in
 [0.0, 1.0].</p>
 
+
 #### Request {#Device.GetNormalizedBrightnessScale_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -56,6 +60,7 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
 ### GetStateAbsolute {#Device.GetStateAbsolute}
 
 <p>Gets the current backlight brightness in nits</p>
+
 
 #### Request {#Device.GetStateAbsolute_Request}
 <table>
@@ -77,6 +82,7 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
 
 <p>Gets the current backlight brightness as a percentage value between 0.0
 and 1.0</p>
+
 
 #### Request {#Device.GetStateNormalized_Request}
 <table>
@@ -101,6 +107,7 @@ and 1.0</p>
 Values passed to SetStateNormalized will correspond to a maximum
 brightness of scale * GetMaxAbsoluteBrightness(). Calling this may
 change the current absolute brightness.</p>
+
 
 #### Request {#Device.SetNormalizedBrightnessScale_Request}
 <table>
@@ -128,6 +135,7 @@ change the current absolute brightness.</p>
 <p>Sets the current backlight brightness in nits. Not affected by the scale
 set by SetNormalizedBrightnessScale.</p>
 
+
 #### Request {#Device.SetStateAbsolute_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -153,6 +161,7 @@ set by SetNormalizedBrightnessScale.</p>
 
 <p>Sets the current backlight brightness as a percentage value between 0.0
 and 1.0</p>
+
 
 #### Request {#Device.SetStateNormalized_Request}
 <table>
@@ -184,13 +193,15 @@ and 1.0</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetMaxAbsoluteBrightness_Response.max_brightness">
             <td><code>max_brightness</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -200,13 +211,15 @@ and 1.0</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetNormalizedBrightnessScale_Response.scale">
             <td><code>scale</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -216,13 +229,15 @@ and 1.0</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetStateAbsolute_Response.state">
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#State'>State</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -232,19 +247,22 @@ and 1.0</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetStateNormalized_Response.state">
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#State'>State</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Device_SetNormalizedBrightnessScale_Response  {#Device_SetNormalizedBrightnessScale_Response data-text="Device_SetNormalizedBrightnessScale_Response"}
 *Defined in [fuchsia.hardware.backlight/backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.backlight/backlight.fidl;l=58)*
+
 
 
 
@@ -257,12 +275,14 @@ and 1.0</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Device_SetStateNormalized_Response  {#Device_SetStateNormalized_Response data-text="Device_SetStateNormalized_Response"}
 *Defined in [fuchsia.hardware.backlight/backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.backlight/backlight.fidl;l=32)*
+
 
 
 
@@ -275,13 +295,15 @@ and 1.0</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="State.backlight_on">
             <td><code>backlight_on</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="State.brightness">
             <td><code>brightness</code></td>
@@ -299,6 +321,7 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
 <li>Absolute brightness in nits. Used by the <code>GetStateAbsolute</code> /
 <code>SetStateAbsolute</code> calls.</li>
 </ol>
+
 </td>
             <td>No default</td>
         </tr>
@@ -316,23 +339,27 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
 *Defined in [fuchsia.hardware.backlight/backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.backlight/backlight.fidl;l=47)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetMaxAbsoluteBrightness_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetMaxAbsoluteBrightness_Response'>Device_GetMaxAbsoluteBrightness_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_GetMaxAbsoluteBrightness_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_GetNormalizedBrightnessScale_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_GetNormalizedBrightnessScale_Result data-text="Device_GetNormalizedBrightnessScale_Result"}
 *Defined in [fuchsia.hardware.backlight/backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.backlight/backlight.fidl;l=62)*
+
 
 
 <table>
@@ -341,17 +368,20 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
             <td>
                 <code><a class='link' href='#Device_GetNormalizedBrightnessScale_Response'>Device_GetNormalizedBrightnessScale_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_GetNormalizedBrightnessScale_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_GetStateAbsolute_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_GetStateAbsolute_Result data-text="Device_GetStateAbsolute_Result"}
 *Defined in [fuchsia.hardware.backlight/backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.backlight/backlight.fidl;l=35)*
+
 
 
 <table>
@@ -360,17 +390,20 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
             <td>
                 <code><a class='link' href='#Device_GetStateAbsolute_Response'>Device_GetStateAbsolute_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_GetStateAbsolute_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_GetStateNormalized_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_GetStateNormalized_Result data-text="Device_GetStateNormalized_Result"}
 *Defined in [fuchsia.hardware.backlight/backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.backlight/backlight.fidl;l=24)*
+
 
 
 <table>
@@ -379,17 +412,20 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
             <td>
                 <code><a class='link' href='#Device_GetStateNormalized_Response'>Device_GetStateNormalized_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_GetStateNormalized_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_SetNormalizedBrightnessScale_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_SetNormalizedBrightnessScale_Result data-text="Device_SetNormalizedBrightnessScale_Result"}
 *Defined in [fuchsia.hardware.backlight/backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.backlight/backlight.fidl;l=58)*
+
 
 
 <table>
@@ -398,17 +434,20 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
             <td>
                 <code><a class='link' href='#Device_SetNormalizedBrightnessScale_Response'>Device_SetNormalizedBrightnessScale_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_SetNormalizedBrightnessScale_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_SetStateAbsolute_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_SetStateAbsolute_Result data-text="Device_SetStateAbsolute_Result"}
 *Defined in [fuchsia.hardware.backlight/backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.backlight/backlight.fidl;l=43)*
+
 
 
 <table>
@@ -417,17 +456,20 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
             <td>
                 <code><a class='link' href='#Device_SetStateAbsolute_Response'>Device_SetStateAbsolute_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_SetStateAbsolute_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_SetStateNormalized_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_SetStateNormalized_Result data-text="Device_SetStateNormalized_Result"}
 *Defined in [fuchsia.hardware.backlight/backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.backlight/backlight.fidl;l=32)*
+
 
 
 <table>
@@ -436,13 +478,15 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
             <td>
                 <code><a class='link' href='#Device_SetStateNormalized_Response'>Device_SetStateNormalized_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_SetStateNormalized_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

@@ -5,6 +5,7 @@
 # fuchsia.process
 
 
+
 ## **PROTOCOLS**
 
 ## Launcher {#Launcher}
@@ -21,10 +22,12 @@ state often use this interface directly. These clients use the
 <code>CreateWithoutStarting</code> method to create the process without actually
 starting it.</p>
 
+
 ### AddArgs {#Launcher.AddArgs}
 
 <p>Adds the given arguments to the command-line for the process.</p>
 <p>Calling this method multiple times concatenates the arguments.</p>
+
 
 #### Request {#Launcher.AddArgs_Request}
 <table>
@@ -43,6 +46,7 @@ starting it.</p>
 <p>Adds the given variables to the environment variables for the process.</p>
 <p>Calling this method multiple times concatenates the variables.</p>
 
+
 #### Request {#Launcher.AddEnvirons_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -59,6 +63,7 @@ starting it.</p>
 
 <p>Adds the given handles to the startup handles for the process.</p>
 <p>Calling this method multiple times concatenates the handles.</p>
+
 
 #### Request {#Launcher.AddHandles_Request}
 <table>
@@ -78,6 +83,7 @@ starting it.</p>
 <p>The paths in the namespace must be non-overlapping. See
 <a href="https://fuchsia.dev/fuchsia-src/concepts/framework/namespaces">https://fuchsia.dev/fuchsia-src/concepts/framework/namespaces</a> for details.</p>
 <p>Calling this method multiple times concatenates the names.</p>
+
 
 #### Request {#Launcher.AddNames_Request}
 <table>
@@ -99,6 +105,7 @@ state and is ready to launch another process.</p>
 <p>The caller is responsible for calling <code>zx_process_start</code> using the data
 in <code>ProcessStartData</code> to actually start the process.</p>
 <p><code>data</code> is present if, and only if, <code>status</code> is <code>ZX_OK</code>.</p>
+
 
 #### Request {#Launcher.CreateWithoutStarting_Request}
 <table>
@@ -132,6 +139,7 @@ in <code>ProcessStartData</code> to actually start the process.</p>
 <p>After processing this message, the <code>Launcher</code> is reset to its initial
 state and is ready to launch another process.</p>
 <p><code>process</code> is present if, and only if, <code>status</code> is <code>ZX_OK</code>.</p>
+
 
 #### Request {#Launcher.Launch_Request}
 <table>
@@ -175,6 +183,7 @@ associated shared libraries.</p>
 <code>fdio_spawn_etc</code> use this interface internally when they try to run a file
 with a <code>#!resolve</code> directive.</p>
 
+
 ### Resolve {#Resolver.Resolve}
 
 <p>Resolves the given <code>name</code> to an <code>executable</code> and an shared library
@@ -186,6 +195,7 @@ handle when launching the process.</p>
 <p>For example, the resolver might locate the given <code>name</code> inside a package
 and return the executable binary from the package as well as a shared
 library loader scoped to that package.</p>
+
 
 #### Request {#Resolver.Resolve_Request}
 <table>
@@ -233,6 +243,7 @@ that designate their intended use by the new process.</p>
 identifier.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleInfo.handle">
             <td><code>handle</code></td>
@@ -240,6 +251,7 @@ identifier.</p>
                 <code>handle&lt;handle&gt;</code>
             </td>
             <td><p>The handle to use for this process argument.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="HandleInfo.id">
@@ -250,6 +262,7 @@ identifier.</p>
             <td><p>Process argument identifier.</p>
 <p>See &lt;zircon/processargs.h&gt; for definitions of well-known process
 arguments.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -261,6 +274,7 @@ arguments.</p>
 <p>The information needed to launch a process.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LaunchInfo.executable">
             <td><code>executable</code></td>
@@ -268,6 +282,7 @@ arguments.</p>
                 <code>handle&lt;vmo&gt;</code>
             </td>
             <td><p>The executable to run in the process.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="LaunchInfo.job">
@@ -276,6 +291,7 @@ arguments.</p>
                 <code>handle&lt;job&gt;</code>
             </td>
             <td><p>The job in which to create the process.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="LaunchInfo.name">
@@ -284,6 +300,7 @@ arguments.</p>
                 <code>string[32]</code>
             </td>
             <td><p>The name to assign to the created process.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -299,6 +316,7 @@ their intended use by the new process as namespace entries.</p>
 <p>This structure represents one such handle and its associated namespace path.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NameInfo.path">
             <td><code>path</code></td>
@@ -307,6 +325,7 @@ their intended use by the new process as namespace entries.</p>
             </td>
             <td><p>Path at which to install the associated directory.</p>
 <p>Must be an absolute path (i.e., start with '/').</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="NameInfo.directory">
@@ -315,6 +334,7 @@ their intended use by the new process as namespace entries.</p>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
             <td><p>The associated directory.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -327,6 +347,7 @@ their intended use by the new process as namespace entries.</p>
 <p>To start the process, call <code>zx_process_start</code> with the arguments provided.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProcessStartData.process">
             <td><code>process</code></td>
@@ -334,6 +355,7 @@ their intended use by the new process as namespace entries.</p>
                 <code>handle&lt;process&gt;</code>
             </td>
             <td><p>The process that was created.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ProcessStartData.root_vmar">
@@ -343,6 +365,7 @@ their intended use by the new process as namespace entries.</p>
             </td>
             <td><p>The vmar object that was created when the process was created.</p>
 <p>See <a href="https://fuchsia.dev/fuchsia-src/reference/syscalls/process_create.md">https://fuchsia.dev/fuchsia-src/reference/syscalls/process_create.md</a>.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ProcessStartData.thread">
@@ -352,6 +375,7 @@ their intended use by the new process as namespace entries.</p>
             </td>
             <td><p>The initial thread for the process.</p>
 <p>Should be passed to <code>zx_process_start</code> when starting the process.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ProcessStartData.entry">
@@ -361,6 +385,7 @@ their intended use by the new process as namespace entries.</p>
             </td>
             <td><p>The address of the initial entry point in the process.</p>
 <p>Should be passed to <code>zx_process_start</code> when starting the process.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ProcessStartData.stack">
@@ -370,6 +395,7 @@ their intended use by the new process as namespace entries.</p>
             </td>
             <td><p>The stack pointer value for the initial thread of the process.</p>
 <p>Should be passed to <code>zx_process_start</code> when starting the process.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ProcessStartData.bootstrap">
@@ -379,6 +405,7 @@ their intended use by the new process as namespace entries.</p>
             </td>
             <td><p>The bootstrap channel to pass to the process on startup.</p>
 <p>Should be passed to <code>zx_process_start</code> when starting the process.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ProcessStartData.vdso_base">
@@ -388,6 +415,7 @@ their intended use by the new process as namespace entries.</p>
             </td>
             <td><p>The base address of the vDSO to pass to the process on startup.</p>
 <p>Should be passed to <code>zx_process_start</code> when starting the process.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ProcessStartData.base">
@@ -397,6 +425,7 @@ their intended use by the new process as namespace entries.</p>
             </td>
             <td><p>The base load address of the ELF file loaded.</p>
 <p>Most often used by debuggers or other tools that inspect the process.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -421,7 +450,8 @@ their intended use by the new process as namespace entries.</p>
                     <code>4294967295</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_RESOLVE_NAME_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/resolver.fidl;l=10">MAX_RESOLVE_NAME_SIZE</a></td>
@@ -430,6 +460,7 @@ their intended use by the new process as namespace entries.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum size for a name used by <code>Resolver</code>.</p>
+
 </td>
         </tr>
     

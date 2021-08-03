@@ -5,6 +5,7 @@
 # fuchsia.hardware.ramdisk
 
 
+
 ## **PROTOCOLS**
 
 ## Ramdisk {#Ramdisk}
@@ -12,10 +13,12 @@
 
 <p>The protocol for interacting with a instance of a ramdisk.</p>
 
+
 ### GetBlockCounts {#Ramdisk.GetBlockCounts}
 
 <p>Returns the number of write requests since the last call to either
 &quot;SleepAfter&quot; or &quot;Wake&quot;.</p>
+
 
 #### Request {#Ramdisk.GetBlockCounts_Request}
 <table>
@@ -44,6 +47,7 @@
 If <code>required_size</code> is smaller than the current size an error will be
 returned. <code>required_size</code> must be a multiple of <code>block_size</code>.</p>
 
+
 #### Request {#Ramdisk.Grow_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -68,6 +72,7 @@ returned. <code>required_size</code> must be a multiple of <code>block_size</cod
 ### SetFlags {#Ramdisk.SetFlags}
 
 <p>Sets any of the <code>RAMDISK_FLAG_*</code> flags.</p>
+
 
 #### Request {#Ramdisk.SetFlags_Request}
 <table>
@@ -97,6 +102,7 @@ After <code>count</code> blocks are written, requests either wait for the ramdis
 be awoken (if RESUME_ON_WAKE has been set), or begin failing immediately.</p>
 <p>Resets the block counts being stored by the ramdisk.</p>
 
+
 #### Request {#Ramdisk.SleepAfter_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -123,6 +129,7 @@ be awoken (if RESUME_ON_WAKE has been set), or begin failing immediately.</p>
 <p>Wakes a ramdisk, if it was sleeping.</p>
 <p>Resets the block counts being stored by the ramdisk.</p>
 
+
 #### Request {#Ramdisk.Wake_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -143,10 +150,12 @@ be awoken (if RESUME_ON_WAKE has been set), or begin failing immediately.</p>
 *Defined in [fuchsia.hardware.ramdisk/ramdisk.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=91)*
 
 
+
 ### Create {#RamdiskController.Create}
 
 <p>Initializes a new Ramdisk instance with the provided block size and block count.
 Takes an optional <code>type_guid</code>, which may be queried from the ramdisk instance.</p>
+
 
 #### Request {#RamdiskController.Create_Request}
 <table>
@@ -189,6 +198,7 @@ Takes an optional <code>type_guid</code>, which may be queried from the ramdisk 
 <p>Initializes a new Ramdisk instance from a VMO. Uses a block size of <code>PAGE_SIZE</code>,
 and derives the block count from the size of the VMO.</p>
 
+
 #### Request {#RamdiskController.CreateFromVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -216,6 +226,7 @@ and derives the block count from the size of the VMO.</p>
         </tr></table>
 
 ### CreateFromVmoWithBlockSize {#RamdiskController.CreateFromVmoWithBlockSize}
+
 
 
 #### Request {#RamdiskController.CreateFromVmoWithBlockSize_Request}
@@ -260,27 +271,31 @@ and derives the block count from the size of the VMO.</p>
 &quot;SleepAfter&quot; or &quot;Wake&quot;. All units are in individual blocks.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockWriteCounts.received">
             <td><code>received</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BlockWriteCounts.successful">
             <td><code>successful</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BlockWriteCounts.failed">
             <td><code>failed</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -292,13 +307,15 @@ and derives the block count from the size of the VMO.</p>
 allow optional GUIDs.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GUID.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8[16]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -323,6 +340,7 @@ allow optional GUIDs.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Matches the value of ZBI_PARTITION_GUID_LEN.</p>
+
 </td>
         </tr>
     <tr id="MAX_NAME_LENGTH">
@@ -331,7 +349,8 @@ allow optional GUIDs.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="RAMDISK_FLAG_DISCARD_NOT_FLUSHED_ON_WAKE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=15">RAMDISK_FLAG_DISCARD_NOT_FLUSHED_ON_WAKE</a></td>
@@ -339,7 +358,8 @@ allow optional GUIDs.</p>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="RAMDISK_FLAG_DISCARD_RANDOM">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=20">RAMDISK_FLAG_DISCARD_RANDOM</a></td>
@@ -347,7 +367,8 @@ allow optional GUIDs.</p>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="RAMDISK_FLAG_RESUME_ON_WAKE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=11">RAMDISK_FLAG_RESUME_ON_WAKE</a></td>
@@ -358,6 +379,7 @@ allow optional GUIDs.</p>
             <td><p>Identifies if requests which are sent ot the ramdisk while it is
 considered &quot;asleep&quot; should be processed when the ramdisk wakes up.
 If this flag is not set, those requests are failed immediately.</p>
+
 </td>
         </tr>
     

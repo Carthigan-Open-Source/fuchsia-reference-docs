@@ -5,10 +5,12 @@
 # fuchsia.hardware.cpu.ctrl
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
 *Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=23)*
+
 
 
 ### GetLogicalCoreId {#Device.GetLogicalCoreId}
@@ -16,6 +18,7 @@
 <p>Returns a global system-wide core ID for the nth core in this
 performance domain. <code>index</code> must be a value in the range [0, n) where
 n is the value returned by GetNumLogicalCores().</p>
+
 
 #### Request {#Device.GetLogicalCoreId_Request}
 <table>
@@ -43,6 +46,7 @@ n is the value returned by GetNumLogicalCores().</p>
 <p>Returns the number of logical cores contained within this performance
 domain.</p>
 
+
 #### Request {#Device.GetNumLogicalCores_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -63,6 +67,7 @@ domain.</p>
 
 <p>Returns information about a given performance state for this performance
 domain.</p>
+
 
 #### Request {#Device.GetPerformanceStateInfo_Request}
 <table>
@@ -95,6 +100,7 @@ domain.</p>
 <p>A collection of some basic information for a given performance state.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CpuPerformanceStateInfo.frequency_hz">
             <td><code>frequency_hz</code></td>
@@ -102,6 +108,7 @@ domain.</p>
                 <code>int64</code>
             </td>
             <td><p>Frequency the core is operating at in hertz.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="CpuPerformanceStateInfo.voltage_uv">
@@ -109,7 +116,8 @@ domain.</p>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -119,13 +127,15 @@ domain.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetPerformanceStateInfo_Response.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#CpuPerformanceStateInfo'>CpuPerformanceStateInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -142,19 +152,22 @@ domain.</p>
 *Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=28)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetPerformanceStateInfo_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetPerformanceStateInfo_Response'>Device_GetPerformanceStateInfo_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_GetPerformanceStateInfo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -173,6 +186,7 @@ domain.</p>
             <td><p>CpuPerformanceStateInfo::frequency_hz and CpuPerformanceStateInfo::voltage_uv
 are set to this if the frequency and voltage for the given performance state
 are unknown respectively.</p>
+
 </td>
         </tr>
     <tr id="VOLTAGE_UNKNOWN">
@@ -181,7 +195,8 @@ are unknown respectively.</p>
                     <code>-1</code>
                 </td>
                 <td><code>int64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

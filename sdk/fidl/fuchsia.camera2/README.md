@@ -5,16 +5,19 @@
 # fuchsia.camera2
 
 
+
 ## **PROTOCOLS**
 
 ## Manager {#Manager}
 *Defined in [fuchsia.camera2/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/manager.fidl;l=10)*
 
 
+
 ### AcknowledgeDeviceEvent {#Manager.AcknowledgeDeviceEvent}
 
 <p>AcknowledgeDeviceEvent must be called after any of the above events before more
 events will be sent.</p>
+
 
 #### Request {#Manager.AcknowledgeDeviceEvent_Request}
 <table>
@@ -40,6 +43,7 @@ Since <code>constraints</code> may not dictate a specific format, the initial fo
 on the stream is indicated on the response.
 The connection is considered to be successful once a response has been given, unless
 <code>stream</code> is closed.</p>
+
 
 #### Request {#Manager.ConnectToStream_Request}
 <table>
@@ -89,6 +93,7 @@ of all the devices it currently knows about.
 
 
 
+
 #### Response {#Manager.OnDeviceAvailable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -117,6 +122,7 @@ call.</p>
 
 
 
+
 #### Response {#Manager.OnDeviceMuteChanged_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -138,6 +144,7 @@ call.</p>
 
 
 
+
 #### Response {#Manager.OnDeviceUnavailable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -152,6 +159,7 @@ call.</p>
 *Defined in [fuchsia.camera2/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/manager.fidl;l=67)*
 
 
+
 ### Mute {#MuteControl.Mute}
 
 <p>Mutes a camera.  This is independent from stopping or closing a stream.  A muted
@@ -159,6 +167,7 @@ camera will not produce any more images until
 unmute is called.  You can still connect to streams from a muted camera, but they
 will not produce frames until the camera is unmuted.
 <code>device_id</code> refers to the device_id from a previous OnDeviceAvailable call.</p>
+
 
 #### Request {#MuteControl.Mute_Request}
 <table>
@@ -182,6 +191,7 @@ will not produce frames until the camera is unmuted.
         </tr></table>
 
 ### Unmute {#MuteControl.Unmute}
+
 
 
 #### Request {#MuteControl.Unmute_Request}
@@ -209,9 +219,11 @@ will not produce frames until the camera is unmuted.
 *Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=76)*
 
 
+
 ### AcknowledgeFrameError {#Stream.AcknowledgeFrameError}
 
 <p>Provides flow control for receiving frame errors. See OnFrameAvailable comment.</p>
+
 
 #### Request {#Stream.AcknowledgeFrameError_Request}
 <table>
@@ -227,6 +239,7 @@ token is <code>dispensable</code> which means it doesn't have to be turned in to
 to complete. This also means that any SetConstraints call on the returned token can't
 conflict with the constraints in the <code>StreamConfig</code>, otherwise attempts to wait for buffers
 on the token will fail.</p>
+
 
 #### Request {#Stream.GetBuffers_Request}
 <table>
@@ -247,6 +260,7 @@ on the token will fail.</p>
 ### GetImageFormats {#Stream.GetImageFormats}
 
 <p>Get the image formats that this stream supports.</p>
+
 
 #### Request {#Stream.GetImageFormats_Request}
 <table>
@@ -275,6 +289,7 @@ another OnFrameAvailable will be called with an error frame.</p>
 
 
 
+
 #### Response {#Stream.OnFrameAvailable_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -288,6 +303,7 @@ another OnFrameAvailable will be called with an error frame.</p>
 ### ReleaseFrame {#Stream.ReleaseFrame}
 
 <p>Unlocks the specified frame, allowing the driver to reuse the memory.</p>
+
 
 #### Request {#Stream.ReleaseFrame_Request}
 <table>
@@ -306,6 +322,7 @@ another OnFrameAvailable will be called with an error frame.</p>
 <p>Change the image format of the stream. This is called when clients want
 to dynamically change the resolution of the stream while the streaming is
 is going on.</p>
+
 
 #### Request {#Stream.SetImageFormat_Request}
 <table>
@@ -336,6 +353,7 @@ selection.
 Inputs are the x &amp; y coordinates for the new bounding box.
 For streams which do not support smart framing, this would
 return an error.</p>
+
 
 #### Request {#Stream.SetRegionOfInterest_Request}
 <table>
@@ -378,6 +396,7 @@ return an error.</p>
 <p>Control Operations
 Starts the streaming of frames.</p>
 
+
 #### Request {#Stream.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -388,6 +407,7 @@ Starts the streaming of frames.</p>
 ### Stop {#Stream.Stop}
 
 <p>Stops the streaming of frames.</p>
+
 
 #### Request {#Stream.Stop_Request}
 <table>
@@ -407,6 +427,7 @@ Starts the streaming of frames.</p>
 or an error occurred.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameAvailableInfo.frame_status">
             <td><code>frame_status</code></td>
@@ -414,6 +435,7 @@ or an error occurred.</p>
                 <code><a class='link' href='#FrameStatus'>FrameStatus</a></code>
             </td>
             <td><p>Non zero if an error occurred.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FrameAvailableInfo.buffer_id">
@@ -422,6 +444,7 @@ or an error occurred.</p>
                 <code>uint32</code>
             </td>
             <td><p>The index of the buffer in the buffer collection.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FrameAvailableInfo.metadata">
@@ -429,13 +452,15 @@ or an error occurred.</p>
             <td>
                 <code><a class='link' href='#FrameMetadata'>FrameMetadata</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### FrameRate  {#FrameRate data-text="FrameRate"}
 *Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=46)*
+
 
 
 
@@ -446,6 +471,7 @@ or an error occurred.</p>
                 <code>uint32</code>
             </td>
             <td><p>The frame rate is frames_per_sec_numerator / frames_per_sec_denominator.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FrameRate.frames_per_sec_denominator">
@@ -453,7 +479,8 @@ or an error occurred.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -469,15 +496,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceType.BUILTIN">
             <td><code>BUILTIN</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DeviceType.VIRTUAL">
             <td><code>VIRTUAL</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### FrameStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FrameStatus}
@@ -488,22 +518,26 @@ Type: <code>uint32</code>
 <p>Status to be set when a frame is signalled available.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FrameStatus.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FrameStatus.ERROR_FRAME">
             <td><code>ERROR_FRAME</code></td>
             <td><code>1</code></td>
             <td><p>An error occurred during the production of a frame.
 No data will be available in the data buffer corresponding to this
 notification.</p>
+
 </td>
         </tr><tr id="FrameStatus.ERROR_BUFFER_FULL">
             <td><code>ERROR_BUFFER_FULL</code></td>
             <td><code>2</code></td>
             <td><p>No space was available in the data buffer, resulting in a dropped frame.</p>
+
 </td>
         </tr></table>
 
@@ -519,6 +553,7 @@ notification.</p>
 <p>Identifying information about the device.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="DeviceInfo.vendor_id">
@@ -528,6 +563,7 @@ notification.</p>
                 <code>uint16</code>
             </td>
             <td><p>Information from physical device enumeration:</p>
+
 </td>
         </tr><tr id="DeviceInfo.vendor_name">
             <td>2</td>
@@ -535,21 +571,24 @@ notification.</p>
             <td>
                 <code>string[255]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DeviceInfo.product_id">
             <td>3</td>
             <td><code>product_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DeviceInfo.product_name">
             <td>4</td>
             <td><code>product_name</code></td>
             <td>
                 <code>string[255]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DeviceInfo.type">
             <td>5</td>
             <td><code>type</code></td>
@@ -557,6 +596,7 @@ notification.</p>
                 <code><a class='link' href='#DeviceType'>DeviceType</a></code>
             </td>
             <td><p>Information about the type of device:</p>
+
 </td>
         </tr></table>
 
@@ -564,6 +604,7 @@ notification.</p>
 
 
 *Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=24)*
+
 
 
 
@@ -575,7 +616,8 @@ notification.</p>
             <td>
                 <code>int64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FrameMetadata.image_format_index">
             <td>2</td>
             <td><code>image_format_index</code></td>
@@ -584,6 +626,7 @@ notification.</p>
             </td>
             <td><p>|image_format_index| references the index into the vector of available
 formats supported by the stream.</p>
+
 </td>
         </tr><tr id="FrameMetadata.capture_timestamp">
             <td>3</td>
@@ -593,6 +636,7 @@ formats supported by the stream.</p>
             </td>
             <td><p>The value of the system monotonic clock at the moment the buffer used to construct this
 frame was received from the ISP.</p>
+
 </td>
         </tr></table>
 
@@ -605,6 +649,7 @@ frame was received from the ISP.</p>
 Camera Manager will use these constraints to match an appropriate stream.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamConstraints.properties">
@@ -615,6 +660,7 @@ Camera Manager will use these constraints to match an appropriate stream.</p>
             </td>
             <td><p>A table that describes the properties of the stream. Any properties specified will
 be considered requirements for matching streams.</p>
+
 </td>
         </tr><tr id="StreamConstraints.format_index">
             <td>2</td>
@@ -624,6 +670,7 @@ be considered requirements for matching streams.</p>
             </td>
             <td><p>If specified, the stream will be created using this index for the initial format index.
 If unspecified, the first stream format will be used.</p>
+
 </td>
         </tr></table>
 
@@ -631,6 +678,7 @@ If unspecified, the first stream format will be used.</p>
 
 
 *Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=71)*
+
 
 
 
@@ -643,6 +691,7 @@ If unspecified, the first stream format will be used.</p>
                 <code><a class='link' href='#CameraStreamType'>CameraStreamType</a></code>
             </td>
             <td><p>These could be one or more of the above mentioned Stream Types</p>
+
 </td>
         </tr></table>
 
@@ -660,6 +709,7 @@ Type: <code>uint32</code>
 <p>Different Stream types provided by the camera stack.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CameraStreamType.MACHINE_LEARNING">
             <td>MACHINE_LEARNING</td>
@@ -667,32 +717,38 @@ Type: <code>uint32</code>
             <td><p>ML request FR(Full Resolution) stream as well as
 a DS(Down Scaled Resolution) stream for Security Use Case
 which are of fixed resolutions</p>
+
 </td>
         </tr><tr id="CameraStreamType.MONITORING">
             <td>MONITORING</td>
             <td>2</td>
             <td><p>This is Security Video Stream which could support multiple
 resolutions at runtime.</p>
+
 </td>
         </tr><tr id="CameraStreamType.FULL_RESOLUTION">
             <td>FULL_RESOLUTION</td>
             <td>4</td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="CameraStreamType.DOWNSCALED_RESOLUTION">
             <td>DOWNSCALED_RESOLUTION</td>
             <td>8</td>
             <td><p>ML request a DS stream for Video Conferencing which is fixed resolution</p>
+
 </td>
         </tr><tr id="CameraStreamType.VIDEO_CONFERENCE">
             <td>VIDEO_CONFERENCE</td>
             <td>16</td>
             <td><p>This is Video Conferencing Stream which could support
 multiple resolutions at runtime.</p>
+
 </td>
         </tr><tr id="CameraStreamType.EXTENDED_FOV">
             <td>EXTENDED_FOV</td>
             <td>32</td>
             <td><p>Stream with extended field of view.</p>
+
 </td>
         </tr></table>
 
@@ -708,6 +764,7 @@ multiple resolutions at runtime.</p>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>Maximum number of image formats per stream.</p>
+
 </td>
         </tr>
     

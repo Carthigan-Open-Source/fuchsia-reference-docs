@@ -5,6 +5,7 @@
 # fuchsia.diagnostics.stream
 
 
+
 ## **PROTOCOLS**
 
 ## Source {#Source}
@@ -26,10 +27,12 @@ records that are generated while the retriever drains the buffer. Double bufferi
 recommended to prevent excessive blocking, but this protocol does not mandate a specific
 approach to handling records generated while buffers are full.</p>
 
+
 ### OnBufferDone {#Source.OnBufferDone}
 
 <p>Asks the connected retriever to finish working with <code>buffer</code>, usually because the <code>Source</code>
 does not intend to write further records.</p>
+
 
 
 
@@ -51,6 +54,7 @@ buffer is (re)initialized.</p>
 
 
 
+
 #### Response {#Source.OnBufferInit_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -66,6 +70,7 @@ buffer is (re)initialized.</p>
 <p>Notifies the <code>Source</code> that the retriever is done reading from the buffer. If the <code>Source</code>
 wishes it should zero the buffer's contents and recycle it for future records. Buffers must
 be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
+
 
 #### Request {#Source.RetireBuffer_Request}
 <table>
@@ -89,6 +94,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 <p>A named key-value pair in the diagnostic record.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Argument.name">
             <td><code>name</code></td>
@@ -96,6 +102,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
                 <code>string[256]</code>
             </td>
             <td><p>The name of the argument.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Argument.value">
@@ -104,6 +111,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
                 <code><a class='link' href='#Value'>Value</a></code>
             </td>
             <td><p>The value of the argument.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -115,6 +123,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 <p>A record in the diagnostic stream.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Record.timestamp">
             <td><code>timestamp</code></td>
@@ -122,6 +131,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>The monotonic time at which the record was generated.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Record.severity">
@@ -130,6 +140,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
                 <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#Severity'>Severity</a></code>
             </td>
             <td><p>Severity of the record.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Record.arguments">
@@ -138,6 +149,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
                 <code>vector&lt;<a class='link' href='#Argument'>Argument</a>&gt;[15]</code>
             </td>
             <td><p>The key-value pairs which make up this record.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -156,6 +168,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 
 <p>An argument value which can be one of several types.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Value.signed_int">
             <td><code>signed_int</code></td>
@@ -163,6 +176,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
                 <code>int64</code>
             </td>
             <td><p>A signed integral argument.</p>
+
 </td>
         </tr><tr id="Value.unsigned_int">
             <td><code>unsigned_int</code></td>
@@ -170,6 +184,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
                 <code>uint64</code>
             </td>
             <td><p>An unsigned integral argument.</p>
+
 </td>
         </tr><tr id="Value.floating">
             <td><code>floating</code></td>
@@ -177,6 +192,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
                 <code>float64</code>
             </td>
             <td><p>A double-precision floating-point argument.</p>
+
 </td>
         </tr><tr id="Value.text">
             <td><code>text</code></td>
@@ -184,6 +200,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
                 <code>string[32768]</code>
             </td>
             <td><p>A UTF8 text argument.</p>
+
 </td>
         </tr></table>
 
@@ -202,6 +219,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of arguments that can be encoded per record, as specified by the tracing format:</p>
 <p>https://fuchsia.dev/fuchsia-src/development/tracing/trace-format#arguments</p>
+
 </td>
         </tr>
     <tr id="MAX_ARG_NAME_LENGTH">
@@ -212,6 +230,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
                 <td><code>uint32</code></td>
             <td><p>A small(ish) limit on the length of argument names is used because argument names are expected
 to be used repeatedly, many times.</p>
+
 </td>
         </tr>
     <tr id="MAX_TEXT_ARG_LENGTH">
@@ -221,6 +240,7 @@ to be used repeatedly, many times.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum string length which we can encode into the tracing format.</p>
+
 </td>
         </tr>
     

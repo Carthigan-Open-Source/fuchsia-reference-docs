@@ -5,6 +5,7 @@
 # fuchsia.ui.activity
 
 
+
 ## **PROTOCOLS**
 
 ## Listener {#Listener}
@@ -14,11 +15,13 @@
 state. Clients which care about the activity state of the system are
 expected to implement this protocol and subscribe via Provider.WatchState.</p>
 
+
 ### OnStateChanged {#Listener.OnStateChanged}
 
 <p>Callback that is invoked whenever the system state changes.
 The Listener is expected to acknowledge each call explicitly and will
 not receive new state until this acknowledgement is done.</p>
+
 
 #### Request {#Listener.OnStateChanged_Request}
 <table>
@@ -47,12 +50,14 @@ not receive new state until this acknowledgement is done.</p>
 <p>The Provider protocol offers a subscription interface through
 which clients can watch for changes in the system's activity state.</p>
 
+
 ### WatchState {#Provider.WatchState}
 
 <p>Subscribe to changes in the system's state.
 The server will always invoke listener.OnStateChanged at least once with
 the initial state, and after that invoke listener.OnStateChanged
 whenever the system's state changes.</p>
+
 
 #### Request {#Provider.WatchState_Request}
 <table>
@@ -72,11 +77,13 @@ whenever the system's state changes.</p>
 <p>The Tracker protocol collects evidence of user activity and uses this
 evidence to set the system's activity state.</p>
 
+
 ### EndOngoingActivity {#Tracker.EndOngoingActivity}
 
 <p>Reports the end of an ongoing activity such as media playback.
 <code>activity_id</code> is the nonce which was passed into StartOngoingActivity.
 <code>end_time</code> is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
+
 
 #### Request {#Tracker.EndOngoingActivity_Request}
 <table>
@@ -103,6 +110,7 @@ evidence to set the system's activity state.</p>
 
 <p>Reports a discrete activity such as a keystroke.
 <code>event_time</code> is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
+
 
 #### Request {#Tracker.ReportDiscreteActivity_Request}
 <table>
@@ -131,6 +139,7 @@ evidence to set the system's activity state.</p>
 <code>activity_id</code> is a unique identifier which is expected to be later
 passed to EndOngoingActivity.
 <code>start_time</code> is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
+
 
 #### Request {#Tracker.StartOngoingActivity_Request}
 <table>
@@ -174,16 +183,19 @@ Type: <code>uint32</code>
 <p>State is an enumeration of the activity states the system may be in.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="State.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="State.IDLE">
             <td><code>IDLE</code></td>
             <td><code>1</code></td>
             <td><p>IDLE implies that the system is not currently being used by a user.
 In other words, the system is not ACTIVE.</p>
+
 </td>
         </tr><tr id="State.ACTIVE">
             <td><code>ACTIVE</code></td>
@@ -194,6 +206,7 @@ system.</p>
 touchscreen), or by ongoing activities (video playback).</p>
 <p>The specific meaning of &quot;recently&quot; is an implementation
 detail of the Activity Service, but a typical value is 15 minutes.</p>
+
 </td>
         </tr></table>
 
@@ -210,6 +223,7 @@ detail of the Activity Service, but a typical value is 15 minutes.</p>
 a keyboard press or an alarm going off.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="GenericActivity.label">
@@ -220,6 +234,7 @@ a keyboard press or an alarm going off.</p>
             </td>
             <td><p>Brief human-readable label for the activity, for logging/debugging.
 e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
+
 </td>
         </tr></table>
 
@@ -232,6 +247,7 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
 
 <p>DiscreteActivity is an activity which occurs at a point in time.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DiscreteActivity.generic">
             <td><code>generic</code></td>
@@ -239,6 +255,7 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
                 <code><a class='link' href='#GenericActivity'>GenericActivity</a></code>
             </td>
             <td><p>Activities that require no special handling.</p>
+
 </td>
         </tr></table>
 
@@ -247,6 +264,7 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
 
 <p>OngoingActivity is an activity which has a definite start and end time.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="OngoingActivity.generic">
             <td><code>generic</code></td>
@@ -254,6 +272,7 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
                 <code><a class='link' href='#GenericActivity'>GenericActivity</a></code>
             </td>
             <td><p>Activities that require no special handling.</p>
+
 </td>
         </tr></table>
 
@@ -270,6 +289,7 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/tracker.fidl;l=8">OngoingActivityId</a></td>
             <td>
                 <code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

@@ -5,6 +5,7 @@
 # fuchsia.wlan.product.deprecatedconfiguration
 
 
+
 ## **PROTOCOLS**
 
 ## DeprecatedConfigurator {#DeprecatedConfigurator}
@@ -12,10 +13,12 @@
 
 <p>Allows for the configuration of WLAN devices to support legacy applications.</p>
 
+
 ### SuggestAccessPointMacAddress {#DeprecatedConfigurator.SuggestAccessPointMacAddress}
 
 <p>Suggests a MAC address for <a class='link' href='../fuchsia.wlan.policy/'>fuchsia.wlan.policy</a>/<a class='link' href='../fuchsia.wlan.policy/#AccessPointProvider'>AccessPointProvider</a> to use when creating
 new soft access point interfaces and notifies when the request is complete.</p>
+
 
 #### Request {#DeprecatedConfigurator.SuggestAccessPointMacAddress_Request}
 <table>
@@ -47,6 +50,7 @@ new soft access point interfaces and notifies when the request is complete.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -64,15 +68,18 @@ Type: <code>uint32</code>
 <a class='link' href='#DeprecatedConfigurator.SuggestAccessPointMacAddress'>DeprecatedConfigurator.SuggestAccessPointMacAddress</a></p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SuggestMacAddressError.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SuggestMacAddressError.INVALID_ARGUMENTS">
             <td><code>INVALID_ARGUMENTS</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -85,19 +92,22 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl;l=23)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeprecatedConfigurator_SuggestAccessPointMacAddress_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DeprecatedConfigurator_SuggestAccessPointMacAddress_Response'>DeprecatedConfigurator_SuggestAccessPointMacAddress_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DeprecatedConfigurator_SuggestAccessPointMacAddress_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#SuggestMacAddressError'>SuggestMacAddressError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

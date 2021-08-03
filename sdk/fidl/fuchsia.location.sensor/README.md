@@ -6,6 +6,7 @@
 
 <p>Protocols and types related to sensors.</p>
 
+
 ## **PROTOCOLS**
 
 ## WlanBaseStationWatcher {#WlanBaseStationWatcher}
@@ -13,10 +14,12 @@
 
 <p>Passively accepts WLAN scan results.</p>
 
+
 ### ReportCurrentStations {#WlanBaseStationWatcher.ReportCurrentStations}
 
 <p>Provides a handle with which to enumerate the stations currently visible
 to the device.</p>
+
 
 #### Request {#WlanBaseStationWatcher.ReportCurrentStations_Request}
 <table>

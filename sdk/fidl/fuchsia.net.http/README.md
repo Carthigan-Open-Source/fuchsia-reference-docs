@@ -5,6 +5,7 @@
 # fuchsia.net.http
 
 
+
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
@@ -15,6 +16,7 @@
 all the outstanding requests and will cancel them all if the client closes
 the loader interface.</p>
 
+
 ### Fetch {#Loader.Fetch}
 
 <p>Initiate the given HTTP request, follow redirects, and return the final
@@ -23,6 +25,7 @@ response.</p>
 and return the final response as a reply to this message. To cancel the
 request, either close the loader interface or close the peer to the
 <code>event</code> included in the <code>request</code>.</p>
+
 
 #### Request {#Loader.Fetch_Request}
 <table>
@@ -53,6 +56,7 @@ the given client.</p>
 Instead, each individual response along the redirect chain is delivered
 to the <code>LoaderClient</code>.</p>
 
+
 #### Request {#Loader.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -76,6 +80,7 @@ to the <code>LoaderClient</code>.</p>
 <p>A client interface used with <code>Loader.Start</code>.</p>
 <p>Closing the underlying channel will cancel the associated HTTP transaction.</p>
 
+
 ### OnResponse {#LoaderClient.OnResponse}
 
 <p>Called by the loader when the loader receives an HTTP response.</p>
@@ -83,6 +88,7 @@ to the <code>LoaderClient</code>.</p>
 table will describe the target the server requested. To follow the
 redirect, reply to this message. To not follow the redirect, close the
 underlying channel.</p>
+
 
 #### Request {#LoaderClient.OnResponse_Request}
 <table>
@@ -110,6 +116,7 @@ underlying channel.</p>
 <p>An HTTP header field.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Header.name">
             <td><code>name</code></td>
@@ -117,6 +124,7 @@ underlying channel.</p>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td><p>The name of the header field.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Header.value">
@@ -125,6 +133,7 @@ underlying channel.</p>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td><p>The value of the header field.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -142,32 +151,38 @@ Type: <code>uint32</code>
 <p>An error occurred during the HTTP transaction.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>1</code></td>
             <td><p>Some other problem occurred that cannot be classified using one of the
 more specific statuses. Retry is optional.</p>
+
 </td>
         </tr><tr id="Error.UNABLE_TO_PARSE">
             <td><code>UNABLE_TO_PARSE</code></td>
             <td><code>2</code></td>
             <td><p>An HTTP parse error.</p>
+
 </td>
         </tr><tr id="Error.CHANNEL_CLOSED">
             <td><code>CHANNEL_CLOSED</code></td>
             <td><code>3</code></td>
             <td><p>Indicates a channel (client or body sender) is closed.</p>
+
 </td>
         </tr><tr id="Error.CONNECT">
             <td><code>CONNECT</code></td>
             <td><code>4</code></td>
             <td><p>Error occurred while connecting.</p>
+
 </td>
         </tr><tr id="Error.DEADLINE_EXCEEDED">
             <td><code>DEADLINE_EXCEEDED</code></td>
             <td><code>5</code></td>
             <td><p>The deadline specified in Request has passed</p>
+
 </td>
         </tr></table>
 
@@ -186,6 +201,7 @@ generate the redirect. This structure ensures that the loader and its client
 agree on the interpretation of the redirect response from the server.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="RedirectTarget.method">
@@ -195,6 +211,7 @@ agree on the interpretation of the redirect response from the server.</p>
                 <code><a class='link' href='#Method'>Method</a></code>
             </td>
             <td><p>The HTTP method the server suggested for the redirect.</p>
+
 </td>
         </tr><tr id="RedirectTarget.url">
             <td>2</td>
@@ -203,6 +220,7 @@ agree on the interpretation of the redirect response from the server.</p>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
             <td><p>The URL the server suggested for the redirect.</p>
+
 </td>
         </tr><tr id="RedirectTarget.referrer">
             <td>3</td>
@@ -211,6 +229,7 @@ agree on the interpretation of the redirect response from the server.</p>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
             <td><p>The referrer the server suggested for the redirect.</p>
+
 </td>
         </tr></table>
 
@@ -220,6 +239,7 @@ agree on the interpretation of the redirect response from the server.</p>
 *Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=50)*
 
 <p>An HTTP request.</p>
+
 
 
 <table>
@@ -232,6 +252,7 @@ agree on the interpretation of the redirect response from the server.</p>
             </td>
             <td><p>The HTTP method if applicable.</p>
 <p>Defaults to &quot;GET&quot;.</p>
+
 </td>
         </tr><tr id="Request.url">
             <td>2</td>
@@ -241,6 +262,7 @@ agree on the interpretation of the redirect response from the server.</p>
             </td>
             <td><p>The URL to load.</p>
 <p>Required.</p>
+
 </td>
         </tr><tr id="Request.headers">
             <td>3</td>
@@ -249,6 +271,7 @@ agree on the interpretation of the redirect response from the server.</p>
                 <code>vector&lt;<a class='link' href='#Header'>Header</a>&gt;</code>
             </td>
             <td><p>Additional HTTP request headers.</p>
+
 </td>
         </tr><tr id="Request.body">
             <td>4</td>
@@ -259,6 +282,7 @@ agree on the interpretation of the redirect response from the server.</p>
             <td><p>The payload for the request body. For HTTP requests, the method must be
 set to &quot;POST&quot; or &quot;PUT&quot;. If a buffer is used for the body, a
 Content-Length header will automatically be added.</p>
+
 </td>
         </tr><tr id="Request.deadline">
             <td>5</td>
@@ -268,6 +292,7 @@ Content-Length header will automatically be added.</p>
             </td>
             <td><p>Determines when to give up on waiting for a response from the server. If no deadline is
 provided, the implementation will provide a reasonable default.</p>
+
 </td>
         </tr></table>
 
@@ -277,6 +302,7 @@ provided, the implementation will provide a reasonable default.</p>
 *Defined in [fuchsia.net.http/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=91)*
 
 <p>A response to an HTTP request.</p>
+
 
 
 <table>
@@ -289,6 +315,7 @@ provided, the implementation will provide a reasonable default.</p>
             </td>
             <td><p>If the response resulted in a network level error, this field will be
 set.</p>
+
 </td>
         </tr><tr id="Response.body">
             <td>2</td>
@@ -297,6 +324,7 @@ set.</p>
                 <code>handle&lt;socket&gt;</code>
             </td>
             <td><p>The response body.</p>
+
 </td>
         </tr><tr id="Response.final_url">
             <td>3</td>
@@ -305,6 +333,7 @@ set.</p>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
             <td><p>The final URL of the response, after redirects have been followed.</p>
+
 </td>
         </tr><tr id="Response.status_code">
             <td>4</td>
@@ -313,6 +342,7 @@ set.</p>
                 <code>uint32</code>
             </td>
             <td><p>The HTTP status code.</p>
+
 </td>
         </tr><tr id="Response.status_line">
             <td>5</td>
@@ -321,6 +351,7 @@ set.</p>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td><p>The HTTP status line.</p>
+
 </td>
         </tr><tr id="Response.headers">
             <td>6</td>
@@ -329,6 +360,7 @@ set.</p>
                 <code>vector&lt;<a class='link' href='#Header'>Header</a>&gt;</code>
             </td>
             <td><p>The HTTP response headers.</p>
+
 </td>
         </tr><tr id="Response.redirect">
             <td>7</td>
@@ -337,6 +369,7 @@ set.</p>
                 <code><a class='link' href='#RedirectTarget'>RedirectTarget</a></code>
             </td>
             <td><p>A description of the redirect the server requested, if any.</p>
+
 </td>
         </tr></table>
 
@@ -349,6 +382,7 @@ set.</p>
 
 <p>The body of an HTTP request.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Body.buffer">
             <td><code>buffer</code></td>
@@ -356,6 +390,7 @@ set.</p>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
             <td><p>A buffer that will contain the complete request or response body.</p>
+
 </td>
         </tr><tr id="Body.stream">
             <td><code>stream</code></td>
@@ -363,6 +398,7 @@ set.</p>
                 <code>handle&lt;socket&gt;</code>
             </td>
             <td><p>A socket that will contain the streaming request or response body.</p>
+
 </td>
         </tr></table>
 
@@ -379,6 +415,7 @@ set.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.http/client.fidl;l=10">Method</a></td>
             <td>
                 <code>string</code>[<code>1024</code>]</td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

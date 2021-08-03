@@ -5,13 +5,16 @@
 # fuchsia.hardware.hiddevice
 
 
+
 ## **PROTOCOLS**
 
 ## HidDevice {#HidDevice}
 *Defined in [fuchsia.hardware.hiddevice/hiddevice.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=37)*
 
 
+
 ### GetDescriptor {#HidDevice.GetDescriptor}
+
 
 
 #### Request {#HidDevice.GetDescriptor_Request}
@@ -38,6 +41,7 @@
 ### GetHidDeviceInfo {#HidDevice.GetHidDeviceInfo}
 
 
+
 #### Request {#HidDevice.GetHidDeviceInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -59,6 +63,7 @@
 <p>Request a given report. Can be used to get FEATURE and INPUT reports. Getting an OUTPUT
 report is an error. This should be used most frequently to get FEATURE reports,
 since most devices will send normal INPUT reports through the Listener API.</p>
+
 
 #### Request {#HidDevice.GetReport_Request}
 <table>
@@ -96,6 +101,7 @@ since most devices will send normal INPUT reports through the Listener API.</p>
 <p>Register a listener to begin receiving HID Reports. At the moment only a single listener
 is supported. It is an error to call this without unregistering.</p>
 
+
 #### Request {#HidDevice.RegisterListener_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -121,6 +127,7 @@ is supported. It is an error to call this without unregistering.</p>
 
 <p>Set a given report. Only FEATURE and OUTPUT type reports can be set. Setting an INPUT
 report is an error.</p>
+
 
 #### Request {#HidDevice.SetReport_Request}
 <table>
@@ -157,6 +164,7 @@ report is an error.</p>
 
 <p>Unregister the listener.</p>
 
+
 #### Request {#HidDevice.UnregisterListener_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -168,10 +176,12 @@ report is an error.</p>
 *Defined in [fuchsia.hardware.hiddevice/hiddevice.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=20)*
 
 
+
 ### ReceiveReport {#HidReportListener.ReceiveReport}
 
 <p>Sends a single report to the listener. This comes with a timestamp that was gotten
 from the computer's monotonic clock.</p>
+
 
 #### Request {#HidReportListener.ReceiveReport_Request}
 <table>
@@ -199,27 +209,31 @@ from the computer's monotonic clock.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HidDeviceInfo.vendor_id">
             <td><code>vendor_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="HidDeviceInfo.product_id">
             <td><code>product_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="HidDeviceInfo.version">
             <td><code>version</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -235,19 +249,23 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HidReportType.INPUT">
             <td><code>INPUT</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="HidReportType.OUTPUT">
             <td><code>OUTPUT</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="HidReportType.FEATURE">
             <td><code>FEATURE</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -267,7 +285,8 @@ Type: <code>uint8</code>
                     <code>8192</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="HID_MAX_REPORT_IDS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=16">HID_MAX_REPORT_IDS</a></td>
@@ -275,7 +294,8 @@ Type: <code>uint8</code>
                     <code>256</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="HID_MAX_REPORT_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=15">HID_MAX_REPORT_LEN</a></td>
@@ -283,7 +303,8 @@ Type: <code>uint8</code>
                     <code>8192</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

@@ -5,6 +5,7 @@
 # fuchsia.hardware.clockimpl
 
 
+
 ## **PROTOCOLS**
 
 ## ClockImpl {#ClockImpl}
@@ -18,7 +19,9 @@ Conversely, each instance of ZX_PROTOCOL_CLOCK pertains to only one clock
 in the system.
 See clock.banjo for documentation for each method.</p>
 
+
 ### Disable {#ClockImpl.Disable}
+
 
 
 #### Request {#ClockImpl.Disable_Request}
@@ -46,6 +49,7 @@ See clock.banjo for documentation for each method.</p>
 
 <p>Clock Gating Control.</p>
 
+
 #### Request {#ClockImpl.Enable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -68,6 +72,7 @@ See clock.banjo for documentation for each method.</p>
         </tr></table>
 
 ### GetInput {#ClockImpl.GetInput}
+
 
 
 #### Request {#ClockImpl.GetInput_Request}
@@ -99,6 +104,7 @@ See clock.banjo for documentation for each method.</p>
 ### GetNumInputs {#ClockImpl.GetNumInputs}
 
 
+
 #### Request {#ClockImpl.GetNumInputs_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -126,6 +132,7 @@ See clock.banjo for documentation for each method.</p>
         </tr></table>
 
 ### GetRate {#ClockImpl.GetRate}
+
 
 
 #### Request {#ClockImpl.GetRate_Request}
@@ -157,6 +164,7 @@ See clock.banjo for documentation for each method.</p>
 ### IsEnabled {#ClockImpl.IsEnabled}
 
 
+
 #### Request {#ClockImpl.IsEnabled_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -184,6 +192,7 @@ See clock.banjo for documentation for each method.</p>
         </tr></table>
 
 ### QuerySupportedRate {#ClockImpl.QuerySupportedRate}
+
 
 
 #### Request {#ClockImpl.QuerySupportedRate_Request}
@@ -221,6 +230,7 @@ See clock.banjo for documentation for each method.</p>
 
 <p>Clock input control.</p>
 
+
 #### Request {#ClockImpl.SetInput_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -250,6 +260,7 @@ See clock.banjo for documentation for each method.</p>
 ### SetRate {#ClockImpl.SetRate}
 
 <p>Clock Frequency Scaling Control.</p>
+
 
 #### Request {#ClockImpl.SetRate_Request}
 <table>

@@ -5,15 +5,18 @@
 # fuchsia.hardware.pciroot
 
 
+
 ## **PROTOCOLS**
 
 ## Pciroot {#Pciroot}
 *Defined in [fuchsia.hardware.pciroot/pciroot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=72)*
 
 
+
 ### AllocateMsi {#Pciroot.AllocateMsi}
 
 <p>Allocate |msi_count| MSIs and return a handle to the backing MsiAllocation.</p>
+
 
 #### Request {#Pciroot.AllocateMsi_Request}
 <table>
@@ -50,6 +53,7 @@
 
 <p>Read 16 bytes from config space for device at bdf address |address|, offset |offset|.</p>
 
+
 #### Request {#Pciroot.ConfigRead16_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -84,6 +88,7 @@
 ### ConfigRead32 {#Pciroot.ConfigRead32}
 
 <p>Read 32 bytes from config space for device at bdf address |address|, offset |offset|.</p>
+
 
 #### Request {#Pciroot.ConfigRead32_Request}
 <table>
@@ -120,6 +125,7 @@
 
 <p>Read 8 bytes from config space for device at bdf address |address|:we, offset |offset|.</p>
 
+
 #### Request {#Pciroot.ConfigRead8_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -154,6 +160,7 @@
 ### ConfigWrite16 {#Pciroot.ConfigWrite16}
 
 <p>Write 16 bytes to config space for device at bdf |address| offset |offset|.</p>
+
 
 #### Request {#Pciroot.ConfigWrite16_Request}
 <table>
@@ -190,6 +197,7 @@
 
 <p>Write 32 bytes to config space for device at bdf |address| offset |offset|.</p>
 
+
 #### Request {#Pciroot.ConfigWrite32_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -224,6 +232,7 @@
 ### ConfigWrite8 {#Pciroot.ConfigWrite8}
 
 <p>Write 8 bytes to config space for device at bdf |address| offset |offset|.</p>
+
 
 #### Request {#Pciroot.ConfigWrite8_Request}
 <table>
@@ -263,6 +272,7 @@ Returns true if the bus driver should proxy all device config access to pciroot.
 necessary in cases of IO config on x86, or for controllers that require configuration to
 map in device config headers.</p>
 
+
 #### Request {#Pciroot.DriverShouldProxyConfig_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -288,6 +298,7 @@ below 4 GB or not.</p>
 <p>On success, the base address is provided in |out_base| and the size is |size|.</p>
 <p>An error will be returned if |size| cannot be fulfilled, |low| is set with |in_base|+|size|
 being &gt;=4GB, or if a requested |in_base| cannot be provided.</p>
+
 
 #### Request {#Pciroot.GetAddressSpace_Request}
 <table>
@@ -344,6 +355,7 @@ being &gt;=4GB, or if a requested |in_base| cannot be provided.</p>
 
 <p>Legacy methods</p>
 
+
 #### Request {#Pciroot.GetBti_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -379,6 +391,7 @@ being &gt;=4GB, or if a requested |in_base| cannot be provided.</p>
 
 <p>Get the platform information structure from the pciroot protocol to be used for bus init.</p>
 
+
 #### Request {#Pciroot.GetPciPlatformInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -409,27 +422,31 @@ being &gt;=4GB, or if a requested |in_base| cannot be provided.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PciBdf.bus_id">
             <td><code>bus_id</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PciBdf.device_id">
             <td><code>device_id</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PciBdf.function_id">
             <td><code>function_id</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -445,34 +462,39 @@ of PCI_IRQ_ROUTING_NO_PARENT. For other endpoints hanging off root ports or
 bridges their upstream port address will be contained in these fields.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PciIrqRoutingEntry.port_device_id">
             <td><code>port_device_id</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PciIrqRoutingEntry.port_function_id">
             <td><code>port_function_id</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PciIrqRoutingEntry.device_id">
             <td><code>device_id</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PciIrqRoutingEntry.pins">
             <td><code>pins</code></td>
             <td>
                 <code>uint8[4]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -486,20 +508,23 @@ The vector is supplied because interrupt objects cannot be inspected with
 zx_get_object_info.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PciLegacyIrq.interrupt">
             <td><code>interrupt</code></td>
             <td>
                 <code>handle&lt;interrupt&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PciLegacyIrq.vector">
             <td><code>vector</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -514,55 +539,63 @@ for this segment group then a handle to a VMO for it will be provided via
 the bus number specified by |start_bus_num|.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PciPlatformInfo.name">
             <td><code>name</code></td>
             <td>
                 <code>string[8]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PciPlatformInfo.start_bus_num">
             <td><code>start_bus_num</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PciPlatformInfo.end_bus_num">
             <td><code>end_bus_num</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PciPlatformInfo.segment_group">
             <td><code>segment_group</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PciPlatformInfo.ecam_vmo">
             <td><code>ecam_vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PciPlatformInfo.legacy_irqs">
             <td><code>legacy_irqs</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PciLegacyIrq'>PciLegacyIrq</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PciPlatformInfo.irq_routing">
             <td><code>irq_routing</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PciIrqRoutingEntry'>PciIrqRoutingEntry</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PciPlatformInfo.acpi_bdfs">
             <td><code>acpi_bdfs</code></td>
@@ -573,6 +606,7 @@ the bus number specified by |start_bus_num|.</p>
 For each BDF in this list, the composite device published by the PCI bus
 driver will bind to an ACPI device with ACPI_BUS_TYPE == PCI and a
 matching PCI_BIND_TOPO.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -589,15 +623,18 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PciAddressSpace.MEMORY">
             <td><code>MEMORY</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PciAddressSpace.IO">
             <td><code>IO</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -617,7 +654,8 @@ Type: <code>uint8</code>
                     <code>64</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="FUNCTIONS_PER_DEVICE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=14">FUNCTIONS_PER_DEVICE</a></td>
@@ -625,7 +663,8 @@ Type: <code>uint8</code>
                     <code>8</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="PCI_IRQ_ROUTING_ALL_FUNCTIONS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=21">PCI_IRQ_ROUTING_ALL_FUNCTIONS</a></td>
@@ -634,6 +673,7 @@ Type: <code>uint8</code>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>An entry corresponds to all functions for the given device.</p>
+
 </td>
         </tr>
     <tr id="PCI_IRQ_ROUTING_NO_PARENT">
@@ -644,6 +684,7 @@ Type: <code>uint8</code>
                 <td><code>uint8</code></td>
             <td><p>Used to indicate within a routing entry that there is no parent bridge/port
 device, it is connected directly at the root.</p>
+
 </td>
         </tr>
     <tr id="PINS_PER_FUNCTION">
@@ -652,7 +693,8 @@ device, it is connected directly at the root.</p>
                     <code>4</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

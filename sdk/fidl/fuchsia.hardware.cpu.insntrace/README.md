@@ -5,10 +5,12 @@
 # fuchsia.hardware.cpu.insntrace
 
 
+
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
 *Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=82)*
+
 
 
 ### AllocateBuffer {#Controller.AllocateBuffer}
@@ -16,6 +18,7 @@
 <p>Allocate a trace buffer.
 When tracing cpus, buffers are auto-assigned to cpus: the resulting
 trace buffer descriptor is the number of the cpu using the buffer.</p>
+
 
 #### Request {#Controller.AllocateBuffer_Request}
 <table>
@@ -41,6 +44,7 @@ trace buffer descriptor is the number of the cpu using the buffer.</p>
 ### AssignThreadBuffer {#Controller.AssignThreadBuffer}
 
 <p>Assign a buffer to a thread.</p>
+
 
 #### Request {#Controller.AssignThreadBuffer_Request}
 <table>
@@ -72,6 +76,7 @@ trace buffer descriptor is the number of the cpu using the buffer.</p>
 
 <p>Free a previously allocated trace buffer.</p>
 
+
 #### Request {#Controller.FreeBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -92,6 +97,7 @@ trace buffer descriptor is the number of the cpu using the buffer.</p>
 
 <p>Return the trace allocation configuration.</p>
 
+
 #### Request {#Controller.GetAllocation_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -111,6 +117,7 @@ trace buffer descriptor is the number of the cpu using the buffer.</p>
 ### GetBufferConfig {#Controller.GetBufferConfig}
 
 <p>Fetch a buffer's configuration.</p>
+
 
 #### Request {#Controller.GetBufferConfig_Request}
 <table>
@@ -137,6 +144,7 @@ trace buffer descriptor is the number of the cpu using the buffer.</p>
 
 <p>Fetch runtime information about a buffer.</p>
 
+
 #### Request {#Controller.GetBufferState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -161,6 +169,7 @@ trace buffer descriptor is the number of the cpu using the buffer.</p>
 ### GetChunkHandle {#Controller.GetChunkHandle}
 
 <p>Fetch the handle of a chunk of a trace buffer.</p>
+
 
 #### Request {#Controller.GetChunkHandle_Request}
 <table>
@@ -194,6 +203,7 @@ trace buffer descriptor is the number of the cpu using the buffer.</p>
 This does not include allocating space for the trace buffers, that is
 done later by <code>AllocateBuffer()</code>.</p>
 
+
 #### Request {#Controller.Initialize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -218,6 +228,7 @@ done later by <code>AllocateBuffer()</code>.</p>
 ### ReleaseThreadBuffer {#Controller.ReleaseThreadBuffer}
 
 <p>Release a previously assigned buffer from a thread.</p>
+
 
 #### Request {#Controller.ReleaseThreadBuffer_Request}
 <table>
@@ -251,6 +262,7 @@ done later by <code>AllocateBuffer()</code>.</p>
 Must be called after <code>Initialize()</code> + <code>AllocateBuffer()</code>,
 with tracing off.</p>
 
+
 #### Request {#Controller.Start_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -268,6 +280,7 @@ with tracing off.</p>
 May be called any time after <code>Allocate()</code> has been called and before
 <code>Free()</code>. If called at other times the call is ignored.
 May be called multiple times.</p>
+
 
 #### Request {#Controller.Stop_Request}
 <table>
@@ -288,6 +301,7 @@ the trace).
 May be called multiple times.
 This can only fail when tracing in THREAD mode where tracing is
 terminated differently, in which case the error is <code>ZX_ERR_BAD_STATE</code>.</p>
+
 
 #### Request {#Controller.Terminate_Request}
 <table>
@@ -315,20 +329,23 @@ terminated differently, in which case the error is <code>ZX_ERR_BAD_STATE</code>
 <p>An address range, as [start,end].</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddressRange.start">
             <td><code>start</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="AddressRange.end">
             <td><code>end</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -339,20 +356,23 @@ terminated differently, in which case the error is <code>ZX_ERR_BAD_STATE</code>
 <p>The allocation configuration of a trace.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Allocation.mode">
             <td><code>mode</code></td>
             <td>
                 <code><a class='link' href='#Mode'>Mode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Allocation.num_traces">
             <td><code>num_traces</code></td>
             <td>
                 <code>uint16</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -363,6 +383,7 @@ terminated differently, in which case the error is <code>ZX_ERR_BAD_STATE</code>
 <p>A buffer's configuration.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferConfig.num_chunks">
             <td><code>num_chunks</code></td>
@@ -371,6 +392,7 @@ terminated differently, in which case the error is <code>ZX_ERR_BAD_STATE</code>
             </td>
             <td><p>A &quot;buffer&quot; is made up of <code>num_chunks</code> chunks with each chunk having
 size <code>1&lt;&lt;chunk_order</code> pages.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferConfig.chunk_order">
@@ -379,6 +401,7 @@ size <code>1&lt;&lt;chunk_order</code> pages.</p>
                 <code>uint32</code>
             </td>
             <td><p>log2 of the number of pages</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferConfig.is_circular">
@@ -387,6 +410,7 @@ size <code>1&lt;&lt;chunk_order</code> pages.</p>
                 <code>bool</code>
             </td>
             <td><p>If true then use circular buffering.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferConfig.ctl">
@@ -395,6 +419,7 @@ size <code>1&lt;&lt;chunk_order</code> pages.</p>
                 <code>uint64</code>
             </td>
             <td><p>The value of the control register.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferConfig.address_space_match">
@@ -405,6 +430,7 @@ size <code>1&lt;&lt;chunk_order</code> pages.</p>
             <td><p>If non-zero then the address space of the instruction must match in
 order for the instruction to be traced. On x86 architectures the
 address space is specified by CR3.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferConfig.address_range_0">
@@ -415,6 +441,7 @@ address space is specified by CR3.</p>
             <td><p>If non-zero, tracing is restricted to these address ranges.
 TODO(dje): There's only two, and vectors don't currently work here,
 so spell these out individually</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BufferConfig.address_range_1">
@@ -422,7 +449,8 @@ so spell these out individually</p>
             <td>
                 <code><a class='link' href='#AddressRange'>AddressRange</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -431,6 +459,7 @@ so spell these out individually</p>
 *Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=72)*
 
 <p>A buffer's runtime state.</p>
+
 
 
 <table>
@@ -443,6 +472,7 @@ so spell these out individually</p>
 buffers as one large one). If using a circular buffer then all of the
 buffer may contain data, there's no current way to know if tracing
 wrapped without scanning records.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -453,19 +483,22 @@ wrapped without scanning records.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_AllocateBuffer_Response.descriptor">
             <td><code>descriptor</code></td>
             <td>
                 <code><a class='link' href='#BufferDescriptor'>BufferDescriptor</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Controller_AssignThreadBuffer_Response  {#Controller_AssignThreadBuffer_Response data-text="Controller_AssignThreadBuffer_Response"}
 *Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=117)*
+
 
 
 
@@ -478,6 +511,7 @@ wrapped without scanning records.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -487,12 +521,14 @@ wrapped without scanning records.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Controller_Terminate_Response  {#Controller_Terminate_Response data-text="Controller_Terminate_Response"}
 *Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=97)*
+
 
 
 
@@ -512,15 +548,18 @@ Type: <code>uint8</code>
 <p>Tracing modes</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Mode.CPU">
             <td><code>CPU</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Mode.THREAD">
             <td><code>THREAD</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -533,23 +572,27 @@ Type: <code>uint8</code>
 *Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=109)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_AllocateBuffer_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_AllocateBuffer_Response'>Controller_AllocateBuffer_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Controller_AllocateBuffer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Controller_AssignThreadBuffer_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_AssignThreadBuffer_Result data-text="Controller_AssignThreadBuffer_Result"}
 *Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=117)*
+
 
 
 <table>
@@ -558,17 +601,20 @@ Type: <code>uint8</code>
             <td>
                 <code><a class='link' href='#Controller_AssignThreadBuffer_Response'>Controller_AssignThreadBuffer_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Controller_AssignThreadBuffer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Controller_Initialize_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_Initialize_Result data-text="Controller_Initialize_Result"}
 *Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=88)*
+
 
 
 <table>
@@ -577,17 +623,20 @@ Type: <code>uint8</code>
             <td>
                 <code><a class='link' href='#Controller_Initialize_Response'>Controller_Initialize_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Controller_Initialize_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Controller_ReleaseThreadBuffer_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_ReleaseThreadBuffer_Result data-text="Controller_ReleaseThreadBuffer_Result"}
 *Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=123)*
+
 
 
 <table>
@@ -596,17 +645,20 @@ Type: <code>uint8</code>
             <td>
                 <code><a class='link' href='#Controller_ReleaseThreadBuffer_Response'>Controller_ReleaseThreadBuffer_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Controller_ReleaseThreadBuffer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Controller_Terminate_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_Terminate_Result data-text="Controller_Terminate_Result"}
 *Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=97)*
+
 
 
 <table>
@@ -615,13 +667,15 @@ Type: <code>uint8</code>
             <td>
                 <code><a class='link' href='#Controller_Terminate_Response'>Controller_Terminate_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Controller_Terminate_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -637,7 +691,8 @@ Type: <code>uint8</code>
                     <code>0</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_NUM_ADDR_RANGES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=15">MAX_NUM_ADDR_RANGES</a></td>
@@ -646,6 +701,7 @@ Type: <code>uint8</code>
                 </td>
                 <td><code>uint16</code></td>
             <td><p>The maximum number of supported address ranges.</p>
+
 </td>
         </tr>
     <tr id="MAX_NUM_TRACES">
@@ -656,6 +712,7 @@ Type: <code>uint8</code>
                 <td><code>uint16</code></td>
             <td><p>The maximum number of traces that can be collected at once.
 A &quot;trace&quot; is the instruction stream for one entity, cpu or thread.</p>
+
 </td>
         </tr>
     
@@ -670,6 +727,7 @@ A &quot;trace&quot; is the instruction stream for one entity, cpu or thread.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=80">BufferDescriptor</a></td>
             <td>
                 <code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

@@ -5,16 +5,19 @@
 # fuchsia.hardware.block.volume
 
 
+
 ## **PROTOCOLS**
 
 ## BlockVolume {#BlockVolume}
 *Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.volume/volume.fidl;l=38)*
 
 
+
 ### Destroy {#BlockVolume.Destroy}
 
 <p>Destroys the current partition, removing it from the Volume Manager, and
 freeing all underlying storage.</p>
+
 
 #### Request {#BlockVolume.Destroy_Request}
 <table>
@@ -35,6 +38,7 @@ freeing all underlying storage.</p>
 ### Extend {#BlockVolume.Extend}
 
 <p>Attempts to extend a virtual partition.</p>
+
 
 #### Request {#BlockVolume.Extend_Request}
 <table>
@@ -61,6 +65,7 @@ freeing all underlying storage.</p>
 
 <p>Acquire slice size information about the parent volume.</p>
 
+
 #### Request {#BlockVolume.Query_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -86,6 +91,7 @@ freeing all underlying storage.</p>
 
 <p>Returns the number of contiguous slices from a collection
 of start offsets.</p>
+
 
 #### Request {#BlockVolume.QuerySlices_Request}
 <table>
@@ -117,6 +123,7 @@ of start offsets.</p>
 
 <p>Shrinks a virtual Partition.</p>
 
+
 #### Request {#BlockVolume.Shrink_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -143,9 +150,11 @@ of start offsets.</p>
 
 <p>Volume is a partition which may access virtually-mapped blocks within a device.</p>
 
+
 ### AttachVmo {#Volume.AttachVmo}
 
 <p>Attaches a VMO to the currently running FIFO server.</p>
+
 
 #### Request {#Volume.AttachVmo_Request}
 <table>
@@ -184,6 +193,7 @@ the server automatically cleans up all resources anyway. In this case,
 however, the client will have no guarantee that the next invocation of
 &quot;GetFifo&quot; will return a connection successfully.</p>
 
+
 #### Request {#Volume.CloseFifo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -204,6 +214,7 @@ however, the client will have no guarantee that the next invocation of
 
 <p>Destroys the current partition, removing it from the VolumeManager, and
 freeing all underlying storage. The connection to the volume is also closed.</p>
+
 
 #### Request {#Volume.Destroy_Request}
 <table>
@@ -227,6 +238,7 @@ freeing all underlying storage. The connection to the volume is also closed.</p>
 <p>The ability to extend the partition is dependent on having sufficient free space on the
 underlying device, having sufficient free slots for tracking the bytes in the volume
 manager header, and the partition limit (see VolumeManager.SetPartitionLimit).</p>
+
 
 #### Request {#Volume.Extend_Request}
 <table>
@@ -258,6 +270,7 @@ manager header, and the partition limit (see VolumeManager.SetPartitionLimit).</
 
 <p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
 
+
 #### Request {#Volume.GetFifo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -282,6 +295,7 @@ manager header, and the partition limit (see VolumeManager.SetPartitionLimit).</
 ### GetInfo {#Volume.GetInfo}
 
 <p>Get information about the underlying block device.</p>
+
 
 #### Request {#Volume.GetInfo_Request}
 <table>
@@ -309,6 +323,7 @@ manager header, and the partition limit (see VolumeManager.SetPartitionLimit).</
 <p>Gets the instance GUID of the partition (if one exists).
 If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
+
 #### Request {#Volume.GetInstanceGuid_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -335,6 +350,7 @@ If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 <p>Gets the name of the partition (if one exists).
 If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
+
 #### Request {#Volume.GetName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -360,6 +376,7 @@ If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
 <p>Returns stats about the block device on the provided buffer and optionally
 clears the counters.</p>
+
 
 #### Request {#Volume.GetStats_Request}
 <table>
@@ -392,6 +409,7 @@ clears the counters.</p>
 <p>Gets the type GUID of the partition (if one exists).
 If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
+
 #### Request {#Volume.GetTypeGuid_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -416,6 +434,7 @@ If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 ### Query {#Volume.Query}
 
 <p>Gets slice size information about the parent volume.</p>
+
 
 #### Request {#Volume.Query_Request}
 <table>
@@ -442,6 +461,7 @@ If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
 <p>Returns the number of contiguous allocated (or unallocated) vslices
 starting from each vslice.</p>
+
 
 #### Request {#Volume.QuerySlices_Request}
 <table>
@@ -480,6 +500,7 @@ starting from each vslice.</p>
 <p>WARNING: This is only added for parity with block device ioctls;
 this is going to move into the device FIDL API.</p>
 
+
 #### Request {#Volume.RebindDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -500,6 +521,7 @@ this is going to move into the device FIDL API.</p>
 
 <p>Shrinks a virtual partition. Returns <code>ZX_OK</code> if ANY slices are
 freed, even if part of the requested range contains unallocated slices.</p>
+
 
 #### Request {#Volume.Shrink_Request}
 <table>
@@ -532,6 +554,7 @@ freed, even if part of the requested range contains unallocated slices.</p>
 
 <p>VolumeManager controls a collection of Volumes.</p>
 
+
 ### Activate {#VolumeManager.Activate}
 
 <p>Atomically marks a vpartition (by instance GUID) as inactive, while finding
@@ -546,6 +569,7 @@ destroyed.  This destruction can also occur automatically when the FVM driver
 is rebound (i.e., on reboot).</p>
 <p>This function may be useful for A/B updates within the FVM,
 since it will allow activating updated partitions.</p>
+
 
 #### Request {#VolumeManager.Activate_Request}
 <table>
@@ -580,6 +604,7 @@ since it will allow activating updated partitions.</p>
 offset zero. The number of slices allocated to a new partition must be at least one.
 <code>type</code> and <code>value</code> indicate type and instance GUIDs for the partition, respectively.
 <code>name</code> indicates the name of the new partition.</p>
+
 
 #### Request {#VolumeManager.AllocatePartition_Request}
 <table>
@@ -626,6 +651,7 @@ offset zero. The number of slices allocated to a new partition must be at least 
 
 <p>Gets the VolumeManagerInfo describing this instance of the <code>VolumeManager</code>.</p>
 
+
 #### Request {#VolumeManager.GetInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -654,6 +680,7 @@ is no limit and the partition can be extended as long as there is available spac
 device.</p>
 <p>Currently the partition limit is not persisted across reboots but this may change in the
 future.</p>
+
 
 #### Request {#VolumeManager.GetPartitionLimit_Request}
 <table>
@@ -685,6 +712,7 @@ future.</p>
 
 <p>Gets slice size information about all volumes.</p>
 
+
 #### Request {#VolumeManager.Query_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -715,6 +743,7 @@ they represent a higher capability level. These limits are designed to put guard
 users of the block device (and hence the Volume API).</p>
 <p>Currently the partition limit is not persisted across reboots but this may change in the
 future.</p>
+
 
 #### Request {#VolumeManager.SetPartitionLimit_Request}
 <table>
@@ -752,6 +781,7 @@ future.</p>
 <p>Information about the parent device of the current volume.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ParentVolumeInfo.slice_size">
             <td><code>slice_size</code></td>
@@ -759,6 +789,7 @@ future.</p>
                 <code>uint64</code>
             </td>
             <td><p>The size of a single slice, in bytes.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ParentVolumeInfo.virtual_slice_count">
@@ -767,6 +798,7 @@ future.</p>
                 <code>uint64</code>
             </td>
             <td><p>The number of addressable slices within a volume.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ParentVolumeInfo.physical_slice_count_total">
@@ -775,6 +807,7 @@ future.</p>
                 <code>uint64</code>
             </td>
             <td><p>The total number of slices which are allocatable.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ParentVolumeInfo.physical_slice_count_used">
@@ -783,6 +816,7 @@ future.</p>
                 <code>uint64</code>
             </td>
             <td><p>The total number of slices which are allocated.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -794,20 +828,23 @@ future.</p>
 <p>Describes an region within a Volume. Both units are in &quot;slices&quot;.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SliceExtent.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SliceExtent.length">
             <td><code>length</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -818,6 +855,7 @@ future.</p>
 <p>Information about an extent of virtual slices.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SliceRegion.allocated">
             <td><code>allocated</code></td>
@@ -825,6 +863,7 @@ future.</p>
                 <code>bool</code>
             </td>
             <td><p>True if the virtual slices are allocated, false otherwise.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SliceRegion.count">
@@ -833,6 +872,7 @@ future.</p>
                 <code>uint64</code>
             </td>
             <td><p>The number of contiguous virtual slices.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -845,6 +885,7 @@ future.</p>
 Volumes combined.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VolumeInfo.slice_size">
             <td><code>slice_size</code></td>
@@ -852,6 +893,7 @@ Volumes combined.</p>
                 <code>uint64</code>
             </td>
             <td><p>Size of a single slice, in bytes.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="VolumeInfo.vslice_count">
@@ -860,6 +902,7 @@ Volumes combined.</p>
                 <code>uint64</code>
             </td>
             <td><p>Number of addressable slices.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="VolumeInfo.pslice_total_count">
@@ -868,6 +911,7 @@ Volumes combined.</p>
                 <code>uint64</code>
             </td>
             <td><p>Total number of allocatable slices.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="VolumeInfo.pslice_allocated_count">
@@ -876,6 +920,7 @@ Volumes combined.</p>
                 <code>uint64</code>
             </td>
             <td><p>Total number of currently allocated slices.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -889,6 +934,7 @@ This properties are specific for the VolumeManager and are not specific
 to each Volume.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VolumeManagerInfo.slice_size">
             <td><code>slice_size</code></td>
@@ -896,6 +942,7 @@ to each Volume.</p>
                 <code>uint64</code>
             </td>
             <td><p>Size of a single slice, in bytes.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="VolumeManagerInfo.current_slice_count">
@@ -904,6 +951,7 @@ to each Volume.</p>
                 <code>uint64</code>
             </td>
             <td><p>Size in bytes of the partition the VolumeManager is able to address with respect to the available space.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="VolumeManagerInfo.maximum_slice_count">
@@ -917,6 +965,7 @@ is initialized on a GPT partition that has extended beyond the originally alloca
 capacity).
 This resize occurs automatically on initialization of the Volume Manager,
 and adjusts the result of <code>current_slice_count</code> to reflect the currently usable size.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -930,6 +979,7 @@ and adjusts the result of <code>current_slice_count</code> to reflect the curren
 starting offset, starting from the &quot;index zero&quot; slice.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VsliceRange.allocated">
             <td><code>allocated</code></td>
@@ -937,6 +987,7 @@ starting offset, starting from the &quot;index zero&quot; slice.</p>
                 <code>bool</code>
             </td>
             <td><p>True if the virtual slices are allocated, false otherwise.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="VsliceRange.count">
@@ -945,6 +996,7 @@ starting offset, starting from the &quot;index zero&quot; slice.</p>
                 <code>uint64</code>
             </td>
             <td><p>The number of contiguous virtual slices.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -971,6 +1023,7 @@ starting offset, starting from the &quot;index zero&quot; slice.</p>
                 <td><code>uint32</code></td>
             <td><p>Indicates that the partition should be created as inactive, implying that it
 will be destroyed on reboot (unless activated by a call to &quot;Activate&quot;).</p>
+
 </td>
         </tr>
     <tr id="MAX_SLICE_QUERY_REQUESTS">
@@ -979,7 +1032,8 @@ will be destroyed on reboot (unless activated by a call to &quot;Activate&quot;)
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_SLICE_REQUESTS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=134">MAX_SLICE_REQUESTS</a></td>
@@ -989,6 +1043,7 @@ will be destroyed on reboot (unless activated by a call to &quot;Activate&quot;)
                 <td><code>uint32</code></td>
             <td><p>An arbitrary cap on the number of slices which may be requested when querying
 for allocation information from a volume.</p>
+
 </td>
         </tr>
     

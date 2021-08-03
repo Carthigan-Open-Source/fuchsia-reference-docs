@@ -7,10 +7,12 @@
 
 
 
+
 ## **STRUCTS**
 
 ### SgEntry  {#SgEntry data-text="SgEntry"}
 *Defined in [ddk.hw.physiter/phys-iter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.physiter/phys-iter.fidl;l=6)*
+
 
 
 
@@ -21,6 +23,7 @@
                 <code>uint64</code>
             </td>
             <td><p>length starting at the scatter gather entry offset, must be non zero</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SgEntry.offset">
@@ -29,6 +32,7 @@
                 <code>uint64</code>
             </td>
             <td><p>offset relative to the buffer's vmo_offset</p>
+
 </td>
             <td>No default</td>
         </tr>

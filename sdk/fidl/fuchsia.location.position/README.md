@@ -6,6 +6,7 @@
 
 <p>Protocols and types related to positions.</p>
 
+
 ## **PROTOCOLS**
 
 ## EmergencyProvider {#EmergencyProvider}
@@ -15,9 +16,11 @@
 of this service are expected to be subject to different power and privacy
 controls than more general location services.</p>
 
+
 ### GetCurrent {#EmergencyProvider.GetCurrent}
 
 <p>Returns the current position, if available.</p>
+
 
 #### Request {#EmergencyProvider.GetCurrent_Request}
 <table>
@@ -44,13 +47,15 @@ controls than more general location services.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EmergencyProvider_GetCurrent_Response.position">
             <td><code>position</code></td>
             <td>
                 <code><a class='link' href='#Position'>Position</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -67,27 +72,31 @@ to be present. The remaining fields, if present, are contained
 within <code>extras</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Position.latitude">
             <td><code>latitude</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Position.longitude">
             <td><code>longitude</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Position.extras">
             <td><code>extras</code></td>
             <td>
                 <code><a class='link' href='#PositionExtras'>PositionExtras</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -111,6 +120,7 @@ motion compensation.</p>
 <p>Note that all extras are optional.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="PositionExtras.accuracy_meters">
@@ -119,14 +129,16 @@ motion compensation.</p>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PositionExtras.altitude_meters">
             <td>2</td>
             <td><code>altitude_meters</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -137,19 +149,22 @@ motion compensation.</p>
 *Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.position/position.fidl;l=43)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EmergencyProvider_GetCurrent_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EmergencyProvider_GetCurrent_Response'>EmergencyProvider_GetCurrent_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="EmergencyProvider_GetCurrent_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.location/'>fuchsia.location</a>/<a class='link' href='../fuchsia.location/#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

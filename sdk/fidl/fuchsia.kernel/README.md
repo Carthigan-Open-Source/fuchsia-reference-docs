@@ -5,6 +5,7 @@
 # fuchsia.kernel
 
 
+
 ## **PROTOCOLS**
 
 ## Counter {#Counter}
@@ -12,10 +13,12 @@
 
 <p>Protocol for retrieving kcounter information.</p>
 
+
 ### GetInspectVmo {#Counter.GetInspectVmo}
 
 <p>Retrives a VMO containining summarized kcounter data. The vmo returned
 in <code>buffer</code> is in &quot;inspect-vmo&quot; format, documented elsewhere.</p>
+
 
 #### Request {#Counter.GetInspectVmo_Request}
 <table>
@@ -44,6 +47,7 @@ in <code>buffer</code> is in &quot;inspect-vmo&quot; format, documented elsewher
 data may not be updated if it was already recently updated (updates are
 limited to an unspecified rate, but approximately every few seconds).</p>
 
+
 #### Request {#Counter.UpdateInspectVmo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -65,10 +69,12 @@ limited to an unspecified rate, but approximately every few seconds).</p>
 
 <p>Acts on behalf of the caller to interact with privileged debug system calls.</p>
 
+
 ### SendDebugCommand {#DebugBroker.SendDebugCommand}
 
 <p>Pass debug command through to the kernel shell.
 Look at zx_debug_send_command syscall handling to find valid values.</p>
+
 
 #### Request {#DebugBroker.SendDebugCommand_Request}
 <table>
@@ -94,6 +100,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 ### SetTracingEnabled {#DebugBroker.SetTracingEnabled}
 
 <p>Sets whether kernel tracing (ktrace) is enabled or disabled.</p>
+
 
 #### Request {#DebugBroker.SetTracingEnabled_Request}
 <table>
@@ -122,9 +129,11 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
 <code>ZX_RSRC_SYSTEM_DEBUG_BASE</code>.</p>
 
+
 ### Get {#DebugResource.Get}
 
 <p>Get a debug resource handle as <code>debug_resource</code>.</p>
+
 
 #### Request {#DebugResource.Get_Request}
 <table>
@@ -147,9 +156,11 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 <p>Protocol for providing the hypervisor resource.</p>
 
+
 ### Get {#HypervisorResource.Get}
 
 <p>Get the hypervisor resource handle.</p>
+
 
 #### Request {#HypervisorResource.Get_Request}
 <table>
@@ -173,9 +184,11 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
 <code>ZX_RSRC_SYSTEM_INFO_BASE</code>.</p>
 
+
 ### Get {#InfoResource.Get}
 
 <p>Get a info resource handle as <code>info_resource</code>.</p>
+
 
 #### Request {#InfoResource.Get_Request}
 <table>
@@ -198,9 +211,11 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 <p>Protocol for providing an IO Port resource with access to all valid ranges.</p>
 
+
 ### Get {#IoportResource.Get}
 
 <p>Get the IO Port resource handle.</p>
+
 
 #### Request {#IoportResource.Get_Request}
 <table>
@@ -223,9 +238,11 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 <p>Protocol for providing an IRQ resource with access to all valid ranges.</p>
 
+
 ### Get {#IrqResource.Get}
 
 <p>Get the IRQ resource handle.</p>
+
 
 #### Request {#IrqResource.Get_Request}
 <table>
@@ -248,9 +265,11 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 <p>Protocol for providing an MMIO resource with access to all valid ranges.</p>
 
+
 ### Get {#MmioResource.Get}
 
 <p>Get the MMIO resource handle.</p>
+
 
 #### Request {#MmioResource.Get_Request}
 <table>
@@ -274,9 +293,11 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <p>Protocol for providing the root job.</p>
 <p>TODO(fxbug.dev/33856): Do not use this without first consulting the Zircon team.</p>
 
+
 ### Get {#RootJob.Get}
 
 <p>Get the root <code>job</code>.</p>
+
 
 #### Request {#RootJob.Get_Request}
 <table>
@@ -300,9 +321,11 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <p>Protocol for providing the root job with restricted rights, specifically:
 INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 
+
 ### Get {#RootJobForInspect.Get}
 
 <p>Get the root <code>job</code>.</p>
+
 
 #### Request {#RootJobForInspect.Get_Request}
 <table>
@@ -325,9 +348,11 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 
 <p>Protocol for providing an SMC resource with access to all valid ranges.</p>
 
+
 ### Get {#SmcResource.Get}
 
 <p>Get the SMC resource handle.</p>
+
 
 #### Request {#SmcResource.Get_Request}
 <table>
@@ -355,12 +380,14 @@ capability, programs that just want stats should use this service instead. If fo
 the protocol fails to retrieve stats, which will be an un-recoverable error, it will close the
 channel.</p>
 
+
 ### GetCpuLoad {#Stats.GetCpuLoad}
 
 <p>Gets the average load as a percentage (0.0 - 100.0) from each CPU over the specified
 duration.</p>
 <p>Load is calculated as (100 - %idle), where %idle is the percentage value of idle_time (from
 PerCpuStats) over a time duration.</p>
+
 
 #### Request {#Stats.GetCpuLoad_Request}
 <table>
@@ -386,6 +413,7 @@ PerCpuStats) over a time duration.</p>
 ### GetCpuStats {#Stats.GetCpuStats}
 
 
+
 #### Request {#Stats.GetCpuStats_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -405,6 +433,7 @@ PerCpuStats) over a time duration.</p>
 ### GetMemoryStats {#Stats.GetMemoryStats}
 
 
+
 #### Request {#Stats.GetMemoryStats_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -422,6 +451,7 @@ PerCpuStats) over a time duration.</p>
         </tr></table>
 
 ### GetMemoryStatsExtended {#Stats.GetMemoryStatsExtended}
+
 
 
 #### Request {#Stats.GetMemoryStatsExtended_Request}
@@ -447,9 +477,11 @@ PerCpuStats) over a time duration.</p>
 <code>ZX_SYS_RSRC_BASE_VMEX</code> to programs that should be able to mark VMOs as
 executable.</p>
 
+
 ### Get {#VmexResource.Get}
 
 <p>Get a VMEX resource handle as <code>resource</code>.</p>
+
 
 #### Request {#VmexResource.Get_Request}
 <table>
@@ -476,6 +508,7 @@ executable.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CpuStats.actual_num_cpus">
             <td><code>actual_num_cpus</code></td>
@@ -485,6 +518,7 @@ executable.</p>
             <td><p>This is the total number of CPUs on the actual device. This may not be the same as the length
 of the vector <code>per_cpu_stats</code> as it is possible the underlying syscall will not return stats
 for all CPUs.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="CpuStats.per_cpu_stats">
@@ -492,7 +526,8 @@ for all CPUs.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#PerCpuStats'>PerCpuStats</a>&gt;[512]?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -510,6 +545,7 @@ for all CPUs.</p>
 
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="MemoryStats.total_bytes">
@@ -518,69 +554,79 @@ for all CPUs.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStats.free_bytes">
             <td>2</td>
             <td><code>free_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStats.wired_bytes">
             <td>3</td>
             <td><code>wired_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStats.total_heap_bytes">
             <td>4</td>
             <td><code>total_heap_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStats.free_heap_bytes">
             <td>5</td>
             <td><code>free_heap_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStats.vmo_bytes">
             <td>6</td>
             <td><code>vmo_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStats.mmu_overhead_bytes">
             <td>7</td>
             <td><code>mmu_overhead_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStats.ipc_bytes">
             <td>8</td>
             <td><code>ipc_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStats.other_bytes">
             <td>9</td>
             <td><code>other_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### MemoryStatsExtended  {#MemoryStatsExtended data-text="MemoryStatsExtended"}
 
 
 *Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=24)*
+
 
 
 
@@ -592,104 +638,119 @@ for all CPUs.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStatsExtended.free_bytes">
             <td>2</td>
             <td><code>free_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStatsExtended.wired_bytes">
             <td>3</td>
             <td><code>wired_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStatsExtended.total_heap_bytes">
             <td>4</td>
             <td><code>total_heap_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStatsExtended.free_heap_bytes">
             <td>5</td>
             <td><code>free_heap_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStatsExtended.vmo_bytes">
             <td>6</td>
             <td><code>vmo_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStatsExtended.vmo_pager_total_bytes">
             <td>7</td>
             <td><code>vmo_pager_total_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStatsExtended.vmo_pager_newest_bytes">
             <td>8</td>
             <td><code>vmo_pager_newest_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStatsExtended.vmo_pager_oldest_bytes">
             <td>9</td>
             <td><code>vmo_pager_oldest_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStatsExtended.vmo_discardable_locked_bytes">
             <td>10</td>
             <td><code>vmo_discardable_locked_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStatsExtended.vmo_discardable_unlocked_bytes">
             <td>11</td>
             <td><code>vmo_discardable_unlocked_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStatsExtended.mmu_overhead_bytes">
             <td>12</td>
             <td><code>mmu_overhead_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStatsExtended.ipc_bytes">
             <td>13</td>
             <td><code>ipc_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MemoryStatsExtended.other_bytes">
             <td>14</td>
             <td><code>other_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### PerCpuStats  {#PerCpuStats data-text="PerCpuStats"}
 
 
 *Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=43)*
+
 
 
 
@@ -701,105 +762,120 @@ for all CPUs.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PerCpuStats.flags">
             <td>2</td>
             <td><code>flags</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PerCpuStats.idle_time">
             <td>3</td>
             <td><code>idle_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PerCpuStats.reschedules">
             <td>4</td>
             <td><code>reschedules</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PerCpuStats.context_switches">
             <td>5</td>
             <td><code>context_switches</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PerCpuStats.irq_preempts">
             <td>6</td>
             <td><code>irq_preempts</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PerCpuStats.yields">
             <td>7</td>
             <td><code>yields</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PerCpuStats.ints">
             <td>8</td>
             <td><code>ints</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PerCpuStats.timer_ints">
             <td>9</td>
             <td><code>timer_ints</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PerCpuStats.timers">
             <td>10</td>
             <td><code>timers</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PerCpuStats.page_faults">
             <td>11</td>
             <td><code>page_faults</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PerCpuStats.exceptions">
             <td>12</td>
             <td><code>exceptions</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PerCpuStats.syscalls">
             <td>13</td>
             <td><code>syscalls</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PerCpuStats.reschedule_ipis">
             <td>14</td>
             <td><code>reschedule_ipis</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PerCpuStats.generic_ipis">
             <td>15</td>
             <td><code>generic_ipis</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -818,6 +894,7 @@ for all CPUs.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of bytes in a command string</p>
+
 </td>
         </tr>
     

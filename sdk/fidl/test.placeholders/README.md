@@ -5,13 +5,16 @@
 # test.placeholders
 
 
+
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
 *Defined in [test.placeholders/placeholders.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/fidl/placeholders.test.fidl;l=7)*
 
 
+
 ### EchoString {#Echo.EchoString}
+
 
 
 #### Request {#Echo.EchoString_Request}

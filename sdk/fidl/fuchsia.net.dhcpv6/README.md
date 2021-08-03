@@ -5,6 +5,7 @@
 # fuchsia.net.dhcpv6
 
 
+
 ## **PROTOCOLS**
 
 ## Client {#Client}
@@ -13,6 +14,7 @@
 <p>Provides methods to watch for discovered network configurations.</p>
 <p>The lifetime of the the client is tied to the channel; closing the channel
 will result in shutting down the client.</p>
+
 
 ### Shutdown {#Client.Shutdown}
 
@@ -27,6 +29,7 @@ returned.</p>
 released, e.g. the client times out waiting for Reply to Release,
 or the interface is down and sending Release fails.</li>
 </ul>
+
 
 #### Request {#Client.Shutdown_Request}
 <table>
@@ -57,6 +60,7 @@ still pending. Doing so will cause the channel to be closed.</p>
 <li>response <code>address</code> the assigned address.</li>
 <li>response <code>address_parameters</code> the parameters of the address.</li>
 </ul>
+
 
 #### Request {#Client.WatchAddress_Request}
 <table>
@@ -93,6 +97,7 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
 <li>response <code>servers</code> The list of servers to use for DNS resolution, in priority order.</li>
 </ul>
 
+
 #### Request {#Client.WatchServers_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -114,6 +119,7 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
 
 <p>Provides a method to create new clients.</p>
 
+
 ### NewClient {#ClientProvider.NewClient}
 
 <p>Provides a DHCPv6 client.</p>
@@ -123,6 +129,7 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
 newly created client. Will be closed if a client cannot be created,
 with an epitaph explaining the reason.</li>
 </ul>
+
 
 #### Request {#ClientProvider.NewClient_Request}
 <table>
@@ -150,6 +157,7 @@ with an epitaph explaining the reason.</li>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -168,6 +176,7 @@ with an epitaph explaining the reason.</li>
 <p>Configuration for negotiating addresses.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="AddressAssignmentConfig.non_temporary_address_config">
@@ -182,6 +191,7 @@ defined in
 <a href="https://tools.ietf.org/html/rfc8415#section-6.2">RFC 8415, section 6.2</a>.</p>
 <p>It not set, interpreted as an empty <code>AddressConfig</code> (no non-temporary
 addresses will be negotiated).</p>
+
 </td>
         </tr></table>
 
@@ -191,6 +201,7 @@ addresses will be negotiated).</p>
 *Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=16)*
 
 <p>Configuration for an address type.</p>
+
 
 
 <table>
@@ -203,6 +214,7 @@ addresses will be negotiated).</p>
             </td>
             <td><p>Number of addresses.</p>
 <p>If not set, interpreted as 0 (no addresses will be requested).</p>
+
 </td>
         </tr><tr id="AddressConfig.preferred_addresses">
             <td>2</td>
@@ -220,6 +232,7 @@ accept the assigned addresses.</p>
 <code>address_count</code>, otherwise the <code>AddressConfig</code> is invalid.</p>
 <p>Optional field. If not set, or if <code>preferred_addresses</code> is empty, no
 address hints are provided.</p>
+
 </td>
         </tr></table>
 
@@ -239,6 +252,7 @@ nor other configuration information), the <a class='link' href='#Client'>Client<
 creation will fail.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ClientConfig.address_assignment_config">
@@ -252,6 +266,7 @@ creation will fail.</p>
 <a href="https://tools.ietf.org/html/rfc8415#section-6.2">RFC 8415, Section 6.2</a>.</p>
 <p>If not set, interpreted as an empty <code>AddressAssignmentConfig</code> (no
 addresses will be negotiated).</p>
+
 </td>
         </tr><tr id="ClientConfig.information_config">
             <td>2</td>
@@ -262,6 +277,7 @@ addresses will be negotiated).</p>
             <td><p>Configuration for requesting configuration information.</p>
 <p>If not set, interpreted as an empty <code>InformationConfig</code> (no
 configuration information will be requested).</p>
+
 </td>
         </tr></table>
 
@@ -271,6 +287,7 @@ configuration information will be requested).</p>
 *Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=52)*
 
 <p>Configuration for requesting configuration information.</p>
+
 
 
 <table>
@@ -284,6 +301,7 @@ configuration information will be requested).</p>
             <td><p>Request a list of available DNS servers
 <a href="https://tools.ietf.org/html/rfc3646">RFC 3646</a>.</p>
 <p>If not set, interpreted as false;</p>
+
 </td>
         </tr></table>
 
@@ -293,6 +311,7 @@ configuration information will be requested).</p>
 *Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=89)*
 
 <p>Parameters for calling <a class='link' href='#ClientProvider.NewClient'>ClientProvider.NewClient</a>.</p>
+
 
 
 <table>
@@ -305,6 +324,7 @@ configuration information will be requested).</p>
             </td>
             <td><p>The ID of the interface the client will run on.</p>
 <p>Required.</p>
+
 </td>
         </tr><tr id="NewClientParams.address">
             <td>2</td>
@@ -324,6 +344,7 @@ ID).</li>
 </ul>
 <p>Client creation will fail if it fails to bind a socket to this address.</p>
 <p>Required.</p>
+
 </td>
         </tr><tr id="NewClientParams.config">
             <td>3</td>
@@ -335,6 +356,7 @@ ID).</li>
 <p>Client creation will fail if <code>config</code> is not requesting any
 information, or if it contains invalid fields.</p>
 <p>Required.</p>
+
 </td>
         </tr></table>
 
@@ -346,19 +368,22 @@ information, or if it contains invalid fields.</p>
 *Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=173)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Client_Shutdown_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Client_Shutdown_Response'>Client_Shutdown_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Client_Shutdown_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -376,6 +401,7 @@ information, or if it contains invalid fields.</p>
                 <td><code>uint16</code></td>
             <td><p>Default port a DHCPv6 client should listen to according to <a href="https://tools.ietf.org/html/rfc8415#section-7.2">RFC 8415,
 Section 7.2</a>.</p>
+
 </td>
         </tr>
     <tr id="RELAY_AGENT_AND_SERVER_LINK_LOCAL_MULTICAST_ADDRESS">
@@ -386,6 +412,7 @@ Section 7.2</a>.</p>
 neighboring (i.e. on-link) DHCPv6 relay agents and servers, as per
 <a href="https://tools.ietf.org/html/rfc8415#section-7.1">RFC 8415, section 7.1</a>.
 All servers and relay agents are members of this multicast group.</p>
+
 </td>
         </tr>
     <tr id="RELAY_AGENT_AND_SERVER_PORT">
@@ -396,6 +423,7 @@ All servers and relay agents are members of this multicast group.</p>
                 <td><code>uint16</code></td>
             <td><p>The port a DHCPv6 server or relay agent listens to according to <a href="https://tools.ietf.org/html/rfc8415#section-7.2">RFC 8415,
 Section 7.2</a>.</p>
+
 </td>
         </tr>
     

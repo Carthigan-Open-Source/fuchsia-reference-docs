@@ -5,6 +5,7 @@
 # fuchsia.hardware.ram.metrics
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
@@ -21,6 +22,7 @@ channel[3] &lt;- image_isp + h264_encoder</p>
 <p>The number of channels and which bit patterns to use for each port
 are hardware specific.</p>
 
+
 ### GetDdrWindowingResults {#Device.GetDdrWindowingResults}
 
 <p>Retrieve the DDR Windowing tool results
@@ -28,6 +30,7 @@ The windowing tool runs in the bootloader and stores results in a sticky registe
 <p>The return on success is the register value</p>
 <p>The return on failure is ZX_ERR_NOT_SUPPORTED if the hardware does not support
 reading the sticky register.</p>
+
 
 #### Request {#Device.GetDdrWindowingResults_Request}
 <table>
@@ -56,6 +59,7 @@ ZX_ERR_NOT_SUPPORTED : The BandwidthMeasurementConfig values are not supported
 by the hardware.
 ZX_ERR_SHOULD_WAIT : Too many requests pending. A future request might succeed.
 Other errors indicate internal failure.</p>
+
 
 #### Request {#Device.MeasureBandwidth_Request}
 <table>
@@ -87,41 +91,47 @@ Other errors indicate internal failure.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BandwidthInfo.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BandwidthInfo.frequency">
             <td><code>frequency</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BandwidthInfo.bytes_per_cycle">
             <td><code>bytes_per_cycle</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BandwidthInfo.channels">
             <td><code>channels</code></td>
             <td>
                 <code>[8]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BandwidthInfo.total">
             <td><code>total</code></td>
             <td>
                 <code><a class='link' href='#GrantedCyclesResult'>GrantedCyclesResult</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -132,6 +142,7 @@ Other errors indicate internal failure.</p>
 <p>Configures bus hardware to make one measurement.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BandwidthMeasurementConfig.cycles_to_measure">
             <td><code>cycles_to_measure</code></td>
@@ -139,6 +150,7 @@ Other errors indicate internal failure.</p>
                 <code>uint64</code>
             </td>
             <td><p>How many bus cycles to perform the measurement over.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="BandwidthMeasurementConfig.channels">
@@ -147,6 +159,7 @@ Other errors indicate internal failure.</p>
                 <code>uint64[8]</code>
             </td>
             <td><p>Contains which ports to aggregate for each channel.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -157,13 +170,15 @@ Other errors indicate internal failure.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetDdrWindowingResults_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -173,13 +188,15 @@ Other errors indicate internal failure.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_MeasureBandwidth_Response.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#BandwidthInfo'>BandwidthInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -192,27 +209,31 @@ supports all 3 counters. If a counter is not supported the value
 returned is zero.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GrantedCyclesResult.read_cycles">
             <td><code>read_cycles</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="GrantedCyclesResult.write_cycles">
             <td><code>write_cycles</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="GrantedCyclesResult.readwrite_cycles">
             <td><code>readwrite_cycles</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -229,23 +250,27 @@ returned is zero.</p>
 *Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=76)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetDdrWindowingResults_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetDdrWindowingResults_Response'>Device_GetDdrWindowingResults_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_GetDdrWindowingResults_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### Device_MeasureBandwidth_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_MeasureBandwidth_Result data-text="Device_MeasureBandwidth_Result"}
 *Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=65)*
+
 
 
 <table>
@@ -254,13 +279,15 @@ returned is zero.</p>
             <td>
                 <code><a class='link' href='#Device_MeasureBandwidth_Response'>Device_MeasureBandwidth_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Device_MeasureBandwidth_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -276,7 +303,8 @@ returned is zero.</p>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

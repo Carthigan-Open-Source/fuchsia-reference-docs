@@ -5,6 +5,7 @@
 # fuchsia.hardware.usb.hci
 
 
+
 ## **PROTOCOLS**
 
 ## UsbHci {#UsbHci}
@@ -12,9 +13,11 @@
 
 <p>The UsbHci protocol is implemented by a USB Host Controller driver.</p>
 
+
 ### CancelAll {#UsbHci.CancelAll}
 
 <p>Cancels all transactions currently queued on the specified endpoint.</p>
+
 
 #### Request {#UsbHci.CancelAll_Request}
 <table>
@@ -45,6 +48,7 @@
 ### ConfigureHub {#UsbHci.ConfigureHub}
 
 <p>Called by the USB hub driver to configure a newly enumerated USB hub.</p>
+
 
 #### Request {#UsbHci.ConfigureHub_Request}
 <table>
@@ -86,6 +90,7 @@
 
 <p>Enables or disables an endpoint using parameters derived from |ep_desc|.</p>
 
+
 #### Request {#UsbHci.EnableEndpoint_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -126,6 +131,7 @@
 
 <p>Returns the current frame (in milliseconds), used for isochronous transfers.</p>
 
+
 #### Request {#UsbHci.GetCurrentFrame_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -146,6 +152,7 @@
 
 <p>Returns the maximum number of USB devices that might be connected to the controller.</p>
 
+
 #### Request {#UsbHci.GetMaxDeviceCount_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -165,6 +172,7 @@
 ### GetMaxTransferSize {#UsbHci.GetMaxTransferSize}
 
 <p>Returns the maximum size of a packet that can be queued on the specified endpoint.</p>
+
 
 #### Request {#UsbHci.GetMaxTransferSize_Request}
 <table>
@@ -197,6 +205,7 @@
 <p>Returns the size needed for a |usb_request_t|, including private storage needed by the
 HCI driver.</p>
 
+
 #### Request {#UsbHci.GetRequestSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -216,6 +225,7 @@ HCI driver.</p>
 ### HubDeviceAdded {#UsbHci.HubDeviceAdded}
 
 <p>Called by the USB hub driver when a new device is attached.</p>
+
 
 #### Request {#UsbHci.HubDeviceAdded_Request}
 <table>
@@ -252,6 +262,7 @@ HCI driver.</p>
 
 <p>Called by the USB hub driver when a device has been removed.</p>
 
+
 #### Request {#UsbHci.HubDeviceRemoved_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -281,6 +292,7 @@ HCI driver.</p>
 ### HubDeviceReset {#UsbHci.HubDeviceReset}
 
 <p>Called by the USB hub driver when a device has been reset.</p>
+
 
 #### Request {#UsbHci.HubDeviceReset_Request}
 <table>
@@ -315,6 +327,7 @@ The client must allocate sufficient space in the request object
 by using the GetRequestSize() method.
 Once the request is queued, the HCI driver owns it until the callback is invoked.</p>
 
+
 #### Request {#UsbHci.RequestQueue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -339,6 +352,7 @@ Once the request is queued, the HCI driver owns it until the callback is invoked
 ### ResetDevice {#UsbHci.ResetDevice}
 
 <p>Resets the specified device.</p>
+
 
 #### Request {#UsbHci.ResetDevice_Request}
 <table>
@@ -370,6 +384,7 @@ Once the request is queued, the HCI driver owns it until the callback is invoked
 
 <p>Resets an endpoint on the specified device.</p>
 
+
 #### Request {#UsbHci.ResetEndpoint_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -399,6 +414,7 @@ Once the request is queued, the HCI driver owns it until the callback is invoked
 ### SetBusInterface {#UsbHci.SetBusInterface}
 
 <p>Registers callbacks to the USB bus driver with the HCI driver.</p>
+
 
 #### Request {#UsbHci.SetBusInterface_Request}
 <table>

@@ -5,15 +5,18 @@
 # fuchsia.hardware.power
 
 
+
 ## **PROTOCOLS**
 
 ## Power {#Power}
 *Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.power/power.fidl;l=15)*
 
 
+
 ### GetCurrentVoltage {#Power.GetCurrentVoltage}
 
 <p>Get current voltage in uV.</p>
+
 
 #### Request {#Power.GetCurrentVoltage_Request}
 <table>
@@ -45,6 +48,7 @@
 
 <p>Get power domain status</p>
 
+
 #### Request {#Power.GetPowerDomainStatus_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -69,6 +73,7 @@
 ### GetSupportedVoltageRange {#Power.GetSupportedVoltageRange}
 
 <p>Get Supported Voltage Range. min and max are in micorVolts(uV)</p>
+
 
 #### Request {#Power.GetSupportedVoltageRange_Request}
 <table>
@@ -99,6 +104,7 @@
 ### ReadPmicCtrlReg {#Power.ReadPmicCtrlReg}
 
 <p>Read ctrl register of PMIC</p>
+
 
 #### Request {#Power.ReadPmicCtrlReg_Request}
 <table>
@@ -134,6 +140,7 @@ be made considering the min_needed_voltage(in uV) and max_supported_voltage(in u
 If voltages mentioned are out of supported voltage range of domain(obtained by calling
 GetSupportedVoltageRange), the callee will be registered with the supported voltage range.</p>
 
+
 #### Request {#Power.RegisterPowerDomain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -166,6 +173,7 @@ GetSupportedVoltageRange), the callee will be registered with the supported volt
 is transitioned to after considering supported voltage ranges of all the registered
 dependents. &quot;voltage&quot; should be in uV.</p>
 
+
 #### Request {#Power.RequestVoltage_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -197,6 +205,7 @@ dependents. &quot;voltage&quot; should be in uV.</p>
 <p>Unregister the callee for this power domain. The callee will no longer be considered as
 a dependent of this power domain.</p>
 
+
 #### Request {#Power.UnregisterPowerDomain_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -216,6 +225,7 @@ a dependent of this power domain.</p>
 ### WritePmicCtrlReg {#Power.WritePmicCtrlReg}
 
 <p>Write to ctrl register of PMIC</p>
+
 
 #### Request {#Power.WritePmicCtrlReg_Request}
 <table>
@@ -258,15 +268,18 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PowerDomainStatus.DISABLED">
             <td><code>DISABLED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PowerDomainStatus.ENABLED">
             <td><code>ENABLED</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

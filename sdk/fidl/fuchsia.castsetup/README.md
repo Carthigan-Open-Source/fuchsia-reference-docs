@@ -7,12 +7,14 @@
 <p>For internal Google use only.
 This API is not to be used within the Fuchsia tree.</p>
 
+
 ## **PROTOCOLS**
 
 ## ApiRegistry {#ApiRegistry}
 *Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=35)*
 
 <p>Registry that hosts APIs on behalf of clients.</p>
+
 
 ### RegisterApi {#ApiRegistry.RegisterApi}
 
@@ -23,6 +25,7 @@ the same path, then the last registration is bound, and the rest are unbound.</p
 data in the form of a JSON string.</p>
 <p><code>security_state</code> indicates what level of security the caller must
 adhere to.</p>
+
 
 #### Request {#ApiRegistry.RegisterApi_Request}
 <table>
@@ -56,10 +59,12 @@ adhere to.</p>
 
 <p>Registered API that handles an incoming request.</p>
 
+
 ### HandleRequest {#ApiRequestHandler.HandleRequest}
 
 <p>Called to handle a request to this setup API. The request <code>data</code> is JSON.
 The response <code>data</code> must be JSON.</p>
+
 
 #### Request {#ApiRequestHandler.HandleRequest_Request}
 <table>
@@ -92,10 +97,12 @@ The response <code>data</code> must be JSON.</p>
 
 <p>Interface that allows watching of changes to the cast setup state.</p>
 
+
 ### Watch {#StateWatcher.Watch}
 
 <p>Will immediately return on first call; subsequent calls will return on
 change.</p>
+
 
 #### Request {#StateWatcher.Watch_Request}
 <table>
@@ -129,15 +136,18 @@ Type: <code>uint32</code>
 <p>API operation mode to specify during registration.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ApiMode.ACCEPTS_NO_DATA">
             <td><code>ACCEPTS_NO_DATA</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ApiMode.ACCEPTS_DATA">
             <td><code>ACCEPTS_DATA</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### SecurityState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SecurityState}
@@ -148,19 +158,23 @@ Type: <code>uint32</code>
 <p>Specifies the required security for a client of the API.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SecurityState.SECURITY_STATE_NONE">
             <td><code>SECURITY_STATE_NONE</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SecurityState.SECURITY_STATE_ENCRYPTED">
             <td><code>SECURITY_STATE_ENCRYPTED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="SecurityState.SECURITY_STATE_TRUSTED">
             <td><code>SECURITY_STATE_TRUSTED</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### State [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#State}
@@ -171,26 +185,31 @@ Type: <code>uint32</code>
 <p>Enum of different possible setup states</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="State.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>0</code></td>
             <td><p>State is not determined.</p>
+
 </td>
         </tr><tr id="State.IN_PROGRESS">
             <td><code>IN_PROGRESS</code></td>
             <td><code>1</code></td>
             <td><p>Setup is not complete and is in progress.</p>
+
 </td>
         </tr><tr id="State.OFFLINE">
             <td><code>OFFLINE</code></td>
             <td><code>2</code></td>
             <td><p>Configured once but disconnected for now.</p>
+
 </td>
         </tr><tr id="State.COMPLETE">
             <td><code>COMPLETE</code></td>
             <td><code>3</code></td>
             <td><p>Setup is complete and device is connected.</p>
+
 </td>
         </tr></table>
 

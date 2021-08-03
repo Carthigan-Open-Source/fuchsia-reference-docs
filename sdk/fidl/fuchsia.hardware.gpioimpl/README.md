@@ -5,15 +5,18 @@
 # fuchsia.hardware.gpioimpl
 
 
+
 ## **PROTOCOLS**
 
 ## GpioImpl {#GpioImpl}
 *Defined in [fuchsia.hardware.gpioimpl/gpio-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpioimpl/gpio-impl.fidl;l=11)*
 
 
+
 ### ConfigIn {#GpioImpl.ConfigIn}
 
 <p>Configures a GPIO for input.</p>
+
 
 #### Request {#GpioImpl.ConfigIn_Request}
 <table>
@@ -45,6 +48,7 @@
 
 <p>Configures a GPIO for output.</p>
 
+
 #### Request {#GpioImpl.ConfigOut_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -74,6 +78,7 @@
 ### GetInterrupt {#GpioImpl.GetInterrupt}
 
 <p>Gets an interrupt object pertaining to a particular GPIO pin.</p>
+
 
 #### Request {#GpioImpl.GetInterrupt_Request}
 <table>
@@ -110,6 +115,7 @@
 
 <p>Reads the current value of a GPIO (0 or 1).</p>
 
+
 #### Request {#GpioImpl.Read_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -140,6 +146,7 @@
 
 <p>Release the interrupt.</p>
 
+
 #### Request {#GpioImpl.ReleaseInterrupt_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -165,6 +172,7 @@
 
 <p>Configures the GPIO pin for an alternate function (I2C, SPI, etc)
 the interpretation of &quot;function&quot; is platform dependent.</p>
+
 
 #### Request {#GpioImpl.SetAltFunction_Request}
 <table>
@@ -195,6 +203,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
 ### SetDriveStrength {#GpioImpl.SetDriveStrength}
 
 <p>Configures the GPIO pin drive strength.</p>
+
 
 #### Request {#GpioImpl.SetDriveStrength_Request}
 <table>
@@ -231,6 +240,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
 
 <p>Set GPIO polarity.</p>
 
+
 #### Request {#GpioImpl.SetPolarity_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -260,6 +270,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
 ### Write {#GpioImpl.Write}
 
 <p>Sets the current value of the GPIO (any non-zero value maps to 1).</p>
+
 
 #### Request {#GpioImpl.Write_Request}
 <table>

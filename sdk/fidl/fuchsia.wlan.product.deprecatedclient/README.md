@@ -5,6 +5,7 @@
 # fuchsia.wlan.product.deprecatedclient
 
 
+
 ## **PROTOCOLS**
 
 ## DeprecatedClient {#DeprecatedClient}
@@ -12,9 +13,11 @@
 
 <p>Allows legacy interactions with a WLAN client interface.</p>
 
+
 ### Status {#DeprecatedClient.Status}
 
 <p>Queries the status of the most recently discovered WLAN client interface.</p>
+
 
 #### Request {#DeprecatedClient.Status_Request}
 <table>
@@ -42,20 +45,23 @@
 <p>Encapsulates information associated with the access point to which a WLAN client is associated.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ap.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code>string[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="Ap.rssi_dbm">
             <td><code>rssi_dbm</code></td>
             <td>
                 <code>int8</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -66,20 +72,23 @@
 <p>Represents the current state of a WLAN client interface.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanStatus.state">
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#State'>State</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="WlanStatus.current_ap">
             <td><code>current_ap</code></td>
             <td>
                 <code><a class='link' href='#Ap'>Ap</a>?</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -96,23 +105,28 @@ Type: <code>uint32</code>
 <p>Represents the current association state of a client interface if one exists.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="State.NO_CLIENT">
             <td><code>NO_CLIENT</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="State.DISASSOCIATED">
             <td><code>DISASSOCIATED</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="State.ASSOCIATING">
             <td><code>ASSOCIATING</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="State.ASSOCIATED">
             <td><code>ASSOCIATED</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

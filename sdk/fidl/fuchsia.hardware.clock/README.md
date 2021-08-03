@@ -5,10 +5,12 @@
 # fuchsia.hardware.clock
 
 
+
 ## **PROTOCOLS**
 
 ## Clock {#Clock}
 *Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.clock/clock.fidl;l=10)*
+
 
 
 ### Disable {#Clock.Disable}
@@ -16,6 +18,7 @@
 <p>Disables (gates) this clock.
 Drivers should call this method to indicate to the clock subsystem that
 a particular clock signal is no longer necessary.</p>
+
 
 #### Request {#Clock.Disable_Request}
 <table>
@@ -38,6 +41,7 @@ a particular clock signal is no longer necessary.</p>
 <p>Enables (ungates) this clock.
 Drivers <em>must</em> call enable on all clocks they depend upon.</p>
 
+
 #### Request {#Clock.Enable_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -57,6 +61,7 @@ Drivers <em>must</em> call enable on all clocks they depend upon.</p>
 ### GetInput {#Clock.GetInput}
 
 <p>Returns the index of the current input of this clock.</p>
+
 
 #### Request {#Clock.GetInput_Request}
 <table>
@@ -85,6 +90,7 @@ Drivers <em>must</em> call enable on all clocks they depend upon.</p>
 Any value between 0 and UINT32_MAX is a valid return for this method.
 A Root Oscillator may return 0 for instance, if it has no inputs.</p>
 
+
 #### Request {#Clock.GetNumInputs_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -109,6 +115,7 @@ A Root Oscillator may return 0 for instance, if it has no inputs.</p>
 ### GetRate {#Clock.GetRate}
 
 <p>Returns the current rate that a given clock is running at.</p>
+
 
 #### Request {#Clock.GetRate_Request}
 <table>
@@ -136,6 +143,7 @@ A Root Oscillator may return 0 for instance, if it has no inputs.</p>
 <p>Returns <code>true</code> if a given clock is running.
 May query the hardware or return a cached value.</p>
 
+
 #### Request {#Clock.IsEnabled_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -161,6 +169,7 @@ May query the hardware or return a cached value.</p>
 
 <p>Query the hardware for the highest supported rate that does not
 exceed hz_in.</p>
+
 
 #### Request {#Clock.QuerySupportedRate_Request}
 <table>
@@ -194,6 +203,7 @@ exceed hz_in.</p>
 This clock has N inputs defined 0 through N-1, which are valid arguemts
 as the index to SetInput.</p>
 
+
 #### Request {#Clock.SetInput_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -218,6 +228,7 @@ as the index to SetInput.</p>
 ### SetRate {#Clock.SetRate}
 
 <p>Attempt to set the rate of the clock provider.</p>
+
 
 #### Request {#Clock.SetRate_Request}
 <table>

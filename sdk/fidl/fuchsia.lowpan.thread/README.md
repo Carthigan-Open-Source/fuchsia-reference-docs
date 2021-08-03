@@ -5,6 +5,7 @@
 # fuchsia.lowpan.thread
 
 
+
 ## **PROTOCOLS**
 
 ## LegacyJoining {#LegacyJoining}
@@ -14,6 +15,7 @@
 Only one instance of this protocol may be valid at a time: after the
 first request all subsequent requests for this protocol will fail until
 the first instance is closed.</p>
+
 
 ### MakeJoinable {#LegacyJoining.MakeJoinable}
 
@@ -35,6 +37,7 @@ joinable, relative to the time the call is received. It may be rounded
 up to the nearest second.</p>
 <p><code>port</code> specifies the local port that TCP or UDP commissioning traffic
 will be directed to.</p>
+
 
 #### Request {#LegacyJoining.MakeJoinable_Request}
 <table>

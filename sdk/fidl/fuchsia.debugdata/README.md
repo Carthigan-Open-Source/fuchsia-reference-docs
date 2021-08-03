@@ -5,6 +5,7 @@
 # fuchsia.debugdata
 
 
+
 ## **PROTOCOLS**
 
 ## DebugData {#DebugData}
@@ -13,6 +14,7 @@
 <p>DebugData defines the interface for instrumentation configuration and data
 publishing.</p>
 
+
 ### LoadConfig {#DebugData.LoadConfig}
 
 <p>The program runtime names a <code>config_name</code> referring to a debug
@@ -20,6 +22,7 @@ configuration of some kind and gets back a VMO to read configuration
 data from.  The sanitizer runtimes use this to allow large options
 text to be stored in a file rather than passed directly in environment
 strings.</p>
+
 
 #### Request {#DebugData.LoadConfig_Request}
 <table>
@@ -62,6 +65,7 @@ process the VMO until the <code>vmo_token</code> channel is closed. Therefore,
 the client should retain the <code>vmo_token</code> channel until it has
 completed all writes to the VMO.</p>
 
+
 #### Request {#DebugData.Publish_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -93,6 +97,7 @@ VMO. See <code>DebugData.Publish</code> for more details.</p>
 
 
 
+
 ## **STRUCTS**
 
 
@@ -116,6 +121,7 @@ VMO. See <code>DebugData.Publish</code> for more details.</p>
                 <td><code>uint64</code></td>
             <td><p>The maximum length, in bytes, of data sink or configuration name.
 TODO(mcgrathr): Align this with file name limits in some fs protocol.</p>
+
 </td>
         </tr>
     

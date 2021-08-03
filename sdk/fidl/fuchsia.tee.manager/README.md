@@ -5,6 +5,7 @@
 # fuchsia.tee.manager
 
 
+
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
@@ -14,7 +15,9 @@
 for things like persistent storage, since the TEE may make upward RPC-like
 requests to the REE.</p>
 
+
 ### RequestPersistentStorage {#Provider.RequestPersistentStorage}
+
 
 
 #### Request {#Provider.RequestPersistentStorage_Request}

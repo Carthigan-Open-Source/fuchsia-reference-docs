@@ -8,6 +8,7 @@
 countries, regions, etc. This specifically excludes protocols and types
 related to latitude and longitude.</p>
 
+
 ## **PROTOCOLS**
 
 ## RegulatoryRegionConfigurator {#RegulatoryRegionConfigurator}
@@ -17,6 +18,7 @@ related to latitude and longitude.</p>
 inform Location Services of the inputs that should be used to
 determine the regulatory region whose rules should govern the
 operation of radios on the system.</p>
+
 
 ### SetRegion {#RegulatoryRegionConfigurator.SetRegion}
 
@@ -44,6 +46,7 @@ service2.SetRegion(&quot;BB&quot;);
 <li>request <code>region</code> the current regulatory region.</li>
 </ul>
 
+
 #### Request {#RegulatoryRegionConfigurator.SetRegion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -62,6 +65,7 @@ service2.SetRegion(&quot;BB&quot;);
 <p>The RegulatoryRegionWatcher protocol provides the mechanism for
 radio subsystems to learn the currently applicable regulatory
 region, and to be notified when that value changes.</p>
+
 
 ### GetRegionUpdate {#RegulatoryRegionWatcher.GetRegionUpdate}
 
@@ -89,6 +93,7 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
 <ul>
 <li>response <code>new_region</code> the current regulatory region.</li>
 </ul>
+
 
 #### Request {#RegulatoryRegionWatcher.GetRegionUpdate_Request}
 <table>
@@ -134,6 +139,7 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
 <li>response <code>new_region</code> the current regulatory region.</li>
 </ul>
 
+
 #### Request {#RegulatoryRegionWatcher.GetUpdate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -176,6 +182,7 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
             <td><p>Represents a regulatory region. These values should generally be chosen
 from <a href="https://en.wikipedia.org/wiki/ISO_3166-2">ISO 3166-2</a> codes. However,
 some radios may support extensions beyond the set of ISO 3166-2 codes.</p>
+
 </td>
         </tr></table>
 

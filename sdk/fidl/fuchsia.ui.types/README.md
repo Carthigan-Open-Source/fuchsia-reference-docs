@@ -7,6 +7,7 @@
 
 
 
+
 ## **STRUCTS**
 
 ### ColorRgb  {#ColorRgb data-text="ColorRgb"}
@@ -16,27 +17,31 @@
 between 0.0 and 1.0.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorRgb.red">
             <td><code>red</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ColorRgb.green">
             <td><code>green</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ColorRgb.blue">
             <td><code>blue</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -49,34 +54,39 @@ or not the floats have been premultiplied by alpha. Range per channel is
 usually between 0.0 and 1.0.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorRgba.red">
             <td><code>red</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ColorRgba.green">
             <td><code>green</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ColorRgba.blue">
             <td><code>blue</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ColorRgba.alpha">
             <td><code>alpha</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>

@@ -5,6 +5,7 @@
 # fuchsia.hardware.camera.sensor
 
 
+
 ## **PROTOCOLS**
 
 ## CameraSensor2 {#CameraSensor2}
@@ -23,9 +24,11 @@ ZX_ERR_OUT_OF_RANGE        - Args fall outside of min/max constraints.
 ZX_ERR_BUFFER_TOO_SMALL    - Buffer provided cannot hold all required data.
 ZX_ERR_IO_NOT_PRESENT      - There is no sensor device present or bound.</p>
 
+
 ### DeInit {#CameraSensor2.DeInit}
 
 <p>De-Initializes the sensor.</p>
+
 
 #### Request {#CameraSensor2.DeInit_Request}
 <table>
@@ -41,6 +44,7 @@ ZX_ERR_IO_NOT_PRESENT      - There is no sensor device present or bound.</p>
 ### GetAnalogGain {#CameraSensor2.GetAnalogGain}
 
 <p>Retrieve analog gain value.</p>
+
 
 #### Request {#CameraSensor2.GetAnalogGain_Request}
 <table>
@@ -67,6 +71,7 @@ ZX_ERR_IO_NOT_PRESENT      - There is no sensor device present or bound.</p>
 
 <p>Retrieve a vector of available modes.</p>
 
+
 #### Request {#CameraSensor2.GetAvailableModes_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -91,6 +96,7 @@ ZX_ERR_IO_NOT_PRESENT      - There is no sensor device present or bound.</p>
 ### GetDigitalGain {#CameraSensor2.GetDigitalGain}
 
 <p>Retrieve digital gain value.</p>
+
 
 #### Request {#CameraSensor2.GetDigitalGain_Request}
 <table>
@@ -118,6 +124,7 @@ ZX_ERR_IO_NOT_PRESENT      - There is no sensor device present or bound.</p>
 <p>This subset of the API provides implementers with the flexibility to provide custom
 endpoints for elements not otherwise included.
 Retrieves the specified element. The caller must reference the implementer's ID list.</p>
+
 
 #### Request {#CameraSensor2.GetExtensionValue_Request}
 <table>
@@ -149,6 +156,7 @@ Retrieves the specified element. The caller must reference the implementer's ID 
 
 <p>Retrieve integration time value.</p>
 
+
 #### Request {#CameraSensor2.GetIntegrationTime_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -174,6 +182,7 @@ Retrieves the specified element. The caller must reference the implementer's ID 
 
 <p>Retrieve the specified amount of OTP data at the offset and write them to
 the provided vmo.</p>
+
 
 #### Request {#CameraSensor2.GetOtpData_Request}
 <table>
@@ -210,6 +219,7 @@ the provided vmo.</p>
 
 <p>Retrieve the total size of the data stored in the OTP module.</p>
 
+
 #### Request {#CameraSensor2.GetOtpSize_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -234,6 +244,7 @@ the provided vmo.</p>
 ### GetSensorId {#CameraSensor2.GetSensorId}
 
 <p>Retrieves the sensor's ID.</p>
+
 
 #### Request {#CameraSensor2.GetSensorId_Request}
 <table>
@@ -260,6 +271,7 @@ the provided vmo.</p>
 
 <p>Retrieves the test cursor data being used.</p>
 
+
 #### Request {#CameraSensor2.GetTestCursorData_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -284,6 +296,7 @@ the provided vmo.</p>
 ### GetTestPatternData {#CameraSensor2.GetTestPatternData}
 
 <p>Retrieves the test pattern data being used.</p>
+
 
 #### Request {#CameraSensor2.GetTestPatternData_Request}
 <table>
@@ -317,6 +330,7 @@ the provided vmo.</p>
 5-255        - Reserved
 256-65535    – Manufacturer specific</p>
 
+
 #### Request {#CameraSensor2.GetTestPatternMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -342,6 +356,7 @@ the provided vmo.</p>
 
 <p>Initializes the sensor.</p>
 
+
 #### Request {#CameraSensor2.Init_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -361,6 +376,7 @@ the provided vmo.</p>
 ### SetAnalogGain {#CameraSensor2.SetAnalogGain}
 
 <p>Changes analog gain value.</p>
+
 
 #### Request {#CameraSensor2.SetAnalogGain_Request}
 <table>
@@ -391,6 +407,7 @@ the provided vmo.</p>
 ### SetDigitalGain {#CameraSensor2.SetDigitalGain}
 
 <p>Changes digital gain value.</p>
+
 
 #### Request {#CameraSensor2.SetDigitalGain_Request}
 <table>
@@ -423,6 +440,7 @@ the provided vmo.</p>
 <p>This subset of the API provides implementers with the flexibility to provide custom
 endpoints for elements not otherwise included.
 Changes the specified element. The caller must reference the implementer's ID list.</p>
+
 
 #### Request {#CameraSensor2.SetExtensionValue_Request}
 <table>
@@ -459,6 +477,7 @@ Changes the specified element. The caller must reference the implementer's ID li
 
 <p>Changes Integration Time.</p>
 
+
 #### Request {#CameraSensor2.SetIntegrationTime_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -489,6 +508,7 @@ Changes the specified element. The caller must reference the implementer's ID li
 
 <p>Use a specific mode for the initialization sequence.</p>
 
+
 #### Request {#CameraSensor2.SetMode_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -513,6 +533,7 @@ Changes the specified element. The caller must reference the implementer's ID li
 ### SetTestCursorData {#CameraSensor2.SetTestCursorData}
 
 <p>Changes the sensor's cursor-related parameters.</p>
+
 
 #### Request {#CameraSensor2.SetTestCursorData_Request}
 <table>
@@ -539,6 +560,7 @@ Changes the specified element. The caller must reference the implementer's ID li
 
 <p>Changes data used by the test pattern. Only used by certain modes.</p>
 
+
 #### Request {#CameraSensor2.SetTestPatternData_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -563,6 +585,7 @@ Changes the specified element. The caller must reference the implementer's ID li
 ### SetTestPatternMode {#CameraSensor2.SetTestPatternMode}
 
 <p>Changes the sensor's test pattern mode.</p>
+
 
 #### Request {#CameraSensor2.SetTestPatternMode_Request}
 <table>
@@ -590,6 +613,7 @@ Changes the specified element. The caller must reference the implementer's ID li
 <p>Start streaming.
 Is safe to call this if streaming is already started.</p>
 
+
 #### Request {#CameraSensor2.StartStreaming_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -611,6 +635,7 @@ Is safe to call this if streaming is already started.</p>
 <p>Stop streaming.
 It is safe to call this if streaming is already stopped.</p>
 
+
 #### Request {#CameraSensor2.StopStreaming_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -625,6 +650,7 @@ It is safe to call this if streaming is already stopped.</p>
 ### Update {#CameraSensor2.Update}
 
 <p>Update the sensor with new parameters.</p>
+
 
 #### Request {#CameraSensor2.Update_Request}
 <table>
@@ -652,20 +678,23 @@ It is safe to call this if streaming is already stopped.</p>
 <p>This structure maps the sensor's frame rates to coarse max integration time.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameRateInfo.frame_rate">
             <td><code>frame_rate</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.camera/'>fuchsia.hardware.camera</a>/<a class='link' href='../fuchsia.hardware.camera/#FrameRate'>FrameRate</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="FrameRateInfo.max_coarse_integration_time">
             <td><code>max_coarse_integration_time</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -677,6 +706,7 @@ It is safe to call this if streaming is already stopped.</p>
 This structure keeps all necessary information about a mode.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OperatingMode.idx">
             <td><code>idx</code></td>
@@ -684,6 +714,7 @@ This structure keeps all necessary information about a mode.</p>
                 <code>uint8</code>
             </td>
             <td><p>This mode's index.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="OperatingMode.identifier">
@@ -692,6 +723,7 @@ This structure keeps all necessary information about a mode.</p>
                 <code>string</code>
             </td>
             <td><p>This mode's identifying string.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="OperatingMode.fps">
@@ -700,6 +732,7 @@ This structure keeps all necessary information about a mode.</p>
                 <code>uint32</code>
             </td>
             <td><p>Maximum frames per second.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="OperatingMode.resolution_in">
@@ -708,6 +741,7 @@ This structure keeps all necessary information about a mode.</p>
                 <code><a class='link' href='../fuchsia.hardware.camera/'>fuchsia.hardware.camera</a>/<a class='link' href='../fuchsia.hardware.camera/#Dimensions'>Dimensions</a></code>
             </td>
             <td><p>Input resolution, where |x| is pixel width and |y| is pixel height.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="OperatingMode.resolution_out">
@@ -716,6 +750,7 @@ This structure keeps all necessary information about a mode.</p>
                 <code><a class='link' href='../fuchsia.hardware.camera/'>fuchsia.hardware.camera</a>/<a class='link' href='../fuchsia.hardware.camera/#Dimensions'>Dimensions</a></code>
             </td>
             <td><p>Output resolution, where |x| is pixel width and |y| is pixel height.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="OperatingMode.exposures">
@@ -724,6 +759,7 @@ This structure keeps all necessary information about a mode.</p>
                 <code>uint8</code>
             </td>
             <td><p>How many exposures this mode supports.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="OperatingMode.dr_mode">
@@ -732,6 +768,7 @@ This structure keeps all necessary information about a mode.</p>
                 <code><a class='link' href='#DynamicRangeMode'>DynamicRangeMode</a></code>
             </td>
             <td><p>A mode that reflects what dynamic range technique is being used.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="OperatingMode.pixel_type">
@@ -740,6 +777,7 @@ This structure keeps all necessary information about a mode.</p>
                 <code><a class='link' href='#PixelType'>PixelType</a></code>
             </td>
             <td><p>The pixel type (e.g. whether the output is in RAW8, RAW10, etc. format).</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="OperatingMode.lanes">
@@ -748,6 +786,7 @@ This structure keeps all necessary information about a mode.</p>
                 <code>uint8</code>
             </td>
             <td><p>Lane count.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="OperatingMode.mbps">
@@ -756,6 +795,7 @@ This structure keeps all necessary information about a mode.</p>
                 <code>uint32</code>
             </td>
             <td><p>MBps per lane.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="OperatingMode.line_time">
@@ -764,6 +804,7 @@ This structure keeps all necessary information about a mode.</p>
                 <code>float32</code>
             </td>
             <td><p>Line time.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="OperatingMode.frame_time">
@@ -772,6 +813,7 @@ This structure keeps all necessary information about a mode.</p>
                 <code>float32</code>
             </td>
             <td><p>Frame time.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="OperatingMode.readout">
@@ -781,6 +823,7 @@ This structure keeps all necessary information about a mode.</p>
             </td>
             <td><p>A structure containing information on binning, skipping, and scaling
 operations carried out on frame data.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -791,6 +834,7 @@ operations carried out on frame data.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReadoutConfig.sampling_x">
             <td><code>sampling_x</code></td>
@@ -798,6 +842,7 @@ operations carried out on frame data.</p>
                 <code><a class='link' href='#SamplingParams'>SamplingParams</a></code>
             </td>
             <td><p>Describes sampling parameters for the x plane.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ReadoutConfig.sampling_y">
@@ -806,6 +851,7 @@ operations carried out on frame data.</p>
                 <code><a class='link' href='#SamplingParams'>SamplingParams</a></code>
             </td>
             <td><p>Describes sampling parameters for the y plane.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ReadoutConfig.scaler_crop">
@@ -814,6 +860,7 @@ operations carried out on frame data.</p>
                 <code><a class='link' href='../fuchsia.hardware.camera/'>fuchsia.hardware.camera</a>/<a class='link' href='../fuchsia.hardware.camera/#Rect'>Rect</a></code>
             </td>
             <td><p>The x and y offset as well as the width and height for cropping.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -824,27 +871,31 @@ operations carried out on frame data.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SamplingParams.mode">
             <td><code>mode</code></td>
             <td>
                 <code><a class='link' href='#BinningMode'>BinningMode</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SamplingParams.bin_amount">
             <td><code>bin_amount</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SamplingParams.skip_amount">
             <td><code>skip_amount</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -860,19 +911,23 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BinningMode.NONE">
             <td><code>NONE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="BinningMode.ADDITIVE">
             <td><code>ADDITIVE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="BinningMode.AVERAGE">
             <td><code>AVERAGE</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### DynamicRangeMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DynamicRangeMode}
@@ -882,15 +937,18 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DynamicRangeMode.LINEAR">
             <td><code>LINEAR</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="DynamicRangeMode.WIDE">
             <td><code>WIDE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### PixelType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PixelType}
@@ -900,19 +958,23 @@ Type: <code>uint8</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PixelType.RAW8">
             <td><code>RAW8</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PixelType.RAW10">
             <td><code>RAW10</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PixelType.RAW12">
             <td><code>RAW12</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -926,43 +988,50 @@ Type: <code>uint8</code>
 
 <p>A type used to distinguish extension parameters.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ExtensionValueDataType.int_value">
             <td><code>int_value</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExtensionValueDataType.uint_value">
             <td><code>uint_value</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExtensionValueDataType.byte_array_value">
             <td><code>byte_array_value</code></td>
             <td>
                 <code>uint8[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExtensionValueDataType.dimension_value">
             <td><code>dimension_value</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.camera/'>fuchsia.hardware.camera</a>/<a class='link' href='../fuchsia.hardware.camera/#Dimensions'>Dimensions</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExtensionValueDataType.constraints_value">
             <td><code>constraints_value</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.camera/'>fuchsia.hardware.camera</a>/<a class='link' href='../fuchsia.hardware.camera/#MinMaxConstraints'>MinMaxConstraints</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExtensionValueDataType.frame_rate_info_value">
             <td><code>frame_rate_info_value</code></td>
             <td>
                 <code>[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -978,7 +1047,8 @@ Type: <code>uint8</code>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

@@ -5,15 +5,18 @@
 # fuchsia.hardware.thermal
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
 *Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=103)*
 
 
+
 ### GetDeviceInfo {#Device.GetDeviceInfo}
 
 <p>Get information about the device's thermal capabilities and trip points.</p>
+
 
 #### Request {#Device.GetDeviceInfo_Request}
 <table>
@@ -40,6 +43,7 @@
 
 <p>Get the device's operating points.
 TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same information.</p>
+
 
 #### Request {#Device.GetDvfsInfo_Request}
 <table>
@@ -71,6 +75,7 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
 
 <p>Get the current operating point index.</p>
 
+
 #### Request {#Device.GetDvfsOperatingPoint_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -101,6 +106,7 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
 
 <p>Get the current fan level.</p>
 
+
 #### Request {#Device.GetFanLevel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -125,6 +131,7 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
 ### GetInfo {#Device.GetInfo}
 
 <p>Get information about the device's current state.</p>
+
 
 #### Request {#Device.GetInfo_Request}
 <table>
@@ -152,6 +159,7 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
 <p>Get an event to get trip point notifications on. <code>ZX_USER_SIGNAL_</code>0 is changed when either
 trip point is reached. It is deasserted when the state is read via GetInfo.</p>
 
+
 #### Request {#Device.GetStateChangeEvent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -176,6 +184,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
 ### GetStateChangePort {#Device.GetStateChangePort}
 
 <p>Get a port to get trip point notification packets.</p>
+
 
 #### Request {#Device.GetStateChangePort_Request}
 <table>
@@ -202,6 +211,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
 
 <p>Get the current temperature in degrees Celsius.</p>
 
+
 #### Request {#Device.GetTemperatureCelsius_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -226,6 +236,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
 ### SetDvfsOperatingPoint {#Device.SetDvfsOperatingPoint}
 
 <p>Set the operating point index.</p>
+
 
 #### Request {#Device.SetDvfsOperatingPoint_Request}
 <table>
@@ -257,6 +268,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
 
 <p>Set the fan level.</p>
 
+
 #### Request {#Device.SetFanLevel_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -282,6 +294,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
 
 <p>Sets a trip point in degrees Celsius. When the sensor reaches the trip point temperature the
 device will notify on an event.</p>
+
 
 #### Request {#Device.SetTripCelsius_Request}
 <table>
@@ -315,10 +328,12 @@ device will notify on an event.</p>
 <p>This is somewhat of a dummy protocol that's only useful for
 connecting to the thermal driver's FIDL interface via Banjo.</p>
 
+
 ### Connect {#Thermal.Connect}
 
 <p>Pass a channel handle to the thermal driver to connect to its
 FIDL interface.</p>
+
 
 #### Request {#Thermal.Connect_Request}
 <table>
@@ -351,6 +366,7 @@ FIDL interface.</p>
 <p>scpi_opp_t is typedef'd to this.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OperatingPoint.opp">
             <td><code>opp</code></td>
@@ -358,6 +374,7 @@ FIDL interface.</p>
                 <code>[16]</code>
             </td>
             <td><p>The device's operating points.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="OperatingPoint.latency">
@@ -366,6 +383,7 @@ FIDL interface.</p>
                 <code>uint32</code>
             </td>
             <td><p>In microseconds.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="OperatingPoint.count">
@@ -374,6 +392,7 @@ FIDL interface.</p>
                 <code>uint32</code>
             </td>
             <td><p>The number of operating points in opp.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -385,6 +404,7 @@ FIDL interface.</p>
 <p>scpi_opp_entry_t is typedef'd to this.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OperatingPointEntry.freq_hz">
             <td><code>freq_hz</code></td>
@@ -392,6 +412,7 @@ FIDL interface.</p>
                 <code>uint32</code>
             </td>
             <td><p>The operating point frequency in Hz.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="OperatingPointEntry.volt_uv">
@@ -400,6 +421,7 @@ FIDL interface.</p>
                 <code>uint32</code>
             </td>
             <td><p>The operating point voltage in microvolts.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -410,6 +432,7 @@ FIDL interface.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThermalDeviceInfo.active_cooling">
             <td><code>active_cooling</code></td>
@@ -417,6 +440,7 @@ FIDL interface.</p>
                 <code>bool</code>
             </td>
             <td><p>Active cooling support.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ThermalDeviceInfo.passive_cooling">
@@ -425,6 +449,7 @@ FIDL interface.</p>
                 <code>bool</code>
             </td>
             <td><p>Passive cooling support.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ThermalDeviceInfo.gpu_throttling">
@@ -433,6 +458,7 @@ FIDL interface.</p>
                 <code>bool</code>
             </td>
             <td><p>GPU throttling support.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ThermalDeviceInfo.num_trip_points">
@@ -441,6 +467,7 @@ FIDL interface.</p>
                 <code>uint32</code>
             </td>
             <td><p>Number of trip points.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ThermalDeviceInfo.big_little">
@@ -449,6 +476,7 @@ FIDL interface.</p>
                 <code>bool</code>
             </td>
             <td><p>Big-little architecture.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ThermalDeviceInfo.critical_temp_celsius">
@@ -457,6 +485,7 @@ FIDL interface.</p>
                 <code>float32</code>
             </td>
             <td><p>Critical temperature in degrees Celsius.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ThermalDeviceInfo.trip_point_info">
@@ -465,6 +494,7 @@ FIDL interface.</p>
                 <code>[16]</code>
             </td>
             <td><p>Trip point information.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ThermalDeviceInfo.opps">
@@ -473,6 +503,7 @@ FIDL interface.</p>
                 <code>[2]</code>
             </td>
             <td><p>Operating point information.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -484,6 +515,7 @@ FIDL interface.</p>
 <p>Temperature units are degrees Celsius.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThermalInfo.state">
             <td><code>state</code></td>
@@ -491,6 +523,7 @@ FIDL interface.</p>
                 <code>uint32</code>
             </td>
             <td><p>State is a bitmask of <code>THERMAL_STATE_</code>* values.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ThermalInfo.passive_temp_celsius">
@@ -499,6 +532,7 @@ FIDL interface.</p>
                 <code>float32</code>
             </td>
             <td><p>The sensor temperature at which the system should activate passive cooling policy.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ThermalInfo.critical_temp_celsius">
@@ -507,6 +541,7 @@ FIDL interface.</p>
                 <code>float32</code>
             </td>
             <td><p>The sensor temperature at which the system should perform critical shutdown.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ThermalInfo.max_trip_count">
@@ -515,6 +550,7 @@ FIDL interface.</p>
                 <code>uint32</code>
             </td>
             <td><p>The number of trip points supported.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ThermalInfo.active_trip">
@@ -523,6 +559,7 @@ FIDL interface.</p>
                 <code>float32[16]</code>
             </td>
             <td><p>The currently active trip point.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -534,6 +571,7 @@ FIDL interface.</p>
 <p>Temperature units are degrees Celsius.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThermalTemperatureInfo.up_temp_celsius">
             <td><code>up_temp_celsius</code></td>
@@ -541,6 +579,7 @@ FIDL interface.</p>
                 <code>float32</code>
             </td>
             <td><p>The temperature must rise to up_temp to get to this trip point.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ThermalTemperatureInfo.down_temp_celsius">
@@ -549,6 +588,7 @@ FIDL interface.</p>
                 <code>float32</code>
             </td>
             <td><p>The temperature must fall to down_temp to get to this trip point.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ThermalTemperatureInfo.fan_level">
@@ -557,6 +597,7 @@ FIDL interface.</p>
                 <code>uint32</code>
             </td>
             <td><p>The fan level for this trip point.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ThermalTemperatureInfo.big_cluster_dvfs_opp">
@@ -565,6 +606,7 @@ FIDL interface.</p>
                 <code>uint16</code>
             </td>
             <td><p>The operating point index of the big cluster.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ThermalTemperatureInfo.little_cluster_dvfs_opp">
@@ -573,6 +615,7 @@ FIDL interface.</p>
                 <code>uint16</code>
             </td>
             <td><p>The operating point index of the little cluster.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ThermalTemperatureInfo.gpu_clk_freq_source">
@@ -581,6 +624,7 @@ FIDL interface.</p>
                 <code>uint32</code>
             </td>
             <td><p>The GPU clock source index.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -599,15 +643,18 @@ Type: <code>uint32</code>
 Other devices use <code>BIG_CLUSTER_POWER_DOMAIN</code> for getting/setting the operating point.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PowerDomain.BIG_CLUSTER_POWER_DOMAIN">
             <td><code>BIG_CLUSTER_POWER_DOMAIN</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PowerDomain.LITTLE_CLUSTER_POWER_DOMAIN">
             <td><code>LITTLE_CLUSTER_POWER_DOMAIN</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -629,6 +676,7 @@ Other devices use <code>BIG_CLUSTER_POWER_DOMAIN</code> for getting/setting the 
                 <td><code>uint32</code></td>
             <td><p>The maximum number of DVFS domains a device can support (one for each cluster in a big-little
 architecture).</p>
+
 </td>
         </tr>
     <tr id="MAX_DVFS_OPPS">
@@ -638,6 +686,7 @@ architecture).</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of operating points that can be used.</p>
+
 </td>
         </tr>
     <tr id="MAX_TRIP_POINTS">
@@ -647,6 +696,7 @@ architecture).</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of trip points that can be used.</p>
+
 </td>
         </tr>
     <tr id="THERMAL_STATE_NORMAL">
@@ -656,6 +706,7 @@ architecture).</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Bitmask values for ThermalInfo.state.</p>
+
 </td>
         </tr>
     <tr id="THERMAL_STATE_TRIP_VIOLATION">
@@ -664,7 +715,8 @@ architecture).</p>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

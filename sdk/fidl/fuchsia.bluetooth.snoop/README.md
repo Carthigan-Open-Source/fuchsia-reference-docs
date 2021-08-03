@@ -5,6 +5,7 @@
 # fuchsia.bluetooth.snoop
 
 
+
 ## **PROTOCOLS**
 
 ## Snoop {#Snoop}
@@ -14,10 +15,12 @@
 Packets are received by the client as datagrams through the fidl channel as <code>OnPacket</code>
 events.</p>
 
+
 ### OnPacket {#Snoop.OnPacket}
 
 <p>An event containing a packet that the client has registered interest in receiving and the
 <code>host_device</code> which generated the packet.</p>
+
 
 
 
@@ -49,6 +52,7 @@ If <code>host_device</code> is absent, the client is sent events from all host d
 <code>Start</code> can only be called once per connection. After the first request, subsequent requests
 always return an error.
 <code>host_device</code> values that are not recognized by the server return an error.</p>
+
 
 #### Request {#Snoop.Start_Request}
 <table>
@@ -85,6 +89,7 @@ always return an error.
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SnoopPacket.is_received">
             <td><code>is_received</code></td>
@@ -92,6 +97,7 @@ always return an error.
                 <code>bool</code>
             </td>
             <td><p>true if this packet is sent from the controller to the host.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SnoopPacket.type">
@@ -99,7 +105,8 @@ always return an error.
             <td>
                 <code><a class='link' href='#PacketType'>PacketType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="SnoopPacket.timestamp">
             <td><code>timestamp</code></td>
@@ -108,6 +115,7 @@ always return an error.
             </td>
             <td><p>Timestamp that the bt-snoop service received the packet from a snoop channel as measured
 by the host system.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SnoopPacket.original_len">
@@ -116,6 +124,7 @@ by the host system.</p>
                 <code>uint32</code>
             </td>
             <td><p>Original length of the packet before truncation.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="SnoopPacket.payload">
@@ -124,6 +133,7 @@ by the host system.</p>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td><p>Payload sent over the HCI.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -133,6 +143,7 @@ by the host system.</p>
 *Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl;l=10)*
 
 <p>Timestamp represents the number of seconds and nanoseconds since the Unix epoch.</p>
+
 
 
 <table>
@@ -146,6 +157,7 @@ seconds elapsed since the epoch is defined by the value of <code>seconds</code> 
 <code>subsec_nanos</code> / 10^9 - the value of <code>seconds</code> alone may not be sufficient.</p>
 <p>It is invalid for the carry from <code>subsec_nanos</code> to overflow the <code>seconds</code> field.
 A client or server should reject such data as malformed.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="Timestamp.seconds">
@@ -153,7 +165,8 @@ A client or server should reject such data as malformed.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -170,21 +183,25 @@ Type: <code>uint32</code>
 <p>Messages coming through the Host Controller Interface can be one of three types.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PacketType.CMD">
             <td><code>CMD</code></td>
             <td><code>0</code></td>
             <td><p>Command sent from the host to the controller.</p>
+
 </td>
         </tr><tr id="PacketType.EVENT">
             <td><code>EVENT</code></td>
             <td><code>1</code></td>
             <td><p>Event sent from the controller to the host.</p>
+
 </td>
         </tr><tr id="PacketType.DATA">
             <td><code>DATA</code></td>
             <td><code>2</code></td>
             <td><p>Data sent from the controller to the host.</p>
+
 </td>
         </tr></table>
 

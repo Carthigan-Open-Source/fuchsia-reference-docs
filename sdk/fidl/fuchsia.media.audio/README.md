@@ -5,10 +5,12 @@
 # fuchsia.media.audio
 
 
+
 ## **PROTOCOLS**
 
 ## EffectsController {#EffectsController}
 *Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=14)*
+
 
 
 ### UpdateEffect {#EffectsController.UpdateEffect}
@@ -27,6 +29,7 @@ effect named <code>effect_name</code>.</p>
 <code>effect_name</code> was found, but the <code>config</code> message was rejected.</p>
 <p>Returns <code>UpdateEffectError.NOT_FOUND</code> if no effect with name <code>effect_name</code>
 could be located.</p>
+
 
 #### Request {#EffectsController.UpdateEffect_Request}
 <table>
@@ -62,9 +65,11 @@ a tear-off of other interfaces. For example, <code>fuchsia.media.audio.Renderer<
 has a <code>BindGainControl</code> method that binds to a gain control that controls
 gain for the renderer.</p>
 
+
 ### OnGainMuteChanged {#GainControl.OnGainMuteChanged}
 
 <p>Notifies the client of changes in the current gain/mute values.</p>
+
 
 
 
@@ -86,6 +91,7 @@ gain for the renderer.</p>
 ### SetGain {#GainControl.SetGain}
 
 <p>Sets the gain in decibels.</p>
+
 
 #### Request {#GainControl.SetGain_Request}
 <table>
@@ -133,6 +139,7 @@ Time 8: Ramp 3 replaces Ramp 2 and starts from current scale
 (approx 0.5).
 Time 9: Ramp 3 completes; current scale value is now 0.0 (<code>MUTED_GAIN_DB</code>).</p>
 
+
 #### Request {#GainControl.SetGainWithRamp_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -160,6 +167,7 @@ Time 9: Ramp 3 completes; current scale value is now 0.0 (<code>MUTED_GAIN_DB</c
 <p>Sets the mute value. Ramping and mute are fully independent, although
 they both affect the scaling that is applied.</p>
 
+
 #### Request {#GainControl.SetMute_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -177,9 +185,11 @@ they both affect the scaling that is applied.</p>
 
 <p>A protocol for controlling volume.</p>
 
+
 ### OnVolumeMuteChanged {#VolumeControl.OnVolumeMuteChanged}
 
 <p>Emitted when the volume or mute state of the audio element changes.</p>
+
 
 
 
@@ -205,6 +215,7 @@ as setting volume to 0.0; volume will persist for the duration of
 a mute. If volume was 0.5 before mute, volume will resume at 0.5
 following unmute.</p>
 
+
 #### Request {#VolumeControl.SetMute_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -222,6 +233,7 @@ following unmute.</p>
 <p>Sets the volume of the audio element to the given value in
 [0.0, 1.0]. If the value is provided is outside of [0.0, 1.0],
 the value is clamped before application.</p>
+
 
 #### Request {#VolumeControl.SetVolume_Request}
 <table>
@@ -244,6 +256,7 @@ the value is clamped before application.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -260,11 +273,13 @@ Type: <code>uint16</code>
 <p>Enumerates gain control ramp types.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RampType.SCALE_LINEAR">
             <td><code>SCALE_LINEAR</code></td>
             <td><code>1</code></td>
             <td><p>Amplitude scale changes at a fixed rate across the ramp duration.</p>
+
 </td>
         </tr></table>
 
@@ -275,15 +290,18 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UpdateEffectError.INVALID_CONFIG">
             <td><code>INVALID_CONFIG</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="UpdateEffectError.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -296,19 +314,22 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=35)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EffectsController_UpdateEffect_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EffectsController_UpdateEffect_Response'>EffectsController_UpdateEffect_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="EffectsController_UpdateEffect_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#UpdateEffectError'>UpdateEffectError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -324,7 +345,8 @@ Type: <code>uint32</code>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_GAIN_DB">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/gain_control.fidl;l=88">MAX_GAIN_DB</a></td>
@@ -333,6 +355,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>float32</code></td>
             <td><p>Maximum permitted gain value.</p>
+
 </td>
         </tr>
     <tr id="MAX_VOLUME">
@@ -342,6 +365,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>float32</code></td>
             <td><p>The volume value representing the maximum loudness.</p>
+
 </td>
         </tr>
     <tr id="MIN_VOLUME">
@@ -351,6 +375,7 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>float32</code></td>
             <td><p>The volume value representing silence.</p>
+
 </td>
         </tr>
     <tr id="MUTED_GAIN_DB">
@@ -361,6 +386,7 @@ Type: <code>uint32</code>
                 <td><code>float32</code></td>
             <td><p>Gain value producing silence. Gain values less than this value are permitted,
 but produce the same effect as this value.</p>
+
 </td>
         </tr>
     

@@ -5,6 +5,7 @@
 # fuchsia.exception
 
 
+
 ## **PROTOCOLS**
 
 ## Handler {#Handler}
@@ -12,6 +13,7 @@
 
 <p>Protocol meant for clients interested in handling exceptions for a
 particular service.</p>
+
 
 ### OnException {#Handler.OnException}
 
@@ -23,6 +25,7 @@ channel.</p>
 lifetime. See exception zircon docs for more information.</p>
 <p><code>info</code> represents basic exception information as provided by the
 exception channel.</p>
+
 
 #### Request {#Handler.OnException_Request}
 <table>
@@ -57,6 +60,7 @@ limbo, meaning that the system is now ready to capture crashing processes.
 As the debugger got a notification that the limbo is now active, it can
 correctly handle newly excepted processes and do its normal workflow.</p>
 
+
 ### AppendFilters {#ProcessLimbo.AppendFilters}
 
 <p>Adds filters to the limbo. Filters determine what processes the limbo
@@ -76,6 +80,7 @@ is returned.</p>
 on an exception, but rather which future processes that will remain in
 the limbo.</p>
 <p>Returns ZX_ERR_UNAVAILABLE if limbo is not active.</p>
+
 
 #### Request {#ProcessLimbo.AppendFilters_Request}
 <table>
@@ -103,6 +108,7 @@ the limbo.</p>
 <p>Returns filters that are currently active within the limbo. If the limbo
 is inactive, it will return an empty vector.</p>
 
+
 #### Request {#ProcessLimbo.GetFilters_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -124,6 +130,7 @@ is inactive, it will return an empty vector.</p>
 <p>Removes the process from limbo, releasing the exception. This will make
 it &quot;bubble up&quot; beyond the scope of of this limbo, making it
 unretrievable in the future from here.</p>
+
 
 #### Request {#ProcessLimbo.ReleaseProcess_Request}
 <table>
@@ -151,6 +158,7 @@ unretrievable in the future from here.</p>
 <p>Removes filters to the limbo. Any filters that are not currently present
 on the limbo will be ignored.</p>
 <p>Returns ZX_ERR_UNAVAILABLE if limbo is not active.</p>
+
 
 #### Request {#ProcessLimbo.RemoveFilters_Request}
 <table>
@@ -182,6 +190,7 @@ list of available exceptions.</p>
 <p>Returns ZX_ERR_NOT_FOUND if the process is not waiting on an exception.
 Returns ZX_ERR_UNAVAILABLE if limbo is not active.</p>
 
+
 #### Request {#ProcessLimbo.RetrieveException_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -212,6 +221,7 @@ a notification. This includes the caller of <code>SetActive</code>.</p>
 meaning that any waiting processes will be freed upon deactivating the
 limbo.</p>
 
+
 #### Request {#ProcessLimbo.SetActive_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -234,6 +244,7 @@ limbo.</p>
 using a Hanging Get pattern. An active limbo could be empty (not have
 any processes waiting on an exception).
 When a limbo is inactive, there will not be any processes waiting on it.</p>
+
 
 #### Request {#ProcessLimbo.WatchActive_Request}
 <table>
@@ -265,6 +276,7 @@ becomes inactive.</p>
 <p>NOTE: The <code>process</code> and <code>thread</code> handle will only have the ZX_RIGHT_READ
 right, so no modification will be able to be done on them.</p>
 
+
 #### Request {#ProcessLimbo.WatchProcessesWaitingOnException_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -292,33 +304,38 @@ right, so no modification will be able to be done on them.</p>
 Maps to <code>zx_exception_info_t</code>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExceptionInfo.process_koid">
             <td><code>process_koid</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ExceptionInfo.thread_koid">
             <td><code>thread_koid</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="ExceptionInfo.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#ExceptionType'>ExceptionType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### ProcessLimbo_AppendFilters_Response  {#ProcessLimbo_AppendFilters_Response data-text="ProcessLimbo_AppendFilters_Response"}
 *Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=108)*
+
 
 
 
@@ -331,12 +348,14 @@ Maps to <code>zx_exception_info_t</code>.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### ProcessLimbo_RemoveFilters_Response  {#ProcessLimbo_RemoveFilters_Response data-text="ProcessLimbo_RemoveFilters_Response"}
 *Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=116)*
+
 
 
 
@@ -349,13 +368,15 @@ Maps to <code>zx_exception_info_t</code>.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProcessLimbo_RetrieveException_Response.process_exception">
             <td><code>process_exception</code></td>
             <td>
                 <code><a class='link' href='#ProcessException'>ProcessException</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -365,13 +386,15 @@ Maps to <code>zx_exception_info_t</code>.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProcessLimbo_WatchProcessesWaitingOnException_Response.exception_list">
             <td><code>exception_list</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ProcessExceptionMetadata'>ProcessExceptionMetadata</a>&gt;[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -391,47 +414,58 @@ If zircon/syscalls/exception.h changes, this needs to be updates as well to
 reflect that.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ExceptionType.GENERAL">
             <td><code>GENERAL</code></td>
             <td><code>8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExceptionType.FATAL_PAGE_FAULT">
             <td><code>FATAL_PAGE_FAULT</code></td>
             <td><code>264</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExceptionType.UNDEFINED_INSTRUCTION">
             <td><code>UNDEFINED_INSTRUCTION</code></td>
             <td><code>520</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExceptionType.SW_BREAKPOINT">
             <td><code>SW_BREAKPOINT</code></td>
             <td><code>776</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExceptionType.HW_BREAKPOINT">
             <td><code>HW_BREAKPOINT</code></td>
             <td><code>1032</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExceptionType.UNALIGNED_ACCESS">
             <td><code>UNALIGNED_ACCESS</code></td>
             <td><code>1288</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExceptionType.THREAD_STARTING">
             <td><code>THREAD_STARTING</code></td>
             <td><code>32776</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExceptionType.THREAD_EXITING">
             <td><code>THREAD_EXITING</code></td>
             <td><code>33032</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExceptionType.POLICY_ERROR">
             <td><code>POLICY_ERROR</code></td>
             <td><code>33288</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ExceptionType.PROCESS_STARTING">
             <td><code>PROCESS_STARTING</code></td>
             <td><code>33544</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -448,6 +482,7 @@ given by an exception channel.
 Both |process| and |thread| will be valid if present.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ProcessException.exception">
@@ -457,6 +492,7 @@ Both |process| and |thread| will be valid if present.</p>
                 <code>handle&lt;exception&gt;</code>
             </td>
             <td><p><code>exception</code> is guaranteed to be valid.</p>
+
 </td>
         </tr><tr id="ProcessException.info">
             <td>2</td>
@@ -464,7 +500,8 @@ Both |process| and |thread| will be valid if present.</p>
             <td>
                 <code><a class='link' href='#ExceptionInfo'>ExceptionInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ProcessException.process">
             <td>3</td>
             <td><code>process</code></td>
@@ -472,6 +509,7 @@ Both |process| and |thread| will be valid if present.</p>
                 <code>handle&lt;process&gt;</code>
             </td>
             <td><p>Both <code>process</code> and <code>thread</code> will be valid if present.</p>
+
 </td>
         </tr><tr id="ProcessException.thread">
             <td>4</td>
@@ -481,6 +519,7 @@ Both |process| and |thread| will be valid if present.</p>
             </td>
             <td><p>The thread that generated the exception.
 The process may have other threads that are not reflected here.</p>
+
 </td>
         </tr></table>
 
@@ -495,6 +534,7 @@ so no modification can be done to them.</p>
 <p>NOTE: Both <code>process</code> and <code>thread</code> will be valid if present.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ProcessExceptionMetadata.info">
@@ -503,7 +543,8 @@ so no modification can be done to them.</p>
             <td>
                 <code><a class='link' href='#ExceptionInfo'>ExceptionInfo</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ProcessExceptionMetadata.process">
             <td>2</td>
             <td><code>process</code></td>
@@ -511,6 +552,7 @@ so no modification can be done to them.</p>
                 <code>handle&lt;process&gt;</code>
             </td>
             <td><p>Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
+
 </td>
         </tr><tr id="ProcessExceptionMetadata.thread">
             <td>3</td>
@@ -521,6 +563,7 @@ so no modification can be done to them.</p>
             <td><p>The thread that generated the exception.
 The process may have other threads that are not reflected here.
 Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
+
 </td>
         </tr></table>
 
@@ -532,23 +575,27 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
 *Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=108)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ProcessLimbo_AppendFilters_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ProcessLimbo_AppendFilters_Response'>ProcessLimbo_AppendFilters_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ProcessLimbo_AppendFilters_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ProcessLimbo_ReleaseProcess_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ProcessLimbo_ReleaseProcess_Result data-text="ProcessLimbo_ReleaseProcess_Result"}
 *Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=82)*
+
 
 
 <table>
@@ -557,17 +604,20 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
             <td>
                 <code><a class='link' href='#ProcessLimbo_ReleaseProcess_Response'>ProcessLimbo_ReleaseProcess_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ProcessLimbo_ReleaseProcess_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ProcessLimbo_RemoveFilters_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ProcessLimbo_RemoveFilters_Result data-text="ProcessLimbo_RemoveFilters_Result"}
 *Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=116)*
+
 
 
 <table>
@@ -576,17 +626,20 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
             <td>
                 <code><a class='link' href='#ProcessLimbo_RemoveFilters_Response'>ProcessLimbo_RemoveFilters_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ProcessLimbo_RemoveFilters_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ProcessLimbo_RetrieveException_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProcessLimbo_RetrieveException_Result data-text="ProcessLimbo_RetrieveException_Result"}
 *Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=73)*
+
 
 
 <table>
@@ -595,17 +648,20 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
             <td>
                 <code><a class='link' href='#ProcessLimbo_RetrieveException_Response'>ProcessLimbo_RetrieveException_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ProcessLimbo_RetrieveException_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### ProcessLimbo_WatchProcessesWaitingOnException_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProcessLimbo_WatchProcessesWaitingOnException_Result data-text="ProcessLimbo_WatchProcessesWaitingOnException_Result"}
 *Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=59)*
+
 
 
 <table>
@@ -614,13 +670,15 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
             <td>
                 <code><a class='link' href='#ProcessLimbo_WatchProcessesWaitingOnException_Response'>ProcessLimbo_WatchProcessesWaitingOnException_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ProcessLimbo_WatchProcessesWaitingOnException_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -638,6 +696,7 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
                 <td><code>uint64</code></td>
             <td><p>The maximum amount of exceptions that will be listed at any given time by a
 call to <code>ListProcessesWaitingOnException</code>.</p>
+
 </td>
         </tr>
     <tr id="MAX_FILTERS_PER_CALL">
@@ -646,7 +705,8 @@ call to <code>ListProcessesWaitingOnException</code>.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_FILTER_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=12">MAX_FILTER_LENGTH</a></td>
@@ -654,7 +714,8 @@ call to <code>ListProcessesWaitingOnException</code>.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

@@ -5,6 +5,7 @@
 # fuchsia.modular.testing
 
 
+
 ## **PROTOCOLS**
 
 ## InterceptedComponent {#InterceptedComponent}
@@ -14,12 +15,14 @@
 Closing this connection causes the component to be killed, and is
 equivalent in behaviour to the <code>ComponentController</code> being closed.</p>
 
+
 ### Exit {#InterceptedComponent.Exit}
 
 <p>Signals that component has exit'd with the specified exit code. The
 values here are bubbled up to the
 <code>fuchsia.sys.ComponentController.OnTerminated</code> event. The <code>OnKill</code> event
 is sent, and this InterceptedComponent handle is closed.</p>
+
 
 #### Request {#InterceptedComponent.Exit_Request}
 <table>
@@ -42,6 +45,7 @@ is sent, and this InterceptedComponent handle is closed.</p>
 
 <p>The event is sent when the component is killed by the associated
 <code>fuchsia.sys.ComponentController</code>, or when <code>Exit()</code> is called.</p>
+
 
 
 
@@ -70,10 +74,12 @@ including the modular runtime running under it.</p>
 twice.</li>
 </ul>
 
+
 ### ConnectToEnvironmentService {#TestHarness.ConnectToEnvironmentService}
 
 <p>Connects to environment services injected into the TestHarness
 environment.</p>
+
 
 #### Request {#TestHarness.ConnectToEnvironmentService_Request}
 <table>
@@ -105,6 +111,7 @@ names).</p>
 <li><code>ZX_ERR_INVALID_ARGS</code>: if <code>service</code> is not set to a value.</li>
 </ul>
 
+
 #### Request {#TestHarness.ConnectToModularService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -128,6 +135,7 @@ InterceptedComponent/Exit to provide exit code and reason.</p>
 
 
 
+
 #### Response {#TestHarness.OnNewComponent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -147,6 +155,7 @@ InterceptedComponent/Exit to provide exit code and reason.</p>
 
 <p>Parses a JSON modular configuration string into BasemgrConfig and
 SessionmgrConfig. This method may be called before <code>Run()</code> is called.</p>
+
 
 #### Request {#TestHarness.ParseConfig_Request}
 <table>
@@ -188,6 +197,7 @@ twice in <code>spec.env_services</code></li>
 <li><code>ZX_ERR_ALREADY_BOUND</code>: Run() was already called.</li>
 </ul>
 
+
 #### Request {#TestHarness.Run_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -210,6 +220,7 @@ twice in <code>spec.env_services</code></li>
 <p>Describes a service to be provided by a component instance.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ComponentService.name">
             <td><code>name</code></td>
@@ -217,6 +228,7 @@ twice in <code>spec.env_services</code></li>
                 <code>string</code>
             </td>
             <td><p>Name of the service.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ComponentService.url">
@@ -226,6 +238,7 @@ twice in <code>spec.env_services</code></li>
             </td>
             <td><p>URL of the component which will provide the service.
 The service is retrieved from this component's /out/svc namespace.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -247,6 +260,7 @@ The service is retrieved from this component's /out/svc namespace.</p>
 connection is closed with a <code>ZX_ERR_ALREADY_EXISTS</code> epitaph.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="EnvironmentServicesSpec.service_dir">
@@ -257,6 +271,7 @@ connection is closed with a <code>ZX_ERR_ALREADY_EXISTS</code> epitaph.</p>
             </td>
             <td><p>A directory of services to be provided to the test harness environment.</p>
 <p>Optional.</p>
+
 </td>
         </tr><tr id="EnvironmentServicesSpec.services_from_components">
             <td>2</td>
@@ -271,6 +286,7 @@ its services. Components are started when one of their services is
 requested, and are kept alive for the duration of the test harness
 environment's life.</p>
 <p>Optional.</p>
+
 </td>
         </tr></table>
 
@@ -283,6 +299,7 @@ environment's life.</p>
 <code>TestHarness</code> with a <code>ZX_ERR_INVALID_ARGS</code> epitaph.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="InterceptSpec.component_url">
@@ -293,6 +310,7 @@ environment's life.</p>
             </td>
             <td><p>Required. Must be a valid component URL (e.g., fuchsia-pkg://..), or is
 considered malformed.</p>
+
 </td>
         </tr><tr id="InterceptSpec.extra_cmx_contents">
             <td>2</td>
@@ -312,6 +330,7 @@ override the default constructed manifest, which only has the required
 ]
 }
 }</p>
+
 </td>
         </tr></table>
 
@@ -333,6 +352,7 @@ environment:</p>
 <code>TestHarnessSpec.env_services_to_inherit</code> and
 <code>TestHarnessSpec.injected_services</code>. Additional services override the
 default services listed above.</p>
+
 
 
 <table>
@@ -361,6 +381,7 @@ mods in a story.</li>
 <p>To intercept and mock the shells, users may provide fake URLs for the
 shells and specify that the fake URL be intercepted using
 <code>components_to_intercept</code>.</p>
+
 </td>
         </tr><tr id="TestHarnessSpec.sessionmgr_config">
             <td>2</td>
@@ -371,6 +392,7 @@ shells and specify that the fake URL be intercepted using
             <td><p>Configuration for sessionmgr. See
 <code>fuchsia.modular.session.SessionmgrConfig</code> for a description of the
 defaults.</p>
+
 </td>
         </tr><tr id="TestHarnessSpec.components_to_intercept">
             <td>4</td>
@@ -379,6 +401,7 @@ defaults.</p>
                 <code>vector&lt;<a class='link' href='#InterceptSpec'>InterceptSpec</a>&gt;</code>
             </td>
             <td><p>List of component URLs (and additional .cmx contents) to intercept.</p>
+
 </td>
         </tr><tr id="TestHarnessSpec.env_services">
             <td>6</td>
@@ -389,6 +412,7 @@ defaults.</p>
             <td><p>Options to configure the test harness environment. Use this to inject
 services into the environment.</p>
 <p>Optional.</p>
+
 </td>
         </tr><tr id="TestHarnessSpec.environment_suffix">
             <td>7</td>
@@ -402,6 +426,7 @@ When provided, the environment_suffix additionally appends a '_' and
 the string to the end of the environment name. The overall name gets
 truncated at 32 characters.</p>
 <p>Optional.</p>
+
 </td>
         </tr><tr id="TestHarnessSpec.env_services_to_inherit">
             <td>3</td>
@@ -411,6 +436,7 @@ truncated at 32 characters.</p>
             </td>
             <td><p>DEPRECATED. Use <code>env_services.service_dir</code> to pass through services from
 parent environment.</p>
+
 </td>
         </tr><tr id="TestHarnessSpec.">
             <td>5</td>
@@ -418,7 +444,8 @@ parent environment.</p>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -430,31 +457,36 @@ parent environment.</p>
 
 <p>Describes which service to connect to using <code>ConnectToModularService()</code>.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ModularService.puppet_master">
             <td><code>puppet_master</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.modular/'>fuchsia.modular</a>/<a class='link' href='../fuchsia.modular/#PuppetMaster'>PuppetMaster</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ModularService.component_context">
             <td><code>component_context</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.modular/'>fuchsia.modular</a>/<a class='link' href='../fuchsia.modular/#ComponentContext'>ComponentContext</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ModularService.">
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ModularService.element_manager">
             <td><code>element_manager</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.element/'>fuchsia.element</a>/<a class='link' href='../fuchsia.element/#Manager'>Manager</a>&gt;</code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

@@ -5,6 +5,7 @@
 # fuchsia.ui.pointerinjector.configuration
 
 
+
 ## **PROTOCOLS**
 
 ## Setup {#Setup}
@@ -14,12 +15,14 @@
 This should be implemented by the component that configures the scene
 (Root Presenter or Scene Manager).</p>
 
+
 ### GetViewRefs {#Setup.GetViewRefs}
 
 <p>Returns the viewrefs for injection authority (<code>Config.context</code>) and injection
 destination (<code>Config.target</code>).</p>
 <p>This only returns when valid context and target views exist.
 Typically called just once.</p>
+
 
 #### Request {#Setup.GetViewRefs_Request}
 <table>
@@ -50,6 +53,7 @@ one exists. Subsequent calls will block until the viewport has been updated.</p>
 <p>Flow control: There should only be one outstanding call to this function.
 The channel will be closed if an additional call to this function is made
 while a call is outstanding.</p>
+
 
 #### Request {#Setup.WatchViewport_Request}
 <table>

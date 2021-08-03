@@ -5,6 +5,7 @@
 # fuchsia.ldsvc
 
 
+
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
@@ -15,9 +16,11 @@ description of this and related process bootstrapping protocols, and
 for specifics about the default global loader service's
 interpretation of names, paths, and configurations.</p>
 
+
 ### Clone {#Loader.Clone}
 
 <p>Obtain a new loader service connection.</p>
+
 
 #### Request {#Loader.Clone_Request}
 <table>
@@ -47,6 +50,7 @@ configuration.  This is intended to affect how later
 <code>LoadObject</code> requests decide what particular implementation
 file to supply for a given name.</p>
 
+
 #### Request {#Loader.Config_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -72,6 +76,7 @@ file to supply for a given name.</p>
 
 <p>Cleanly shutdown the connection to the Loader service.</p>
 
+
 #### Request {#Loader.Done_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -83,6 +88,7 @@ file to supply for a given name.</p>
 
 <p>The dynamic linker sends <code>object_name</code> and gets back a VMO
 handle containing the file.</p>
+
 
 #### Request {#Loader.LoadObject_Request}
 <table>

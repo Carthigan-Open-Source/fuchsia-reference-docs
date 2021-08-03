@@ -5,6 +5,7 @@
 # fuchsia.ui.pointerinjector
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
@@ -16,6 +17,7 @@ The associated |Config| applies to injected pointer events.</p>
 <em>dispatch</em> of pointer events to UI clients within that target's view tree
 will depend on the dispatch policy and the scene topology.</p>
 
+
 ### Inject {#Device.Inject}
 
 <p>Injects events into a target.</p>
@@ -25,6 +27,7 @@ batches per injection call.</p>
 <p>Flow control: The caller is allowed at most one in-flight |Inject| call
 at at time: subsequent |Inject| calls must wait until the acknowledgment
 returns. Non-compliance results in channel closure.</p>
+
 
 #### Request {#Device.Inject_Request}
 <table>
@@ -88,6 +91,7 @@ channel is closed. If an event stream was in flight, the server dispatches a
 final CANCEL event following channel closure; this CANCEL event is then
 propagated according to dispatch policy.</p>
 
+
 ### Register {#Registry.Register}
 
 <p>Sets up a context for a |Device|, the target for the |Device|, and
@@ -97,6 +101,7 @@ context. These parameters are specified in a |Config|.</p>
 request will be denied: the channel will be closed.</p>
 <p>The return event tells the caller that (1) the server has processed the
 call, and (2) the |Device| is connected.</p>
+
 
 #### Request {#Registry.Register_Request}
 <table>
@@ -135,16 +140,19 @@ Type: <code>uint32</code>
 <p>A characterization of a device that issues pointer event streams.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceType.TOUCH">
             <td><code>TOUCH</code></td>
             <td><code>1</code></td>
             <td><p>A device intended for manipulation by direct contact over its surface.</p>
+
 </td>
         </tr><tr id="DeviceType.MOUSE">
             <td><code>MOUSE</code></td>
             <td><code>2</code></td>
             <td><p>A device intended for manipulation by precise movement over a surface.</p>
+
 </td>
         </tr></table>
 
@@ -172,6 +180,7 @@ occluding clients cannot latch, because latched clients must be in
 </ul>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DispatchPolicy.EXCLUSIVE_TARGET">
             <td><code>EXCLUSIVE_TARGET</code></td>
@@ -186,6 +195,7 @@ Ownership is assigned immediately to the client.</li>
 <p>Note: This policy guarantees confidentiality, integrity, and
 availability of dispatch to the client, but by itself, does <em>not</em>
 confer immunity against UI redress attacks.</p>
+
 </td>
         </tr><tr id="DispatchPolicy.TOP_HIT_AND_ANCESTORS_IN_TARGET">
             <td><code>TOP_HIT_AND_ANCESTORS_IN_TARGET</code></td>
@@ -208,6 +218,7 @@ stream, and non-owners will receive a final CANCEL event for the stream.</p>
 hit any surface in any sub-view of |Target|.
 Note: Each client will have its own copy of the viewport, placed
 accordingly in its own coordinate system.</p>
+
 </td>
         </tr><tr id="DispatchPolicy.MOUSE_HOVER_AND_LATCH_IN_TARGET">
             <td><code>MOUSE_HOVER_AND_LATCH_IN_TARGET</code></td>
@@ -220,6 +231,7 @@ do not receive hover events in the latch duration.</p>
 <p>Note: It's possible for no client to latch, if the hit test fails to
 hit any surface in any sub-view of |Target|.
 Note: Each client will have its own copy of the viewport, placed</p>
+
 </td>
         </tr></table>
 
@@ -233,26 +245,31 @@ Type: <code>uint32</code>
 ADD - CHANGE* - REMOVE</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventPhase.ADD">
             <td><code>ADD</code></td>
             <td><code>1</code></td>
             <td><p>The device has started tracking the pointer.</p>
+
 </td>
         </tr><tr id="EventPhase.CHANGE">
             <td><code>CHANGE</code></td>
             <td><code>2</code></td>
             <td><p>The device has reported an update to the pointer state.</p>
+
 </td>
         </tr><tr id="EventPhase.REMOVE">
             <td><code>REMOVE</code></td>
             <td><code>3</code></td>
             <td><p>The device has stopped tracking the pointer.</p>
+
 </td>
         </tr><tr id="EventPhase.CANCEL">
             <td><code>CANCEL</code></td>
             <td><code>4</code></td>
             <td><p>The event stream is no longer available.</p>
+
 </td>
         </tr></table>
 
@@ -269,6 +286,7 @@ ADD - CHANGE* - REMOVE</p>
 <p>All fields required.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Config.device_id">
@@ -278,6 +296,7 @@ ADD - CHANGE* - REMOVE</p>
                 <code>uint32</code>
             </td>
             <td><p>An identifier for the pointer device that issues pointer event streams.</p>
+
 </td>
         </tr><tr id="Config.device_type">
             <td>2</td>
@@ -286,6 +305,7 @@ ADD - CHANGE* - REMOVE</p>
                 <code><a class='link' href='#DeviceType'>DeviceType</a></code>
             </td>
             <td><p>A characterization of the pointer device.</p>
+
 </td>
         </tr><tr id="Config.context">
             <td>3</td>
@@ -296,6 +316,7 @@ ADD - CHANGE* - REMOVE</p>
             <td><p>The scope and coordinate system of the injector |Device|.</p>
 <p>Note: To avoid circular injection scenarios, |context| must be a
 strict ancestor of |target|.</p>
+
 </td>
         </tr><tr id="Config.target">
             <td>4</td>
@@ -306,6 +327,7 @@ strict ancestor of |target|.</p>
             <td><p>The region where dispatch is attempted for injected events.</p>
 <p>Note: To avoid circular injection scenarios, |target| must be a strict
 descendant of |context|.</p>
+
 </td>
         </tr><tr id="Config.viewport">
             <td>5</td>
@@ -315,6 +337,7 @@ descendant of |context|.</p>
             </td>
             <td><p>The initial viewport for injected events. Subsequent modifications to
 the viewport can also be sent synchronously with injected events.</p>
+
 </td>
         </tr><tr id="Config.dispatch_policy">
             <td>6</td>
@@ -327,6 +350,7 @@ events dispatched to them.</p>
 <p>For example, if |dispatch_policy| is |EXCLUSIVE|, then only |target| may
 have injected events dispatched to it, regardless of other factors, such
 as surface occlusion by clients inside and outside of |target|.</p>
+
 </td>
         </tr><tr id="Config.scroll_v_range">
             <td>7</td>
@@ -335,6 +359,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
                 <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#Axis'>Axis</a></code>
             </td>
             <td><p>Range of vertical scroll values issued by the device.</p>
+
 </td>
         </tr><tr id="Config.scroll_h_range">
             <td>8</td>
@@ -343,6 +368,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
                 <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#Axis'>Axis</a></code>
             </td>
             <td><p>Range of horizontal scroll values issued by the device.</p>
+
 </td>
         </tr><tr id="Config.buttons">
             <td>9</td>
@@ -351,6 +377,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
             <td><p>Mouse button identifiers issued by the device.</p>
+
 </td>
         </tr></table>
 
@@ -358,6 +385,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
 
 
 *Defined in [fuchsia.ui.pointerinjector/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/event.fidl;l=63)*
+
 
 
 
@@ -371,6 +399,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
             </td>
             <td><p>The time when this event was observed.</p>
 <p>Required.</p>
+
 </td>
         </tr><tr id="Event.data">
             <td>2</td>
@@ -380,6 +409,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
             </td>
             <td><p>The event's data.</p>
 <p>Required.</p>
+
 </td>
         </tr><tr id="Event.trace_flow_id">
             <td>3</td>
@@ -389,6 +419,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
             </td>
             <td><p>An identifier to correlate this event's send/receive occurrence across
 component boundaries or abstraction layers.</p>
+
 </td>
         </tr></table>
 
@@ -398,6 +429,7 @@ component boundaries or abstraction layers.</p>
 *Defined in [fuchsia.ui.pointerinjector/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/event.fidl;l=28)*
 
 <p>A description of each sampled data point for a pointer device.</p>
+
 
 
 <table>
@@ -410,6 +442,7 @@ component boundaries or abstraction layers.</p>
             </td>
             <td><p>An identifier of the pointer that issued this event.
 It is unique only to a specific pointer device.</p>
+
 </td>
         </tr><tr id="PointerSample.phase">
             <td>2</td>
@@ -418,6 +451,7 @@ It is unique only to a specific pointer device.</p>
                 <code><a class='link' href='#EventPhase'>EventPhase</a></code>
             </td>
             <td><p>The state of this event in the pointer event stream's state machine.</p>
+
 </td>
         </tr><tr id="PointerSample.position_in_viewport">
             <td>3</td>
@@ -426,6 +460,7 @@ It is unique only to a specific pointer device.</p>
                 <code><a class='link' href='#Point2'>Point2</a></code>
             </td>
             <td><p>The position of this event, in the viewport's coordinate system.</p>
+
 </td>
         </tr><tr id="PointerSample.scroll_v">
             <td>4</td>
@@ -434,6 +469,7 @@ It is unique only to a specific pointer device.</p>
                 <code>int64</code>
             </td>
             <td><p>Relative vertical scrolling displacement.</p>
+
 </td>
         </tr><tr id="PointerSample.scroll_h">
             <td>5</td>
@@ -442,6 +478,7 @@ It is unique only to a specific pointer device.</p>
                 <code>int64</code>
             </td>
             <td><p>Relative horizontal scrolling displacement.</p>
+
 </td>
         </tr><tr id="PointerSample.pressed_buttons">
             <td>6</td>
@@ -450,6 +487,7 @@ It is unique only to a specific pointer device.</p>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
             <td><p>Identifiers of currently pressed buttons.</p>
+
 </td>
         </tr></table>
 
@@ -488,6 +526,7 @@ viewport coordinate system to the dispatch client's coordinate system.</p>
 <p>TODO(fxbug.dev/81800): Rename Viewport, it is used in Flatland.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Viewport.extents">
@@ -498,6 +537,7 @@ viewport coordinate system to the dispatch client's coordinate system.</p>
             </td>
             <td><p>The viewport's minimal and maximal extents in the viewport coordinate
 system.</p>
+
 </td>
         </tr><tr id="Viewport.viewport_to_context_transform">
             <td>2</td>
@@ -513,6 +553,7 @@ placement in the context coordinate system.</p>
 determinant), which guarantees it describes a bijection between the
 viewport coordinate system and the context coordinate system. A
 non-invertible matrix is rejected.</p>
+
 </td>
         </tr></table>
 
@@ -531,6 +572,7 @@ ancestor of the target.
 (2) Coordinate System. It provides the reference coordinate system to define
 the viewport's position and size, relative to the target.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Context.view">
             <td><code>view</code></td>
@@ -542,6 +584,7 @@ the viewport's position and size, relative to the target.</p>
 <li>This view must be connected to the scene graph for injection.</li>
 <li>Injected events are confined to this view and its sub-views.</li>
 </ul>
+
 </td>
         </tr></table>
 
@@ -550,6 +593,7 @@ the viewport's position and size, relative to the target.</p>
 
 <p>A selection of FIFO data sent over the channel.
 Each data may have a different issuance policy.</p>
+
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Data.viewport">
@@ -562,6 +606,7 @@ interpret the position and scale of pointer events dispatched to it.</p>
 <ul>
 <li>It is issued on every change to the viewport.</li>
 </ul>
+
 </td>
         </tr><tr id="Data.pointer_sample">
             <td><code>pointer_sample</code></td>
@@ -572,6 +617,7 @@ interpret the position and scale of pointer events dispatched to it.</p>
 <ul>
 <li>It is issued on every sample in the pointer event stream.</li>
 </ul>
+
 </td>
         </tr></table>
 
@@ -580,6 +626,7 @@ interpret the position and scale of pointer events dispatched to it.</p>
 
 <p>The region in which dispatch is attempted for injected events.
 The particular dispatch policy is specified in |Config|.</p>
+
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Target.view">
@@ -592,6 +639,7 @@ The particular dispatch policy is specified in |Config|.</p>
 <li>This view must be connected to the scene graph for dispatch.</li>
 <li>Injected events are confined to this view and its sub-views.</li>
 </ul>
+
 </td>
         </tr></table>
 
@@ -608,7 +656,8 @@ The particular dispatch policy is specified in |Config|.</p>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>
@@ -626,6 +675,7 @@ The particular dispatch policy is specified in |Config|.</p>
 <ul>
 <li>The values are placed in (minimal, maximal) order.</li>
 </ul>
+
 </td>
         </tr><tr id="Mat3">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=19">Mat3</a></td>
@@ -635,6 +685,7 @@ The particular dispatch policy is specified in |Config|.</p>
 <ul>
 <li>The values are placed in column-major order.</li>
 </ul>
+
 </td>
         </tr><tr id="Point2">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=11">Point2</a></td>
@@ -644,6 +695,7 @@ The particular dispatch policy is specified in |Config|.</p>
 <ul>
 <li>The values are placed in (x, y) order.</li>
 </ul>
+
 </td>
         </tr></table>
 

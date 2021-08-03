@@ -5,6 +5,7 @@
 # fuchsia.hardware.goldfish.addressspace
 
 
+
 ## **PROTOCOLS**
 
 ## GoldfishAddressSpace {#GoldfishAddressSpace}
@@ -13,7 +14,9 @@
 <p>Interface for the Goldfish address space driver.
 See //sdk/fidl/fuchsia.hardware.goldfish for details.</p>
 
+
 ### OpenChildDriver {#GoldfishAddressSpace.OpenChildDriver}
+
 
 
 #### Request {#GoldfishAddressSpace.OpenChildDriver_Request}
@@ -57,11 +60,13 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AddressSpaceChildDriverType.DEFAULT">
             <td><code>DEFAULT</code></td>
             <td><code>0</code></td>
             <td><p>The DEFAULT child driver type is for graphics.</p>
+
 </td>
         </tr></table>
 

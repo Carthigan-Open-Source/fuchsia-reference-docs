@@ -5,6 +5,7 @@
 # fuchsia.ui.pointer
 
 
+
 ## **PROTOCOLS**
 
 ## MouseSource {#MouseSource}
@@ -22,6 +23,7 @@ suitable for interpreting pointer events in a scale-independent manner;
 mouse movement will be observed at a constant scale, even under effects such
 as magnification or panning. However, other effects, such as enlargening the
 view's clip bounds, may trigger a change in the viewport extents.</p>
+
 
 ### Watch {#MouseSource.Watch}
 
@@ -44,6 +46,7 @@ expected to have monotonically increasing timestamps.</p>
 notifying the client. If a |MouseEvent| carries |ViewParameters|, these
 parameters apply to successive |MousePointerSample|s until the next
 |ViewParameters|.</p>
+
 
 #### Request {#MouseSource.Watch_Request}
 <table>
@@ -78,6 +81,7 @@ swipe will be observed at a constant scale, even under effects such as
 magnification or panning. However, other effects, such as enlargening the
 view's clip bounds, may trigger a change in the viewport extents.</p>
 
+
 ### UpdateResponse {#TouchSource.UpdateResponse}
 
 <p>The gesture protocol allows a client to enact a &quot;hold&quot; on an open
@@ -93,6 +97,7 @@ error to call |UpdateResponse| when a normal response is possible with
 the |Watch| call.</p>
 <p>Validity. This TouchResponse must not be another &quot;hold&quot; response, and
 the overwritten response is expected to be a &quot;hold&quot; response.</p>
+
 
 #### Request {#TouchSource.UpdateResponse_Request}
 <table>
@@ -148,6 +153,7 @@ parameters apply to successive |TouchPointerSample|s until the next
 <p>[1] The hanging get pattern enables straightforward API evolution, but
 unfortunately does not admit an idiomatic matching of response to event.</p>
 
+
 #### Request {#TouchSource.Watch_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -181,6 +187,7 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
 <a class='link' href='#MouseViewStatus.ENTERED'>MouseViewStatus.ENTERED</a> and <a class='link' href='#MouseViewStatus.EXITED'>MouseViewStatus.EXITED</a>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MouseEventStreamInfo.device_id">
             <td><code>device_id</code></td>
@@ -188,6 +195,7 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
                 <code>uint32</code>
             </td>
             <td><p>An identifier for the mouse device that issues a mouse event stream.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="MouseEventStreamInfo.status">
@@ -196,6 +204,7 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
                 <code><a class='link' href='#MouseViewStatus'>MouseViewStatus</a></code>
             </td>
             <td><p>The mouse event stream's enter/exit status, sent from server to client.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -206,6 +215,7 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
 
 <p>An axis-aligned rectangle. It is defined by its minimal and maximal extents
 in a coordinate system.</p>
+
 
 
 <table>
@@ -219,6 +229,7 @@ in a coordinate system.</p>
 <li>Its coordinates are pairwise less than the maximal extent's
 coordinates.</li>
 </ul>
+
 </td>
             <td>No default</td>
         </tr><tr id="Rectangle.max">
@@ -231,6 +242,7 @@ coordinates.</li>
 <li>Its coordinates are pairwise greater than the minimal extent's
 coordinates.</li>
 </ul>
+
 </td>
             <td>No default</td>
         </tr>
@@ -257,6 +269,7 @@ well as an open interaction.</p>
 <p>Also see <code>EventPhase</code> for a discussion on event streams by mice.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TouchInteractionId.device_id">
             <td><code>device_id</code></td>
@@ -265,6 +278,7 @@ well as an open interaction.</p>
             </td>
             <td><p>An identifier for the pointer device that issues touch event streams.
 A device may own multiple pointers, each with its own |pointer_id|.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TouchInteractionId.pointer_id">
@@ -275,6 +289,7 @@ A device may own multiple pointers, each with its own |pointer_id|.</p>
             <td><p>An identifier of the pointer that issued this event. It is unique only
 to a specific |device_id|. Each (device_id, pointer_id) pair issues at
 most one open interaction at a time.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TouchInteractionId.interaction_id">
@@ -284,6 +299,7 @@ most one open interaction at a time.</p>
             </td>
             <td><p>An identifier of the interaction. It is unique only to a specific
 (device_id, pointer_id) pair.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -296,6 +312,7 @@ most one open interaction at a time.</p>
 from server to client.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TouchInteractionResult.interaction">
             <td><code>interaction</code></td>
@@ -303,6 +320,7 @@ from server to client.</p>
                 <code><a class='link' href='#TouchInteractionId'>TouchInteractionId</a></code>
             </td>
             <td><p>The interaction that this pointer sample belongs to.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="TouchInteractionResult.status">
@@ -311,6 +329,7 @@ from server to client.</p>
                 <code><a class='link' href='#TouchInteractionStatus'>TouchInteractionStatus</a></code>
             </td>
             <td><p>The interaction's disposition, sent from server to client.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -330,6 +349,7 @@ correct use of asynchronously received parameters.</p>
 <p>TODO(fxbug.dev/81798): Rename viewport, it is used in Flatland.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewParameters.view">
             <td><code>view</code></td>
@@ -339,6 +359,7 @@ correct use of asynchronously received parameters.</p>
             <td><p>The view's area of content, placed in the coordinate system of the view.</p>
 <p>The rectangle is defined by the parent view's setup of clipping on this
 view.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ViewParameters.viewport">
@@ -352,6 +373,7 @@ system.</p>
 viewport.</p>
 <p>A change in viewport extents means the region for pointer interaction
 has itself moved, or changed in size, or both.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="ViewParameters.viewport_to_view_transform">
@@ -361,6 +383,7 @@ has itself moved, or changed in size, or both.</p>
             </td>
             <td><p>The transform matrix that relates a point's position in the viewport's
 coordinate system to its position in the view's coordinate system.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -398,26 +421,31 @@ an open interaction.</p>
 interactions, as fingers engage and disengage with the display.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventPhase.ADD">
             <td><code>ADD</code></td>
             <td><code>1</code></td>
             <td><p>The device has started tracking the pointer.</p>
+
 </td>
         </tr><tr id="EventPhase.CHANGE">
             <td><code>CHANGE</code></td>
             <td><code>2</code></td>
             <td><p>The device has reported an update to the pointer state.</p>
+
 </td>
         </tr><tr id="EventPhase.REMOVE">
             <td><code>REMOVE</code></td>
             <td><code>3</code></td>
             <td><p>The device has stopped tracking the pointer.</p>
+
 </td>
         </tr><tr id="EventPhase.CANCEL">
             <td><code>CANCEL</code></td>
             <td><code>4</code></td>
             <td><p>The pointer is no longer available.</p>
+
 </td>
         </tr></table>
 
@@ -429,16 +457,19 @@ Type: <code>uint32</code>
 <p>A description of mouse event stream's relationship to this view.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MouseViewStatus.ENTERED">
             <td><code>ENTERED</code></td>
             <td><code>1</code></td>
             <td><p>The stream is directed towards this view.</p>
+
 </td>
         </tr><tr id="MouseViewStatus.EXITED">
             <td><code>EXITED</code></td>
             <td><code>2</code></td>
             <td><p>The stream is directed away from this view.</p>
+
 </td>
         </tr></table>
 
@@ -450,16 +481,19 @@ Type: <code>uint32</code>
 <p>A description of the interaction's relationship to this client.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TouchInteractionStatus.DENIED">
             <td><code>DENIED</code></td>
             <td><code>1</code></td>
             <td><p>The client has been denied ownership of the interaction.</p>
+
 </td>
         </tr><tr id="TouchInteractionStatus.GRANTED">
             <td><code>GRANTED</code></td>
             <td><code>2</code></td>
             <td><p>The client has been granted ownership of the interaction.</p>
+
 </td>
         </tr></table>
 
@@ -475,6 +509,7 @@ Clients may assert a claim of ownership on an open interaction, but only one
 client's claim is granted by the server; other clients' claims are denied.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TouchResponseType.NO">
             <td><code>NO</code></td>
@@ -482,6 +517,7 @@ client's claim is granted by the server; other clients' claims are denied.</p>
             <td><p>The client has no further interest in this interaction; it declines
 ownership of the interaction. The client will stop receiving events for
 this interaction.</p>
+
 </td>
         </tr><tr id="TouchResponseType.MAYBE">
             <td><code>MAYBE</code></td>
@@ -489,6 +525,7 @@ this interaction.</p>
             <td><p>The client is interested in this interaction, but needs to see more
 events to decide; the client has not yet claimed ownership of this
 interaction.</p>
+
 </td>
         </tr><tr id="TouchResponseType.MAYBE_PRIORITIZE">
             <td><code>MAYBE_PRIORITIZE</code></td>
@@ -497,6 +534,7 @@ interaction.</p>
 events to decide; the client has not yet claimed ownership of the
 interaction. During ownership resolution, it exerts its priority over
 lower-priority &quot;maybe&quot; claims, but always loses to a &quot;yes&quot; claim.</p>
+
 </td>
         </tr><tr id="TouchResponseType.MAYBE_SUPPRESS">
             <td><code>MAYBE_SUPPRESS</code></td>
@@ -505,6 +543,7 @@ lower-priority &quot;maybe&quot; claims, but always loses to a &quot;yes&quot; c
 events to decide; the client has not yet claimed ownership of the
 interaction. Moreover, it suppresses lower-priority claims that try to
 resolve interaction ownership.</p>
+
 </td>
         </tr><tr id="TouchResponseType.MAYBE_PRIORITIZE_SUPPRESS">
             <td><code>MAYBE_PRIORITIZE_SUPPRESS</code></td>
@@ -515,6 +554,7 @@ interaction. Moreover, it suppresses lower-priority claims that try to
 resolve interaction ownership. During ownership resolution, it exerts
 its priority over lower-priority &quot;maybe&quot; claims, but always loses to a
 &quot;yes&quot; claim.</p>
+
 </td>
         </tr><tr id="TouchResponseType.HOLD">
             <td><code>HOLD</code></td>
@@ -523,6 +563,7 @@ its priority over lower-priority &quot;maybe&quot; claims, but always loses to a
 subsequent interaction to decide; the client has not yet claimed
 ownership of this interaction. It prevents ownership resolution when the
 interaction closes.</p>
+
 </td>
         </tr><tr id="TouchResponseType.HOLD_SUPPRESS">
             <td><code>HOLD_SUPPRESS</code></td>
@@ -532,6 +573,7 @@ subsequent interaction to decide; the client has not yet claimed
 ownership of this interaction. It prevents ownership resolution when the
 interaction closes. Moreover, it suppresses lower-priority claims that
 try to resolve interaction ownership.</p>
+
 </td>
         </tr><tr id="TouchResponseType.YES">
             <td><code>YES</code></td>
@@ -540,6 +582,7 @@ try to resolve interaction ownership.</p>
 interaction; it claims ownership of this interaction (but that claim may
 be granted or denied). During ownership resolution, it yields its
 priority to lower-priority &quot;yes&quot; claims.</p>
+
 </td>
         </tr><tr id="TouchResponseType.YES_PRIORITIZE">
             <td><code>YES_PRIORITIZE</code></td>
@@ -548,6 +591,7 @@ priority to lower-priority &quot;yes&quot; claims.</p>
 interaction; it claims ownership of this interaction (but that claim may
 be granted or denied). During ownership resolution, it exerts its
 priority over lower-priority &quot;yes&quot; claims.</p>
+
 </td>
         </tr></table>
 
@@ -563,6 +607,7 @@ priority over lower-priority &quot;yes&quot; claims.</p>
 <p>Information about a device that issues a mouse event stream.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="MouseDeviceInfo.id">
@@ -573,6 +618,7 @@ priority over lower-priority &quot;yes&quot; claims.</p>
             </td>
             <td><p>An identifier for the mouse device that issues a mouse event stream.
 Required.</p>
+
 </td>
         </tr><tr id="MouseDeviceInfo.scroll_v_range">
             <td>2</td>
@@ -581,6 +627,7 @@ Required.</p>
                 <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#Axis'>Axis</a></code>
             </td>
             <td><p>Range of vertical scroll values issued by the device.</p>
+
 </td>
         </tr><tr id="MouseDeviceInfo.scroll_h_range">
             <td>3</td>
@@ -589,6 +636,7 @@ Required.</p>
                 <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#Axis'>Axis</a></code>
             </td>
             <td><p>Range of horizontal scroll values issued by the device.</p>
+
 </td>
         </tr><tr id="MouseDeviceInfo.buttons">
             <td>4</td>
@@ -597,6 +645,7 @@ Required.</p>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
             <td><p>Button identifiers issued by the device.</p>
+
 </td>
         </tr></table>
 
@@ -609,6 +658,7 @@ Required.</p>
 sent from server to client.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="MouseEvent.timestamp">
@@ -619,6 +669,7 @@ sent from server to client.</p>
             </td>
             <td><p>The time this event was observed.
 Required.</p>
+
 </td>
         </tr><tr id="MouseEvent.view_parameters">
             <td>2</td>
@@ -632,6 +683,7 @@ inter-event distance of pointer events dispatched to a view.</p>
 <ul>
 <li>It is issued on connection and on change.</li>
 </ul>
+
 </td>
         </tr><tr id="MouseEvent.device_info">
             <td>3</td>
@@ -644,6 +696,7 @@ the capabilities and usage intent of the device.</p>
 <ul>
 <li>It is issued once per device.</li>
 </ul>
+
 </td>
         </tr><tr id="MouseEvent.pointer_sample">
             <td>4</td>
@@ -658,6 +711,7 @@ visible client that each mouse event hovers above. Latched mode directs
 the stream to a single client (regardless of view boundary) until
 unlatched. Latched mode is typically toggled when the user presses the
 primary mouse button, but is ultimately a product-specific policy.</p>
+
 </td>
         </tr><tr id="MouseEvent.stream_info">
             <td>5</td>
@@ -669,6 +723,7 @@ primary mouse button, but is ultimately a product-specific policy.</p>
 <ul>
 <li>It is issued on hover entry into a view, and hover exit from a view.</li>
 </ul>
+
 </td>
         </tr><tr id="MouseEvent.trace_flow_id">
             <td>6</td>
@@ -678,6 +733,7 @@ primary mouse button, but is ultimately a product-specific policy.</p>
             </td>
             <td><p>An identifier to correlate this event's send/receive occurrence across
 component boundaries or abstraction layers.</p>
+
 </td>
         </tr></table>
 
@@ -687,6 +743,7 @@ component boundaries or abstraction layers.</p>
 *Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=109)*
 
 <p>A description of each sampled data point in a mouse event stream.</p>
+
 
 
 <table>
@@ -699,6 +756,7 @@ component boundaries or abstraction layers.</p>
             </td>
             <td><p>An identifier for the mouse device that issues a mouse event stream.
 Required.</p>
+
 </td>
         </tr><tr id="MousePointerSample.position_in_viewport">
             <td>2</td>
@@ -708,6 +766,7 @@ Required.</p>
             </td>
             <td><p>The position of this event, in the viewport's coordinate system.
 Required.</p>
+
 </td>
         </tr><tr id="MousePointerSample.scroll_v">
             <td>3</td>
@@ -716,6 +775,7 @@ Required.</p>
                 <code>int64</code>
             </td>
             <td><p>Relative vertical scrolling displacement.</p>
+
 </td>
         </tr><tr id="MousePointerSample.scroll_h">
             <td>4</td>
@@ -724,6 +784,7 @@ Required.</p>
                 <code>int64</code>
             </td>
             <td><p>Relative horizontal scrolling displacement.</p>
+
 </td>
         </tr><tr id="MousePointerSample.pressed_buttons">
             <td>5</td>
@@ -732,6 +793,7 @@ Required.</p>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
             <td><p>Identifiers of currently pressed buttons.</p>
+
 </td>
         </tr></table>
 
@@ -741,6 +803,7 @@ Required.</p>
 *Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=125)*
 
 <p>Information about a device that issues touch event streams.</p>
+
 
 
 <table>
@@ -755,6 +818,7 @@ Required.</p>
 A device may own multiple pointers, each with its own pointer id and its
 own touch event stream.
 Required.</p>
+
 </td>
         </tr></table>
 
@@ -767,6 +831,7 @@ Required.</p>
 sent from server to client.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchEvent.timestamp">
@@ -777,6 +842,7 @@ sent from server to client.</p>
             </td>
             <td><p>The time this event was observed.
 Required.</p>
+
 </td>
         </tr><tr id="TouchEvent.view_parameters">
             <td>2</td>
@@ -790,6 +856,7 @@ inter-event distance of touch events dispatched to a view.</p>
 <ul>
 <li>It is issued on connection and on change.</li>
 </ul>
+
 </td>
         </tr><tr id="TouchEvent.device_info">
             <td>3</td>
@@ -802,6 +869,7 @@ the capabilities and usage intent of the device.</p>
 <ul>
 <li>It is issued once per device.</li>
 </ul>
+
 </td>
         </tr><tr id="TouchEvent.pointer_sample">
             <td>4</td>
@@ -814,6 +882,7 @@ events.</p>
 <ul>
 <li>It is issued on every sample in the interaction.</li>
 </ul>
+
 </td>
         </tr><tr id="TouchEvent.interaction_result">
             <td>5</td>
@@ -825,6 +894,7 @@ events.</p>
 <ul>
 <li>It is issued once per interaction.</li>
 </ul>
+
 </td>
         </tr><tr id="TouchEvent.trace_flow_id">
             <td>6</td>
@@ -834,6 +904,7 @@ events.</p>
             </td>
             <td><p>An identifier to correlate this event's send/receive occurrence across
 component boundaries or abstraction layers.</p>
+
 </td>
         </tr></table>
 
@@ -846,6 +917,7 @@ component boundaries or abstraction layers.</p>
 All fields are required.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchPointerSample.interaction">
@@ -855,6 +927,7 @@ All fields are required.</p>
                 <code><a class='link' href='#TouchInteractionId'>TouchInteractionId</a></code>
             </td>
             <td><p>The interaction that this pointer sample belongs to.</p>
+
 </td>
         </tr><tr id="TouchPointerSample.phase">
             <td>2</td>
@@ -863,6 +936,7 @@ All fields are required.</p>
                 <code><a class='link' href='#EventPhase'>EventPhase</a></code>
             </td>
             <td><p>The state of this event in the interaction's state machine.</p>
+
 </td>
         </tr><tr id="TouchPointerSample.position_in_viewport">
             <td>3</td>
@@ -871,6 +945,7 @@ All fields are required.</p>
                 <code><a class='link' href='#Point2'>Point2</a></code>
             </td>
             <td><p>The position of this event, in the viewport's coordinate system.</p>
+
 </td>
         </tr></table>
 
@@ -884,6 +959,7 @@ All fields are required.</p>
 the server expects an empty |TouchResponse| table.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchResponse.response_type">
@@ -894,6 +970,7 @@ the server expects an empty |TouchResponse| table.</p>
             </td>
             <td><p>The interaction disposition that a client responds with for a given
 |TouchPointerSample|.</p>
+
 </td>
         </tr><tr id="TouchResponse.trace_flow_id">
             <td>2</td>
@@ -903,6 +980,7 @@ the server expects an empty |TouchResponse| table.</p>
             </td>
             <td><p>An identifier to correlate this response's send/receive occurrence across
 component boundaries or abstraction layers.</p>
+
 </td>
         </tr></table>
 
@@ -921,7 +999,8 @@ component boundaries or abstraction layers.</p>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="TOUCH_MAX_EVENT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=8">TOUCH_MAX_EVENT</a></td>
@@ -929,7 +1008,8 @@ component boundaries or abstraction layers.</p>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>
@@ -947,6 +1027,7 @@ component boundaries or abstraction layers.</p>
 <ul>
 <li>The values are placed in column-major order.</li>
 </ul>
+
 </td>
         </tr><tr id="Point2">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/view.fidl;l=12">Point2</a></td>
@@ -956,6 +1037,7 @@ component boundaries or abstraction layers.</p>
 <ul>
 <li>The values are placed in (x, y) order.</li>
 </ul>
+
 </td>
         </tr></table>
 

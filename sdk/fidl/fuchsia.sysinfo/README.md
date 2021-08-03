@@ -5,15 +5,18 @@
 # fuchsia.sysinfo
 
 
+
 ## **PROTOCOLS**
 
 ## SysInfo {#SysInfo}
 *Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=24)*
 
 
+
 ### GetBoardName {#SysInfo.GetBoardName}
 
 <p>Return the board name for the platform we are running on.</p>
+
 
 #### Request {#SysInfo.GetBoardName_Request}
 <table>
@@ -40,6 +43,7 @@
 
 <p>Return the board revision for the board we are running on.</p>
 
+
 #### Request {#SysInfo.GetBoardRevision_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -65,6 +69,7 @@
 
 <p>Return the bootloader vendor for the platform we are running on.</p>
 
+
 #### Request {#SysInfo.GetBootloaderVendor_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -89,6 +94,7 @@
 ### GetInterruptControllerInfo {#SysInfo.GetInterruptControllerInfo}
 
 <p>Return interrupt controller information.</p>
+
 
 #### Request {#SysInfo.GetInterruptControllerInfo_Request}
 <table>
@@ -120,13 +126,15 @@
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InterruptControllerInfo.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#InterruptControllerType'>InterruptControllerType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -142,23 +150,28 @@ Type: <code>uint32</code>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InterruptControllerType.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InterruptControllerType.APIC">
             <td><code>APIC</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InterruptControllerType.GIC_V2">
             <td><code>GIC_V2</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="InterruptControllerType.GIC_V3">
             <td><code>GIC_V3</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -178,7 +191,8 @@ Type: <code>uint32</code>
                     <code>32</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="BOOTLOADER_VENDOR_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=9">BOOTLOADER_VENDOR_LEN</a></td>
@@ -186,7 +200,8 @@ Type: <code>uint32</code>
                     <code>32</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>

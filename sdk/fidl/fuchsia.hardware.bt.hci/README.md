@@ -5,16 +5,19 @@
 # fuchsia.hardware.bt.hci
 
 
+
 ## **PROTOCOLS**
 
 ## BtHci {#BtHci}
 *Defined in [fuchsia.hardware.bt.hci/bt-hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.hci/bt-hci.fidl;l=10)*
 
 
+
 ### OpenAclDataChannel {#BtHci.OpenAclDataChannel}
 
 <p>Open the two-way HCI ACL data channel.
 Returns ZX_ERR_ALREADY_BOUND if the channel is already open.</p>
+
 
 #### Request {#BtHci.OpenAclDataChannel_Request}
 <table>
@@ -42,6 +45,7 @@ Returns ZX_ERR_ALREADY_BOUND if the channel is already open.</p>
 <p>Open the two-way HCI command channel for sending HCI commands and
 receiving event packets.  Returns ZX_ERR_ALREADY_BOUND if the channel
 is already open.</p>
+
 
 #### Request {#BtHci.OpenCommandChannel_Request}
 <table>
@@ -75,6 +79,7 @@ controller.</li>
 <li>0x01: The payload represents an event packet sent by the controller.
 Returns ZX_ERR_ALREADY_BOUND if the channel is already open.</li>
 </ul>
+
 
 #### Request {#BtHci.OpenSnoopChannel_Request}
 <table>

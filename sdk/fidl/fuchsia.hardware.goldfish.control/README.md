@@ -5,10 +5,12 @@
 # fuchsia.hardware.goldfish.control
 
 
+
 ## **PROTOCOLS**
 
 ## GoldfishControl {#GoldfishControl}
 *Defined in [fuchsia.hardware.goldfish.control/goldfish-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.control/goldfish-control.fidl;l=10)*
+
 
 
 ### CreateSyncFence {#GoldfishControl.CreateSyncFence}
@@ -19,6 +21,7 @@ on the EGL display context associated with the device when it is created
 has finished.
 Returns ZX_ERR_INTERNAL if the device cannot create a fence or cannot
 trigger the wait.</p>
+
 
 #### Request {#GoldfishControl.CreateSyncFence_Request}
 <table>
@@ -45,6 +48,7 @@ trigger the wait.</p>
 
 <p>Get color buffer for VMO. Fails if VMO is not associated with a color
 buffer.</p>
+
 
 #### Request {#GoldfishControl.GetColorBuffer_Request}
 <table>

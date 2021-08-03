@@ -5,6 +5,7 @@
 # fuchsia.buttons
 
 
+
 ## **PROTOCOLS**
 
 ## Buttons {#Buttons}
@@ -13,11 +14,13 @@
 <p>Protocol for other devices to get the state of buttons and register for
 notifications of state change.</p>
 
+
 ### GetState {#Buttons.GetState}
 
 <p>Gets the state of the button requested.
 <code>type</code> : Button type.
 @Returns: <code>pressed</code> : True if button is pressed.</p>
+
 
 #### Request {#Buttons.GetState_Request}
 <table>
@@ -48,6 +51,7 @@ notifications of state change.</p>
 
 
 
+
 #### Response {#Buttons.OnNotify_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -72,6 +76,7 @@ ButtonType, e.g. (1 &lt;&lt; VOLUME_UP) means notify only when
 the state of the VOLUME_UP button changes. Types not listed
 in subsequent calls are removed.
 @Returns: <code>status</code> : ZX_OK if succeeds.</p>
+
 
 #### Request {#Buttons.RegisterNotify_Request}
 <table>
@@ -103,6 +108,7 @@ in subsequent calls are removed.
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -119,43 +125,53 @@ Type: <code>uint8</code>
 <p>ButtonType should the same as BUTTONS_ID_... in metadata/buttons.h</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ButtonType.VOLUME_UP">
             <td><code>VOLUME_UP</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ButtonType.VOLUME_DOWN">
             <td><code>VOLUME_DOWN</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ButtonType.RESET">
             <td><code>RESET</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ButtonType.MUTE">
             <td><code>MUTE</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ButtonType.PLAY_PAUSE">
             <td><code>PLAY_PAUSE</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ButtonType.KEY_A">
             <td><code>KEY_A</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ButtonType.KEY_M">
             <td><code>KEY_M</code></td>
             <td><code>6</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ButtonType.CAM_MUTE">
             <td><code>CAM_MUTE</code></td>
             <td><code>7</code></td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="ButtonType.MAX">
             <td><code>MAX</code></td>
             <td><code>8</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -168,19 +184,22 @@ Type: <code>uint8</code>
 *Defined in [fuchsia.buttons/buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/buttons.fidl;l=42)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Buttons_RegisterNotify_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Buttons_RegisterNotify_Response'>Buttons_RegisterNotify_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Buttons_RegisterNotify_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

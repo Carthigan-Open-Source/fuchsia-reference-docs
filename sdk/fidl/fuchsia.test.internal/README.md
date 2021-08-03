@@ -5,12 +5,14 @@
 # fuchsia.test.internal
 
 
+
 ## **PROTOCOLS**
 
 ## Info {#Info}
 *Defined in [fuchsia.test.internal/introspection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.internal/introspection.fidl;l=12)*
 
 <p>Introspection API to get information about a test.</p>
+
 
 ### GetTestUrl {#Info.GetTestUrl}
 
@@ -22,6 +24,7 @@ On error returns:
 <code>ZX_ERR_NOT_FOUND</code>: moniker matches no test realm.
 <code>ZX_ERR_NOT_SUPPORTED</code>: Moniker is not relative to test_manager and
 doesn't pertain to a test realm.</p>
+
 
 #### Request {#Info.GetTestUrl_Request}
 <table>
@@ -53,13 +56,15 @@ doesn't pertain to a test realm.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Info_GetTestUrl_Response.url">
             <td><code>url</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -76,19 +81,22 @@ doesn't pertain to a test realm.</p>
 *Defined in [fuchsia.test.internal/introspection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.internal/introspection.fidl;l=23)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Info_GetTestUrl_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Info_GetTestUrl_Response'>Info_GetTestUrl_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="Info_GetTestUrl_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 

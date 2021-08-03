@@ -5,15 +5,18 @@
 # fuchsia.hardware.temperature
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
 *Defined in [fuchsia.hardware.temperature/temperature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.temperature/temperature.fidl;l=9)*
 
 
+
 ### GetTemperatureCelsius {#Device.GetTemperatureCelsius}
 
 <p>Get the current temperature in degrees Celsius.</p>
+
 
 #### Request {#Device.GetTemperatureCelsius_Request}
 <table>

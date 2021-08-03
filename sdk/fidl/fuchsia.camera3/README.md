@@ -5,6 +5,7 @@
 # fuchsia.camera3
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
@@ -14,10 +15,12 @@
 to an unbound physical camera, however the &quot;Rebind&quot; method can be used to create multiple
 connections to it to be used by a coordinated set of clients.</p>
 
+
 ### ConnectToStream {#Device.ConnectToStream}
 
 <p>Connects to the Stream at the provided index. If any clients already exist for this stream,
 the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
+
 
 #### Request {#Device.ConnectToStream_Request}
 <table>
@@ -41,6 +44,7 @@ the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
 <p>Returns a list of configurations supported by the camera. All cameras will have at least
 one configuration. The values returned are immutable - they will not change for the
 lifetime of the client's connection to the Camera.</p>
+<p><b>DEPRECATED </b>- Use GetConfigurations2</p>
 
 #### Request {#Device.GetConfigurations_Request}
 <table>
@@ -64,6 +68,7 @@ lifetime of the client's connection to the Camera.</p>
 one configuration. The values returned are immutable - they will not change for the
 lifetime of the client's connection to the Camera.</p>
 
+
 #### Request {#Device.GetConfigurations2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -86,6 +91,7 @@ lifetime of the client's connection to the Camera.</p>
 will have the same identifier. Clients may use this to determine if additional semantics
 known a priori for a given device apply to the current camera.</p>
 
+
 #### Request {#Device.GetIdentifier_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -107,6 +113,7 @@ known a priori for a given device apply to the current camera.</p>
 <p>Request another connection to this Device. This allows a client to delegate different
 operations to different coordinated clients.</p>
 
+
 #### Request {#Device.Rebind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -125,6 +132,7 @@ operations to different coordinated clients.</p>
 existing Stream clients associated with this camera. An epitaph of ZX_OK
 will be sent for any connected Stream clients on closing.</p>
 
+
 #### Request {#Device.SetCurrentConfiguration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -142,6 +150,7 @@ will be sent for any connected Stream clients on closing.</p>
 <p>Sets the current camera's software mute state. When transitioning to the muted state, this
 method returns when the camera has successfully ceased sending new frames to stream
 clients. When transitioning to the unmuted state, this method returns immediately.</p>
+
 
 #### Request {#Device.SetSoftwareMuteState_Request}
 <table>
@@ -163,6 +172,7 @@ clients. When transitioning to the unmuted state, this method returns immediatel
 
 <p>Returns the index of the current configuration when it has changed from a previously
 returned configuration, or is called by a client for the first time.</p>
+
 
 #### Request {#Device.WatchCurrentConfiguration_Request}
 <table>
@@ -186,6 +196,7 @@ returned configuration, or is called by a client for the first time.</p>
 state, or is called by a client for the first time. A camera may be muted using
 SetSoftwareMuteState or by a physical switch. If either muted mode is active, stream
 clients associated with this physical camera will stop receiving new frames.</p>
+
 
 #### Request {#Device.WatchMuteState_Request}
 <table>
@@ -217,10 +228,12 @@ which will allow multiple instances of the same protocol to exist side-by-side. 
 not required to maintain a connection to the Watcher in order to use established Camera
 connections.</p>
 
+
 ### ConnectToDevice {#DeviceWatcher.ConnectToDevice}
 
 <p>Acquires a camera interface for the given ID. If any clients already exist for this camera,
 the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
+
 
 #### Request {#DeviceWatcher.ConnectToDevice_Request}
 <table>
@@ -254,6 +267,7 @@ is temporary on such a platform.</p>
 <p>Camera applications should tolerate an empty list returned, and attempt to retry the
 <code>WatchDevices()</code> call.</p>
 
+
 #### Request {#DeviceWatcher.WatchDevices_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -276,9 +290,11 @@ is temporary on such a platform.</p>
 <p>A Stream represents timing, sequencing, and other camera-specific properties applied to a buffer
 collection.</p>
 
+
 ### GetNextFrame {#Stream.GetNextFrame}
 
 <p>See GetNextFrame2.</p>
+<p><b>DEPRECATED </b>- Use GetNextFrame2</p>
 
 #### Request {#Stream.GetNextFrame_Request}
 <table>
@@ -305,6 +321,7 @@ the number of unreleased buffers is less than the count provided via the most re
 negotiated buffer collection token. If a buffer renegotiation is in progress, this call will
 return only after the negotiation is complete and a new collection is available.</p>
 
+
 #### Request {#Stream.GetNextFrame2_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -325,6 +342,7 @@ return only after the negotiation is complete and a new collection is available.
 
 <p>Gets the properties associated with this stream. The value returned is identical to the one
 corresponding to this stream as returned by |Device.GetConfigurations|.</p>
+<p><b>DEPRECATED </b>- Use GetProperties2</p>
 
 #### Request {#Stream.GetProperties_Request}
 <table>
@@ -346,6 +364,7 @@ corresponding to this stream as returned by |Device.GetConfigurations|.</p>
 
 <p>Gets the properties associated with this stream. The value returned is identical to the one
 corresponding to this stream as returned by |Device.GetConfigurations|.</p>
+
 
 #### Request {#Stream.GetProperties2_Request}
 <table>
@@ -369,6 +388,7 @@ corresponding to this stream as returned by |Device.GetConfigurations|.</p>
 operations to different coordinated clients, or have multiple clients concurrently observe
 frames produced by the stream.</p>
 
+
 #### Request {#Stream.Rebind_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -389,6 +409,7 @@ client as a non-participant in buffer negotiation. Upon initial connection, the 
 non-participant. After registering as a participant, clients must always have an outstanding
 call to WatchBufferCollection to receive tokens from the server so that they are able to
 respond to current and future renegotiation requests.</p>
+
 
 #### Request {#Stream.SetBufferCollection_Request}
 <table>
@@ -413,6 +434,7 @@ to specifying a region covering the entire image. Upon initial connection, the r
 unset. If the stream does not support crop region, the connection is closed with the
 ZX_ERR_NOT_SUPPORTED epitaph.</p>
 
+
 #### Request {#Stream.SetCropRegion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -430,6 +452,7 @@ ZX_ERR_NOT_SUPPORTED epitaph.</p>
 <p>Sets the resolution of the stream to the provided value. If the implementation does not
 precisely support the provided value, it will be expanded to the minimum resolution that
 exceeds the provided resolution.</p>
+
 
 #### Request {#Stream.SetResolution_Request}
 <table>
@@ -451,6 +474,7 @@ callbacks received after receiving this callback apply to the newly negotiated c
 <p>Because the camera can output directly to these collections, each client should support
 reading from a |fuchsia.sysmem.CoherencyDomain| of RAM, and set |ram_domain_supported| in
 their |fuchsia.sysmem.BufferMemoryConstraints|.</p>
+
 
 #### Request {#Stream.WatchBufferCollection_Request}
 <table>
@@ -474,6 +498,7 @@ their |fuchsia.sysmem.BufferMemoryConstraints|.</p>
 a client for the first time. Frame callbacks received after receiving this callback reflect
 the use of the new region. See SetCropRegion for a description of the region parameter.</p>
 
+
 #### Request {#Stream.WatchCropRegion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -496,6 +521,7 @@ the use of the new region. See SetCropRegion for a description of the region par
 a client for the first time. Frame callbacks received after receiving this callback reflect
 the new orientation.</p>
 
+
 #### Request {#Stream.WatchOrientation_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -517,6 +543,7 @@ the new orientation.</p>
 <p>Returns the resolution if it has changed from a previously returned value, or is called by
 a client for the first time. Frame callbacks received after receiving this callback reflect
 the new resolution.</p>
+
 
 #### Request {#Stream.WatchResolution_Request}
 <table>
@@ -544,6 +571,7 @@ the new resolution.</p>
 <p>Describes a distinct configuration for the camera.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Configuration.streams">
             <td><code>streams</code></td>
@@ -551,6 +579,7 @@ the new resolution.</p>
                 <code>vector&lt;<a class='link' href='#StreamProperties'>StreamProperties</a>&gt;[256]</code>
             </td>
             <td><p>Descriptions of streams that are concurrently available in the configuration.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -562,6 +591,7 @@ the new resolution.</p>
 <p>Metadata concerning a given frame.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameInfo.buffer_index">
             <td><code>buffer_index</code></td>
@@ -570,6 +600,7 @@ the new resolution.</p>
             </td>
             <td><p>Identifies the buffer used for this frame as an index into the most recently negotiated
 buffer collection.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FrameInfo.frame_counter">
@@ -580,6 +611,7 @@ buffer collection.</p>
             <td><p>A monotonically increasing counter indicating the number of frames written to this stream's
 most recently negotiated buffer collection. Clients can use this to detect dropped frames
 or generate nominal timestamps using the associated stream's framerate.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FrameInfo.timestamp">
@@ -589,6 +621,7 @@ or generate nominal timestamps using the associated stream's framerate.</p>
             </td>
             <td><p>The value of the system monotonic clock, measured at the time the hardware completed
 populating the buffer.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FrameInfo.release_fence">
@@ -597,6 +630,7 @@ populating the buffer.</p>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
             <td><p>The client must close this when it has completed reading from the buffer.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -609,6 +643,7 @@ populating the buffer.</p>
 units of frames-per-second (Hz). The representation is not necessarily an irreducible fraction.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameRate.numerator">
             <td><code>numerator</code></td>
@@ -616,6 +651,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
                 <code>uint32</code>
             </td>
             <td><p>Fraction numerator.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="FrameRate.denominator">
@@ -624,6 +660,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
                 <code>uint32</code>
             </td>
             <td><p>Fraction denominator. This value will not be zero.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -635,6 +672,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 <p>Describes the properties of a given stream.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamProperties.image_format">
             <td><code>image_format</code></td>
@@ -642,6 +680,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
                 <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#ImageFormat_2'>ImageFormat_2</a></code>
             </td>
             <td><p>Describes the native image format used by a stream.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="StreamProperties.frame_rate">
@@ -650,6 +689,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
                 <code><a class='link' href='#FrameRate'>FrameRate</a></code>
             </td>
             <td><p>Describes the framerate used by a stream.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="StreamProperties.supports_crop_region">
@@ -658,6 +698,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
                 <code>bool</code>
             </td>
             <td><p>Indicates whether a stream supports the SetCropRegion method.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -677,46 +718,55 @@ the documentation for each enum value is accompanied by an orientation of the ch
 illustrating the orientation of the stream's encoded data.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Orientation.UP">
             <td><code>UP</code></td>
             <td><code>1</code></td>
             <td><p>⮬: The content is already in the correct orientation.</p>
+
 </td>
         </tr><tr id="Orientation.DOWN">
             <td><code>DOWN</code></td>
             <td><code>2</code></td>
             <td><p>⮯: The content must be rotated 180 degrees to appear correct.</p>
+
 </td>
         </tr><tr id="Orientation.LEFT">
             <td><code>LEFT</code></td>
             <td><code>3</code></td>
             <td><p>⮫: The content must be rotated 90 degrees left (counter-clockwise) to appear correct.</p>
+
 </td>
         </tr><tr id="Orientation.RIGHT">
             <td><code>RIGHT</code></td>
             <td><code>4</code></td>
             <td><p>⮨: The content must be rotated 90 degrees right (clockwise) to appear correct.</p>
+
 </td>
         </tr><tr id="Orientation.UP_FLIPPED">
             <td><code>UP_FLIPPED</code></td>
             <td><code>5</code></td>
             <td><p>⮭: The content must be flipped horizontally to appear correct.</p>
+
 </td>
         </tr><tr id="Orientation.DOWN_FLIPPED">
             <td><code>DOWN_FLIPPED</code></td>
             <td><code>6</code></td>
             <td><p>⮮: The content must be flipped horizontally then rotated 180 degrees to appear correct.</p>
+
 </td>
         </tr><tr id="Orientation.LEFT_FLIPPED">
             <td><code>LEFT_FLIPPED</code></td>
             <td><code>7</code></td>
             <td><p>⮪: The content must be flipped horizontally then rotated 90 degrees left (counter-clockwise) to appear correct.</p>
+
 </td>
         </tr><tr id="Orientation.RIGHT_FLIPPED">
             <td><code>RIGHT_FLIPPED</code></td>
             <td><code>8</code></td>
             <td><p>⮩: The content must be flipped horizontally then rotated 90 degrees right (clockwise) to appear correct.</p>
+
 </td>
         </tr></table>
 
@@ -732,6 +782,7 @@ illustrating the orientation of the stream's encoded data.</p>
 <p>Describes a distinct configuration for the camera.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Configuration2.streams">
@@ -741,6 +792,7 @@ illustrating the orientation of the stream's encoded data.</p>
                 <code>vector&lt;<a class='link' href='#StreamProperties2'>StreamProperties2</a>&gt;[256]</code>
             </td>
             <td><p>Descriptions of streams that are concurrently available in the configuration.</p>
+
 </td>
         </tr></table>
 
@@ -750,6 +802,7 @@ illustrating the orientation of the stream's encoded data.</p>
 *Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=137)*
 
 <p>Metadata concerning a given frame.</p>
+
 
 
 <table>
@@ -762,6 +815,7 @@ illustrating the orientation of the stream's encoded data.</p>
             </td>
             <td><p>Identifies the buffer used for this frame as an index into the most recently negotiated
 buffer collection.</p>
+
 </td>
         </tr><tr id="FrameInfo2.frame_counter">
             <td>2</td>
@@ -772,6 +826,7 @@ buffer collection.</p>
             <td><p>A monotonically increasing counter indicating the number of frames written to this stream's
 most recently negotiated buffer collection. Clients can use this to detect dropped frames
 or generate nominal timestamps using the associated stream's framerate.</p>
+
 </td>
         </tr><tr id="FrameInfo2.timestamp">
             <td>3</td>
@@ -781,6 +836,7 @@ or generate nominal timestamps using the associated stream's framerate.</p>
             </td>
             <td><p>The value of the system monotonic clock, measured at the time the hardware completed
 populating the buffer.</p>
+
 </td>
         </tr><tr id="FrameInfo2.capture_timestamp">
             <td>4</td>
@@ -790,6 +846,7 @@ populating the buffer.</p>
             </td>
             <td><p>The value of the system monotonic clock, measured at the time the hardware completed
 populating the original buffer used to derive the contents of this buffer.</p>
+
 </td>
         </tr><tr id="FrameInfo2.release_fence">
             <td>5</td>
@@ -798,6 +855,7 @@ populating the original buffer used to derive the contents of this buffer.</p>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
             <td><p>The client must close this when it has completed reading from the buffer.</p>
+
 </td>
         </tr></table>
 
@@ -809,6 +867,7 @@ populating the original buffer used to derive the contents of this buffer.</p>
 <p>Describes the properties of a given stream.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamProperties2.image_format">
@@ -818,6 +877,7 @@ populating the original buffer used to derive the contents of this buffer.</p>
                 <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#ImageFormat_2'>ImageFormat_2</a></code>
             </td>
             <td><p>Describes the native image format used by a stream.</p>
+
 </td>
         </tr><tr id="StreamProperties2.frame_rate">
             <td>2</td>
@@ -826,6 +886,7 @@ populating the original buffer used to derive the contents of this buffer.</p>
                 <code><a class='link' href='#FrameRate'>FrameRate</a></code>
             </td>
             <td><p>Describes the framerate used by a stream.</p>
+
 </td>
         </tr><tr id="StreamProperties2.supports_crop_region">
             <td>3</td>
@@ -834,6 +895,7 @@ populating the original buffer used to derive the contents of this buffer.</p>
                 <code>bool</code>
             </td>
             <td><p>Indicates whether a stream supports the SetCropRegion method.</p>
+
 </td>
         </tr><tr id="StreamProperties2.supported_resolutions">
             <td>4</td>
@@ -845,6 +907,7 @@ populating the original buffer used to derive the contents of this buffer.</p>
 results in a WatchResolution callback of the same value. If empty, it indicates that the
 stream supports arbitrary resolutions. If non-empty, the list contains at least one element
 reflecting the native resolution specified by |image_format|.</p>
+
 </td>
         </tr></table>
 
@@ -856,6 +919,7 @@ reflecting the native resolution specified by |image_format|.</p>
 *Defined in [fuchsia.camera3/device_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device_watcher.fidl;l=43)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="WatchDevicesEvent.existing">
             <td><code>existing</code></td>
@@ -863,6 +927,7 @@ reflecting the native resolution specified by |image_format|.</p>
                 <code><a class='link' href='#DeviceId'>DeviceId</a></code>
             </td>
             <td><p>Indicates an existing camera with the provided ID is still available.</p>
+
 </td>
         </tr><tr id="WatchDevicesEvent.added">
             <td><code>added</code></td>
@@ -870,6 +935,7 @@ reflecting the native resolution specified by |image_format|.</p>
                 <code><a class='link' href='#DeviceId'>DeviceId</a></code>
             </td>
             <td><p>Indicates a new camera with the provided ID is now available.</p>
+
 </td>
         </tr><tr id="WatchDevicesEvent.removed">
             <td><code>removed</code></td>
@@ -877,6 +943,7 @@ reflecting the native resolution specified by |image_format|.</p>
                 <code><a class='link' href='#DeviceId'>DeviceId</a></code>
             </td>
             <td><p>Indicates an existing camera with the provided ID is no longer available.</p>
+
 </td>
         </tr></table>
 
@@ -893,7 +960,8 @@ reflecting the native resolution specified by |image_format|.</p>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_IDENTIFIER_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device.fidl;l=6">MAX_IDENTIFIER_LENGTH</a></td>
@@ -901,7 +969,8 @@ reflecting the native resolution specified by |image_format|.</p>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_RESOLUTIONS_PER_STREAM">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=10">MAX_RESOLUTIONS_PER_STREAM</a></td>
@@ -909,7 +978,8 @@ reflecting the native resolution specified by |image_format|.</p>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_STREAMS_PER_CONFIGURATION">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device.fidl;l=8">MAX_STREAMS_PER_CONFIGURATION</a></td>
@@ -917,7 +987,8 @@ reflecting the native resolution specified by |image_format|.</p>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     <tr id="MAX_WATCH_DEVICES_EVENTS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device_watcher.fidl;l=6">MAX_WATCH_DEVICES_EVENTS</a></td>
@@ -925,7 +996,8 @@ reflecting the native resolution specified by |image_format|.</p>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
     
 </table>
@@ -939,6 +1011,7 @@ reflecting the native resolution specified by |image_format|.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device_watcher.fidl;l=8">DeviceId</a></td>
             <td>
                 <code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 

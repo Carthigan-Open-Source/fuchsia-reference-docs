@@ -5,16 +5,19 @@
 # fuchsia.hardware.power.sensor
 
 
+
 ## **PROTOCOLS**
 
 ## PowerSensor {#PowerSensor}
 *Defined in [fuchsia.hardware.power.sensor/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.power.sensor/sensor.fidl;l=9)*
 
 
+
 ### ConnectServer {#PowerSensor.ConnectServer}
 
 <p>Tells the driver to start listening for fuchsia.hardware.power.sensor messages on server.
 See sdk/fidl/fuchsia.hardware.power.sensor/sensor.fidl.</p>
+
 
 #### Request {#PowerSensor.ConnectServer_Request}
 <table>

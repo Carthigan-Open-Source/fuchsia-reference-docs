@@ -5,6 +5,7 @@
 # fuchsia.pkg
 
 
+
 ## **PROTOCOLS**
 
 ## BlobIdIterator {#BlobIdIterator}
@@ -13,6 +14,7 @@
 <p>A chunked iterator of blob IDs, allowing transfer of more blob IDs that can
 fit in a single FIDL message.</p>
 
+
 ### Next {#BlobIdIterator.Next}
 
 <p>Responds with the next chunk of blob IDs. When the iterator is
@@ -20,6 +22,7 @@ exhausted, responds with an empty vector and closes the connection.</p>
 <ul>
 <li>response <code>blobs</code> the next chunk of blob IDs.</li>
 </ul>
+
 
 #### Request {#BlobIdIterator.Next_Request}
 <table>
@@ -43,6 +46,7 @@ exhausted, responds with an empty vector and closes the connection.</p>
 <p>A chunked iterator of <a class='link' href='#BlobInfo'>BlobInfo</a>, allowing transfer of more <a class='link' href='#BlobInfo'>BlobInfo</a>s
 that can fit in a single FIDL message.</p>
 
+
 ### Next {#BlobInfoIterator.Next}
 
 <p>Responds with the next chunk of <a class='link' href='#BlobInfo'>BlobInfo</a>s. When the iterator is
@@ -50,6 +54,7 @@ exhausted, responds with an empty vector and closes the connection.</p>
 <ul>
 <li>response <code>blobs</code> the next chunk of <a class='link' href='#BlobInfo'>BlobInfo</a>s.</li>
 </ul>
+
 
 #### Request {#BlobInfoIterator.Next_Request}
 <table>
@@ -75,6 +80,7 @@ exhausted, responds with an empty vector and closes the connection.</p>
 exclusively by fuchsia.fonts.Provider.</p>
 <p>DEPRECATED. This is an interim solution, and will be revisited when Component Framework v2
 becomes available and allows non-component packages and easier directory routing.</p>
+<p><b>DEPRECATED </b>- For use only in Font Provider. To be replaced after Components v2 launch.</p>
 
 ### Resolve {#FontResolver.Resolve}
 
@@ -100,6 +106,7 @@ not known to be a font package.</li>
 </ul>
 </li>
 </ul>
+
 
 #### Request {#FontResolver.Resolve_Request}
 <table>
@@ -132,6 +139,7 @@ not known to be a font package.</li>
 
 <p>A collection of TUF repositories contained in an attached storage device.</p>
 
+
 ### GetBlob {#LocalMirror.GetBlob}
 
 <p>Obtains and returns a blob from an attached storage device.</p>
@@ -145,6 +153,7 @@ will receive an OnOpen with <code>Status::NOT_FOUND</code>.</li>
 <ul>
 <li>error a <code>GetBlobError</code> value</li>
 </ul>
+
 
 #### Request {#LocalMirror.GetBlob_Request}
 <table>
@@ -189,6 +198,7 @@ will receive an OnOpen with <code>Status::NOT_FOUND</code>.</li>
 <ul>
 <li>error a <code>GetMetadataError</code> value</li>
 </ul>
+
 
 #### Request {#LocalMirror.GetMetadata_Request}
 <table>
@@ -244,6 +254,7 @@ fetched and written.</li>
 complete the pending <a class='link' href='#PackageCache.Get'>PackageCache.Get</a> request and close this channel
 with a <code>ZX_OK</code> epitaph.</p>
 
+
 ### Abort {#NeededBlobs.Abort}
 
 <p>Aborts this caching operation for the package.</p>
@@ -253,6 +264,7 @@ closed. Once this request is acknowledged, this channel will be closed.</p>
 <p>Note, dropping this NeededBlobs channel without writing all needed blobs
 will also abort the package cache operation. However, this API provides
 the ability to wait for the operation to be torn down.</p>
+
 
 #### Request {#NeededBlobs.Abort_Request}
 <table>
@@ -279,6 +291,7 @@ package open request will complete.</p>
 <li>request <code>iterator</code> a request for an iterator of <a class='link' href='#BlobInfo'>BlobInfo</a> of blobs
 that the client should try to write.</li>
 </ul>
+
 
 #### Request {#NeededBlobs.GetMissingBlobs_Request}
 <table>
@@ -314,6 +327,7 @@ need to be written by the client, and <code>file</code> will be closed.</li>
 request, though the server end may abort this cache operation on
 errors it considers to be fatal.</li>
 </ul>
+
 
 #### Request {#NeededBlobs.OpenBlob_Request}
 <table>
@@ -367,6 +381,7 @@ request, though the server end may abort this cache operation on
 errors it considers to be fatal.</li>
 </ul>
 
+
 #### Request {#NeededBlobs.OpenMetaBlob_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -395,6 +410,7 @@ errors it considers to be fatal.</li>
 <p>This is intended to be implemented by the package manager component and used by
 package resolver components.</p>
 
+
 ### BasePackageIndex {#PackageCache.BasePackageIndex}
 
 <p>Retrieves a chunk iterator to the base package index.</p>
@@ -402,6 +418,7 @@ package resolver components.</p>
 <li>request <code>iterator</code> a request for the <code>PackageIndexIterator</code> that will return sets of
 <code>PackageIndexEntry</code> objects until all packages in the base index have been iterated.</li>
 </ul>
+
 
 #### Request {#PackageCache.BasePackageIndex_Request}
 <table>
@@ -441,6 +458,7 @@ all the missing blobs were downloaded to the system.</li>
 </ul>
 </li>
 </ul>
+
 
 #### Request {#PackageCache.Get_Request}
 <table>
@@ -495,6 +513,7 @@ successfully cached.</li>
 </li>
 </ul>
 
+
 #### Request {#PackageCache.Open_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -537,6 +556,7 @@ successfully cached.</li>
 </li>
 </ul>
 
+
 #### Request {#PackageCache.Sync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -559,6 +579,7 @@ successfully cached.</li>
 <p>A chunk iterator for the package index. This is required because it is possible for the
 package index to be too large to send over in a single request (over 64KiB).</p>
 
+
 ### Next {#PackageIndexIterator.Next}
 
 <p>Returns the next chunk of package index entries. When the iterator is exhausted,
@@ -566,6 +587,7 @@ this returns an empty vector.</p>
 <ul>
 <li>response <code>entries</code> the next chunk of entries in the package index.</li>
 </ul>
+
 
 #### Request {#PackageIndexIterator.Next_Request}
 <table>
@@ -590,6 +612,7 @@ this returns an empty vector.</p>
 <p>This is intended to be implemented by package resolver components, and used by
 repository administration tools.</p>
 
+
 ### GetHash {#PackageResolver.GetHash}
 
 <p>Determines the hash of a package.</p>
@@ -611,6 +634,7 @@ while handling the request.</li>
 </ul>
 </li>
 </ul>
+
 
 #### Request {#PackageResolver.GetHash_Request}
 <table>
@@ -650,6 +674,7 @@ been successfully cached.</li>
 <li>error indicates failure. See <code>ResolveError</code> for values and error scenarios.</li>
 </ul>
 
+
 #### Request {#PackageResolver.Resolve_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -686,6 +711,7 @@ been successfully cached.</li>
 
 <p>This configures a package resolver.</p>
 
+
 ### SetExperimentState {#PackageResolverAdmin.SetExperimentState}
 
 <p>Sets an experiment toggle to a specific state (on or off).</p>
@@ -695,6 +721,7 @@ is running.</p>
 <li>request <code>experiment_id</code> the experiment to enable or disable.</li>
 <li>request <code>state</code> the state the experiment should be set to.</li>
 </ul>
+
 
 #### Request {#PackageResolverAdmin.SetExperimentState_Request}
 <table>
@@ -722,6 +749,7 @@ is running.</p>
 
 <p>The iterator over all the repositories defined in a <code>PackageResolver</code>.</p>
 
+
 ### Next {#RepositoryIterator.Next}
 
 <p>Advances the iterator and returns the next batch of repositories.</p>
@@ -729,6 +757,7 @@ is running.</p>
 <li>response <code>repos</code> a vector of <code>RepositoryConfig</code> repositories.
 Will return an empty vector when there are no more repositories.</li>
 </ul>
+
 
 #### Request {#RepositoryIterator.Next_Request}
 <table>
@@ -753,6 +782,7 @@ Will return an empty vector when there are no more repositories.</li>
 <p>This is intended to be implemented by package resolver components, and used by
 repository administration tools.</p>
 
+
 ### Add {#RepositoryManager.Add}
 
 <p>Adds a repository. This will overwrite the repository if it already exists.</p>
@@ -768,6 +798,7 @@ repository administration tools.</p>
 </ul>
 </li>
 </ul>
+
 
 #### Request {#RepositoryManager.Add_Request}
 <table>
@@ -807,6 +838,7 @@ repository administration tools.</p>
 </li>
 </ul>
 
+
 #### Request {#RepositoryManager.AddMirror_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -840,6 +872,7 @@ repository administration tools.</p>
 <li>request <code>iterator</code> a request for an iterator.</li>
 </ul>
 
+
 #### Request {#RepositoryManager.List_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -870,6 +903,7 @@ but in-flight downloads may not be interrupted.</p>
 </ul>
 </li>
 </ul>
+
 
 #### Request {#RepositoryManager.Remove_Request}
 <table>
@@ -910,6 +944,7 @@ in-flight downloads may not be interrupted.</p>
 </li>
 </ul>
 
+
 #### Request {#RepositoryManager.RemoveMirror_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -948,10 +983,12 @@ Documentation on <a href="https://fuchsia.dev/fuchsia-src/concepts/packages/garb
 details on various types of package indexes (static, retained, etc) and
 describes when a package will be garbage collected or retained.</p>
 
+
 ### Clear {#RetainedPackages.Clear}
 
 <p>Atomically clear the retained package set, releasing any previously
 retained packages.</p>
+
 
 #### Request {#RetainedPackages.Clear_Request}
 <table>
@@ -973,6 +1010,7 @@ Duplicate IDs provided will be merged and processed as a single one.</p>
 <li>request <code>iterator</code> an iterator of package blob IDs that should be
 retained.</li>
 </ul>
+
 
 #### Request {#RetainedPackages.Replace_Request}
 <table>
@@ -1001,13 +1039,15 @@ retained.</li>
 packaging system.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlobId.merkle_root">
             <td><code>merkle_root</code></td>
             <td>
                 <code>uint8[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1019,26 +1059,30 @@ packaging system.</p>
 artifact's length in bytes.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlobInfo.blob_id">
             <td><code>blob_id</code></td>
             <td>
                 <code><a class='link' href='#BlobId'>BlobId</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="BlobInfo.length">
             <td><code>length</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### FontResolver_Resolve_Response  {#FontResolver_Resolve_Response data-text="FontResolver_Resolve_Response"}
 *Defined in [fuchsia.pkg/font_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/font_resolver.fidl;l=38)*
+
 
 
 
@@ -1051,12 +1095,14 @@ artifact's length in bytes.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### LocalMirror_GetMetadata_Response  {#LocalMirror_GetMetadata_Response data-text="LocalMirror_GetMetadata_Response"}
 *Defined in [fuchsia.pkg/local_mirror.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/local_mirror.fidl;l=27)*
+
 
 
 
@@ -1069,13 +1115,15 @@ artifact's length in bytes.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NeededBlobs_OpenBlob_Response.needed">
             <td><code>needed</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1085,19 +1133,22 @@ artifact's length in bytes.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NeededBlobs_OpenMetaBlob_Response.needed">
             <td><code>needed</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### PackageCache_Get_Response  {#PackageCache_Get_Response data-text="PackageCache_Get_Response"}
 *Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=39)*
+
 
 
 
@@ -1110,12 +1161,14 @@ artifact's length in bytes.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### PackageCache_Sync_Response  {#PackageCache_Sync_Response data-text="PackageCache_Sync_Response"}
 *Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=67)*
+
 
 
 
@@ -1129,20 +1182,23 @@ artifact's length in bytes.</p>
 <p>A single entry in the package index.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PackageIndexEntry.package_url">
             <td><code>package_url</code></td>
             <td>
                 <code><a class='link' href='#PackageUrl'>PackageUrl</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr><tr id="PackageIndexEntry.meta_far_blob_id">
             <td><code>meta_far_blob_id</code></td>
             <td>
                 <code><a class='link' href='#BlobId'>BlobId</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1152,19 +1208,22 @@ artifact's length in bytes.</p>
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PackageResolver_GetHash_Response.meta_far_blob_id">
             <td><code>meta_far_blob_id</code></td>
             <td>
                 <code><a class='link' href='#BlobId'>BlobId</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### PackageResolver_Resolve_Response  {#PackageResolver_Resolve_Response data-text="PackageResolver_Resolve_Response"}
 *Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/resolver.fidl;l=66)*
+
 
 
 
@@ -1179,19 +1238,22 @@ artifact's length in bytes.</p>
 https://fuchsia.dev/fuchsia-src/concepts/packages/package_url#package_identity</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PackageUrl.url">
             <td><code>url</code></td>
             <td>
                 <code>string[2048]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### RepositoryManager_AddMirror_Response  {#RepositoryManager_AddMirror_Response data-text="RepositoryManager_AddMirror_Response"}
 *Defined in [fuchsia.pkg/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/repo.fidl;l=51)*
+
 
 
 
@@ -1204,6 +1266,7 @@ https://fuchsia.dev/fuchsia-src/concepts/packages/package_url#package_identity</
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
@@ -1213,12 +1276,14 @@ https://fuchsia.dev/fuchsia-src/concepts/packages/package_url#package_identity</
 
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### RepositoryManager_Remove_Response  {#RepositoryManager_Remove_Response data-text="RepositoryManager_Remove_Response"}
 *Defined in [fuchsia.pkg/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/repo.fidl;l=38)*
+
 
 
 
@@ -1233,13 +1298,15 @@ https://fuchsia.dev/fuchsia-src/concepts/packages/package_url#package_identity</
 https://fuchsia.dev/fuchsia-src/concepts/packages/package_url#repository_identity</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RepositoryUrl.url">
             <td><code>url</code></td>
             <td>
                 <code>string[2048]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1256,11 +1323,13 @@ Type: <code>uint64</code>
 <p>List of known experiment toggles.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ExperimentToggle.LIGHTBULB">
             <td><code>LIGHTBULB</code></td>
             <td><code>0</code></td>
             <td><p>This does nothing, but is visible in inspect.</p>
+
 </td>
         </tr></table>
 
@@ -1272,12 +1341,14 @@ Type: <code>uint32</code>
 <p>Error type for <a class='link' href='#LocalMirror.GetBlob'>LocalMirror.GetBlob</a>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GetBlobError.ERROR_OPENING_BLOB">
             <td><code>ERROR_OPENING_BLOB</code></td>
             <td><code>1</code></td>
             <td><p>An error occurred when opening the requested blob. This may (though
 does not necessarily) indicate the blobs directory does not exist.</p>
+
 </td>
         </tr></table>
 
@@ -1289,12 +1360,14 @@ Type: <code>uint32</code>
 <p>Error type for <a class='link' href='#LocalMirror.GetMetadata'>LocalMirror.GetMetadata</a>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GetMetadataError.ERROR_OPENING_METADATA">
             <td><code>ERROR_OPENING_METADATA</code></td>
             <td><code>1</code></td>
             <td><p>An error occurred when opening the requested metadata file. This may (though
 does not necessarily) indicate the metadata directory does not exist.</p>
+
 </td>
         </tr></table>
 
@@ -1306,26 +1379,31 @@ Type: <code>uint32</code>
 <p>Error type for <a class='link' href='#NeededBlobs.OpenMetaBlob'>NeededBlobs.OpenMetaBlob</a> and <a class='link' href='#NeededBlobs.OpenBlob'>NeededBlobs.OpenBlob</a>.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OpenBlobError.OUT_OF_SPACE">
             <td><code>OUT_OF_SPACE</code></td>
             <td><code>1</code></td>
             <td><p>There is insufficient storage space available to persist this blob.</p>
+
 </td>
         </tr><tr id="OpenBlobError.CONCURRENT_WRITE">
             <td><code>CONCURRENT_WRITE</code></td>
             <td><code>2</code></td>
             <td><p>This blob is already open for write by another cache operation.</p>
+
 </td>
         </tr><tr id="OpenBlobError.UNSPECIFIED_IO">
             <td><code>UNSPECIFIED_IO</code></td>
             <td><code>3</code></td>
             <td><p>An unspecified error occured during underlying I/O.</p>
+
 </td>
         </tr><tr id="OpenBlobError.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>4</code></td>
             <td><p>An unspecified error occured.</p>
+
 </td>
         </tr></table>
 
@@ -1337,18 +1415,21 @@ Type: <code>uint32</code>
 <p>Where the repository storage is written to.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RepositoryStorageType.EPHEMERAL">
             <td><code>EPHEMERAL</code></td>
             <td><code>1</code></td>
             <td><p>Ephemeral, or in-memory storage. This repository metadata will be lost
 when the process or device is restarted. The default type.</p>
+
 </td>
         </tr><tr id="RepositoryStorageType.PERSISTENT">
             <td><code>PERSISTENT</code></td>
             <td><code>2</code></td>
             <td><p>Persistent, where the repository metadata is written to mutable storage
 and is available after a reboot.</p>
+
 </td>
         </tr></table>
 
@@ -1360,56 +1441,67 @@ Type: <code>int32</code>
 <p>Error codes for PackageResolver operations.</p>
 
 
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ResolveError.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>1</code></td>
             <td><p>The resolver encountered an otherwise unspecified error while handling the request.</p>
+
 </td>
         </tr><tr id="ResolveError.ACCESS_DENIED">
             <td><code>ACCESS_DENIED</code></td>
             <td><code>2</code></td>
             <td><p>The resolver does not have permission to fetch a package blob.</p>
+
 </td>
         </tr><tr id="ResolveError.IO">
             <td><code>IO</code></td>
             <td><code>3</code></td>
             <td><p>Some unspecified error during I/O.</p>
+
 </td>
         </tr><tr id="ResolveError.BLOB_NOT_FOUND">
             <td><code>BLOB_NOT_FOUND</code></td>
             <td><code>4</code></td>
             <td><p>The package blob does not exist.</p>
+
 </td>
         </tr><tr id="ResolveError.PACKAGE_NOT_FOUND">
             <td><code>PACKAGE_NOT_FOUND</code></td>
             <td><code>5</code></td>
             <td><p>The package does not exist.</p>
+
 </td>
         </tr><tr id="ResolveError.REPO_NOT_FOUND">
             <td><code>REPO_NOT_FOUND</code></td>
             <td><code>6</code></td>
             <td><p>The resolver does not know about the repo.</p>
+
 </td>
         </tr><tr id="ResolveError.NO_SPACE">
             <td><code>NO_SPACE</code></td>
             <td><code>7</code></td>
             <td><p>There is no space available to store the package or metadata.</p>
+
 </td>
         </tr><tr id="ResolveError.UNAVAILABLE_BLOB">
             <td><code>UNAVAILABLE_BLOB</code></td>
             <td><code>8</code></td>
             <td><p>The resolver is currently unable to fetch a package blob.</p>
+
 </td>
         </tr><tr id="ResolveError.UNAVAILABLE_REPO_METADATA">
             <td><code>UNAVAILABLE_REPO_METADATA</code></td>
             <td><code>9</code></td>
             <td><p>The resolver is currently unable to fetch a repository's metadata.</p>
+
 </td>
         </tr><tr id="ResolveError.INVALID_URL">
             <td><code>INVALID_URL</code></td>
             <td><code>10</code></td>
             <td><p>The <code>package_url</code> provided to resolver is invalid.</p>
+
 </td>
         </tr></table>
 
@@ -1425,6 +1517,7 @@ Type: <code>int32</code>
 <p>The configuration necessary to connect to a mirror.</p>
 
 
+
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="MirrorConfig.mirror_url">
@@ -1434,6 +1527,7 @@ Type: <code>int32</code>
                 <code>string</code>
             </td>
             <td><p>The base URL of the TUF metadata on this mirror. Required.</p>
+
 </td>
         </tr><tr id="MirrorConfig.subscribe">
             <td>2</td>
@@ -1442,6 +1536,7 @@ Type: <code>int32</code>
                 <code>bool</code>
             </td>
             <td><p>Whether or not to automatically monitor the mirror for updates. Required.</p>
+
 </td>
         </tr><tr id="MirrorConfig.">
             <td>3</td>
@@ -1449,7 +1544,8 @@ Type: <code>int32</code>
             <td>
                 <code></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="MirrorConfig.blob_mirror_url">
             <td>4</td>
             <td><code>blob_mirror_url</code></td>
@@ -1458,6 +1554,7 @@ Type: <code>int32</code>
             </td>
             <td><p>The URL where blobs from this mirror should be fetched.  Optional.
 If absent presumed to be <code>mirror_url + &quot;/blobs&quot;</code>.</p>
+
 </td>
         </tr></table>
 
@@ -1467,6 +1564,7 @@ If absent presumed to be <code>mirror_url + &quot;/blobs&quot;</code>.</p>
 *Defined in [fuchsia.pkg/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/repo.fidl;l=77)*
 
 <p>The configuration necessary to connect to a repository and its mirrors.</p>
+
 
 
 <table>
@@ -1479,6 +1577,7 @@ If absent presumed to be <code>mirror_url + &quot;/blobs&quot;</code>.</p>
             </td>
             <td><p>A fuchsia-pkg URL identifying the repository. Required.</p>
 <p>Example: fuchsia-pkg://example.com/</p>
+
 </td>
         </tr><tr id="RepositoryConfig.root_keys">
             <td>2</td>
@@ -1489,6 +1588,7 @@ If absent presumed to be <code>mirror_url + &quot;/blobs&quot;</code>.</p>
             <td><p>A vector of public keys that have signed the initial trusted root
 metadata. Required.</p>
 <p>These keys must match one of the trusted keys known to the system.</p>
+
 </td>
         </tr><tr id="RepositoryConfig.mirrors">
             <td>3</td>
@@ -1497,6 +1597,7 @@ metadata. Required.</p>
                 <code>vector&lt;<a class='link' href='#MirrorConfig'>MirrorConfig</a>&gt;</code>
             </td>
             <td><p>The repository mirrors that serve the package contents. Required.</p>
+
 </td>
         </tr><tr id="RepositoryConfig.update_package_url">
             <td>4</td>
@@ -1506,6 +1607,7 @@ metadata. Required.</p>
             </td>
             <td><p>The package URL of the system update package. Optional.</p>
 <p>Only used for the fuchsia-pkg://fuchsia.com/ repo.</p>
+
 </td>
         </tr><tr id="RepositoryConfig.root_version">
             <td>5</td>
@@ -1523,6 +1625,7 @@ latest version before the resolver fetches any targets.</p>
 kept reasonably in sync with the most recent published version of the
 root metadata, as that avoids the risk of an old and unused root key
 being used to compromise resolvers during the trust initialization.</p>
+
 </td>
         </tr><tr id="RepositoryConfig.root_threshold">
             <td>6</td>
@@ -1533,6 +1636,7 @@ being used to compromise resolvers during the trust initialization.</p>
             <td><p>The number of <code>root_keys</code> that need to have signed the root metadata for it
 to be considered trusted. This value must be greater than or equal to 1.
 Optional, if absent presumed to be 1.</p>
+
 </td>
         </tr><tr id="RepositoryConfig.use_local_mirror">
             <td>7</td>
@@ -1542,6 +1646,7 @@ Optional, if absent presumed to be 1.</p>
             </td>
             <td><p>Whether the package resolver should check attached storage for blobs and
 repository metadata. Optional, if absent presumed to be false.</p>
+
 </td>
         </tr><tr id="RepositoryConfig.storage_type">
             <td>8</td>
@@ -1551,6 +1656,7 @@ repository metadata. Optional, if absent presumed to be false.</p>
             </td>
             <td><p>Controls how repository metadata is persisted across reboots. Optional, if absent presumed
 to be EPHEMERAL.</p>
+
 </td>
         </tr></table>
 
@@ -1562,23 +1668,27 @@ to be EPHEMERAL.</p>
 *Defined in [fuchsia.pkg/font_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/font_resolver.fidl;l=38)*
 
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FontResolver_Resolve_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FontResolver_Resolve_Response'>FontResolver_Resolve_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="FontResolver_Resolve_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### LocalMirror_GetBlob_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LocalMirror_GetBlob_Result data-text="LocalMirror_GetBlob_Result"}
 *Defined in [fuchsia.pkg/local_mirror.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/local_mirror.fidl;l=40)*
+
 
 
 <table>
@@ -1587,17 +1697,20 @@ to be EPHEMERAL.</p>
             <td>
                 <code><a class='link' href='#LocalMirror_GetBlob_Response'>LocalMirror_GetBlob_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LocalMirror_GetBlob_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#GetBlobError'>GetBlobError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### LocalMirror_GetMetadata_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LocalMirror_GetMetadata_Result data-text="LocalMirror_GetMetadata_Result"}
 *Defined in [fuchsia.pkg/local_mirror.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/local_mirror.fidl;l=27)*
+
 
 
 <table>
@@ -1606,17 +1719,20 @@ to be EPHEMERAL.</p>
             <td>
                 <code><a class='link' href='#LocalMirror_GetMetadata_Response'>LocalMirror_GetMetadata_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="LocalMirror_GetMetadata_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#GetMetadataError'>GetMetadataError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### NeededBlobs_OpenBlob_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#NeededBlobs_OpenBlob_Result data-text="NeededBlobs_OpenBlob_Result"}
 *Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=166)*
+
 
 
 <table>
@@ -1625,17 +1741,20 @@ to be EPHEMERAL.</p>
             <td>
                 <code><a class='link' href='#NeededBlobs_OpenBlob_Response'>NeededBlobs_OpenBlob_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NeededBlobs_OpenBlob_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#OpenBlobError'>OpenBlobError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### NeededBlobs_OpenMetaBlob_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#NeededBlobs_OpenMetaBlob_Result data-text="NeededBlobs_OpenMetaBlob_Result"}
 *Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=127)*
+
 
 
 <table>
@@ -1644,17 +1763,20 @@ to be EPHEMERAL.</p>
             <td>
                 <code><a class='link' href='#NeededBlobs_OpenMetaBlob_Response'>NeededBlobs_OpenMetaBlob_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="NeededBlobs_OpenMetaBlob_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#OpenBlobError'>OpenBlobError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### PackageCache_Get_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PackageCache_Get_Result data-text="PackageCache_Get_Result"}
 *Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=39)*
+
 
 
 <table>
@@ -1663,17 +1785,20 @@ to be EPHEMERAL.</p>
             <td>
                 <code><a class='link' href='#PackageCache_Get_Response'>PackageCache_Get_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PackageCache_Get_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### PackageCache_Open_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PackageCache_Open_Result data-text="PackageCache_Open_Result"}
 *Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=53)*
+
 
 
 <table>
@@ -1682,17 +1807,20 @@ to be EPHEMERAL.</p>
             <td>
                 <code><a class='link' href='#PackageCache_Open_Response'>PackageCache_Open_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PackageCache_Open_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### PackageCache_Sync_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PackageCache_Sync_Result data-text="PackageCache_Sync_Result"}
 *Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=67)*
+
 
 
 <table>
@@ -1701,17 +1829,20 @@ to be EPHEMERAL.</p>
             <td>
                 <code><a class='link' href='#PackageCache_Sync_Response'>PackageCache_Sync_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PackageCache_Sync_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### PackageResolver_GetHash_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PackageResolver_GetHash_Result data-text="PackageResolver_GetHash_Result"}
 *Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/resolver.fidl;l=81)*
+
 
 
 <table>
@@ -1720,17 +1851,20 @@ to be EPHEMERAL.</p>
             <td>
                 <code><a class='link' href='#PackageResolver_GetHash_Response'>PackageResolver_GetHash_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PackageResolver_GetHash_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### PackageResolver_Resolve_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PackageResolver_Resolve_Result data-text="PackageResolver_Resolve_Result"}
 *Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/resolver.fidl;l=66)*
+
 
 
 <table>
@@ -1739,13 +1873,15 @@ to be EPHEMERAL.</p>
             <td>
                 <code><a class='link' href='#PackageResolver_Resolve_Response'>PackageResolver_Resolve_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="PackageResolver_Resolve_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ResolveError'>ResolveError</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### RepositoryKeyConfig [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RepositoryKeyConfig data-text="RepositoryKeyConfig"}
@@ -1754,6 +1890,7 @@ to be EPHEMERAL.</p>
 <p>The keys used by the repository to authenticate its packages.</p>
 <p>The only supported algorithm at the moment is ed25519.</p>
 
+
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositoryKeyConfig.ed25519_key">
             <td><code>ed25519_key</code></td>
@@ -1761,11 +1898,13 @@ to be EPHEMERAL.</p>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td><p>The raw ed25519 public key as binary data.</p>
+
 </td>
         </tr></table>
 
 ### RepositoryManager_AddMirror_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RepositoryManager_AddMirror_Result data-text="RepositoryManager_AddMirror_Result"}
 *Defined in [fuchsia.pkg/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/repo.fidl;l=51)*
+
 
 
 <table>
@@ -1774,17 +1913,20 @@ to be EPHEMERAL.</p>
             <td>
                 <code><a class='link' href='#RepositoryManager_AddMirror_Response'>RepositoryManager_AddMirror_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RepositoryManager_AddMirror_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### RepositoryManager_Add_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RepositoryManager_Add_Result data-text="RepositoryManager_Add_Result"}
 *Defined in [fuchsia.pkg/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/repo.fidl;l=23)*
+
 
 
 <table>
@@ -1793,17 +1935,20 @@ to be EPHEMERAL.</p>
             <td>
                 <code><a class='link' href='#RepositoryManager_Add_Response'>RepositoryManager_Add_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RepositoryManager_Add_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### RepositoryManager_RemoveMirror_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RepositoryManager_RemoveMirror_Result data-text="RepositoryManager_RemoveMirror_Result"}
 *Defined in [fuchsia.pkg/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/repo.fidl;l=66)*
+
 
 
 <table>
@@ -1812,17 +1957,20 @@ to be EPHEMERAL.</p>
             <td>
                 <code><a class='link' href='#RepositoryManager_RemoveMirror_Response'>RepositoryManager_RemoveMirror_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RepositoryManager_RemoveMirror_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 ### RepositoryManager_Remove_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RepositoryManager_Remove_Result data-text="RepositoryManager_Remove_Result"}
 *Defined in [fuchsia.pkg/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/repo.fidl;l=38)*
+
 
 
 <table>
@@ -1831,13 +1979,15 @@ to be EPHEMERAL.</p>
             <td>
                 <code><a class='link' href='#RepositoryManager_Remove_Response'>RepositoryManager_Remove_Response</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr><tr id="RepositoryManager_Remove_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
         </tr></table>
 
 
