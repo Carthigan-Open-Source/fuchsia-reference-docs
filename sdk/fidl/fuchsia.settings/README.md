@@ -1441,9 +1441,9 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ThemeType.DEFAULT">
             <td><code>DEFAULT</code></td>
             <td><code>0</code></td>
-            <td><p>When <code>ThemeType</code> is set to <code>DEFAULT</code> it is up to the specific product to
-determine what that actually means. It is not directly related to either
-<code>LIGHT</code> or <code>DARK</code>.</p>
+            <td><p>When <code>ThemeType</code> is set to <code>DEFAULT</code> it is up to the specific
+<a href="https://fuchsia.dev/fuchsia-src/concepts/build_system/boards_and_products?hl=en#products">product</a>
+to determine what that actually means.</p>
 
 </td>
         </tr><tr id="ThemeType.LIGHT">
