@@ -104,6 +104,38 @@
 
 
 
+## ProductPolicyProvider {#ProductPolicyProvider}
+*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=48)*
+
+
+
+### Get {#ProductPolicyProvider.Get}
+
+
+
+#### Request {#ProductPolicyProvider.Get_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>dir</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### Processed {#ProductPolicyProvider.Processed}
+
+
+
+#### Request {#ProductPolicyProvider.Processed_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ## Provider {#Provider}
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=20)*
 
@@ -137,7 +169,7 @@
 
 
 ## State {#State}
-*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=49)*
+*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=54)*
 
 <p>Protocol to watch for changes when a migration of system data is started.</p>
 

@@ -1743,8 +1743,6 @@ toc:
     path: /reference/fidl/llcpptest.protocol.test
   - title: llcpptest.transitional.test
     path: /reference/fidl/llcpptest.transitional.test
-  - title: llcpptest.v2integration.test
-    path: /reference/fidl/llcpptest.v2integration.test
   - title: measuretape
     path: /reference/fidl/measuretape
   - title: middle
@@ -1771,8 +1769,6 @@ toc:
     path: /reference/fidl/test.focus
   - title: test.inspect.validate
     path: /reference/fidl/test.inspect.validate
-  - title: test.log.stdio
-    path: /reference/fidl/test.log.stdio
   - title: test.mixer
     path: /reference/fidl/test.mixer
   - title: test.modular.agent

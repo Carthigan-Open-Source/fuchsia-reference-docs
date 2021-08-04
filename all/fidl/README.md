@@ -3562,10 +3562,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="llcpptest.v2integration.test/index">llcpptest.v2integration.test</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="measuretape/index">measuretape</a></td>
     <td></td>
 </tr>
@@ -3621,10 +3617,6 @@
  commands, the Validator program will analyze the VMO contents for
  correctness and memory-packing efficiency.)
 </td>
-</tr>
-<tr>
-    <td><a href="test.log.stdio/index">test.log.stdio</a></td>
-    <td></td>
 </tr>
 <tr>
     <td><a href="test.mixer/index">test.mixer</a></td>
