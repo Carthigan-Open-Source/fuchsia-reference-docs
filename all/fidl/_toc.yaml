@@ -1743,6 +1743,8 @@ toc:
     path: /reference/fidl/llcpptest.protocol.test
   - title: llcpptest.transitional.test
     path: /reference/fidl/llcpptest.transitional.test
+  - title: llcpptest.v2integration.test
+    path: /reference/fidl/llcpptest.v2integration.test
   - title: measuretape
     path: /reference/fidl/measuretape
   - title: middle

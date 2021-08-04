@@ -300,7 +300,7 @@ than the one requested.</li>
         </tr></table>
 
 ## Port {#Port}
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=93)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=91)*
 
 <p>A logical port belonging to a <a class='link' href='#Device'>Device</a>.</p>
 
@@ -558,7 +558,7 @@ removed from the device, doing so causes <code>ZX_ERR_NOT_FOUND</code> to be ret
         </tr></table>
 
 ## StatusWatcher {#StatusWatcher}
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=52)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=50)*
 
 <p>Provides a way to receive updates on port status changes.</p>
 
@@ -734,20 +734,18 @@ that do not perform parsing are encouraged to just use the <a class='link' href=
 
 ## **ENUMS**
 
-### DeviceClass [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DeviceClass}
+### DeviceClass [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DeviceClass}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=21)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=18)*
 
 <p>Network device class.</p>
-<p><em>Note</em>: Device implementers are encouraged to propose additions to this enumeration to avoid
-using ill-fitting classes if there's not a good match available.</p>
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceClass.VIRTUAL">
-            <td><code>VIRTUAL</code></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceClass.UNKNOWN">
+            <td><code>UNKNOWN</code></td>
             <td><code>0</code></td>
             <td>
 </td>
@@ -769,11 +767,6 @@ using ill-fitting classes if there's not a good match available.</p>
         </tr><tr id="DeviceClass.BRIDGE">
             <td><code>BRIDGE</code></td>
             <td><code>4</code></td>
-            <td>
-</td>
-        </tr><tr id="DeviceClass.WLAN_AP">
-            <td><code>WLAN_AP</code></td>
-            <td><code>5</code></td>
             <td>
 </td>
         </tr></table>
@@ -1085,7 +1078,7 @@ the <code>TX_ACCEL_n</code> flag.</p>
 ### PortInfo  {#PortInfo data-text="PortInfo"}
 
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=70)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=68)*
 
 <p>Logical port information.</p>
 
@@ -1142,7 +1135,7 @@ frame.</p>
 ### PortStatus  {#PortStatus data-text="PortStatus"}
 
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=41)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=39)*
 
 <p>Dynamic port information.</p>
 
@@ -1581,7 +1574,7 @@ in contrast, will NEVER receive an rx frame with the <code>RX_VALIDATION_ERROR</
 ### StatusFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StatusFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=34)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=32)*
 
 <p>Port status bits, reported in <a class='link' href='#PortStatus.flags'>PortStatus.flags</a>.</p>
 
@@ -1823,7 +1816,7 @@ acceleration flags bitfield.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PortClass">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=31">PortClass</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=29">PortClass</a></td>
             <td>
                 <code>fuchsia.hardware.network/DeviceClass</code></td>
             <td><p>Network port class.</p>
