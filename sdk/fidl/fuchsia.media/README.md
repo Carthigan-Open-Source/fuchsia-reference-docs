@@ -2014,56 +2014,9 @@ this as the stream's reference clock, then rate-adjust it subsequently as needed
 
 
 ## ProfileProvider {#ProfileProvider}
-*Defined in [fuchsia.media/profile_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/profile_provider.fidl;l=10)*
+*Defined in [fuchsia.media/profile_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/profile_provider.fidl;l=9)*
 
 
-
-### RegisterHandler {#ProfileProvider.RegisterHandler}
-
-<p>Register a thread as a media thread. This notifies the media subsystem
-that this thread should have an elevated scheduling profile applied to
-it in order to meet audio or video deadlines.</p>
-<p><code>name</code> is the name of the component requesting the profile.
-<code>period</code> is the suggested interval to be scheduled at.</p>
-<p>Returns the period and capacity that was applied, if a deadline profile
-was selected. Returns 0 if no deadline profile was selected.</p>
-
-
-#### Request {#ProfileProvider.RegisterHandler_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>thread_handle</code></td>
-            <td>
-                <code>handle&lt;thread&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-        </tr><tr>
-            <td><code>period</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response {#ProfileProvider.RegisterHandler_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>period</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
-            </td>
-        </tr><tr>
-            <td><code>capacity</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
-            </td>
-        </tr></table>
 
 ### RegisterHandlerWithCapacity {#ProfileProvider.RegisterHandlerWithCapacity}
 
