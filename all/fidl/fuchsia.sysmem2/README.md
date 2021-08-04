@@ -162,7 +162,7 @@ triggered only once per Heap instance.</p>
 ### CoherencyDomain [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CoherencyDomain}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=211)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=217)*
 
 <p>Inaccessible is only for cases where there is no CPU-based access to the
 buffers.  A secure_required buffer can still have CoherencyDomain Cpu or
@@ -318,6 +318,15 @@ and should not be set.</p>
             <td><code>GOLDFISH_HOST_VISIBLE</code></td>
             <td><code>1152921504606978049</code></td>
             <td><p>Heap used by goldfish vulkan for host-visible memory.</p>
+
+</td>
+        </tr><tr id="HeapType.FRAMEBUFFER">
+            <td><code>FRAMEBUFFER</code></td>
+            <td><code>1152921504607043585</code></td>
+            <td><p>Heap used for display framebuffer. This is used by display drivers
+limited to a single framebuffer located at a specific physical address.
+The framebuffer heap makes it possible to create buffer collections
+for the framebuffer and enables sysmem support in these drivers.</p>
 
 </td>
         </tr></table>
@@ -706,7 +715,7 @@ use to the participant.</p>
 ### BufferMemoryConstraints  {#BufferMemoryConstraints data-text="BufferMemoryConstraints"}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=176)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=182)*
 
 
 
@@ -1008,7 +1017,7 @@ zeroes to RAM yet.  Flush is also performed if need_clear is true.</p>
 ### ImageFormat  {#ImageFormat data-text="ImageFormat"}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=342)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=348)*
 
 <p>Describes how an image is represented.</p>
 
@@ -1114,7 +1123,7 @@ means.</p>
 ### ImageFormatConstraints  {#ImageFormatConstraints data-text="ImageFormatConstraints"}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=219)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=225)*
 
 <p>Describes constraints on layout of image data in buffers.</p>
 
