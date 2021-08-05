@@ -280,6 +280,29 @@ the ViewRef is valid.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### ViewCreationToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ViewCreationToken data-text="ViewCreationToken"}
+*Defined in [fuchsia.ui.views/flatland_tokens.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/flatland_tokens.fidl;l=14)*
+
+<p>Two Flatland instances may be connected in a parent-child relationship. The child endpoint is
+held in a View. This view is strongly associated with a ViewRef and other related protocols.</p>
+<p>ViewCreationToken is a typed wrapper for a channel, representing the child endpoint of the
+connection between two Flatland instances. No messages will be sent over this channel, because
+it is only used as an unclonable object with peer.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewCreationToken.value">
+            <td><code>value</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ViewHolderToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ViewHolderToken data-text="ViewHolderToken"}
 *Defined in [fuchsia.ui.views/view_token.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/view_token.fidl;l=15)*
 
@@ -435,6 +458,29 @@ create a <code>ViewHolder</code> resource using the corresponding <code>ViewHold
             <td><code>value</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ViewportCreationToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ViewportCreationToken data-text="ViewportCreationToken"}
+*Defined in [fuchsia.ui.views/flatland_tokens.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/flatland_tokens.fidl;l=24)*
+
+<p>Two Flatland instances may be connected in a parent-child relationship. The parent endpoint is
+held in a Viewport.</p>
+<p>ViewportCreationToken is a typed wrapper for a channel, representing the parent endpoint of the
+connection between two Flatlands. No messages will be sent over this channel, because it is only
+used as an unclonable object with peer.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewportCreationToken.value">
+            <td><code>value</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
             </td>
             <td>
 </td>

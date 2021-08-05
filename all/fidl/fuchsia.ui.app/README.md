@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## TemporaryFlatlandViewProvider {#TemporaryFlatlandViewProvider}
-*Defined in [fuchsia.ui.app/view_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_provider.fidl;l=73)*
+*Defined in [fuchsia.ui.app/view_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_provider.fidl;l=72)*
 
 
 
@@ -23,7 +23,7 @@
     <tr>
             <td><code>view_creation_token</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#ViewCreationToken'>ViewCreationToken</a></code>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewCreationToken'>ViewCreationToken</a></code>
             </td>
         </tr><tr>
             <td><code>view_ref_control</code></td>
@@ -120,7 +120,7 @@ View's client should set the configuration prior to calling
 
 
 ## ViewProvider {#ViewProvider}
-*Defined in [fuchsia.ui.app/view_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_provider.fidl;l=21)*
+*Defined in [fuchsia.ui.app/view_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_provider.fidl;l=20)*
 
 <p>ViewProvider is the standard mechanism for two modules to each obtain half
 of a shared eventpair token.  The shared token is a capability allowing the
