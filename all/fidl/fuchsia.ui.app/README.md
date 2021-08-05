@@ -8,37 +8,6 @@
 
 ## **PROTOCOLS**
 
-## TemporaryFlatlandViewProvider {#TemporaryFlatlandViewProvider}
-*Defined in [fuchsia.ui.app/view_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_provider.fidl;l=72)*
-
-
-
-### CreateView {#TemporaryFlatlandViewProvider.CreateView}
-
-
-
-#### Request {#TemporaryFlatlandViewProvider.CreateView_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>view_creation_token</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewCreationToken'>ViewCreationToken</a></code>
-            </td>
-        </tr><tr>
-            <td><code>view_ref_control</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRefControl'>ViewRefControl</a></code>
-            </td>
-        </tr><tr>
-            <td><code>view_ref</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
-            </td>
-        </tr></table>
-
-
-
 ## View {#View}
 *Defined in [fuchsia.ui.app/view.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view.fidl;l=46)*
 
@@ -173,6 +142,25 @@ inter-process scene graph.</p>
 
 
 
+### CreateView2 {#ViewProvider.CreateView2}
+
+<p>Creates a new View under the control of the ViewProvider.</p>
+<p>The args are provided as a table, for forward compatibility.  See documentation on the
+individual table fields.</p>
+
+
+#### Request {#ViewProvider.CreateView2_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>args</code></td>
+            <td>
+                <code><a class='link' href='#CreateView2Args'>CreateView2Args</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### CreateViewWithViewRef {#ViewProvider.CreateViewWithViewRef}
 
 <p>Creates a new View under the control of the ViewProvider.</p>
@@ -237,6 +225,30 @@ night mode, high contrast mode, etc.</p>
 
 
 
+
+## **TABLES**
+
+### CreateView2Args [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateView2Args data-text="CreateView2Args"}
+
+
+*Defined in [fuchsia.ui.app/view_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.app/view_provider.fidl;l=80)*
+
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="CreateView2Args.view_creation_token">
+            <td>1</td>
+            <td><code>view_creation_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewCreationToken'>ViewCreationToken</a></code>
+            </td>
+            <td><p>Non-optional.  This token can be provided to Flatland to attach the client's child view
+to the parent's viewport.</p>
+
+</td>
+        </tr></table>
 
 
 
