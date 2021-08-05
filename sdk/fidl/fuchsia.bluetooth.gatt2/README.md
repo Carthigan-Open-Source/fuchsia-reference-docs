@@ -667,6 +667,45 @@ Consider reading attributes individually.</p>
 </td>
         </tr></table>
 
+### WriteMode [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WriteMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=214)*
+
+<p>Represents the supported write modes for writing characteristics &amp;
+descriptors to the server.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WriteMode.DEFAULT">
+            <td><code>DEFAULT</code></td>
+            <td><code>1</code></td>
+            <td><p>In <code>DEFAULT</code> mode, wait for a response from the server before returning
+and do not verify the echo response.</p>
+
+</td>
+        </tr><tr id="WriteMode.RELIABLE">
+            <td><code>RELIABLE</code></td>
+            <td><code>2</code></td>
+            <td><p>In <code>RELIABLE</code> mode, every value blob is verified against an echo
+response from the server. The procedure is aborted if a value blob has
+not been reliably delivered to the peer.</p>
+
+</td>
+        </tr><tr id="WriteMode.WITHOUT_RESPONSE">
+            <td><code>WITHOUT_RESPONSE</code></td>
+            <td><code>3</code></td>
+            <td><p>In <code>WITHOUT_RESPONSE</code> mode, delivery will not be confirmed before
+returning. Writing without a response is only supported for short
+characteristics with the <code>WRITE_WITHOUT_RESPONSE</code> property. The value
+must fit into a single message. It is guaranteed that at least 20 bytes
+will fit into a single message. If the value does not fit, a <code>FAILURE</code>
+error will be produced. The value will be written at offset 0.</p>
+
+</td>
+        </tr></table>
+
 
 
 ## **TABLES**
@@ -1067,7 +1106,7 @@ services.</p>
 ### WriteOptions  {#WriteOptions data-text="WriteOptions"}
 
 
-*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=213)*
+*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=232)*
 
 <p>Represents the supported options to write a characteristic value to a server.</p>
 
@@ -1075,20 +1114,15 @@ services.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="WriteOptions.with_response">
+    <tr id="WriteOptions.write_mode">
             <td>1</td>
-            <td><code>with_response</code></td>
+            <td><code>write_mode</code></td>
             <td>
-                <code>bool</code>
+                <code><a class='link' href='#WriteMode'>WriteMode</a></code>
             </td>
-            <td><p>If true, wait for acknowledgement from the peer before returning.</p>
-<p>If false, delivery will not be confirmed before returning. Writing
-without a response is only supported for short characteristics with the
-<code>WRITE_WITHOUT_RESPONSE</code> property. If the written value can't
-fit into a single message, a <code>FAILURE</code> error will be returned. To ensure
-that the value fits, it must be at most 20 bytes. <code>offset</code> must be 0.</p>
-<p>Optional.
-Default: true</p>
+            <td><p>The mode of the write operation.
+Optional.
+Default: <a class='link' href='#WriteMode.DEFAULT'>WriteMode.DEFAULT</a></p>
 
 </td>
         </tr><tr id="WriteOptions.offset">
@@ -1098,6 +1132,7 @@ Default: true</p>
                 <code>uint16</code>
             </td>
             <td><p>Request a write starting at the byte indicated.
+Must be missing or 0 if <code>write_mode</code> is <a class='link' href='#WriteMode.WITHOUT_RESPONSE'>WriteMode.WITHOUT_RESPONSE</a>.
 Optional.
 Default: 0</p>
 
