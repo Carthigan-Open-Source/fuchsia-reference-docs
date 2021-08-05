@@ -189,6 +189,8 @@ toc:
     path: /reference/fidl/fidl.rust.test.external
   - title: fidl.service.test
     path: /reference/fidl/fidl.service.test
+  - title: fidl.test.anonymous
+    path: /reference/fidl/fidl.test.anonymous
   - title: fidl.test.arrays
     path: /reference/fidl/fidl.test.arrays
   - title: fidl.test.bindingsdenylist

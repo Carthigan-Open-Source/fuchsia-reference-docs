@@ -383,6 +383,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.anonymous/index">fidl.test.anonymous</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.arrays/index">fidl.test.arrays</a></td>
     <td></td>
 </tr>
