@@ -129,7 +129,7 @@ channel once it is done.</p>
 
 
 ## RunController {#RunController}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=133)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=149)*
 
 <p>The server end will disconnect after all the suite runs have finished and
 the events are drained.
@@ -190,7 +190,7 @@ but will prevent starting new tests.</p>
 
 
 ## SuiteController {#SuiteController}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=179)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=195)*
 
 <p>The server end will disconnect after all the suite run has finished and
 all events are drained. If the client disconnects, the suite will be
@@ -252,7 +252,7 @@ all resources are released and all the events in this controller are drained.</p
 ## **STRUCTS**
 
 ### CaseArtifact [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CaseArtifact data-text="CaseArtifact"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=334)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=350)*
 
 
 
@@ -278,7 +278,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### CaseFinished  {#CaseFinished data-text="CaseFinished"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=303)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=319)*
 
 
 
@@ -296,7 +296,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### CaseFound  {#CaseFound data-text="CaseFound"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=244)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=260)*
 
 
 
@@ -324,7 +324,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### CaseStarted  {#CaseStarted data-text="CaseStarted"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=252)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=268)*
 
 
 
@@ -342,7 +342,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### CaseStopped  {#CaseStopped data-text="CaseStopped"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=298)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=314)*
 
 
 
@@ -378,7 +378,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### RunStarted  {#RunStarted data-text="RunStarted"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=169)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=185)*
 
 
 
@@ -388,7 +388,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### RunStopped  {#RunStopped data-text="RunStopped"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=171)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=187)*
 
 
 
@@ -398,7 +398,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### Stderr [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Stderr data-text="Stderr"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=323)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=339)*
 
 
 
@@ -416,7 +416,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### Stdout [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Stdout data-text="Stdout"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=319)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=335)*
 
 
 
@@ -434,7 +434,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### SuiteArtifact [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SuiteArtifact data-text="SuiteArtifact"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=339)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=355)*
 
 
 
@@ -452,7 +452,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### SuiteController_GetEvents_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SuiteController_GetEvents_Response data-text="SuiteController_GetEvents_Response"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=192)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=208)*
 
 
 
@@ -470,7 +470,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### SuiteStarted  {#SuiteStarted data-text="SuiteStarted"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=307)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=323)*
 
 
 
@@ -480,7 +480,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### SuiteStopped  {#SuiteStopped data-text="SuiteStopped"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=309)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=325)*
 
 
 
@@ -504,7 +504,7 @@ all resources are released and all the events in this controller are drained.</p
 ### CaseStatus [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CaseStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=257)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=273)*
 
 <p>Represent status of a test case run execution.</p>
 
@@ -596,7 +596,7 @@ Check logs and report bug.</p>
 ### LogsIteratorOption [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LogsIteratorOption}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=123)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=139)*
 
 <p>Option which specifies which kind of iterator the client supports</p>
 
@@ -618,7 +618,7 @@ Type: <code>uint32</code>
 ### SuiteStatus [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SuiteStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=278)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=294)*
 
 <p>Represents status of a suite run. This ordering is the explicit ordering of
 preference, from lowest priority to highest priority.
@@ -694,7 +694,7 @@ whole suite will be FAILED.</p>
 ### RunEvent [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RunEvent data-text="RunEvent"}
 
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=153)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=169)*
 
 
 
@@ -778,9 +778,28 @@ Test runners will decide how to pass these arguments to tests.</p>
             </td>
             <td><p>glob case filter. This filter will match based on glob pattern
 [https://en.wikipedia.org/wiki/Glob_(programming)].
-All the filters are ORed. If passed in, only tests matching these
-filters would be executed. If not specified then all test cases will
-be admitted which is equivalent to specifying [ &quot;*&quot; ]</p>
+Only test cases matching at least one pattern will be run. In
+addition, negative filters may be specified by prepending '-'. When
+negative filters are specified, test cases matching the negative filter
+are excluded.
+The behavior of combinations of these filters is as follows:</p>
+<ul>
+<li>When no filters are specified, all test cases are run.</li>
+<li>When only positive filters are specified, test cases that match at
+least one filter are run.</li>
+<li>When only negative filters are specified, test cases that match none
+of the filters are run.</li>
+<li>When both positive and negative filters are specified, test cases
+that match at least one positive filter, but do not match any
+negative filters, are run.</li>
+</ul>
+<p>For example, given that a suite has the test cases <code>Foo.Test1</code>,
+<code>Foo.Test2</code>, <code>Bar.Test1</code>, and <code>Bar.Test2</code>:</p>
+<ul>
+<li>The filters <code>[&quot;Foo.*&quot;]</code> will execute <code>Foo.Test1</code> and <code>Foo.Test2</code>.</li>
+<li>The filters <code>[&quot;-Foo.*&quot;]</code> will execute <code>Bar.Test1</code> and <code>Bar.Test2</code>.</li>
+<li>The filters <code>[&quot;Foo.*&quot;, &quot;-*.Test1&quot;]</code> will execute <code>Foo.Test2</code>.</li>
+</ul>
 
 </td>
         </tr><tr id="RunOptions.log_iterator">
@@ -798,7 +817,7 @@ Batch iterator.</p>
 ### SuiteEvent [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SuiteEvent data-text="SuiteEvent"}
 
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=197)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=213)*
 
 
 
@@ -828,7 +847,7 @@ Batch iterator.</p>
 ## **UNIONS**
 
 ### Artifact [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Artifact data-text="Artifact"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=313)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=329)*
 
 
 
@@ -904,7 +923,7 @@ Batch iterator.</p>
         </tr></table>
 
 ### RunEventPayload [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RunEventPayload data-text="RunEventPayload"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=162)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=178)*
 
 <p>Various events for run execution. The first event for a test run will
 always be <code>run_started</code>. <code>run_stopped</code> fires when the test run stops
@@ -931,7 +950,7 @@ and will always fire after <code>run_started</code>.</p>
         </tr></table>
 
 ### SuiteController_GetEvents_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SuiteController_GetEvents_Result data-text="SuiteController_GetEvents_Result"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=192)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=208)*
 
 
 
@@ -953,7 +972,7 @@ and will always fire after <code>run_started</code>.</p>
         </tr></table>
 
 ### SuiteEventPayload [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SuiteEventPayload data-text="SuiteEventPayload"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=210)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=226)*
 
 <p>Various events for test execution.</p>
 <p>First event for a test case will always be <code>case_found</code> and last will be
@@ -1036,7 +1055,7 @@ event.</p>
         </tr></table>
 
 ### Syslog [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Syslog data-text="Syslog"}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=327)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=343)*
 
 
 
@@ -1076,7 +1095,7 @@ event.</p>
 
 </td>
         </tr><tr id="TestCaseId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=242">TestCaseId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=258">TestCaseId</a></td>
             <td>
                 <code>uint32</code></td>
             <td><p>Test case identifier. Unique in a suite run.</p>
