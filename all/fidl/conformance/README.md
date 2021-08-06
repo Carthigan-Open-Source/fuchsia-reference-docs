@@ -6316,6 +6316,24 @@
         </tr>
 </table>
 
+### VectorWrapper  {#VectorWrapper data-text="VectorWrapper"}
+*Defined in [conformance/vectors.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/vectors.test.fidl;l=7)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorWrapper.v">
+            <td><code>v</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### XUnionWithStructStruct  {#XUnionWithStructStruct data-text="XUnionWithStructStruct"}
 *Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/transformer.test.fidl;l=229)*
 
