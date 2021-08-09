@@ -13,6 +13,22 @@
 
 
 
+### MethodWithRequest {#TestProtocol.MethodWithRequest}
+
+
+
+#### Request {#TestProtocol.MethodWithRequest_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>u</code></td>
+            <td>
+                <code><a class='link' href='#Uint32Union'>Uint32Union</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### MethodWithResponse {#TestProtocol.MethodWithResponse}
 
 

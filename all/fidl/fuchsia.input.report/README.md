@@ -1524,7 +1524,7 @@ Output information typically represents device output to the user
 ### SensorDescriptor  {#SensorDescriptor data-text="SensorDescriptor"}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=85)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=87)*
 
 <p>The capabilities of a sensor device.</p>
 
@@ -1609,12 +1609,21 @@ SensorReportingState.</p>
             <td><p>Sets the low threshold values for the given <code>SensorType</code>.</p>
 
 </td>
+        </tr><tr id="SensorFeatureDescriptor.sampling_rate">
+            <td>6</td>
+            <td><code>sampling_rate</code></td>
+            <td>
+                <code><a class='link' href='#Axis'>Axis</a></code>
+            </td>
+            <td><p>Describes the minimum and maximum sampling rate this sensor supports.</p>
+
+</td>
         </tr></table>
 
 ### SensorFeatureReport  {#SensorFeatureReport data-text="SensorFeatureReport"}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=101)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=103)*
 
 <p>A SensorFeatureReport describes the features of a given sensor. If a
 FeatureReport is sent to the Input Device it sets the configuration of the device.
@@ -1673,6 +1682,15 @@ the order of the descriptor's <code>threshold_high</code> vector.</p>
 the order of the descriptor's <code>threshold_low</code> vector.</p>
 
 </td>
+        </tr><tr id="SensorFeatureReport.sampling_rate">
+            <td>6</td>
+            <td><code>sampling_rate</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>The rate at which the sensor is sampled.</p>
+
+</td>
         </tr></table>
 
 ### SensorInputDescriptor  {#SensorInputDescriptor data-text="SensorInputDescriptor"}
@@ -1702,7 +1720,7 @@ These will directly correspond to the values in <code>SensorReport</code>.</p>
 ### SensorInputReport  {#SensorInputReport data-text="SensorInputReport"}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=91)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=93)*
 
 <p><code>SensorReport</code> gives the values measured by a sensor at a given point in time.</p>
 
