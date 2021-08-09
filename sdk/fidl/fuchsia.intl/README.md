@@ -52,6 +52,77 @@ override it and apply additional customizations.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+## TimeZones {#TimeZones}
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=65)*
+
+<p>Provides information about time zones and offers date-time conversion methods.</p>
+<p>TODO(fxbug.dev/81902): Add time zone info methods, including offsets from UTC.</p>
+
+
+### AbsoluteToCivilTime {#TimeZones.AbsoluteToCivilTime}
+
+<p>Converts the given absolute time to a civil date and time in the given time zone, using the
+Gregorian calendar.</p>
+
+
+#### Request {#TimeZones.AbsoluteToCivilTime_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>time_zone_id</code></td>
+            <td>
+                <code><a class='link' href='#TimeZoneId'>TimeZoneId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>absolute_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#TimeZones.AbsoluteToCivilTime_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TimeZones_AbsoluteToCivilTime_Result'>TimeZones_AbsoluteToCivilTime_Result</a></code>
+            </td>
+        </tr></table>
+
+### CivilToAbsoluteTime {#TimeZones.CivilToAbsoluteTime}
+
+<p>Converts the given civil date and time in the given time zone to nanoseconds since the Unix
+epoch.</p>
+
+
+#### Request {#TimeZones.CivilToAbsoluteTime_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>civil_time</code></td>
+            <td>
+                <code><a class='link' href='#CivilTime'>CivilTime</a></code>
+            </td>
+        </tr><tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#CivilToAbsoluteTimeOptions'>CivilToAbsoluteTimeOptions</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#TimeZones.CivilToAbsoluteTime_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TimeZones_CivilToAbsoluteTime_Result'>TimeZones_CivilToAbsoluteTime_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -135,9 +206,216 @@ Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday<
         </tr>
 </table>
 
+### TimeZones_AbsoluteToCivilTime_Response  {#TimeZones_AbsoluteToCivilTime_Response data-text="TimeZones_AbsoluteToCivilTime_Response"}
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=74)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TimeZones_AbsoluteToCivilTime_Response.civil_time">
+            <td><code>civil_time</code></td>
+            <td>
+                <code><a class='link' href='#CivilTime'>CivilTime</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TimeZones_CivilToAbsoluteTime_Response  {#TimeZones_CivilToAbsoluteTime_Response data-text="TimeZones_CivilToAbsoluteTime_Response"}
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=88)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TimeZones_CivilToAbsoluteTime_Response.absolute_time">
+            <td><code>absolute_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**
+
+### DayOfWeek [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DayOfWeek}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.intl/calendar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/calendar.fidl;l=8)*
+
+<p>Enumeration of the days of the week.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DayOfWeek.SUNDAY">
+            <td><code>SUNDAY</code></td>
+            <td><code>1</code></td>
+            <td>
+</td>
+        </tr><tr id="DayOfWeek.MONDAY">
+            <td><code>MONDAY</code></td>
+            <td><code>2</code></td>
+            <td>
+</td>
+        </tr><tr id="DayOfWeek.TUESDAY">
+            <td><code>TUESDAY</code></td>
+            <td><code>3</code></td>
+            <td>
+</td>
+        </tr><tr id="DayOfWeek.WEDNESDAY">
+            <td><code>WEDNESDAY</code></td>
+            <td><code>4</code></td>
+            <td>
+</td>
+        </tr><tr id="DayOfWeek.THURSDAY">
+            <td><code>THURSDAY</code></td>
+            <td><code>5</code></td>
+            <td>
+</td>
+        </tr><tr id="DayOfWeek.FRIDAY">
+            <td><code>FRIDAY</code></td>
+            <td><code>6</code></td>
+            <td>
+</td>
+        </tr><tr id="DayOfWeek.SATURDAY">
+            <td><code>SATURDAY</code></td>
+            <td><code>7</code></td>
+            <td>
+</td>
+        </tr></table>
+
+### Month [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Month}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.intl/calendar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/calendar.fidl;l=19)*
+
+<p>Enumeration of the months of the year.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Month.JANUARY">
+            <td><code>JANUARY</code></td>
+            <td><code>1</code></td>
+            <td>
+</td>
+        </tr><tr id="Month.FEBRUARY">
+            <td><code>FEBRUARY</code></td>
+            <td><code>2</code></td>
+            <td>
+</td>
+        </tr><tr id="Month.MARCH">
+            <td><code>MARCH</code></td>
+            <td><code>3</code></td>
+            <td>
+</td>
+        </tr><tr id="Month.APRIL">
+            <td><code>APRIL</code></td>
+            <td><code>4</code></td>
+            <td>
+</td>
+        </tr><tr id="Month.MAY">
+            <td><code>MAY</code></td>
+            <td><code>5</code></td>
+            <td>
+</td>
+        </tr><tr id="Month.JUNE">
+            <td><code>JUNE</code></td>
+            <td><code>6</code></td>
+            <td>
+</td>
+        </tr><tr id="Month.JULY">
+            <td><code>JULY</code></td>
+            <td><code>7</code></td>
+            <td>
+</td>
+        </tr><tr id="Month.AUGUST">
+            <td><code>AUGUST</code></td>
+            <td><code>8</code></td>
+            <td>
+</td>
+        </tr><tr id="Month.SEPTEMBER">
+            <td><code>SEPTEMBER</code></td>
+            <td><code>9</code></td>
+            <td>
+</td>
+        </tr><tr id="Month.OCTOBER">
+            <td><code>OCTOBER</code></td>
+            <td><code>10</code></td>
+            <td>
+</td>
+        </tr><tr id="Month.NOVEMBER">
+            <td><code>NOVEMBER</code></td>
+            <td><code>11</code></td>
+            <td>
+</td>
+        </tr><tr id="Month.DECEMBER">
+            <td><code>DECEMBER</code></td>
+            <td><code>12</code></td>
+            <td>
+</td>
+        </tr></table>
+
+### RepeatedTimeConversion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RepeatedTimeConversion}
+Type: <code>int32</code>
+
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=23)*
+
+<p>During a transition from daylight savings to standard time (when the clock is turned back), a
+civil time can correspond to two possible absolute times. This setting determines which of those
+times should be assumed during the conversion to absolute time.</p>
+<p>TODO(fxbug.dev/82309): Implement <code>AFTER_TRANSITION</code>.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RepeatedTimeConversion.BEFORE_TRANSITION">
+            <td><code>BEFORE_TRANSITION</code></td>
+            <td><code>1</code></td>
+            <td><p>Returns the wall clock time before the transition.</p>
+<p>For example, in &quot;America/New_York&quot; on the night of the fall transition to standard time,
+<code>1:30 AM</code> is interpreted as <code>01:30-04:00</code> (EDT), which is <code>05:30Z</code>.</p>
+
+</td>
+        </tr></table>
+
+### SkippedTimeConversion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SkippedTimeConversion}
+Type: <code>int32</code>
+
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=36)*
+
+<p>During a transition from standard time to daylight savings time (when the clock is turned
+forward), a span of civil times is skipped (usually one hour). This setting determines how
+invalid civil times within this span should be treated.</p>
+<p>TODO(fxbug.dev/82309): Implement <code>BEFORE_TRANSITION</code> and <code>AFTER_TRANSITION</code>.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SkippedTimeConversion.REJECT">
+            <td><code>REJECT</code></td>
+            <td><code>1</code></td>
+            <td><p>Returns <code>TimeZonesError::INVALID_DATE</code> when trying to convert a skipped civil time.</p>
+
+</td>
+        </tr><tr id="SkippedTimeConversion.NEXT_VALID_TIME">
+            <td><code>NEXT_VALID_TIME</code></td>
+            <td><code>2</code></td>
+            <td><p>Returns the closest valid time after the requested time.</p>
+<p>For example, in &quot;America/New_York&quot; on the night of the spring transition to daylight savings
+time, <code>2:30 AM</code> doesn't exist, so the next valid time, <code>3:00 AM</code> (EDT) is returned instead.</p>
+
+</td>
+        </tr></table>
 
 ### TemperatureUnit [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TemperatureUnit}
 Type: <code>uint32</code>
@@ -163,9 +441,179 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### TimeZonesError [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TimeZonesError}
+Type: <code>int32</code>
+
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=9)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TimeZonesError.INTERNAL_ERROR">
+            <td><code>INTERNAL_ERROR</code></td>
+            <td><code>1</code></td>
+            <td><p>An internal error has occurred within the service.</p>
+
+</td>
+        </tr><tr id="TimeZonesError.UNKNOWN_TIME_ZONE">
+            <td><code>UNKNOWN_TIME_ZONE</code></td>
+            <td><code>2</code></td>
+            <td><p>The requested time zone ID is invalid.</p>
+
+</td>
+        </tr><tr id="TimeZonesError.INVALID_DATE">
+            <td><code>INVALID_DATE</code></td>
+            <td><code>3</code></td>
+            <td><p>The provided date is out of range or invalid.</p>
+
+</td>
+        </tr></table>
+
 
 
 ## **TABLES**
+
+### CivilTime  {#CivilTime data-text="CivilTime"}
+
+
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=96)*
+
+<p>Describes a time on a civil calendar (Gregorian), with nanosecond precision. This is roughly
+equivalent to the <code>tm</code> struct in <code>time.h</code> in the C standard library, and is intended as a
+structured intermediate format for printing or parsing dates.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="CivilTime.year">
+            <td>1</td>
+            <td><code>year</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Year, in the closed range <code>[1678, 2262]</code>.</p>
+
+</td>
+        </tr><tr id="CivilTime.month">
+            <td>2</td>
+            <td><code>month</code></td>
+            <td>
+                <code><a class='link' href='#Month'>Month</a></code>
+            </td>
+            <td><p>Month of the year.</p>
+
+</td>
+        </tr><tr id="CivilTime.day">
+            <td>3</td>
+            <td><code>day</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Day of the month, in the closed range <code>[1, 31]</code>.</p>
+
+</td>
+        </tr><tr id="CivilTime.hour">
+            <td>4</td>
+            <td><code>hour</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Hour of the day, in the closed range <code>[0, 23]</code>.</p>
+
+</td>
+        </tr><tr id="CivilTime.minute">
+            <td>5</td>
+            <td><code>minute</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Minute of the hour, in the closed range <code>[0, 59]</code>.</p>
+
+</td>
+        </tr><tr id="CivilTime.second">
+            <td>6</td>
+            <td><code>second</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Second of the minute, in the closed range <code>[0, 59]</code>.</p>
+<p>(Note that Fuchsia does not currently calculate leap seconds when converting dates.)</p>
+
+</td>
+        </tr><tr id="CivilTime.nanos">
+            <td>7</td>
+            <td><code>nanos</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Nanosecond, in the closed range <code>[0, 999_999_999]</code>.</p>
+
+</td>
+        </tr><tr id="CivilTime.weekday">
+            <td>8</td>
+            <td><code>weekday</code></td>
+            <td>
+                <code><a class='link' href='#DayOfWeek'>DayOfWeek</a></code>
+            </td>
+            <td><p>Day of the week.</p>
+
+</td>
+        </tr><tr id="CivilTime.year_day">
+            <td>9</td>
+            <td><code>year_day</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Day of the year, in the closed range <code>[0, 365]</code>.</p>
+
+</td>
+        </tr><tr id="CivilTime.time_zone_id">
+            <td>10</td>
+            <td><code>time_zone_id</code></td>
+            <td>
+                <code><a class='link' href='#TimeZoneId'>TimeZoneId</a></code>
+            </td>
+            <td><p>The time zone corresponding to this time. If omitted, the default is UTC.</p>
+
+</td>
+        </tr></table>
+
+### CivilToAbsoluteTimeOptions  {#CivilToAbsoluteTimeOptions data-text="CivilToAbsoluteTimeOptions"}
+
+
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=48)*
+
+<p>Options for <code>TimeZones.CivilToAbsoluteTime</code>.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="CivilToAbsoluteTimeOptions.repeated_time_conversion">
+            <td>1</td>
+            <td><code>repeated_time_conversion</code></td>
+            <td>
+                <code><a class='link' href='#RepeatedTimeConversion'>RepeatedTimeConversion</a></code>
+            </td>
+            <td><p>Optional setting for handling repeated times during backward daylight savings time
+transitions.</p>
+<p>Default: <code>BEFORE_TRANSITION</code>.</p>
+
+</td>
+        </tr><tr id="CivilToAbsoluteTimeOptions.skipped_time_conversion">
+            <td>2</td>
+            <td><code>skipped_time_conversion</code></td>
+            <td>
+                <code><a class='link' href='#SkippedTimeConversion'>SkippedTimeConversion</a></code>
+            </td>
+            <td><p>Optional setting for handling skipped times during forward daylight savings time
+transitions.</p>
+<p>Default: <code>NEXT_VALID_TIME</code>.</p>
+
+</td>
+        </tr></table>
 
 ### Profile  {#Profile data-text="Profile"}
 
@@ -230,7 +678,7 @@ no more specific time zones have been defined or selected.</p>
                 <code><a class='link' href='#TemperatureUnit'>TemperatureUnit</a></code>
             </td>
             <td><p>Selected temperature unit. The unit is always reported: if there is no
-setting in the current environment, the default value of CELSIUS is
+setting `urrent environment, the default value of CELSIUS is
 used.</p>
 
 </td>
@@ -260,6 +708,52 @@ used.</p>
         </tr></table>
 
 
+
+## **UNIONS**
+
+### TimeZones_AbsoluteToCivilTime_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TimeZones_AbsoluteToCivilTime_Result data-text="TimeZones_AbsoluteToCivilTime_Result"}
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=74)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TimeZones_AbsoluteToCivilTime_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TimeZones_AbsoluteToCivilTime_Response'>TimeZones_AbsoluteToCivilTime_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="TimeZones_AbsoluteToCivilTime_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#TimeZonesError'>TimeZonesError</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### TimeZones_CivilToAbsoluteTime_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TimeZones_CivilToAbsoluteTime_Result data-text="TimeZones_CivilToAbsoluteTime_Result"}
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=88)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TimeZones_CivilToAbsoluteTime_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TimeZones_CivilToAbsoluteTime_Response'>TimeZones_CivilToAbsoluteTime_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="TimeZones_CivilToAbsoluteTime_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#TimeZonesError'>TimeZonesError</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
 
 
 
