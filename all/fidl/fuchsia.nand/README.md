@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Broker {#Broker}
-*Defined in [fuchsia.nand/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.nand/broker.fidl;l=25)*
+*Defined in [fuchsia.nand/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.nand/broker.fidl;l=33)*
 
 <p>The Broker allows for serialized entry to the raw nand, which ensures only a single client is
 ever talking to the nand device, and all higher level clients have disconnected. In addition,
@@ -97,6 +97,31 @@ present.</p>
             </td>
         </tr></table>
 
+### ReadBytes {#Broker.ReadBytes}
+
+
+
+#### Request {#Broker.ReadBytes_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>request</code></td>
+            <td>
+                <code><a class='link' href='#BrokerRequestDataBytes'>BrokerRequestDataBytes</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Broker.ReadBytes_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 ### Write {#Broker.Write}
 
 
@@ -113,6 +138,31 @@ present.</p>
 
 
 #### Response {#Broker.Write_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### WriteBytes {#Broker.WriteBytes}
+
+
+
+#### Request {#Broker.WriteBytes_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>request</code></td>
+            <td>
+                <code><a class='link' href='#BrokerRequestDataBytes'>BrokerRequestDataBytes</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Broker.WriteBytes_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -185,6 +235,48 @@ present.</p>
             <td><code>oob_vmo</code></td>
             <td>
                 <code>bool</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### BrokerRequestDataBytes [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BrokerRequestDataBytes data-text="BrokerRequestDataBytes"}
+*Defined in [fuchsia.nand/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.nand/broker.fidl;l=21)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BrokerRequestDataBytes.vmo">
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="BrokerRequestDataBytes.length">
+            <td><code>length</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="BrokerRequestDataBytes.offset_nand">
+            <td><code>offset_nand</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="BrokerRequestDataBytes.offset_data_vmo">
+            <td><code>offset_data_vmo</code></td>
+            <td>
+                <code>uint64</code>
             </td>
             <td>
 </td>

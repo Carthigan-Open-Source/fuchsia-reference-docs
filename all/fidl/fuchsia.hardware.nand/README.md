@@ -19,7 +19,7 @@ fail, and corrected_bit_flips will be undefined.</p>
 ## **PROTOCOLS**
 
 ## Nand {#Nand}
-*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=108)*
+*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=134)*
 
 
 
@@ -250,7 +250,7 @@ topological name, just the last component).</p>
 </table>
 
 ### NandErase  {#NandErase data-text="NandErase"}
-*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=84)*
+*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=107)*
 
 
 
@@ -287,7 +287,7 @@ topological name, just the last component).</p>
 </table>
 
 ### NandReadWrite [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NandReadWrite data-text="NandReadWrite"}
-*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=54)*
+*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=56)*
 
 <p>A single operation can read or write an arbitrary number of pages,
 including out of band (OOB) data for each page. If either regular
@@ -387,6 +387,65 @@ followed by 16 * 5 bytes of OOB data starting at offset 2048 * 5.</p>
 underlying ECC chunk read. The caller can compare this value
 against ecc_bits to decide whether the nand erase block needs to
 be recycled.</p>
+
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### NandReadWriteBytes [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NandReadWriteBytes data-text="NandReadWriteBytes"}
+*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=89)*
+
+<p>This is the same as |NandReadWrite|, except all values are in bytes rather
+than pages. This doesn't support reading/writing OOB data.
+Not supported by all NAND devices.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NandReadWriteBytes.command">
+            <td><code>command</code></td>
+            <td>
+                <code><a class='link' href='#NandOp'>NandOp</a></code>
+            </td>
+            <td><p>Command.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="NandReadWriteBytes.data_vmo">
+            <td><code>data_vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td><p>vmo of data to read or write.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="NandReadWriteBytes.length">
+            <td><code>length</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Number of bytes to read or write.
+0 is invalid.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="NandReadWriteBytes.offset_nand">
+            <td><code>offset_nand</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Offset into nand, in bytes.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="NandReadWriteBytes.offset_data_vmo">
+            <td><code>offset_data_vmo</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Data vmo offset in bytes.</p>
 
 </td>
             <td>No default</td>
@@ -657,6 +716,16 @@ may issue multiple simultaneous request to the IO chips.</p>
             <td><code>3</code></td>
             <td>
 </td>
+        </tr><tr id="NandOp.READ_BYTES">
+            <td><code>READ_BYTES</code></td>
+            <td><code>4</code></td>
+            <td>
+</td>
+        </tr><tr id="NandOp.WRITE_BYTES">
+            <td><code>WRITE_BYTES</code></td>
+            <td><code>5</code></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -666,7 +735,7 @@ may issue multiple simultaneous request to the IO chips.</p>
 ## **UNIONS**
 
 ### NandOperation [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NandOperation data-text="NandOperation"}
-*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=95)*
+*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=118)*
 
 
 
@@ -693,6 +762,14 @@ may issue multiple simultaneous request to the IO chips.</p>
                 <code><a class='link' href='#NandErase'>NandErase</a></code>
             </td>
             <td><p>NAND_OP_ERASE.</p>
+
+</td>
+        </tr><tr id="NandOperation.rw_bytes">
+            <td><code>rw_bytes</code></td>
+            <td>
+                <code><a class='link' href='#NandReadWriteBytes'>NandReadWriteBytes</a></code>
+            </td>
+            <td><p>NAND_OP_READ_BYTES, NAND_OP_WRITE_BYTES.</p>
 
 </td>
         </tr></table>

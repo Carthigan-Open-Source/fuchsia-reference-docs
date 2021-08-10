@@ -1554,6 +1554,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.acpi.chromeos/index">fuchsia.acpi.chromeos</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.appmgr/index">fuchsia.appmgr</a></td>
     <td></td>
 </tr>

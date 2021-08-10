@@ -773,6 +773,8 @@ toc:
     path: /reference/fidl/fuchsia.accessibility.tts
   - title: fuchsia.accessibility.virtualkeyboard
     path: /reference/fidl/fuchsia.accessibility.virtualkeyboard
+  - title: fuchsia.acpi.chromeos
+    path: /reference/fidl/fuchsia.acpi.chromeos
   - title: fuchsia.appmgr
     path: /reference/fidl/fuchsia.appmgr
   - title: fuchsia.archivist.tests
