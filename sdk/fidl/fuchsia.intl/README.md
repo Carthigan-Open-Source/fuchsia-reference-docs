@@ -678,7 +678,7 @@ no more specific time zones have been defined or selected.</p>
                 <code><a class='link' href='#TemperatureUnit'>TemperatureUnit</a></code>
             </td>
             <td><p>Selected temperature unit. The unit is always reported: if there is no
-setting `urrent environment, the default value of CELSIUS is
+setting in the current environment, the default value of CELSIUS is
 used.</p>
 
 </td>
