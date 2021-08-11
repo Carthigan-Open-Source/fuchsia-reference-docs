@@ -63,7 +63,7 @@
 <p>Opens the node found at <code>path</code> in the component's namespace with
 <code>flags</code>, and connects <code>request</code>.</p>
 <p>This is essentially a wrapper around <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory.Open'>Directory.Open</a>,
-which always opens in &quot;connect&quot; mode.</p>
+which always opens in an implementation-defined mode.</p>
 <ul>
 <li>request <code>path</code> the absolute path from the root of the server's
 namespace.</li>

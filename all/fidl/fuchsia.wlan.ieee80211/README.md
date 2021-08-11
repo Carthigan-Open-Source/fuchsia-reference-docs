@@ -40,6 +40,93 @@
 
 ## **ENUMS**
 
+### CipherSuiteType [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CipherSuiteType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.wlan.ieee80211/rsn.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/rsn.fidl;l=8)*
+
+<p>IEEE Std 802.11-2016, 9.4.2.25.2</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CipherSuiteType.USE_GROUP">
+            <td><code>USE_GROUP</code></td>
+            <td><code>0</code></td>
+            <td>
+</td>
+        </tr><tr id="CipherSuiteType.WEP_40">
+            <td><code>WEP_40</code></td>
+            <td><code>1</code></td>
+            <td>
+</td>
+        </tr><tr id="CipherSuiteType.TKIP">
+            <td><code>TKIP</code></td>
+            <td><code>2</code></td>
+            <td>
+</td>
+        </tr><tr id="CipherSuiteType.RESERVED_3">
+            <td><code>RESERVED_3</code></td>
+            <td><code>3</code></td>
+            <td>
+</td>
+        </tr><tr id="CipherSuiteType.CCMP_128">
+            <td><code>CCMP_128</code></td>
+            <td><code>4</code></td>
+            <td>
+</td>
+        </tr><tr id="CipherSuiteType.WEP_104">
+            <td><code>WEP_104</code></td>
+            <td><code>5</code></td>
+            <td>
+</td>
+        </tr><tr id="CipherSuiteType.BIP_CMAC_128">
+            <td><code>BIP_CMAC_128</code></td>
+            <td><code>6</code></td>
+            <td>
+</td>
+        </tr><tr id="CipherSuiteType.GROUP_ADDRESSED_NOT_ALLOWED">
+            <td><code>GROUP_ADDRESSED_NOT_ALLOWED</code></td>
+            <td><code>7</code></td>
+            <td>
+</td>
+        </tr><tr id="CipherSuiteType.GCMP_128">
+            <td><code>GCMP_128</code></td>
+            <td><code>8</code></td>
+            <td>
+</td>
+        </tr><tr id="CipherSuiteType.GCMP_256">
+            <td><code>GCMP_256</code></td>
+            <td><code>9</code></td>
+            <td>
+</td>
+        </tr><tr id="CipherSuiteType.CCMP_256">
+            <td><code>CCMP_256</code></td>
+            <td><code>10</code></td>
+            <td>
+</td>
+        </tr><tr id="CipherSuiteType.BIP_GMAC_128">
+            <td><code>BIP_GMAC_128</code></td>
+            <td><code>11</code></td>
+            <td>
+</td>
+        </tr><tr id="CipherSuiteType.BIP_GMAC_256">
+            <td><code>BIP_GMAC_256</code></td>
+            <td><code>12</code></td>
+            <td>
+</td>
+        </tr><tr id="CipherSuiteType.BIP_CMAC_256">
+            <td><code>BIP_CMAC_256</code></td>
+            <td><code>13</code></td>
+            <td>
+</td>
+        </tr><tr id="CipherSuiteType.RESERVED_14_TO_255">
+            <td><code>RESERVED_14_TO_255</code></td>
+            <td><code>14</code></td>
+            <td>
+</td>
+        </tr></table>
+
 ### ReasonCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ReasonCode}
 Type: <code>uint16</code>
 

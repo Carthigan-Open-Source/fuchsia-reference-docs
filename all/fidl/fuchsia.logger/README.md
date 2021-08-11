@@ -14,27 +14,6 @@
 <p>Interface for LogListenerSafe to register to listen to logs.</p>
 
 
-### DumpLogs {#Log.DumpLogs}
-
-<p><b>DEPRECATED </b></p>
-
-#### Request {#Log.DumpLogs_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>log_listener</code></td>
-            <td>
-                <code><a class='link' href='#LogListener'>LogListener</a></code>
-            </td>
-        </tr><tr>
-            <td><code>options</code></td>
-            <td>
-                <code><a class='link' href='#LogFilterOptions'>LogFilterOptions</a>?</code>
-            </td>
-        </tr></table>
-
-
-
 ### DumpLogsSafe {#Log.DumpLogsSafe}
 
 <p>Dumps all cached logs by calling LogMany() followed by Done() on <code>log_listener</code>.
@@ -48,27 +27,6 @@ A null <code>options</code> indicates no filtering is requested.</p>
             <td><code>log_listener</code></td>
             <td>
                 <code><a class='link' href='#LogListenerSafe'>LogListenerSafe</a></code>
-            </td>
-        </tr><tr>
-            <td><code>options</code></td>
-            <td>
-                <code><a class='link' href='#LogFilterOptions'>LogFilterOptions</a>?</code>
-            </td>
-        </tr></table>
-
-
-
-### Listen {#Log.Listen}
-
-<p><b>DEPRECATED </b></p>
-
-#### Request {#Log.Listen_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>log_listener</code></td>
-            <td>
-                <code><a class='link' href='#LogListener'>LogListener</a></code>
             </td>
         </tr><tr>
             <td><code>options</code></td>
@@ -132,7 +90,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ## LogListener {#LogListener}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=194)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=182)*
 
 <p>Included temporarily for backwards compatiblity. Use <code>LogListenerSafe</code>.</p>
 <p><b>DEPRECATED </b></p>
@@ -181,7 +139,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ## LogListenerSafe {#LogListenerSafe}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=205)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=193)*
 
 <p>A listener who will notify the <code>Log</code> of the receipt of each message.</p>
 
@@ -246,7 +204,7 @@ each batch in order to continue receiving future messages.</p>
     </table>
 
 ## LogSink {#LogSink}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=155)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=143)*
 
 <p>Drains a program's logs.</p>
 
@@ -660,7 +618,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
 </td>
         </tr>
     <tr id="MAX_LOG_MANY_SIZE_BYTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=190">MAX_LOG_MANY_SIZE_BYTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=178">MAX_LOG_MANY_SIZE_BYTES</a></td>
             <td>
                     <code>16384</code>
                 </td>
