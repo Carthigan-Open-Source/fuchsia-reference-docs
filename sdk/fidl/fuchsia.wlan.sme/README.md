@@ -348,7 +348,7 @@
     <tr>
             <td><code>aps</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BssInfo'>BssInfo</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='#ScanResult'>ScanResult</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -461,80 +461,6 @@
             <td><code>running_ap</code></td>
             <td>
                 <code><a class='link' href='#Ap'>Ap</a>?</code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### BssInfo  {#BssInfo data-text="BssInfo"}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=46)*
-
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BssInfo.bssid">
-            <td><code>bssid</code></td>
-            <td>
-                <code>uint8[6]</code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr><tr id="BssInfo.ssid">
-            <td><code>ssid</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr><tr id="BssInfo.rssi_dbm">
-            <td><code>rssi_dbm</code></td>
-            <td>
-                <code>int8</code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr><tr id="BssInfo.snr_db">
-            <td><code>snr_db</code></td>
-            <td>
-                <code>int8</code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr><tr id="BssInfo.channel">
-            <td><code>channel</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanChannel'>WlanChannel</a></code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr><tr id="BssInfo.protection">
-            <td><code>protection</code></td>
-            <td>
-                <code><a class='link' href='#Protection'>Protection</a></code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr><tr id="BssInfo.compatible">
-            <td><code>compatible</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr><tr id="BssInfo.bss_description">
-            <td><code>bss_description</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#BssDescription'>BssDescription</a></code>
             </td>
             <td>
 </td>
@@ -746,6 +672,80 @@ currently SoftMAC still honor this argument.</p>
             <td><code>message</code></td>
             <td>
                 <code>string</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ScanResult  {#ScanResult data-text="ScanResult"}
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=46)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanResult.bssid">
+            <td><code>bssid</code></td>
+            <td>
+                <code>uint8[6]</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="ScanResult.ssid">
+            <td><code>ssid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="ScanResult.rssi_dbm">
+            <td><code>rssi_dbm</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="ScanResult.snr_db">
+            <td><code>snr_db</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="ScanResult.channel">
+            <td><code>channel</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanChannel'>WlanChannel</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="ScanResult.protection">
+            <td><code>protection</code></td>
+            <td>
+                <code><a class='link' href='#Protection'>Protection</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="ScanResult.compatible">
+            <td><code>compatible</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="ScanResult.bss_description">
+            <td><code>bss_description</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#BssDescription'>BssDescription</a></code>
             </td>
             <td>
 </td>
