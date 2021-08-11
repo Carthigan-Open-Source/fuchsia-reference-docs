@@ -448,6 +448,27 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
+### GetIpHeaderIncluded {#Socket.GetIpHeaderIncluded}
+
+<p>Get <code>SOL_IP</code> -&gt; <code>IP_HDRINCL</code>.</p>
+
+
+#### Request {#Socket.GetIpHeaderIncluded_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response {#Socket.GetIpHeaderIncluded_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Socket_GetIpHeaderIncluded_Result'>Socket_GetIpHeaderIncluded_Result</a></code>
+            </td>
+        </tr></table>
+
 ### GetIpMulticastInterface {#Socket.GetIpMulticastInterface}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_IF</code>.</p>
@@ -1232,6 +1253,32 @@ to the connected peer.</li>
             </td>
         </tr></table>
 
+### SetIpHeaderIncluded {#Socket.SetIpHeaderIncluded}
+
+<p>Set <code>SOL_IP</code> -&gt; <code>IP_HDRINCL</code>.</p>
+
+
+#### Request {#Socket.SetIpHeaderIncluded_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.SetIpHeaderIncluded_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Socket_SetIpHeaderIncluded_Result'>Socket_SetIpHeaderIncluded_Result</a></code>
+            </td>
+        </tr></table>
+
 ### SetIpMulticastInterface {#Socket.SetIpMulticastInterface}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_IF</code>.</p>
@@ -1945,6 +1992,24 @@ to the connected peer.</li>
         </tr>
 </table>
 
+### Socket_GetIpHeaderIncluded_Response  {#Socket_GetIpHeaderIncluded_Response data-text="Socket_GetIpHeaderIncluded_Response"}
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=121)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Socket_GetIpHeaderIncluded_Response.value">
+            <td><code>value</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Socket_RecvMsg_Response  {#Socket_RecvMsg_Response data-text="Socket_RecvMsg_Response"}
 *Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=82)*
 
@@ -2003,6 +2068,16 @@ to the connected peer.</li>
 </td>
             <td>No default</td>
         </tr>
+</table>
+
+### Socket_SetIpHeaderIncluded_Response  {#Socket_SetIpHeaderIncluded_Response data-text="Socket_SetIpHeaderIncluded_Response"}
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=119)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 
@@ -2114,6 +2189,28 @@ protocol.</p>
 </td>
         </tr></table>
 
+### Socket_GetIpHeaderIncluded_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Socket_GetIpHeaderIncluded_Result data-text="Socket_GetIpHeaderIncluded_Result"}
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=121)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Socket_GetIpHeaderIncluded_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Socket_GetIpHeaderIncluded_Response'>Socket_GetIpHeaderIncluded_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Socket_GetIpHeaderIncluded_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### Socket_RecvMsg_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Socket_RecvMsg_Result data-text="Socket_RecvMsg_Result"}
 *Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=82)*
 
@@ -2150,6 +2247,28 @@ protocol.</p>
             <td>
 </td>
         </tr><tr id="Socket_SendMsg_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### Socket_SetIpHeaderIncluded_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Socket_SetIpHeaderIncluded_Result data-text="Socket_SetIpHeaderIncluded_Result"}
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=119)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Socket_SetIpHeaderIncluded_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Socket_SetIpHeaderIncluded_Response'>Socket_SetIpHeaderIncluded_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Socket_SetIpHeaderIncluded_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
