@@ -2286,6 +2286,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.nvram/index">fuchsia.hardware.nvram</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.pci/index">fuchsia.hardware.pci</a></td>
     <td></td>
 </tr>
