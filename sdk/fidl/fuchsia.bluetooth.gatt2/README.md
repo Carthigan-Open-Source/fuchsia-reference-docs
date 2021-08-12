@@ -682,7 +682,8 @@ descriptors to the server.</p>
             <td><code>DEFAULT</code></td>
             <td><code>1</code></td>
             <td><p>In <code>DEFAULT</code> mode, wait for a response from the server before returning
-and do not verify the echo response.</p>
+and do not verify the echo response.
+Supported for both characteristics and descriptors.</p>
 
 </td>
         </tr><tr id="WriteMode.RELIABLE">
@@ -690,7 +691,8 @@ and do not verify the echo response.</p>
             <td><code>2</code></td>
             <td><p>In <code>RELIABLE</code> mode, every value blob is verified against an echo
 response from the server. The procedure is aborted if a value blob has
-not been reliably delivered to the peer.</p>
+not been reliably delivered to the peer.
+Only supported for characteristics.</p>
 
 </td>
         </tr><tr id="WriteMode.WITHOUT_RESPONSE">
@@ -701,7 +703,8 @@ returning. Writing without a response is only supported for short
 characteristics with the <code>WRITE_WITHOUT_RESPONSE</code> property. The value
 must fit into a single message. It is guaranteed that at least 20 bytes
 will fit into a single message. If the value does not fit, a <code>FAILURE</code>
-error will be produced. The value will be written at offset 0.</p>
+error will be produced. The value will be written at offset 0.
+Only supported for characteristics.</p>
 
 </td>
         </tr></table>
@@ -1106,9 +1109,10 @@ services.</p>
 ### WriteOptions  {#WriteOptions data-text="WriteOptions"}
 
 
-*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=232)*
+*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=236)*
 
-<p>Represents the supported options to write a characteristic value to a server.</p>
+<p>Represents the supported options to write a characteristic/descriptor value
+to a server.</p>
 
 
 
@@ -1120,7 +1124,8 @@ services.</p>
             <td>
                 <code><a class='link' href='#WriteMode'>WriteMode</a></code>
             </td>
-            <td><p>The mode of the write operation.
+            <td><p>The mode of the write operation. For descriptors, only
+<a class='link' href='#WriteMode.DEFAULT'>WriteMode.DEFAULT</a> is supported
 Optional.
 Default: <a class='link' href='#WriteMode.DEFAULT'>WriteMode.DEFAULT</a></p>
 
