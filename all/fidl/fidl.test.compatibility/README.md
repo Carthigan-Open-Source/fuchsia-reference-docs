@@ -99,6 +99,83 @@
             </td>
         </tr></table>
 
+### EchoMinimal {#Echo.EchoMinimal}
+
+
+
+#### Request {#Echo.EchoMinimal_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>forward_to_server</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Echo.EchoMinimal_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### EchoMinimalEvent {#Echo.EchoMinimalEvent}
+
+
+
+
+
+#### Response {#Echo.EchoMinimalEvent_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### EchoMinimalNoRetVal {#Echo.EchoMinimalNoRetVal}
+
+
+
+#### Request {#Echo.EchoMinimalNoRetVal_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>forward_to_server</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+
+### EchoMinimalWithError {#Echo.EchoMinimalWithError}
+
+
+
+#### Request {#Echo.EchoMinimalWithError_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>forward_to_server</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>result_variant</code></td>
+            <td>
+                <code><a class='link' href='#RespondWith'>RespondWith</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Echo.EchoMinimalWithError_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Echo_EchoMinimalWithError_Result'>Echo_EchoMinimalWithError_Result</a></code>
+            </td>
+        </tr></table>
+
 ### EchoStruct {#Echo.EchoStruct}
 
 
@@ -623,7 +700,7 @@
 </table>
 
 ### Echo_EchoArraysWithError_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Echo_EchoArraysWithError_Response data-text="Echo_EchoArraysWithError_Response"}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=612)*
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=624)*
 
 
 
@@ -640,8 +717,18 @@
         </tr>
 </table>
 
+### Echo_EchoMinimalWithError_Response  {#Echo_EchoMinimalWithError_Response data-text="Echo_EchoMinimalWithError_Response"}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=583)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### Echo_EchoStructWithError_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Echo_EchoStructWithError_Response data-text="Echo_EchoStructWithError_Response"}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=588)*
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=603)*
 
 
 
@@ -659,7 +746,7 @@
 </table>
 
 ### Echo_EchoTableWithError_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Echo_EchoTableWithError_Response data-text="Echo_EchoTableWithError_Response"}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=642)*
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=654)*
 
 
 
@@ -677,7 +764,7 @@
 </table>
 
 ### Echo_EchoVectorsWithError_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Echo_EchoVectorsWithError_Response data-text="Echo_EchoVectorsWithError_Response"}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=627)*
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=639)*
 
 
 
@@ -695,7 +782,7 @@
 </table>
 
 ### Echo_EchoXunionsWithError_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Echo_EchoXunionsWithError_Response data-text="Echo_EchoXunionsWithError_Response"}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=657)*
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=669)*
 
 
 
@@ -3794,7 +3881,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Echo_EchoArraysWithError_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Echo_EchoArraysWithError_Result data-text="Echo_EchoArraysWithError_Result"}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=612)*
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=624)*
 
 
 
@@ -3815,8 +3902,30 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
+### Echo_EchoMinimalWithError_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Echo_EchoMinimalWithError_Result data-text="Echo_EchoMinimalWithError_Result"}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=583)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Echo_EchoMinimalWithError_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Echo_EchoMinimalWithError_Response'>Echo_EchoMinimalWithError_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Echo_EchoMinimalWithError_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### Echo_EchoStructWithError_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Echo_EchoStructWithError_Result data-text="Echo_EchoStructWithError_Result"}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=588)*
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=603)*
 
 
 
@@ -3838,7 +3947,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Echo_EchoTableWithError_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Echo_EchoTableWithError_Result data-text="Echo_EchoTableWithError_Result"}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=642)*
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=654)*
 
 
 
@@ -3860,7 +3969,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Echo_EchoVectorsWithError_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Echo_EchoVectorsWithError_Result data-text="Echo_EchoVectorsWithError_Result"}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=627)*
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=639)*
 
 
 
@@ -3882,7 +3991,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Echo_EchoXunionsWithError_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Echo_EchoXunionsWithError_Result data-text="Echo_EchoXunionsWithError_Result"}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=657)*
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=669)*
 
 
 
