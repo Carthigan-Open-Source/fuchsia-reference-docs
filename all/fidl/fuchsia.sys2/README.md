@@ -82,7 +82,7 @@ that was resolved.</p>
         </tr></table>
 
 ## CrashIntrospect {#CrashIntrospect}
-*Defined in [fuchsia.sys2/crash_records.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/crash_records.fidl;l=20)*
+*Defined in [fuchsia.sys2/crash_introspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/crash_introspect.fidl;l=20)*
 
 <p>When a thread from a component using the ELF runner crashes, the thread
 koid along with other information is stored. This protocol can be used to
@@ -935,7 +935,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### CrashIntrospect_FindComponentByThreadKoid_Response  {#CrashIntrospect_FindComponentByThreadKoid_Response data-text="CrashIntrospect_FindComponentByThreadKoid_Response"}
-*Defined in [fuchsia.sys2/crash_records.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/crash_records.fidl;l=31)*
+*Defined in [fuchsia.sys2/crash_introspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/crash_introspect.fidl;l=31)*
 
 
 
@@ -1854,7 +1854,7 @@ rights in order to run the resolved component.</p>
 ### ComponentCrashInfo  {#ComponentCrashInfo data-text="ComponentCrashInfo"}
 
 
-*Defined in [fuchsia.sys2/crash_records.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/crash_records.fidl;l=12)*
+*Defined in [fuchsia.sys2/crash_introspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/crash_introspect.fidl;l=12)*
 
 <p>Information stored when a thread crashes.</p>
 
@@ -4107,7 +4107,7 @@ until it is canceled.</p>
         </tr></table>
 
 ### CrashIntrospect_FindComponentByThreadKoid_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#CrashIntrospect_FindComponentByThreadKoid_Result data-text="CrashIntrospect_FindComponentByThreadKoid_Result"}
-*Defined in [fuchsia.sys2/crash_records.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/crash_records.fidl;l=31)*
+*Defined in [fuchsia.sys2/crash_introspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/crash_introspect.fidl;l=31)*
 
 
 

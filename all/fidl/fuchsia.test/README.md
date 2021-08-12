@@ -157,6 +157,31 @@ Closing <code>test_listener</code> marks the end of this call.</p>
 
 
 
+## ThreadKoidReporter {#ThreadKoidReporter}
+*Defined in [fuchsia.test/thread_koid_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/crash_introspect/fidl/thread_koid_reporter.fidl;l=13)*
+
+<p>Used by report_then_panic_on_start to report its thread koid before
+crashing, so that anyone using fuchsia.sys2.CrashIntrospect will know what
+thread koid to look for</p>
+
+
+### ReportMyThreadKoid {#ThreadKoidReporter.ReportMyThreadKoid}
+
+<p>Reports the koid for this component's thread</p>
+
+
+#### Request {#ThreadKoidReporter.ReportMyThreadKoid_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>thread_koid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+        </tr></table>
+
+
+
 
 
 ## **STRUCTS**
