@@ -293,6 +293,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.network.device
   - title: fuchsia.hardware.network.mac
     path: /reference/fidl/fuchsia.hardware.network.mac
+  - title: fuchsia.hardware.nvram
+    path: /reference/fidl/fuchsia.hardware.nvram
   - title: fuchsia.hardware.pci
     path: /reference/fidl/fuchsia.hardware.pci
   - title: fuchsia.hardware.pciroot
