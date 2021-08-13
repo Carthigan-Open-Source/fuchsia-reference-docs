@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
-*Defined in [fidl.examples.routing.echo/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/components/routing/fidl/echo.fidl;l=7)*
+*Defined in [fidl.examples.routing.echo/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/components/routing/fidl/echo.fidl;l=11)*
 
 
 
@@ -24,7 +24,7 @@
     <tr>
             <td><code>value</code></td>
             <td>
-                <code>string?</code>
+                <code>string[32]?</code>
             </td>
         </tr></table>
 
@@ -35,7 +35,7 @@
     <tr>
             <td><code>response</code></td>
             <td>
-                <code>string?</code>
+                <code>string[32]?</code>
             </td>
         </tr></table>
 
@@ -52,6 +52,21 @@
 
 
 
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_STRING_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/components/routing/fidl/echo.fidl;l=8">MAX_STRING_LENGTH</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td>
+</td>
+        </tr>
+    
+</table>
 
 
 
