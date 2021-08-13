@@ -124,6 +124,7 @@ contrib directory provides a pointer to the member that supports each script.
 
 Command | Category | Description
 ------- | -------- | -----------
+[arm-esr](cmd/arm-esr.md) | [Other](other) | decode ARM Exception Syndrome Register values
 [bindc](cmd/bindc.md) | [Run, inspect and debug](run_inspect_and_debug) | run the bind program compiler and debugger
 [binutils](cmd/binutils.md) | [Run, inspect and debug](run_inspect_and_debug) | Provides a shortcut to the prebuilt LLVM binutils tools
 [bisect-rustc](cmd/bisect-rustc.md) | [Other](other) | 

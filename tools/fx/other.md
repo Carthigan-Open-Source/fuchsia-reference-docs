@@ -20,6 +20,7 @@ Command | Description
 [status](cmd/status.md) | print relevant information about the developer setup
 [vdl](cmd/vdl.md) | 
 [vendor](cmd/vendor.md) | forward commands to vendor/\*/scripts/devshell
+[arm-esr](cmd/arm-esr.md) | decode ARM Exception Syndrome Register values
 [bisect-rustc](cmd/bisect-rustc.md) | 
 [component-surveyor](cmd/component-surveyor.md) | produce a dump of v1 components in CSV form.
 [exec-host-tests](cmd/exec-host-tests.md) | 
