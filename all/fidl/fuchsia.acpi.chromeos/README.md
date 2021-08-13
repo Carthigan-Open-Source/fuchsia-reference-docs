@@ -56,6 +56,27 @@ and configuration.</p>
             </td>
         </tr></table>
 
+### GetNvdataVersion {#Device.GetNvdataVersion}
+
+<p>Get the nvdata version.</p>
+
+
+#### Request {#Device.GetNvdataVersion_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response {#Device.GetNvdataVersion_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetNvdataVersion_Result'>Device_GetNvdataVersion_Result</a></code>
+            </td>
+        </tr></table>
+
 ### GetNvramMetadataLocation {#Device.GetNvramMetadataLocation}
 
 <p>Get the offset and size of the VBoot configuration in the CMOS nvram.</p>
@@ -152,6 +173,24 @@ and configuration.</p>
             <td><code>hwid</code></td>
             <td>
                 <code>string[256]</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Device_GetNvdataVersion_Response  {#Device_GetNvdataVersion_Response data-text="Device_GetNvdataVersion_Response"}
+*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=42)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetNvdataVersion_Response.version">
+            <td><code>version</code></td>
+            <td>
+                <code>uint32</code>
             </td>
             <td>
 </td>
@@ -265,6 +304,28 @@ and configuration.</p>
             <td>
 </td>
         </tr><tr id="Device_GetHardwareId_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### Device_GetNvdataVersion_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_GetNvdataVersion_Result data-text="Device_GetNvdataVersion_Result"}
+*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=42)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetNvdataVersion_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetNvdataVersion_Response'>Device_GetNvdataVersion_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Device_GetNvdataVersion_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
