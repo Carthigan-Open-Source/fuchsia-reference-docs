@@ -9,17 +9,17 @@
 ## **PROTOCOLS**
 
 ## Client {#Client}
-*Defined in [fuchsia.net.dhcp/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/client.fidl;l=9)*
+*Defined in [fuchsia.net.dhcp/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/client.fidl;l=12)*
 
 <p>Client provides control operations on a DHCP client.</p>
+<p>The server end of the protocol is closed when the underlying object ceases
+to exist.</p>
 
 
 ### Start {#Client.Start}
 
 <p>Start runs the DHCP client represented by this protocol.</p>
 <h1>Errors</h1>
-<p>In the case that the interface this client represents no longer exists,
-the server end of this protocol's channel will be closed.</p>
 <p>Start returns no other errors currently, but callers should check the error
 value in case new errors are returned in the future.</p>
 
@@ -44,8 +44,6 @@ value in case new errors are returned in the future.</p>
 
 <p>Stops the DHCP client (if it is running).</p>
 <h1>Errors</h1>
-<p>In the case that the interface this client represents no longer exists,
-the server end of this protocol's channel will be closed.</p>
 <p>Stop returns no other errors currently, but callers should check the error
 value in case new errors are returned in the future.</p>
 
@@ -440,7 +438,7 @@ server is stopped.</p>
 </table>
 
 ### Client_Stop_Response  {#Client_Stop_Response data-text="Client_Stop_Response"}
-*Defined in [fuchsia.net.dhcp/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/client.fidl;l=30)*
+*Defined in [fuchsia.net.dhcp/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/client.fidl;l=27)*
 
 
 
@@ -588,7 +586,7 @@ server is stopped.</p>
 ### MessageType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MessageType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=52)*
+*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=57)*
 
 <p>The type of DHCP message. The DHCP protocol requires that all messages identify
 their type by including the MessageType option. These values are specified
@@ -650,7 +648,7 @@ in https://tools.ietf.org/html/rfc2132#section-9.6.</p>
 ### OptionCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OptionCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=334)*
+*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=339)*
 
 <p>The code of a DHCP option to be retrieved by Server.GetOption(). The code
 values are from https://tools.ietf.org/html/rfc2132 and the enum variants
@@ -994,7 +992,7 @@ have been listed in the order they are presented in the RFC.</p>
 ### OptionOverloadValue [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OptionOverloadValue}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=27)*
+*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=32)*
 
 <p>A indication of which DHCP message field should be used to store additional options.</p>
 
@@ -1217,7 +1215,7 @@ equivalent to the default lease length.</p>
         </tr></table>
 
 ### Client_Stop_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Client_Stop_Result data-text="Client_Stop_Result"}
-*Defined in [fuchsia.net.dhcp/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/client.fidl;l=30)*
+*Defined in [fuchsia.net.dhcp/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/client.fidl;l=27)*
 
 
 
@@ -1239,7 +1237,7 @@ equivalent to the default lease length.</p>
         </tr></table>
 
 ### Option [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Option data-text="Option"}
-*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=87)*
+*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=92)*
 
 <p>A generic representation of client configuration parameters and DHCP settings. Options are the
 mechanism by which the DHCP protocol communicates configuration parameters from a repository on
@@ -2146,7 +2144,7 @@ selected as generous upper limits.</p>
 ### NodeTypes [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#NodeTypes}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=38)*
+*Defined in [fuchsia.net.dhcp/options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=43)*
 
 <p>A NetBIOS over TCP/IP node type as defined in RFC 1001/1002. This bitflag is for use with the
 NetBiosOverTcpipNodeType option.</p>
@@ -2188,25 +2186,23 @@ NetBiosOverTcpipNodeType option.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Addresses">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=16">Addresses</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=20">Addresses</a></td>
             <td>
                 <code>vector</code>[<code>63</code>]</td>
-            <td><p>A list of IP addresses. The vector bounds of this list are MAX_OPTION_LEN /
-len(Ipv4Address), where MAX_OPTION_LEN is the maximum byte length of a value
-for a DHCP option as defined in https://tools.ietf.org/html/rfc2132#section-2:
-&quot;All other options are variable-length with a length octet following the tag octet.&quot;</p>
+            <td><p>A DHCP option field of IP addresses.</p>
+<p>Per https://tools.ietf.org/html/rfc2132#section-2:</p>
+<p>All other options are variable-length with a length octet following the tag octet.</p>
+<p>The maximum length is given by 0xFF/sizeof(<a class='link' href='#fuchsia.net.Ipv4Address'>fuchsia.net.Ipv4Address</a>).</p>
 
 </td>
         </tr><tr id="AsciiString">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=24">AsciiString</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/options.fidl;l=29">AsciiString</a></td>
             <td>
                 <code>string</code>[<code>255</code>]</td>
-            <td><p>An ASCII string with a length limit of 255. All DHCP Option values must have
-a length that can fit in an octet, cf. &quot;All other options are variable-length with a length octet following the tag octet.&quot;
-from https://tools.ietf.org/html/rfc2132#section-2. Similarly all DHCP Option
-string values must be limited to the ASCII character set. Should non-ASCII
-characters be sent in a <code>AsciiString</code> to Server, Server will close the channel to
-the client.</p>
+            <td><p>A DHCP option field of ASCII characters.</p>
+<p>Per https://tools.ietf.org/html/rfc2132#section-2:</p>
+<p>All other options are variable-length with a length octet following the tag octet.</p>
+<p>Valid iff it consists of characters from the ASCII character set.</p>
 
 </td>
         </tr><tr id="Duration">

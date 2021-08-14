@@ -546,7 +546,7 @@ error is returned.</p>
 
 <p>An Ethernet device.
 The provided <code>network_device</code> is expected to support <code>Ethernet</code> frames.
-Its MAC address and MAC filtering is controlled by the provided <code>mac</code> channel.</p>
+Its MAC address and MAC filtering is controlled by <code>mac</code>.</p>
 
 
 

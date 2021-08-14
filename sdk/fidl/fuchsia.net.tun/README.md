@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Control {#Control}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=367)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=374)*
 
 <p>Control interface.
 <code>Control</code> allows creating an arbitrary number of <code>Device</code>s and <code>DevicePair</code>s.</p>
@@ -20,8 +20,8 @@
 <p>Creates a <code>Device</code> with given <code>config</code>.</p>
 <ul>
 <li>request <code>config</code> new device configuration.</li>
-<li>request <code>device</code> handle to newly created device. Closed with an error epitaph if <code>config</code>
-is not valid.</li>
+<li>request <code>device</code> grants control over the device. Closed with an epitaph if <code>config</code> is not
+valid.</li>
 </ul>
 
 
@@ -48,7 +48,7 @@ is not valid.</li>
 If <code>config</code> is not valid or the device could not be created, <code>device_pair</code> is closed
 with an error epitaph.
 + request <code>config</code> new device pair configuration.
-+ request <code>device_pair</code> handle to newly created device pair. Closed with an error epitaph if
++ request <code>device_pair</code> grants control over the device pair. Closed with an epitaph if
 <code>config</code> is not valid.</p>
 
 
@@ -70,12 +70,15 @@ with an error epitaph.
 
 
 ## Device {#Device}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=266)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=269)*
 
 <p>Provides control over the created device.</p>
-<p>The lifetime of the device is tied to the channel over which this protocol is served; closing a
-<code>Device</code> channel triggers the destruction and deallocation of the underlying device, as well as
-all associated ports and endpoints.</p>
+<p>This protocol encodes the underlying object's lifetime in both directions; the underlying object
+is alive iff both ends of the protocol are open. That is:</p>
+<ul>
+<li>Closing the client end causes the object to be destroyed.</li>
+<li>Observing a closure of the server end indicates the object no longer exists.</li>
+</ul>
 
 
 ### AddPort {#Device.AddPort}
@@ -83,7 +86,7 @@ all associated ports and endpoints.</p>
 <p>Creates a new port on this device.</p>
 <ul>
 <li>request <code>config</code> new port configuration.</li>
-<li>request <code>port</code> handle to create port. Closed with an error epitaph if <code>config</code> is not
+<li>request <code>port</code> grants control over the port. Closed with an epitaph if <code>config</code> is not
 valid.</li>
 </ul>
 
@@ -225,7 +228,7 @@ available to fulfill the request.</li>
         </tr></table>
 
 ## DevicePair {#DevicePair}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=334)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=341)*
 
 <p>Provides control over a pair of network devices.</p>
 <p>A <code>DevicePair</code> is a simpler version of <code>Device</code> that &quot;shorts&quot; two network device interfaces,
@@ -235,9 +238,13 @@ it is for <code>Device</code> and it provides a more streamlined (and considerab
 connected to the receive side of the port with the same identifier on the right end, and
 vice-versa. A <code>DevicePair</code>'s port online signal is handled internally (online if any of the ends
 has an active data session). If MAC addresses are provided on creation, the only supported MAC
-filtering mode is <code>PROMISCUOUS</code>. The lifetime of the underlying devices is tied to the
-<code>DevicePair</code> channel, closing a <code>DevicePair</code> channel triggers the destruction and deallocation
-of the underlying devices and their ports.</p>
+filtering mode is <code>PROMISCUOUS</code>.</p>
+<p>This protocol encodes the underlying object's lifetime in both directions; the underlying object
+is alive iff both ends of the protocol are open. That is:</p>
+<ul>
+<li>Closing the client end causes the object to be destroyed.</li>
+<li>Observing a closure of the server end indicates the object no longer exists.</li>
+</ul>
 
 
 ### AddPort {#DevicePair.AddPort}
@@ -346,12 +353,15 @@ of the underlying devices and their ports.</p>
         </tr></table>
 
 ## Port {#Port}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=229)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=231)*
 
 <p>A logical port attached to a <a class='link' href='#Device'>Device</a>.</p>
-<p>The lifetime of the logical port is tied to the channel over which this protocol is served;
-closing a <code>Port</code> channel triggers the destruction of the associated
-<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Port'>Port</a>.</p>
+<p>This protocol encodes the underlying object's lifetime in both directions; the underlying object
+is alive iff both ends of the protocol are open. That is:</p>
+<ul>
+<li>Closing the client end causes the object to be destroyed.</li>
+<li>Observing a closure of the server end indicates the object no longer exists.</li>
+</ul>
 
 
 ### GetState {#Port.GetState}
@@ -383,8 +393,7 @@ closing a <code>Port</code> channel triggers the destruction of the associated
 <p>Sets the port's online status.</p>
 <p>The online status is visible through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Port.GetStatus'>Port.GetStatus</a>. Once
 <code>SetOnline</code> returns, the status reported through <code>GetStatus</code> is guaranteed to be the one
-passed to <code>SetOnline</code>, no guarantees can be made otherwise due to the asynchronous nature of
-multi-channel operations.</p>
+passed to <code>SetOnline</code>.</p>
 <ul>
 <li>request <code>online</code> desired port online state.</li>
 </ul>
@@ -439,16 +448,6 @@ intermediary internal state changes are missed in between <code>WatchState</code
 ## **STRUCTS**
 
 ### DevicePair_AddPort_Response  {#DevicePair_AddPort_Response data-text="DevicePair_AddPort_Response"}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=342)*
-
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### DevicePair_RemovePort_Response  {#DevicePair_RemovePort_Response data-text="DevicePair_RemovePort_Response"}
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=349)*
 
 
@@ -458,8 +457,18 @@ intermediary internal state changes are missed in between <code>WatchState</code
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### DevicePair_RemovePort_Response  {#DevicePair_RemovePort_Response data-text="DevicePair_RemovePort_Response"}
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=356)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### Device_ReadFrame_Response  {#Device_ReadFrame_Response data-text="Device_ReadFrame_Response"}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=295)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=298)*
 
 
 
@@ -477,7 +486,7 @@ intermediary internal state changes are missed in between <code>WatchState</code
 </table>
 
 ### Device_WriteFrame_Response  {#Device_WriteFrame_Response data-text="Device_WriteFrame_Response"}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=284)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=287)*
 
 
 
@@ -933,7 +942,7 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
 ## **UNIONS**
 
 ### DevicePair_AddPort_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DevicePair_AddPort_Result data-text="DevicePair_AddPort_Result"}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=342)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=349)*
 
 
 
@@ -955,7 +964,7 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
         </tr></table>
 
 ### DevicePair_RemovePort_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DevicePair_RemovePort_Result data-text="DevicePair_RemovePort_Result"}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=349)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=356)*
 
 
 
@@ -977,7 +986,7 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
         </tr></table>
 
 ### Device_ReadFrame_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_ReadFrame_Result data-text="Device_ReadFrame_Result"}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=295)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=298)*
 
 
 
@@ -999,7 +1008,7 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
         </tr></table>
 
 ### Device_WriteFrame_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_WriteFrame_Result data-text="Device_WriteFrame_Result"}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=284)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=287)*
 
 
 
