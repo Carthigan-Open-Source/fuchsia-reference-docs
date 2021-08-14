@@ -490,6 +490,24 @@ payload bytes followed directly by handles.
 
 
 
+##### [kEnvelopeInlineMarker](../package-fidl_fidl/kEnvelopeInlineMarker-constant.md) const int
+
+
+
+   
+
+
+
+
+##### [kEnvelopeOutOfLineMarker](../package-fidl_fidl/kEnvelopeOutOfLineMarker-constant.md) const int
+
+
+
+   
+
+
+
+
 ##### [kHandleAbsent](../package-fidl_fidl/kHandleAbsent-constant.md) const int
 
 

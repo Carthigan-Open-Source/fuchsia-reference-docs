@@ -1560,6 +1560,10 @@ toc:
     path: /reference/dart/package-fidl_fidl/kAllocAbsent-constant.md
   - title: kAllocPresent
     path: /reference/dart/package-fidl_fidl/kAllocPresent-constant.md
+  - title: kEnvelopeInlineMarker
+    path: /reference/dart/package-fidl_fidl/kEnvelopeInlineMarker-constant.md
+  - title: kEnvelopeOutOfLineMarker
+    path: /reference/dart/package-fidl_fidl/kEnvelopeOutOfLineMarker-constant.md
   - title: kHandleAbsent
     path: /reference/dart/package-fidl_fidl/kHandleAbsent-constant.md
   - title: kHandlePresent
