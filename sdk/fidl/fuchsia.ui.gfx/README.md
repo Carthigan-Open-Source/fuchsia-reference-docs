@@ -414,7 +414,8 @@ achieved by setting a Renderer to use the camera.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td>
+            <td><p>The scene that the camera is viewing.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -1386,7 +1387,8 @@ it with Scenic.</p>
             <td>
                 <code>handle&lt;vmo&gt;</code>
             </td>
-            <td>
+            <td><p>The VMO which backs this memory.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="MemoryArgs.allocation_size">
@@ -1394,7 +1396,8 @@ it with Scenic.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td>
+            <td><p>The amount of memory from <code>vmo</code> that should be utilized.</p>
+
 </td>
             <td>No default</td>
         </tr><tr id="MemoryArgs.memory_type">
@@ -1402,7 +1405,9 @@ it with Scenic.</p>
             <td>
                 <code><a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#MemoryType'>MemoryType</a></code>
             </td>
-            <td>
+            <td><p>The type of memory stored in the VMO, namely whether it's GPU memory or
+host memory.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -3482,7 +3487,8 @@ Additional supported commands:</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td>
+            <td><p>The scene that the camera is viewing.</p>
+
 </td>
             <td>No default</td>
         </tr>
