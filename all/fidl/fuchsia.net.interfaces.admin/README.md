@@ -9,16 +9,23 @@
 ## **PROTOCOLS**
 
 ## AddressStateProvider {#AddressStateProvider}
-*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=96)*
+*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=104)*
 
 <p>Offers state information about an IP address.</p>
+<p>This protocol encodes the underlying object's lifetime in both directions;
+the underlying object is alive iff both ends of the protocol are open. That
+is:</p>
+<ul>
+<li>Closing the client end causes the object to be destroyed.</li>
+<li>Observing a closure of the server end indicates the object no longer
+exists.</li>
+</ul>
 
 
 ### OnAddressRemoved {#AddressStateProvider.OnAddressRemoved}
 
-<p>Event to signal that the address was removed.</p>
-<p>The channel is closed after sending this event. The event is always
-sent prior to channel closure by the server.</p>
+<p>Terminal event. Immediately precedes the closure of the server end of
+the protocol.</p>
 <ul>
 <li>response <code>error</code> the removal reason.</li>
 </ul>
@@ -72,8 +79,8 @@ latest state if it differs from the last one observed.</p>
 <p>The first call will always immediately return the current assignment
 state. Subsequent calls will block until the returned value differs
 from the last observed value.</p>
-<p>It is invalid to call <code>WatchAssignmentState</code> while a previous call is
-still pending. Doing so will cause the channel to be closed.</p>
+<p>It is invalid to call this method while a previous call is pending.
+Doing so will cause the server end of the protocol to be closed.</p>
 <ul>
 <li>response <code>assignment_state</code> the assignment state of the address.</li>
 </ul>
@@ -186,7 +193,7 @@ Type: <code>uint32</code>
 ### AddressParameters [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AddressParameters data-text="AddressParameters"}
 
 
-*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=138)*
+*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=144)*
 
 <p>Address assignment parameters.</p>
 
@@ -230,11 +237,8 @@ detailed in
             <td>
                 <code>request&lt;<a class='link' href='#AddressStateProvider'>AddressStateProvider</a>&gt;</code>
             </td>
-            <td><p>A handle to an <code>AddressStateProvider</code> channel.</p>
-<p>Used for exchanging state information about the address.</p>
-<p>Optional field. If provided, the lifetime of the address is tied to the
-lifetime of the channel; closing the channel causes the address to be
-removed.</p>
+            <td><p>Used for exchanging state information about the address.</p>
+<p>Optional.</p>
 
 </td>
         </tr></table>

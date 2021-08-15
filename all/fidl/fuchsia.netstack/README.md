@@ -83,6 +83,11 @@ error if the creation fails.</p>
 
 ### GetDhcpClient {#Netstack.GetDhcpClient}
 
+<p>Connects to a DHCP client.</p>
+<ul>
+<li>request <code>nicid</code> the interface on which the target client is running.</li>
+<li>request <code>request</code> grants control over the client.</li>
+</ul>
 
 
 #### Request {#Netstack.GetDhcpClient_Request}
@@ -288,7 +293,7 @@ currently in progress.</p>
         </tr></table>
 
 ## RouteTableTransaction {#RouteTableTransaction}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=127)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=131)*
 
 
 
@@ -427,7 +432,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 </table>
 
 ### Netstack_GetDhcpClient_Response  {#Netstack_GetDhcpClient_Response data-text="Netstack_GetDhcpClient_Response"}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=113)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=117)*
 
 
 
@@ -578,7 +583,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Netstack_GetDhcpClient_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Netstack_GetDhcpClient_Result data-text="Netstack_GetDhcpClient_Result"}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=113)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=117)*
 
 
 

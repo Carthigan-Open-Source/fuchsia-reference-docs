@@ -18,13 +18,11 @@
 
 <p>Initialize a watcher for interface state.</p>
 <p>The server enqueues interface addition, deletion and property changes as
-they occur, which can then be retrieved via the pipelined protocol. If
-the queue cannot be allocated, the channel will be closed. Also, if the
-queue is full and a change event cannot be enqueued, the channel will be
-closed.</p>
+they occur, which can then be retrieved via the pipelined protocol.</p>
 <ul>
-<li>request <code>watcher</code> the protocol channel over which changes can be
-observed.</li>
+<li>request <code>options</code> specifies the behavior of the <a class='link' href='#Watcher'>Watcher</a>.</li>
+<li>request <code>watcher</code> grants access to a <a class='link' href='#Watcher'>Watcher</a>. Closed if the queue cannot be
+allocated or if the queue is full when the server attempts to enqueue an event.</li>
 </ul>
 
 
@@ -46,7 +44,7 @@ observed.</li>
 
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=111)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=109)*
 
 <p>Observer protocol for changes to network interfaces (addition, deletion, and
 interface property changes).</p>
@@ -57,13 +55,13 @@ interface property changes).</p>
 <p>Hanging get for an interface addition/deletion change.</p>
 <p>Clients should only have one call of this method at a time; a second
 call to this method while a call is already pending will cause
-the channel to be closed.</p>
-<p>If there are N interfaces present at the time the channel was
-initialized, then the first N invocations of this method will return
-<a class='link' href='#Event.existing'>Event.existing</a> followed by a single <a class='link' href='#Event.idle'>Event.idle</a> indicating that
-all existing interfaces have been sent. Subsequent calls will
-immediately return if there is a change to be reported, or block until a
-change occurs.</p>
+the server end of the protocol to be closed.</p>
+<p>If there are N interfaces present at the time the server end of the
+protocol is initialized, then the first N invocations of this method
+will return <a class='link' href='#Event.existing'>Event.existing</a> followed by a single <a class='link' href='#Event.idle'>Event.idle</a>
+indicating that all existing interfaces have been sent. Subsequent calls
+will immediately return if there is a change to be reported, or block
+until a change occurs.</p>
 <p>The server may choose to coalesce property change events, e.g. when
 multiple independent property changes occur. As a result, clients cannot
 assume that the order in which they observe the interface changes is the

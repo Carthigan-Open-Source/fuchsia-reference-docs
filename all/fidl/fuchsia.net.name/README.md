@@ -22,8 +22,8 @@ list would be returned. Subsequent calls will block until the list of servers ch
 <p>The list of servers changes over time by configuration or network topology changes,
 expiration, etc. Callers must repeatedly call <code>WatchServers</code> and replace any previously
 returned <code>servers</code> with new ones to avoid using stale or expired entries.</p>
-<p>It is invalid to call <code>WatchServers</code> while a previous call is still pending. Doing so will
-cause the <code>DnsServerWatcher</code> channel to be closed.</p>
+<p>It is invalid to call this method while a previous call is pending. Doing so will cause the
+server end of the protocol to be closed.</p>
 <ul>
 <li>response <code>servers</code> The list of servers to use for DNS resolution, in priority order.</li>
 </ul>

@@ -9,21 +9,26 @@
 ## **PROTOCOLS**
 
 ## Client {#Client}
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=140)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=144)*
 
 <p>Provides methods to watch for discovered network configurations.</p>
-<p>The lifetime of the the client is tied to the channel; closing the channel
-will result in shutting down the client.</p>
+<p>This protocol encodes the underlying object's lifetime in both directions;
+the underlying object is alive iff both ends of the protocol are open. That
+is:</p>
+<ul>
+<li>Closing the client end causes the object to be destroyed.</li>
+<li>Observing a closure of the server end indicates the object no longer
+exists.</li>
+</ul>
 
 
 ### Shutdown {#Client.Shutdown}
 
-<p>Shuts down the <code>Client</code>.</p>
+<p>Gracefully tears down the underlying object.</p>
 <p>Blocks until any held addresses are gracefully released, as described
 in
 <a href="https://tools.ietf.org/html/rfc8415#section-18.2.7">RFC 8415, Section 18.2.7</a>.</p>
-<p>The channel is closed after shutdown, regardless of whether an error is
-returned.</p>
+<p>The server end of the protocol is closed after this method returns.</p>
 <ul>
 <li>error a <code>zx.status</code> if any of the addresses were not gracefully
 released, e.g. the client times out waiting for Reply to Release,
@@ -54,8 +59,8 @@ or the interface is down and sending Release fails.</li>
 <p><a class='link' href='../fuchsia.net.interfaces.admin/'>fuchsia.net.interfaces.admin</a>/<a class='link' href='../fuchsia.net.interfaces.admin/#AddressParameters.address_state_provider'>AddressParameters.address_state_provider</a>
 is closed if the address becomes invalid (its valid lifetime expires
 and Renew and Rebind fail).</p>
-<p>It is invalid to call <code>WatchAssignmentState</code> while a previous call is
-still pending. Doing so will cause the channel to be closed.</p>
+<p>It is invalid to call this method while a previous call is pending.
+Doing so will cause the server end of the protocol to be closed.</p>
 <ul>
 <li>response <code>address</code> the assigned address.</li>
 <li>response <code>address_parameters</code> the parameters of the address.</li>
@@ -91,8 +96,8 @@ list would be returned. Subsequent calls will block until the list of servers ch
 <p>The list of servers changes over time by configuration or network topology changes,
 expiration, etc. Callers must repeatedly call <code>WatchServers</code> and replace any previously
 returned <code>servers</code> with new ones to avoid using stale or expired entries.</p>
-<p>It is invalid to call <code>WatchServers</code> while a previous call is still pending. Doing so will
-cause the <code>DnsServerWatcher</code> channel to be closed.</p>
+<p>It is invalid to call this method while a previous call is pending. Doing so will cause the
+server end of the protocol to be closed.</p>
 <ul>
 <li>response <code>servers</code> The list of servers to use for DNS resolution, in priority order.</li>
 </ul>
@@ -125,9 +130,8 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
 <p>Provides a DHCPv6 client.</p>
 <ul>
 <li>request <code>params</code> the parameters to create the client with.</li>
-<li>request <code>request</code> the channel handle that can be used to control the
-newly created client. Will be closed if a client cannot be created,
-with an epitaph explaining the reason.</li>
+<li>request <code>request</code> grants control over the client. Closed with an
+epitaph if the client cannot be created.</li>
 </ul>
 
 
@@ -153,7 +157,7 @@ with an epitaph explaining the reason.</li>
 ## **STRUCTS**
 
 ### Client_Shutdown_Response  {#Client_Shutdown_Response data-text="Client_Shutdown_Response"}
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=173)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=176)*
 
 
 
@@ -365,7 +369,7 @@ information, or if it contains invalid fields.</p>
 ## **UNIONS**
 
 ### Client_Shutdown_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Client_Shutdown_Result data-text="Client_Shutdown_Result"}
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=173)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=176)*
 
 
 
