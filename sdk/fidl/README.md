@@ -256,10 +256,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.diagnostics.internal/index">fuchsia.diagnostics.internal</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.diagnostics.persist/index">fuchsia.diagnostics.persist</a></td>
     <td></td>
 </tr>
