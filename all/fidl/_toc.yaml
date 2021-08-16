@@ -915,8 +915,6 @@ toc:
     path: /reference/fidl/fuchsia.devicesettings
   - title: fuchsia.diagnostics
     path: /reference/fidl/fuchsia.diagnostics
-  - title: fuchsia.diagnostics.internal
-    path: /reference/fidl/fuchsia.diagnostics.internal
   - title: fuchsia.diagnostics.persist
     path: /reference/fidl/fuchsia.diagnostics.persist
   - title: fuchsia.diagnostics.stream
