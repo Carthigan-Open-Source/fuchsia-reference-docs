@@ -461,10 +461,11 @@ Otherwise the status code from <code>device_add</code> is passed on.</p>
 
 ### Read {#Device.Read}
 
-<p>Reads <code>count</code> bytes at the seek offset.
+<p>Reads up to <code>count</code> bytes at the seek offset.
 The seek offset is moved forward by the number of bytes read.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
+<p>This method requires the following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+<p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_BUF</code>.</p>
 
 
 #### Request {#Device.Read_Request}
@@ -495,10 +496,11 @@ The seek offset is moved forward by the number of bytes read.</p>
 
 ### ReadAt {#Device.ReadAt}
 
-<p>Reads <code>count</code> bytes at the provided offset.
+<p>Reads up to <code>count</code> bytes at the provided offset.
 Does not affect the seek offset.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
+<p>This method requires the following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+<p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_BUF</code>.</p>
 
 
 #### Request {#Device.ReadAt_Request}
