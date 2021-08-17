@@ -231,8 +231,6 @@ toc:
     path: /reference/fidl/fuchsia.hardware.ethernet
   - title: fuchsia.hardware.ethernet.board
     path: /reference/fidl/fuchsia.hardware.ethernet.board
-  - title: fuchsia.hardware.ethernet.mac
-    path: /reference/fidl/fuchsia.hardware.ethernet.mac
   - title: fuchsia.hardware.ftdi
     path: /reference/fidl/fuchsia.hardware.ftdi
   - title: fuchsia.hardware.gdc

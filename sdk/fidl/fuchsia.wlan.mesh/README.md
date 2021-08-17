@@ -11,7 +11,7 @@
 ## **STRUCTS**
 
 ### MeshPath  {#MeshPath data-text="MeshPath"}
-*Defined in [fuchsia.wlan.mesh/wlan_mesh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.mesh/wlan_mesh.fidl;l=8)*
+*Defined in [fuchsia.wlan.mesh/wlan_mesh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.mesh/wlan_mesh.fidl;l=10)*
 
 
 
@@ -20,7 +20,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshPath.dest_address">
             <td><code>dest_address</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -28,7 +28,7 @@
         </tr><tr id="MeshPath.next_hop">
             <td><code>next_hop</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -45,7 +45,7 @@
 </table>
 
 ### MeshPathTable  {#MeshPathTable data-text="MeshPathTable"}
-*Defined in [fuchsia.wlan.mesh/wlan_mesh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.mesh/wlan_mesh.fidl;l=14)*
+*Defined in [fuchsia.wlan.mesh/wlan_mesh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.mesh/wlan_mesh.fidl;l=16)*
 
 
 

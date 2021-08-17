@@ -727,7 +727,7 @@ currently SoftMAC still honor this argument.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanResult.bssid">
             <td><code>bssid</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -801,7 +801,7 @@ currently SoftMAC still honor this argument.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServingApInfo.bssid">
             <td><code>bssid</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>

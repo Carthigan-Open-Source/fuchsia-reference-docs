@@ -985,8 +985,17 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_MESH_ID_BYTE_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=25">MAX_MESH_ID_BYTE_LEN</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAC_ADDR_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=24">MAC_ADDR_LEN</a></td>
+            <td>
+                    <code>6</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td>
+</td>
+        </tr>
+    <tr id="MAX_MESH_ID_BYTE_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=29">MAX_MESH_ID_BYTE_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1018,7 +1027,13 @@ to the length of a UTF-8 encoded string.</p>
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Ssid">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MacAddr">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=25">MacAddr</a></td>
+            <td>
+                <code>array</code>[<code><a class='link' href='#MAC_ADDR_LEN'>MAC_ADDR_LEN</a></code>]</td>
+            <td>
+</td>
+        </tr><tr id="Ssid">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=14">Ssid</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_SSID_BYTE_LEN'>MAX_SSID_BYTE_LEN</a></code>]</td>

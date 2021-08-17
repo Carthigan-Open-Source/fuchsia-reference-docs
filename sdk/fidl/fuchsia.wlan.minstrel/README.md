@@ -11,7 +11,7 @@
 ## **STRUCTS**
 
 ### Peer  {#Peer data-text="Peer"}
-*Defined in [fuchsia.wlan.minstrel/wlan_minstrel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.minstrel/wlan_minstrel.fidl;l=24)*
+*Defined in [fuchsia.wlan.minstrel/wlan_minstrel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.minstrel/wlan_minstrel.fidl;l=26)*
 
 
 
@@ -20,7 +20,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Peer.mac_addr">
             <td><code>mac_addr</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -77,7 +77,7 @@
 </table>
 
 ### Peers  {#Peers data-text="Peers"}
-*Defined in [fuchsia.wlan.minstrel/wlan_minstrel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.minstrel/wlan_minstrel.fidl;l=6)*
+*Defined in [fuchsia.wlan.minstrel/wlan_minstrel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.minstrel/wlan_minstrel.fidl;l=8)*
 
 
 
@@ -86,7 +86,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Peers.peers">
             <td><code>peers</code></td>
             <td>
-                <code>vector&lt;vector&lt;uint8&gt;&gt;</code>
+                <code>vector&lt;array&gt;</code>
             </td>
             <td>
 </td>
@@ -95,7 +95,7 @@
 </table>
 
 ### StatsEntry  {#StatsEntry data-text="StatsEntry"}
-*Defined in [fuchsia.wlan.minstrel/wlan_minstrel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.minstrel/wlan_minstrel.fidl;l=11)*
+*Defined in [fuchsia.wlan.minstrel/wlan_minstrel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.minstrel/wlan_minstrel.fidl;l=13)*
 
 
 

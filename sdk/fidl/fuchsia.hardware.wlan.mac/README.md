@@ -29,7 +29,7 @@
         </tr><tr>
             <td><code>peer_addr</code></td>
             <td>
-                <code>vector&lt;uint8&gt;</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
         </tr></table>
 
@@ -713,7 +713,7 @@ See IEEE Std 802.11-2016, 9.4.2.25.2, Table 9-131</p>
         </tr><tr id="WlanKeyConfig.peer_addr">
             <td><code>peer_addr</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td><p>The peer MAC address for pairwise and peer keys.
 For group keys this value is always the broadcast address.</p>
@@ -978,7 +978,7 @@ WLAN_TX_VECTOR_IDX_INVALID indicates no more entries.</p>
         </tr><tr id="WlanTxStatus.peer_addr">
             <td><code>peer_addr</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td><p>Destination mac address, or addr1 in packet header.</p>
 
@@ -1034,7 +1034,7 @@ DDK assumes the number of attempts per packet will not exceed 255. (usually &lt;
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanmacInfo.mac_addr">
             <td><code>mac_addr</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td><p>MAC address.</p>
 

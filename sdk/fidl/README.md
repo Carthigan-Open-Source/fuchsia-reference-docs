@@ -472,10 +472,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.hardware.ethernet.mac/index">fuchsia.hardware.ethernet.mac</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.hardware.ftdi/index">fuchsia.hardware.ftdi</a></td>
     <td></td>
 </tr>
