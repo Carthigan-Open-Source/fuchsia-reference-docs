@@ -39,9 +39,7 @@
 
 
 #### Request {#MockComponent.GetProgramMetadata_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MockComponent.GetProgramMetadata_Response}
@@ -86,9 +84,7 @@
 
 
 #### Response {#MockComponent.PublishService_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SetServiceDirectory {#MockComponent.SetServiceDirectory}
 
@@ -137,9 +133,7 @@
 
 
 #### Request {#MockRunner.Crash_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

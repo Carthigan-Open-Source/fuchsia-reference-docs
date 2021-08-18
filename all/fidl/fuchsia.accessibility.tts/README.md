@@ -23,15 +23,11 @@ TODO(fxbug.dev/17829): Implement pause, stop and resume.</p>
 
 
 #### Request {#Engine.Cancel_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Engine.Cancel_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Enqueue {#Engine.Enqueue}
 
@@ -67,9 +63,7 @@ are all finished playing.</p>
 
 
 #### Request {#Engine.Speak_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Engine.Speak_Response}
@@ -166,9 +160,7 @@ engine at a time. If already in use, BUSY error is returned.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Engine_Enqueue_Response  {#Engine_Enqueue_Response data-text="Engine_Enqueue_Response"}
 *Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=47)*
@@ -176,9 +168,7 @@ engine at a time. If already in use, BUSY error is returned.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Engine_Speak_Response  {#Engine_Speak_Response data-text="Engine_Speak_Response"}
 *Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=51)*
@@ -186,9 +176,7 @@ engine at a time. If already in use, BUSY error is returned.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### TtsManager_OpenEngine_Response  {#TtsManager_OpenEngine_Response data-text="TtsManager_OpenEngine_Response"}
 *Defined in [fuchsia.accessibility.tts/tts_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts_manager.fidl;l=17)*
@@ -196,9 +184,7 @@ engine at a time. If already in use, BUSY error is returned.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

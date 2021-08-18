@@ -273,9 +273,7 @@ changes thereafter.</p>
 
 
 #### Request {#Player.Pause_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -285,9 +283,7 @@ changes thereafter.</p>
 
 
 #### Request {#Player.Play_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -402,9 +398,7 @@ transition.</p>
 
 
 #### Request {#SeekingReader.Describe_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SeekingReader.Describe_Response}

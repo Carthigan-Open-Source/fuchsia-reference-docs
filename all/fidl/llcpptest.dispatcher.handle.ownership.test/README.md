@@ -18,9 +18,7 @@
 
 
 #### Request {#Protocol.GetResource_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Protocol.GetResource_Response}

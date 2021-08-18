@@ -18,9 +18,7 @@
 
 
 #### Request {#HandleRights.AsyncGetHandleWithTooFewRights_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleRights.AsyncGetHandleWithTooFewRights_Response}
@@ -38,9 +36,7 @@
 
 
 #### Request {#HandleRights.AsyncGetHandleWithTooManyRights_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleRights.AsyncGetHandleWithTooManyRights_Response}
@@ -58,9 +54,7 @@
 
 
 #### Request {#HandleRights.AsyncGetHandleWithWrongType_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleRights.AsyncGetHandleWithWrongType_Response}
@@ -110,9 +104,7 @@
 
 
 #### Request {#HandleRights.SyncGetHandleWithTooFewRights_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleRights.SyncGetHandleWithTooFewRights_Response}
@@ -130,9 +122,7 @@
 
 
 #### Request {#HandleRights.SyncGetHandleWithTooManyRights_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleRights.SyncGetHandleWithTooManyRights_Response}
@@ -150,9 +140,7 @@
 
 
 #### Request {#HandleRights.SyncGetHandleWithWrongType_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleRights.SyncGetHandleWithWrongType_Response}

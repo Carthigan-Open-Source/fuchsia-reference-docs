@@ -106,9 +106,7 @@ has been called.</p>
 
 
 #### Request {#AuthenticationUIContext.StopOverlay_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

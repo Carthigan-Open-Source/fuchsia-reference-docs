@@ -69,9 +69,7 @@ erase-block-aligned.</li>
 
 
 #### Request {#Flashmap.GetAreas_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Flashmap.GetAreas_Response}
@@ -90,9 +88,7 @@ erase-block-aligned.</li>
 
 
 #### Request {#Flashmap.GetEraseBlockSize_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Flashmap.GetEraseBlockSize_Response}
@@ -283,9 +279,7 @@ match what was written.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Flashmap_Read_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Flashmap_Read_Response data-text="Flashmap_Read_Response"}
 *Defined in [fuchsia.nand.flashmap/flashmap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.nand.flashmap/flashmap.fidl;l=65)*
@@ -311,9 +305,7 @@ match what was written.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

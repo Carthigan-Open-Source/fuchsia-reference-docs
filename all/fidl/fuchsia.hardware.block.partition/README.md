@@ -50,9 +50,7 @@
 
 
 #### Request {#BlockPartition.GetName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BlockPartition.GetName_Response}
@@ -121,9 +119,7 @@ however, the client will have no guarantee that the next invocation of
 
 
 #### Request {#Partition.CloseFifo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Partition.CloseFifo_Response}
@@ -142,9 +138,7 @@ however, the client will have no guarantee that the next invocation of
 
 
 #### Request {#Partition.GetFifo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Partition.GetFifo_Response}
@@ -168,9 +162,7 @@ however, the client will have no guarantee that the next invocation of
 
 
 #### Request {#Partition.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Partition.GetInfo_Response}
@@ -195,9 +187,7 @@ If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
 
 #### Request {#Partition.GetInstanceGuid_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Partition.GetInstanceGuid_Response}
@@ -222,9 +212,7 @@ If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
 
 #### Request {#Partition.GetName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Partition.GetName_Response}
@@ -281,9 +269,7 @@ If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
 
 #### Request {#Partition.GetTypeGuid_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Partition.GetTypeGuid_Response}
@@ -309,9 +295,7 @@ this is going to move into the device FIDL API.</p>
 
 
 #### Request {#Partition.RebindDevice_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Partition.RebindDevice_Response}

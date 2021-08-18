@@ -133,9 +133,7 @@
 
 
 #### Request {#UsbHci.GetCurrentFrame_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#UsbHci.GetCurrentFrame_Response}
@@ -154,9 +152,7 @@
 
 
 #### Request {#UsbHci.GetMaxDeviceCount_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#UsbHci.GetMaxDeviceCount_Response}
@@ -207,9 +203,7 @@ HCI driver.</p>
 
 
 #### Request {#UsbHci.GetRequestSize_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#UsbHci.GetRequestSize_Response}
@@ -345,9 +339,7 @@ Once the request is queued, the HCI driver owns it until the callback is invoked
 
 
 #### Response {#UsbHci.RequestQueue_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### ResetDevice {#UsbHci.ResetDevice}
 
@@ -428,9 +420,7 @@ Once the request is queued, the HCI driver owns it until the callback is invoked
 
 
 #### Response {#UsbHci.SetBusInterface_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

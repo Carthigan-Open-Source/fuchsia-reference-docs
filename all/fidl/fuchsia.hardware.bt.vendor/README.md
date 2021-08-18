@@ -60,9 +60,7 @@ Returns an error status if the command is not supported or the paramaters are in
 
 
 #### Request {#BtVendor.GetFeatures_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BtVendor.GetFeatures_Response}

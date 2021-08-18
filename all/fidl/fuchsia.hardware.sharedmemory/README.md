@@ -217,9 +217,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### SharedVmoIo_Receive_Response  {#SharedVmoIo_Receive_Response data-text="SharedVmoIo_Receive_Response"}
 *Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=56)*
@@ -227,9 +225,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### SharedVmoIo_Transmit_Response  {#SharedVmoIo_Transmit_Response data-text="SharedVmoIo_Transmit_Response"}
 *Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=51)*
@@ -237,9 +233,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### SharedVmoRegister_RegisterVmo_Response  {#SharedVmoRegister_RegisterVmo_Response data-text="SharedVmoRegister_RegisterVmo_Response"}
 *Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=34)*
@@ -247,9 +241,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### SharedVmoRegister_UnregisterVmo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SharedVmoRegister_UnregisterVmo_Response data-text="SharedVmoRegister_UnregisterVmo_Response"}
 *Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=39)*

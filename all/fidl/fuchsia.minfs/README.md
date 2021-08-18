@@ -19,9 +19,7 @@
 
 
 #### Request {#Minfs.GetAllocatedRegions_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Minfs.GetAllocatedRegions_Response}
@@ -50,9 +48,7 @@
 
 
 #### Request {#Minfs.GetMetrics_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Minfs.GetMetrics_Response}
@@ -76,9 +72,7 @@
 
 
 #### Request {#Minfs.GetMountState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Minfs.GetMountState_Response}

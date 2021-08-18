@@ -58,9 +58,7 @@ of updates.</li>
 
 
 #### Response {#Controller.Notify_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

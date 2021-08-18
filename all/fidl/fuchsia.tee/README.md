@@ -31,9 +31,7 @@
 
 
 #### Response {#Application.CloseSession_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### InvokeCommand {#Application.InvokeCommand}
 
@@ -115,9 +113,7 @@ trusted application.</p>
 
 
 #### Request {#DeviceInfo.GetOsInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceInfo.GetOsInfo_Response}
@@ -142,9 +138,7 @@ used.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Uuid  {#Uuid data-text="Uuid"}
 *Defined in [fuchsia.tee/tee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tee/tee.fidl;l=12)*

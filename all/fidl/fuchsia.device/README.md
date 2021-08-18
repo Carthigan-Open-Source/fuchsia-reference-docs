@@ -82,9 +82,7 @@ state that the device will be in, after it is resumed.</p>
 
 
 #### Request {#Controller.GetCurrentPerformanceState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetCurrentPerformanceState_Response}
@@ -103,9 +101,7 @@ state that the device will be in, after it is resumed.</p>
 
 
 #### Request {#Controller.GetDeviceName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetDeviceName_Response}
@@ -125,9 +121,7 @@ to manage power for this device.</p>
 
 
 #### Request {#Controller.GetDevicePerformanceStates_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetDevicePerformanceStates_Response}
@@ -152,9 +146,7 @@ to manage power for this device.</p>
 
 
 #### Request {#Controller.GetDevicePowerCaps_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetDevicePowerCaps_Response}
@@ -173,9 +165,7 @@ to manage power for this device.</p>
 
 
 #### Request {#Controller.GetDriverLogFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetDriverLogFlags_Response}
@@ -199,9 +189,7 @@ to manage power for this device.</p>
 
 
 #### Request {#Controller.GetDriverName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetDriverName_Response}
@@ -225,9 +213,7 @@ to manage power for this device.</p>
 
 
 #### Request {#Controller.GetEventHandle_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetEventHandle_Response}
@@ -252,9 +238,7 @@ wide power manager to manage power for this device.</p>
 
 
 #### Request {#Controller.GetPowerStateMapping_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetPowerStateMapping_Response}
@@ -273,9 +257,7 @@ wide power manager to manage power for this device.</p>
 
 
 #### Request {#Controller.GetTopologicalPath_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetTopologicalPath_Response}
@@ -335,9 +317,7 @@ in this case.</p>
 
 
 #### Request {#Controller.Resume_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.Resume_Response}
@@ -396,9 +376,7 @@ This may not complete before it returns.</p>
 
 
 #### Request {#Controller.ScheduleUnbind_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.ScheduleUnbind_Response}
@@ -526,9 +504,7 @@ This will avoid watching for device removal by the clients.</p>
 
 
 #### Request {#Controller.UnbindChildren_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.UnbindChildren_Response}
@@ -580,9 +556,7 @@ wide power manager to manage power for this device</p>
 
 
 #### Request {#NameProvider.GetDeviceName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NameProvider.GetDeviceName_Response}
@@ -605,9 +579,7 @@ wide power manager to manage power for this device</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Controller_GetDevicePowerCaps_Response  {#Controller_GetDevicePowerCaps_Response data-text="Controller_GetDevicePowerCaps_Response"}
 *Defined in [fuchsia.device/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=204)*
@@ -669,9 +641,7 @@ wide power manager to manage power for this device</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Controller_ScheduleUnbind_Response  {#Controller_ScheduleUnbind_Response data-text="Controller_ScheduleUnbind_Response"}
 *Defined in [fuchsia.device/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=154)*
@@ -679,9 +649,7 @@ wide power manager to manage power for this device</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Controller_UnbindChildren_Response  {#Controller_UnbindChildren_Response data-text="Controller_UnbindChildren_Response"}
 *Defined in [fuchsia.device/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=150)*
@@ -689,9 +657,7 @@ wide power manager to manage power for this device</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Controller_UpdatePowerStateMapping_Response  {#Controller_UpdatePowerStateMapping_Response data-text="Controller_UpdatePowerStateMapping_Response"}
 *Defined in [fuchsia.device/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=228)*
@@ -699,9 +665,7 @@ wide power manager to manage power for this device</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### DevicePerformanceStateInfo  {#DevicePerformanceStateInfo data-text="DevicePerformanceStateInfo"}
 *Defined in [fuchsia.device/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=108)*

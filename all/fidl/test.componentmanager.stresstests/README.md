@@ -39,9 +39,7 @@ Returns once all children are running.</p>
 
 
 #### Response {#ChildRealm.CreateChildren_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnConnected {#ChildRealm.OnConnected}
 
@@ -51,9 +49,7 @@ Returns once all children are running.</p>
 
 
 #### Response {#ChildRealm.OnConnected_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Stop {#ChildRealm.Stop}
 
@@ -61,9 +57,7 @@ Returns once all children are running.</p>
 
 
 #### Request {#ChildRealm.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -72,15 +66,11 @@ Returns once all children are running.</p>
 
 
 #### Request {#ChildRealm.StopChildren_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ChildRealm.StopChildren_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

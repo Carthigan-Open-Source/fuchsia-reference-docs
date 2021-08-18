@@ -76,9 +76,7 @@ if the property has changed.</li>
 
 
 #### Request {#Watcher.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Watcher.Watch_Response}
@@ -101,9 +99,7 @@ if the property has changed.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

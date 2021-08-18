@@ -24,9 +24,7 @@ beacons have been returned, this channel will close.</p>
 
 
 #### Request {#BeaconInfoStream.Next_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BeaconInfoStream.Next_Response}
@@ -50,9 +48,7 @@ beacons have been returned, this channel will close.</p>
 
 
 #### Request {#Counters.Get_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Counters.Get_Response}
@@ -72,9 +68,7 @@ immediately prior.</p>
 
 
 #### Request {#Counters.Reset_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Counters.Reset_Response}
@@ -104,9 +98,7 @@ channels supported by this interface.</p>
 
 
 #### Request {#Device.GetSupportedChannels_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetSupportedChannels_Response}
@@ -128,9 +120,7 @@ network types may be returned.</p>
 
 
 #### Request {#Device.GetSupportedNetworkTypes_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetSupportedNetworkTypes_Response}
@@ -163,15 +153,11 @@ calling this method does nothing.</p>
 
 
 #### Request {#Device.LeaveNetwork_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.LeaveNetwork_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### ProvisionNetwork {#Device.ProvisionNetwork}
 
@@ -212,9 +198,7 @@ will result in the protocol being closed.</p>
 
 
 #### Response {#Device.ProvisionNetwork_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SetActive {#Device.SetActive}
 
@@ -242,9 +226,7 @@ will result in the protocol being closed.</p>
 
 
 #### Response {#Device.SetActive_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### WatchDeviceState {#Device.WatchDeviceState}
 
@@ -258,9 +240,7 @@ had happened in-between calls.</p>
 
 
 #### Request {#Device.WatchDeviceState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.WatchDeviceState_Response}
@@ -329,9 +309,7 @@ then this method returns nothing.</p>
 
 
 #### Request {#DeviceExtra.GetCredential_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceExtra.GetCredential_Response}
@@ -470,9 +448,7 @@ following calls:</p>
 
 
 #### Request {#DeviceExtra.WatchIdentity_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceExtra.WatchIdentity_Response}
@@ -523,9 +499,7 @@ be closed with the epitaph <code>ZX_ERR_NO_RESOURCES</code>.</p>
 
 
 #### Response {#DeviceRoute.RegisterExternalRoute_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### RegisterOnMeshPrefix {#DeviceRoute.RegisterOnMeshPrefix}
 
@@ -556,9 +530,7 @@ be closed with the epitaph <code>ZX_ERR_NO_RESOURCES</code>.</p>
 
 
 #### Response {#DeviceRoute.RegisterOnMeshPrefix_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### UnregisterExternalRoute {#DeviceRoute.UnregisterExternalRoute}
 
@@ -581,9 +553,7 @@ no action is taken.</p>
 
 
 #### Response {#DeviceRoute.UnregisterExternalRoute_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### UnregisterOnMeshPrefix {#DeviceRoute.UnregisterOnMeshPrefix}
 
@@ -606,9 +576,7 @@ no action is taken.</p>
 
 
 #### Response {#DeviceRoute.UnregisterOnMeshPrefix_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## DeviceRouteExtra {#DeviceRouteExtra}
 *Defined in [fuchsia.lowpan.device/device_route.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_route.fidl;l=170)*
@@ -625,9 +593,7 @@ expose PII.</p>
 
 
 #### Request {#DeviceRouteExtra.GetLocalExternalRoutes_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceRouteExtra.GetLocalExternalRoutes_Response}
@@ -646,9 +612,7 @@ expose PII.</p>
 
 
 #### Request {#DeviceRouteExtra.GetLocalOnMeshPrefixes_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceRouteExtra.GetLocalOnMeshPrefixes_Response}
@@ -699,9 +663,7 @@ Unsupported protocols are closed.</p>
 
 
 #### Request {#EnergyScanResultStream.Next_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#EnergyScanResultStream.Next_Response}
@@ -727,9 +689,7 @@ associated control protocol instances.</p>
 
 
 #### Request {#Lookup.GetDevices_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Lookup.GetDevices_Response}
@@ -797,9 +757,7 @@ on the server will always have this behavior.</p>
 
 
 #### Request {#Lookup.WatchDevices_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Lookup.WatchDevices_Response}
@@ -833,9 +791,7 @@ the ProvisioningMonitor will close with <code>ZX_OK</code>.</p>
 
 
 #### Request {#ProvisioningMonitor.WatchProgress_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ProvisioningMonitor.WatchProgress_Response}
@@ -925,9 +881,7 @@ by the LoWPAN service.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### ProvisioningMonitor_WatchProgress_Response  {#ProvisioningMonitor_WatchProgress_Response data-text="ProvisioningMonitor_WatchProgress_Response"}
 *Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl;l=58)*
@@ -953,9 +907,7 @@ by the LoWPAN service.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

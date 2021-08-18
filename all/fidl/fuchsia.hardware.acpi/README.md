@@ -32,9 +32,7 @@ See //sdk/fidl/fuchsia.hardware.acpi/device.fidl.</p>
 
 
 #### Response {#Acpi.ConnectServer_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### ConnectSysmem {#Acpi.ConnectSysmem}
 
@@ -169,9 +167,7 @@ See //sdk/fidl/fuchsia.hardware.acpi/device.fidl.</p>
 
 
 #### Request {#Acpi.ListTableEntries_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Acpi.ListTableEntries_Response}
@@ -242,15 +238,11 @@ clearer.</p>
 
 
 #### Request {#AcpiDevice.Stub_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AcpiDevice.Stub_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Device {#Device}
 *Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=273)*
@@ -306,9 +298,7 @@ Otherwise returns ZX_ERR_BAD_STATE.</p>
 
 
 #### Request {#Device.GetBusId_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetBusId_Response}

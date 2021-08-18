@@ -19,9 +19,7 @@
 
 
 #### Request {#Device.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetInfo_Response}
@@ -41,9 +39,7 @@ is_source.</p>
 
 
 #### Request {#Device.Read_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.Read_Response}
@@ -111,9 +107,7 @@ is_sink.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Info  {#Info data-text="Info"}
 *Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=9)*

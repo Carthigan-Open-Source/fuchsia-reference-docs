@@ -23,9 +23,7 @@ should use this size to create VMOs to be registered by the driver.</p>
 
 
 #### Request {#RadarBurstReader.GetBurstSize_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RadarBurstReader.GetBurstSize_Response}
@@ -175,9 +173,7 @@ assumed to be at least the burst size, and the sizes of <code>vmo_ids</code> and
 
 
 #### Request {#RadarBurstReader.StartBursts_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -192,15 +188,11 @@ the client.</p>
 
 
 #### Request {#RadarBurstReader.StopBursts_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RadarBurstReader.StopBursts_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### UnlockVmo {#RadarBurstReader.UnlockVmo}
 
@@ -351,9 +343,7 @@ provided server channel.
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### RadarBurstReader_OnBurst_Response  {#RadarBurstReader_OnBurst_Response data-text="RadarBurstReader_OnBurst_Response"}
 *Defined in [fuchsia.hardware.radar/radar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.radar/radar.fidl;l=145)*
@@ -379,9 +369,7 @@ provided server channel.
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### RadarBurstReader_UnregisterVmos_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RadarBurstReader_UnregisterVmos_Response data-text="RadarBurstReader_UnregisterVmos_Response"}
 *Defined in [fuchsia.hardware.radar/radar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.radar/radar.fidl;l=108)*

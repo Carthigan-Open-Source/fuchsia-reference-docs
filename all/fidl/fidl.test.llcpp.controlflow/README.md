@@ -23,9 +23,7 @@ This tests sending an epitaph from a normal (two-way) method call handler.</p>
 
 
 #### Request {#ControlFlow.MustSendAccessDeniedEpitaph_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ControlFlow.MustSendAccessDeniedEpitaph_Response}
@@ -46,9 +44,7 @@ This tests sending an epitaph from the one-way method call handler.</p>
 
 
 #### Request {#ControlFlow.NoReplyMustSendAccessDeniedEpitaph_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -59,9 +55,7 @@ The server should unbind the channel from the dispatch loop, closing it.</p>
 
 
 #### Request {#ControlFlow.Shutdown_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

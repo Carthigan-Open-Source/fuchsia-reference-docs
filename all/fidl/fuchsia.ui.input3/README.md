@@ -102,9 +102,7 @@ connection to the <code>Keyboard</code> protocol will terminate <code>KeyboardLi
 
 
 #### Response {#Keyboard.AddListener_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## KeyboardListener {#KeyboardListener}
 *Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=26)*

@@ -37,9 +37,7 @@ or the interface is down and sending Release fails.</li>
 
 
 #### Request {#Client.Shutdown_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Client.Shutdown_Response}
@@ -68,9 +66,7 @@ Doing so will cause the server end of the protocol to be closed.</p>
 
 
 #### Request {#Client.WatchAddress_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Client.WatchAddress_Response}
@@ -104,9 +100,7 @@ server end of the protocol to be closed.</p>
 
 
 #### Request {#Client.WatchServers_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Client.WatchServers_Response}
@@ -162,9 +156,7 @@ epitaph if the client cannot be created.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

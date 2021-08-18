@@ -46,9 +46,7 @@
 
 
 #### Request {#Manager.IsAvailable_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Manager.IsAvailable_Response}

@@ -16,9 +16,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### MessageHeader  {#MessageHeader data-text="MessageHeader"}
 *Defined in [benchmarkfidlinline/benchmarkfidlinline_inline.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlinline_inline.test.fidl;l=10)*

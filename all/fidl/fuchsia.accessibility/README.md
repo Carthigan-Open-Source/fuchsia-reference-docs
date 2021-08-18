@@ -56,9 +56,7 @@ to make changes to the screen's color transform.</p>
 
 
 #### Response {#ColorTransformHandler.SetColorTransformConfiguration_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## MagnificationHandler {#MagnificationHandler}
 *Defined in [fuchsia.accessibility/magnifier.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility/magnifier.fidl;l=8)*
@@ -98,9 +96,7 @@ natural state.</p>
 
 
 #### Response {#MagnificationHandler.SetClipSpaceTransform_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Magnifier {#Magnifier}
 *Defined in [fuchsia.accessibility/magnifier.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility/magnifier.fidl;l=22)*

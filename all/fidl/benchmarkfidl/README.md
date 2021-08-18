@@ -459,9 +459,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### EnumArray256  {#EnumArray256 data-text="EnumArray256"}
 *Defined in [benchmarkfidl/enum_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/benchmarks/fidl/benchmark_suite/enum_array.gen.test.fidl;l=13)*

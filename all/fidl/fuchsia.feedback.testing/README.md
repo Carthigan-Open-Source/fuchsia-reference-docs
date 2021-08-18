@@ -23,9 +23,7 @@ reports filed since the last call has changed.</p>
 
 
 #### Request {#FakeCrashReporterQuerier.WatchFile_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#FakeCrashReporterQuerier.WatchFile_Response}

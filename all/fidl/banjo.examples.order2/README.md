@@ -29,9 +29,7 @@
 
 
 #### Response {#Bar.World_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Foo {#Foo}
 *Defined in [banjo.examples.order2/order2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order2.test.fidl;l=7)*
@@ -43,15 +41,11 @@
 
 
 #### Request {#Foo.Hello_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Foo.Hello_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

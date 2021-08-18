@@ -57,9 +57,7 @@ will immediatetly return.</p>
 
 
 #### Request {#Administrator.UnregisterSystemStorageForShutdown_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Administrator.UnregisterSystemStorageForShutdown_Response}
@@ -310,9 +308,7 @@ this will initiate the driver matching algorithm.</p>
 
 
 #### Request {#Coordinator.GetTopologicalPath_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Coordinator.GetTopologicalPath_Response}
@@ -451,9 +447,7 @@ If <code>unbind_self</code> is true, the unbind hook for this device will also b
 
 
 #### Request {#Coordinator.ScheduleUnbindChildren_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -630,9 +624,7 @@ once <code>device_remove</code> invokes <code>unbind</code>.</p>
 
 
 #### Request {#DeviceController.CompleteRemoval_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceController.CompleteRemoval_Response}
@@ -668,9 +660,7 @@ once <code>device_remove</code> invokes <code>unbind</code>.</p>
 
 
 #### Request {#DeviceController.Init_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceController.Init_Response}
@@ -775,9 +765,7 @@ interface channel will close instead of returning a result.</p>
 
 
 #### Request {#DeviceController.Unbind_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceController.Unbind_Response}
@@ -806,9 +794,7 @@ ZX_ERR_ALREADY_BOUND.</p>
 
 
 #### Request {#DeviceWatcher.NextDevice_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceWatcher.NextDevice_Response}
@@ -977,9 +963,7 @@ rebinds them once the Driver Host has restarted.</p>
 
 
 #### Request {#DriverHostController.Restart_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DriverHostController.Restart_Response}
@@ -1138,9 +1122,7 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Coordinator_AddDevice_Response  {#Coordinator_AddDevice_Response data-text="Coordinator_AddDevice_Response"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=283)*
@@ -1166,9 +1148,7 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Coordinator_BindDevice_Response  {#Coordinator_BindDevice_Response data-text="Coordinator_BindDevice_Response"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=303)*
@@ -1176,9 +1156,7 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Coordinator_GetMetadataSize_Response  {#Coordinator_GetMetadataSize_Response data-text="Coordinator_GetMetadataSize_Response"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=329)*
@@ -1266,9 +1244,7 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Coordinator_RunCompatibilityTests_Response  {#Coordinator_RunCompatibilityTests_Response data-text="Coordinator_RunCompatibilityTests_Response"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=368)*
@@ -1294,9 +1270,7 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### DeviceController_Unbind_Response  {#DeviceController_Unbind_Response data-text="DeviceController_Unbind_Response"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=160)*
@@ -1304,9 +1278,7 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### DeviceFragment  {#DeviceFragment data-text="DeviceFragment"}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=100)*
@@ -1518,9 +1490,7 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

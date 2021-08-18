@@ -42,9 +42,7 @@ then upon receiving an URLResponse with a non-NULL <code>redirect_url</code> fie
 
 
 #### Request {#URLLoader.FollowRedirect_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#URLLoader.FollowRedirect_Response}
@@ -63,9 +61,7 @@ then upon receiving an URLResponse with a non-NULL <code>redirect_url</code> fie
 
 
 #### Request {#URLLoader.QueryStatus_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#URLLoader.QueryStatus_Response}

@@ -20,9 +20,7 @@
 
 
 #### Request {#ReadOnlyAccount.GetBalance_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ReadOnlyAccount.GetBalance_Response}
@@ -41,9 +39,7 @@
 
 
 #### Request {#ReadOnlyAccount.GetOwner_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ReadOnlyAccount.GetOwner_Response}
@@ -79,9 +75,7 @@
 
 
 #### Response {#ReadWriteAccount.Credit_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Debit {#ReadWriteAccount.Debit}
 
@@ -116,9 +110,7 @@ Returns false if the account had insufficient funds.</p>
 
 
 #### Request {#ReadWriteAccount.GetBalance_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ReadWriteAccount.GetBalance_Response}
@@ -137,9 +129,7 @@ Returns false if the account had insufficient funds.</p>
 
 
 #### Request {#ReadWriteAccount.GetOwner_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ReadWriteAccount.GetOwner_Response}

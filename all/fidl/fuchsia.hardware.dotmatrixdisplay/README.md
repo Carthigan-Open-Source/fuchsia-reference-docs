@@ -25,9 +25,7 @@ HDMI or DP display.</p>
 
 
 #### Request {#DotmatrixDisplay.GetConfig_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DotmatrixDisplay.GetConfig_Response}
@@ -83,9 +81,7 @@ HDMI or DP display.</p>
 
 
 #### Request {#DotmatrixDisplay.GetConfig_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DotmatrixDisplay.GetConfig_Response}

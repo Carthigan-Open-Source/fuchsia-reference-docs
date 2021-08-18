@@ -29,9 +29,7 @@
 
 
 #### Response {#WlanifImpl.AssocReq_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### AssocResp {#WlanifImpl.AssocResp}
 
@@ -49,9 +47,7 @@
 
 
 #### Response {#WlanifImpl.AssocResp_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### AuthReq {#WlanifImpl.AuthReq}
 
@@ -69,9 +65,7 @@
 
 
 #### Response {#WlanifImpl.AuthReq_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### AuthResp {#WlanifImpl.AuthResp}
 
@@ -89,9 +83,7 @@
 
 
 #### Response {#WlanifImpl.AuthResp_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### DataQueueTx {#WlanifImpl.DataQueueTx}
 
@@ -144,9 +136,7 @@
 
 
 #### Response {#WlanifImpl.DeauthReq_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### DelKeysReq {#WlanifImpl.DelKeysReq}
 
@@ -164,9 +154,7 @@
 
 
 #### Response {#WlanifImpl.DelKeysReq_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### DisassocReq {#WlanifImpl.DisassocReq}
 
@@ -184,9 +172,7 @@
 
 
 #### Response {#WlanifImpl.DisassocReq_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### EapolReq {#WlanifImpl.EapolReq}
 
@@ -204,9 +190,7 @@
 
 
 #### Response {#WlanifImpl.EapolReq_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### JoinReq {#WlanifImpl.JoinReq}
 
@@ -224,18 +208,14 @@
 
 
 #### Response {#WlanifImpl.JoinReq_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Query {#WlanifImpl.Query}
 
 
 
 #### Request {#WlanifImpl.Query_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#WlanifImpl.Query_Response}
@@ -264,9 +244,7 @@
 
 
 #### Response {#WlanifImpl.ResetReq_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SaeFrameTx {#WlanifImpl.SaeFrameTx}
 
@@ -284,9 +262,7 @@
 
 
 #### Response {#WlanifImpl.SaeFrameTx_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SaeHandshakeResp {#WlanifImpl.SaeHandshakeResp}
 
@@ -304,9 +280,7 @@
 
 
 #### Response {#WlanifImpl.SaeHandshakeResp_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SetKeysReq {#WlanifImpl.SetKeysReq}
 
@@ -324,9 +298,7 @@
 
 
 #### Response {#WlanifImpl.SetKeysReq_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SetMulticastPromisc {#WlanifImpl.SetMulticastPromisc}
 
@@ -424,9 +396,7 @@
 
 
 #### Response {#WlanifImpl.StartReq_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### StartScan {#WlanifImpl.StartScan}
 
@@ -444,54 +414,40 @@
 
 
 #### Response {#WlanifImpl.StartScan_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### StatsQueryReq {#WlanifImpl.StatsQueryReq}
 
 
 
 #### Request {#WlanifImpl.StatsQueryReq_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#WlanifImpl.StatsQueryReq_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Stop {#WlanifImpl.Stop}
 
 
 
 #### Request {#WlanifImpl.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#WlanifImpl.Stop_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### StopCaptureFrames {#WlanifImpl.StopCaptureFrames}
 
 
 
 #### Request {#WlanifImpl.StopCaptureFrames_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#WlanifImpl.StopCaptureFrames_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### StopReq {#WlanifImpl.StopReq}
 
@@ -509,24 +465,18 @@
 
 
 #### Response {#WlanifImpl.StopReq_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### WmmStatusReq {#WlanifImpl.WmmStatusReq}
 
 
 
 #### Request {#WlanifImpl.WmmStatusReq_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#WlanifImpl.WmmStatusReq_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## WlanifImplIfc {#WlanifImplIfc}
 *Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=615)*
@@ -549,9 +499,7 @@
 
 
 #### Response {#WlanifImplIfc.AssocConf_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### AssocInd {#WlanifImplIfc.AssocInd}
 
@@ -569,9 +517,7 @@
 
 
 #### Response {#WlanifImplIfc.AssocInd_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### AuthConf {#WlanifImplIfc.AuthConf}
 
@@ -589,9 +535,7 @@
 
 
 #### Response {#WlanifImplIfc.AuthConf_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### AuthInd {#WlanifImplIfc.AuthInd}
 
@@ -609,9 +553,7 @@
 
 
 #### Response {#WlanifImplIfc.AuthInd_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### DataRecv {#WlanifImplIfc.DataRecv}
 
@@ -634,9 +576,7 @@
 
 
 #### Response {#WlanifImplIfc.DataRecv_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### DeauthConf {#WlanifImplIfc.DeauthConf}
 
@@ -654,9 +594,7 @@
 
 
 #### Response {#WlanifImplIfc.DeauthConf_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### DeauthInd {#WlanifImplIfc.DeauthInd}
 
@@ -674,9 +612,7 @@
 
 
 #### Response {#WlanifImplIfc.DeauthInd_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### DisassocConf {#WlanifImplIfc.DisassocConf}
 
@@ -694,9 +630,7 @@
 
 
 #### Response {#WlanifImplIfc.DisassocConf_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### DisassocInd {#WlanifImplIfc.DisassocInd}
 
@@ -714,9 +648,7 @@
 
 
 #### Response {#WlanifImplIfc.DisassocInd_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### EapolConf {#WlanifImplIfc.EapolConf}
 
@@ -734,9 +666,7 @@
 
 
 #### Response {#WlanifImplIfc.EapolConf_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### EapolInd {#WlanifImplIfc.EapolInd}
 
@@ -754,9 +684,7 @@
 
 
 #### Response {#WlanifImplIfc.EapolInd_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### JoinConf {#WlanifImplIfc.JoinConf}
 
@@ -774,9 +702,7 @@
 
 
 #### Response {#WlanifImplIfc.JoinConf_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnChannelSwitch {#WlanifImplIfc.OnChannelSwitch}
 
@@ -794,9 +720,7 @@
 
 
 #### Response {#WlanifImplIfc.OnChannelSwitch_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnPmkAvailable {#WlanifImplIfc.OnPmkAvailable}
 
@@ -814,9 +738,7 @@
 
 
 #### Response {#WlanifImplIfc.OnPmkAvailable_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnScanEnd {#WlanifImplIfc.OnScanEnd}
 
@@ -834,9 +756,7 @@
 
 
 #### Response {#WlanifImplIfc.OnScanEnd_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnScanResult {#WlanifImplIfc.OnScanResult}
 
@@ -854,9 +774,7 @@
 
 
 #### Response {#WlanifImplIfc.OnScanResult_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnWmmStatusResp {#WlanifImplIfc.OnWmmStatusResp}
 
@@ -879,9 +797,7 @@
 
 
 #### Response {#WlanifImplIfc.OnWmmStatusResp_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### RelayCapturedFrame {#WlanifImplIfc.RelayCapturedFrame}
 
@@ -899,9 +815,7 @@
 
 
 #### Response {#WlanifImplIfc.RelayCapturedFrame_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SaeFrameRx {#WlanifImplIfc.SaeFrameRx}
 
@@ -919,9 +833,7 @@
 
 
 #### Response {#WlanifImplIfc.SaeFrameRx_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SaeHandshakeInd {#WlanifImplIfc.SaeHandshakeInd}
 
@@ -939,9 +851,7 @@
 
 
 #### Response {#WlanifImplIfc.SaeHandshakeInd_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SignalReport {#WlanifImplIfc.SignalReport}
 
@@ -959,9 +869,7 @@
 
 
 #### Response {#WlanifImplIfc.SignalReport_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### StartConf {#WlanifImplIfc.StartConf}
 
@@ -979,9 +887,7 @@
 
 
 #### Response {#WlanifImplIfc.StartConf_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### StatsQueryResp {#WlanifImplIfc.StatsQueryResp}
 
@@ -999,9 +905,7 @@
 
 
 #### Response {#WlanifImplIfc.StatsQueryResp_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### StopConf {#WlanifImplIfc.StopConf}
 
@@ -1019,9 +923,7 @@
 
 
 #### Response {#WlanifImplIfc.StopConf_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

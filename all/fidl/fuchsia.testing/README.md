@@ -33,9 +33,7 @@ originally registered event through its kernel object identifier.</p>
 
 
 #### Response {#FakeClock.CancelEvent_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### CreateNamedDeadline {#FakeClock.CreateNamedDeadline}
 
@@ -79,9 +77,7 @@ test can wait for a deadline event.</p>
 
 
 #### Request {#FakeClock.Get_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#FakeClock.Get_Response}
@@ -144,9 +140,7 @@ originally registered event through its kernel object identifier.</p>
 
 
 #### Response {#FakeClock.RescheduleEvent_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## FakeClockControl {#FakeClockControl}
 *Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=87)*
@@ -244,15 +238,11 @@ RandomRange). Returns <code>ZX_ERR_ACCESS_DENIED</code> if called while the Fake
 
 
 #### Request {#FakeClockControl.Pause_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#FakeClockControl.Pause_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### ResumeWithIncrements {#FakeClockControl.ResumeWithIncrements}
 
@@ -298,9 +288,7 @@ badly formed RandomRange).</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### FakeClockControl_Advance_Response  {#FakeClockControl_Advance_Response data-text="FakeClockControl_Advance_Response"}
 *Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=93)*
@@ -308,9 +296,7 @@ badly formed RandomRange).</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### FakeClockControl_ResumeWithIncrements_Response  {#FakeClockControl_ResumeWithIncrements_Response data-text="FakeClockControl_ResumeWithIncrements_Response"}
 *Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=101)*
@@ -318,9 +304,7 @@ badly formed RandomRange).</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### RandomRange  {#RandomRange data-text="RandomRange"}
 *Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=60)*

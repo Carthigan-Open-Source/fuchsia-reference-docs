@@ -34,9 +34,7 @@
 
 
 #### Response {#Draw.Callback_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Drawing {#Drawing}
 *Defined in [banjo.examples.callback/callback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/callback.test.fidl;l=32)*
@@ -48,15 +46,11 @@
 
 
 #### Request {#Drawing.DeregisterCallback_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Drawing.DeregisterCallback_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Describe {#Drawing.Describe}
 
@@ -154,9 +148,7 @@
 
 
 #### Response {#Drawing.RegisterCallback_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### RegisterCallback2 {#Drawing.RegisterCallback2}
 
@@ -174,9 +166,7 @@
 
 
 #### Response {#Drawing.RegisterCallback2_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

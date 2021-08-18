@@ -22,9 +22,7 @@ no more children.</p>
 
 
 #### Request {#ChildIterator.Next_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ChildIterator.Next_Response}
@@ -232,15 +230,11 @@ to handle the request before sending more events.</p>
 
 
 #### Request {#Handler.Resume_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Handler.Resume_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## LifecycleController {#LifecycleController}
 *Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=11)*
@@ -661,15 +655,11 @@ is exited we expect the system will reboot.</p>
 
 
 #### Request {#SystemController.Shutdown_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SystemController.Shutdown_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## WorkScheduler {#WorkScheduler}
 *Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=40)*
@@ -762,9 +752,7 @@ number of nanoseconds between dispatching batches of work.</p>
 
 
 #### Request {#WorkSchedulerControl.GetBatchPeriod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#WorkSchedulerControl.GetBatchPeriod_Response}
@@ -958,9 +946,7 @@ a component declaration. Optional.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Entry  {#Entry data-text="Entry"}
 *Defined in [fuchsia.sys2/object.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/object.fidl;l=29)*
@@ -995,9 +981,7 @@ a component declaration. Optional.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### EventSource_TakeStaticEventStream_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EventSource_TakeStaticEventStream_Response data-text="EventSource_TakeStaticEventStream_Response"}
 *Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=321)*
@@ -1024,9 +1008,7 @@ a component declaration. Optional.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### LifecycleController_Bind_Response  {#LifecycleController_Bind_Response data-text="LifecycleController_Bind_Response"}
 *Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=28)*
@@ -1034,9 +1016,7 @@ a component declaration. Optional.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### LifecycleController_Resolve_Response  {#LifecycleController_Resolve_Response data-text="LifecycleController_Resolve_Response"}
 *Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=19)*
@@ -1044,9 +1024,7 @@ a component declaration. Optional.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### LifecycleController_Stop_Response  {#LifecycleController_Stop_Response data-text="LifecycleController_Stop_Response"}
 *Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=38)*
@@ -1054,9 +1032,7 @@ a component declaration. Optional.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Object  {#Object data-text="Object"}
 *Defined in [fuchsia.sys2/object.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/object.fidl;l=24)*
@@ -1085,9 +1061,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Realm_BindChild_Response  {#Realm_BindChild_Response data-text="Realm_BindChild_Response"}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=48)*
@@ -1095,9 +1069,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Realm_CreateChild_Response  {#Realm_CreateChild_Response data-text="Realm_CreateChild_Response"}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=93)*
@@ -1105,9 +1077,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Realm_DestroyChild_Response  {#Realm_DestroyChild_Response data-text="Realm_DestroyChild_Response"}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=108)*
@@ -1115,9 +1085,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Realm_ListChildren_Response  {#Realm_ListChildren_Response data-text="Realm_ListChildren_Response"}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=126)*
@@ -1125,9 +1093,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Realm_OpenExposedDir_Response  {#Realm_OpenExposedDir_Response data-text="Realm_OpenExposedDir_Response"}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=72)*
@@ -1135,9 +1101,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### SelfRef  {#SelfRef data-text="SelfRef"}
 *Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=24)*
@@ -1146,9 +1110,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### StorageAdmin_DeleteComponentStorage_Response  {#StorageAdmin_DeleteComponentStorage_Response data-text="StorageAdmin_DeleteComponentStorage_Response"}
 *Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=24)*
@@ -1156,9 +1118,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Vector  {#Vector data-text="Vector"}
 *Defined in [fuchsia.sys2/object.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/object.fidl;l=18)*
@@ -1203,9 +1163,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### WorkScheduler_CancelWork_Response  {#WorkScheduler_CancelWork_Response data-text="WorkScheduler_CancelWork_Response"}
 *Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=52)*
@@ -1213,9 +1171,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### WorkScheduler_ScheduleWork_Response  {#WorkScheduler_ScheduleWork_Response data-text="WorkScheduler_ScheduleWork_Response"}
 *Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=47)*
@@ -1223,9 +1179,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Worker_DoWork_Response  {#Worker_DoWork_Response data-text="Worker_DoWork_Response"}
 *Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=65)*
@@ -1233,9 +1187,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

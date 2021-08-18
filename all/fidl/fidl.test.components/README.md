@@ -20,9 +20,7 @@
 
 
 #### Request {#Trigger.Run_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Trigger.Run_Response}

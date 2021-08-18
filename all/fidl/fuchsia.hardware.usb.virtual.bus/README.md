@@ -19,9 +19,7 @@
 
 
 #### Request {#Bus.Connect_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Bus.Connect_Response}
@@ -40,9 +38,7 @@
 
 
 #### Request {#Bus.Disable_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Bus.Disable_Response}
@@ -61,9 +57,7 @@
 
 
 #### Request {#Bus.Disconnect_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Bus.Disconnect_Response}
@@ -82,9 +76,7 @@
 
 
 #### Request {#Bus.Enable_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Bus.Enable_Response}

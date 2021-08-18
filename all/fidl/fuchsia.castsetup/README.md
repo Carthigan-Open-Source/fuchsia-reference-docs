@@ -105,9 +105,7 @@ change.</p>
 
 
 #### Request {#StateWatcher.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StateWatcher.Watch_Response}

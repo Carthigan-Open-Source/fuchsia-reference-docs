@@ -45,9 +45,7 @@ EventPairs will observe the <code>ZX_EVENTPAIR_PEER_CLOSED</code> signal.</li>
 
 
 #### Request {#CommitStatusProvider.IsCurrentSystemCommitted_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CommitStatusProvider.IsCurrentSystemCommitted_Response}
@@ -143,9 +141,7 @@ update was pending reboot.</li>
 
 
 #### Request {#Manager.PerformPendingReboot_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Manager.PerformPendingReboot_Response}
@@ -202,9 +198,7 @@ the <code>OnState()</code> requests in a timely manner.</p>
 
 
 #### Response {#Monitor.OnState_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -216,9 +210,7 @@ the <code>OnState()</code> requests in a timely manner.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

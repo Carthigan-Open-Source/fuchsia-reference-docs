@@ -138,9 +138,7 @@ read.</p>
 
 
 #### Request {#I2c.GetMaxTransferSize_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#I2c.GetMaxTransferSize_Response}

@@ -31,9 +31,7 @@ See sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl.</p>
 
 
 #### Response {#Rpmb.ConnectServer_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Rpmb {#Rpmb}
 *Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl;l=47)*
@@ -45,9 +43,7 @@ See sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl.</p>
 
 
 #### Request {#Rpmb.GetDeviceInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Rpmb.GetDeviceInfo_Response}
@@ -170,9 +166,7 @@ FRAME_SIZE if rx_frames is not null.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

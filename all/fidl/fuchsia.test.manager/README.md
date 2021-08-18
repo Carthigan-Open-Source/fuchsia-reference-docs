@@ -21,9 +21,7 @@ Empty vector if no more test cases.</p>
 
 
 #### Request {#CaseIterator.GetNext_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CaseIterator.GetNext_Response}
@@ -145,9 +143,7 @@ returns an empty vector only when there will be no further events
 
 
 #### Request {#RunController.GetEvents_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RunController.GetEvents_Response}
@@ -168,9 +164,7 @@ are in progress.</p>
 
 
 #### Request {#RunController.Kill_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -183,9 +177,7 @@ but will prevent starting new tests.</p>
 
 
 #### Request {#RunController.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -205,9 +197,7 @@ returns an empty vector only when there will be no further events
 
 
 #### Request {#SuiteController.GetEvents_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SuiteController.GetEvents_Response}
@@ -228,9 +218,7 @@ they are in progress.</p>
 
 
 #### Request {#SuiteController.Kill_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -241,9 +229,7 @@ all resources are released and all the events in this controller are drained.</p
 
 
 #### Request {#SuiteController.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -373,9 +359,7 @@ all resources are released and all the events in this controller are drained.</p
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### RunStarted  {#RunStarted data-text="RunStarted"}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=185)*
@@ -383,9 +367,7 @@ all resources are released and all the events in this controller are drained.</p
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### RunStopped  {#RunStopped data-text="RunStopped"}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=187)*
@@ -393,9 +375,7 @@ all resources are released and all the events in this controller are drained.</p
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Stderr [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Stderr data-text="Stderr"}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=339)*
@@ -475,9 +455,7 @@ all resources are released and all the events in this controller are drained.</p
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### SuiteStopped  {#SuiteStopped data-text="SuiteStopped"}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=325)*

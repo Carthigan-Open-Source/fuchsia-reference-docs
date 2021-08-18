@@ -174,9 +174,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 #### Request {#Socket.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.Close_Response}
@@ -223,9 +221,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#Socket.Describe_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.Describe_Response}
@@ -244,9 +240,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#Socket.Disconnect_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.Disconnect_Response}
@@ -317,9 +311,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#Socket.GetAcceptConn_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetAcceptConn_Response}
@@ -339,9 +331,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#Socket.GetAttr_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetAttr_Response}
@@ -365,9 +355,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#Socket.GetBindToDevice_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetBindToDevice_Response}
@@ -386,9 +374,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#Socket.GetBroadcast_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetBroadcast_Response}
@@ -408,9 +394,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetError_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetError_Response}
@@ -433,9 +417,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetInfo_Response}
@@ -454,9 +436,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetIpHeaderIncluded_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetIpHeaderIncluded_Response}
@@ -475,9 +455,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetIpMulticastInterface_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetIpMulticastInterface_Response}
@@ -496,9 +474,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetIpMulticastLoopback_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetIpMulticastLoopback_Response}
@@ -517,9 +493,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetIpMulticastTtl_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetIpMulticastTtl_Response}
@@ -538,9 +512,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetIpPacketInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetIpPacketInfo_Response}
@@ -559,9 +531,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetIpReceiveTypeOfService_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetIpReceiveTypeOfService_Response}
@@ -580,9 +550,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetIpTtl_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetIpTtl_Response}
@@ -601,9 +569,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetIpTypeOfService_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetIpTypeOfService_Response}
@@ -622,9 +588,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetIpv6MulticastHops_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetIpv6MulticastHops_Response}
@@ -643,9 +607,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetIpv6MulticastInterface_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetIpv6MulticastInterface_Response}
@@ -664,9 +626,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetIpv6MulticastLoopback_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetIpv6MulticastLoopback_Response}
@@ -685,9 +645,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetIpv6Only_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetIpv6Only_Response}
@@ -706,9 +664,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetIpv6ReceiveTrafficClass_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetIpv6ReceiveTrafficClass_Response}
@@ -727,9 +683,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetIpv6TrafficClass_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetIpv6TrafficClass_Response}
@@ -748,9 +702,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetKeepAlive_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetKeepAlive_Response}
@@ -769,9 +721,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetLinger_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetLinger_Response}
@@ -790,9 +740,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetNoCheck_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetNoCheck_Response}
@@ -811,9 +759,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetOutOfBandInline_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetOutOfBandInline_Response}
@@ -832,9 +778,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetPeerName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetPeerName_Response}
@@ -853,9 +797,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetReceiveBuffer_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetReceiveBuffer_Response}
@@ -874,9 +816,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetReuseAddress_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetReuseAddress_Response}
@@ -895,9 +835,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetReusePort_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetReusePort_Response}
@@ -916,9 +854,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetSendBuffer_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetSendBuffer_Response}
@@ -937,9 +873,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetSockName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetSockName_Response}
@@ -958,9 +892,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#Socket.GetTimestamp_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.GetTimestamp_Response}
@@ -982,9 +914,7 @@ meant as an in-progress replacement.</p>
 
 
 #### Request {#Socket.NodeGetFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.NodeGetFlags_Response}
@@ -1919,9 +1849,7 @@ to the connected peer.</li>
 
 
 #### Request {#Socket.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Socket.Sync_Response}
@@ -1944,9 +1872,7 @@ to the connected peer.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Provider_Socket_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_Socket_Response data-text="Provider_Socket_Response"}
 *Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=37)*
@@ -2076,9 +2002,7 @@ to the connected peer.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

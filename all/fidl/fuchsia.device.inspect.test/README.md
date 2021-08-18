@@ -19,9 +19,7 @@
 
 
 #### Request {#TestInspect.ModifyInspect_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TestInspect.ModifyInspect_Response}
@@ -44,9 +42,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

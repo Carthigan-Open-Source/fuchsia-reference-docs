@@ -75,9 +75,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### TestDevice_LoadFirmware_Response  {#TestDevice_LoadFirmware_Response data-text="TestDevice_LoadFirmware_Response"}
 *Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=12)*
@@ -85,9 +83,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

@@ -20,9 +20,7 @@ facades hosted by a <code>FacadeProvider</code> instance.</p>
 
 
 #### Request {#FacadeIterator.GetNext_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#FacadeIterator.GetNext_Response}
@@ -51,15 +49,11 @@ instance. This is intended to change and may result in changes to the protocol.<
 
 
 #### Request {#FacadeProvider.Cleanup_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#FacadeProvider.Cleanup_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Execute {#FacadeProvider.Execute}
 
@@ -125,15 +119,11 @@ instance. This is intended to change and may result in changes to the protocol.<
 
 
 #### Request {#FacadeProvider.Print_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#FacadeProvider.Print_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

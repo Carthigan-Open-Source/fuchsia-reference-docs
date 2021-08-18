@@ -238,9 +238,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### EmptyStructSandwich  {#EmptyStructSandwich data-text="EmptyStructSandwich"}
 *Defined in [conformance/structs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/structs.test.fidl;l=8)*
@@ -612,9 +610,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### FidlvizStruct2  {#FidlvizStruct2 data-text="FidlvizStruct2"}
 *Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=178)*
@@ -5994,9 +5990,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Uint16Struct  {#Uint16Struct data-text="Uint16Struct"}
 *Defined in [conformance/optionals.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/optionals.test.fidl;l=39)*

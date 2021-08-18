@@ -20,9 +20,7 @@
 
 
 #### Request {#BatterySimulator.DisconnectRealBattery_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -33,9 +31,7 @@ DisconnectRealBattery</p>
 
 
 #### Request {#BatterySimulator.GetBatteryInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BatterySimulator.GetBatteryInfo_Response}
@@ -54,9 +50,7 @@ DisconnectRealBattery</p>
 
 
 #### Request {#BatterySimulator.IsSimulating_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BatterySimulator.IsSimulating_Response}
@@ -76,9 +70,7 @@ This should be called after DisconnectRealBattery</p>
 
 
 #### Request {#BatterySimulator.ReconnectRealBattery_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -202,9 +194,7 @@ This should be called after DisconnectRealBattery</p>
 
 
 #### Request {#BatterySimulatorController.DisconnectRealBattery_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -215,9 +205,7 @@ DisconnectRealBattery</p>
 
 
 #### Request {#BatterySimulatorController.GetBatteryInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BatterySimulatorController.GetBatteryInfo_Response}
@@ -236,9 +224,7 @@ DisconnectRealBattery</p>
 
 
 #### Request {#BatterySimulatorController.IsSimulating_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BatterySimulatorController.IsSimulating_Response}
@@ -258,9 +244,7 @@ This should be called after DisconnectRealBattery</p>
 
 
 #### Request {#BatterySimulatorController.ReconnectRealBattery_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

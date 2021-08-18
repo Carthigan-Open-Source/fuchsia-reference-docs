@@ -23,9 +23,7 @@ soon as stop is processed by observer.</p>
 
 
 #### Request {#Controller.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

@@ -32,9 +32,7 @@ since types with more than one level of indirections are not handled by the C bi
 
 
 #### Response {#DirEntTestInterface.ConsumeDirectories_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### CountNumDirectories {#DirEntTestInterface.CountNumDirectories}
 
@@ -108,9 +106,7 @@ But here we send an eventpair which the server will signal upon receipt of messa
 
 
 #### Request {#DirEntTestInterface.ReadDir_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DirEntTestInterface.ReadDir_Response}

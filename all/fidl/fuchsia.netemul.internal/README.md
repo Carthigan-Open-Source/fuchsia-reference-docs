@@ -88,9 +88,7 @@ state that the device will be in, after it is resumed.</p>
 
 
 #### Request {#NetworkDeviceInstance.GetCurrentPerformanceState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkDeviceInstance.GetCurrentPerformanceState_Response}
@@ -129,9 +127,7 @@ state that the device will be in, after it is resumed.</p>
 
 
 #### Request {#NetworkDeviceInstance.GetDeviceName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkDeviceInstance.GetDeviceName_Response}
@@ -151,9 +147,7 @@ to manage power for this device.</p>
 
 
 #### Request {#NetworkDeviceInstance.GetDevicePerformanceStates_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkDeviceInstance.GetDevicePerformanceStates_Response}
@@ -178,9 +172,7 @@ to manage power for this device.</p>
 
 
 #### Request {#NetworkDeviceInstance.GetDevicePowerCaps_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkDeviceInstance.GetDevicePowerCaps_Response}
@@ -199,9 +191,7 @@ to manage power for this device.</p>
 
 
 #### Request {#NetworkDeviceInstance.GetDriverLogFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkDeviceInstance.GetDriverLogFlags_Response}
@@ -225,9 +215,7 @@ to manage power for this device.</p>
 
 
 #### Request {#NetworkDeviceInstance.GetDriverName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkDeviceInstance.GetDriverName_Response}
@@ -251,9 +239,7 @@ to manage power for this device.</p>
 
 
 #### Request {#NetworkDeviceInstance.GetEventHandle_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkDeviceInstance.GetEventHandle_Response}
@@ -278,9 +264,7 @@ wide power manager to manage power for this device.</p>
 
 
 #### Request {#NetworkDeviceInstance.GetPowerStateMapping_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkDeviceInstance.GetPowerStateMapping_Response}
@@ -299,9 +283,7 @@ wide power manager to manage power for this device.</p>
 
 
 #### Request {#NetworkDeviceInstance.GetTopologicalPath_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkDeviceInstance.GetTopologicalPath_Response}
@@ -361,9 +343,7 @@ in this case.</p>
 
 
 #### Request {#NetworkDeviceInstance.Resume_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkDeviceInstance.Resume_Response}
@@ -422,9 +402,7 @@ This may not complete before it returns.</p>
 
 
 #### Request {#NetworkDeviceInstance.ScheduleUnbind_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkDeviceInstance.ScheduleUnbind_Response}
@@ -552,9 +530,7 @@ This will avoid watching for device removal by the clients.</p>
 
 
 #### Request {#NetworkDeviceInstance.UnbindChildren_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkDeviceInstance.UnbindChildren_Response}

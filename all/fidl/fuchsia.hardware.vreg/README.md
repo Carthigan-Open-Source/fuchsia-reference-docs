@@ -18,9 +18,7 @@
 
 
 #### Request {#Vreg.GetRegulatorParams_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Vreg.GetRegulatorParams_Response}
@@ -38,9 +36,7 @@
 
 
 #### Request {#Vreg.GetVoltageStep_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Vreg.GetVoltageStep_Response}

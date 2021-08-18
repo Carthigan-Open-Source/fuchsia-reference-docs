@@ -18,9 +18,7 @@
 
 
 #### Request {#MipiCsi.DeInit_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MipiCsi.DeInit_Response}

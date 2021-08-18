@@ -120,9 +120,7 @@ request hanging to get the latest updates.</p>
 
 
 #### Request {#Discovery.WatchSessionBindings_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Discovery.WatchSessionBindings_Response}
@@ -144,9 +142,7 @@ up with the state of the world.</p>
 
 
 #### Request {#Discovery.WatchTargets_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Discovery.WatchTargets_Response}
@@ -174,9 +170,7 @@ up with the state of the world.</p>
 
 
 #### Request {#Group.WatchTargets_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Group.WatchTargets_Response}
@@ -446,9 +440,7 @@ up with the state of the world.</p>
 
 
 #### Request {#Target.WatchTargets_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Target.WatchTargets_Response}
@@ -577,9 +569,7 @@ for the lifetime of the target.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### SessionBinding  {#SessionBinding data-text="SessionBinding"}
 *Defined in [fuchsia.media.target/target_discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.target/target_discovery.fidl;l=51)*

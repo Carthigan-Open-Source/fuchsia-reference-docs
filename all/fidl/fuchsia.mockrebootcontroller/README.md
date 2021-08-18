@@ -18,9 +18,7 @@
 
 
 #### Request {#MockRebootController.CrashRebootChannel_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MockRebootController.CrashRebootChannel_Response}
@@ -38,9 +36,7 @@
 
 
 #### Request {#MockRebootController.TriggerReboot_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MockRebootController.TriggerReboot_Response}
@@ -63,9 +59,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### MockRebootController_TriggerReboot_Response  {#MockRebootController_TriggerReboot_Response data-text="MockRebootController_TriggerReboot_Response"}
 *Defined in [fuchsia.mockrebootcontroller/mock_reboot_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/sampler/tests/fidl/mock_reboot_controller.test.fidl;l=13)*
@@ -73,9 +67,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

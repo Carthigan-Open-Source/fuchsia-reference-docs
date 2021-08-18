@@ -27,15 +27,11 @@ current session.</p>
 
 
 #### Request {#BasemgrDebug.RestartSession_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BasemgrDebug.RestartSession_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Shutdown {#BasemgrDebug.Shutdown}
 
@@ -44,9 +40,7 @@ current session.</p>
 
 
 #### Request {#BasemgrDebug.Shutdown_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -57,9 +51,7 @@ current session.</p>
 
 
 #### Request {#BasemgrDebug.StartSessionWithRandomId_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -91,9 +83,7 @@ current session.</p>
 
 
 #### Request {#SessionContext.Restart_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -104,9 +94,7 @@ device.</p>
 
 
 #### Request {#SessionContext.RestartDueToCriticalFailure_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

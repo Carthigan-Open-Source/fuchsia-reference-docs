@@ -146,9 +146,7 @@ augmented data.</p>
 
 
 #### Request {#MouseSourceWithGlobalMouse.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MouseSourceWithGlobalMouse.Watch_Response}
@@ -192,9 +190,7 @@ information.</p>
 
 
 #### Response {#TouchSourceWithLocalHit.UpdateResponse_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Watch {#TouchSourceWithLocalHit.Watch}
 

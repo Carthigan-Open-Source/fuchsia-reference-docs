@@ -31,9 +31,7 @@ FIDL interface.</p>
 
 
 #### Response {#Hdmi.Connect_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Hdmi {#Hdmi}
 *Defined in [fuchsia.hardware.hdmi/hdmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hdmi/hdmi.fidl;l=65)*
@@ -195,9 +193,7 @@ Should be called only once on shut down.</p>
 
 
 #### Response {#Hdmi.PowerDown_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### PowerUp {#Hdmi.PowerUp}
 
@@ -232,15 +228,11 @@ Should be called once on boot. Any future calls should do nothing.</p>
 
 
 #### Request {#Hdmi.PrintHdmiRegisters_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Hdmi.PrintHdmiRegisters_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### ReadReg {#Hdmi.ReadReg}
 
@@ -318,9 +310,7 @@ protocol or to write to registers that don't really belong in the HDMI IP block.
 
 
 #### Response {#Hdmi.WriteReg_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -410,9 +400,7 @@ protocol or to write to registers that don't really belong in the HDMI IP block.
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Hdmi_ModeSet_Response  {#Hdmi_ModeSet_Response data-text="Hdmi_ModeSet_Response"}
 *Defined in [fuchsia.hardware.hdmi/hdmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hdmi/hdmi.fidl;l=91)*
@@ -420,9 +408,7 @@ protocol or to write to registers that don't really belong in the HDMI IP block.
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Hdmi_PowerUp_Response  {#Hdmi_PowerUp_Response data-text="Hdmi_PowerUp_Response"}
 *Defined in [fuchsia.hardware.hdmi/hdmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hdmi/hdmi.fidl;l=70)*
@@ -430,9 +416,7 @@ protocol or to write to registers that don't really belong in the HDMI IP block.
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Hdmi_Reset_Response  {#Hdmi_Reset_Response data-text="Hdmi_Reset_Response"}
 *Defined in [fuchsia.hardware.hdmi/hdmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hdmi/hdmi.fidl;l=85)*
@@ -440,9 +424,7 @@ protocol or to write to registers that don't really belong in the HDMI IP block.
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### StandardDisplayMode  {#StandardDisplayMode data-text="StandardDisplayMode"}
 *Defined in [fuchsia.hardware.hdmi/hdmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hdmi/hdmi.fidl;l=19)*

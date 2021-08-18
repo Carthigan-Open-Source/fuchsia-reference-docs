@@ -21,9 +21,7 @@ a particular clock signal is no longer necessary.</p>
 
 
 #### Request {#Clock.Disable_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Clock.Disable_Response}
@@ -43,9 +41,7 @@ Drivers <em>must</em> call enable on all clocks they depend upon.</p>
 
 
 #### Request {#Clock.Enable_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Clock.Enable_Response}
@@ -64,9 +60,7 @@ Drivers <em>must</em> call enable on all clocks they depend upon.</p>
 
 
 #### Request {#Clock.GetInput_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Clock.GetInput_Response}
@@ -92,9 +86,7 @@ A Root Oscillator may return 0 for instance, if it has no inputs.</p>
 
 
 #### Request {#Clock.GetNumInputs_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Clock.GetNumInputs_Response}
@@ -118,9 +110,7 @@ A Root Oscillator may return 0 for instance, if it has no inputs.</p>
 
 
 #### Request {#Clock.GetRate_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Clock.GetRate_Response}
@@ -145,9 +135,7 @@ May query the hardware or return a cached value.</p>
 
 
 #### Request {#Clock.IsEnabled_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Clock.IsEnabled_Response}
@@ -261,9 +249,7 @@ as the index to SetInput.</p>
 
 
 #### Request {#Device.GetCount_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetCount_Response}

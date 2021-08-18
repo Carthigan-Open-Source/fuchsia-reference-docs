@@ -25,9 +25,7 @@ before returning to the caller.</p>
 
 
 #### Request {#Device.DisableWritebackCache_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.DisableWritebackCache_Response}
@@ -49,9 +47,7 @@ All writes will be buffered until a BLOCK_OP_FLUSH is received.</p>
 
 
 #### Request {#Device.EnableWritebackCache_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.EnableWritebackCache_Response}

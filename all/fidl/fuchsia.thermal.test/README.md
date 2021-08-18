@@ -99,15 +99,11 @@ failed.</li>
 
 
 #### Request {#TemperatureLogger.StopLogging_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TemperatureLogger.StopLogging_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -119,9 +115,7 @@ failed.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### TemperatureLogger_StartLogging_Response  {#TemperatureLogger_StartLogging_Response data-text="TemperatureLogger_StartLogging_Response"}
 *Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl;l=34)*
@@ -129,9 +123,7 @@ failed.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

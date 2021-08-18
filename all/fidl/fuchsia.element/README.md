@@ -24,9 +24,7 @@ typically on an element or its view.</p>
 
 
 #### Request {#AnnotationController.GetAnnotations_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AnnotationController.GetAnnotations_Response}
@@ -110,9 +108,7 @@ itself, which will cause <code>Controller</code> to close.</p>
 
 
 #### Request {#Controller.GetAnnotations_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetAnnotations_Response}
@@ -360,9 +356,7 @@ instance serving the view can be terminated.</p>
 
 
 #### Request {#ViewController.Dismiss_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -374,9 +368,7 @@ instance serving the view can be terminated.</p>
 
 
 #### Response {#ViewController.OnPresented_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -438,9 +430,7 @@ and validate annotation entries based on their own conventions.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AnnotationKey  {#AnnotationKey data-text="AnnotationKey"}
 *Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=16)*
@@ -487,9 +477,7 @@ within <code>namespace</code>.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Manager_ProposeElement_Response  {#Manager_ProposeElement_Response data-text="Manager_ProposeElement_Response"}
 *Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=62)*
@@ -497,9 +485,7 @@ within <code>namespace</code>.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

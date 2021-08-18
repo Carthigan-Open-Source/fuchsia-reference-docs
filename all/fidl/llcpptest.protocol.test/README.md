@@ -23,9 +23,7 @@
 
 
 #### Request {#EnumMethods.GetEnum_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#EnumMethods.GetEnum_Response}
@@ -185,9 +183,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 
 
 #### Request {#HandleProvider.GetHandle_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleProvider.GetHandle_Response}
@@ -205,9 +201,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 
 
 #### Request {#HandleProvider.GetHandleUnion_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleProvider.GetHandleUnion_Response}
@@ -289,9 +283,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### HandleStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HandleStruct data-text="HandleStruct"}
 *Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=13)*

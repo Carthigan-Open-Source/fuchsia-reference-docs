@@ -18,9 +18,7 @@
 
 
 #### Request {#Access.AccessRestrictedDirectory_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Access.AccessRestrictedDirectory_Response}
@@ -38,9 +36,7 @@
 
 
 #### Request {#Access.AccessRestrictedProtocol_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Access.AccessRestrictedProtocol_Response}
@@ -58,9 +54,7 @@
 
 
 #### Request {#Access.AccessUnrestrictedDirectory_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Access.AccessUnrestrictedDirectory_Response}
@@ -78,9 +72,7 @@
 
 
 #### Request {#Access.AccessUnrestrictedProtocol_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Access.AccessUnrestrictedProtocol_Response}
@@ -154,9 +146,7 @@
 
 
 #### Request {#Restricted.GetRestricted_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Restricted.GetRestricted_Response}
@@ -179,9 +169,7 @@
 
 
 #### Request {#Unrestricted.GetUnrestricted_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Unrestricted.GetUnrestricted_Response}

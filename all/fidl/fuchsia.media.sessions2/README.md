@@ -24,9 +24,7 @@ a reply when the active session changes.</p>
 
 
 #### Request {#ActiveSession.WatchActiveSession_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ActiveSession.WatchActiveSession_Response}
@@ -179,9 +177,7 @@ supported as indicated by the absence of the <code>CHANGE_TO_NEXT_ITEM</code> fl
 
 
 #### Request {#Player.NextItem_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -192,9 +188,7 @@ by the absence of the <code>PAUSE</code> flag in <code>PlayerCapabilities</code>
 
 
 #### Request {#Player.Pause_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -205,9 +199,7 @@ flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
 
 #### Request {#Player.Play_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -219,9 +211,7 @@ supported as indicated by the absence of the <code>CHANGE_TO_PREV_ITEM</code> fl
 
 
 #### Request {#Player.PrevItem_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -313,9 +303,7 @@ does nothing.</p>
 
 
 #### Request {#Player.SkipForward_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -327,9 +315,7 @@ this method does nothing.</p>
 
 
 #### Request {#Player.SkipReverse_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -339,9 +325,7 @@ this method does nothing.</p>
 
 
 #### Request {#Player.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -351,9 +335,7 @@ this method does nothing.</p>
 
 
 #### Request {#Player.WatchInfoChange_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Player.WatchInfoChange_Response}
@@ -404,9 +386,7 @@ supported as indicated by the absence of the <code>CHANGE_TO_NEXT_ITEM</code> fl
 
 
 #### Request {#PlayerControl.NextItem_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -417,9 +397,7 @@ by the absence of the <code>PAUSE</code> flag in <code>PlayerCapabilities</code>
 
 
 #### Request {#PlayerControl.Pause_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -430,9 +408,7 @@ flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
 
 #### Request {#PlayerControl.Play_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -444,9 +420,7 @@ supported as indicated by the absence of the <code>CHANGE_TO_PREV_ITEM</code> fl
 
 
 #### Request {#PlayerControl.PrevItem_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -538,9 +512,7 @@ does nothing.</p>
 
 
 #### Request {#PlayerControl.SkipForward_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -552,9 +524,7 @@ this method does nothing.</p>
 
 
 #### Request {#PlayerControl.SkipReverse_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -564,9 +534,7 @@ this method does nothing.</p>
 
 
 #### Request {#PlayerControl.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -637,9 +605,7 @@ controlled by clients who have permission to do so.</p>
 
 
 #### Request {#SessionControl.NextItem_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -649,9 +615,7 @@ controlled by clients who have permission to do so.</p>
 
 
 #### Request {#SessionControl.Pause_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -661,9 +625,7 @@ controlled by clients who have permission to do so.</p>
 
 
 #### Request {#SessionControl.Play_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -673,9 +635,7 @@ controlled by clients who have permission to do so.</p>
 
 
 #### Request {#SessionControl.PrevItem_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -756,9 +716,7 @@ playback mode.</p>
 
 
 #### Request {#SessionControl.SkipForward_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -768,9 +726,7 @@ playback mode.</p>
 
 
 #### Request {#SessionControl.SkipReverse_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -780,9 +736,7 @@ playback mode.</p>
 
 
 #### Request {#SessionControl.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -794,9 +748,7 @@ the current state.</p>
 
 
 #### Request {#SessionControl.WatchStatus_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SessionControl.WatchStatus_Response}
@@ -824,9 +776,7 @@ the current state.</p>
 
 
 #### Request {#SessionObserver.WatchStatus_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SessionObserver.WatchStatus_Response}
@@ -865,9 +815,7 @@ Delinquent watchers who do not reply will eventually be disconnected.</p>
 
 
 #### Response {#SessionsWatcher.SessionRemoved_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SessionUpdated {#SessionsWatcher.SessionUpdated}
 
@@ -895,9 +843,7 @@ Delinquent watchers who do not reply will eventually be disconnected.</p>
 
 
 #### Response {#SessionsWatcher.SessionUpdated_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

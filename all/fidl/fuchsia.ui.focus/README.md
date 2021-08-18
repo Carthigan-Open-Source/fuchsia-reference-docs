@@ -33,9 +33,7 @@ if its contents are not immediately useful.</p>
 
 
 #### Response {#FocusChainListener.OnFocusChange_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## FocusChainListenerRegistry {#FocusChainListenerRegistry}
 *Defined in [fuchsia.ui.focus/focus_chain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.focus/focus_chain.fidl;l=49)*

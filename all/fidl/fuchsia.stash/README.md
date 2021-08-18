@@ -20,9 +20,7 @@ empty vector when there are no more remaining KeyValues.</p>
 
 
 #### Request {#GetIterator.GetNext_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#GetIterator.GetNext_Response}
@@ -47,9 +45,7 @@ empty vector when there are no more remaining ListItems.</p>
 
 
 #### Request {#ListIterator.GetNext_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ListIterator.GetNext_Response}
@@ -224,9 +220,7 @@ accessor to take place.</p>
 
 
 #### Request {#StoreAccessor.Commit_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -275,9 +269,7 @@ Returns a FlushError if this operations could not be committed.</p>
 
 
 #### Request {#StoreAccessor.Flush_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StoreAccessor.Flush_Response}
@@ -448,9 +440,7 @@ for the store is being set.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

@@ -30,9 +30,7 @@ server end of the protocol to be closed.</p>
 
 
 #### Request {#DnsServerWatcher.WatchServers_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DnsServerWatcher.WatchServers_Response}
@@ -124,9 +122,7 @@ server end of the protocol to be closed.</p>
 
 
 #### Request {#LookupAdmin.GetDnsServers_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#LookupAdmin.GetDnsServers_Response}
@@ -185,9 +181,7 @@ conditions above.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Lookup_LookupHostname_Response  {#Lookup_LookupHostname_Response data-text="Lookup_LookupHostname_Response"}
 *Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=86)*

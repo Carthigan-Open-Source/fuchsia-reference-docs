@@ -115,9 +115,7 @@
 
 
 #### Response {#Echo.EchoMinimal_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### EchoMinimalEvent {#Echo.EchoMinimalEvent}
 
@@ -126,9 +124,7 @@
 
 
 #### Response {#Echo.EchoMinimalEvent_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### EchoMinimalNoRetVal {#Echo.EchoMinimalNoRetVal}
 
@@ -723,9 +719,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Echo_EchoStructWithError_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Echo_EchoStructWithError_Response data-text="Echo_EchoStructWithError_Response"}
 *Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=603)*
@@ -2097,9 +2091,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### unions  {#unions data-text="unions"}
 *Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=419)*

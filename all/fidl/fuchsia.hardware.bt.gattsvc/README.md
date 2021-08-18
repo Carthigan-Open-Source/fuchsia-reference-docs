@@ -35,9 +35,7 @@
 
 
 #### Response {#BtGattNotificationValue.Callback_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## BtGattSvc {#BtGattSvc}
 *Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=98)*
@@ -53,9 +51,7 @@ has been called successfully and the |status| callback has been called with succ
 
 
 #### Request {#BtGattSvc.Connect_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BtGattSvc.Connect_Response}
@@ -201,15 +197,11 @@ of this operation.</p>
 
 
 #### Request {#BtGattSvc.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BtGattSvc.Stop_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### WriteCharacteristic {#BtGattSvc.WriteCharacteristic}
 

@@ -53,9 +53,7 @@ the <code>token</code> channel with the zx::Status::INTERNAL signal and the meth
 
 
 #### Response {#Controller.Suspend_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## StreamSuspender {#StreamSuspender}
 *Defined in [fuchsia.bluetooth.internal.a2dp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.internal.a2dp/controller.fidl;l=9)*
@@ -72,9 +70,7 @@ This event will only be generated once.</p>
 
 
 #### Response {#StreamSuspender.OnSuspended_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

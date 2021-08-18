@@ -95,9 +95,7 @@
 
 
 #### Request {#KeyWatcher.Next_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#KeyWatcher.Next_Response}
@@ -120,9 +118,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AuthorizedKeys_RemoveKey_Response  {#AuthorizedKeys_RemoveKey_Response data-text="AuthorizedKeys_RemoveKey_Response"}
 *Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=32)*
@@ -130,9 +126,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### KeyEvent  {#KeyEvent data-text="KeyEvent"}
 *Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=47)*

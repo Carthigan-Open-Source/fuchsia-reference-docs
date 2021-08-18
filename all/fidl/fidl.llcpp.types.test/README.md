@@ -61,9 +61,7 @@ do:</li>
 
 
 #### Request {#MsgWrapper.TestNonResourceXUnion_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MsgWrapper.TestNonResourceXUnion_Response}
@@ -81,9 +79,7 @@ do:</li>
 
 
 #### Request {#MsgWrapper.TestResourceTable_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MsgWrapper.TestResourceTable_Response}
@@ -101,9 +97,7 @@ do:</li>
 
 
 #### Request {#MsgWrapper.TestTable_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MsgWrapper.TestTable_Response}
@@ -121,9 +115,7 @@ do:</li>
 
 
 #### Request {#MsgWrapper.TestXUnion_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MsgWrapper.TestXUnion_Response}
@@ -277,9 +269,7 @@ do:</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### FooRequest  {#FooRequest data-text="FooRequest"}
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=83)*
@@ -360,9 +350,7 @@ do:</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### VectorStruct  {#VectorStruct data-text="VectorStruct"}
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=16)*

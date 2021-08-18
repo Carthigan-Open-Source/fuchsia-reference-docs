@@ -43,9 +43,7 @@
 
 
 #### Request {#Counter.Increment_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Counter.Increment_Response}
@@ -137,9 +135,7 @@ namespace.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

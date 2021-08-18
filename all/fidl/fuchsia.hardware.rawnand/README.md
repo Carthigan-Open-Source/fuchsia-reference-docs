@@ -45,9 +45,7 @@
 
 
 #### Request {#RawNand.GetNandInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RawNand.GetNandInfo_Response}

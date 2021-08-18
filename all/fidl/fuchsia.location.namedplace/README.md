@@ -96,9 +96,7 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
 
 
 #### Request {#RegulatoryRegionWatcher.GetRegionUpdate_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RegulatoryRegionWatcher.GetRegionUpdate_Response}
@@ -141,9 +139,7 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
 
 
 #### Request {#RegulatoryRegionWatcher.GetUpdate_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RegulatoryRegionWatcher.GetUpdate_Response}

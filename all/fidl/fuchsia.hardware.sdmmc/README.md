@@ -18,15 +18,11 @@
 
 
 #### Request {#InBandInterrupt.Callback_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#InBandInterrupt.Callback_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Sdmmc {#Sdmmc}
 *Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdmmc/sdmmc.fidl;l=155)*
@@ -39,9 +35,7 @@
 
 
 #### Request {#Sdmmc.HostInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sdmmc.HostInfo_Response}
@@ -65,15 +59,11 @@
 
 
 #### Request {#Sdmmc.HwReset_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sdmmc.HwReset_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### PerformTuning {#Sdmmc.PerformTuning}
 

@@ -18,9 +18,7 @@
 
 
 #### Request {#Device.DisableFn_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.DisableFn_Response}
@@ -38,9 +36,7 @@
 
 
 #### Request {#Device.DisableFnIntr_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.DisableFnIntr_Response}
@@ -154,9 +150,7 @@
 
 
 #### Request {#Device.EnableFn_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.EnableFn_Response}
@@ -174,9 +168,7 @@
 
 
 #### Request {#Device.EnableFnIntr_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.EnableFnIntr_Response}
@@ -194,9 +186,7 @@
 
 
 #### Request {#Device.GetBlockSize_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetBlockSize_Response}
@@ -214,9 +204,7 @@
 
 
 #### Request {#Device.GetDevHwInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetDevHwInfo_Response}
@@ -234,9 +222,7 @@
 
 
 #### Request {#Device.GetInBandIntr_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetInBandIntr_Response}
@@ -255,9 +241,7 @@
 
 
 #### Request {#Device.IntrPending_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.IntrPending_Response}
@@ -277,9 +261,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 
 
 #### Request {#Device.IoAbort_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.IoAbort_Response}
@@ -332,9 +314,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 
 
 #### Request {#Sdio.DisableFn_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sdio.DisableFn_Response}
@@ -352,9 +332,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 
 
 #### Request {#Sdio.DisableFnIntr_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sdio.DisableFnIntr_Response}
@@ -518,9 +496,7 @@ client.</li>
 
 
 #### Request {#Sdio.EnableFn_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sdio.EnableFn_Response}
@@ -538,9 +514,7 @@ client.</li>
 
 
 #### Request {#Sdio.EnableFnIntr_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sdio.EnableFnIntr_Response}
@@ -558,9 +532,7 @@ client.</li>
 
 
 #### Request {#Sdio.GetBlockSize_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sdio.GetBlockSize_Response}
@@ -583,9 +555,7 @@ client.</li>
 
 
 #### Request {#Sdio.GetDevHwInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sdio.GetDevHwInfo_Response}
@@ -608,9 +578,7 @@ client.</li>
 
 
 #### Request {#Sdio.GetInBandIntr_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sdio.GetInBandIntr_Response}
@@ -634,9 +602,7 @@ client.</li>
 
 
 #### Request {#Sdio.IntrPending_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sdio.IntrPending_Response}
@@ -661,9 +627,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 
 
 #### Request {#Sdio.IoAbort_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sdio.IoAbort_Response}
@@ -732,9 +696,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 #### Request {#Sdio.RunDiagnostics_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -808,9 +770,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Device_DisableFn_Response  {#Device_DisableFn_Response data-text="Device_DisableFn_Response"}
 *Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=72)*
@@ -818,9 +778,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Device_DoRwByte_Response  {#Device_DoRwByte_Response data-text="Device_DoRwByte_Response"}
 *Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=91)*
@@ -882,9 +840,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Device_EnableFn_Response  {#Device_EnableFn_Response data-text="Device_EnableFn_Response"}
 *Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=71)*
@@ -892,9 +848,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Device_GetBlockSize_Response  {#Device_GetBlockSize_Response data-text="Device_GetBlockSize_Response"}
 *Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=79)*
@@ -974,9 +928,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Device_UpdateBlockSize_Response  {#Device_UpdateBlockSize_Response data-text="Device_UpdateBlockSize_Response"}
 *Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=78)*
@@ -984,9 +936,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### SdioDeviceHwInfo  {#SdioDeviceHwInfo data-text="SdioDeviceHwInfo"}
 *Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdio/sdio.fidl;l=42)*

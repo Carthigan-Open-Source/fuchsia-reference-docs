@@ -58,9 +58,7 @@ the stream.
 
 
 #### Request {#Control.GetDeviceInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Control.GetDeviceInfo_Response}
@@ -200,9 +198,7 @@ a device in GetFormats, GetStream and GetStreamAndBufferCollection.</p>
 
 
 #### Request {#Manager.GetDevices_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Manager.GetDevices_Response}
@@ -298,9 +294,7 @@ or an error occurred.</p>
 
 
 #### Request {#Stream.Start_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -310,9 +304,7 @@ or an error occurred.</p>
 
 
 #### Request {#Stream.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

@@ -31,9 +31,7 @@ a &quot;factory&quot; channel.</p>
 
 
 #### Response {#EchoFactory.RequestEchoProtocol_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

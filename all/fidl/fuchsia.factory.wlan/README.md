@@ -132,9 +132,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

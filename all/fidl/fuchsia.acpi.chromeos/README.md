@@ -19,9 +19,7 @@
 
 
 #### Request {#Device.GetFlashmapAddress_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetFlashmapAddress_Response}
@@ -41,9 +39,7 @@ and configuration.</p>
 
 
 #### Request {#Device.GetHardwareId_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetHardwareId_Response}
@@ -62,9 +58,7 @@ and configuration.</p>
 
 
 #### Request {#Device.GetNvdataVersion_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetNvdataVersion_Response}
@@ -83,9 +77,7 @@ and configuration.</p>
 
 
 #### Request {#Device.GetNvramMetadataLocation_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetNvramMetadataLocation_Response}
@@ -104,9 +96,7 @@ and configuration.</p>
 
 
 #### Request {#Device.GetRoFirmwareVersion_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetRoFirmwareVersion_Response}
@@ -125,9 +115,7 @@ and configuration.</p>
 
 
 #### Request {#Device.GetRwFirmwareVersion_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetRwFirmwareVersion_Response}

@@ -23,9 +23,7 @@ two values.</p>
 
 
 #### Request {#AbsoluteVolumeHandler.GetCurrentVolume_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AbsoluteVolumeHandler.GetCurrentVolume_Response}
@@ -48,9 +46,7 @@ return when the volume has been changed.</p>
 
 
 #### Request {#AbsoluteVolumeHandler.OnVolumeChanged_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AbsoluteVolumeHandler.OnVolumeChanged_Response}
@@ -108,9 +104,7 @@ is supported.</p>
 
 
 #### Request {#Controller.GetMediaAttributes_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetMediaAttributes_Response}
@@ -129,9 +123,7 @@ is supported.</p>
 
 
 #### Request {#Controller.GetPlayStatus_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetPlayStatus_Response}
@@ -204,9 +196,7 @@ attribute ID's, and return the currently set player application setting values.<
 
 
 #### Request {#Controller.NotifyNotificationHandled_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -484,9 +474,7 @@ A client is a high level construct and does not represent a connection with a de
 
 
 #### Request {#TargetHandler.GetEventsSupported_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TargetHandler.GetEventsSupported_Response}
@@ -507,9 +495,7 @@ is supported.</p>
 
 
 #### Request {#TargetHandler.GetMediaAttributes_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TargetHandler.GetMediaAttributes_Response}
@@ -528,9 +514,7 @@ is supported.</p>
 
 
 #### Request {#TargetHandler.GetMediaPlayerItems_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TargetHandler.GetMediaPlayerItems_Response}
@@ -575,9 +559,7 @@ is supported.</p>
 
 
 #### Request {#TargetHandler.GetPlayStatus_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TargetHandler.GetPlayStatus_Response}
@@ -625,9 +607,7 @@ setting attributes.</p>
 
 
 #### Request {#TargetHandler.ListPlayerApplicationSettingAttributes_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TargetHandler.ListPlayerApplicationSettingAttributes_Response}
@@ -857,9 +837,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Controller_SendCommand_Response  {#Controller_SendCommand_Response data-text="Controller_SendCommand_Response"}
 *Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=152)*
@@ -867,9 +845,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Controller_SetAbsoluteVolume_Response  {#Controller_SetAbsoluteVolume_Response data-text="Controller_SetAbsoluteVolume_Response"}
 *Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=105)*
@@ -895,9 +871,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Controller_SetPlayerApplicationSettings_Response  {#Controller_SetPlayerApplicationSettings_Response data-text="Controller_SetPlayerApplicationSettings_Response"}
 *Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=84)*
@@ -950,9 +924,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### PeerManager_RegisterTargetHandler_Response  {#PeerManager_RegisterTargetHandler_Response data-text="PeerManager_RegisterTargetHandler_Response"}
 *Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=29)*
@@ -960,9 +932,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### PeerManager_SetAbsoluteVolumeHandler_Response  {#PeerManager_SetAbsoluteVolumeHandler_Response data-text="PeerManager_SetAbsoluteVolumeHandler_Response"}
 *Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=23)*
@@ -970,9 +940,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### TargetHandler_GetEventsSupported_Response  {#TargetHandler_GetEventsSupported_Response data-text="TargetHandler_GetEventsSupported_Response"}
 *Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=10)*
@@ -1106,9 +1074,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### TargetHandler_SetAddressedPlayer_Response  {#TargetHandler_SetAddressedPlayer_Response data-text="TargetHandler_SetAddressedPlayer_Response"}
 *Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=85)*
@@ -1116,9 +1082,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### TargetHandler_SetPlayerApplicationSettings_Response  {#TargetHandler_SetPlayerApplicationSettings_Response data-text="TargetHandler_SetPlayerApplicationSettings_Response"}
 *Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl;l=58)*

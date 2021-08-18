@@ -134,9 +134,7 @@ topology that contains this realm's child components.</li>
 
 
 #### Request {#ManagedRealm.GetMoniker_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ManagedRealm.GetMoniker_Response}
@@ -317,9 +315,7 @@ build the requested component topology.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### ManagedRealm_AddDevice_Response  {#ManagedRealm_AddDevice_Response data-text="ManagedRealm_AddDevice_Response"}
 *Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=192)*
@@ -327,9 +323,7 @@ build the requested component topology.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### ManagedRealm_RemoveDevice_Response  {#ManagedRealm_RemoveDevice_Response data-text="ManagedRealm_RemoveDevice_Response"}
 *Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=202)*
@@ -337,9 +331,7 @@ build the requested component topology.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### ManagedRealm_StopChildComponent_Response  {#ManagedRealm_StopChildComponent_Response data-text="ManagedRealm_StopChildComponent_Response"}
 *Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=220)*
@@ -347,9 +339,7 @@ build the requested component topology.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

@@ -23,9 +23,7 @@ with an empty array being returned if no compositors were found at all.</p>
 
 
 #### Request {#Snapshot.TakeSnapshot_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Snapshot.TakeSnapshot_Response}

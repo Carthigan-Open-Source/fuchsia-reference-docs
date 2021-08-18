@@ -45,9 +45,7 @@ to the screen's color adjustment matrix.</p>
 
 
 #### Request {#Control.GetMaxAbsoluteBrightness_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Control.GetMaxAbsoluteBrightness_Response}
@@ -67,9 +65,7 @@ SetManualBrightness will turn it off.</p>
 
 
 #### Request {#Control.SetAutoBrightness_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -162,9 +158,7 @@ This call implements the Hanging Get protocol.</p>
 
 
 #### Request {#Control.WatchAutoBrightness_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Control.WatchAutoBrightness_Response}
@@ -184,9 +178,7 @@ This call implements the Hanging Get protocol.</p>
 
 
 #### Request {#Control.WatchAutoBrightnessAdjustment_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Control.WatchAutoBrightnessAdjustment_Response}
@@ -208,9 +200,7 @@ This call implements the Hanging Get protocol.</p>
 
 
 #### Request {#Control.WatchCurrentBrightness_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Control.WatchCurrentBrightness_Response}

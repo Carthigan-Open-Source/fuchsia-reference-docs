@@ -20,15 +20,11 @@ passed, and is closed without a response when the tests fail.</p>
 
 
 #### Request {#Tests.Run_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Tests.Run_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

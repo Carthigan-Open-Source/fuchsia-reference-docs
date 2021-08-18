@@ -357,9 +357,7 @@ service provider.</p>
 
 
 #### Request {#TokenManager.ListServiceProviders_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TokenManager.ListServiceProviders_Response}
@@ -492,9 +490,7 @@ authentication and authorization flows.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### TokenManager_GetOauthAccessToken_Response  {#TokenManager_GetOauthAccessToken_Response data-text="TokenManager_GetOauthAccessToken_Response"}
 *Defined in [fuchsia.identity.tokens/token_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.tokens/token_manager.fidl;l=130)*
@@ -592,9 +588,7 @@ authentication and authorization flows.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

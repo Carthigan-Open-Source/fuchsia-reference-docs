@@ -34,9 +34,7 @@
 
 
 #### Response {#ActionNotify.Callback_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## ActionProtocol {#ActionProtocol}
 *Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=36)*

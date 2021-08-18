@@ -127,9 +127,7 @@ Concurrent calls to ListPeers will result in channel closure.</p>
 
 
 #### Request {#ServiceConsumer.ListPeers_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ServiceConsumer.ListPeers_Response}

@@ -27,9 +27,7 @@ each subscriber, sorted by time of subscription (from earliest to latest).</p>
 
 
 #### Request {#Control.GetSubscriberInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Control.GetSubscriberInfo_Response}
@@ -66,9 +64,7 @@ fuchsia.thermal.Agent.SetThermalState call has completed.</p>
 
 
 #### Response {#Control.SetThermalState_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

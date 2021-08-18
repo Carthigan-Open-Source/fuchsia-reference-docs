@@ -144,9 +144,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 #### Request {#BaseSocket.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.Close_Response}
@@ -193,9 +191,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#BaseSocket.Describe_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.Describe_Response}
@@ -214,9 +210,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#BaseSocket.Disconnect_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.Disconnect_Response}
@@ -287,9 +281,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#BaseSocket.GetAcceptConn_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetAcceptConn_Response}
@@ -309,9 +301,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#BaseSocket.GetAttr_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetAttr_Response}
@@ -335,9 +325,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#BaseSocket.GetBindToDevice_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetBindToDevice_Response}
@@ -356,9 +344,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#BaseSocket.GetBroadcast_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetBroadcast_Response}
@@ -378,9 +364,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetError_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetError_Response}
@@ -399,9 +383,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetIpMulticastInterface_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetIpMulticastInterface_Response}
@@ -420,9 +402,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetIpMulticastLoopback_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetIpMulticastLoopback_Response}
@@ -441,9 +421,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetIpMulticastTtl_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetIpMulticastTtl_Response}
@@ -462,9 +440,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetIpPacketInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetIpPacketInfo_Response}
@@ -483,9 +459,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetIpReceiveTypeOfService_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetIpReceiveTypeOfService_Response}
@@ -504,9 +478,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetIpTtl_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetIpTtl_Response}
@@ -525,9 +497,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetIpTypeOfService_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetIpTypeOfService_Response}
@@ -546,9 +516,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetIpv6MulticastHops_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetIpv6MulticastHops_Response}
@@ -567,9 +535,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetIpv6MulticastInterface_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetIpv6MulticastInterface_Response}
@@ -588,9 +554,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetIpv6MulticastLoopback_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetIpv6MulticastLoopback_Response}
@@ -609,9 +573,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetIpv6Only_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetIpv6Only_Response}
@@ -630,9 +592,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetIpv6ReceiveTrafficClass_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetIpv6ReceiveTrafficClass_Response}
@@ -651,9 +611,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetIpv6TrafficClass_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetIpv6TrafficClass_Response}
@@ -672,9 +630,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetKeepAlive_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetKeepAlive_Response}
@@ -693,9 +649,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetLinger_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetLinger_Response}
@@ -714,9 +668,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetNoCheck_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetNoCheck_Response}
@@ -735,9 +687,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetOutOfBandInline_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetOutOfBandInline_Response}
@@ -756,9 +706,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetPeerName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetPeerName_Response}
@@ -777,9 +725,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetReceiveBuffer_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetReceiveBuffer_Response}
@@ -798,9 +744,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetReuseAddress_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetReuseAddress_Response}
@@ -819,9 +763,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetReusePort_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetReusePort_Response}
@@ -840,9 +782,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetSendBuffer_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetSendBuffer_Response}
@@ -861,9 +801,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetSockName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetSockName_Response}
@@ -882,9 +820,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#BaseSocket.GetTimestamp_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.GetTimestamp_Response}
@@ -906,9 +842,7 @@ meant as an in-progress replacement.</p>
 
 
 #### Request {#BaseSocket.NodeGetFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.NodeGetFlags_Response}
@@ -1710,9 +1644,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 #### Request {#BaseSocket.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BaseSocket.Sync_Response}
@@ -1857,9 +1789,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 #### Request {#DatagramSocket.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.Close_Response}
@@ -1906,9 +1836,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#DatagramSocket.Describe_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.Describe_Response}
@@ -1927,9 +1855,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#DatagramSocket.Disconnect_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.Disconnect_Response}
@@ -2000,9 +1926,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#DatagramSocket.GetAcceptConn_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetAcceptConn_Response}
@@ -2022,9 +1946,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#DatagramSocket.GetAttr_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetAttr_Response}
@@ -2048,9 +1970,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#DatagramSocket.GetBindToDevice_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetBindToDevice_Response}
@@ -2069,9 +1989,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#DatagramSocket.GetBroadcast_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetBroadcast_Response}
@@ -2091,9 +2009,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetError_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetError_Response}
@@ -2116,9 +2032,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetInfo_Response}
@@ -2137,9 +2051,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetIpMulticastInterface_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetIpMulticastInterface_Response}
@@ -2158,9 +2070,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetIpMulticastLoopback_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetIpMulticastLoopback_Response}
@@ -2179,9 +2089,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetIpMulticastTtl_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetIpMulticastTtl_Response}
@@ -2200,9 +2108,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetIpPacketInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetIpPacketInfo_Response}
@@ -2221,9 +2127,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetIpReceiveTypeOfService_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetIpReceiveTypeOfService_Response}
@@ -2242,9 +2146,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetIpTtl_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetIpTtl_Response}
@@ -2263,9 +2165,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetIpTypeOfService_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetIpTypeOfService_Response}
@@ -2284,9 +2184,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetIpv6MulticastHops_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetIpv6MulticastHops_Response}
@@ -2305,9 +2203,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetIpv6MulticastInterface_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetIpv6MulticastInterface_Response}
@@ -2326,9 +2222,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetIpv6MulticastLoopback_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetIpv6MulticastLoopback_Response}
@@ -2347,9 +2241,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetIpv6Only_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetIpv6Only_Response}
@@ -2368,9 +2260,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetIpv6ReceiveTrafficClass_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetIpv6ReceiveTrafficClass_Response}
@@ -2389,9 +2279,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetIpv6TrafficClass_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetIpv6TrafficClass_Response}
@@ -2410,9 +2298,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetKeepAlive_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetKeepAlive_Response}
@@ -2431,9 +2317,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetLinger_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetLinger_Response}
@@ -2452,9 +2336,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetNoCheck_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetNoCheck_Response}
@@ -2473,9 +2355,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetOutOfBandInline_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetOutOfBandInline_Response}
@@ -2494,9 +2374,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetPeerName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetPeerName_Response}
@@ -2515,9 +2393,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetReceiveBuffer_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetReceiveBuffer_Response}
@@ -2536,9 +2412,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetReuseAddress_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetReuseAddress_Response}
@@ -2557,9 +2431,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetReusePort_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetReusePort_Response}
@@ -2578,9 +2450,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetSendBuffer_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetSendBuffer_Response}
@@ -2599,9 +2469,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetSockName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetSockName_Response}
@@ -2620,9 +2488,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#DatagramSocket.GetTimestamp_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.GetTimestamp_Response}
@@ -2644,9 +2510,7 @@ meant as an in-progress replacement.</p>
 
 
 #### Request {#DatagramSocket.NodeGetFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.NodeGetFlags_Response}
@@ -3555,9 +3419,7 @@ to the connected peer.</li>
 
 
 #### Request {#DatagramSocket.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DatagramSocket.Sync_Response}
@@ -3614,9 +3476,7 @@ describing the network interfaces on the system.</p>
 
 
 #### Request {#Provider.GetInterfaceAddresses_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Provider.GetInterfaceAddresses_Response}
@@ -3901,9 +3761,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 #### Request {#StreamSocket.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.Close_Response}
@@ -3950,9 +3808,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#StreamSocket.Describe_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.Describe_Response}
@@ -3971,9 +3827,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#StreamSocket.Disconnect_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.Disconnect_Response}
@@ -4044,9 +3898,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#StreamSocket.GetAcceptConn_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetAcceptConn_Response}
@@ -4066,9 +3918,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#StreamSocket.GetAttr_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetAttr_Response}
@@ -4092,9 +3942,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#StreamSocket.GetBindToDevice_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetBindToDevice_Response}
@@ -4113,9 +3961,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#StreamSocket.GetBroadcast_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetBroadcast_Response}
@@ -4135,9 +3981,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetError_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetError_Response}
@@ -4156,9 +4000,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetInfo_Response}
@@ -4177,9 +4019,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetIpMulticastInterface_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetIpMulticastInterface_Response}
@@ -4198,9 +4038,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetIpMulticastLoopback_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetIpMulticastLoopback_Response}
@@ -4219,9 +4057,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetIpMulticastTtl_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetIpMulticastTtl_Response}
@@ -4240,9 +4076,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetIpPacketInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetIpPacketInfo_Response}
@@ -4261,9 +4095,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetIpReceiveTypeOfService_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetIpReceiveTypeOfService_Response}
@@ -4282,9 +4114,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetIpTtl_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetIpTtl_Response}
@@ -4303,9 +4133,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetIpTypeOfService_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetIpTypeOfService_Response}
@@ -4324,9 +4152,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetIpv6MulticastHops_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetIpv6MulticastHops_Response}
@@ -4345,9 +4171,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetIpv6MulticastInterface_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetIpv6MulticastInterface_Response}
@@ -4366,9 +4190,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetIpv6MulticastLoopback_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetIpv6MulticastLoopback_Response}
@@ -4387,9 +4209,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetIpv6Only_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetIpv6Only_Response}
@@ -4408,9 +4228,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetIpv6ReceiveTrafficClass_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetIpv6ReceiveTrafficClass_Response}
@@ -4429,9 +4247,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetIpv6TrafficClass_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetIpv6TrafficClass_Response}
@@ -4450,9 +4266,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetKeepAlive_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetKeepAlive_Response}
@@ -4471,9 +4285,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetLinger_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetLinger_Response}
@@ -4492,9 +4304,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetNoCheck_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetNoCheck_Response}
@@ -4513,9 +4323,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetOutOfBandInline_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetOutOfBandInline_Response}
@@ -4534,9 +4342,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetPeerName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetPeerName_Response}
@@ -4555,9 +4361,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetReceiveBuffer_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetReceiveBuffer_Response}
@@ -4576,9 +4380,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetReuseAddress_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetReuseAddress_Response}
@@ -4597,9 +4399,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetReusePort_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetReusePort_Response}
@@ -4618,9 +4418,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetSendBuffer_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetSendBuffer_Response}
@@ -4639,9 +4437,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetSockName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetSockName_Response}
@@ -4660,9 +4456,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetTcpCongestion_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetTcpCongestion_Response}
@@ -4681,9 +4475,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetTcpCork_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetTcpCork_Response}
@@ -4702,9 +4494,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetTcpDeferAccept_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetTcpDeferAccept_Response}
@@ -4723,9 +4513,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetTcpInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetTcpInfo_Response}
@@ -4744,9 +4532,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetTcpKeepAliveCount_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetTcpKeepAliveCount_Response}
@@ -4765,9 +4551,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetTcpKeepAliveIdle_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetTcpKeepAliveIdle_Response}
@@ -4786,9 +4570,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetTcpKeepAliveInterval_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetTcpKeepAliveInterval_Response}
@@ -4807,9 +4589,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetTcpLinger_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetTcpLinger_Response}
@@ -4828,9 +4608,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetTcpMaxSegment_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetTcpMaxSegment_Response}
@@ -4849,9 +4627,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetTcpNoDelay_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetTcpNoDelay_Response}
@@ -4870,9 +4646,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetTcpQuickAck_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetTcpQuickAck_Response}
@@ -4891,9 +4665,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetTcpSynCount_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetTcpSynCount_Response}
@@ -4912,9 +4684,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetTcpUserTimeout_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetTcpUserTimeout_Response}
@@ -4933,9 +4703,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetTcpWindowClamp_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetTcpWindowClamp_Response}
@@ -4954,9 +4722,7 @@ Returns the last error if there is an error set on the socket.</p>
 
 
 #### Request {#StreamSocket.GetTimestamp_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.GetTimestamp_Response}
@@ -5005,9 +4771,7 @@ meant as an in-progress replacement.</p>
 
 
 #### Request {#StreamSocket.NodeGetFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.NodeGetFlags_Response}
@@ -6147,9 +5911,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 #### Request {#StreamSocket.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSocket.Sync_Response}
@@ -6172,9 +5934,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_AddIpv6Membership_Response  {#BaseSocket_AddIpv6Membership_Response data-text="BaseSocket_AddIpv6Membership_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=259)*
@@ -6182,9 +5942,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_Bind_Response  {#BaseSocket_Bind_Response data-text="BaseSocket_Bind_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=37)*
@@ -6192,9 +5950,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_Connect_Response  {#BaseSocket_Connect_Response data-text="BaseSocket_Connect_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=41)*
@@ -6202,9 +5958,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_Disconnect_Response  {#BaseSocket_Disconnect_Response data-text="BaseSocket_Disconnect_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=43)*
@@ -6212,9 +5966,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_DropIpMembership_Response  {#BaseSocket_DropIpMembership_Response data-text="BaseSocket_DropIpMembership_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=254)*
@@ -6222,9 +5974,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_DropIpv6Membership_Response  {#BaseSocket_DropIpv6Membership_Response data-text="BaseSocket_DropIpv6Membership_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=263)*
@@ -6232,9 +5982,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_GetAcceptConn_Response  {#BaseSocket_GetAcceptConn_Response data-text="BaseSocket_GetAcceptConn_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=157)*
@@ -6296,9 +6044,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_GetIpMulticastInterface_Response  {#BaseSocket_GetIpMulticastInterface_Response data-text="BaseSocket_GetIpMulticastInterface_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=223)*
@@ -6746,9 +6492,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetBroadcast_Response  {#BaseSocket_SetBroadcast_Response data-text="BaseSocket_SetBroadcast_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=80)*
@@ -6756,9 +6500,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetIpMulticastInterface_Response  {#BaseSocket_SetIpMulticastInterface_Response data-text="BaseSocket_SetIpMulticastInterface_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=221)*
@@ -6766,9 +6508,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetIpMulticastLoopback_Response  {#BaseSocket_SetIpMulticastLoopback_Response data-text="BaseSocket_SetIpMulticastLoopback_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=241)*
@@ -6776,9 +6516,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetIpMulticastTtl_Response  {#BaseSocket_SetIpMulticastTtl_Response data-text="BaseSocket_SetIpMulticastTtl_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=232)*
@@ -6786,9 +6524,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetIpPacketInfo_Response  {#BaseSocket_SetIpPacketInfo_Response data-text="BaseSocket_SetIpPacketInfo_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=202)*
@@ -6796,9 +6532,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetIpReceiveTypeOfService_Response  {#BaseSocket_SetIpReceiveTypeOfService_Response data-text="BaseSocket_SetIpReceiveTypeOfService_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=211)*
@@ -6806,9 +6540,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetIpTtl_Response  {#BaseSocket_SetIpTtl_Response data-text="BaseSocket_SetIpTtl_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=193)*
@@ -6816,9 +6548,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetIpTypeOfService_Response  {#BaseSocket_SetIpTypeOfService_Response data-text="BaseSocket_SetIpTypeOfService_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=182)*
@@ -6826,9 +6556,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetIpv6MulticastHops_Response  {#BaseSocket_SetIpv6MulticastHops_Response data-text="BaseSocket_SetIpv6MulticastHops_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=279)*
@@ -6836,9 +6564,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetIpv6MulticastInterface_Response  {#BaseSocket_SetIpv6MulticastInterface_Response data-text="BaseSocket_SetIpv6MulticastInterface_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=268)*
@@ -6846,9 +6572,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetIpv6MulticastLoopback_Response  {#BaseSocket_SetIpv6MulticastLoopback_Response data-text="BaseSocket_SetIpv6MulticastLoopback_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=288)*
@@ -6856,9 +6580,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetIpv6Only_Response  {#BaseSocket_SetIpv6Only_Response data-text="BaseSocket_SetIpv6Only_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=297)*
@@ -6866,9 +6588,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetIpv6ReceiveTrafficClass_Response  {#BaseSocket_SetIpv6ReceiveTrafficClass_Response data-text="BaseSocket_SetIpv6ReceiveTrafficClass_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=308)*
@@ -6876,9 +6596,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetIpv6TrafficClass_Response  {#BaseSocket_SetIpv6TrafficClass_Response data-text="BaseSocket_SetIpv6TrafficClass_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=321)*
@@ -6886,9 +6604,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetKeepAlive_Response  {#BaseSocket_SetKeepAlive_Response data-text="BaseSocket_SetKeepAlive_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=107)*
@@ -6896,9 +6612,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetLinger_Response  {#BaseSocket_SetLinger_Response data-text="BaseSocket_SetLinger_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=135)*
@@ -6906,9 +6620,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetNoCheck_Response  {#BaseSocket_SetNoCheck_Response data-text="BaseSocket_SetNoCheck_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=125)*
@@ -6916,9 +6628,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetOutOfBandInline_Response  {#BaseSocket_SetOutOfBandInline_Response data-text="BaseSocket_SetOutOfBandInline_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=116)*
@@ -6926,9 +6636,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetReceiveBuffer_Response  {#BaseSocket_SetReceiveBuffer_Response data-text="BaseSocket_SetReceiveBuffer_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=98)*
@@ -6936,9 +6644,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetReuseAddress_Response  {#BaseSocket_SetReuseAddress_Response data-text="BaseSocket_SetReuseAddress_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=65)*
@@ -6946,9 +6652,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetReusePort_Response  {#BaseSocket_SetReusePort_Response data-text="BaseSocket_SetReusePort_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=145)*
@@ -6956,9 +6660,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetSendBuffer_Response  {#BaseSocket_SetSendBuffer_Response data-text="BaseSocket_SetSendBuffer_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=89)*
@@ -6966,9 +6668,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_SetTimestamp_Response  {#BaseSocket_SetTimestamp_Response data-text="BaseSocket_SetTimestamp_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=173)*
@@ -6976,9 +6676,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_Shutdown2_Response  {#BaseSocket_Shutdown2_Response data-text="BaseSocket_Shutdown2_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=60)*
@@ -6986,9 +6684,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BaseSocket_Shutdown_Response  {#BaseSocket_Shutdown_Response data-text="BaseSocket_Shutdown_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=55)*
@@ -6996,9 +6692,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### DatagramSocket_GetInfo_Response  {#DatagramSocket_GetInfo_Response data-text="DatagramSocket_GetInfo_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=438)*
@@ -7092,9 +6786,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### IpMulticastMembership  {#IpMulticastMembership data-text="IpMulticastMembership"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=329)*
@@ -7563,9 +7255,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpCongestion_Response  {#StreamSocket_SetTcpCongestion_Response data-text="StreamSocket_SetTcpCongestion_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=581)*
@@ -7573,9 +7263,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpCork_Response  {#StreamSocket_SetTcpCork_Response data-text="StreamSocket_SetTcpCork_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=495)*
@@ -7583,9 +7271,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpDeferAccept_Response  {#StreamSocket_SetTcpDeferAccept_Response data-text="StreamSocket_SetTcpDeferAccept_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=549)*
@@ -7593,9 +7279,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpKeepAliveCount_Response  {#StreamSocket_SetTcpKeepAliveCount_Response data-text="StreamSocket_SetTcpKeepAliveCount_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=522)*
@@ -7603,9 +7287,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpKeepAliveIdle_Response  {#StreamSocket_SetTcpKeepAliveIdle_Response data-text="StreamSocket_SetTcpKeepAliveIdle_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=504)*
@@ -7613,9 +7295,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpKeepAliveInterval_Response  {#StreamSocket_SetTcpKeepAliveInterval_Response data-text="StreamSocket_SetTcpKeepAliveInterval_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=513)*
@@ -7623,9 +7303,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpLinger_Response  {#StreamSocket_SetTcpLinger_Response data-text="StreamSocket_SetTcpLinger_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=540)*
@@ -7633,9 +7311,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpMaxSegment_Response  {#StreamSocket_SetTcpMaxSegment_Response data-text="StreamSocket_SetTcpMaxSegment_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=486)*
@@ -7643,9 +7319,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpNoDelay_Response  {#StreamSocket_SetTcpNoDelay_Response data-text="StreamSocket_SetTcpNoDelay_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=477)*
@@ -7653,9 +7327,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpQuickAck_Response  {#StreamSocket_SetTcpQuickAck_Response data-text="StreamSocket_SetTcpQuickAck_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=572)*
@@ -7663,9 +7335,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpSynCount_Response  {#StreamSocket_SetTcpSynCount_Response data-text="StreamSocket_SetTcpSynCount_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=531)*
@@ -7673,9 +7343,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpUserTimeout_Response  {#StreamSocket_SetTcpUserTimeout_Response data-text="StreamSocket_SetTcpUserTimeout_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=590)*
@@ -7683,9 +7351,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### StreamSocket_SetTcpWindowClamp_Response  {#StreamSocket_SetTcpWindowClamp_Response data-text="StreamSocket_SetTcpWindowClamp_Response"}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=558)*
@@ -7693,9 +7359,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

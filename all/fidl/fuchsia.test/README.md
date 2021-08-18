@@ -20,9 +20,7 @@
 
 
 #### Request {#CaseIterator.GetNext_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CaseIterator.GetNext_Response}
@@ -71,9 +69,7 @@ available.</p>
 
 
 #### Request {#RunListener.OnFinished_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

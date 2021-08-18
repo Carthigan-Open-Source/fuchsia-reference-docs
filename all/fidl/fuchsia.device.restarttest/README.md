@@ -20,9 +20,7 @@
 
 
 #### Request {#TestDevice.GetPid_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TestDevice.GetPid_Response}

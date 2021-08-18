@@ -19,9 +19,7 @@
 
 
 #### Request {#InstanceDevice.RemoveDevice_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -64,9 +62,7 @@
 
 
 #### Response {#Lifecycle.OnClose_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnOpen {#Lifecycle.OnOpen}
 
@@ -76,9 +72,7 @@
 
 
 #### Response {#Lifecycle.OnOpen_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnRelease {#Lifecycle.OnRelease}
 
@@ -88,9 +82,7 @@
 
 
 #### Response {#Lifecycle.OnRelease_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnUnbind {#Lifecycle.OnUnbind}
 
@@ -100,9 +92,7 @@
 
 
 #### Response {#Lifecycle.OnUnbind_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## TestDevice {#TestDevice}
 *Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl;l=8)*
@@ -151,9 +141,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### TestDevice_CreateDevice_Response  {#TestDevice_CreateDevice_Response data-text="TestDevice_CreateDevice_Response"}
 *Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl;l=14)*
@@ -161,9 +149,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

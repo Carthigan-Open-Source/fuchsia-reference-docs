@@ -67,9 +67,7 @@ inotify instance on inotify init.</li>
 
 
 #### Response {#Directory.AddInotifyFilter_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### AdvisoryLock {#Directory.AdvisoryLock}
 
@@ -162,9 +160,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 #### Request {#Directory.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Directory.Close_Response}
@@ -185,9 +181,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#Directory.Describe_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Directory.Describe_Response}
@@ -207,9 +201,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#Directory.GetAttr_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Directory.GetAttr_Response}
@@ -236,9 +228,7 @@ access to it at a later point in time.</p>
 
 
 #### Request {#Directory.GetToken_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Directory.GetToken_Response}
@@ -308,9 +298,7 @@ meant as an in-progress replacement.</p>
 
 
 #### Request {#Directory.NodeGetFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Directory.NodeGetFlags_Response}
@@ -592,9 +580,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 
 
 #### Request {#Directory.Rewind_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Directory.Rewind_Response}
@@ -648,9 +634,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 
 
 #### Request {#Directory.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Directory.Sync_Response}
@@ -872,9 +856,7 @@ inotify instance on inotify init.</li>
 
 
 #### Response {#DirectoryAdmin.AddInotifyFilter_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### AdvisoryLock {#DirectoryAdmin.AdvisoryLock}
 
@@ -967,9 +949,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 #### Request {#DirectoryAdmin.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DirectoryAdmin.Close_Response}
@@ -990,9 +970,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#DirectoryAdmin.Describe_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DirectoryAdmin.Describe_Response}
@@ -1012,9 +990,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#DirectoryAdmin.GetAttr_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DirectoryAdmin.GetAttr_Response}
@@ -1038,9 +1014,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#DirectoryAdmin.GetDevicePath_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DirectoryAdmin.GetDevicePath_Response}
@@ -1067,9 +1041,7 @@ access to it at a later point in time.</p>
 
 
 #### Request {#DirectoryAdmin.GetToken_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DirectoryAdmin.GetToken_Response}
@@ -1205,9 +1177,7 @@ meant as an in-progress replacement.</p>
 
 
 #### Request {#DirectoryAdmin.NodeGetFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DirectoryAdmin.NodeGetFlags_Response}
@@ -1345,9 +1315,7 @@ implicitly), or otherwise a server chosen object type.</p>
 
 
 #### Request {#DirectoryAdmin.QueryFilesystem_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DirectoryAdmin.QueryFilesystem_Response}
@@ -1515,9 +1483,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 
 
 #### Request {#DirectoryAdmin.Rewind_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DirectoryAdmin.Rewind_Response}
@@ -1571,9 +1537,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 
 
 #### Request {#DirectoryAdmin.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DirectoryAdmin.Sync_Response}
@@ -1693,9 +1657,7 @@ all connections to the filesystem will be terminated.</p>
 
 
 #### Request {#DirectoryAdmin.Unmount_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DirectoryAdmin.Unmount_Response}
@@ -1715,9 +1677,7 @@ with Mount.</p>
 
 
 #### Request {#DirectoryAdmin.UnmountNode_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DirectoryAdmin.UnmountNode_Response}
@@ -1906,9 +1866,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 #### Request {#File.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#File.Close_Response}
@@ -1929,9 +1887,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#File.Describe_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#File.Describe_Response}
@@ -1951,9 +1907,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#File.GetAttr_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#File.GetAttr_Response}
@@ -2016,9 +1970,7 @@ requested access rights.</p>
 
 
 #### Request {#File.GetFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#File.GetFlags_Response}
@@ -2045,9 +1997,7 @@ meant as an in-progress replacement.</p>
 
 
 #### Request {#File.NodeGetFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#File.NodeGetFlags_Response}
@@ -2308,9 +2258,7 @@ Supported flags which can be turned on / off:</p>
 
 
 #### Request {#File.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#File.Sync_Response}
@@ -2475,9 +2423,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 #### Request {#Node.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Node.Close_Response}
@@ -2498,9 +2444,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#Node.Describe_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Node.Describe_Response}
@@ -2520,9 +2464,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#Node.GetAttr_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Node.GetAttr_Response}
@@ -2549,9 +2491,7 @@ meant as an in-progress replacement.</p>
 
 
 #### Request {#Node.NodeGetFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Node.NodeGetFlags_Response}
@@ -2668,9 +2608,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 #### Request {#Node.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Node.Sync_Response}
@@ -2735,9 +2673,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Directory_Rename2_Response  {#Directory_Rename2_Response data-text="Directory_Rename2_Response"}
 *Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=795)*
@@ -2745,9 +2681,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Directory_Unlink2_Response  {#Directory_Unlink2_Response data-text="Directory_Unlink2_Response"}
 *Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=707)*
@@ -2755,9 +2689,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### FileObject [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FileObject data-text="FileObject"}
 *Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=45)*
@@ -3022,9 +2954,7 @@ across reboots.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### StreamSocket [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StreamSocket data-text="StreamSocket"}
 *Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=116)*

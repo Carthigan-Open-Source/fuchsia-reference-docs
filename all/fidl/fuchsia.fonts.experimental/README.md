@@ -21,9 +21,7 @@ results remain.</p>
 
 
 #### Request {#ListTypefacesIterator.GetNext_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ListTypefacesIterator.GetNext_Response}
@@ -188,9 +186,7 @@ list of fonts matching <code>request</code>.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### SlantRange  {#SlantRange data-text="SlantRange"}
 *Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=121)*

@@ -18,9 +18,7 @@
 
 
 #### Request {#Alignof.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -34,9 +32,7 @@
 
 
 #### Request {#Asm.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -50,9 +46,7 @@
 
 
 #### Request {#AtomicCommit.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -66,9 +60,7 @@
 
 
 #### Request {#Become.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -82,9 +74,7 @@
 
 
 #### Request {#Break.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -98,9 +88,7 @@
 
 
 #### Request {#Catch.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -114,9 +102,7 @@
 
 
 #### Request {#Char32T.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -130,9 +116,7 @@
 
 
 #### Request {#CoReturn.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -146,9 +130,7 @@
 
 
 #### Request {#Concept.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -162,9 +144,7 @@
 
 
 #### Request {#Continue.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -178,9 +158,7 @@
 
 
 #### Request {#Decltype.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -194,9 +172,7 @@
 
 
 #### Request {#Defer.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -210,9 +186,7 @@
 
 
 #### Request {#Double.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -226,9 +200,7 @@
 
 
 #### Request {#Empty.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -242,9 +214,7 @@
 
 
 #### Request {#Encodable.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -258,9 +228,7 @@
 
 
 #### Request {#Extends.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -274,9 +242,7 @@
 
 
 #### Request {#Fallthrough.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -290,9 +256,7 @@
 
 
 #### Request {#Finally.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -306,9 +270,7 @@
 
 
 #### Request {#Frame.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -322,9 +284,7 @@
 
 
 #### Request {#Futures.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -338,9 +298,7 @@
 
 
 #### Request {#HasInvalidTag.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -354,9 +312,7 @@
 
 
 #### Request {#Implements.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -370,9 +326,7 @@
 
 
 #### Request {#Inline.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -386,9 +340,7 @@
 
 
 #### Request {#Int64.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -402,9 +354,7 @@
 
 
 #### Request {#Is.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -418,9 +368,7 @@
 
 
 #### Request {#List.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -434,9 +382,7 @@
 
 
 #### Request {#Map.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -450,9 +396,7 @@
 
 
 #### Request {#Module.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -466,9 +410,7 @@
 
 
 #### Request {#Namespace.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -482,9 +424,7 @@
 
 
 #### Request {#Noexcept.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -498,9 +438,7 @@
 
 
 #### Request {#Null.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -514,9 +452,7 @@
 
 
 #### Request {#Offset.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -530,9 +466,7 @@
 
 
 #### Request {#Operator.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -546,9 +480,7 @@
 
 
 #### Request {#Override.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -562,9 +494,7 @@
 
 
 #### Request {#Private.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -578,9 +508,7 @@
 
 
 #### Request {#Pub.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -594,9 +522,7 @@
 
 
 #### Request {#Ref.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -610,9 +536,7 @@
 
 
 #### Request {#Result.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -626,9 +550,7 @@
 
 
 #### Request {#Rune.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -642,9 +564,7 @@
 
 
 #### Request {#Send.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -658,9 +578,7 @@
 
 
 #### Request {#Signed.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -674,9 +592,7 @@
 
 
 #### Request {#StaticAssert.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -690,9 +606,7 @@
 
 
 #### Request {#Struct.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -706,9 +620,7 @@
 
 
 #### Request {#Synchronized.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -722,9 +634,7 @@
 
 
 #### Request {#Throw.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -738,9 +648,7 @@
 
 
 #### Request {#Type.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -754,9 +662,7 @@
 
 
 #### Request {#Typeof.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -770,9 +676,7 @@
 
 
 #### Request {#Uint8.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -786,9 +690,7 @@
 
 
 #### Request {#UnknownData.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -802,9 +704,7 @@
 
 
 #### Request {#Use.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -818,9 +718,7 @@
 
 
 #### Request {#ValueUnion.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -834,9 +732,7 @@
 
 
 #### Request {#Virtual.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -850,9 +746,7 @@
 
 
 #### Request {#Where.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -866,9 +760,7 @@
 
 
 #### Request {#Xor.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -882,9 +774,7 @@
 
 
 #### Request {#Zx.JustOneMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

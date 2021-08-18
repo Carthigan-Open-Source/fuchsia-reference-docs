@@ -36,9 +36,7 @@ rather than allowing a <code>Profile</code> to be set directly.</p>
 
 
 #### Response {#PropertyManager.SetProfile_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

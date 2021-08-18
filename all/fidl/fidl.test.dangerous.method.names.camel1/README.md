@@ -18,9 +18,7 @@
 
 
 #### Request {#DangerousMethods.Abstract_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -29,9 +27,7 @@
 
 
 #### Request {#DangerousMethods.AndEq_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -40,9 +36,7 @@
 
 
 #### Request {#DangerousMethods.Async_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -51,9 +45,7 @@
 
 
 #### Request {#DangerousMethods.Auto_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -62,9 +54,7 @@
 
 
 #### Request {#DangerousMethods.Bitor_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -73,9 +63,7 @@
 
 
 #### Request {#DangerousMethods.Bytes_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -84,9 +72,7 @@
 
 
 #### Request {#DangerousMethods.Char_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -95,9 +81,7 @@
 
 
 #### Request {#DangerousMethods.Clone_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -106,9 +90,7 @@
 
 
 #### Request {#DangerousMethods.CodingTraits_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -117,9 +99,7 @@
 
 
 #### Request {#DangerousMethods.ConstCast_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -128,9 +108,7 @@
 
 
 #### Request {#DangerousMethods.Covariant_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -139,9 +117,7 @@
 
 
 #### Request {#DangerousMethods.Decoder_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -150,9 +126,7 @@
 
 
 #### Request {#DangerousMethods.Delete_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -161,9 +135,7 @@
 
 
 #### Request {#DangerousMethods.DynamicCast_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -172,9 +144,7 @@
 
 
 #### Request {#DangerousMethods.EnsureValuesInstantiated_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -183,9 +153,7 @@
 
 
 #### Request {#DangerousMethods.Explicit_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -194,9 +162,7 @@
 
 
 #### Request {#DangerousMethods.External_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -205,9 +171,7 @@
 
 
 #### Request {#DangerousMethods.FidlType_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -216,9 +180,7 @@
 
 
 #### Request {#DangerousMethods.Fn_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -227,9 +189,7 @@
 
 
 #### Request {#DangerousMethods.Func_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -238,9 +198,7 @@
 
 
 #### Request {#DangerousMethods.Go_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -249,9 +207,7 @@
 
 
 #### Request {#DangerousMethods.If_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -260,9 +216,7 @@
 
 
 #### Request {#DangerousMethods.In_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -271,9 +225,7 @@
 
 
 #### Request {#DangerousMethods.Int16_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -282,9 +234,7 @@
 
 
 #### Request {#DangerousMethods.Interface_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -293,9 +243,7 @@
 
 
 #### Request {#DangerousMethods.Lhs_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -304,9 +252,7 @@
 
 
 #### Request {#DangerousMethods.Loop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -315,9 +261,7 @@
 
 
 #### Request {#DangerousMethods.Mixin_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -326,9 +270,7 @@
 
 
 #### Request {#DangerousMethods.Mut_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -337,9 +279,7 @@
 
 
 #### Request {#DangerousMethods.New_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -348,9 +288,7 @@
 
 
 #### Request {#DangerousMethods.Not_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -359,9 +297,7 @@
 
 
 #### Request {#DangerousMethods.Num_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -370,9 +306,7 @@
 
 
 #### Request {#DangerousMethods.Ok_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -381,9 +315,7 @@
 
 
 #### Request {#DangerousMethods.Or_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -392,9 +324,7 @@
 
 
 #### Request {#DangerousMethods.Part_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -403,9 +333,7 @@
 
 
 #### Request {#DangerousMethods.Protected_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -414,9 +342,7 @@
 
 
 #### Request {#DangerousMethods.Pure_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -425,9 +351,7 @@
 
 
 #### Request {#DangerousMethods.ReinterpretCast_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -436,9 +360,7 @@
 
 
 #### Request {#DangerousMethods.Return_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -447,9 +369,7 @@
 
 
 #### Request {#DangerousMethods.Select_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -458,9 +378,7 @@
 
 
 #### Request {#DangerousMethods.SetController_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -469,9 +387,7 @@
 
 
 #### Request {#DangerousMethods.Some_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -480,9 +396,7 @@
 
 
 #### Request {#DangerousMethods.Stream_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -491,9 +405,7 @@
 
 
 #### Request {#DangerousMethods.Super_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -502,9 +414,7 @@
 
 
 #### Request {#DangerousMethods.This_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -513,9 +423,7 @@
 
 
 #### Request {#DangerousMethods.Trait_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -524,9 +432,7 @@
 
 
 #### Request {#DangerousMethods.Typeid_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -535,9 +441,7 @@
 
 
 #### Request {#DangerousMethods.Uint32_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -546,9 +450,7 @@
 
 
 #### Request {#DangerousMethods.Unknown_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -557,9 +459,7 @@
 
 
 #### Request {#DangerousMethods.Unsigned_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -568,9 +468,7 @@
 
 
 #### Request {#DangerousMethods.Value_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -579,9 +477,7 @@
 
 
 #### Request {#DangerousMethods.Var_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -590,9 +486,7 @@
 
 
 #### Request {#DangerousMethods.Volatile_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -601,9 +495,7 @@
 
 
 #### Request {#DangerousMethods.While_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -612,9 +504,7 @@
 
 
 #### Request {#DangerousMethods.Xunion_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

@@ -274,9 +274,7 @@ map in device config headers.</p>
 
 
 #### Request {#Pciroot.DriverShouldProxyConfig_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Pciroot.DriverShouldProxyConfig_Response}
@@ -393,9 +391,7 @@ being &gt;=4GB, or if a requested |in_base| cannot be provided.</p>
 
 
 #### Request {#Pciroot.GetPciPlatformInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Pciroot.GetPciPlatformInfo_Response}

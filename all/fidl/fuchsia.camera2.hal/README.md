@@ -62,9 +62,7 @@ the HAL will just be creating this new stream while the other stream still exist
 
 
 #### Request {#Controller.DisableStreaming_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -74,9 +72,7 @@ the HAL will just be creating this new stream while the other stream still exist
 
 
 #### Request {#Controller.EnableStreaming_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -85,9 +81,7 @@ the HAL will just be creating this new stream while the other stream still exist
 
 
 #### Request {#Controller.GetDeviceInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetDeviceInfo_Response}
@@ -107,9 +101,7 @@ Returns ZX_ERR_STOP if no new configurations are available.</p>
 
 
 #### Request {#Controller.GetNextConfig_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetNextConfig_Response}

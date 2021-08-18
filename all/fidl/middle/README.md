@@ -18,9 +18,7 @@
 
 
 #### Request {#Middle.GetFoo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Middle.GetFoo_Response}
@@ -43,9 +41,7 @@
 
 
 #### Request {#Middle.GetFoo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Middle.GetFoo_Response}

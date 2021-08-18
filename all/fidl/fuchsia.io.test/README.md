@@ -19,9 +19,7 @@
 
 
 #### Request {#Io1Harness.GetConfig_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Io1Harness.GetConfig_Response}

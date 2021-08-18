@@ -21,9 +21,7 @@ in <code>buffer</code> is in &quot;inspect-vmo&quot; format, documented elsewher
 
 
 #### Request {#Counter.GetInspectVmo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Counter.GetInspectVmo_Response}
@@ -49,9 +47,7 @@ limited to an unspecified rate, but approximately every few seconds).</p>
 
 
 #### Request {#Counter.UpdateInspectVmo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Counter.UpdateInspectVmo_Response}
@@ -136,9 +132,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 
 #### Request {#DebugResource.Get_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DebugResource.Get_Response}
@@ -163,9 +157,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 
 #### Request {#HypervisorResource.Get_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HypervisorResource.Get_Response}
@@ -191,9 +183,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 
 #### Request {#InfoResource.Get_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#InfoResource.Get_Response}
@@ -218,9 +208,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 
 #### Request {#IoportResource.Get_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#IoportResource.Get_Response}
@@ -245,9 +233,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 
 #### Request {#IrqResource.Get_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#IrqResource.Get_Response}
@@ -272,9 +258,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 
 #### Request {#MmioResource.Get_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MmioResource.Get_Response}
@@ -300,9 +284,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 
 #### Request {#RootJob.Get_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RootJob.Get_Response}
@@ -328,9 +310,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 
 
 #### Request {#RootJobForInspect.Get_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RootJobForInspect.Get_Response}
@@ -355,9 +335,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 
 
 #### Request {#SmcResource.Get_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SmcResource.Get_Response}
@@ -415,9 +393,7 @@ PerCpuStats) over a time duration.</p>
 
 
 #### Request {#Stats.GetCpuStats_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Stats.GetCpuStats_Response}
@@ -435,9 +411,7 @@ PerCpuStats) over a time duration.</p>
 
 
 #### Request {#Stats.GetMemoryStats_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Stats.GetMemoryStats_Response}
@@ -455,9 +429,7 @@ PerCpuStats) over a time duration.</p>
 
 
 #### Request {#Stats.GetMemoryStatsExtended_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Stats.GetMemoryStatsExtended_Response}
@@ -484,9 +456,7 @@ executable.</p>
 
 
 #### Request {#VmexResource.Get_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#VmexResource.Get_Response}

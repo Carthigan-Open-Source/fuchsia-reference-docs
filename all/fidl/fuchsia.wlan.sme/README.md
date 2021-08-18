@@ -43,9 +43,7 @@
 
 
 #### Request {#ApSme.Status_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ApSme.Status_Response}
@@ -63,9 +61,7 @@
 
 
 #### Request {#ApSme.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ApSme.Stop_Response}
@@ -120,9 +116,7 @@
 
 
 #### Response {#ClientSme.Disconnect_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Scan {#ClientSme.Scan}
 
@@ -150,9 +144,7 @@
 
 
 #### Request {#ClientSme.Status_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ClientSme.Status_Response}
@@ -170,9 +162,7 @@
 
 
 #### Request {#ClientSme.WmmStatus_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ClientSme.WmmStatus_Response}
@@ -274,9 +264,7 @@ attempting to reconnect by itself, there's not need for caller to intervene for 
 
 
 #### Request {#MeshSme.GetMeshPathTable_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MeshSme.GetMeshPathTable_Response}
@@ -324,9 +312,7 @@ attempting to reconnect by itself, there's not need for caller to intervene for 
 
 
 #### Request {#MeshSme.Leave_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MeshSme.Leave_Response}
@@ -367,9 +353,7 @@ attempting to reconnect by itself, there's not need for caller to intervene for 
 
 
 #### Response {#ScanTransaction.OnFinished_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnResult {#ScanTransaction.OnResult}
 
@@ -627,9 +611,7 @@ currently SoftMAC still honor this argument.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### MeshConfig  {#MeshConfig data-text="MeshConfig"}
 *Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=268)*
@@ -663,9 +645,7 @@ currently SoftMAC still honor this argument.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### RadioConfig  {#RadioConfig data-text="RadioConfig"}
 *Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=147)*

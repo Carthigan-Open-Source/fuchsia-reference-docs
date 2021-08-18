@@ -311,9 +311,7 @@ Connect tokens.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Oauth_RevokeRefreshToken_Response  {#Oauth_RevokeRefreshToken_Response data-text="Oauth_RevokeRefreshToken_Response"}
 *Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=57)*
@@ -321,9 +319,7 @@ Connect tokens.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### OpenIdConnect_RevokeIdToken_Response  {#OpenIdConnect_RevokeIdToken_Response data-text="OpenIdConnect_RevokeIdToken_Response"}
 *Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=72)*
@@ -331,9 +327,7 @@ Connect tokens.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

@@ -113,15 +113,11 @@ If more than MAX drivers match, only MAX drivers will be returned.</p>
 
 
 #### Request {#DriverIndex.WaitForBaseDrivers_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DriverIndex.WaitForBaseDrivers_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Node {#Node}
 *Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=101)*
@@ -182,9 +178,7 @@ appropriate driver to bind the child to.</p>
 
 
 #### Response {#NodeController.OnBind_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Remove {#NodeController.Remove}
 
@@ -192,9 +186,7 @@ appropriate driver to bind the child to.</p>
 
 
 #### Request {#NodeController.Remove_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -244,9 +236,7 @@ appropriate driver to bind the child to.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

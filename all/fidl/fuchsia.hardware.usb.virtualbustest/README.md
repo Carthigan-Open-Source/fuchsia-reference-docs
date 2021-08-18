@@ -18,9 +18,7 @@
 
 
 #### Request {#BusTest.RunShortPacketTest_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BusTest.RunShortPacketTest_Response}

@@ -265,9 +265,7 @@ invocation of this method.</li>
 
 
 #### Request {#EntryIterator.GetNext_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#EntryIterator.GetNext_Response}
@@ -364,9 +362,7 @@ and optionally watching for state changes.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Controller_ClearEntries_Response  {#Controller_ClearEntries_Response data-text="Controller_ClearEntries_Response"}
 *Defined in [fuchsia.net.neighbor/neighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=126)*
@@ -374,9 +370,7 @@ and optionally watching for state changes.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Controller_RemoveEntry_Response  {#Controller_RemoveEntry_Response data-text="Controller_RemoveEntry_Response"}
 *Defined in [fuchsia.net.neighbor/neighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=113)*
@@ -384,9 +378,7 @@ and optionally watching for state changes.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Controller_UpdateUnreachabilityConfig_Response  {#Controller_UpdateUnreachabilityConfig_Response data-text="Controller_UpdateUnreachabilityConfig_Response"}
 *Defined in [fuchsia.net.neighbor/neighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=149)*
@@ -394,9 +386,7 @@ and optionally watching for state changes.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### IdleEvent  {#IdleEvent data-text="IdleEvent"}
 *Defined in [fuchsia.net.neighbor/entry-iterator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl;l=63)*
@@ -406,9 +396,7 @@ items to yield.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### View_GetUnreachabilityConfig_Response  {#View_GetUnreachabilityConfig_Response data-text="View_GetUnreachabilityConfig_Response"}
 *Defined in [fuchsia.net.neighbor/neighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=76)*

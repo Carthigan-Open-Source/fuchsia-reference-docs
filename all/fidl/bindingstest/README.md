@@ -68,24 +68,18 @@
 
 
 #### Request {#Test1.EmptyResponse_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Test1.EmptyResponse_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### NoResponse {#Test1.NoResponse}
 
 
 
 #### Request {#Test1.NoResponse_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -110,9 +104,7 @@
 
 
 #### Request {#Test1.TooManyBytesInResponse_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Test1.TooManyBytesInResponse_Response}
@@ -130,9 +122,7 @@
 
 
 #### Request {#Test1.TooManyHandlesInResponse_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Test1.TooManyHandlesInResponse_Response}

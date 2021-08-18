@@ -52,9 +52,7 @@ command structure is returned in |vmo|.</p>
 
 
 #### Request {#GoldfishPipe.Create_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#GoldfishPipe.Create_Response}
@@ -117,9 +115,7 @@ command structure is returned in |vmo|.</p>
 
 
 #### Request {#GoldfishPipe.GetBti_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#GoldfishPipe.GetBti_Response}

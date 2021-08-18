@@ -40,9 +40,7 @@
 
 
 #### Response {#WorkSchedulerDispatchReporter.OnDoWorkCalled_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

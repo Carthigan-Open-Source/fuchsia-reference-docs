@@ -57,9 +57,7 @@ connection and resume advertising (for flow control).</li>
 
 
 #### Response {#AdvertisedPeripheral.OnConnected_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## AdvertisingHandle {#AdvertisingHandle}
 *Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=83)*
@@ -342,9 +340,7 @@ started.</li>
 
 
 #### Response {#Central.Scan_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### StartScan {#Central.StartScan}
 
@@ -384,9 +380,7 @@ should generally filter results by at least one of <code>filter.service_uuids</c
 <p><b>DEPRECATED </b></p>
 
 #### Request {#Central.StopScan_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -571,9 +565,7 @@ call to Watch().</li>
 
 
 #### Request {#ScanResultWatcher.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ScanResultWatcher.Watch_Response}
@@ -734,9 +726,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Peripheral_StartAdvertising_Response  {#Peripheral_StartAdvertising_Response data-text="Peripheral_StartAdvertising_Response"}
 *Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=171)*
@@ -744,9 +734,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### RemoteDevice  {#RemoteDevice data-text="RemoteDevice"}
 *Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl;l=53)*

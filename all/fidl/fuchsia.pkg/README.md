@@ -25,9 +25,7 @@ exhausted, responds with an empty vector and closes the connection.</p>
 
 
 #### Request {#BlobIdIterator.Next_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BlobIdIterator.Next_Response}
@@ -57,9 +55,7 @@ exhausted, responds with an empty vector and closes the connection.</p>
 
 
 #### Request {#BlobInfoIterator.Next_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BlobInfoIterator.Next_Response}
@@ -267,15 +263,11 @@ the ability to wait for the operation to be torn down.</p>
 
 
 #### Request {#NeededBlobs.Abort_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NeededBlobs.Abort_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### GetMissingBlobs {#NeededBlobs.GetMissingBlobs}
 
@@ -558,9 +550,7 @@ successfully cached.</li>
 
 
 #### Request {#PackageCache.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PackageCache.Sync_Response}
@@ -590,9 +580,7 @@ this returns an empty vector.</p>
 
 
 #### Request {#PackageIndexIterator.Next_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PackageIndexIterator.Next_Response}
@@ -740,9 +728,7 @@ is running.</p>
 
 
 #### Response {#PackageResolverAdmin.SetExperimentState_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## RepositoryIterator {#RepositoryIterator}
 *Defined in [fuchsia.pkg/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/repo.fidl;l=163)*
@@ -760,9 +746,7 @@ Will return an empty vector when there are no more repositories.</li>
 
 
 #### Request {#RepositoryIterator.Next_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RepositoryIterator.Next_Response}
@@ -991,15 +975,11 @@ retained packages.</p>
 
 
 #### Request {#RetainedPackages.Clear_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RetainedPackages.Clear_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Replace {#RetainedPackages.Replace}
 
@@ -1024,9 +1004,7 @@ retained.</li>
 
 
 #### Response {#RetainedPackages.Replace_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -1086,9 +1064,7 @@ artifact's length in bytes.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### LocalMirror_GetBlob_Response  {#LocalMirror_GetBlob_Response data-text="LocalMirror_GetBlob_Response"}
 *Defined in [fuchsia.pkg/local_mirror.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/local_mirror.fidl;l=40)*
@@ -1096,9 +1072,7 @@ artifact's length in bytes.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### LocalMirror_GetMetadata_Response  {#LocalMirror_GetMetadata_Response data-text="LocalMirror_GetMetadata_Response"}
 *Defined in [fuchsia.pkg/local_mirror.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/local_mirror.fidl;l=27)*
@@ -1106,9 +1080,7 @@ artifact's length in bytes.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### NeededBlobs_OpenBlob_Response  {#NeededBlobs_OpenBlob_Response data-text="NeededBlobs_OpenBlob_Response"}
 *Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=166)*
@@ -1152,9 +1124,7 @@ artifact's length in bytes.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### PackageCache_Open_Response  {#PackageCache_Open_Response data-text="PackageCache_Open_Response"}
 *Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=53)*
@@ -1162,9 +1132,7 @@ artifact's length in bytes.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### PackageCache_Sync_Response  {#PackageCache_Sync_Response data-text="PackageCache_Sync_Response"}
 *Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=67)*
@@ -1172,9 +1140,7 @@ artifact's length in bytes.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### PackageIndexEntry  {#PackageIndexEntry data-text="PackageIndexEntry"}
 *Defined in [fuchsia.pkg/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/common.fidl;l=32)*
@@ -1227,9 +1193,7 @@ artifact's length in bytes.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### PackageUrl  {#PackageUrl data-text="PackageUrl"}
 *Defined in [fuchsia.pkg/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/common.fidl;l=21)*
@@ -1257,9 +1221,7 @@ https://fuchsia.dev/fuchsia-src/concepts/packages/package_url#package_identity</
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### RepositoryManager_Add_Response  {#RepositoryManager_Add_Response data-text="RepositoryManager_Add_Response"}
 *Defined in [fuchsia.pkg/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/repo.fidl;l=23)*
@@ -1267,9 +1229,7 @@ https://fuchsia.dev/fuchsia-src/concepts/packages/package_url#package_identity</
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### RepositoryManager_RemoveMirror_Response  {#RepositoryManager_RemoveMirror_Response data-text="RepositoryManager_RemoveMirror_Response"}
 *Defined in [fuchsia.pkg/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/repo.fidl;l=66)*
@@ -1277,9 +1237,7 @@ https://fuchsia.dev/fuchsia-src/concepts/packages/package_url#package_identity</
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### RepositoryManager_Remove_Response  {#RepositoryManager_Remove_Response data-text="RepositoryManager_Remove_Response"}
 *Defined in [fuchsia.pkg/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/repo.fidl;l=38)*
@@ -1287,9 +1245,7 @@ https://fuchsia.dev/fuchsia-src/concepts/packages/package_url#package_identity</
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### RepositoryUrl  {#RepositoryUrl data-text="RepositoryUrl"}
 *Defined in [fuchsia.pkg/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/common.fidl;l=27)*

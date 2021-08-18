@@ -20,9 +20,7 @@
 
 
 #### Request {#Provider.GetBuildInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Provider.GetBuildInfo_Response}
@@ -43,9 +41,7 @@ much longer than the maximum FIDL message size.</p>
 
 
 #### Request {#Provider.GetSnapshotInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Provider.GetSnapshotInfo_Response}

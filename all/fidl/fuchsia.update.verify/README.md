@@ -102,9 +102,7 @@ If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> sho
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

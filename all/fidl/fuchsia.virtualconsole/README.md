@@ -46,9 +46,7 @@
 
 
 #### Request {#SessionManager.HasPrimaryConnected_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SessionManager.HasPrimaryConnected_Response}

@@ -357,9 +357,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### InvalidExtentHeaderMagic  {#InvalidExtentHeaderMagic data-text="InvalidExtentHeaderMagic"}
 *Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=51)*
@@ -549,9 +547,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

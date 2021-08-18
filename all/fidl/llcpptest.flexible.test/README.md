@@ -22,9 +22,7 @@ server) which contains more bytes than the current max message size.</p>
 
 
 #### Request {#ReceiveFlexibleEnvelope.GetUnknownTableMoreBytes_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ReceiveFlexibleEnvelope.GetUnknownTableMoreBytes_Response}
@@ -45,9 +43,7 @@ count.</p>
 
 
 #### Request {#ReceiveFlexibleEnvelope.GetUnknownTableMoreHandles_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ReceiveFlexibleEnvelope.GetUnknownTableMoreHandles_Response}
@@ -67,9 +63,7 @@ server) which contains more bytes than the current max message size.</p>
 
 
 #### Request {#ReceiveFlexibleEnvelope.GetUnknownXUnionMoreBytes_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ReceiveFlexibleEnvelope.GetUnknownXUnionMoreBytes_Response}
@@ -90,9 +84,7 @@ count.</p>
 
 
 #### Request {#ReceiveFlexibleEnvelope.GetUnknownXUnionMoreHandles_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ReceiveFlexibleEnvelope.GetUnknownXUnionMoreHandles_Response}
@@ -118,9 +110,7 @@ compile-time assertions.</p>
 
 
 #### Request {#ReceiveStrictEnvelope.GetBoundedXUnion_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ReceiveStrictEnvelope.GetBoundedXUnion_Response}
@@ -138,9 +128,7 @@ compile-time assertions.</p>
 
 
 #### Request {#ReceiveStrictEnvelope.GetUnboundedXUnion_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ReceiveStrictEnvelope.GetUnboundedXUnion_Response}

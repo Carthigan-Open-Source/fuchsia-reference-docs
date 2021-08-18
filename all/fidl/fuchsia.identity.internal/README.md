@@ -308,9 +308,7 @@ state.</p>
 
 
 #### Request {#AccountHandlerControl.FinalizeAccountTransfer_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AccountHandlerControl.FinalizeAccountTransfer_Response}
@@ -412,9 +410,7 @@ with this account on this device.</p>
 
 
 #### Request {#AccountHandlerControl.GetPublicKey_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AccountHandlerControl.GetPublicKey_Response}
@@ -435,9 +431,7 @@ with this account on this device.</p>
 
 
 #### Request {#AccountHandlerControl.LockAccount_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AccountHandlerControl.LockAccount_Response}
@@ -495,9 +489,7 @@ state.</p>
 
 
 #### Request {#AccountHandlerControl.Preload_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AccountHandlerControl.Preload_Response}
@@ -537,9 +529,7 @@ state.</p>
 
 
 #### Request {#AccountHandlerControl.PrepareForAccountTransfer_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AccountHandlerControl.PrepareForAccountTransfer_Response}
@@ -595,9 +585,7 @@ component if it hasn't already exited.</p>
 
 
 #### Request {#AccountHandlerControl.Terminate_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -613,9 +601,7 @@ necessary.</p>
 
 
 #### Request {#AccountHandlerControl.UnlockAccount_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AccountHandlerControl.UnlockAccount_Response}
@@ -638,9 +624,7 @@ necessary.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AccountHandlerContext_GetOauth_Response  {#AccountHandlerContext_GetOauth_Response data-text="AccountHandlerContext_GetOauth_Response"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=290)*
@@ -648,9 +632,7 @@ necessary.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AccountHandlerContext_GetOpenIdConnect_Response  {#AccountHandlerContext_GetOpenIdConnect_Response data-text="AccountHandlerContext_GetOpenIdConnect_Response"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=302)*
@@ -658,9 +640,7 @@ necessary.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AccountHandlerContext_GetStorageUnlockAuthMechanism_Response  {#AccountHandlerContext_GetStorageUnlockAuthMechanism_Response data-text="AccountHandlerContext_GetStorageUnlockAuthMechanism_Response"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=325)*
@@ -668,9 +648,7 @@ necessary.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AccountHandlerControl_CreateAccount_Response  {#AccountHandlerControl_CreateAccount_Response data-text="AccountHandlerControl_CreateAccount_Response"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=96)*
@@ -678,9 +656,7 @@ necessary.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AccountHandlerControl_EncryptAccountData_Response  {#AccountHandlerControl_EncryptAccountData_Response data-text="AccountHandlerControl_EncryptAccountData_Response"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=194)*
@@ -706,9 +682,7 @@ necessary.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AccountHandlerControl_GetAccount_Response  {#AccountHandlerControl_GetAccount_Response data-text="AccountHandlerControl_GetAccount_Response"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=230)*
@@ -716,9 +690,7 @@ necessary.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AccountHandlerControl_GetGlobalIdHash_Response  {#AccountHandlerControl_GetGlobalIdHash_Response data-text="AccountHandlerControl_GetGlobalIdHash_Response"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=264)*
@@ -762,9 +734,7 @@ necessary.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AccountHandlerControl_PerformAccountTransfer_Response  {#AccountHandlerControl_PerformAccountTransfer_Response data-text="AccountHandlerControl_PerformAccountTransfer_Response"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=164)*
@@ -772,9 +742,7 @@ necessary.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AccountHandlerControl_Preload_Response  {#AccountHandlerControl_Preload_Response data-text="AccountHandlerControl_Preload_Response"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=104)*
@@ -782,9 +750,7 @@ necessary.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AccountHandlerControl_PrepareForAccountTransfer_Response  {#AccountHandlerControl_PrepareForAccountTransfer_Response data-text="AccountHandlerControl_PrepareForAccountTransfer_Response"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=143)*
@@ -792,9 +758,7 @@ necessary.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AccountHandlerControl_RemoveAccount_Response  {#AccountHandlerControl_RemoveAccount_Response data-text="AccountHandlerControl_RemoveAccount_Response"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=211)*
@@ -802,9 +766,7 @@ necessary.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AccountHandlerControl_UnlockAccount_Response  {#AccountHandlerControl_UnlockAccount_Response data-text="AccountHandlerControl_UnlockAccount_Response"}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_handler.fidl;l=112)*
@@ -812,9 +774,7 @@ necessary.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

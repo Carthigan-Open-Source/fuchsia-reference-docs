@@ -69,9 +69,7 @@ before this one.</p>
 
 
 #### Request {#EditTransaction.Commit_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#EditTransaction.Commit_Response}
@@ -113,9 +111,7 @@ statically configured rules.</p>
 
 
 #### Request {#EditTransaction.ResetAll_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -260,9 +256,7 @@ vector and then close the channel when there are no more rules.</li>
 
 
 #### Request {#RuleIterator.Next_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RuleIterator.Next_Response}
@@ -285,9 +279,7 @@ vector and then close the channel when there are no more rules.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### EditTransaction_Commit_Response  {#EditTransaction_Commit_Response data-text="EditTransaction_Commit_Response"}
 *Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=166)*
@@ -295,9 +287,7 @@ vector and then close the channel when there are no more rules.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Engine_TestApply_Response  {#Engine_TestApply_Response data-text="Engine_TestApply_Response"}
 *Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=126)*

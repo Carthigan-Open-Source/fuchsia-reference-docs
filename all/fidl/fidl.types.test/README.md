@@ -34,9 +34,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### MoveOnlyStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MoveOnlyStruct data-text="MoveOnlyStruct"}
 *Defined in [fidl.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/system/ulib/fidl-async-2/test/types.test.fidl;l=14)*

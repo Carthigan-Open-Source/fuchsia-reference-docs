@@ -29,9 +29,7 @@ only returns when there's an update to report.</p>
 
 
 #### Request {#CredentialsProducer.GetUpdatedCredentials_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CredentialsProducer.GetUpdatedCredentials_Response}

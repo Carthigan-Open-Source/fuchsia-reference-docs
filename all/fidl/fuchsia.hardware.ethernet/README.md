@@ -111,9 +111,7 @@ and request / response message bits.</p>
 
 
 #### Request {#Device.ConfigMulticastTestFilter_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.ConfigMulticastTestFilter_Response}
@@ -131,9 +129,7 @@ and request / response message bits.</p>
 
 
 #### Request {#Device.DumpRegisters_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.DumpRegisters_Response}
@@ -152,9 +148,7 @@ and request / response message bits.</p>
 
 
 #### Request {#Device.GetFifos_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetFifos_Response}
@@ -178,9 +172,7 @@ and request / response message bits.</p>
 
 
 #### Request {#Device.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetInfo_Response}
@@ -201,9 +193,7 @@ When these are read, the signal is deasserted.</p>
 
 
 #### Request {#Device.GetStatus_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetStatus_Response}
@@ -223,9 +213,7 @@ as well as the packets we're receiving.</p>
 
 
 #### Request {#Device.ListenStart_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.ListenStart_Response}
@@ -244,15 +232,11 @@ as well as the packets we're receiving.</p>
 
 
 #### Request {#Device.ListenStop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.ListenStop_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SetClientName {#Device.SetClientName}
 
@@ -338,9 +322,7 @@ obtained and an io buffer vmo has been registered.</p>
 
 
 #### Request {#Device.Start_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.Start_Response}
@@ -359,15 +341,11 @@ obtained and an io buffer vmo has been registered.</p>
 
 
 #### Request {#Device.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.Stop_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## EthernetIfc {#EthernetIfc}
 *Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=57)*
@@ -395,9 +373,7 @@ obtained and an io buffer vmo has been registered.</p>
 
 
 #### Response {#EthernetIfc.Recv_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Status {#EthernetIfc.Status}
 
@@ -416,9 +392,7 @@ obtained and an io buffer vmo has been registered.</p>
 
 
 #### Response {#EthernetIfc.Status_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## EthernetImpl {#EthernetImpl}
 *Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=105)*
@@ -437,9 +411,7 @@ The caller takes ownership of the BTI handle.</p>
 
 
 #### Request {#EthernetImpl.GetBti_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#EthernetImpl.GetBti_Response}
@@ -606,15 +578,11 @@ Safe to call if the ethermac is already stopped.</p>
 
 
 #### Request {#EthernetImpl.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#EthernetImpl.Stop_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

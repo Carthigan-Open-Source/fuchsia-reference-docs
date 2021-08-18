@@ -20,9 +20,7 @@
 
 
 #### Response {#DangerousEvents.And_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Assert {#DangerousEvents.Assert}
 
@@ -31,9 +29,7 @@
 
 
 #### Response {#DangerousEvents.Assert_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### AtomicNoexcept {#DangerousEvents.AtomicNoexcept}
 
@@ -42,9 +38,7 @@
 
 
 #### Response {#DangerousEvents.AtomicNoexcept_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Bitand {#DangerousEvents.Bitand}
 
@@ -53,9 +47,7 @@
 
 
 #### Response {#DangerousEvents.Bitand_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Byte {#DangerousEvents.Byte}
 
@@ -64,9 +56,7 @@
 
 
 #### Response {#DangerousEvents.Byte_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Chan {#DangerousEvents.Chan}
 
@@ -75,9 +65,7 @@
 
 
 #### Response {#DangerousEvents.Chan_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Class {#DangerousEvents.Class}
 
@@ -86,9 +74,7 @@
 
 
 #### Response {#DangerousEvents.Class_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### CoYield {#DangerousEvents.CoYield}
 
@@ -97,9 +83,7 @@
 
 
 #### Response {#DangerousEvents.CoYield_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Const {#DangerousEvents.Const}
 
@@ -108,9 +92,7 @@
 
 
 #### Response {#DangerousEvents.Const_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Controller {#DangerousEvents.Controller}
 
@@ -119,9 +101,7 @@
 
 
 #### Response {#DangerousEvents.Controller_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Decodable {#DangerousEvents.Decodable}
 
@@ -130,9 +110,7 @@
 
 
 #### Response {#DangerousEvents.Decodable_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Deferred {#DangerousEvents.Deferred}
 
@@ -141,9 +119,7 @@
 
 
 #### Response {#DangerousEvents.Deferred_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Dynamic {#DangerousEvents.Dynamic}
 
@@ -152,9 +128,7 @@
 
 
 #### Response {#DangerousEvents.Dynamic_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Encoder {#DangerousEvents.Encoder}
 
@@ -163,9 +137,7 @@
 
 
 #### Response {#DangerousEvents.Encoder_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Err {#DangerousEvents.Err}
 
@@ -174,9 +146,7 @@
 
 
 #### Response {#DangerousEvents.Err_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Extern {#DangerousEvents.Extern}
 
@@ -185,9 +155,7 @@
 
 
 #### Response {#DangerousEvents.Extern_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Fidl {#DangerousEvents.Fidl}
 
@@ -196,9 +164,7 @@
 
 
 #### Response {#DangerousEvents.Fidl_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Float {#DangerousEvents.Float}
 
@@ -207,9 +173,7 @@
 
 
 #### Response {#DangerousEvents.Float_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Friend {#DangerousEvents.Friend}
 
@@ -218,9 +182,7 @@
 
 
 #### Response {#DangerousEvents.Friend_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Get {#DangerousEvents.Get}
 
@@ -229,9 +191,7 @@
 
 
 #### Response {#DangerousEvents.Get_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### HashCode {#DangerousEvents.HashCode}
 
@@ -240,9 +200,7 @@
 
 
 #### Response {#DangerousEvents.HashCode_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Import {#DangerousEvents.Import}
 
@@ -251,9 +209,7 @@
 
 
 #### Response {#DangerousEvents.Import_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Int {#DangerousEvents.Int}
 
@@ -262,9 +218,7 @@
 
 
 #### Response {#DangerousEvents.Int_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Int8 {#DangerousEvents.Int8}
 
@@ -273,9 +227,7 @@
 
 
 #### Response {#DangerousEvents.Int8_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Let {#DangerousEvents.Let}
 
@@ -284,9 +236,7 @@
 
 
 #### Response {#DangerousEvents.Let_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Long {#DangerousEvents.Long}
 
@@ -295,9 +245,7 @@
 
 
 #### Response {#DangerousEvents.Long_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Match {#DangerousEvents.Match}
 
@@ -306,9 +254,7 @@
 
 
 #### Response {#DangerousEvents.Match_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Move {#DangerousEvents.Move}
 
@@ -317,9 +263,7 @@
 
 
 #### Response {#DangerousEvents.Move_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Never {#DangerousEvents.Never}
 
@@ -328,9 +272,7 @@
 
 
 #### Response {#DangerousEvents.Never_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### None {#DangerousEvents.None}
 
@@ -339,9 +281,7 @@
 
 
 #### Response {#DangerousEvents.None_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Nullptr {#DangerousEvents.Nullptr}
 
@@ -350,9 +290,7 @@
 
 
 #### Response {#DangerousEvents.Nullptr_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Offsetof {#DangerousEvents.Offsetof}
 
@@ -361,9 +299,7 @@
 
 
 #### Response {#DangerousEvents.Offsetof_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Option {#DangerousEvents.Option}
 
@@ -372,9 +308,7 @@
 
 
 #### Response {#DangerousEvents.Option_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Package {#DangerousEvents.Package}
 
@@ -383,9 +317,7 @@
 
 
 #### Response {#DangerousEvents.Package_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Proc {#DangerousEvents.Proc}
 
@@ -394,9 +326,7 @@
 
 
 #### Response {#DangerousEvents.Proc_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Public {#DangerousEvents.Public}
 
@@ -405,9 +335,7 @@
 
 
 #### Response {#DangerousEvents.Public_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Register {#DangerousEvents.Register}
 
@@ -416,9 +344,7 @@
 
 
 #### Response {#DangerousEvents.Register_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Rethrow {#DangerousEvents.Rethrow}
 
@@ -427,9 +353,7 @@
 
 
 #### Response {#DangerousEvents.Rethrow_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### RuntimeType {#DangerousEvents.RuntimeType}
 
@@ -438,9 +362,7 @@
 
 
 #### Response {#DangerousEvents.RuntimeType_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Set {#DangerousEvents.Set}
 
@@ -449,9 +371,7 @@
 
 
 #### Response {#DangerousEvents.Set_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Sizeof {#DangerousEvents.Sizeof}
 
@@ -460,9 +380,7 @@
 
 
 #### Response {#DangerousEvents.Sizeof_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### StaticCast {#DangerousEvents.StaticCast}
 
@@ -471,9 +389,7 @@
 
 
 #### Response {#DangerousEvents.StaticCast_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Stub {#DangerousEvents.Stub}
 
@@ -482,9 +398,7 @@
 
 
 #### Response {#DangerousEvents.Stub_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Template {#DangerousEvents.Template}
 
@@ -493,9 +407,7 @@
 
 
 #### Response {#DangerousEvents.Template_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### ToString {#DangerousEvents.ToString}
 
@@ -504,9 +416,7 @@
 
 
 #### Response {#DangerousEvents.ToString_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Typedef {#DangerousEvents.Typedef}
 
@@ -515,9 +425,7 @@
 
 
 #### Response {#DangerousEvents.Typedef_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Uint16 {#DangerousEvents.Uint16}
 
@@ -526,9 +434,7 @@
 
 
 #### Response {#DangerousEvents.Uint16_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Union {#DangerousEvents.Union}
 
@@ -537,9 +443,7 @@
 
 
 #### Response {#DangerousEvents.Union_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Unsafe {#DangerousEvents.Unsafe}
 
@@ -548,9 +452,7 @@
 
 
 #### Response {#DangerousEvents.Unsafe_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Using {#DangerousEvents.Using}
 
@@ -559,9 +461,7 @@
 
 
 #### Response {#DangerousEvents.Using_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### ValuesMap {#DangerousEvents.ValuesMap}
 
@@ -570,9 +470,7 @@
 
 
 #### Response {#DangerousEvents.ValuesMap_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Void {#DangerousEvents.Void}
 
@@ -581,9 +479,7 @@
 
 
 #### Response {#DangerousEvents.Void_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Which {#DangerousEvents.Which}
 
@@ -592,9 +488,7 @@
 
 
 #### Response {#DangerousEvents.Which_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### XorEq {#DangerousEvents.XorEq}
 
@@ -603,9 +497,7 @@
 
 
 #### Response {#DangerousEvents.XorEq_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

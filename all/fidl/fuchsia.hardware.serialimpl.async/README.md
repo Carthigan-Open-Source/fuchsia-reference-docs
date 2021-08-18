@@ -19,15 +19,11 @@
 
 
 #### Request {#SerialImplAsync.CancelAll_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SerialImplAsync.CancelAll_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Config {#SerialImplAsync.Config}
 
@@ -90,9 +86,7 @@
 
 
 #### Request {#SerialImplAsync.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SerialImplAsync.GetInfo_Response}
@@ -120,9 +114,7 @@ ZX_ERR_NOT_SUPPORTED will be returned if a read is already pending.</p>
 
 
 #### Request {#SerialImplAsync.ReadAsync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SerialImplAsync.ReadAsync_Response}

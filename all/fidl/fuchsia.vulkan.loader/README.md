@@ -94,9 +94,7 @@ success, a null handle on failure.</p>
 
 
 #### Request {#Loader.GetSupportedFeatures_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Loader.GetSupportedFeatures_Response}

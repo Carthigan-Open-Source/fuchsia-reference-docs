@@ -22,9 +22,7 @@ available at the end of the structure for the use of the driver.</p>
 
 
 #### Request {#Block.Query_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Block.Query_Response}
@@ -127,9 +125,7 @@ however, the client will have no guarantee that the next invocation of
 
 
 #### Request {#Block.CloseFifo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Block.CloseFifo_Response}
@@ -148,9 +144,7 @@ however, the client will have no guarantee that the next invocation of
 
 
 #### Request {#Block.GetFifo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Block.GetFifo_Response}
@@ -174,9 +168,7 @@ however, the client will have no guarantee that the next invocation of
 
 
 #### Request {#Block.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Block.GetInfo_Response}
@@ -234,9 +226,7 @@ this is going to move into the device FIDL API.</p>
 
 
 #### Request {#Block.RebindDevice_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Block.RebindDevice_Response}
@@ -263,9 +253,7 @@ available at the end of the structure for the use of the driver.</p>
 
 
 #### Request {#BlockImpl.Query_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BlockImpl.Query_Response}
@@ -328,9 +316,7 @@ before the queue() method returns.</p>
 
 
 #### Request {#Ftl.Format_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Ftl.Format_Response}
@@ -352,9 +338,7 @@ before the queue() method returns.</p>
 
 
 #### Request {#Ftl.GetVmo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Ftl.GetVmo_Response}
@@ -382,9 +366,7 @@ before the queue() method returns.</p>
 
 
 #### Request {#InspectVmoProvider.GetVmo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#InspectVmoProvider.GetVmo_Response}

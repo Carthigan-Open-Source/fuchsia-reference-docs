@@ -20,9 +20,7 @@
 
 
 #### Request {#ControllerExt.Connect_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -32,9 +30,7 @@
 
 
 #### Request {#ControllerExt.Disconnect_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -46,9 +42,7 @@ the negoitated version of AVRCP.</p>
 
 
 #### Request {#ControllerExt.GetEventsSupported_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ControllerExt.GetEventsSupported_Response}
@@ -67,9 +61,7 @@ the negoitated version of AVRCP.</p>
 
 
 #### Request {#ControllerExt.IsConnected_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ControllerExt.IsConnected_Response}
@@ -203,9 +195,7 @@ controller clients interacting with the same remote peer while using the test co
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

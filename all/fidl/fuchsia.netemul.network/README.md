@@ -43,9 +43,7 @@ The fulfilled requests's protocol is defined by the <code>Endpoint</code>'s <cod
 
 
 #### Request {#Endpoint.GetConfig_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Endpoint.GetConfig_Response}
@@ -65,9 +63,7 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
 
 
 #### Request {#Endpoint.GetDevice_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Endpoint.GetDevice_Response}
@@ -86,9 +82,7 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
 
 
 #### Request {#Endpoint.GetName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Endpoint.GetName_Response}
@@ -135,9 +129,7 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
 
 
 #### Response {#Endpoint.SetLinkUp_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## EndpointManager {#EndpointManager}
 *Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=88)*
@@ -213,9 +205,7 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
 
 
 #### Request {#EndpointManager.ListEndpoints_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#EndpointManager.ListEndpoints_Response}
@@ -245,9 +235,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 
 #### Request {#FakeEndpoint.Read_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#FakeEndpoint.Read_Response}
@@ -282,9 +270,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 
 #### Response {#FakeEndpoint.Write_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Network {#Network}
 *Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=130)*
@@ -341,9 +327,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 
 #### Request {#Network.GetConfig_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Network.GetConfig_Response}
@@ -362,9 +346,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 
 #### Request {#Network.GetName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Network.GetName_Response}
@@ -575,9 +557,7 @@ the created networks and endpoints.</p>
 
 
 #### Request {#NetworkManager.ListNetworks_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkManager.ListNetworks_Response}

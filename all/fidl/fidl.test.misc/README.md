@@ -48,9 +48,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### EmptyStructSandwich  {#EmptyStructSandwich data-text="EmptyStructSandwich"}
 *Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=44)*

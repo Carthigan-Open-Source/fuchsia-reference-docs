@@ -255,9 +255,7 @@ The light groups are addressed using &quot;group_id&quot; parameter in the calls
 
 
 #### Request {#Light.GetNumLightGroups_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Light.GetNumLightGroups_Response}
@@ -279,9 +277,7 @@ The multiple lights are addressed using &quot;index&quot; parameter in the calls
 
 
 #### Request {#Light.GetNumLights_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Light.GetNumLights_Response}
@@ -719,9 +715,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Light_SetGroupBrightnessValue_Response  {#Light_SetGroupBrightnessValue_Response data-text="Light_SetGroupBrightnessValue_Response"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=179)*
@@ -729,9 +723,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Light_SetGroupRgbValue_Response  {#Light_SetGroupRgbValue_Response data-text="Light_SetGroupRgbValue_Response"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=200)*
@@ -739,9 +731,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Light_SetGroupSimpleValue_Response  {#Light_SetGroupSimpleValue_Response data-text="Light_SetGroupSimpleValue_Response"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=156)*
@@ -749,9 +739,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Light_SetRgbValue_Response  {#Light_SetRgbValue_Response data-text="Light_SetRgbValue_Response"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=125)*
@@ -759,9 +747,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Light_SetSimpleValue_Response  {#Light_SetSimpleValue_Response data-text="Light_SetSimpleValue_Response"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=85)*
@@ -769,9 +755,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Rgb  {#Rgb data-text="Rgb"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=18)*

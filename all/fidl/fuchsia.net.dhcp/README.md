@@ -25,9 +25,7 @@ value in case new errors are returned in the future.</p>
 
 
 #### Request {#Client.Start_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Client.Start_Response}
@@ -49,9 +47,7 @@ value in case new errors are returned in the future.</p>
 
 
 #### Request {#Client.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Client.Stop_Response}
@@ -82,9 +78,7 @@ which a Server can notify a client that its lease has been cleared.</p>
 
 
 #### Request {#Server.ClearLeases_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Server.ClearLeases_Response}
@@ -173,9 +167,7 @@ which a Server can notify a client that its lease has been cleared.</p>
 
 
 #### Request {#Server.IsServing_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Server.IsServing_Response}
@@ -205,9 +197,7 @@ octet code and 256 is the maximum number of such codes.</li>
 
 
 #### Request {#Server.ListOptions_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Server.ListOptions_Response}
@@ -237,9 +227,7 @@ ListOptions.</li>
 
 
 #### Request {#Server.ListParameters_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Server.ListParameters_Response}
@@ -262,9 +250,7 @@ take effect immediately.</p>
 
 
 #### Request {#Server.ResetOptions_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Server.ResetOptions_Response}
@@ -291,9 +277,7 @@ parameter values take effect.</p>
 
 
 #### Request {#Server.ResetParameters_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Server.ResetParameters_Response}
@@ -388,9 +372,7 @@ already serving, <code>StartServing</code> is a no-op.</p>
 
 
 #### Request {#Server.StartServing_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Server.StartServing_Response}
@@ -413,15 +395,11 @@ server is stopped.</p>
 
 
 #### Request {#Server.StopServing_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Server.StopServing_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -433,9 +411,7 @@ server is stopped.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Client_Stop_Response  {#Client_Stop_Response data-text="Client_Stop_Response"}
 *Defined in [fuchsia.net.dhcp/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/client.fidl;l=27)*
@@ -443,9 +419,7 @@ server is stopped.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Server_ClearLeases_Response  {#Server_ClearLeases_Response data-text="Server_ClearLeases_Response"}
 *Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=222)*
@@ -453,9 +427,7 @@ server is stopped.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Server_GetOption_Response  {#Server_GetOption_Response data-text="Server_GetOption_Response"}
 *Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=133)*
@@ -535,9 +507,7 @@ server is stopped.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Server_ResetParameters_Response  {#Server_ResetParameters_Response data-text="Server_ResetParameters_Response"}
 *Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=214)*
@@ -545,9 +515,7 @@ server is stopped.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Server_SetOption_Response  {#Server_SetOption_Response data-text="Server_SetOption_Response"}
 *Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=156)*
@@ -555,9 +523,7 @@ server is stopped.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Server_SetParameter_Response  {#Server_SetParameter_Response data-text="Server_SetParameter_Response"}
 *Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=171)*
@@ -565,9 +531,7 @@ server is stopped.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Server_StartServing_Response  {#Server_StartServing_Response data-text="Server_StartServing_Response"}
 *Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=109)*
@@ -575,9 +539,7 @@ server is stopped.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

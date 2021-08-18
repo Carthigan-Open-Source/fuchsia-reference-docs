@@ -29,9 +29,7 @@
 
 
 #### Response {#InOutProtocol.DoSomeDefaultThing_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### DoSomeOtherThing {#InOutProtocol.DoSomeOtherThing}
 
@@ -49,9 +47,7 @@
 
 
 #### Response {#InOutProtocol.DoSomeOtherThing_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### DoSomething {#InOutProtocol.DoSomething}
 
@@ -69,9 +65,7 @@
 
 
 #### Response {#InOutProtocol.DoSomething_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

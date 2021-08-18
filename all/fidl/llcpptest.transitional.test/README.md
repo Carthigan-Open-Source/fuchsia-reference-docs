@@ -20,9 +20,7 @@ Only the non-transitional method should need to be implemented.</p>
 
 
 #### Request {#TransitionMethods.ImplementedMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TransitionMethods.ImplementedMethod_Response}
@@ -40,9 +38,7 @@ Only the non-transitional method should need to be implemented.</p>
 
 
 #### Request {#TransitionMethods.UnimplementedMethod_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TransitionMethods.UnimplementedMethod_Response}

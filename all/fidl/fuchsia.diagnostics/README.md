@@ -98,9 +98,7 @@ FormattedDataHierarchies.</li>
 
 
 #### Request {#BatchIterator.GetNext_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BatchIterator.GetNext_Response}

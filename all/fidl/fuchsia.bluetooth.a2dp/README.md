@@ -41,9 +41,7 @@ the channel.</p>
 
 
 #### Response {#AudioMode.SetRole_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

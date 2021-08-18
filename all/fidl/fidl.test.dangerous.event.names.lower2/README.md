@@ -20,9 +20,7 @@
 
 
 #### Response {#DangerousEvents.alignas_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### as {#DangerousEvents.as}
 
@@ -31,9 +29,7 @@
 
 
 #### Response {#DangerousEvents.as_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### atomic_cancel {#DangerousEvents.atomic_cancel}
 
@@ -42,9 +38,7 @@
 
 
 #### Response {#DangerousEvents.atomic_cancel_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### await {#DangerousEvents.await}
 
@@ -53,9 +47,7 @@
 
 
 #### Response {#DangerousEvents.await_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### bool {#DangerousEvents.bool}
 
@@ -64,9 +56,7 @@
 
 
 #### Response {#DangerousEvents.bool_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### case {#DangerousEvents.case}
 
@@ -75,9 +65,7 @@
 
 
 #### Response {#DangerousEvents.case_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### char16_t {#DangerousEvents.char16_t}
 
@@ -86,9 +74,7 @@
 
 
 #### Response {#DangerousEvents.char16_t_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### co_await {#DangerousEvents.co_await}
 
@@ -97,9 +83,7 @@
 
 
 #### Response {#DangerousEvents.co_await_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### compl {#DangerousEvents.compl}
 
@@ -108,9 +92,7 @@
 
 
 #### Response {#DangerousEvents.compl_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### constexpr {#DangerousEvents.constexpr}
 
@@ -119,9 +101,7 @@
 
 
 #### Response {#DangerousEvents.constexpr_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### crate {#DangerousEvents.crate}
 
@@ -130,9 +110,7 @@
 
 
 #### Response {#DangerousEvents.crate_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### default {#DangerousEvents.default}
 
@@ -141,9 +119,7 @@
 
 
 #### Response {#DangerousEvents.default_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### do {#DangerousEvents.do}
 
@@ -152,9 +128,7 @@
 
 
 #### Response {#DangerousEvents.do_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### else {#DangerousEvents.else}
 
@@ -163,9 +137,7 @@
 
 
 #### Response {#DangerousEvents.else_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### enum {#DangerousEvents.enum}
 
@@ -174,9 +146,7 @@
 
 
 #### Response {#DangerousEvents.enum_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### export {#DangerousEvents.export}
 
@@ -185,9 +155,7 @@
 
 
 #### Response {#DangerousEvents.export_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### factory {#DangerousEvents.factory}
 
@@ -196,9 +164,7 @@
 
 
 #### Response {#DangerousEvents.factory_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### final {#DangerousEvents.final}
 
@@ -207,9 +173,7 @@
 
 
 #### Response {#DangerousEvents.final_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### for {#DangerousEvents.for}
 
@@ -218,9 +182,7 @@
 
 
 #### Response {#DangerousEvents.for_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### future {#DangerousEvents.future}
 
@@ -229,9 +191,7 @@
 
 
 #### Response {#DangerousEvents.future_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### goto {#DangerousEvents.goto}
 
@@ -240,9 +200,7 @@
 
 
 #### Response {#DangerousEvents.goto_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### impl {#DangerousEvents.impl}
 
@@ -251,9 +209,7 @@
 
 
 #### Response {#DangerousEvents.impl_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### index {#DangerousEvents.index}
 
@@ -262,9 +218,7 @@
 
 
 #### Response {#DangerousEvents.index_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### int32 {#DangerousEvents.int32}
 
@@ -273,9 +227,7 @@
 
 
 #### Response {#DangerousEvents.int32_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### internal_tag {#DangerousEvents.internal_tag}
 
@@ -284,9 +236,7 @@
 
 
 #### Response {#DangerousEvents.internal_tag_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### library {#DangerousEvents.library}
 
@@ -295,9 +245,7 @@
 
 
 #### Response {#DangerousEvents.library_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### macro {#DangerousEvents.macro}
 
@@ -306,9 +254,7 @@
 
 
 #### Response {#DangerousEvents.macro_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### mod {#DangerousEvents.mod}
 
@@ -317,9 +263,7 @@
 
 
 #### Response {#DangerousEvents.mod_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### mutable {#DangerousEvents.mutable}
 
@@ -328,9 +272,7 @@
 
 
 #### Response {#DangerousEvents.mutable_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### no_such_method {#DangerousEvents.no_such_method}
 
@@ -339,9 +281,7 @@
 
 
 #### Response {#DangerousEvents.no_such_method_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### not_eq {#DangerousEvents.not_eq}
 
@@ -350,9 +290,7 @@
 
 
 #### Response {#DangerousEvents.not_eq_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### object {#DangerousEvents.object}
 
@@ -361,9 +299,7 @@
 
 
 #### Response {#DangerousEvents.object_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### on_open {#DangerousEvents.on_open}
 
@@ -372,9 +308,7 @@
 
 
 #### Response {#DangerousEvents.on_open_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### or_eq {#DangerousEvents.or_eq}
 
@@ -383,9 +317,7 @@
 
 
 #### Response {#DangerousEvents.or_eq_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### priv {#DangerousEvents.priv}
 
@@ -394,9 +326,7 @@
 
 
 #### Response {#DangerousEvents.priv_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### proxy {#DangerousEvents.proxy}
 
@@ -405,9 +335,7 @@
 
 
 #### Response {#DangerousEvents.proxy_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### range {#DangerousEvents.range}
 
@@ -416,9 +344,7 @@
 
 
 #### Response {#DangerousEvents.range_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### requires {#DangerousEvents.requires}
 
@@ -427,9 +353,7 @@
 
 
 #### Response {#DangerousEvents.requires_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### rhs {#DangerousEvents.rhs}
 
@@ -438,9 +362,7 @@
 
 
 #### Response {#DangerousEvents.rhs_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### self {#DangerousEvents.self}
 
@@ -449,9 +371,7 @@
 
 
 #### Response {#DangerousEvents.self_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### short {#DangerousEvents.short}
 
@@ -460,9 +380,7 @@
 
 
 #### Response {#DangerousEvents.short_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### static {#DangerousEvents.static}
 
@@ -471,9 +389,7 @@
 
 
 #### Response {#DangerousEvents.static_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### string {#DangerousEvents.string}
 
@@ -482,9 +398,7 @@
 
 
 #### Response {#DangerousEvents.string_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### switch {#DangerousEvents.switch}
 
@@ -493,9 +407,7 @@
 
 
 #### Response {#DangerousEvents.switch_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### thread_local {#DangerousEvents.thread_local}
 
@@ -504,9 +416,7 @@
 
 
 #### Response {#DangerousEvents.thread_local_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### try {#DangerousEvents.try}
 
@@ -515,9 +425,7 @@
 
 
 #### Response {#DangerousEvents.try_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### typename {#DangerousEvents.typename}
 
@@ -526,9 +434,7 @@
 
 
 #### Response {#DangerousEvents.typename_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### uint64 {#DangerousEvents.uint64}
 
@@ -537,9 +443,7 @@
 
 
 #### Response {#DangerousEvents.uint64_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### unknown_bytes {#DangerousEvents.unknown_bytes}
 
@@ -548,9 +452,7 @@
 
 
 #### Response {#DangerousEvents.unknown_bytes_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### unsized {#DangerousEvents.unsized}
 
@@ -559,9 +461,7 @@
 
 
 #### Response {#DangerousEvents.unsized_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### value_of {#DangerousEvents.value_of}
 
@@ -570,9 +470,7 @@
 
 
 #### Response {#DangerousEvents.value_of_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### vec {#DangerousEvents.vec}
 
@@ -581,9 +479,7 @@
 
 
 #### Response {#DangerousEvents.vec_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### wchar_t {#DangerousEvents.wchar_t}
 
@@ -592,9 +488,7 @@
 
 
 #### Response {#DangerousEvents.wchar_t_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### with {#DangerousEvents.with}
 
@@ -603,9 +497,7 @@
 
 
 #### Response {#DangerousEvents.with_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### yield {#DangerousEvents.yield}
 
@@ -614,9 +506,7 @@
 
 
 #### Response {#DangerousEvents.yield_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

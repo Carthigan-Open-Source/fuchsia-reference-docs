@@ -96,9 +96,7 @@ number of <code>TextInputState</code> changes.</p>
 
 
 #### Request {#ReadableTextField.WatchState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ReadableTextField.WatchState_Response}
@@ -189,9 +187,7 @@ number of <code>TextInputState</code> changes.</p>
 
 
 #### Request {#TextField.WatchState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TextField.WatchState_Response}
@@ -225,9 +221,7 @@ keep track of a separate transaction list for each client.</p>
 
 
 #### Request {#TextFieldLegacy.AbortEdit_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -256,9 +250,7 @@ though AbortEdit() was called.</p>
 
 
 #### Request {#TextFieldLegacy.ClearComposition_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -268,9 +260,7 @@ though AbortEdit() was called.</p>
 
 
 #### Request {#TextFieldLegacy.ClearDeadKeyHighlight_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -282,9 +272,7 @@ runs all edit commands queued in this transaction. If not, returns
 
 
 #### Request {#TextFieldLegacy.CommitEdit_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TextFieldLegacy.CommitEdit_Response}
@@ -534,9 +522,7 @@ When the text field loses focus, the <code>TextField</code> handle will be close
 
 
 #### Request {#TextInputContext.WatchFocusedTextField_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TextInputContext.WatchFocusedTextField_Response}
@@ -565,9 +551,7 @@ the onscreen keyboard.</p>
 
 
 #### Request {#TextInputContextLegacy.HideKeyboard_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

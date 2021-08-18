@@ -23,9 +23,7 @@ equal to 0 in order to determine how large the |bad_blocks| is.</p>
 
 
 #### Request {#BadBlock.GetBadBlockList_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BadBlock.GetBadBlockList_Response}

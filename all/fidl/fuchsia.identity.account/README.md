@@ -65,9 +65,7 @@ the accounts on a single device.</p>
 
 
 #### Request {#Account.GetAccountName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Account.GetAccountName_Response}
@@ -86,9 +84,7 @@ the accounts on a single device.</p>
 
 
 #### Request {#Account.GetAuthMechanismEnrollments_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Account.GetAuthMechanismEnrollments_Response}
@@ -197,9 +193,7 @@ the default persona for the account.</p>
 
 
 #### Request {#Account.GetLifetime_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Account.GetLifetime_Response}
@@ -253,9 +247,7 @@ NOTE: Currently all Fuchsia accounts have exactly one persona.</p>
 
 
 #### Request {#Account.GetPersonaIds_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Account.GetPersonaIds_Response}
@@ -277,9 +269,7 @@ available, provided such an account exists.</p>
 
 
 #### Request {#Account.GetRecoveryAccount_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Account.GetRecoveryAccount_Response}
@@ -300,9 +290,7 @@ enabled for the account, a FailedPrecondition error is returned.</p>
 
 
 #### Request {#Account.Lock_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Account.Lock_Response}
@@ -453,9 +441,7 @@ set when creating the AccountListener.</p>
 
 
 #### Response {#AccountListener.OnAccountAdded_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnAccountRemoved {#AccountListener.OnAccountRemoved}
 
@@ -476,9 +462,7 @@ set when creating the AccountListener.</p>
 
 
 #### Response {#AccountListener.OnAccountRemoved_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnAuthStateChanged {#AccountListener.OnAuthStateChanged}
 
@@ -498,9 +482,7 @@ account changes.</p>
 
 
 #### Response {#AccountListener.OnAuthStateChanged_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnInitialize {#AccountListener.OnInitialize}
 
@@ -525,9 +507,7 @@ empty.</p>
 
 
 #### Response {#AccountListener.OnInitialize_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## AccountManager {#AccountManager}
 *Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=16)*
@@ -619,9 +599,7 @@ account given the provided scenario.</p>
 
 
 #### Request {#AccountManager.GetAccountIds_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AccountManager.GetAccountIds_Response}
@@ -640,9 +618,7 @@ account given the provided scenario.</p>
 
 
 #### Request {#AccountManager.GetAuthenticationMechanisms_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AccountManager.GetAuthenticationMechanisms_Response}
@@ -858,9 +834,7 @@ changes.</p>
 
 
 #### Response {#AuthListener.OnAuthStateChanged_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnInitialize {#AuthListener.OnInitialize}
 
@@ -879,9 +853,7 @@ changes.</p>
 
 
 #### Response {#AuthListener.OnInitialize_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## AuthTarget {#AuthTarget}
 *Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=39)*
@@ -1053,9 +1025,7 @@ their own keys.
 
 
 #### Request {#Persona.GetLifetime_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Persona.GetLifetime_Response}
@@ -1275,9 +1245,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AccountManager_GetAuthenticationMechanisms_Response  {#AccountManager_GetAuthenticationMechanisms_Response data-text="AccountManager_GetAuthenticationMechanisms_Response"}
 *Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=131)*
@@ -1339,9 +1307,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AccountManager_RemoveAccount_Response  {#AccountManager_RemoveAccount_Response data-text="AccountManager_RemoveAccount_Response"}
 *Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=79)*
@@ -1349,9 +1315,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Account_CreateAuthMechanismEnrollment_Response  {#Account_CreateAuthMechanismEnrollment_Response data-text="Account_CreateAuthMechanismEnrollment_Response"}
 *Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=160)*
@@ -1395,9 +1359,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Account_GetDefaultPersona_Response  {#Account_GetDefaultPersona_Response data-text="Account_GetDefaultPersona_Response"}
 *Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=109)*
@@ -1423,9 +1385,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Account_GetRecoveryAccount_Response  {#Account_GetRecoveryAccount_Response data-text="Account_GetRecoveryAccount_Response"}
 *Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=130)*
@@ -1451,9 +1411,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Account_RemoveAuthMechanismEnrollment_Response  {#Account_RemoveAuthMechanismEnrollment_Response data-text="Account_RemoveAuthMechanismEnrollment_Response"}
 *Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=171)*
@@ -1461,9 +1419,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Account_SetRecoveryAccount_Response  {#Account_SetRecoveryAccount_Response data-text="Account_SetRecoveryAccount_Response"}
 *Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=142)*
@@ -1471,9 +1427,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AuthChangeGranularity  {#AuthChangeGranularity data-text="AuthChangeGranularity"}
 *Defined in [fuchsia.identity.account/auth_state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_state.fidl;l=119)*
@@ -1651,9 +1605,7 @@ engaged.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### InitialAccountState  {#InitialAccountState data-text="InitialAccountState"}
 *Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=147)*
@@ -1692,9 +1644,7 @@ created.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Persona_GetTokenManager_Response  {#Persona_GetTokenManager_Response data-text="Persona_GetTokenManager_Response"}
 *Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=229)*
@@ -1702,9 +1652,7 @@ created.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Scenario  {#Scenario data-text="Scenario"}
 *Defined in [fuchsia.identity.account/auth_state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_state.fidl;l=63)*

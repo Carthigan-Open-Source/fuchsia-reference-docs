@@ -40,9 +40,7 @@ not receive new state until this acknowledgement is done.</p>
 
 
 #### Response {#Listener.OnStateChanged_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Provider {#Provider}
 *Defined in [fuchsia.ui.activity/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/provider.fidl;l=11)*
@@ -102,9 +100,7 @@ evidence to set the system's activity state.</p>
 
 
 #### Response {#Tracker.EndOngoingActivity_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### ReportDiscreteActivity {#Tracker.ReportDiscreteActivity}
 
@@ -129,9 +125,7 @@ evidence to set the system's activity state.</p>
 
 
 #### Response {#Tracker.ReportDiscreteActivity_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### StartOngoingActivity {#Tracker.StartOngoingActivity}
 
@@ -163,9 +157,7 @@ passed to EndOngoingActivity.
 
 
 #### Response {#Tracker.StartOngoingActivity_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

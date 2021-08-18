@@ -20,9 +20,7 @@
 
 
 #### Request {#I2cImpl.GetBusBase_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#I2cImpl.GetBusBase_Response}
@@ -41,9 +39,7 @@
 
 
 #### Request {#I2cImpl.GetBusCount_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#I2cImpl.GetBusCount_Response}

@@ -312,9 +312,7 @@ is false or with <code>FROZEN</code> if the key set has been frozen.</p>
 
 
 #### Request {#KeySet.AddKey_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#KeySet.AddKey_Response}
@@ -365,9 +363,7 @@ key set.</p>
 
 
 #### Request {#KeySet.GetProperties_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#KeySet.GetProperties_Response}
@@ -428,9 +424,7 @@ Each rotation moves a key from the <code>LIVE</code> state to the
 
 
 #### Request {#KeySet.WatchAllIds_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#KeySet.WatchAllIds_Response}
@@ -490,9 +484,7 @@ calls have been committed.</p>
 
 
 #### Request {#KeySet.WatchMaxCommittedMarkedId_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#KeySet.WatchMaxCommittedMarkedId_Response}
@@ -516,9 +508,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 
 
 #### Request {#KeySet.WatchMaxPendingMarkedId_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#KeySet.WatchMaxPendingMarkedId_Response}
@@ -541,9 +531,7 @@ the response would be different than the previous request.</p>
 
 
 #### Request {#KeySet.WatchSynchronizationState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#KeySet.WatchSynchronizationState_Response}
@@ -566,9 +554,7 @@ than the previous request.</p>
 
 
 #### Request {#KeySet.WatchSynchronizedIds_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#KeySet.WatchSynchronizedIds_Response}
@@ -591,9 +577,7 @@ than the previous request.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### KeyManager_DeleteKeySingleton_Response  {#KeyManager_DeleteKeySingleton_Response data-text="KeyManager_DeleteKeySingleton_Response"}
 *Defined in [fuchsia.identity.keys/key_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=220)*
@@ -601,9 +585,7 @@ than the previous request.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### KeyManager_FreezeKeySet_Response  {#KeyManager_FreezeKeySet_Response data-text="KeyManager_FreezeKeySet_Response"}
 *Defined in [fuchsia.identity.keys/key_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=261)*
@@ -611,9 +593,7 @@ than the previous request.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### KeyManager_GetKeySet_Response  {#KeyManager_GetKeySet_Response data-text="KeyManager_GetKeySet_Response"}
 *Defined in [fuchsia.identity.keys/key_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=248)*
@@ -621,9 +601,7 @@ than the previous request.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### KeyManager_GetOrCreateKeySet_Response  {#KeyManager_GetOrCreateKeySet_Response data-text="KeyManager_GetOrCreateKeySet_Response"}
 *Defined in [fuchsia.identity.keys/key_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=237)*
@@ -631,9 +609,7 @@ than the previous request.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### KeyManager_WatchKeySingleton_Response  {#KeyManager_WatchKeySingleton_Response data-text="KeyManager_WatchKeySingleton_Response"}
 *Defined in [fuchsia.identity.keys/key_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=205)*
@@ -709,9 +685,7 @@ than the previous request.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### KeySet_DeleteKey_Response  {#KeySet_DeleteKey_Response data-text="KeySet_DeleteKey_Response"}
 *Defined in [fuchsia.identity.keys/key_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=457)*
@@ -719,9 +693,7 @@ than the previous request.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### KeySet_MarkId_Response  {#KeySet_MarkId_Response data-text="KeySet_MarkId_Response"}
 *Defined in [fuchsia.identity.keys/key_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=480)*
@@ -729,9 +701,7 @@ than the previous request.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### KeySet_WatchAllIds_Response  {#KeySet_WatchAllIds_Response data-text="KeySet_WatchAllIds_Response"}
 *Defined in [fuchsia.identity.keys/key_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=424)*

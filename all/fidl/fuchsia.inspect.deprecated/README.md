@@ -18,9 +18,7 @@
 
 
 #### Request {#Inspect.ListChildren_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Inspect.ListChildren_Response}
@@ -68,9 +66,7 @@
 
 
 #### Request {#Inspect.ReadData_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Inspect.ReadData_Response}

@@ -228,9 +228,7 @@ Returns an error if the child has no pending init.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### TestDevice_CompleteChildInit_Response  {#TestDevice_CompleteChildInit_Response data-text="TestDevice_CompleteChildInit_Response"}
 *Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=34)*
@@ -238,9 +236,7 @@ Returns an error if the child has no pending init.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### TestDevice_CompleteUnbind_Response  {#TestDevice_CompleteUnbind_Response data-text="TestDevice_CompleteUnbind_Response"}
 *Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=44)*
@@ -248,9 +244,7 @@ Returns an error if the child has no pending init.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### TestDevice_RemoveChild_Response  {#TestDevice_RemoveChild_Response data-text="TestDevice_RemoveChild_Response"}
 *Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=22)*
@@ -258,9 +252,7 @@ Returns an error if the child has no pending init.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### TestDevice_SubscribeToLifecycle_Response  {#TestDevice_SubscribeToLifecycle_Response data-text="TestDevice_SubscribeToLifecycle_Response"}
 *Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-lifecycle/lifecycle.test.fidl;l=39)*
@@ -268,9 +260,7 @@ Returns an error if the child has no pending init.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

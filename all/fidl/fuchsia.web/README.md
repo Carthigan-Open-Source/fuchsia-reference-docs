@@ -92,9 +92,7 @@ number. Multiple calls may be queued to received the port number.</p>
 
 
 #### Request {#Context.GetRemoteDebuggingPort_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Context.GetRemoteDebuggingPort_Response}
@@ -221,9 +219,7 @@ may be stored.</p>
 
 
 #### Request {#CookiesIterator.GetNext_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CookiesIterator.GetNext_Response}
@@ -262,9 +258,7 @@ this method.</p>
 
 
 #### Response {#Debug.EnableDevTools_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## DevToolsListener {#DevToolsListener}
 *Defined in [fuchsia.web/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/debug.fidl;l=19)*
@@ -480,9 +474,7 @@ that must be present when using this method.</p>
 
 
 #### Request {#Frame.DisableHeadlessRendering_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -494,9 +486,7 @@ May only be used on a Context created with the <code>HEADLESS</code> feature fla
 
 
 #### Request {#Frame.EnableHeadlessRendering_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -644,9 +634,7 @@ document. The returned size might not reflect the memory usage of embedded ifram
 
 
 #### Request {#Frame.GetPrivateMemorySize_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Frame.GetPrivateMemorySize_Response}
@@ -1016,9 +1004,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
 
 
 #### Response {#Frame.SetUrlRequestRewriteRules_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## FrameHost {#FrameHost}
 *Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=278)*
@@ -1097,9 +1083,7 @@ on the sender's side and bounded by its available resources.</p>
 
 
 #### Request {#MessagePort.ReceiveMessage_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MessagePort.ReceiveMessage_Response}
@@ -1125,9 +1109,7 @@ empty entry if no content is being displayed.</p>
 
 
 #### Request {#NavigationController.GetVisibleEntry_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NavigationController.GetVisibleEntry_Response}
@@ -1146,9 +1128,7 @@ empty entry if no content is being displayed.</p>
 
 
 #### Request {#NavigationController.GoBack_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -1158,9 +1138,7 @@ empty entry if no content is being displayed.</p>
 
 
 #### Request {#NavigationController.GoForward_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -1228,9 +1206,7 @@ cookies, HTTP headers, etc.)</li>
 
 
 #### Request {#NavigationController.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -1262,9 +1238,7 @@ will be left unset in <code>change</code>.</p>
 
 
 #### Response {#NavigationEventListener.OnNavigationStateChanged_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## NavigationPolicyProvider {#NavigationPolicyProvider}
 *Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=23)*
@@ -1328,9 +1302,7 @@ the acknowledgement callback is invoked.</p>
 
 
 #### Response {#PopupFrameCreationListener.OnPopupFrameCreated_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -1360,9 +1332,7 @@ the acknowledgement callback is invoked.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Frame_ExecuteJavaScriptNoResult_Response  {#Frame_ExecuteJavaScriptNoResult_Response data-text="Frame_ExecuteJavaScriptNoResult_Response"}
 *Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=202)*
@@ -1370,9 +1340,7 @@ the acknowledgement callback is invoked.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Frame_ExecuteJavaScript_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Frame_ExecuteJavaScript_Response data-text="Frame_ExecuteJavaScript_Response"}
 *Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=193)*
@@ -1398,9 +1366,7 @@ the acknowledgement callback is invoked.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### MessagePort_PostMessage_Response  {#MessagePort_PostMessage_Response data-text="MessagePort_PostMessage_Response"}
 *Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=444)*
@@ -1408,9 +1374,7 @@ the acknowledgement callback is invoked.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### NavigationController_LoadUrl_Response  {#NavigationController_LoadUrl_Response data-text="NavigationController_LoadUrl_Response"}
 *Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=57)*
@@ -1418,9 +1382,7 @@ the acknowledgement callback is invoked.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### NoArgumentsAction  {#NoArgumentsAction data-text="NoArgumentsAction"}
 *Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=209)*
@@ -1429,9 +1391,7 @@ the acknowledgement callback is invoked.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

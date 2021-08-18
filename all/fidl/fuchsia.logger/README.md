@@ -100,9 +100,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 #### Request {#LogListener.Done_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -150,9 +148,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 #### Request {#LogListenerSafe.Done_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -175,9 +171,7 @@ each message in order to continue receiving future messages.</p>
 
 
 #### Response {#LogListenerSafe.Log_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### LogMany {#LogListenerSafe.LogMany}
 
@@ -199,9 +193,7 @@ each batch in order to continue receiving future messages.</p>
 
 
 #### Response {#LogListenerSafe.LogMany_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## LogSink {#LogSink}
 *Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=143)*

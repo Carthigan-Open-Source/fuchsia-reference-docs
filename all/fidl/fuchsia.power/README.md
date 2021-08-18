@@ -20,9 +20,7 @@
 
 
 #### Request {#BatteryInfoProvider.GetBatteryInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BatteryInfoProvider.GetBatteryInfo_Response}
@@ -75,9 +73,7 @@
 
 
 #### Response {#BatteryInfoWatcher.OnChangeBatteryInfo_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## BatteryManager {#BatteryManager}
 *Defined in [fuchsia.power/battery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power/battery.fidl;l=123)*
@@ -91,9 +87,7 @@
 
 
 #### Request {#BatteryManager.GetBatteryInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BatteryManager.GetBatteryInfo_Response}

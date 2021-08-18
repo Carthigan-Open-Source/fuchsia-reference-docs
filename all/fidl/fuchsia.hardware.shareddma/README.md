@@ -29,9 +29,7 @@
 
 
 #### Response {#DmaNotifyCallback.Callback_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## SharedDma {#SharedDma}
 *Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=27)*

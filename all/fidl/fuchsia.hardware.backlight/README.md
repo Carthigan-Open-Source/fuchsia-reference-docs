@@ -20,9 +20,7 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
 
 
 #### Request {#Device.GetMaxAbsoluteBrightness_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetMaxAbsoluteBrightness_Response}
@@ -42,9 +40,7 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
 
 
 #### Request {#Device.GetNormalizedBrightnessScale_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetNormalizedBrightnessScale_Response}
@@ -63,9 +59,7 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
 
 
 #### Request {#Device.GetStateAbsolute_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetStateAbsolute_Response}
@@ -85,9 +79,7 @@ and 1.0</p>
 
 
 #### Request {#Device.GetStateNormalized_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetStateNormalized_Response}
@@ -266,9 +258,7 @@ and 1.0</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Device_SetStateAbsolute_Response  {#Device_SetStateAbsolute_Response data-text="Device_SetStateAbsolute_Response"}
 *Defined in [fuchsia.hardware.backlight/backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.backlight/backlight.fidl;l=43)*
@@ -276,9 +266,7 @@ and 1.0</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Device_SetStateNormalized_Response  {#Device_SetStateNormalized_Response data-text="Device_SetStateNormalized_Response"}
 *Defined in [fuchsia.hardware.backlight/backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.backlight/backlight.fidl;l=32)*
@@ -286,9 +274,7 @@ and 1.0</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### State  {#State data-text="State"}
 *Defined in [fuchsia.hardware.backlight/backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.backlight/backlight.fidl;l=7)*

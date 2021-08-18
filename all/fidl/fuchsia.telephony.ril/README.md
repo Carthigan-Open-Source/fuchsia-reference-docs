@@ -18,9 +18,7 @@
 
 
 #### Request {#NetworkConnection.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkConnection.Stop_Response}
@@ -45,9 +43,7 @@
 
 
 #### Request {#RadioInterfaceLayer.GetDeviceIdentity_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RadioInterfaceLayer.GetDeviceIdentity_Response}
@@ -66,9 +62,7 @@
 
 
 #### Request {#RadioInterfaceLayer.GetNetworkSettings_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RadioInterfaceLayer.GetNetworkSettings_Response}
@@ -87,9 +81,7 @@
 
 
 #### Request {#RadioInterfaceLayer.GetSignalStrength_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RadioInterfaceLayer.GetSignalStrength_Response}
@@ -108,9 +100,7 @@
 
 
 #### Request {#RadioInterfaceLayer.RadioPowerStatus_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RadioInterfaceLayer.RadioPowerStatus_Response}
@@ -381,9 +371,7 @@ binary formats.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

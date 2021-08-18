@@ -69,9 +69,7 @@ Note that multiple <code>Start,Stop</code> requests can be received between
 
 
 #### Request {#Provider.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -85,9 +83,7 @@ finished.</p>
 
 
 #### Request {#Provider.Terminate_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

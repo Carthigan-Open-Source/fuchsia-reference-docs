@@ -23,9 +23,7 @@
 
 
 #### Request {#Device.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetInfo_Response}
@@ -209,9 +207,7 @@ stability or uniqueness of the returned value to identify or disambiguate device
 
 
 #### Request {#MacAddressing.GetUnicastAddress_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MacAddressing.GetUnicastAddress_Response}
@@ -314,9 +310,7 @@ than the one requested.</li>
 
 
 #### Request {#Port.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Port.GetInfo_Response}
@@ -359,9 +353,7 @@ mac addressing.</li>
 
 
 #### Request {#Port.GetStatus_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Port.GetStatus_Response}
@@ -429,9 +421,7 @@ condition.</p>
 
 
 #### Request {#PortWatcher.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PortWatcher.Watch_Response}
@@ -516,9 +506,7 @@ Closing the rx or tx FIFO is equivalent to calling <code>Close</code>.</p>
 
 
 #### Request {#Session.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -578,9 +566,7 @@ queued status change, depending on how many status changed happened since the la
 
 
 #### Request {#StatusWatcher.WatchStatus_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StatusWatcher.WatchStatus_Response}
@@ -629,9 +615,7 @@ queued status change, depending on how many status changed happened since the la
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Fifos [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Fifos data-text="Fifos"}
 *Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=91)*
@@ -716,9 +700,7 @@ that do not perform parsing are encouraged to just use the <a class='link' href=
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Session_Detach_Response  {#Session_Detach_Response data-text="Session_Detach_Response"}
 *Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=52)*
@@ -726,9 +708,7 @@ that do not perform parsing are encouraged to just use the <a class='link' href=
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

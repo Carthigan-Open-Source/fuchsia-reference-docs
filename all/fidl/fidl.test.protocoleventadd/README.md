@@ -20,9 +20,7 @@
 
 
 #### Response {#Example.OnExistingEvent_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Example {#Example}
 *Defined in [fidl.test.protocoleventadd/step_02_during.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/protocol-event-add/fidl/step_02_during.test.fidl;l=7)*
@@ -36,9 +34,7 @@
 
 
 #### Response {#Example.OnExistingEvent_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnNewEvent {#Example.OnNewEvent}
 
@@ -47,9 +43,7 @@
 
 
 #### Response {#Example.OnNewEvent_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Example {#Example}
 *Defined in [fidl.test.protocoleventadd/step_04_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/protocol-event-add/fidl/step_04_after.test.fidl;l=7)*
@@ -63,9 +57,7 @@
 
 
 #### Response {#Example.OnExistingEvent_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnNewEvent {#Example.OnNewEvent}
 
@@ -74,9 +66,7 @@
 
 
 #### Response {#Example.OnNewEvent_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

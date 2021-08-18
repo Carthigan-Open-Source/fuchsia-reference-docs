@@ -73,9 +73,7 @@ volume settings for the given device.</p>
 
 
 #### Request {#AudioTuner.GetAvailableAudioEffects_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AudioTuner.GetAvailableAudioEffects_Response}

@@ -407,9 +407,7 @@ if WaitForBuffersAllocated would block.</p>
 
 
 #### Request {#BufferCollection.CheckBuffersAllocated_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BufferCollection.CheckBuffersAllocated_Response}
@@ -461,9 +459,7 @@ logical buffer collection will still go away.</p>
 
 
 #### Request {#BufferCollection.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -513,9 +509,7 @@ which case buffer[0].vmo will not be set.</p>
 
 
 #### Request {#BufferCollection.GetAuxBuffers_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BufferCollection.GetAuxBuffers_Response}
@@ -650,15 +644,11 @@ multiple clients set different names then the larger priority value will win.</p
 
 
 #### Request {#BufferCollection.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BufferCollection.Sync_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### WaitForBuffersAllocated {#BufferCollection.WaitForBuffersAllocated}
 
@@ -683,9 +673,7 @@ satisfied, perhaps due to hardware limitations.</p>
 
 
 #### Request {#BufferCollection.WaitForBuffersAllocated_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BufferCollection.WaitForBuffersAllocated_Response}
@@ -758,9 +746,7 @@ logical buffer collection failure.</p>
 
 
 #### Request {#BufferCollectionToken.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -947,9 +933,7 @@ to notice failure of that other process via other means.</p>
 
 
 #### Request {#BufferCollectionToken.SetDispensable_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -1006,15 +990,11 @@ validity first if the token isn't already known to be (is/was) valid.</p>
 
 
 #### Request {#BufferCollectionToken.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BufferCollectionToken.Sync_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## DriverConnector {#DriverConnector}
 *Defined in [fuchsia.sysmem/driver_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/driver_connector.fidl;l=26)*
@@ -1095,9 +1075,7 @@ server propagation of zx_status_t failures</li>
 
 
 #### Request {#SecureMem.GetPhysicalSecureHeaps_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SecureMem.GetPhysicalSecureHeaps_Response}
@@ -3476,9 +3454,7 @@ Parametric pixel formats may require additional properties.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### SingleBufferInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SingleBufferInfo data-text="SingleBufferInfo"}
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=189)*

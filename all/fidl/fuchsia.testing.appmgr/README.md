@@ -18,9 +18,7 @@
 
 
 #### Request {#CrashInducer.Crash_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -34,9 +32,7 @@
 
 
 #### Request {#TestService.GetMessage_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TestService.GetMessage_Response}
@@ -59,9 +55,7 @@
 
 
 #### Request {#TestService2.GetMessage_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TestService2.GetMessage_Response}

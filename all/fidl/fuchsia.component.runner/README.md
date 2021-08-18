@@ -77,9 +77,7 @@ guaranteed.</p>
 
 
 #### Request {#ComponentController.Kill_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -114,9 +112,7 @@ Stopped and the component's namespace will be torn down.</p>
 
 
 #### Request {#ComponentController.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

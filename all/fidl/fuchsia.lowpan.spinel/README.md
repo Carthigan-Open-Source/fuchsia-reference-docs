@@ -34,9 +34,7 @@ See logs for more details.</li>
 
 
 #### Request {#Device.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.Close_Response}
@@ -59,9 +57,7 @@ supports being passed into <code>SendFrame()</code>.</p>
 
 
 #### Request {#Device.GetMaxFrameSize_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetMaxFrameSize_Response}
@@ -168,9 +164,7 @@ See logs for more details.</li>
 
 
 #### Request {#Device.Open_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.Open_Response}
@@ -278,9 +272,7 @@ the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLO
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Device_Close_Response  {#Device_Close_Response data-text="Device_Close_Response"}
 *Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=120)*
@@ -288,9 +280,7 @@ the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLO
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Device_Open_Response  {#Device_Open_Response data-text="Device_Open_Response"}
 *Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=99)*
@@ -298,9 +288,7 @@ the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLO
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

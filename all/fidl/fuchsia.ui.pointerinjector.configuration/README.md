@@ -25,9 +25,7 @@ Typically called just once.</p>
 
 
 #### Request {#Setup.GetViewRefs_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Setup.GetViewRefs_Response}
@@ -56,9 +54,7 @@ while a call is outstanding.</p>
 
 
 #### Request {#Setup.WatchViewport_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Setup.WatchViewport_Response}

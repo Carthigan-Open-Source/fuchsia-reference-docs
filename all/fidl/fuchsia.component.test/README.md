@@ -20,9 +20,7 @@
 
 
 #### Request {#Counter.GetAndIncrement_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Counter.GetAndIncrement_Response}
@@ -47,9 +45,7 @@
 
 
 #### Request {#CounterV2.GetAndIncrement_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CounterV2.GetAndIncrement_Response}

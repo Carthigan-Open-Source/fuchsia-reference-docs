@@ -18,9 +18,7 @@
 
 
 #### Request {#HandleProvider.GetArrayOfArrayOfArrayOfHandle_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleProvider.GetArrayOfArrayOfArrayOfHandle_Response}
@@ -38,9 +36,7 @@
 
 
 #### Request {#HandleProvider.GetArrayOfArrayOfArrayOfHandleStruct_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleProvider.GetArrayOfArrayOfArrayOfHandleStruct_Response}
@@ -58,9 +54,7 @@
 
 
 #### Request {#HandleProvider.GetArrayOfArrayOfHandle_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleProvider.GetArrayOfArrayOfHandle_Response}
@@ -78,9 +72,7 @@
 
 
 #### Request {#HandleProvider.GetArrayOfArrayOfHandleStruct_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleProvider.GetArrayOfArrayOfHandleStruct_Response}
@@ -98,9 +90,7 @@
 
 
 #### Request {#HandleProvider.GetArrayOfHandle_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleProvider.GetArrayOfHandle_Response}
@@ -118,9 +108,7 @@
 
 
 #### Request {#HandleProvider.GetArrayOfHandleStruct_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleProvider.GetArrayOfHandleStruct_Response}
@@ -138,9 +126,7 @@
 
 
 #### Request {#HandleProvider.GetArrayStruct_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleProvider.GetArrayStruct_Response}
@@ -158,9 +144,7 @@
 
 
 #### Request {#HandleProvider.GetHandle_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleProvider.GetHandle_Response}
@@ -178,9 +162,7 @@
 
 
 #### Request {#HandleProvider.GetHandleStruct_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleProvider.GetHandleStruct_Response}
@@ -223,9 +205,7 @@
 
 
 #### Request {#HandleProvider.GetHandleStructStruct_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleProvider.GetHandleStructStruct_Response}
@@ -423,9 +403,7 @@
 
 
 #### Request {#HandleProvider.GetMultiArgs_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleProvider.GetMultiArgs_Response}
@@ -453,9 +431,7 @@
 
 
 #### Request {#HandleProvider.GetMultiFieldStruct_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HandleProvider.GetMultiFieldStruct_Response}

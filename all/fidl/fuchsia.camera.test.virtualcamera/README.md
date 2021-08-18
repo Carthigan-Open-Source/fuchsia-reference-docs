@@ -41,9 +41,7 @@ using the 'virtual' camera.</p>
 
 
 #### Request {#VirtualCameraDevice.AddToDeviceWatcher_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#VirtualCameraDevice.AddToDeviceWatcher_Response}
@@ -66,9 +64,7 @@ using the 'virtual' camera.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

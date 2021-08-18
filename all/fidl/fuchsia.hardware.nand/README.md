@@ -32,9 +32,7 @@ bad after they've been in use.</p>
 
 
 #### Request {#Nand.GetFactoryBadBlockList_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Nand.GetFactoryBadBlockList_Response}
@@ -61,9 +59,7 @@ structure for the use of the driver.</p>
 
 
 #### Request {#Nand.Query_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Nand.Query_Response}
@@ -127,9 +123,7 @@ driver should return ZX_ERR_IO_DATA_INTEGRITY.</p>
 
 
 #### Request {#RamNand.Unlink_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RamNand.Unlink_Response}

@@ -75,9 +75,7 @@ before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
 
 #### Request {#Configuration.ClearFormatRanges_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -89,9 +87,7 @@ on active devices. In other words, it must be called before calling
 
 
 #### Request {#Configuration.ResetConfiguration_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -421,15 +417,11 @@ other asynchronous in-flight virtualaudio FIDL operations.</p>
 
 
 #### Request {#Control.Disable_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Control.Disable_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Enable {#Control.Enable}
 
@@ -441,15 +433,11 @@ other asynchronous in-flight virtualaudio FIDL operations.</p>
 
 
 #### Request {#Control.Enable_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Control.Enable_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### GetNumDevices {#Control.GetNumDevices}
 
@@ -459,9 +447,7 @@ other asynchronous in-flight virtualaudio FIDL operations.</p>
 
 
 #### Request {#Control.GetNumDevices_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Control.GetNumDevices_Response}
@@ -500,9 +486,7 @@ the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
 
 #### Request {#Device.Add_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -612,9 +596,7 @@ before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
 
 #### Request {#Device.ClearFormatRanges_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -626,9 +608,7 @@ after the client sets the format and retrieves other driver information.</p>
 
 
 #### Request {#Device.GetBuffer_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetBuffer_Response}
@@ -661,9 +641,7 @@ ring buffer has been returned (i.e., before an
 
 
 #### Request {#Device.GetFormat_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetFormat_Response}
@@ -699,9 +677,7 @@ has been established, or before the format has been set.</p>
 
 
 #### Request {#Device.GetGain_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetGain_Response}
@@ -733,9 +709,7 @@ device has not yet Started streaming, then zero will always be returned.</p>
 
 
 #### Request {#Device.GetPosition_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetPosition_Response}
@@ -924,9 +898,7 @@ exposed to clients by <code>fuchsia.media.AudioDeviceEnumerator</code>, in
 
 
 #### Request {#Device.Remove_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -938,9 +910,7 @@ on active devices. In other words, it must be called before calling
 
 
 #### Request {#Device.ResetConfiguration_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -1352,9 +1322,7 @@ the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
 
 #### Request {#Input.Add_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -1464,9 +1432,7 @@ before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
 
 #### Request {#Input.ClearFormatRanges_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -1478,9 +1444,7 @@ after the client sets the format and retrieves other driver information.</p>
 
 
 #### Request {#Input.GetBuffer_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Input.GetBuffer_Response}
@@ -1513,9 +1477,7 @@ ring buffer has been returned (i.e., before an
 
 
 #### Request {#Input.GetFormat_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Input.GetFormat_Response}
@@ -1551,9 +1513,7 @@ has been established, or before the format has been set.</p>
 
 
 #### Request {#Input.GetGain_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Input.GetGain_Response}
@@ -1585,9 +1545,7 @@ device has not yet Started streaming, then zero will always be returned.</p>
 
 
 #### Request {#Input.GetPosition_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Input.GetPosition_Response}
@@ -1776,9 +1734,7 @@ exposed to clients by <code>fuchsia.media.AudioDeviceEnumerator</code>, in
 
 
 #### Request {#Input.Remove_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -1790,9 +1746,7 @@ on active devices. In other words, it must be called before calling
 
 
 #### Request {#Input.ResetConfiguration_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -2147,9 +2101,7 @@ the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
 
 #### Request {#Output.Add_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -2259,9 +2211,7 @@ before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
 
 #### Request {#Output.ClearFormatRanges_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -2273,9 +2223,7 @@ after the client sets the format and retrieves other driver information.</p>
 
 
 #### Request {#Output.GetBuffer_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Output.GetBuffer_Response}
@@ -2308,9 +2256,7 @@ ring buffer has been returned (i.e., before an
 
 
 #### Request {#Output.GetFormat_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Output.GetFormat_Response}
@@ -2346,9 +2292,7 @@ has been established, or before the format has been set.</p>
 
 
 #### Request {#Output.GetGain_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Output.GetGain_Response}
@@ -2380,9 +2324,7 @@ device has not yet Started streaming, then zero will always be returned.</p>
 
 
 #### Request {#Output.GetPosition_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Output.GetPosition_Response}
@@ -2571,9 +2513,7 @@ exposed to clients by <code>fuchsia.media.AudioDeviceEnumerator</code>, in
 
 
 #### Request {#Output.Remove_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -2585,9 +2525,7 @@ on active devices. In other words, it must be called before calling
 
 
 #### Request {#Output.ResetConfiguration_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

@@ -186,15 +186,11 @@ It can only be called at the end of a test.</p>
 
 
 #### Request {#WlantapPhy.Shutdown_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#WlantapPhy.Shutdown_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Status {#WlantapPhy.Status}
 

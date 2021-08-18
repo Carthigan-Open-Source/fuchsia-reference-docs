@@ -51,9 +51,7 @@ interface's existing descriptors.</p>
 
 
 #### Request {#UsbComposite.GetAdditionalDescriptorLength_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#UsbComposite.GetAdditionalDescriptorLength_Response}
@@ -72,9 +70,7 @@ interface's existing descriptors.</p>
 
 
 #### Request {#UsbComposite.GetAdditionalDescriptorList_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#UsbComposite.GetAdditionalDescriptorList_Response}

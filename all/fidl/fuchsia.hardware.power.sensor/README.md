@@ -18,9 +18,7 @@
 
 
 #### Request {#Device.GetPowerWatts_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetPowerWatts_Response}
@@ -38,9 +36,7 @@
 
 
 #### Request {#Device.GetVoltageVolts_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetVoltageVolts_Response}

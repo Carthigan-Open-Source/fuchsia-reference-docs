@@ -29,9 +29,7 @@
 
 
 #### Response {#Doer.DoSomething_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### DoSomethingElse {#Doer.DoSomethingElse}
 
@@ -49,9 +47,7 @@
 
 
 #### Response {#Doer.DoSomethingElse_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

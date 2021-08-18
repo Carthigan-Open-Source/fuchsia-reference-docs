@@ -20,9 +20,7 @@ events will be sent.</p>
 
 
 #### Request {#Manager.AcknowledgeDeviceEvent_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -226,9 +224,7 @@ will not produce frames until the camera is unmuted.
 
 
 #### Request {#Stream.AcknowledgeFrameError_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -242,9 +238,7 @@ on the token will fail.</p>
 
 
 #### Request {#Stream.GetBuffers_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Stream.GetBuffers_Response}
@@ -263,9 +257,7 @@ on the token will fail.</p>
 
 
 #### Request {#Stream.GetImageFormats_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Stream.GetImageFormats_Response}
@@ -398,9 +390,7 @@ Starts the streaming of frames.</p>
 
 
 #### Request {#Stream.Start_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -410,9 +400,7 @@ Starts the streaming of frames.</p>
 
 
 #### Request {#Stream.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

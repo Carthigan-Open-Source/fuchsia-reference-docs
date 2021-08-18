@@ -90,9 +90,7 @@ creation may happen later.</p>
 
 
 #### Response {#Scenic.CreateSessionT_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### GetDisplayInfo {#Scenic.GetDisplayInfo}
 
@@ -100,9 +98,7 @@ creation may happen later.</p>
 
 
 #### Request {#Scenic.GetDisplayInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Scenic.GetDisplayInfo_Response}
@@ -122,9 +118,7 @@ when display ownership changes.</p>
 
 
 #### Request {#Scenic.GetDisplayOwnershipEvent_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Scenic.GetDisplayOwnershipEvent_Response}
@@ -144,9 +138,7 @@ not contain BGRA data if <code>success</code> is false.</p>
 
 
 #### Request {#Scenic.TakeScreenshot_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Scenic.TakeScreenshot_Response}

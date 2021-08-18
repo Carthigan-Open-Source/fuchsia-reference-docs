@@ -29,9 +29,7 @@
 
 
 #### Response {#Example.Pass_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

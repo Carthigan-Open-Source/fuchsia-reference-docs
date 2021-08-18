@@ -30,9 +30,7 @@ timeout starting from the moment it broadcasts this event.</p>
 
 
 #### Response {#MetricsRecorder.OnCloseSoon_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Record {#MetricsRecorder.Record}
 
@@ -54,9 +52,7 @@ requests.</p>
 
 
 #### Response {#MetricsRecorder.Record_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

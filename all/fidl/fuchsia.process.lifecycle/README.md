@@ -23,9 +23,7 @@ before it closes the <code>Lifecycle</code> channel.</p>
 
 
 #### Request {#Lifecycle.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

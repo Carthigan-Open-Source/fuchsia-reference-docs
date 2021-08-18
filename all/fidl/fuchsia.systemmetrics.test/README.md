@@ -95,15 +95,11 @@ request failed.</li>
 
 
 #### Request {#SystemMetricsLogger.StopLogging_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SystemMetricsLogger.StopLogging_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -115,9 +111,7 @@ request failed.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### SystemMetricsLogger_StartLogging_Response  {#SystemMetricsLogger_StartLogging_Response data-text="SystemMetricsLogger_StartLogging_Response"}
 *Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=32)*
@@ -125,9 +119,7 @@ request failed.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

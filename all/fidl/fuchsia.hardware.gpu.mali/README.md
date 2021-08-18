@@ -21,9 +21,7 @@ cache cleared before executing this command.</p>
 
 
 #### Request {#ArmMali.EnterProtectedMode_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ArmMali.EnterProtectedMode_Response}
@@ -44,9 +42,7 @@ register must be set while this is called.</p>
 
 
 #### Request {#ArmMali.FinishExitProtectedMode_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ArmMali.FinishExitProtectedMode_Response}
@@ -64,9 +60,7 @@ register must be set while this is called.</p>
 
 
 #### Request {#ArmMali.GetProperties_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ArmMali.GetProperties_Response}
@@ -89,9 +83,7 @@ FinishExitProtectedMode().</p>
 
 
 #### Request {#ArmMali.StartExitProtectedMode_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ArmMali.StartExitProtectedMode_Response}

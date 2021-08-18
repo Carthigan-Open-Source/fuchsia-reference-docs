@@ -38,9 +38,7 @@ provided path.</p>
 
 
 #### Response {#HubReport.ListDirectory_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### ReportFileContent {#HubReport.ReportFileContent}
 
@@ -64,9 +62,7 @@ provided path.</p>
 
 
 #### Response {#HubReport.ReportFileContent_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

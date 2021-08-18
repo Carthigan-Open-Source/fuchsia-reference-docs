@@ -36,9 +36,7 @@ but it cannot guarantee that all clients will have observed the event before it 
 
 
 #### Response {#Bus.EnsurePublish_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### GetClients {#Bus.GetClients}
 
@@ -46,9 +44,7 @@ but it cannot guarantee that all clients will have observed the event before it 
 
 
 #### Request {#Bus.GetClients_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Bus.GetClients_Response}

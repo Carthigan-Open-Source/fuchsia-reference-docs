@@ -18,15 +18,11 @@
 
 
 #### Request {#SocketPuppet.ConnectToLogSink_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SocketPuppet.ConnectToLogSink_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### EmitPacket {#SocketPuppet.EmitPacket}
 
@@ -44,9 +40,7 @@
 
 
 #### Response {#SocketPuppet.EmitPacket_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## SocketPuppetController {#SocketPuppetController}
 *Defined in [fuchsia.archivist.tests/socket_puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/archivist/tests/v2/components/fidl/socket_puppet.test.fidl;l=7)*

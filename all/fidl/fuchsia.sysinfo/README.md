@@ -19,9 +19,7 @@
 
 
 #### Request {#SysInfo.GetBoardName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SysInfo.GetBoardName_Response}
@@ -45,9 +43,7 @@
 
 
 #### Request {#SysInfo.GetBoardRevision_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SysInfo.GetBoardRevision_Response}
@@ -71,9 +67,7 @@
 
 
 #### Request {#SysInfo.GetBootloaderVendor_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SysInfo.GetBootloaderVendor_Response}
@@ -97,9 +91,7 @@
 
 
 #### Request {#SysInfo.GetInterruptControllerInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SysInfo.GetInterruptControllerInfo_Response}

@@ -19,15 +19,11 @@
 
 
 #### Request {#Counter.AddOne_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Counter.AddOne_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### GetCount {#Counter.GetCount}
 
@@ -35,9 +31,7 @@
 
 
 #### Request {#Counter.GetCount_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Counter.GetCount_Response}
@@ -61,15 +55,11 @@
 
 
 #### Request {#Noop.DoNoop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Noop.DoNoop_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

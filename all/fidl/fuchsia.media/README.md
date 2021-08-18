@@ -21,9 +21,7 @@ It returns immediately the first time that it is called.</p>
 
 
 #### Request {#ActivityReporter.WatchCaptureActivity_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ActivityReporter.WatchCaptureActivity_Response}
@@ -43,9 +41,7 @@ It returns immediately the first time that it is called.</p>
 
 
 #### Request {#ActivityReporter.WatchRenderActivity_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ActivityReporter.WatchRenderActivity_Response}
@@ -426,24 +422,18 @@ input to capture into.</p>
 
 
 #### Request {#AudioCapturer.DiscardAllPackets_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AudioCapturer.DiscardAllPackets_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### DiscardAllPacketsNoReply {#AudioCapturer.DiscardAllPacketsNoReply}
 
 
 
 #### Request {#AudioCapturer.DiscardAllPacketsNoReply_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -454,9 +444,7 @@ and TRANSFER rights, and will refer to a zx::clock that is MONOTONIC and CONTINU
 
 
 #### Request {#AudioCapturer.GetReferenceClock_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AudioCapturer.GetReferenceClock_Response}
@@ -480,9 +468,7 @@ AudioCapturer is bound. Even if this matches the client's desired format,
 
 
 #### Request {#AudioCapturer.GetStreamType_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AudioCapturer.GetStreamType_Response}
@@ -503,9 +489,7 @@ AudioCapturer is bound. Even if this matches the client's desired format,
 
 
 #### Response {#AudioCapturer.OnEndOfStream_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnPacketProduced {#AudioCapturer.OnPacketProduced}
 
@@ -656,24 +640,18 @@ that may be used by the client if explicit synchronization is needed.</p>
 
 
 #### Request {#AudioCapturer.StopAsyncCapture_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AudioCapturer.StopAsyncCapture_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### StopAsyncCaptureNoReply {#AudioCapturer.StopAsyncCaptureNoReply}
 
 
 
 #### Request {#AudioCapturer.StopAsyncCaptureNoReply_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -748,9 +726,7 @@ the second stream sink is used, and so on.</p>
 
 
 #### Response {#AudioConsumer.OnEndOfStream_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SetRate {#AudioConsumer.SetRate}
 
@@ -824,9 +800,7 @@ be reflected in the updated status.</p>
 
 
 #### Request {#AudioConsumer.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -838,9 +812,7 @@ and thereafter with respect to the previously-reported status value.</p>
 
 
 #### Request {#AudioConsumer.WatchStatus_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AudioConsumer.WatchStatus_Response}
@@ -979,9 +951,7 @@ does not provide a config.</p>
 
 
 #### Request {#AudioCore.LoadDefaults_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -992,9 +962,7 @@ audio_core.  The default behavior is 'NONE'.</p>
 
 
 #### Request {#AudioCore.ResetInteractions_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -1185,9 +1153,7 @@ Subsequent events will be sent when these Gain|Mute values change.</p>
 <p><b>DEPRECATED </b></p>
 
 #### Request {#AudioDeviceEnumerator.GetDefaultInputDevice_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AudioDeviceEnumerator.GetDefaultInputDevice_Response}
@@ -1205,9 +1171,7 @@ Subsequent events will be sent when these Gain|Mute values change.</p>
 <p><b>DEPRECATED </b></p>
 
 #### Request {#AudioDeviceEnumerator.GetDefaultOutputDevice_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AudioDeviceEnumerator.GetDefaultOutputDevice_Response}
@@ -1272,9 +1236,7 @@ status to be changed simultaneously.</p>
 
 
 #### Request {#AudioDeviceEnumerator.GetDevices_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AudioDeviceEnumerator.GetDevices_Response}
@@ -1455,15 +1417,11 @@ released.</p>
 
 
 #### Request {#AudioRenderer.DiscardAllPackets_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AudioRenderer.DiscardAllPackets_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### DiscardAllPacketsNoReply {#AudioRenderer.DiscardAllPacketsNoReply}
 
@@ -1472,9 +1430,7 @@ and not yet released.</p>
 
 
 #### Request {#AudioRenderer.DiscardAllPacketsNoReply_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -1519,9 +1475,7 @@ determined by the inheriting interface.</p>
 
 
 #### Request {#AudioRenderer.EndOfStream_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -1536,9 +1490,7 @@ response to <code>SetPcmStreamType</code>.</p>
 
 
 #### Request {#AudioRenderer.GetMinLeadTime_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AudioRenderer.GetMinLeadTime_Response}
@@ -1558,9 +1510,7 @@ and TRANSFER rights, and will refer to a zx::clock that is MONOTONIC and CONTINU
 
 
 #### Request {#AudioRenderer.GetReferenceClock_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AudioRenderer.GetReferenceClock_Response}
@@ -1599,9 +1549,7 @@ the previously-established timeline values are returned (if requested).</p>
 
 
 #### Request {#AudioRenderer.Pause_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AudioRenderer.Pause_Response}
@@ -1624,9 +1572,7 @@ the previously-established timeline values are returned (if requested).</p>
 
 
 #### Request {#AudioRenderer.PauseNoReply_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -1826,9 +1772,7 @@ will close the connection.</p>
 
 
 #### Response {#AudioRenderer.SendPacket_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SendPacketNoReply {#AudioRenderer.SendPacketNoReply}
 
@@ -2144,15 +2088,11 @@ released.</p>
 
 
 #### Request {#SimpleStreamSink.DiscardAllPackets_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SimpleStreamSink.DiscardAllPackets_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### DiscardAllPacketsNoReply {#SimpleStreamSink.DiscardAllPacketsNoReply}
 
@@ -2161,9 +2101,7 @@ and not yet released.</p>
 
 
 #### Request {#SimpleStreamSink.DiscardAllPacketsNoReply_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -2174,9 +2112,7 @@ determined by the inheriting interface.</p>
 
 
 #### Request {#SimpleStreamSink.EndOfStream_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -2220,9 +2156,7 @@ will close the connection.</p>
 
 
 #### Response {#SimpleStreamSink.SendPacket_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SendPacketNoReply {#SimpleStreamSink.SendPacketNoReply}
 
@@ -2482,9 +2416,7 @@ OnStreamFailed().</p>
 
 
 #### Request {#StreamProcessor.EnableOnStreamFailed_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -3151,15 +3083,11 @@ channel itself gets too far behind.</p>
 
 
 #### Request {#StreamProcessor.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamProcessor.Sync_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## StreamSink {#StreamSink}
 *Defined in [fuchsia.media/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=40)*
@@ -3177,15 +3105,11 @@ released.</p>
 
 
 #### Request {#StreamSink.DiscardAllPackets_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSink.DiscardAllPackets_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### DiscardAllPacketsNoReply {#StreamSink.DiscardAllPacketsNoReply}
 
@@ -3194,9 +3118,7 @@ and not yet released.</p>
 
 
 #### Request {#StreamSink.DiscardAllPacketsNoReply_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -3207,9 +3129,7 @@ determined by the inheriting interface.</p>
 
 
 #### Request {#StreamSink.EndOfStream_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -3233,9 +3153,7 @@ will close the connection.</p>
 
 
 #### Response {#StreamSink.SendPacket_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SendPacketNoReply {#StreamSink.SendPacketNoReply}
 
@@ -3271,24 +3189,18 @@ services to clients.</p>
 
 
 #### Request {#StreamSource.DiscardAllPackets_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamSource.DiscardAllPackets_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### DiscardAllPacketsNoReply {#StreamSource.DiscardAllPacketsNoReply}
 
 
 
 #### Request {#StreamSource.DiscardAllPacketsNoReply_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -3300,9 +3212,7 @@ services to clients.</p>
 
 
 #### Response {#StreamSource.OnEndOfStream_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnPacketProduced {#StreamSource.OnPacketProduced}
 
@@ -3403,9 +3313,7 @@ events will eventually be disconnected.</p>
 
 
 #### Response {#UsageGainListener.OnGainMuteChanged_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## UsageGainReporter {#UsageGainReporter}
 *Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=54)*
@@ -3510,9 +3418,7 @@ events will eventually be disconnected.</p>
 
 
 #### Response {#UsageWatcher.OnStateChanged_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -3586,9 +3492,7 @@ events will eventually be disconnected.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AacTransportLatm  {#AacTransportLatm data-text="AacTransportLatm"}
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=506)*
@@ -3617,9 +3521,7 @@ events will eventually be disconnected.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AudioCompressedFormatAac  {#AudioCompressedFormatAac data-text="AudioCompressedFormatAac"}
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=97)*
@@ -3627,9 +3529,7 @@ events will eventually be disconnected.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AudioCompressedFormatSbc  {#AudioCompressedFormatSbc data-text="AudioCompressedFormatSbc"}
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=99)*
@@ -3637,9 +3537,7 @@ events will eventually be disconnected.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### AudioDeviceInfo  {#AudioDeviceInfo data-text="AudioDeviceInfo"}
 *Defined in [fuchsia.media/audio_device_enumerator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_device_enumerator.fidl;l=19)*
@@ -4150,9 +4048,7 @@ stream.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### SubsampleEntry  {#SubsampleEntry data-text="SubsampleEntry"}
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=360)*
@@ -4191,9 +4087,7 @@ each range in the subsample.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### TimelineFunction  {#TimelineFunction data-text="TimelineFunction"}
 *Defined in [fuchsia.media/timeline_function.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/timeline_function.fidl;l=41)*
@@ -4534,9 +4428,7 @@ displayed.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

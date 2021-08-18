@@ -28,15 +28,11 @@ processing this method.</p>
 
 
 #### Request {#TestRunner.Done_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TestRunner.Done_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Fail {#TestRunner.Fail}
 
@@ -75,9 +71,7 @@ test program ends as a failure.</p>
 
 
 #### Response {#TestRunner.Identify_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### PassTestPoint {#TestRunner.PassTestPoint}
 
@@ -85,9 +79,7 @@ test program ends as a failure.</p>
 
 
 #### Request {#TestRunner.PassTestPoint_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -136,15 +128,11 @@ reply back as an acknowledgement when it starts processing this method.</p>
 
 
 #### Request {#TestRunner.Teardown_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TestRunner.Teardown_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### WillTerminate {#TestRunner.WillTerminate}
 
@@ -235,9 +223,7 @@ Put()s to <code>key</code> are queued up until they are read by a <code>Get()</c
 
 
 #### Response {#TestRunnerStore.Put_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

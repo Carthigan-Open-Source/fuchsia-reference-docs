@@ -74,9 +74,7 @@
 
 
 #### Request {#SerialImpl.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SerialImpl.GetInfo_Response}
@@ -99,9 +97,7 @@
 
 
 #### Request {#SerialImpl.Read_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SerialImpl.Read_Response}
@@ -199,9 +195,7 @@ from these callbacks.</p>
 
 
 #### Response {#SerialNotify.Callback_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

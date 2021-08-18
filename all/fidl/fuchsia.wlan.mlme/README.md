@@ -458,9 +458,7 @@
 
 
 #### Request {#MLME.ListMinstrelPeers_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MLME.ListMinstrelPeers_Response}
@@ -611,9 +609,7 @@
 
 
 #### Request {#MLME.QueryDeviceInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MLME.QueryDeviceInfo_Response}
@@ -848,9 +844,7 @@
 
 
 #### Request {#MLME.StatsQueryReq_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -875,9 +869,7 @@
 
 
 #### Request {#MLME.StopCaptureFrames_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -918,9 +910,7 @@
 
 
 #### Request {#MLME.WmmStatusReq_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

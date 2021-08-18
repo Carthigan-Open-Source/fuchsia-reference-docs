@@ -47,9 +47,7 @@ lifetime of the client's connection to the Camera.</p>
 <p><b>DEPRECATED </b>- Use GetConfigurations2</p>
 
 #### Request {#Device.GetConfigurations_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetConfigurations_Response}
@@ -70,9 +68,7 @@ lifetime of the client's connection to the Camera.</p>
 
 
 #### Request {#Device.GetConfigurations2_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetConfigurations2_Response}
@@ -93,9 +89,7 @@ known a priori for a given device apply to the current camera.</p>
 
 
 #### Request {#Device.GetIdentifier_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetIdentifier_Response}
@@ -164,9 +158,7 @@ clients. When transitioning to the unmuted state, this method returns immediatel
 
 
 #### Response {#Device.SetSoftwareMuteState_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### WatchCurrentConfiguration {#Device.WatchCurrentConfiguration}
 
@@ -175,9 +167,7 @@ returned configuration, or is called by a client for the first time.</p>
 
 
 #### Request {#Device.WatchCurrentConfiguration_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.WatchCurrentConfiguration_Response}
@@ -199,9 +189,7 @@ clients associated with this physical camera will stop receiving new frames.</p>
 
 
 #### Request {#Device.WatchMuteState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.WatchMuteState_Response}
@@ -269,9 +257,7 @@ is temporary on such a platform.</p>
 
 
 #### Request {#DeviceWatcher.WatchDevices_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceWatcher.WatchDevices_Response}
@@ -297,9 +283,7 @@ collection.</p>
 <p><b>DEPRECATED </b>- Use GetNextFrame2</p>
 
 #### Request {#Stream.GetNextFrame_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Stream.GetNextFrame_Response}
@@ -323,9 +307,7 @@ return only after the negotiation is complete and a new collection is available.
 
 
 #### Request {#Stream.GetNextFrame2_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Stream.GetNextFrame2_Response}
@@ -345,9 +327,7 @@ corresponding to this stream as returned by |Device.GetConfigurations|.</p>
 <p><b>DEPRECATED </b>- Use GetProperties2</p>
 
 #### Request {#Stream.GetProperties_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Stream.GetProperties_Response}
@@ -367,9 +347,7 @@ corresponding to this stream as returned by |Device.GetConfigurations|.</p>
 
 
 #### Request {#Stream.GetProperties2_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Stream.GetProperties2_Response}
@@ -477,9 +455,7 @@ their |fuchsia.sysmem.BufferMemoryConstraints|.</p>
 
 
 #### Request {#Stream.WatchBufferCollection_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Stream.WatchBufferCollection_Response}
@@ -500,9 +476,7 @@ the use of the new region. See SetCropRegion for a description of the region par
 
 
 #### Request {#Stream.WatchCropRegion_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Stream.WatchCropRegion_Response}
@@ -523,9 +497,7 @@ the new orientation.</p>
 
 
 #### Request {#Stream.WatchOrientation_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Stream.WatchOrientation_Response}
@@ -546,9 +518,7 @@ the new resolution.</p>
 
 
 #### Request {#Stream.WatchResolution_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Stream.WatchResolution_Response}

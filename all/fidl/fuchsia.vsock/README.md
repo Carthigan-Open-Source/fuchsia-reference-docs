@@ -92,9 +92,7 @@ queued sends will complete, but any additional sends will generate errors</p>
 
 
 #### Request {#Connection.Shutdown_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

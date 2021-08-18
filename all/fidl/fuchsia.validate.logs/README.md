@@ -62,9 +62,7 @@ Returns an error if record contains unsupported type</p>
 
 
 #### Response {#LogSinkPuppet.EmitLog_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### EmitPrintfLog {#LogSinkPuppet.EmitPrintfLog}
 
@@ -83,9 +81,7 @@ Returns an error if record contains unsupported type</p>
 
 
 #### Response {#LogSinkPuppet.EmitPrintfLog_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### GetInfo {#LogSinkPuppet.GetInfo}
 
@@ -93,9 +89,7 @@ Returns an error if record contains unsupported type</p>
 
 
 #### Request {#LogSinkPuppet.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#LogSinkPuppet.GetInfo_Response}
@@ -114,15 +108,11 @@ Returns an error if record contains unsupported type</p>
 
 
 #### Request {#LogSinkPuppet.StopInterestListener_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#LogSinkPuppet.StopInterestListener_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

@@ -19,9 +19,7 @@
 
 
 #### Request {#WlanphyImpl.ClearCountry_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#WlanphyImpl.ClearCountry_Response}
@@ -101,9 +99,7 @@ country directly from the firmware, where possible.</p>
 
 
 #### Request {#WlanphyImpl.GetCountry_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#WlanphyImpl.GetCountry_Response}
@@ -127,9 +123,7 @@ country directly from the firmware, where possible.</p>
 
 
 #### Request {#WlanphyImpl.Query_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#WlanphyImpl.Query_Response}

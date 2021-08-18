@@ -109,9 +109,7 @@ considered an error.</p>
 
 
 #### Request {#Sysmem.UnregisterSecureMem_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sysmem.UnregisterSecureMem_Response}

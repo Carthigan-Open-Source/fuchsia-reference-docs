@@ -55,15 +55,11 @@
 
 
 #### Request {#SimpleServer.Ping_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SimpleServer.Ping_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## TestServer {#TestServer}
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=64)*
@@ -139,9 +135,7 @@
 
 
 #### Response {#TestServer.EmptyEvent_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### EventEvent {#TestServer.EventEvent}
 
@@ -182,9 +176,7 @@
 
 
 #### Response {#TestServer.NeverEvent_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OneWayExampleBits {#TestServer.OneWayExampleBits}
 
@@ -239,9 +231,7 @@
 
 
 #### Request {#TestServer.OneWayNoArgs_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -292,9 +282,7 @@
 
 
 #### Request {#TestServer.ReceivedOneWayExampleBits_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TestServer.ReceivedOneWayExampleBits_Response}
@@ -312,9 +300,7 @@
 
 
 #### Request {#TestServer.ReceivedOneWayExampleTable_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TestServer.ReceivedOneWayExampleTable_Response}
@@ -332,9 +318,7 @@
 
 
 #### Request {#TestServer.ReceivedOneWayExampleXunion_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TestServer.ReceivedOneWayExampleXunion_Response}
@@ -352,9 +336,7 @@
 
 
 #### Request {#TestServer.ReceivedOneWayNoArgs_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TestServer.ReceivedOneWayNoArgs_Response}
@@ -372,9 +354,7 @@
 
 
 #### Request {#TestServer.ReceivedOneWayString_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TestServer.ReceivedOneWayString_Response}
@@ -392,9 +372,7 @@
 
 
 #### Request {#TestServer.ReceivedOneWayThreeArgs_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TestServer.ReceivedOneWayThreeArgs_Response}
@@ -632,9 +610,7 @@
 
 
 #### Request {#TestServer.SendEmptyEvent_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -764,15 +740,11 @@
 
 
 #### Request {#TestServer.TwoWayNoArgs_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TestServer.TwoWayNoArgs_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### TwoWayOneHandleArg {#TestServer.TwoWayOneHandleArg}
 
@@ -950,9 +922,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### ExampleStruct  {#ExampleStruct data-text="ExampleStruct"}
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=26)*
@@ -1260,9 +1230,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### TestServer_ReplyWithErrorMore_Response  {#TestServer_ReplyWithErrorMore_Response data-text="TestServer_ReplyWithErrorMore_Response"}
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=186)*
@@ -1314,9 +1282,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### TestSimpleTable  {#TestSimpleTable data-text="TestSimpleTable"}
 *Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=22)*

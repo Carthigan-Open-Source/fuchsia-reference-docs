@@ -55,9 +55,7 @@ ranges, which are defined based on the Actor's specified <code>trip_points</code
 
 
 #### Response {#Actor.SetThermalState_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Controller {#Controller}
 *Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=47)*
@@ -138,9 +136,7 @@ be returned.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### TripPoint  {#TripPoint data-text="TripPoint"}
 *Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=37)*

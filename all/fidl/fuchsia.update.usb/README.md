@@ -79,9 +79,7 @@ system update.</li>
 
 
 #### Request {#Monitor.OnUpdateStarted_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

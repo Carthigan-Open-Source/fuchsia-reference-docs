@@ -85,9 +85,7 @@ configuration, connectivity mode and band.</p>
 
 
 #### Request {#AccessPointController.StopAllAccessPoints_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -181,9 +179,7 @@ acknowledged the update).</p>
 
 
 #### Response {#AccessPointStateUpdates.OnAccessPointStateUpdate_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## ClientController {#ClientController}
 *Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=47)*
@@ -334,9 +330,7 @@ other device operation (for example, acting as an access point).</p>
 
 
 #### Request {#ClientController.StartClientConnections_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ClientController.StartClientConnections_Response}
@@ -356,9 +350,7 @@ new connections.</p>
 
 
 #### Request {#ClientController.StopClientConnections_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ClientController.StopClientConnections_Response}
@@ -465,9 +457,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 
 
 #### Response {#ClientStateUpdates.OnClientStateUpdate_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## NetworkConfigIterator {#NetworkConfigIterator}
 *Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=161)*
@@ -481,9 +471,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 
 
 #### Request {#NetworkConfigIterator.GetNext_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkConfigIterator.GetNext_Response}
@@ -513,9 +501,7 @@ after all scan results have been retrieved.</p>
 
 
 #### Request {#ScanResultIterator.GetNext_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ScanResultIterator.GetNext_Response}
@@ -538,9 +524,7 @@ after all scan results have been retrieved.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### ClientController_SaveNetwork_Response  {#ClientController_SaveNetwork_Response data-text="ClientController_SaveNetwork_Response"}
 *Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=79)*
@@ -548,9 +532,7 @@ after all scan results have been retrieved.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Empty  {#Empty data-text="Empty"}
 *Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=67)*
@@ -559,9 +541,7 @@ after all scan results have been retrieved.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### NetworkIdentifier  {#NetworkIdentifier data-text="NetworkIdentifier"}
 *Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=24)*

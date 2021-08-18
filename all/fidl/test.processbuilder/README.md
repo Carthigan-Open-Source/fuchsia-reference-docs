@@ -18,9 +18,7 @@
 
 
 #### Request {#Util.DumpNamespace_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Util.DumpNamespace_Response}
@@ -38,9 +36,7 @@
 
 
 #### Request {#Util.GetArgumentCount_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Util.GetArgumentCount_Response}
@@ -58,9 +54,7 @@
 
 
 #### Request {#Util.GetArguments_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Util.GetArguments_Response}
@@ -78,9 +72,7 @@
 
 
 #### Request {#Util.GetEnvironment_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Util.GetEnvironment_Response}
@@ -98,9 +90,7 @@
 
 
 #### Request {#Util.GetEnvironmentCount_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Util.GetEnvironmentCount_Response}
@@ -118,9 +108,7 @@
 
 
 #### Request {#Util.GetLifecycleKoid_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Util.GetLifecycleKoid_Response}

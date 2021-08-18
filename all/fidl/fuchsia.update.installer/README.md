@@ -27,9 +27,7 @@ result will be absent.</p>
 
 
 #### Request {#Installer.GetLastUpdateResult_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Installer.GetLastUpdateResult_Response}
@@ -224,9 +222,7 @@ manner.</p>
 
 
 #### Response {#Monitor.OnState_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## RebootController {#RebootController}
 *Defined in [fuchsia.update.installer/installer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=88)*
@@ -244,9 +240,7 @@ even if this <a class='link' href='#RebootController'>RebootController</a> conne
 
 
 #### Request {#RebootController.Detach_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -261,9 +255,7 @@ timing of the reboot, behaving as if the update attempt was not given a
 
 
 #### Request {#RebootController.Unblock_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

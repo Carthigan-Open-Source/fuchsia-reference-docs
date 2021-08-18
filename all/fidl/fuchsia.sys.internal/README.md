@@ -176,9 +176,7 @@ in order to allow appmgr to construct and buffer <code>LogConnectionListener</co
 
 
 #### Request {#LogConnector.TakeLogConnectionListener_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#LogConnector.TakeLogConnectionListener_Response}

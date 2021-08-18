@@ -297,9 +297,7 @@ empty).</li>
 
 
 #### Request {#Shell.Shutdown_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Shell.Shutdown_Response}

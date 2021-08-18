@@ -219,9 +219,7 @@ volume.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Volume_Unlock_Response  {#Volume_Unlock_Response data-text="Volume_Unlock_Response"}
 *Defined in [fuchsia.fxfs/fxfs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/fxfs/fidl/fxfs.fidl;l=43)*
@@ -229,9 +227,7 @@ volume.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

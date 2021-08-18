@@ -25,9 +25,7 @@ errors are considered fatal and will result in the channel being closed.</p>
 
 
 #### Request {#Watcher.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Watcher.Watch_Response}

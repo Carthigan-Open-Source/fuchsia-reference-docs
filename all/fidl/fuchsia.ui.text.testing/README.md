@@ -22,9 +22,7 @@ RunTest should contain a fresh TextField handle that points to an empty text fie
 
 
 #### Request {#TextFieldTestSuite.ListTests_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TextFieldTestSuite.ListTests_Response}

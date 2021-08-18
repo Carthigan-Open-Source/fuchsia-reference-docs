@@ -34,9 +34,7 @@ occured, if one exists, and all media button events going forward.</p>
 
 
 #### Response {#DeviceListenerRegistry.RegisterListener_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### RegisterMediaButtonsListener {#DeviceListenerRegistry.RegisterMediaButtonsListener}
 
@@ -93,9 +91,7 @@ acknowledgment returns. Non-compliance results in channel closure.</p>
 
 
 #### Response {#DisplayBacklight.SetMinimumRgb_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## MediaButtonsListener {#MediaButtonsListener}
 *Defined in [fuchsia.ui.policy/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/device_listener.fidl;l=32)*
@@ -121,9 +117,7 @@ registered media buttons event occurs.</p>
 
 
 #### Response {#MediaButtonsListener.OnEvent_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnMediaButtonsEvent {#MediaButtonsListener.OnMediaButtonsEvent}
 

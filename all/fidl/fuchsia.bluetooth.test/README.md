@@ -131,9 +131,7 @@ change.
 
 
 #### Request {#HciEmulator.WatchControllerParameters_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HciEmulator.WatchControllerParameters_Response}
@@ -157,9 +155,7 @@ a response as soon as there is a change to the scan state.
 
 
 #### Request {#HciEmulator.WatchLeScanStates_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HciEmulator.WatchLeScanStates_Response}
@@ -184,9 +180,7 @@ already pending.
 
 
 #### Request {#HciEmulator.WatchLegacyAdvertisingStates_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HciEmulator.WatchLegacyAdvertisingStates_Response}
@@ -224,9 +218,7 @@ procedure is acknowledged with an empty response.</p>
 
 
 #### Response {#Peer.AssignConnectionStatus_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### EmulateDisconnectionComplete {#Peer.EmulateDisconnectionComplete}
 
@@ -234,9 +226,7 @@ procedure is acknowledged with an empty response.</p>
 
 
 #### Request {#Peer.EmulateDisconnectionComplete_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -269,9 +259,7 @@ a response as soon as there is a change to the connection state.</p>
 
 
 #### Request {#Peer.WatchConnectionStates_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Peer.WatchConnectionStates_Response}
@@ -341,9 +329,7 @@ a response as soon as there is a change to the connection state.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### HciEmulator_AddLowEnergyPeer_Response  {#HciEmulator_AddLowEnergyPeer_Response data-text="HciEmulator_AddLowEnergyPeer_Response"}
 *Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=169)*
@@ -351,9 +337,7 @@ a response as soon as there is a change to the connection state.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### HciEmulator_Publish_Response  {#HciEmulator_Publish_Response data-text="HciEmulator_Publish_Response"}
 *Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=152)*
@@ -361,9 +345,7 @@ a response as soon as there is a change to the connection state.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

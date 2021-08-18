@@ -20,9 +20,7 @@
 
 
 #### Response {#Paddle.Down_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### NewGame {#Paddle.NewGame}
 
@@ -47,9 +45,7 @@
 
 
 #### Response {#Paddle.Stop_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Up {#Paddle.Up}
 
@@ -58,9 +54,7 @@
 
 
 #### Response {#Paddle.Up_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## TennisService {#TennisService}
 *Defined in [fuchsia.game.tennis/tennis.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.game.tennis/tennis.fidl;l=7)*
@@ -72,9 +66,7 @@
 
 
 #### Request {#TennisService.GetState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TennisService.GetState_Response}

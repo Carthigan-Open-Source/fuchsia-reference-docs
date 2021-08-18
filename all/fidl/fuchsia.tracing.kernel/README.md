@@ -19,9 +19,7 @@
 
 
 #### Request {#Controller.Rewind_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.Rewind_Response}
@@ -66,9 +64,7 @@
 
 
 #### Request {#Controller.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.Stop_Response}
@@ -93,9 +89,7 @@
 
 
 #### Request {#Reader.GetBytesWritten_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Reader.GetBytesWritten_Response}

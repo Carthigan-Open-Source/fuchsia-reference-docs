@@ -24,9 +24,7 @@ oldest report to make room for an incoming report.</p>
 
 
 #### Request {#InputDevice.GetDescriptor_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#InputDevice.GetDescriptor_Response}
@@ -46,9 +44,7 @@ the device's features.</p>
 
 
 #### Request {#InputDevice.GetFeatureReport_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#InputDevice.GetFeatureReport_Response}
@@ -152,9 +148,7 @@ again will return ZX_ERR_ALREADY_BOUND.</p>
 
 
 #### Request {#InputReportsReader.ReadInputReports_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#InputReportsReader.ReadInputReports_Response}
@@ -262,9 +256,7 @@ assign sensible ids.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### InputDevice_SetFeatureReport_Response  {#InputDevice_SetFeatureReport_Response data-text="InputDevice_SetFeatureReport_Response"}
 *Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=58)*
@@ -272,9 +264,7 @@ assign sensible ids.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### InputReportsReader_ReadInputReports_Response  {#InputReportsReader_ReadInputReports_Response data-text="InputReportsReader_ReadInputReports_Response"}
 *Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=20)*

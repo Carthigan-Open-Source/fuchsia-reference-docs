@@ -18,9 +18,7 @@
 
 
 #### Request {#ComponentController.Detach_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -29,9 +27,7 @@
 
 
 #### Request {#ComponentController.Kill_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -42,9 +38,7 @@
 
 
 #### Response {#ComponentController.OnDirectoryReady_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnTerminated {#ComponentController.OnTerminated}
 
@@ -166,9 +160,7 @@
 
 
 #### Request {#EnvironmentController.Detach_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -177,15 +169,11 @@
 
 
 #### Request {#EnvironmentController.Kill_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#EnvironmentController.Kill_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnCreated {#EnvironmentController.OnCreated}
 
@@ -194,9 +182,7 @@
 
 
 #### Response {#EnvironmentController.OnCreated_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## JobProvider {#JobProvider}
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=210)*
@@ -208,9 +194,7 @@
 
 
 #### Request {#JobProvider.GetJob_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#JobProvider.GetJob_Response}

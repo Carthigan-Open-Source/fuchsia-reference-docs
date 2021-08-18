@@ -19,9 +19,7 @@
 
 
 #### Request {#Device.GetDeviceInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetDeviceInfo_Response}
@@ -108,9 +106,7 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
 
 
 #### Request {#Device.GetFanLevel_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetFanLevel_Response}
@@ -134,9 +130,7 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
 
 
 #### Request {#Device.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetInfo_Response}
@@ -161,9 +155,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
 
 
 #### Request {#Device.GetStateChangeEvent_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetStateChangeEvent_Response}
@@ -187,9 +179,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
 
 
 #### Request {#Device.GetStateChangePort_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetStateChangePort_Response}
@@ -213,9 +203,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
 
 
 #### Request {#Device.GetTemperatureCelsius_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetTemperatureCelsius_Response}

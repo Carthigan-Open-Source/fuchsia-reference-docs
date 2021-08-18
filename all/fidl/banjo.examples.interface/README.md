@@ -20,15 +20,11 @@
 
 
 #### Request {#Baker.DeRegister_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Baker.DeRegister_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Register {#Baker.Register}
 
@@ -47,9 +43,7 @@
 
 
 #### Response {#Baker.Register_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## CookieMaker {#CookieMaker}
 *Defined in [banjo.examples.interface/interface.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/interface.test.fidl;l=21)*

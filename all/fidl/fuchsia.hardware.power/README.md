@@ -50,9 +50,7 @@
 
 
 #### Request {#Power.GetPowerDomainStatus_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Power.GetPowerDomainStatus_Response}
@@ -76,9 +74,7 @@
 
 
 #### Request {#Power.GetSupportedVoltageRange_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Power.GetSupportedVoltageRange_Response}
@@ -207,9 +203,7 @@ a dependent of this power domain.</p>
 
 
 #### Request {#Power.UnregisterPowerDomain_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Power.UnregisterPowerDomain_Response}
@@ -264,9 +258,7 @@ a dependent of this power domain.</p>
 
 
 #### Request {#Source.GetBatteryInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Source.GetBatteryInfo_Response}
@@ -290,9 +282,7 @@ a dependent of this power domain.</p>
 
 
 #### Request {#Source.GetPowerInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Source.GetPowerInfo_Response}
@@ -318,9 +308,7 @@ state is read via <code>GetPowerInfo</code>.</p>
 
 
 #### Request {#Source.GetStateChangeEvent_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Source.GetStateChangeEvent_Response}

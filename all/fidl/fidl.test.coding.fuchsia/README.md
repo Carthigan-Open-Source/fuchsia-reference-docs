@@ -308,9 +308,7 @@ instead.</p>
 
 
 #### Request {#Llcpp.Action_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Llcpp.Action_Response}
@@ -328,9 +326,7 @@ instead.</p>
 
 
 #### Request {#Llcpp.EnumAction_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Llcpp.EnumAction_Response}
@@ -354,9 +350,7 @@ instead.</p>
 
 
 #### Request {#Simple.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Simple.Close_Response}

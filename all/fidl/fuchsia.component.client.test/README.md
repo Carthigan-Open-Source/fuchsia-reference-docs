@@ -32,15 +32,11 @@
 
 
 #### Request {#ServiceA.Foo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ServiceA.Foo_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## ServiceA {#ServiceA}
 *Defined in [fuchsia.component.client.test/client.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/tests/client.test.fidl;l=8)*
@@ -54,15 +50,11 @@
 
 
 #### Request {#ServiceA.Foo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ServiceA.Foo_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## ServiceB {#ServiceB}
 *Defined in [fuchsia.component.client.test/client.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component/tests/client.test.fidl;l=15)*
@@ -76,15 +68,11 @@
 
 
 #### Request {#ServiceB.Foo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ServiceB.Foo_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## ServiceB {#ServiceB}
 *Defined in [fuchsia.component.client.test/client.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/tests/client.test.fidl;l=15)*
@@ -98,15 +86,11 @@
 
 
 #### Request {#ServiceB.Foo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ServiceB.Foo_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

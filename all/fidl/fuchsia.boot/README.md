@@ -280,9 +280,7 @@ Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
 
 
 #### Request {#ReadOnlyLog.Get_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ReadOnlyLog.Get_Response}
@@ -307,9 +305,7 @@ Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
 
 
 #### Request {#RootResource.Get_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RootResource.Get_Response}
@@ -334,9 +330,7 @@ Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
 
 
 #### Request {#WriteOnlyLog.Get_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#WriteOnlyLog.Get_Response}

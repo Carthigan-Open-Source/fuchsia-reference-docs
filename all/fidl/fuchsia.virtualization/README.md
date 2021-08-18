@@ -20,9 +20,7 @@
 
 
 #### Request {#BalloonController.GetMemStats_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BalloonController.GetMemStats_Response}
@@ -46,9 +44,7 @@
 
 
 #### Request {#BalloonController.GetNumPages_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BalloonController.GetNumPages_Response}
@@ -98,9 +94,7 @@ with a shell.</p>
 
 
 #### Request {#Guest.GetConsole_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Guest.GetConsole_Response}
@@ -122,9 +116,7 @@ with the guest kernel's serial logs.</p>
 
 
 #### Request {#Guest.GetSerial_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Guest.GetSerial_Response}
@@ -149,9 +141,7 @@ with the guest kernel's serial logs.</p>
 
 
 #### Request {#GuestConfigProvider.Get_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#GuestConfigProvider.Get_Response}
@@ -519,9 +509,7 @@ naming resources and dumping debug info.</p>
 
 
 #### Request {#Manager.List_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Manager.List_Response}
@@ -651,9 +639,7 @@ instance is returned so that it can be uniquely identified.</p>
 
 
 #### Request {#Realm.ListInstances_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Realm.ListInstances_Response}

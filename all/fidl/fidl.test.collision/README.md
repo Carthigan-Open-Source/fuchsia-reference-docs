@@ -23,9 +23,7 @@
 
 
 #### Request {#ReturnsCollision.NameCollision_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ReturnsCollision.NameCollision_Response}
@@ -54,9 +52,7 @@
 
 
 #### Response {#ReturnsCollision.NullableUnionCollision_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### UnionCollision {#ReturnsCollision.UnionCollision}
 
@@ -74,9 +70,7 @@
 
 
 #### Response {#ReturnsCollision.UnionCollision_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

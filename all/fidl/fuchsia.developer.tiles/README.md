@@ -88,9 +88,7 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
 
 
 #### Request {#Controller.ListTiles_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.ListTiles_Response}
@@ -124,9 +122,7 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
 
 
 #### Request {#Controller.Quit_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

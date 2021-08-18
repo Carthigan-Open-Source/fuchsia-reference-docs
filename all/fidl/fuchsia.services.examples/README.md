@@ -20,9 +20,7 @@ what the calling process is thinking.</p>
 
 
 #### Request {#MindReader.ReadMind_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MindReader.ReadMind_Response}
@@ -48,9 +46,7 @@ to it to extract the current thought.</p>
 
 
 #### Request {#ThoughtLeaker.CurrentThought_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ThoughtLeaker.CurrentThought_Response}

@@ -29,9 +29,7 @@ itself, which will cause <code>ElementController</code> to close.</p>
 
 
 #### Request {#ElementController.GetAnnotations_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ElementController.GetAnnotations_Response}
@@ -292,9 +290,7 @@ could not be started. No session will be running at this point.</li>
 
 
 #### Request {#Restarter.Restart_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Restarter.Restart_Response}
@@ -359,9 +355,7 @@ been updated and incorporated into the presentation.</p>
 
 
 #### Response {#ViewController.Annotate_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Dismiss {#ViewController.Dismiss}
 
@@ -373,9 +367,7 @@ instance serving the view can be terminated.</p>
 
 
 #### Request {#ViewController.Dismiss_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -387,9 +379,7 @@ instance serving the view can be terminated.</p>
 
 
 #### Response {#ViewController.OnPresented_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -451,9 +441,7 @@ and validate annotation entries based on their own conventions.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### ElementManager_ProposeElement_Response  {#ElementManager_ProposeElement_Response data-text="ElementManager_ProposeElement_Response"}
 *Defined in [fuchsia.session/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/element_manager.fidl;l=63)*
@@ -461,9 +449,7 @@ and validate annotation entries based on their own conventions.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Launcher_Launch_Response  {#Launcher_Launch_Response data-text="Launcher_Launch_Response"}
 *Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=26)*
@@ -471,9 +457,7 @@ and validate annotation entries based on their own conventions.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Restarter_Restart_Response  {#Restarter_Restart_Response data-text="Restarter_Restart_Response"}
 *Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=55)*
@@ -481,9 +465,7 @@ and validate annotation entries based on their own conventions.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

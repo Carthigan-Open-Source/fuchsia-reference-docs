@@ -372,15 +372,11 @@ Safe to call if the wlanmac is already stopped.</p>
 
 
 #### Request {#Wlanmac.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Wlanmac.Stop_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### UpdateWmmParams {#Wlanmac.UpdateWmmParams}
 
@@ -445,9 +441,7 @@ the completion state of the transmission itself.</p>
 
 
 #### Response {#WlanmacIfc.CompleteTx_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### HwScanComplete {#WlanmacIfc.HwScanComplete}
 
@@ -545,9 +539,7 @@ the completion state of the transmission itself.</p>
 
 
 #### Response {#WlanmacIfc.Status_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

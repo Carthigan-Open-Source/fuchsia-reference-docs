@@ -141,9 +141,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 #### Request {#Validate.Publish_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Validate.Publish_Response}
@@ -162,9 +160,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 #### Request {#Validate.Unpublish_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Validate.Unpublish_Response}

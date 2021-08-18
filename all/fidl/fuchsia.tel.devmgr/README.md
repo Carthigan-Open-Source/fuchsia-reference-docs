@@ -70,9 +70,7 @@ inotify instance on inotify init.</li>
 
 
 #### Response {#IsolatedDevmgr.AddInotifyFilter_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### AdvisoryLock {#IsolatedDevmgr.AdvisoryLock}
 
@@ -165,9 +163,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 #### Request {#IsolatedDevmgr.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#IsolatedDevmgr.Close_Response}
@@ -188,9 +184,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#IsolatedDevmgr.Describe_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#IsolatedDevmgr.Describe_Response}
@@ -210,9 +204,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#IsolatedDevmgr.GetAttr_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#IsolatedDevmgr.GetAttr_Response}
@@ -239,9 +231,7 @@ access to it at a later point in time.</p>
 
 
 #### Request {#IsolatedDevmgr.GetToken_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#IsolatedDevmgr.GetToken_Response}
@@ -311,9 +301,7 @@ meant as an in-progress replacement.</p>
 
 
 #### Request {#IsolatedDevmgr.NodeGetFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#IsolatedDevmgr.NodeGetFlags_Response}
@@ -595,9 +583,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 
 
 #### Request {#IsolatedDevmgr.Rewind_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#IsolatedDevmgr.Rewind_Response}
@@ -651,9 +637,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 
 
 #### Request {#IsolatedDevmgr.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#IsolatedDevmgr.Sync_Response}

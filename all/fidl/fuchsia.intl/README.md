@@ -25,9 +25,7 @@ override it and apply additional customizations.</p>
 
 
 #### Request {#PropertyProvider.GetProfile_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PropertyProvider.GetProfile_Response}
@@ -48,9 +46,7 @@ override it and apply additional customizations.</p>
 
 
 #### Response {#PropertyProvider.OnChange_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## TimeZones {#TimeZones}
 *Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=65)*

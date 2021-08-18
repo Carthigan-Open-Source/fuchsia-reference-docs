@@ -69,9 +69,7 @@ against this enrollment.</p>
 
 
 #### Request {#StorageUnlockMechanism.Enroll_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StorageUnlockMechanism.Enroll_Response}

@@ -148,9 +148,7 @@
 
 
 #### Request {#ErrorSyntaxProtocol.TestErrorSyntax_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ErrorSyntaxProtocol.TestErrorSyntax_Response}
