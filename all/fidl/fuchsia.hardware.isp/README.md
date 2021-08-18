@@ -63,6 +63,32 @@
             </td>
         </tr></table>
 
+### SetDefaultSensorMode {#Isp.SetDefaultSensorMode}
+
+<p>Sets the ISP driver's idea of default sensor mode.</p>
+
+
+#### Request {#Isp.SetDefaultSensorMode_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Isp.SetDefaultSensorMode_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 ### SetFrameRateRange {#Isp.SetFrameRateRange}
 
 
