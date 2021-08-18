@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## WlanifImpl {#WlanifImpl}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=701)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=700)*
 
 
 
@@ -529,7 +529,7 @@
     </table>
 
 ## WlanifImplIfc {#WlanifImplIfc}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=616)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=615)*
 
 
 
@@ -1028,7 +1028,7 @@
 ## **STRUCTS**
 
 ### DeleteKeyDescriptor  {#DeleteKeyDescriptor data-text="DeleteKeyDescriptor"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=151)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=150)*
 
 
 
@@ -1053,7 +1053,7 @@
         </tr><tr id="DeleteKeyDescriptor.address">
             <td><code>address</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -1062,7 +1062,7 @@
 </table>
 
 ### SetKeyDescriptor  {#SetKeyDescriptor data-text="SetKeyDescriptor"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=134)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=133)*
 
 
 
@@ -1095,7 +1095,7 @@
         </tr><tr id="SetKeyDescriptor.address">
             <td><code>address</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -1128,7 +1128,7 @@
 </table>
 
 ### WlanifAntennaId  {#WlanifAntennaId data-text="WlanifAntennaId"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=451)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=450)*
 
 <p>Identifier for antenna.</p>
 
@@ -1156,7 +1156,7 @@
 </table>
 
 ### WlanifApMlmeStats  {#WlanifApMlmeStats data-text="WlanifApMlmeStats"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=578)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=577)*
 
 
 
@@ -1174,7 +1174,7 @@
 </table>
 
 ### WlanifAssocConfirm  {#WlanifAssocConfirm data-text="WlanifAssocConfirm"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=288)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=287)*
 
 
 
@@ -1216,7 +1216,7 @@
 </table>
 
 ### WlanifAssocInd  {#WlanifAssocInd data-text="WlanifAssocInd"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=98)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=97)*
 
 
 
@@ -1225,7 +1225,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAssocInd.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -1282,7 +1282,7 @@
 </table>
 
 ### WlanifAssocReq  {#WlanifAssocReq data-text="WlanifAssocReq"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=90)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=89)*
 
 
 
@@ -1291,7 +1291,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAssocReq.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -1332,7 +1332,7 @@
 </table>
 
 ### WlanifAssocResp  {#WlanifAssocResp data-text="WlanifAssocResp"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=295)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=294)*
 
 
 
@@ -1341,7 +1341,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAssocResp.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -1366,7 +1366,7 @@
 </table>
 
 ### WlanifAuthConfirm  {#WlanifAuthConfirm data-text="WlanifAuthConfirm"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=253)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=252)*
 
 
 
@@ -1375,7 +1375,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAuthConfirm.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -1400,7 +1400,7 @@
 </table>
 
 ### WlanifAuthInd  {#WlanifAuthInd data-text="WlanifAuthInd"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=80)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=79)*
 
 
 
@@ -1409,7 +1409,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAuthInd.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -1426,7 +1426,7 @@
 </table>
 
 ### WlanifAuthReq  {#WlanifAuthReq data-text="WlanifAuthReq"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=70)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=69)*
 
 
 
@@ -1435,7 +1435,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAuthReq.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -1468,7 +1468,7 @@
 </table>
 
 ### WlanifAuthResp  {#WlanifAuthResp data-text="WlanifAuthResp"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=259)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=258)*
 
 
 
@@ -1477,7 +1477,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAuthResp.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -1494,7 +1494,7 @@
 </table>
 
 ### WlanifBandCapabilities  {#WlanifBandCapabilities data-text="WlanifBandCapabilities"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=362)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=361)*
 
 
 
@@ -1585,7 +1585,7 @@
 </table>
 
 ### WlanifCapturedFrameResult  {#WlanifCapturedFrameResult data-text="WlanifCapturedFrameResult"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=601)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=600)*
 
 
 
@@ -1603,7 +1603,7 @@
 </table>
 
 ### WlanifChannelSwitchInfo  {#WlanifChannelSwitchInfo data-text="WlanifChannelSwitchInfo"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=605)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=604)*
 
 
 
@@ -1621,7 +1621,7 @@
 </table>
 
 ### WlanifClientMlmeStats  {#WlanifClientMlmeStats data-text="WlanifClientMlmeStats"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=560)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=559)*
 
 
 
@@ -1723,7 +1723,7 @@
 </table>
 
 ### WlanifCounter  {#WlanifCounter data-text="WlanifCounter"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=395)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=394)*
 
 
 
@@ -1749,7 +1749,7 @@
 </table>
 
 ### WlanifDeauthConfirm  {#WlanifDeauthConfirm data-text="WlanifDeauthConfirm"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=264)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=263)*
 
 
 
@@ -1758,7 +1758,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDeauthConfirm.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -1767,7 +1767,7 @@
 </table>
 
 ### WlanifDeauthIndication  {#WlanifDeauthIndication data-text="WlanifDeauthIndication"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=268)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=267)*
 
 
 
@@ -1776,7 +1776,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDeauthIndication.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -1803,7 +1803,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 </table>
 
 ### WlanifDeauthReq  {#WlanifDeauthReq data-text="WlanifDeauthReq"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=85)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=84)*
 
 
 
@@ -1812,7 +1812,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDeauthReq.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -1829,7 +1829,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 </table>
 
 ### WlanifDelKeysReq  {#WlanifDelKeysReq data-text="WlanifDelKeysReq"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=157)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=156)*
 
 
 
@@ -1855,7 +1855,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 </table>
 
 ### WlanifDisassocConfirm  {#WlanifDisassocConfirm data-text="WlanifDisassocConfirm"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=301)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=300)*
 
 
 
@@ -1873,7 +1873,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 </table>
 
 ### WlanifDisassocIndication  {#WlanifDisassocIndication data-text="WlanifDisassocIndication"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=305)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=304)*
 
 
 
@@ -1882,7 +1882,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDisassocIndication.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -1909,7 +1909,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### WlanifDisassocReq  {#WlanifDisassocReq data-text="WlanifDisassocReq"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=108)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=107)*
 
 
 
@@ -1918,7 +1918,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDisassocReq.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -1935,7 +1935,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### WlanifDispatcherStats  {#WlanifDispatcherStats data-text="WlanifDispatcherStats"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=409)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=408)*
 
 
 
@@ -1977,7 +1977,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### WlanifEapolConfirm  {#WlanifEapolConfirm data-text="WlanifEapolConfirm"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=339)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=338)*
 
 
 
@@ -1994,7 +1994,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
         </tr><tr id="WlanifEapolConfirm.dst_addr">
             <td><code>dst_addr</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td><p>This value corresponds to the dst_addr in the EapolRequest we're confirming.
 IEEE 802.11-2016 does not include this field, but we need it to disambiguate
@@ -2006,7 +2006,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### WlanifEapolIndication  {#WlanifEapolIndication data-text="WlanifEapolIndication"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=352)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=351)*
 
 
 
@@ -2015,7 +2015,7 @@ if multiple EAPoL handshakes are ongoing.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifEapolIndication.src_addr">
             <td><code>src_addr</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -2023,7 +2023,7 @@ if multiple EAPoL handshakes are ongoing.</p>
         </tr><tr id="WlanifEapolIndication.dst_addr">
             <td><code>dst_addr</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -2040,7 +2040,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### WlanifEapolReq  {#WlanifEapolReq data-text="WlanifEapolReq"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=162)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=161)*
 
 
 
@@ -2049,7 +2049,7 @@ if multiple EAPoL handshakes are ongoing.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifEapolReq.src_addr">
             <td><code>src_addr</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -2057,7 +2057,7 @@ if multiple EAPoL handshakes are ongoing.</p>
         </tr><tr id="WlanifEapolReq.dst_addr">
             <td><code>dst_addr</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -2074,7 +2074,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### WlanifHistBucket  {#WlanifHistBucket data-text="WlanifHistBucket"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=422)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=421)*
 
 <p>Histogram bucket.</p>
 
@@ -2104,7 +2104,7 @@ described below in the comments for each type.</p>
 </table>
 
 ### WlanifJoinConfirm  {#WlanifJoinConfirm data-text="WlanifJoinConfirm"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=240)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=239)*
 
 
 
@@ -2122,7 +2122,7 @@ described below in the comments for each type.</p>
 </table>
 
 ### WlanifJoinReq  {#WlanifJoinReq data-text="WlanifJoinReq"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=55)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=54)*
 
 
 
@@ -2172,7 +2172,7 @@ described below in the comments for each type.</p>
 </table>
 
 ### WlanifMlmeStats  {#WlanifMlmeStats data-text="WlanifMlmeStats"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=587)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=586)*
 
 
 
@@ -2198,7 +2198,7 @@ described below in the comments for each type.</p>
 </table>
 
 ### WlanifNoiseFloorHistogram  {#WlanifNoiseFloorHistogram data-text="WlanifNoiseFloorHistogram"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=465)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=464)*
 
 <p>Histogram for noise floor samples.</p>
 
@@ -2247,7 +2247,7 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
 </table>
 
 ### WlanifPacketCounter  {#WlanifPacketCounter data-text="WlanifPacketCounter"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=400)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=399)*
 
 
 
@@ -2305,7 +2305,7 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
 </table>
 
 ### WlanifPmkInfo  {#WlanifPmkInfo data-text="WlanifPmkInfo"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=609)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=608)*
 
 
 
@@ -2331,7 +2331,7 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
 </table>
 
 ### WlanifQueryInfo  {#WlanifQueryInfo data-text="WlanifQueryInfo"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=383)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=382)*
 
 
 
@@ -2340,7 +2340,7 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifQueryInfo.mac_addr">
             <td><code>mac_addr</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -2392,7 +2392,7 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
 </table>
 
 ### WlanifResetReq  {#WlanifResetReq data-text="WlanifResetReq"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=113)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=112)*
 
 
 
@@ -2401,7 +2401,7 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifResetReq.sta_address">
             <td><code>sta_address</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -2418,7 +2418,7 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
 </table>
 
 ### WlanifRssiHistogram  {#WlanifRssiHistogram data-text="WlanifRssiHistogram"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=513)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=512)*
 
 <p>Histogram for received signal strength indicator (RSSI).</p>
 
@@ -2467,7 +2467,7 @@ there were 50 frames counted that had a signal level of -30 dBm.</p>
 </table>
 
 ### WlanifRssiStats  {#WlanifRssiStats data-text="WlanifRssiStats"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=416)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=415)*
 
 
 
@@ -2485,7 +2485,7 @@ there were 50 frames counted that had a signal level of -30 dBm.</p>
 </table>
 
 ### WlanifRxRateIndexHistogram  {#WlanifRxRateIndexHistogram data-text="WlanifRxRateIndexHistogram"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=479)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=478)*
 
 <p>Histogram for received data rate.</p>
 
@@ -2553,7 +2553,7 @@ to N-MCS 15 (BW40:SGI).</p>
 </table>
 
 ### WlanifSaeFrame  {#WlanifSaeFrame data-text="WlanifSaeFrame"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=176)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=175)*
 
 <p>This struct is sent in both directions, containing the information of SAE authentication
 frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</p>
@@ -2564,7 +2564,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSaeFrame.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -2597,7 +2597,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 </table>
 
 ### WlanifSaeHandshakeInd  {#WlanifSaeHandshakeInd data-text="WlanifSaeHandshakeInd"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=358)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=357)*
 
 
 
@@ -2606,7 +2606,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSaeHandshakeInd.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -2615,7 +2615,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 </table>
 
 ### WlanifSaeHandshakeResp  {#WlanifSaeHandshakeResp data-text="WlanifSaeHandshakeResp"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=169)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=168)*
 
 <p>This struct is sent from SME to wlanif, indicating the result of SAE handshake process.</p>
 
@@ -2625,7 +2625,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSaeHandshakeResp.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -2642,7 +2642,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 </table>
 
 ### WlanifScanEnd  {#WlanifScanEnd data-text="WlanifScanEnd"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=229)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=228)*
 
 
 
@@ -2668,7 +2668,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 </table>
 
 ### WlanifScanReq  {#WlanifScanReq data-text="WlanifScanReq"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=29)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=28)*
 
 
 
@@ -2693,7 +2693,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
         </tr><tr id="WlanifScanReq.bssid">
             <td><code>bssid</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
@@ -2774,7 +2774,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 </table>
 
 ### WlanifScanResult  {#WlanifScanResult data-text="WlanifScanResult"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=215)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=214)*
 
 
 
@@ -2800,7 +2800,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 </table>
 
 ### WlanifSetKeysReq  {#WlanifSetKeysReq data-text="WlanifSetKeysReq"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=146)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=145)*
 
 
 
@@ -2826,7 +2826,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 </table>
 
 ### WlanifSignalReportIndication  {#WlanifSignalReportIndication data-text="WlanifSignalReportIndication"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=347)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=346)*
 
 
 
@@ -2852,7 +2852,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 </table>
 
 ### WlanifSnrHistogram  {#WlanifSnrHistogram data-text="WlanifSnrHistogram"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=527)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=526)*
 
 <p>Histogram for signal to noise ratio (SNR).</p>
 
@@ -2901,7 +2901,7 @@ counted that had a SNR of 60 dB.</p>
 </table>
 
 ### WlanifStartCaptureFramesReq  {#WlanifStartCaptureFramesReq data-text="WlanifStartCaptureFramesReq"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=206)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=205)*
 
 
 
@@ -2919,7 +2919,7 @@ counted that had a SNR of 60 dB.</p>
 </table>
 
 ### WlanifStartCaptureFramesResp  {#WlanifStartCaptureFramesResp data-text="WlanifStartCaptureFramesResp"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=210)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=209)*
 
 
 
@@ -2945,7 +2945,7 @@ counted that had a SNR of 60 dB.</p>
 </table>
 
 ### WlanifStartConfirm  {#WlanifStartConfirm data-text="WlanifStartConfirm"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=320)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=319)*
 
 
 
@@ -2963,7 +2963,7 @@ counted that had a SNR of 60 dB.</p>
 </table>
 
 ### WlanifStartReq  {#WlanifStartReq data-text="WlanifStartReq"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=118)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=117)*
 
 
 
@@ -3045,7 +3045,7 @@ counted that had a SNR of 60 dB.</p>
 </table>
 
 ### WlanifStats  {#WlanifStats data-text="WlanifStats"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=592)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=591)*
 
 
 
@@ -3071,7 +3071,7 @@ counted that had a SNR of 60 dB.</p>
 </table>
 
 ### WlanifStatsQueryResponse  {#WlanifStatsQueryResponse data-text="WlanifStatsQueryResponse"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=597)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=596)*
 
 
 
@@ -3089,7 +3089,7 @@ counted that had a SNR of 60 dB.</p>
 </table>
 
 ### WlanifStopConfirm  {#WlanifStopConfirm data-text="WlanifStopConfirm"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=330)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=329)*
 
 
 
@@ -3107,7 +3107,7 @@ counted that had a SNR of 60 dB.</p>
 </table>
 
 ### WlanifStopReq  {#WlanifStopReq data-text="WlanifStopReq"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=130)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=129)*
 
 
 
@@ -3131,7 +3131,7 @@ counted that had a SNR of 60 dB.</p>
 ### WlanAssocResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanAssocResult}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=276)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=275)*
 
 
 
@@ -3187,7 +3187,7 @@ Type: <code>uint8</code>
 ### WlanAuthResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanAuthResult}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=244)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=243)*
 
 
 
@@ -3228,7 +3228,7 @@ Type: <code>uint8</code>
 ### WlanAuthType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanAuthType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=63)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=62)*
 
 
 
@@ -3259,7 +3259,7 @@ Type: <code>uint8</code>
 ### WlanEapolResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanEapolResult}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=334)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=333)*
 
 
 
@@ -3280,7 +3280,7 @@ Type: <code>uint8</code>
 ### WlanJoinResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanJoinResult}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=234)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=233)*
 
 
 
@@ -3306,7 +3306,7 @@ Type: <code>uint8</code>
 ### WlanMgmtCaptureFlag [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanMgmtCaptureFlag}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=188)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=187)*
 
 <p>Bits used to request management frame subtypes to be captured. Also used by driver to indicate
 which management frame subtypes are supported for capture.</p>
@@ -3391,7 +3391,7 @@ See IEEE Std 802.11-2016, 9.2.4.1.3, for value of each management frame subtype<
 ### WlanScanResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanScanResult}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=220)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=219)*
 
 
 
@@ -3432,7 +3432,7 @@ Type: <code>uint8</code>
 ### WlanScanType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanScanType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=15)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=14)*
 
 
 
@@ -3453,7 +3453,7 @@ Type: <code>uint8</code>
 ### WlanStartResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanStartResult}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=313)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=312)*
 
 
 
@@ -3484,7 +3484,7 @@ Type: <code>uint8</code>
 ### WlanStopResult [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanStopResult}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=324)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=323)*
 
 
 
@@ -3510,7 +3510,7 @@ Type: <code>uint8</code>
 ### WlanifAntennaFreq [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanifAntennaFreq}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=443)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=442)*
 
 <p>Antenna frequency.</p>
 
@@ -3534,7 +3534,7 @@ Type: <code>uint8</code>
 ### WlanifFeature [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanifFeature}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=376)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=375)*
 
 
 
@@ -3557,7 +3557,7 @@ Type: <code>uint32</code>
 ### WlanifHistScope [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanifHistScope}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=459)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=458)*
 
 <p>The scope of the histogram, e.g. if the histogram contains data for the entire station, or has
 data for just a single antenna.</p>
@@ -3580,7 +3580,7 @@ data for just a single antenna.</p>
 ### WlanifMlmeStatsType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanifMlmeStatsType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=555)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=554)*
 
 
 
@@ -3605,7 +3605,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### StatsUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StatsUnion data-text="StatsUnion"}
-*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=582)*
+*Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=581)*
 
 
 
@@ -3634,7 +3634,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="WLANIF_MAX_HISTOGRAMS_PER_TYPE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=543">WLANIF_MAX_HISTOGRAMS_PER_TYPE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=542">WLANIF_MAX_HISTOGRAMS_PER_TYPE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -3646,7 +3646,7 @@ antennas used by the interface.</p>
 </td>
         </tr>
     <tr id="WLANIF_MAX_NOISE_FLOOR_SAMPLES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=434">WLANIF_MAX_NOISE_FLOOR_SAMPLES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=433">WLANIF_MAX_NOISE_FLOOR_SAMPLES</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -3659,7 +3659,7 @@ Noise floor values range from -255 to -1 dBm.</p>
 </td>
         </tr>
     <tr id="WLANIF_MAX_RSSI_SAMPLES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=438">WLANIF_MAX_RSSI_SAMPLES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=437">WLANIF_MAX_RSSI_SAMPLES</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -3669,7 +3669,7 @@ Noise floor values range from -255 to -1 dBm.</p>
 </td>
         </tr>
     <tr id="WLANIF_MAX_RX_RATE_INDEX_SAMPLES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=436">WLANIF_MAX_RX_RATE_INDEX_SAMPLES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=435">WLANIF_MAX_RX_RATE_INDEX_SAMPLES</a></td>
             <td>
                     <code>196</code>
                 </td>
@@ -3679,7 +3679,7 @@ Noise floor values range from -255 to -1 dBm.</p>
 </td>
         </tr>
     <tr id="WLANIF_MAX_SNR_SAMPLES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=440">WLANIF_MAX_SNR_SAMPLES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=439">WLANIF_MAX_SNR_SAMPLES</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -3689,7 +3689,7 @@ Noise floor values range from -255 to -1 dBm.</p>
 </td>
         </tr>
     <tr id="WLANIF_NUM_RATES_AC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=553">WLANIF_NUM_RATES_AC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=552">WLANIF_NUM_RATES_AC</a></td>
             <td>
                     <code>120</code>
                 </td>
@@ -3699,7 +3699,7 @@ Noise floor values range from -255 to -1 dBm.</p>
 </td>
         </tr>
     <tr id="WLANIF_NUM_RATES_B">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=547">WLANIF_NUM_RATES_B</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=546">WLANIF_NUM_RATES_B</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -3709,7 +3709,7 @@ Noise floor values range from -255 to -1 dBm.</p>
 </td>
         </tr>
     <tr id="WLANIF_NUM_RATES_G">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=549">WLANIF_NUM_RATES_G</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=548">WLANIF_NUM_RATES_G</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -3719,7 +3719,7 @@ Noise floor values range from -255 to -1 dBm.</p>
 </td>
         </tr>
     <tr id="WLANIF_NUM_RATES_N">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=551">WLANIF_NUM_RATES_N</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=550">WLANIF_NUM_RATES_N</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -3729,7 +3729,7 @@ Noise floor values range from -255 to -1 dBm.</p>
 </td>
         </tr>
     <tr id="WLAN_IE_BODY_MAX_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=50">WLAN_IE_BODY_MAX_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=49">WLAN_IE_BODY_MAX_LEN</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -3741,7 +3741,7 @@ section, but not in a dedicated section.</p>
 </td>
         </tr>
     <tr id="WLAN_MAX_KEYLIST_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=144">WLAN_MAX_KEYLIST_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=143">WLAN_MAX_KEYLIST_SIZE</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -3750,7 +3750,7 @@ section, but not in a dedicated section.</p>
 </td>
         </tr>
     <tr id="WLAN_MAX_OP_RATES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=53">WLAN_MAX_OP_RATES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=52">WLAN_MAX_OP_RATES</a></td>
             <td>
                     <code>12</code>
                 </td>
@@ -3759,7 +3759,7 @@ section, but not in a dedicated section.</p>
 </td>
         </tr>
     <tr id="WLAN_MSDU_MAX_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=45">WLAN_MSDU_MAX_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=44">WLAN_MSDU_MAX_LEN</a></td>
             <td>
                     <code>2304</code>
                 </td>
@@ -3769,7 +3769,7 @@ section, but not in a dedicated section.</p>
 </td>
         </tr>
     <tr id="WLAN_SCAN_MAX_SSIDS_PER_REQUEST">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=20">WLAN_SCAN_MAX_SSIDS_PER_REQUEST</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=19">WLAN_SCAN_MAX_SSIDS_PER_REQUEST</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -3778,7 +3778,7 @@ section, but not in a dedicated section.</p>
 </td>
         </tr>
     <tr id="WLAN_VIE_MAX_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=52">WLAN_VIE_MAX_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=51">WLAN_VIE_MAX_LEN</a></td>
             <td>
                     <code>510</code>
                 </td>
@@ -3787,7 +3787,7 @@ section, but not in a dedicated section.</p>
 </td>
         </tr>
     <tr id="WLAN_WMM_PARAM_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=26">WLAN_WMM_PARAM_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=25">WLAN_WMM_PARAM_LEN</a></td>
             <td>
                     <code>18</code>
                 </td>

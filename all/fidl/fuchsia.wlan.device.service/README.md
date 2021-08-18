@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## DeviceMonitor {#DeviceMonitor}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=163)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=164)*
 
 
 
@@ -230,7 +230,7 @@
 
 
 ## DeviceService {#DeviceService}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=106)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=107)*
 
 
 
@@ -429,7 +429,7 @@
         </tr><tr>
             <td><code>peer_addr</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
         </tr></table>
 
@@ -500,7 +500,7 @@
         </tr></table>
 
 ## DeviceWatcher {#DeviceWatcher}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=90)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=91)*
 
 
 
@@ -573,7 +573,7 @@
 ## **STRUCTS**
 
 ### AddIfaceRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AddIfaceRequest data-text="AddIfaceRequest"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=80)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=81)*
 
 
 
@@ -607,7 +607,7 @@
 </table>
 
 ### AddIfaceResponse  {#AddIfaceResponse data-text="AddIfaceResponse"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=86)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=87)*
 
 
 
@@ -625,7 +625,7 @@
 </table>
 
 ### ClearCountryRequest  {#ClearCountryRequest data-text="ClearCountryRequest"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=76)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=77)*
 
 
 
@@ -643,7 +643,7 @@
 </table>
 
 ### CreateIfaceRequest  {#CreateIfaceRequest data-text="CreateIfaceRequest"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=53)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=54)*
 
 
 
@@ -677,7 +677,7 @@
 </table>
 
 ### CreateIfaceResponse  {#CreateIfaceResponse data-text="CreateIfaceResponse"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=59)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=60)*
 
 
 
@@ -695,7 +695,7 @@
 </table>
 
 ### DestroyIfaceRequest  {#DestroyIfaceRequest data-text="DestroyIfaceRequest"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=63)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=64)*
 
 
 
@@ -713,7 +713,7 @@
 </table>
 
 ### DeviceMonitor_GetCountry_Response  {#DeviceMonitor_GetCountry_Response data-text="DeviceMonitor_GetCountry_Response"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=183)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=184)*
 
 
 
@@ -731,7 +731,7 @@
 </table>
 
 ### GetCountryResponse  {#GetCountryResponse data-text="GetCountryResponse"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=67)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=68)*
 
 
 
@@ -749,7 +749,7 @@
 </table>
 
 ### IfaceListItem  {#IfaceListItem data-text="IfaceListItem"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=30)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=31)*
 
 
 
@@ -767,7 +767,7 @@
 </table>
 
 ### ListIfacesResponse  {#ListIfacesResponse data-text="ListIfacesResponse"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=49)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=50)*
 
 
 
@@ -785,7 +785,7 @@
 </table>
 
 ### ListPhysResponse  {#ListPhysResponse data-text="ListPhysResponse"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=18)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=19)*
 
 
 
@@ -803,7 +803,7 @@
 </table>
 
 ### PhyListItem  {#PhyListItem data-text="PhyListItem"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=13)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=14)*
 
 
 
@@ -829,7 +829,7 @@
 </table>
 
 ### QueryIfaceResponse  {#QueryIfaceResponse data-text="QueryIfaceResponse"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=34)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=35)*
 
 
 
@@ -874,7 +874,7 @@
         </tr><tr id="QueryIfaceResponse.mac_addr">
             <td><code>mac_addr</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td><p>The iface's MAC.</p>
 
@@ -893,7 +893,7 @@
 </table>
 
 ### QueryPhyRequest  {#QueryPhyRequest data-text="QueryPhyRequest"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=22)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=23)*
 
 
 
@@ -911,7 +911,7 @@
 </table>
 
 ### QueryPhyResponse  {#QueryPhyResponse data-text="QueryPhyResponse"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=26)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=27)*
 
 
 
@@ -929,7 +929,7 @@
 </table>
 
 ### SetCountryRequest  {#SetCountryRequest data-text="SetCountryRequest"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=71)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=72)*
 
 
 
@@ -963,7 +963,7 @@
 ## **UNIONS**
 
 ### DeviceMonitor_GetCountry_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DeviceMonitor_GetCountry_Result data-text="DeviceMonitor_GetCountry_Result"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=183)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=184)*
 
 
 

@@ -2136,10 +2136,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.hardware.ethernet.mac/index">fuchsia.hardware.ethernet.mac</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.hardware.ethertap/index">fuchsia.hardware.ethertap</a></td>
     <td></td>
 </tr>

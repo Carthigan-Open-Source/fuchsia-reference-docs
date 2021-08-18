@@ -8056,7 +8056,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### EnvelopeInliningTestUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EnvelopeInliningTestUnion data-text="EnvelopeInliningTestUnion"}
+### EnvelopeInliningTestUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EnvelopeInliningTestUnion data-text="EnvelopeInliningTestUnion"}
 *Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=54)*
 
 

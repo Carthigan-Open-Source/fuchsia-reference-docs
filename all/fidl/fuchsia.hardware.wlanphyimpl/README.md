@@ -216,7 +216,7 @@ but an interface is instantiated with a single role.</p>
         </tr><tr id="WlanphyImplCreateIfaceReq.init_mac_addr">
             <td><code>init_mac_addr</code></td>
             <td>
-                <code>uint8[6]</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td><p>The initial mac address set from configuration layer.</p>
 
