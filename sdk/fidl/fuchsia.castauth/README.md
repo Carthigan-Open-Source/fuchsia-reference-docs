@@ -25,9 +25,7 @@ one or more intermediate CA certs and root CA cert.</p>
 
 
 #### Request {#CastKeySigner.GetCertificateChain_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CastKeySigner.GetCertificateChain_Response}

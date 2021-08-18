@@ -41,9 +41,7 @@ returns. Non-compliance results in channel closure.</p>
 
 
 #### Response {#Device.Inject_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Registry {#Registry}
 *Defined in [fuchsia.ui.pointerinjector/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/device.fidl;l=57)*
@@ -120,9 +118,7 @@ call, and (2) the |Device| is connected.</p>
 
 
 #### Response {#Registry.Register_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

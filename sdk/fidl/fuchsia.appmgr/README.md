@@ -18,9 +18,7 @@
 
 
 #### Request {#Startup.LaunchAppmgr_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

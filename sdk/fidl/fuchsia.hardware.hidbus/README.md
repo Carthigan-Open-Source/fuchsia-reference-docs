@@ -78,9 +78,7 @@
 
 
 #### Request {#Hidbus.GetProtocol_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Hidbus.GetProtocol_Response}
@@ -289,15 +287,11 @@ already-started hidbus device.</p>
 
 
 #### Request {#Hidbus.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Hidbus.Stop_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## HidbusIfc {#HidbusIfc}
 *Defined in [fuchsia.hardware.hidbus/hidbus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=47)*
@@ -329,9 +323,7 @@ something like that it should fill this with <code>zx_clock_get_monotonic()</cod
 
 
 #### Response {#HidbusIfc.IoQueue_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

@@ -21,9 +21,7 @@ is provided by zircon primitives.</p>
 
 
 #### Request {#Lifecycle.GetState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Lifecycle.GetState_Response}

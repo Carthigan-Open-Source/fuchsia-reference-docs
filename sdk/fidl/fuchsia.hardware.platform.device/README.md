@@ -18,9 +18,7 @@
 
 
 #### Request {#PDev.GetBoardInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PDev.GetBoardInfo_Response}
@@ -73,9 +71,7 @@
 
 
 #### Request {#PDev.GetDeviceInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PDev.GetDeviceInfo_Response}

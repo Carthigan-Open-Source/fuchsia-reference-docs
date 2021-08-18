@@ -78,9 +78,7 @@ file to supply for a given name.</p>
 
 
 #### Request {#Loader.Done_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

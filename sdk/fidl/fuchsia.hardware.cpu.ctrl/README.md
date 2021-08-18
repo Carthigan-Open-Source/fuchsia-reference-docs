@@ -48,9 +48,7 @@ domain.</p>
 
 
 #### Request {#Device.GetNumLogicalCores_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetNumLogicalCores_Response}

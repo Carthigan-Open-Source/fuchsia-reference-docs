@@ -20,9 +20,7 @@
 
 
 #### Request {#Device.GetSize_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetSize_Response}
@@ -129,9 +127,7 @@ nvram.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

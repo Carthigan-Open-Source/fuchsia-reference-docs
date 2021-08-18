@@ -66,9 +66,7 @@ and active policies for the property.</p>
 
 
 #### Request {#VolumePolicyController.GetProperties_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#VolumePolicyController.GetProperties_Response}
@@ -136,9 +134,7 @@ and active policies for the property.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

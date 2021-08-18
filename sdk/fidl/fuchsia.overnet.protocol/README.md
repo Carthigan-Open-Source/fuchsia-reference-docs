@@ -64,9 +64,7 @@ for existing sockets are learned, or indeed as connected networks change.</p>
 
 
 #### Request {#UdpReachable.GetPossibleAddressList_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#UdpReachable.GetPossibleAddressList_Response}
@@ -196,9 +194,7 @@ advertised service <code>service_name</code>.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### EventPairHandle  {#EventPairHandle data-text="EventPairHandle"}
 *Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=56)*

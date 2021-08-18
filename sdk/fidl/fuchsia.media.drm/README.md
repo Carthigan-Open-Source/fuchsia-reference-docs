@@ -128,9 +128,7 @@ been added or has been previously destroyed.</li>
 
 
 #### Response {#ClearKey.DestroyDataStoreAndConfirm_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### GetProperties {#ClearKey.GetProperties}
 
@@ -145,9 +143,7 @@ implementation.</li>
 
 
 #### Request {#ClearKey.GetProperties_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ClearKey.GetProperties_Response}
@@ -300,9 +296,7 @@ schemes.</li>
 
 
 #### Request {#ContentDecryptionModule.GetSupportedEncryptionSchemes_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ContentDecryptionModule.GetSupportedEncryptionSchemes_Response}
@@ -366,9 +360,7 @@ event should still be sent to notify the client that it can create
 
 
 #### Response {#ContentDecryptionModule.OnProvisioned_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SetServerCertificate {#ContentDecryptionModule.SetServerCertificate}
 
@@ -515,9 +507,7 @@ been added or has been previously destroyed.</li>
 
 
 #### Response {#KeySystem.DestroyDataStoreAndConfirm_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### GetProperties {#KeySystem.GetProperties}
 
@@ -532,9 +522,7 @@ implementation.</li>
 
 
 #### Request {#KeySystem.GetProperties_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#KeySystem.GetProperties_Response}
@@ -606,9 +594,7 @@ the <code>LicenseSession</code> channel.</p>
 
 
 #### Request {#LicenseSession.GenerateLicenseRelease_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#LicenseSession.GenerateLicenseRelease_Response}
@@ -712,9 +698,7 @@ should send to the license server.</li>
 
 
 #### Response {#LicenseSession.OnReady_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### ProcessLicenseResponse {#LicenseSession.ProcessLicenseResponse}
 
@@ -867,9 +851,7 @@ been added or has been previously destroyed.</li>
 
 
 #### Response {#PlayReady.DestroyDataStoreAndConfirm_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### GetProperties {#PlayReady.GetProperties}
 
@@ -884,9 +866,7 @@ implementation.</li>
 
 
 #### Request {#PlayReady.GetProperties_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PlayReady.GetProperties_Response}
@@ -1062,9 +1042,7 @@ been added or has been previously destroyed.</li>
 
 
 #### Response {#Widevine.DestroyDataStoreAndConfirm_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### GetProperties {#Widevine.GetProperties}
 
@@ -1079,9 +1057,7 @@ implementation.</li>
 
 
 #### Request {#Widevine.GetProperties_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Widevine.GetProperties_Response}
@@ -1104,9 +1080,7 @@ implementation.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### KeySystem_AddDataStore_Response  {#KeySystem_AddDataStore_Response data-text="KeySystem_AddDataStore_Response"}
 *Defined in [fuchsia.media.drm/services.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/services.fidl;l=42)*
@@ -1114,9 +1088,7 @@ implementation.</li>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### LicenseInitData  {#LicenseInitData data-text="LicenseInitData"}
 *Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=32)*
@@ -1201,9 +1173,7 @@ to the <a class='link' href='#LicenseSession'>LicenseSession</a> via <code>Proce
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### LicenseSession_GenerateLicenseRequest_Response  {#LicenseSession_GenerateLicenseRequest_Response data-text="LicenseSession_GenerateLicenseRequest_Response"}
 *Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=100)*
@@ -1211,9 +1181,7 @@ to the <a class='link' href='#LicenseSession'>LicenseSession</a> via <code>Proce
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### LicenseSession_ProcessLicenseResponse_Response  {#LicenseSession_ProcessLicenseResponse_Response data-text="LicenseSession_ProcessLicenseResponse_Response"}
 *Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=129)*
@@ -1221,9 +1189,7 @@ to the <a class='link' href='#LicenseSession'>LicenseSession</a> via <code>Proce
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### ProvisioningRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProvisioningRequest data-text="ProvisioningRequest"}
 *Defined in [fuchsia.media.drm/provisioning.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/provisioning.fidl;l=11)*

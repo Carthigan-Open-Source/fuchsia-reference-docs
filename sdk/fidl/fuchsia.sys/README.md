@@ -26,9 +26,7 @@ this interface is closed.</p>
 
 
 #### Request {#ComponentController.Detach_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -40,9 +38,7 @@ terminated.</p>
 
 
 #### Request {#ComponentController.Kill_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -56,9 +52,7 @@ serve a directory over their <code>PA_DIRECTORY_REQUEST</code> handle.</p>
 
 
 #### Response {#ComponentController.OnDirectoryReady_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnTerminated {#ComponentController.OnTerminated}
 
@@ -223,9 +217,7 @@ this interface is closed.</p>
 
 
 #### Request {#EnvironmentController.Detach_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -238,15 +230,11 @@ killed.</p>
 
 
 #### Request {#EnvironmentController.Kill_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#EnvironmentController.Kill_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnCreated {#EnvironmentController.OnCreated}
 
@@ -256,9 +244,7 @@ killed.</p>
 
 
 #### Response {#EnvironmentController.OnCreated_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## JobProvider {#JobProvider}
 *Defined in [fuchsia.sys/job_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/job_provider.fidl;l=12)*
@@ -274,9 +260,7 @@ to explicitly identify the realm below.</p>
 
 
 #### Request {#JobProvider.GetJob_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#JobProvider.GetJob_Response}

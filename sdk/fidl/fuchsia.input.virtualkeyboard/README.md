@@ -68,9 +68,7 @@ that request.</li>
 
 
 #### Request {#Controller.RequestHide_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -89,9 +87,7 @@ such a pending request.</li>
 
 
 #### Request {#Controller.RequestShow_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -153,9 +149,7 @@ does not guarantee that the keyboard is visible on screen)</li>
 
 
 #### Request {#Controller.WatchVisibility_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.WatchVisibility_Response}
@@ -265,9 +259,7 @@ method again, to avoid overloading the callee.</p>
 
 
 #### Response {#Manager.Notify_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### WatchTypeAndVisibility {#Manager.WatchTypeAndVisibility}
 
@@ -283,9 +275,7 @@ as possible.</p>
 
 
 #### Request {#Manager.WatchTypeAndVisibility_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Manager.WatchTypeAndVisibility_Response}

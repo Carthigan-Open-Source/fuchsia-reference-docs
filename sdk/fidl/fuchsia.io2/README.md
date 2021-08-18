@@ -89,9 +89,7 @@ to calling <code>Close</code> without monitoring the status epitaph.</p>
 
 
 #### Request {#Debuglog.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -179,9 +177,7 @@ the connection, hence carries the rights information on this connection.</p>
 
 
 #### Request {#Debuglog.GetToken_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Debuglog.GetToken_Response}
@@ -263,9 +259,7 @@ between operations.</p>
 
 
 #### Request {#Debuglog.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Debuglog.Sync_Response}
@@ -381,9 +375,7 @@ what is allowed.</li>
 
 
 #### Response {#Directory.AddInotifyFilter_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Close {#Directory.Close}
 
@@ -397,9 +389,7 @@ to calling <code>Close</code> without monitoring the status epitaph.</p>
 
 
 #### Request {#Directory.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -512,9 +502,7 @@ the connection, hence carries the rights information on this connection.</p>
 
 
 #### Request {#Directory.GetToken_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Directory.GetToken_Response}
@@ -763,9 +751,7 @@ between operations.</p>
 
 
 #### Request {#Directory.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Directory.Sync_Response}
@@ -938,9 +924,7 @@ in the <a class='link' href='#Directory.Enumerate'>Directory.Enumerate</a> call.
 
 
 #### Request {#DirectoryIterator.GetNext_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DirectoryIterator.GetNext_Response}
@@ -979,9 +963,7 @@ with a <code>ZX_ERR_PEER_CLOSED</code> epitaph.</p>
 
 
 #### Request {#DirectoryWatcher.GetNext_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DirectoryWatcher.GetNext_Response}
@@ -1059,9 +1041,7 @@ to calling <code>Close</code> without monitoring the status epitaph.</p>
 
 
 #### Request {#File.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -1191,9 +1171,7 @@ the connection, hence carries the rights information on this connection.</p>
 
 
 #### Request {#File.GetToken_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#File.GetToken_Response}
@@ -1433,9 +1411,7 @@ between operations.</p>
 
 
 #### Request {#File.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#File.Sync_Response}
@@ -1608,9 +1584,7 @@ to calling <code>Close</code> without monitoring the status epitaph.</p>
 
 
 #### Request {#Memory.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -1698,9 +1672,7 @@ the connection, hence carries the rights information on this connection.</p>
 
 
 #### Request {#Memory.GetToken_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Memory.GetToken_Response}
@@ -1782,9 +1754,7 @@ between operations.</p>
 
 
 #### Request {#Memory.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Memory.Sync_Response}
@@ -1847,9 +1817,7 @@ to calling <code>Close</code> without monitoring the status epitaph.</p>
 
 
 #### Request {#Node.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -1937,9 +1905,7 @@ the connection, hence carries the rights information on this connection.</p>
 
 
 #### Request {#Node.GetToken_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Node.GetToken_Response}
@@ -2021,9 +1987,7 @@ between operations.</p>
 
 
 #### Request {#Node.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Node.Sync_Response}
@@ -2088,9 +2052,7 @@ to calling <code>Close</code> without monitoring the status epitaph.</p>
 
 
 #### Request {#Pipe.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -2178,9 +2140,7 @@ the connection, hence carries the rights information on this connection.</p>
 
 
 #### Request {#Pipe.GetToken_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Pipe.GetToken_Response}
@@ -2262,9 +2222,7 @@ between operations.</p>
 
 
 #### Request {#Pipe.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Pipe.Sync_Response}
@@ -2364,9 +2322,7 @@ not extend beyond the beginning of the file.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### DirectoryIterator_GetNext_Response  {#DirectoryIterator_GetNext_Response data-text="DirectoryIterator_GetNext_Response"}
 *Defined in [fuchsia.io2/directory-iterator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-iterator.fidl;l=22)*
@@ -2392,9 +2348,7 @@ not extend beyond the beginning of the file.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Directory_Rename_Response  {#Directory_Rename_Response data-text="Directory_Rename_Response"}
 *Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=140)*
@@ -2402,9 +2356,7 @@ not extend beyond the beginning of the file.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Directory_Unlink2_Response  {#Directory_Unlink2_Response data-text="Directory_Unlink2_Response"}
 *Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=111)*
@@ -2412,9 +2364,7 @@ not extend beyond the beginning of the file.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Directory_Unlink_Response  {#Directory_Unlink_Response data-text="Directory_Unlink_Response"}
 *Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=106)*
@@ -2422,9 +2372,7 @@ not extend beyond the beginning of the file.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### File_GetMemRange_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File_GetMemRange_Response data-text="File_GetMemRange_Response"}
 *Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=167)*
@@ -2486,9 +2434,7 @@ not extend beyond the beginning of the file.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### File_Seek_Response  {#File_Seek_Response data-text="File_Seek_Response"}
 *Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=36)*
@@ -2550,9 +2496,7 @@ not extend beyond the beginning of the file.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### InotifyEvent  {#InotifyEvent data-text="InotifyEvent"}
 *Defined in [fuchsia.io2/inotify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/inotify.fidl;l=50)*
@@ -2646,9 +2590,7 @@ not extend beyond the beginning of the file.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Node_UpdateAttributes_Response  {#Node_UpdateAttributes_Response data-text="Node_UpdateAttributes_Response"}
 *Defined in [fuchsia.io2/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/node.fidl;l=105)*
@@ -2656,9 +2598,7 @@ not extend beyond the beginning of the file.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### RightsRequest  {#RightsRequest data-text="RightsRequest"}
 *Defined in [fuchsia.io2/connection-options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connection-options.fidl;l=127)*

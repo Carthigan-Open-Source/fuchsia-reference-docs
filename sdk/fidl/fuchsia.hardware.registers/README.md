@@ -312,9 +312,7 @@ bit register, mask should be 0x0000FFFF.
 
 
 #### Response {#Registers.Connect_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -398,9 +396,7 @@ bit register, mask should be 0x0000FFFF.
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Device_WriteRegister32_Response  {#Device_WriteRegister32_Response data-text="Device_WriteRegister32_Response"}
 *Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=64)*
@@ -408,9 +404,7 @@ bit register, mask should be 0x0000FFFF.
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Device_WriteRegister64_Response  {#Device_WriteRegister64_Response data-text="Device_WriteRegister64_Response"}
 *Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=69)*
@@ -418,9 +412,7 @@ bit register, mask should be 0x0000FFFF.
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Device_WriteRegister8_Response  {#Device_WriteRegister8_Response data-text="Device_WriteRegister8_Response"}
 *Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=54)*
@@ -428,9 +420,7 @@ bit register, mask should be 0x0000FFFF.
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

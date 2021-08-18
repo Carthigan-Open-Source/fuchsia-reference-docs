@@ -18,9 +18,7 @@
 
 
 #### Request {#Bus.GetDevices_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Bus.GetDevices_Response}
@@ -38,9 +36,7 @@
 
 
 #### Request {#Bus.GetHostBridgeInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Bus.GetHostBridgeInfo_Response}
@@ -64,9 +60,7 @@
 
 
 #### Request {#Pci.AckInterrupt_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Pci.AckInterrupt_Response}
@@ -379,9 +373,7 @@
 
 
 #### Request {#Pci.GetDeviceInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Pci.GetDeviceInfo_Response}
@@ -594,9 +586,7 @@
 
 
 #### Request {#Pci.ResetDevice_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Pci.ResetDevice_Response}

@@ -31,15 +31,11 @@ ZX_ERR_IO_NOT_PRESENT      - There is no sensor device present or bound.</p>
 
 
 #### Request {#CameraSensor2.DeInit_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CameraSensor2.DeInit_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### GetAnalogGain {#CameraSensor2.GetAnalogGain}
 
@@ -47,9 +43,7 @@ ZX_ERR_IO_NOT_PRESENT      - There is no sensor device present or bound.</p>
 
 
 #### Request {#CameraSensor2.GetAnalogGain_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CameraSensor2.GetAnalogGain_Response}
@@ -73,9 +67,7 @@ ZX_ERR_IO_NOT_PRESENT      - There is no sensor device present or bound.</p>
 
 
 #### Request {#CameraSensor2.GetAvailableModes_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CameraSensor2.GetAvailableModes_Response}
@@ -99,9 +91,7 @@ ZX_ERR_IO_NOT_PRESENT      - There is no sensor device present or bound.</p>
 
 
 #### Request {#CameraSensor2.GetDigitalGain_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CameraSensor2.GetDigitalGain_Response}
@@ -158,9 +148,7 @@ Retrieves the specified element. The caller must reference the implementer's ID 
 
 
 #### Request {#CameraSensor2.GetIntegrationTime_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CameraSensor2.GetIntegrationTime_Response}
@@ -221,9 +209,7 @@ the provided vmo.</p>
 
 
 #### Request {#CameraSensor2.GetOtpSize_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CameraSensor2.GetOtpSize_Response}
@@ -247,9 +233,7 @@ the provided vmo.</p>
 
 
 #### Request {#CameraSensor2.GetSensorId_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CameraSensor2.GetSensorId_Response}
@@ -273,9 +257,7 @@ the provided vmo.</p>
 
 
 #### Request {#CameraSensor2.GetTestCursorData_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CameraSensor2.GetTestCursorData_Response}
@@ -299,9 +281,7 @@ the provided vmo.</p>
 
 
 #### Request {#CameraSensor2.GetTestPatternData_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CameraSensor2.GetTestPatternData_Response}
@@ -332,9 +312,7 @@ the provided vmo.</p>
 
 
 #### Request {#CameraSensor2.GetTestPatternMode_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CameraSensor2.GetTestPatternMode_Response}
@@ -358,9 +336,7 @@ the provided vmo.</p>
 
 
 #### Request {#CameraSensor2.Init_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CameraSensor2.Init_Response}
@@ -615,9 +591,7 @@ Is safe to call this if streaming is already started.</p>
 
 
 #### Request {#CameraSensor2.StartStreaming_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CameraSensor2.StartStreaming_Response}
@@ -637,15 +611,11 @@ It is safe to call this if streaming is already stopped.</p>
 
 
 #### Request {#CameraSensor2.StopStreaming_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CameraSensor2.StopStreaming_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Update {#CameraSensor2.Update}
 
@@ -653,9 +623,7 @@ It is safe to call this if streaming is already stopped.</p>
 
 
 #### Request {#CameraSensor2.Update_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CameraSensor2.Update_Response}

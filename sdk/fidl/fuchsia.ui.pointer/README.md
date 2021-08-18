@@ -49,9 +49,7 @@ parameters apply to successive |MousePointerSample|s until the next
 
 
 #### Request {#MouseSource.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MouseSource.Watch_Response}
@@ -116,9 +114,7 @@ the overwritten response is expected to be a &quot;hold&quot; response.</p>
 
 
 #### Response {#TouchSource.UpdateResponse_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Watch {#TouchSource.Watch}
 

@@ -144,9 +144,7 @@ Command and Video Mode.</p>
 
 
 #### Request {#DsiExtended.IsPoweredUp_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DsiExtended.IsPoweredUp_Response}
@@ -191,15 +189,11 @@ Command and Video Mode.</p>
 
 
 #### Request {#DsiExtended.PhyPowerDown_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DsiExtended.PhyPowerDown_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### PhyPowerUp {#DsiExtended.PhyPowerUp}
 
@@ -207,15 +201,11 @@ Command and Video Mode.</p>
 
 
 #### Request {#DsiExtended.PhyPowerUp_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DsiExtended.PhyPowerUp_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### PhySendCode {#DsiExtended.PhySendCode}
 
@@ -239,9 +229,7 @@ Command and Video Mode.</p>
 
 
 #### Response {#DsiExtended.PhySendCode_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### PhyWaitForReady {#DsiExtended.PhyWaitForReady}
 
@@ -250,9 +238,7 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
 
 
 #### Request {#DsiExtended.PhyWaitForReady_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DsiExtended.PhyWaitForReady_Response}
@@ -271,15 +257,11 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
 
 
 #### Request {#DsiExtended.PowerDown_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DsiExtended.PowerDown_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### PowerUp {#DsiExtended.PowerUp}
 
@@ -287,15 +269,11 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
 
 
 #### Request {#DsiExtended.PowerUp_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DsiExtended.PowerUp_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### PrintDsiRegisters {#DsiExtended.PrintDsiRegisters}
 
@@ -303,15 +281,11 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
 
 
 #### Request {#DsiExtended.PrintDsiRegisters_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DsiExtended.PrintDsiRegisters_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### ReadReg {#DsiExtended.ReadReg}
 
@@ -345,15 +319,11 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
 
 
 #### Request {#DsiExtended.Reset_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DsiExtended.Reset_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SendCmd {#DsiExtended.SendCmd}
 
@@ -403,9 +373,7 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
 
 
 #### Response {#DsiExtended.SetMode_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### WriteReg {#DsiExtended.WriteReg}
 
@@ -467,9 +435,7 @@ for debug purposes during development stages.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### DsiExtended_EnableBist_Response  {#DsiExtended_EnableBist_Response data-text="DsiExtended_EnableBist_Response"}
 *Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=141)*
@@ -477,9 +443,7 @@ for debug purposes during development stages.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### DsiExtended_PhyConfig_Response  {#DsiExtended_PhyConfig_Response data-text="DsiExtended_PhyConfig_Response"}
 *Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=113)*
@@ -487,9 +451,7 @@ for debug purposes during development stages.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### DsiExtended_PhyWaitForReady_Response  {#DsiExtended_PhyWaitForReady_Response data-text="DsiExtended_PhyWaitForReady_Response"}
 *Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=125)*
@@ -497,9 +459,7 @@ for debug purposes during development stages.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### DsiExtended_ReadReg_Response  {#DsiExtended_ReadReg_Response data-text="DsiExtended_ReadReg_Response"}
 *Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=135)*
@@ -525,9 +485,7 @@ for debug purposes during development stages.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

@@ -93,9 +93,7 @@ order of preference.</p>
 
 
 #### Request {#Device.GetIcdList_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetIcdList_Response}
@@ -114,9 +112,7 @@ order of preference.</p>
 
 
 #### Request {#Device.GetUnitTestStatus_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetUnitTestStatus_Response}
@@ -187,9 +183,7 @@ order of preference.</p>
 
 
 #### Request {#Device.TestRestart_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -206,9 +200,7 @@ Primary.EnablePerformanceCounterAccess.</p>
 
 
 #### Request {#PerformanceCounterAccess.GetPerformanceCountToken_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PerformanceCounterAccess.GetPerformanceCountToken_Response}
@@ -460,9 +452,7 @@ enabled using AccessPerformanceCounters before calling this method.</p>
 
 
 #### Request {#Primary.EnableFlowControl_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -616,9 +606,7 @@ Submits a command buffer for execution on the GPU, with associated resources.</p
 
 
 #### Request {#Primary.IsPerformanceCounterAccessEnabled_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Primary.IsPerformanceCounterAccessEnabled_Response}
@@ -787,15 +775,11 @@ AccessPerformanceCounters before calling this method.</p>
 
 
 #### Request {#Primary.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Primary.Sync_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### UnmapBufferGpu {#Primary.UnmapBufferGpu}
 

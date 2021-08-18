@@ -72,9 +72,7 @@ Command and Video Mode</p>
 
 
 #### Request {#DsiImpl.IsPoweredUp_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DsiImpl.IsPoweredUp_Response}
@@ -119,15 +117,11 @@ Command and Video Mode</p>
 
 
 #### Request {#DsiImpl.PhyPowerDown_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DsiImpl.PhyPowerDown_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### PhyPowerUp {#DsiImpl.PhyPowerUp}
 
@@ -135,15 +129,11 @@ Command and Video Mode</p>
 
 
 #### Request {#DsiImpl.PhyPowerUp_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DsiImpl.PhyPowerUp_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### PhySendCode {#DsiImpl.PhySendCode}
 
@@ -167,9 +157,7 @@ Command and Video Mode</p>
 
 
 #### Response {#DsiImpl.PhySendCode_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### PhyWaitForReady {#DsiImpl.PhyWaitForReady}
 
@@ -179,9 +167,7 @@ are set, PHY has completed initialization</p>
 
 
 #### Request {#DsiImpl.PhyWaitForReady_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DsiImpl.PhyWaitForReady_Response}
@@ -200,15 +186,11 @@ are set, PHY has completed initialization</p>
 
 
 #### Request {#DsiImpl.PowerDown_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DsiImpl.PowerDown_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### PowerUp {#DsiImpl.PowerUp}
 
@@ -216,15 +198,11 @@ are set, PHY has completed initialization</p>
 
 
 #### Request {#DsiImpl.PowerUp_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DsiImpl.PowerUp_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### PrintDsiRegisters {#DsiImpl.PrintDsiRegisters}
 
@@ -232,15 +210,11 @@ are set, PHY has completed initialization</p>
 
 
 #### Request {#DsiImpl.PrintDsiRegisters_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DsiImpl.PrintDsiRegisters_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### ReadReg {#DsiImpl.ReadReg}
 
@@ -279,15 +253,11 @@ are set, PHY has completed initialization</p>
 
 
 #### Request {#DsiImpl.Reset_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DsiImpl.Reset_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SendCmd {#DsiImpl.SendCmd}
 
@@ -332,9 +302,7 @@ are set, PHY has completed initialization</p>
 
 
 #### Response {#DsiImpl.SetMode_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### WriteReg {#DsiImpl.WriteReg}
 

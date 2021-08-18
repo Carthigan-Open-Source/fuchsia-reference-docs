@@ -23,9 +23,7 @@
 
 
 #### Request {#ChannelControl.GetCurrent_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ChannelControl.GetCurrent_Response}
@@ -52,9 +50,7 @@ checks.  It's always one of:
 
 
 #### Request {#ChannelControl.GetTarget_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ChannelControl.GetTarget_Response}
@@ -74,9 +70,7 @@ There may be other, unlisted channels.</p>
 
 
 #### Request {#ChannelControl.GetTargetList_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ChannelControl.GetTargetList_Response}
@@ -113,9 +107,7 @@ valid.</p>
 
 
 #### Response {#ChannelControl.SetTarget_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

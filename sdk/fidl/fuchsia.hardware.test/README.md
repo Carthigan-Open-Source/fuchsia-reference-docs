@@ -19,15 +19,11 @@
 
 
 #### Request {#Test.Destroy_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Test.Destroy_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### GetChannel {#Test.GetChannel}
 
@@ -35,9 +31,7 @@
 
 
 #### Request {#Test.GetChannel_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Test.GetChannel_Response}
@@ -56,9 +50,7 @@
 
 
 #### Request {#Test.GetOutputSocket_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Test.GetOutputSocket_Response}
@@ -77,9 +69,7 @@
 
 
 #### Request {#Test.RunTests_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Test.RunTests_Response}
@@ -114,9 +104,7 @@
 
 
 #### Response {#Test.SetOutputSocket_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SetTestFunc {#Test.SetTestFunc}
 
@@ -135,9 +123,7 @@
 
 
 #### Response {#Test.SetTestFunc_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## TestFuncCallback {#TestFuncCallback}
 *Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.test/test.fidl;l=16)*
@@ -149,9 +135,7 @@
 
 
 #### Request {#TestFuncCallback.Callback_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TestFuncCallback.Callback_Response}

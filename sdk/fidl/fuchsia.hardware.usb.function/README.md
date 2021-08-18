@@ -50,9 +50,7 @@
 
 
 #### Request {#UsbFunction.AllocInterface_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#UsbFunction.AllocInterface_Response}
@@ -243,9 +241,7 @@ HCI driver.</p>
 
 
 #### Request {#UsbFunction.GetRequestSize_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#UsbFunction.GetRequestSize_Response}
@@ -280,9 +276,7 @@ HCI driver.</p>
 
 
 #### Response {#UsbFunction.RequestQueue_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SetInterface {#UsbFunction.SetInterface}
 
@@ -361,9 +355,7 @@ We will need to add a usb_speed_t argument to this callback.</p>
 
 
 #### Request {#UsbFunctionInterface.GetDescriptors_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#UsbFunctionInterface.GetDescriptors_Response}
@@ -382,9 +374,7 @@ We will need to add a usb_speed_t argument to this callback.</p>
 
 
 #### Request {#UsbFunctionInterface.GetDescriptorsSize_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#UsbFunctionInterface.GetDescriptorsSize_Response}

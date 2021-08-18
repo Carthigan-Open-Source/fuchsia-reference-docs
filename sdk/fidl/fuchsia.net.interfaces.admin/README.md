@@ -67,9 +67,7 @@ expected to cache address properties.</p>
 
 
 #### Response {#AddressStateProvider.UpdateAddressProperties_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### WatchAddressAssignmentState {#AddressStateProvider.WatchAddressAssignmentState}
 
@@ -87,9 +85,7 @@ Doing so will cause the server end of the protocol to be closed.</p>
 
 
 #### Request {#AddressStateProvider.WatchAddressAssignmentState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#AddressStateProvider.WatchAddressAssignmentState_Response}
@@ -112,9 +108,7 @@ Doing so will cause the server end of the protocol to be closed.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

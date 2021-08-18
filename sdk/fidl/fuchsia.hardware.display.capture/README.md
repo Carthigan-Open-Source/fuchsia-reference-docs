@@ -59,9 +59,7 @@ resource</p>
 
 
 #### Request {#DisplayCaptureImpl.IsCaptureCompleted_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DisplayCaptureImpl.IsCaptureCompleted_Response}
@@ -120,9 +118,7 @@ functions are called.</p>
 
 
 #### Response {#DisplayCaptureImpl.SetDisplayCaptureInterface_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### StartCapture {#DisplayCaptureImpl.StartCapture}
 
@@ -166,15 +162,11 @@ image is being displayed.</p>
 
 
 #### Request {#DisplayCaptureInterface.OnCaptureComplete_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DisplayCaptureInterface.OnCaptureComplete_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

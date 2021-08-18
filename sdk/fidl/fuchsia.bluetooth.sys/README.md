@@ -332,9 +332,7 @@ added, modified, or removed from the entries reported since the most recent call
 
 
 #### Request {#Access.WatchPeers_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Access.WatchPeers_Response}
@@ -393,9 +391,7 @@ no effect (the client may retry by obtaining another protocol handle).</p>
 
 
 #### Request {#Bootstrap.Commit_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Bootstrap.Commit_Response}
@@ -496,9 +492,7 @@ only if this list has changed since the last time the client has sent this messa
 
 
 #### Request {#HostWatcher.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HostWatcher.Watch_Response}
@@ -660,9 +654,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Access_Disconnect_Response  {#Access_Disconnect_Response data-text="Access_Disconnect_Response"}
 *Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=137)*
@@ -670,9 +662,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Access_Forget_Response  {#Access_Forget_Response data-text="Access_Forget_Response"}
 *Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=169)*
@@ -680,9 +670,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Access_MakeDiscoverable_Response  {#Access_MakeDiscoverable_Response data-text="Access_MakeDiscoverable_Response"}
 *Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=89)*
@@ -690,9 +678,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Access_Pair_Response  {#Access_Pair_Response data-text="Access_Pair_Response"}
 *Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=160)*
@@ -700,9 +686,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Access_StartDiscovery_Response  {#Access_StartDiscovery_Response data-text="Access_StartDiscovery_Response"}
 *Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=101)*
@@ -710,9 +694,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Bootstrap_Commit_Response  {#Bootstrap_Commit_Response data-text="Bootstrap_Commit_Response"}
 *Defined in [fuchsia.bluetooth.sys/bootstrap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/bootstrap.fidl;l=37)*
@@ -720,9 +702,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### HostWatcher_SetActive_Response  {#HostWatcher_SetActive_Response data-text="HostWatcher_SetActive_Response"}
 *Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=58)*
@@ -730,9 +710,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Key  {#Key data-text="Key"}
 *Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=15)*

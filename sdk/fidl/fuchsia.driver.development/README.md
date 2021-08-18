@@ -174,9 +174,7 @@ maximum number of instructions (BIND_PROGRAM_INSTRUCTIONS_MAX).</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### DriverIndex_GetDriverInfo_Response  {#DriverIndex_GetDriverInfo_Response data-text="DriverIndex_GetDriverInfo_Response"}
 *Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=112)*

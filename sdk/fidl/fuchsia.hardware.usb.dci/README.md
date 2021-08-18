@@ -155,9 +155,7 @@ HCI driver.</p>
 
 
 #### Request {#UsbDci.GetRequestSize_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#UsbDci.GetRequestSize_Response}
@@ -192,9 +190,7 @@ HCI driver.</p>
 
 
 #### Response {#UsbDci.RequestQueue_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SetInterface {#UsbDci.SetInterface}
 
@@ -281,9 +277,7 @@ HCI driver.</p>
 
 
 #### Response {#UsbDciInterface.SetConnected_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SetSpeed {#UsbDciInterface.SetSpeed}
 
@@ -302,9 +296,7 @@ HCI driver.</p>
 
 
 #### Response {#UsbDciInterface.SetSpeed_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

@@ -26,9 +26,7 @@ recommended to call this again after a bad block is grown.</p>
 
 
 #### Request {#SkipBlock.GetPartitionInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SkipBlock.GetPartitionInfo_Response}

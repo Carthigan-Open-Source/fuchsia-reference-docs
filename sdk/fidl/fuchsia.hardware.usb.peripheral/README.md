@@ -21,15 +21,11 @@ The caller should wait for the <code>FunctionsCleared</code> event.</p>
 
 
 #### Request {#Device.ClearFunctions_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.ClearFunctions_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SetConfiguration {#Device.SetConfiguration}
 
@@ -96,15 +92,11 @@ method on the Device protocol.</p>
 
 
 #### Request {#Events.FunctionRegistered_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Events.FunctionRegistered_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### FunctionsCleared {#Events.FunctionsCleared}
 
@@ -112,9 +104,7 @@ method on the Device protocol.</p>
 
 
 #### Request {#Events.FunctionsCleared_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -236,9 +226,7 @@ except for the string fields.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### FunctionDescriptor  {#FunctionDescriptor data-text="FunctionDescriptor"}
 *Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl;l=15)*

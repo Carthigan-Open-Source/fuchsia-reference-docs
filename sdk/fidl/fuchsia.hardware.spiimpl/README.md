@@ -110,9 +110,7 @@ and ExchangeVmo() methods.</p>
 
 
 #### Request {#SpiImpl.GetChipSelectCount_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SpiImpl.GetChipSelectCount_Response}

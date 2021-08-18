@@ -50,9 +50,7 @@
 
 
 #### Request {#Power.GetPowerDomainStatus_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Power.GetPowerDomainStatus_Response}
@@ -76,9 +74,7 @@
 
 
 #### Request {#Power.GetSupportedVoltageRange_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Power.GetSupportedVoltageRange_Response}
@@ -207,9 +203,7 @@ a dependent of this power domain.</p>
 
 
 #### Request {#Power.UnregisterPowerDomain_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Power.UnregisterPowerDomain_Response}

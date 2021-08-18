@@ -69,9 +69,7 @@ Clients should remove the annotation <code>View</code> and <code>Session</code> 
 
 
 #### Response {#Registry.CreateAnnotationViewHolder_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

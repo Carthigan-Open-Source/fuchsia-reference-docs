@@ -57,9 +57,7 @@ Currently only sets network up/down</p>
 
 
 #### Response {#Qmi.SetNetwork_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SetSnoopChannel {#Qmi.SetSnoopChannel}
 
@@ -97,9 +95,7 @@ Currently only sets network up/down</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Qmi_SetSnoopChannel_Response  {#Qmi_SetSnoopChannel_Response data-text="Qmi_SetSnoopChannel_Response"}
 *Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.telephony.transport/qmi.fidl;l=24)*
@@ -107,9 +103,7 @@ Currently only sets network up/down</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

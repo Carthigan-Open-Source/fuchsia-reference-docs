@@ -246,9 +246,7 @@ traffic snooping. Device implementations need to call <a class='link' href='#Net
 
 
 #### Request {#NetworkDeviceImpl.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkDeviceImpl.GetInfo_Response}
@@ -444,9 +442,7 @@ Any other status value indicates an implementation specific error.</li>
 
 
 #### Request {#NetworkDeviceImpl.Start_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkDeviceImpl.Start_Response}
@@ -470,15 +466,11 @@ error (tx) or unfulfilled (rx). See <a class='link' href='#NetworkDeviceIfc.Comp
 
 
 #### Request {#NetworkDeviceImpl.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkDeviceImpl.Stop_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## NetworkPort {#NetworkPort}
 *Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=234)*
@@ -495,9 +487,7 @@ error (tx) or unfulfilled (rx). See <a class='link' href='#NetworkDeviceIfc.Comp
 
 
 #### Request {#NetworkPort.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkPort.GetInfo_Response}
@@ -521,9 +511,7 @@ generated-banjo bindings <code>ctx</code> and <code>ops</code> fields must both 
 
 
 #### Request {#NetworkPort.GetMac_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkPort.GetMac_Response}
@@ -546,9 +534,7 @@ generated-banjo bindings <code>ctx</code> and <code>ops</code> fields must both 
 
 
 #### Request {#NetworkPort.GetStatus_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NetworkPort.GetStatus_Response}
@@ -568,9 +554,7 @@ generated-banjo bindings <code>ctx</code> and <code>ops</code> fields must both 
 
 
 #### Request {#NetworkPort.Removed_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

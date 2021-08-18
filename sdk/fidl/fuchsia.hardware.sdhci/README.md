@@ -18,9 +18,7 @@
 
 
 #### Request {#Sdhci.GetBaseClock_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sdhci.GetBaseClock_Response}
@@ -70,9 +68,7 @@ receives ownership of the handle.</p>
 
 
 #### Request {#Sdhci.GetInterrupt_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sdhci.GetInterrupt_Response}
@@ -96,9 +92,7 @@ receives ownership of the handle.</p>
 
 
 #### Request {#Sdhci.GetMmio_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sdhci.GetMmio_Response}
@@ -127,9 +121,7 @@ receives ownership of the handle.</p>
 
 
 #### Request {#Sdhci.GetQuirks_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sdhci.GetQuirks_Response}
@@ -153,15 +145,11 @@ receives ownership of the handle.</p>
 
 
 #### Request {#Sdhci.HwReset_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sdhci.HwReset_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

@@ -122,9 +122,7 @@ error if the creation fails.</p>
 
 
 #### Request {#Netstack.GetRouteTable_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Netstack.GetRouteTable_Response}
@@ -437,9 +435,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### RouteTableEntry  {#RouteTableEntry data-text="RouteTableEntry"}
 *Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=36)*

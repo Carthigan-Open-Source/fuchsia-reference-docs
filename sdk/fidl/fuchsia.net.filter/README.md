@@ -47,9 +47,7 @@ It disables the filter if false is passed.</p>
 
 
 #### Request {#Filter.GetNatRules_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Filter.GetNatRules_Response}
@@ -79,9 +77,7 @@ It disables the filter if false is passed.</p>
 
 
 #### Request {#Filter.GetRdrRules_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Filter.GetRdrRules_Response}
@@ -113,9 +109,7 @@ rules.</p>
 
 
 #### Request {#Filter.GetRules_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Filter.GetRules_Response}
@@ -144,9 +138,7 @@ rules.</p>
 
 
 #### Request {#Filter.IsEnabled_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Filter.IsEnabled_Response}

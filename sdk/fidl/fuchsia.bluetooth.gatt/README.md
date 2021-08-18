@@ -122,9 +122,7 @@ nothing if the service is already removed.</p>
 
 
 #### Request {#LocalService.RemoveService_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -287,9 +285,7 @@ this service.</p>
 
 
 #### Request {#RemoteService.DiscoverCharacteristics_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RemoteService.DiscoverCharacteristics_Response}

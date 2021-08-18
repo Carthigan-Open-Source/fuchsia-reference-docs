@@ -23,9 +23,7 @@ controls than more general location services.</p>
 
 
 #### Request {#EmergencyProvider.GetCurrent_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#EmergencyProvider.GetCurrent_Response}

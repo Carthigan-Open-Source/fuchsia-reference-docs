@@ -18,9 +18,7 @@
 
 
 #### Request {#EthBoard.ResetPhy_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#EthBoard.ResetPhy_Response}

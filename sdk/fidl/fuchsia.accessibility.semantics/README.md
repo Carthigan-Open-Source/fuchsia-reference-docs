@@ -93,9 +93,7 @@ current semantic tree.</p>
 
 
 #### Response {#SemanticListener.OnSemanticsModeChanged_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## SemanticTree {#SemanticTree}
 *Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=72)*
@@ -124,15 +122,11 @@ the semantic manager will close the channel.</p>
 
 
 #### Request {#SemanticTree.CommitUpdates_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SemanticTree.CommitUpdates_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### DeleteSemanticNodes {#SemanticTree.DeleteSemanticNodes}
 
@@ -171,9 +165,7 @@ The return callback is invoked to acknowledge that the event was received.</p>
 
 
 #### Response {#SemanticTree.SendSemanticEvent_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### UpdateSemanticNodes {#SemanticTree.UpdateSemanticNodes}
 

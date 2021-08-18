@@ -28,9 +28,7 @@ in any collection where fuchsia-test-component is properly set up.</p>
 
 
 #### Request {#FrameworkIntermediary.Commit_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#FrameworkIntermediary.Commit_Response}
@@ -166,9 +164,7 @@ over the same channel that the mock was registered on.</p>
 
 
 #### Request {#FrameworkIntermediary.NewMockId_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#FrameworkIntermediary.NewMockId_Response}
@@ -304,9 +300,7 @@ offered to the realm's collection or will be accessed by the parent using
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### FrameworkIntermediary_Commit_Response  {#FrameworkIntermediary_Commit_Response data-text="FrameworkIntermediary_Commit_Response"}
 *Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=211)*
@@ -350,9 +344,7 @@ offered to the realm's collection or will be accessed by the parent using
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### FrameworkIntermediary_MarkAsEager_Response  {#FrameworkIntermediary_MarkAsEager_Response data-text="FrameworkIntermediary_MarkAsEager_Response"}
 *Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=199)*
@@ -360,9 +352,7 @@ offered to the realm's collection or will be accessed by the parent using
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### FrameworkIntermediary_RouteCapability_Response  {#FrameworkIntermediary_RouteCapability_Response data-text="FrameworkIntermediary_RouteCapability_Response"}
 *Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=193)*
@@ -370,9 +360,7 @@ offered to the realm's collection or will be accessed by the parent using
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### FrameworkIntermediary_SetComponent_Response  {#FrameworkIntermediary_SetComponent_Response data-text="FrameworkIntermediary_SetComponent_Response"}
 *Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=171)*
@@ -380,9 +368,7 @@ offered to the realm's collection or will be accessed by the parent using
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

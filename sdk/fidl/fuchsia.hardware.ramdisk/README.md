@@ -21,9 +21,7 @@
 
 
 #### Request {#Ramdisk.GetBlockCounts_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Ramdisk.GetBlockCounts_Response}
@@ -131,9 +129,7 @@ be awoken (if RESUME_ON_WAKE has been set), or begin failing immediately.</p>
 
 
 #### Request {#Ramdisk.Wake_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Ramdisk.Wake_Response}

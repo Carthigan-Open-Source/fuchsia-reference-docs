@@ -31,9 +31,7 @@ terminated.</p>
 
 
 #### Request {#Host.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -524,9 +522,7 @@ performed.</p>
 
 
 #### Request {#Host.StartDiscovery_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Host.StartDiscovery_Response}
@@ -548,9 +544,7 @@ success.</p>
 
 
 #### Request {#Host.StopDiscovery_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -571,9 +565,7 @@ of time and the peer is neither connected nor bonded.</p>
 
 
 #### Request {#Host.WatchPeers_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Host.WatchPeers_Response}
@@ -602,9 +594,7 @@ by a higher layer.</p>
 
 
 #### Request {#Host.WatchState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Host.WatchState_Response}
@@ -627,9 +617,7 @@ by a higher layer.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Host_Disconnect_Response  {#Host_Disconnect_Response data-text="Host_Disconnect_Response"}
 *Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/bluetooth/fidl/host.fidl;l=147)*
@@ -637,9 +625,7 @@ by a higher layer.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Host_Forget_Response  {#Host_Forget_Response data-text="Host_Forget_Response"}
 *Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/bluetooth/fidl/host.fidl;l=173)*
@@ -647,9 +633,7 @@ by a higher layer.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Host_Pair_Response  {#Host_Pair_Response data-text="Host_Pair_Response"}
 *Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/bluetooth/fidl/host.fidl;l=162)*
@@ -657,9 +641,7 @@ by a higher layer.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Host_SetConnectable_Response  {#Host_SetConnectable_Response data-text="Host_SetConnectable_Response"}
 *Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/bluetooth/fidl/host.fidl;l=110)*
@@ -667,9 +649,7 @@ by a higher layer.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Host_SetDeviceClass_Response  {#Host_SetDeviceClass_Response data-text="Host_SetDeviceClass_Response"}
 *Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/bluetooth/fidl/host.fidl;l=88)*
@@ -677,9 +657,7 @@ by a higher layer.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Host_SetDiscoverable_Response  {#Host_SetDiscoverable_Response data-text="Host_SetDiscoverable_Response"}
 *Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/bluetooth/fidl/host.fidl;l=115)*
@@ -687,9 +665,7 @@ by a higher layer.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Host_SetLocalName_Response  {#Host_SetLocalName_Response data-text="Host_SetLocalName_Response"}
 *Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/bluetooth/fidl/host.fidl;l=83)*
@@ -697,9 +673,7 @@ by a higher layer.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Host_StartDiscovery_Response  {#Host_StartDiscovery_Response data-text="Host_StartDiscovery_Response"}
 *Defined in [fuchsia.bluetooth.host/host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/bluetooth/fidl/host.fidl;l=98)*
@@ -707,9 +681,7 @@ by a higher layer.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

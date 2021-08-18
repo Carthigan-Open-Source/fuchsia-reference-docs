@@ -74,9 +74,7 @@ annotation keys per namespace, picking up the latest values.</p>
 
 
 #### Response {#ComponentDataRegister.Upsert_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## CrashReporter {#CrashReporter}
 *Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=11)*
@@ -175,9 +173,7 @@ attriburted to the wrong product, leading to potentially incorrect crash data.</
 
 
 #### Response {#CrashReportingProductRegister.UpsertWithAck_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## DataProvider {#DataProvider}
 *Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=13)*
@@ -293,15 +289,11 @@ current boot and can make debugging difficult.</p>
 
 
 #### Request {#DataProviderController.DisableAndDropPersistentLogs_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DataProviderController.DisableAndDropPersistentLogs_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## DeviceIdProvider {#DeviceIdProvider}
 *Defined in [fuchsia.feedback/device_id_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/device_id_provider.fidl;l=12)*
@@ -320,9 +312,7 @@ last call has changed.</p>
 
 
 #### Request {#DeviceIdProvider.GetId_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceIdProvider.GetId_Response}
@@ -348,9 +338,7 @@ components are interested in knowing why the system just rebooted.</p>
 
 
 #### Request {#LastRebootInfoProvider.Get_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#LastRebootInfoProvider.Get_Response}
@@ -429,9 +417,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Screenshot [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Screenshot data-text="Screenshot"}
 *Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=124)*

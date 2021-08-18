@@ -126,9 +126,7 @@ the heap can get the vmo's koid for the heap's mapping.</p>
 
 
 #### Response {#Heap.DestroyResource_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnRegister {#Heap.OnRegister}
 

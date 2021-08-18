@@ -33,9 +33,7 @@ reading the sticky register.</p>
 
 
 #### Request {#Device.GetDdrWindowingResults_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetDdrWindowingResults_Response}

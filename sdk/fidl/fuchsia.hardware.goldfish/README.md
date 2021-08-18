@@ -501,9 +501,7 @@ returns a new handle to the VMO.</p>
 
 
 #### Request {#Pipe.GetBuffer_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Pipe.GetBuffer_Response}
@@ -699,9 +697,7 @@ time.</p>
 
 
 #### Response {#SyncDevice.CreateTimeline_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## SyncTimeline {#SyncTimeline}
 *Defined in [fuchsia.hardware.goldfish/goldfish_sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_sync.fidl;l=32)*
@@ -853,9 +849,7 @@ drivers.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### ControlDevice_GetBufferHandleInfo_Response  {#ControlDevice_GetBufferHandleInfo_Response data-text="ControlDevice_GetBufferHandleInfo_Response"}
 *Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl;l=213)*

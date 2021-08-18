@@ -19,9 +19,7 @@
 
 
 #### Request {#Controller.GetAllocation_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetAllocation_Response}
@@ -69,9 +67,7 @@ Must be called with data collection off and after <code>StageConfig()</code>.</p
 
 
 #### Request {#Controller.GetConfig_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetConfig_Response}
@@ -90,9 +86,7 @@ Must be called with data collection off and after <code>StageConfig()</code>.</p
 
 
 #### Request {#Controller.GetProperties_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetProperties_Response}
@@ -171,9 +165,7 @@ collection off.</p>
 
 
 #### Request {#Controller.Start_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.Start_Response}
@@ -195,15 +187,11 @@ May be called multiple times.</p>
 
 
 #### Request {#Controller.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.Stop_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Terminate {#Controller.Terminate}
 
@@ -214,15 +202,11 @@ May be called multiple times.</p>
 
 
 #### Request {#Controller.Terminate_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.Terminate_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -287,9 +271,7 @@ Each cpu gets same buffer size.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Controller_StageConfig_Response  {#Controller_StageConfig_Response data-text="Controller_StageConfig_Response"}
 *Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=164)*
@@ -297,9 +279,7 @@ Each cpu gets same buffer size.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Controller_Start_Response  {#Controller_Start_Response data-text="Controller_Start_Response"}
 *Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=184)*
@@ -307,9 +287,7 @@ Each cpu gets same buffer size.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### EventConfig  {#EventConfig data-text="EventConfig"}
 *Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=94)*

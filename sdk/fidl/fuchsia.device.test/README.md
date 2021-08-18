@@ -20,9 +20,7 @@
 
 
 #### Request {#Device.Destroy_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -34,9 +32,7 @@ the socket set by SetOutputSocket().</p>
 
 
 #### Request {#Device.RunTests_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.RunTests_Response}
@@ -146,9 +142,7 @@ the socket set by SetOutputSocket().</p>
 
 
 #### Request {#Test.RunTests_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Test.RunTests_Response}

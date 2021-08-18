@@ -27,9 +27,7 @@ to modify the trace controller.</p>
 
 
 #### Request {#Controller.GetKnownCategories_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetKnownCategories_Response}
@@ -48,9 +46,7 @@ to modify the trace controller.</p>
 
 
 #### Request {#Controller.GetProviders_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetProviders_Response}
@@ -160,9 +156,7 @@ start tracing again.</p>
 
 
 #### Response {#Controller.StopTracing_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### TerminateTracing {#Controller.TerminateTracing}
 
@@ -200,9 +194,7 @@ until finished, then closes the output.</p>
 
 
 #### Request {#Controller.WatchAlert_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.WatchAlert_Response}
@@ -225,9 +217,7 @@ until finished, then closes the output.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### KnownCategory  {#KnownCategory data-text="KnownCategory"}
 *Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl;l=248)*

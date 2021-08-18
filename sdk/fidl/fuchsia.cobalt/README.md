@@ -66,9 +66,7 @@ that time.</p>
 
 
 #### Response {#Controller.BlockUntilEmpty_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### GenerateAggregatedObservations {#Controller.GenerateAggregatedObservations}
 
@@ -118,9 +116,7 @@ is the empty vector, then an empty vector is returned.</p>
 
 
 #### Request {#Controller.GetFailedSendAttempts_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetFailedSendAttempts_Response}
@@ -138,9 +134,7 @@ is the empty vector, then an empty vector is returned.</p>
 
 
 #### Request {#Controller.GetNumEventAggregatorRuns_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetNumEventAggregatorRuns_Response}
@@ -158,9 +152,7 @@ is the empty vector, then an empty vector is returned.</p>
 
 
 #### Request {#Controller.GetNumObservationsAdded_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetNumObservationsAdded_Response}
@@ -180,9 +172,7 @@ may possibly prove useful in production also.</p>
 
 
 #### Request {#Controller.GetNumSendAttempts_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetNumSendAttempts_Response}
@@ -214,15 +204,11 @@ fetched from a trusted network resource.</li>
 
 
 #### Request {#Controller.ListenForInitialized_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.ListenForInitialized_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### RequestSendSoon {#Controller.RequestSendSoon}
 
@@ -235,9 +221,7 @@ sent. A return value of false indicates otherwise.</p>
 
 
 #### Request {#Controller.RequestSendSoon_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.RequestSendSoon_Response}
@@ -2112,9 +2096,7 @@ LogCobaltEvent() is equivalent to invoking LogEvent().</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Experiment  {#Experiment data-text="Experiment"}
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=627)*

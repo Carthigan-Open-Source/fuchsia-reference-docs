@@ -19,9 +19,7 @@
 
 
 #### Request {#Device.GetBootProtocol_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetBootProtocol_Response}
@@ -41,9 +39,7 @@ If it is a mock HID decice, the IDs will either be 0's or user defined.</p>
 
 
 #### Request {#Device.GetDeviceIds_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetDeviceIds_Response}
@@ -127,9 +123,7 @@ to be used for continuous polling of the reports.</p>
 
 
 #### Request {#Device.GetReportDesc_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetReportDesc_Response}
@@ -151,9 +145,7 @@ the client wishes to know if there are reports in the FIFO.</p>
 
 
 #### Request {#Device.GetReportsEvent_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetReportsEvent_Response}
@@ -181,9 +173,7 @@ from <code>GetReportsEvent</code>.</p>
 
 
 #### Request {#Device.ReadReport_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.ReadReport_Response}
@@ -218,9 +208,7 @@ wait on the event from <code>GetReportsEvent</code>.</p>
 
 
 #### Request {#Device.ReadReports_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.ReadReports_Response}
@@ -309,9 +297,7 @@ again will return ZX_ERR_ALREADY_BOUND.</p>
 
 
 #### Request {#DeviceReportsReader.ReadReports_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceReportsReader.ReadReports_Response}
@@ -391,9 +377,7 @@ will be used instead.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Report  {#Report data-text="Report"}
 *Defined in [fuchsia.hardware.input/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.input/input.fidl;l=39)*

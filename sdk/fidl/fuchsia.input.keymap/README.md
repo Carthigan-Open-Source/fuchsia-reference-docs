@@ -34,9 +34,7 @@ If a keymap has never been set before, &quot;US_QWERTY&quot; is the assumed defa
 
 
 #### Response {#Configuration.SetLayout_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

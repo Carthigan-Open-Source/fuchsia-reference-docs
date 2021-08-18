@@ -22,9 +22,7 @@ this peer in the ONGOING_HELD call state if it succeeds.</p>
 
 
 #### Request {#Call.RequestActive_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -34,9 +32,7 @@ this peer in the ONGOING_HELD call state if it succeeds.</p>
 
 
 #### Request {#Call.RequestHold_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -46,9 +42,7 @@ this peer in the ONGOING_HELD call state if it succeeds.</p>
 
 
 #### Request {#Call.RequestTerminate_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -59,9 +53,7 @@ the call state set to TRANSFERRED_TO_AG.</p>
 
 
 #### Request {#Call.RequestTransferAudio_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -102,9 +94,7 @@ for information on possible states.</p>
 
 
 #### Request {#Call.WatchState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Call.WatchState_Response}
@@ -151,9 +141,7 @@ client to limit the number of pending PeerConnected requests.</p>
 
 
 #### Response {#CallManager.PeerConnected_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## HeadsetGain {#HeadsetGain}
 *Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=204)*
@@ -225,9 +213,7 @@ represent the current gain value that is set.</p>
 
 
 #### Request {#HeadsetGain.WatchMicrophoneGain_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HeadsetGain.WatchMicrophoneGain_Response}
@@ -248,9 +234,7 @@ represent the current gain value that is set.</p>
 
 
 #### Request {#HeadsetGain.WatchSpeakerGain_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HeadsetGain.WatchSpeakerGain_Response}
@@ -328,9 +312,7 @@ value is returned if there is no operator name available.</p>
 
 
 #### Request {#PeerHandler.QueryOperator_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PeerHandler.QueryOperator_Response}
@@ -432,9 +414,7 @@ at this time.</p>
 
 
 #### Request {#PeerHandler.SubscriberNumberInformation_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PeerHandler.SubscriberNumberInformation_Response}
@@ -460,9 +440,7 @@ peer if it supports AG Indicators.</p>
 
 
 #### Request {#PeerHandler.WatchNetworkInformation_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PeerHandler.WatchNetworkInformation_Response}
@@ -483,9 +461,7 @@ call manager or an ongoing call is transferred to the headset.
 
 
 #### Request {#PeerHandler.WatchNextCall_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PeerHandler.WatchNextCall_Response}
@@ -508,9 +484,7 @@ call manager or an ongoing call is transferred to the headset.
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### PeerHandler_RequestOutgoingCall_Response  {#PeerHandler_RequestOutgoingCall_Response data-text="PeerHandler_RequestOutgoingCall_Response"}
 *Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=139)*
@@ -518,9 +492,7 @@ call manager or an ongoing call is transferred to the headset.
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### PeerHandler_SetNrecMode_Response  {#PeerHandler_SetNrecMode_Response data-text="PeerHandler_SetNrecMode_Response"}
 *Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=162)*
@@ -528,9 +500,7 @@ call manager or an ongoing call is transferred to the headset.
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### RedialLast  {#RedialLast data-text="RedialLast"}
 *Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=12)*
@@ -539,9 +509,7 @@ call manager or an ongoing call is transferred to the headset.
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### TransferActive  {#TransferActive data-text="TransferActive"}
 *Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=15)*
@@ -550,9 +518,7 @@ call manager or an ongoing call is transferred to the headset.
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

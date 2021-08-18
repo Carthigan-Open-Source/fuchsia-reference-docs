@@ -134,9 +134,7 @@ address in |addr_out|.</p>
 
 
 #### Request {#IntelGpuCore.GttGetSize_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#IntelGpuCore.GttGetSize_Response}
@@ -318,9 +316,7 @@ matching |interrupt_mask|.</p>
 
 
 #### Request {#IntelGpuCore.UnregisterInterruptCallback_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#IntelGpuCore.UnregisterInterruptCallback_Response}
@@ -359,9 +355,7 @@ matching |interrupt_mask|.</p>
 
 
 #### Response {#IntelGpuCoreInterrupt.Callback_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

@@ -66,9 +66,7 @@ values.</p>
 
 
 #### Response {#PublicationResponder.Reannounce_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SetSubtypes {#PublicationResponder.SetSubtypes}
 
@@ -149,9 +147,7 @@ values.</p>
 
 
 #### Response {#PublicationResponder2.Reannounce_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SetSubtypes {#PublicationResponder2.SetSubtypes}
 
@@ -358,9 +354,7 @@ instance have changed.</p>
 
 
 #### Response {#ServiceSubscriber.OnInstanceChanged_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnInstanceDiscovered {#ServiceSubscriber.OnInstanceDiscovered}
 
@@ -379,9 +373,7 @@ instance have changed.</p>
 
 
 #### Response {#ServiceSubscriber.OnInstanceDiscovered_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnInstanceLost {#ServiceSubscriber.OnInstanceLost}
 
@@ -405,9 +397,7 @@ instance have changed.</p>
 
 
 #### Response {#ServiceSubscriber.OnInstanceLost_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnQuery {#ServiceSubscriber.OnQuery}
 
@@ -426,9 +416,7 @@ instance have changed.</p>
 
 
 #### Response {#ServiceSubscriber.OnQuery_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## ServiceSubscriber2 {#ServiceSubscriber2}
 *Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=194)*
@@ -456,9 +444,7 @@ instance have changed.</p>
 
 
 #### Response {#ServiceSubscriber2.OnInstanceChanged_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnInstanceDiscovered {#ServiceSubscriber2.OnInstanceDiscovered}
 
@@ -477,9 +463,7 @@ instance have changed.</p>
 
 
 #### Response {#ServiceSubscriber2.OnInstanceDiscovered_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnInstanceLost {#ServiceSubscriber2.OnInstanceLost}
 
@@ -503,9 +487,7 @@ instance have changed.</p>
 
 
 #### Response {#ServiceSubscriber2.OnInstanceLost_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnQuery {#ServiceSubscriber2.OnQuery}
 
@@ -524,9 +506,7 @@ instance have changed.</p>
 
 
 #### Response {#ServiceSubscriber2.OnQuery_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Subscriber {#Subscriber}
 *Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=73)*
@@ -670,9 +650,7 @@ channel being closed.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Publisher_PublishServiceInstance_Response  {#Publisher_PublishServiceInstance_Response data-text="Publisher_PublishServiceInstance_Response"}
 *Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=114)*
@@ -680,9 +658,7 @@ channel being closed.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

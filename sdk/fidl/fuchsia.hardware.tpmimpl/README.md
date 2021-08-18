@@ -32,9 +32,7 @@ See //sdk/fidl/fuchsia.hardware.tpmimpl/tpmimpl.fidl.</p>
 
 
 #### Response {#TpmImpl.ConnectServer_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## TpmImpl {#TpmImpl}
 *Defined in [fuchsia.hardware.tpmimpl/tpmimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tpmimpl/tpmimpl.fidl;l=33)*
@@ -142,9 +140,7 @@ See //sdk/fidl/fuchsia.hardware.tpmimpl/tpmimpl.fidl.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

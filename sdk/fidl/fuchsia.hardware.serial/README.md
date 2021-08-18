@@ -21,9 +21,7 @@ New drivers should implement NewDevice instead.</p>
 
 
 #### Request {#Device.GetClass_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetClass_Response}
@@ -76,9 +74,7 @@ New drivers should implement this instead of the Device interface above.</p>
 
 
 #### Request {#NewDevice.GetClass_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NewDevice.GetClass_Response}
@@ -97,9 +93,7 @@ New drivers should implement this instead of the Device interface above.</p>
 
 
 #### Request {#NewDevice.Read_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NewDevice.Read_Response}
@@ -230,9 +224,7 @@ list of serial ports.</p>
 
 
 #### Request {#Serial.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Serial.GetInfo_Response}
@@ -257,9 +249,7 @@ from the given serial port.</p>
 
 
 #### Request {#Serial.OpenSocket_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Serial.OpenSocket_Response}
@@ -355,9 +345,7 @@ from the given serial port.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### SerialPortInfo  {#SerialPortInfo data-text="SerialPortInfo"}
 *Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=36)*

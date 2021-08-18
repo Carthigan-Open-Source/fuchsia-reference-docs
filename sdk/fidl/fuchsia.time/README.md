@@ -23,9 +23,7 @@ a lease in order to keep the time synchronized.</p>
 
 
 #### Request {#Maintenance.GetWritableUtcClock_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Maintenance.GetWritableUtcClock_Response}

@@ -59,9 +59,7 @@ rest.</p>
 
 
 #### Request {#FactoryDataManager.GetPairingCode_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#FactoryDataManager.GetPairingCode_Response}
@@ -80,9 +78,7 @@ rest.</p>
 
 
 #### Request {#FactoryDataManager.GetWeaveCertificate_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#FactoryDataManager.GetWeaveCertificate_Response}
@@ -113,9 +109,7 @@ the channel to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 
 #### Request {#PairingStateWatcher.WatchPairingState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PairingStateWatcher.WatchPairingState_Response}
@@ -146,9 +140,7 @@ a key-pair compatible with the Signer protocol (e.g. P256).</p>
 
 
 #### Request {#Provisioner.GenerateKeyPair_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Provisioner.GenerateKeyPair_Response}
@@ -264,9 +256,7 @@ exposes.</p>
 
 
 #### Request {#Stack.GetQrCode_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Stack.GetQrCode_Response}
@@ -377,9 +367,7 @@ cause the channel to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 
 #### Request {#SvcDirectoryWatcher.WatchServiceDirectory_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#SvcDirectoryWatcher.WatchServiceDirectory_Response}
@@ -408,9 +396,7 @@ and sends another request.</p>
 
 
 #### Request {#WlanNetworkConfigProvider.WatchConnectedNetwork_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#WlanNetworkConfigProvider.WatchConnectedNetwork_Response}
@@ -433,9 +419,7 @@ and sends another request.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### FactoryDataManager_GetPairingCode_Response  {#FactoryDataManager_GetPairingCode_Response data-text="FactoryDataManager_GetPairingCode_Response"}
 *Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=76)*
@@ -607,9 +591,7 @@ code should be sufficient for pairing.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

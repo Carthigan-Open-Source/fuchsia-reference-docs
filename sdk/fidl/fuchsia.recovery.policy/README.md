@@ -50,9 +50,7 @@ enabled.</p>
 
 
 #### Request {#FactoryReset.GetEnabled_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#FactoryReset.GetEnabled_Response}

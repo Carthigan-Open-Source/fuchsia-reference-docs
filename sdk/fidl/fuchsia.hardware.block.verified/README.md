@@ -39,9 +39,7 @@ On success, the device does the following:</p>
 
 
 #### Request {#DeviceManager.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceManager.Close_Response}
@@ -78,9 +76,7 @@ retrieved and presented in a future <code>OpenForVerifiedRead</code> call.</p>
 
 
 #### Request {#DeviceManager.CloseAndGenerateSeal_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceManager.CloseAndGenerateSeal_Response}
@@ -213,9 +209,7 @@ protocol in the device tree, then return.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### DeviceManager_OpenForVerifiedRead_Response  {#DeviceManager_OpenForVerifiedRead_Response data-text="DeviceManager_OpenForVerifiedRead_Response"}
 *Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=132)*
@@ -223,9 +217,7 @@ protocol in the device tree, then return.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### DeviceManager_OpenForWrite_Response  {#DeviceManager_OpenForWrite_Response data-text="DeviceManager_OpenForWrite_Response"}
 *Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=78)*
@@ -233,9 +225,7 @@ protocol in the device tree, then return.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Sha256Seal  {#Sha256Seal data-text="Sha256Seal"}
 *Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=39)*

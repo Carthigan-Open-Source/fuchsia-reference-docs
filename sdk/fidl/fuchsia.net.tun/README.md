@@ -138,9 +138,7 @@ valid.</li>
 
 
 #### Request {#Device.GetSignals_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetSignals_Response}
@@ -170,9 +168,7 @@ read.</li>
 
 
 #### Request {#Device.ReadFrame_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.ReadFrame_Response}
@@ -373,9 +369,7 @@ is alive iff both ends of the protocol are open. That is:</p>
 
 
 #### Request {#Port.GetState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Port.GetState_Response}
@@ -411,9 +405,7 @@ passed to <code>SetOnline</code>.</p>
 
 
 #### Response {#Port.SetOnline_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### WatchState {#Port.WatchState}
 
@@ -428,9 +420,7 @@ intermediary internal state changes are missed in between <code>WatchState</code
 
 
 #### Request {#Port.WatchState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Port.WatchState_Response}
@@ -453,9 +443,7 @@ intermediary internal state changes are missed in between <code>WatchState</code
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### DevicePair_RemovePort_Response  {#DevicePair_RemovePort_Response data-text="DevicePair_RemovePort_Response"}
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=356)*
@@ -463,9 +451,7 @@ intermediary internal state changes are missed in between <code>WatchState</code
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Device_ReadFrame_Response  {#Device_ReadFrame_Response data-text="Device_ReadFrame_Response"}
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=298)*
@@ -491,9 +477,7 @@ intermediary internal state changes are missed in between <code>WatchState</code
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### FrameMetadata  {#FrameMetadata data-text="FrameMetadata"}
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=184)*

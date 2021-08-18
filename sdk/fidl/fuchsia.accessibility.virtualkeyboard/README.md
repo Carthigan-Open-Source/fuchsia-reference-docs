@@ -45,9 +45,7 @@ before calling again, to avoid queueing large numbers of updates.</p>
 
 
 #### Response {#Listener.OnVisibilityChanged_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Registry {#Registry}
 *Defined in [fuchsia.accessibility.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.virtualkeyboard/virtual_keyboard.fidl;l=20)*

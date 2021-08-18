@@ -22,15 +22,11 @@ exits immediately after writing the response to this function.</p>
 
 
 #### Request {#Admin.Shutdown_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Admin.Shutdown_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## BlockWatcher {#BlockWatcher}
 *Defined in [fuchsia.fshost/fshost.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fshost/fshost.fidl;l=10)*
@@ -46,9 +42,7 @@ Returns ZX_ERR_UNAVAILABLE if the watcher has been paused too many times.</p>
 
 
 #### Request {#BlockWatcher.Pause_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BlockWatcher.Pause_Response}
@@ -69,9 +63,7 @@ Returns ZX_ERR_BAD_STATE if the watcher isn't paused.</p>
 
 
 #### Request {#BlockWatcher.Resume_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BlockWatcher.Resume_Response}

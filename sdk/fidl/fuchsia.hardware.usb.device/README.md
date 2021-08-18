@@ -19,9 +19,7 @@
 
 
 #### Request {#Device.GetConfiguration_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetConfiguration_Response}
@@ -102,9 +100,7 @@
 
 
 #### Request {#Device.GetDeviceDescriptor_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetDeviceDescriptor_Response}
@@ -124,9 +120,7 @@ For informational purposes only.</p>
 
 
 #### Request {#Device.GetDeviceId_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetDeviceId_Response}
@@ -145,9 +139,7 @@ For informational purposes only.</p>
 
 
 #### Request {#Device.GetDeviceSpeed_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetDeviceSpeed_Response}
@@ -167,9 +159,7 @@ For informational purposes only.</p>
 
 
 #### Request {#Device.GetHubDeviceId_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetHubDeviceId_Response}

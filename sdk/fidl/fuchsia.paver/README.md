@@ -23,9 +23,7 @@ The new configuration is not guaranteed to persist to storage before Flush() is 
 
 
 #### Request {#BootManager.Flush_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BootManager.Flush_Response}
@@ -47,9 +45,7 @@ should never be active.</p>
 
 
 #### Request {#BootManager.QueryActiveConfiguration_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BootManager.QueryActiveConfiguration_Response}
@@ -97,9 +93,7 @@ or is an unexpected value.</p>
 
 
 #### Request {#BootManager.QueryCurrentConfiguration_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BootManager.QueryCurrentConfiguration_Response}
@@ -248,9 +242,7 @@ DataSink.Write<a href="">...</a> --&gt; BootManager.Set<a href="">...</a> --&gt;
 
 
 #### Request {#DataSink.Flush_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DataSink.Flush_Response}
@@ -309,9 +301,7 @@ which one to target. It assumed that channel backing <code>block_device</code> a
 
 
 #### Request {#DataSink.WipeVolume_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DataSink.WipeVolume_Response}
@@ -510,9 +500,7 @@ configurations.</p>
 
 
 #### Request {#DynamicDataSink.Flush_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DynamicDataSink.Flush_Response}
@@ -531,9 +519,7 @@ configurations.</p>
 
 
 #### Request {#DynamicDataSink.InitializePartitionTables_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DynamicDataSink.InitializePartitionTables_Response}
@@ -587,9 +573,7 @@ the block device.</p>
 
 
 #### Request {#DynamicDataSink.WipePartitionTables_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DynamicDataSink.WipePartitionTables_Response}
@@ -616,9 +600,7 @@ which one to target. It assumed that channel backing <code>block_device</code> a
 
 
 #### Request {#DynamicDataSink.WipeVolume_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DynamicDataSink.WipeVolume_Response}
@@ -903,9 +885,7 @@ partitions within this block device.</p>
 
 
 #### Request {#PayloadStream.ReadData_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PayloadStream.ReadData_Response}
@@ -960,9 +940,7 @@ read/write sysconfig-data channel.</p>
 
 
 #### Request {#Sysconfig.Flush_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sysconfig.Flush_Response}
@@ -981,9 +959,7 @@ read/write sysconfig-data channel.</p>
 
 
 #### Request {#Sysconfig.GetPartitionSize_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sysconfig.GetPartitionSize_Response}
@@ -1002,9 +978,7 @@ read/write sysconfig-data channel.</p>
 
 
 #### Request {#Sysconfig.Read_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sysconfig.Read_Response}
@@ -1023,9 +997,7 @@ read/write sysconfig-data channel.</p>
 
 
 #### Request {#Sysconfig.Wipe_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Sysconfig.Wipe_Response}

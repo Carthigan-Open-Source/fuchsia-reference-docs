@@ -19,9 +19,7 @@
 
 
 #### Request {#DeviceTest.GetCurrentChannel_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceTest.GetCurrentChannel_Response}
@@ -41,9 +39,7 @@ differ from the static factory-assigned MAC address.</p>
 
 
 #### Request {#DeviceTest.GetCurrentMacAddress_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceTest.GetCurrentMacAddress_Response}
@@ -62,9 +58,7 @@ differ from the static factory-assigned MAC address.</p>
 
 
 #### Request {#DeviceTest.GetCurrentRssi_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceTest.GetCurrentRssi_Response}
@@ -83,9 +77,7 @@ differ from the static factory-assigned MAC address.</p>
 
 
 #### Request {#DeviceTest.GetFactoryMacAddress_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceTest.GetFactoryMacAddress_Response}
@@ -104,9 +96,7 @@ differ from the static factory-assigned MAC address.</p>
 
 
 #### Request {#DeviceTest.GetMacAddressFilterSettings_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceTest.GetMacAddressFilterSettings_Response}
@@ -126,9 +116,7 @@ version that is in use.</p>
 
 
 #### Request {#DeviceTest.GetNcpVersion_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceTest.GetNcpVersion_Response}
@@ -147,9 +135,7 @@ version that is in use.</p>
 
 
 #### Request {#DeviceTest.GetNeighborTable_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceTest.GetNeighborTable_Response}
@@ -169,9 +155,7 @@ network partition.</p>
 
 
 #### Request {#DeviceTest.GetPartitionId_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceTest.GetPartitionId_Response}
@@ -189,9 +173,7 @@ network partition.</p>
 
 
 #### Request {#DeviceTest.GetThreadRloc16_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceTest.GetThreadRloc16_Response}
@@ -209,9 +191,7 @@ network partition.</p>
 
 
 #### Request {#DeviceTest.GetThreadRouterId_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceTest.GetThreadRouterId_Response}
@@ -242,9 +222,7 @@ network partition.</p>
 
 
 #### Response {#DeviceTest.ReplaceMacAddressFilterSettings_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Reset {#DeviceTest.Reset}
 
@@ -260,15 +238,11 @@ previous network.</p>
 
 
 #### Request {#DeviceTest.Reset_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceTest.Reset_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

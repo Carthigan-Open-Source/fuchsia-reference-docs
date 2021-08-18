@@ -156,9 +156,7 @@ signaling the failure.</p>
 
 
 #### Response {#MockPeer.ConnectProxy_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### LaunchProfile {#MockPeer.LaunchProfile}
 
@@ -223,9 +221,7 @@ why a component has terminated and should not be used for debugging.</p>
 
 
 #### Response {#PeerObserver.ComponentTerminated_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### PeerConnected {#PeerObserver.PeerConnected}
 
@@ -253,9 +249,7 @@ why a component has terminated and should not be used for debugging.</p>
 
 
 #### Response {#PeerObserver.PeerConnected_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### ServiceFound {#PeerObserver.ServiceFound}
 
@@ -290,9 +284,7 @@ are present on the peer record.</li>
 
 
 #### Response {#PeerObserver.ServiceFound_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Profile {#Profile}
 *Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=176)*
@@ -497,9 +489,7 @@ Dropping the <code>observer</code> will cease the updates from the server for th
 
 
 #### Response {#ProfileTest.RegisterPeer_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## ScoConnectionReceiver {#ScoConnectionReceiver}
 *Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl;l=104)*
@@ -584,9 +574,7 @@ dropped if results are received while too many results are unacknowledged.</p>
 
 
 #### Response {#SearchResults.ServiceFound_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -625,9 +613,7 @@ dropped if results are received while too many results are unacknowledged.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### MockPeer_LaunchProfile_Response  {#MockPeer_LaunchProfile_Response data-text="MockPeer_LaunchProfile_Response"}
 *Defined in [fuchsia.bluetooth.bredr/profile_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile_test.fidl;l=83)*
@@ -635,9 +621,7 @@ dropped if results are received while too many results are unacknowledged.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### ProfileDescriptor  {#ProfileDescriptor data-text="ProfileDescriptor"}
 *Defined in [fuchsia.bluetooth.bredr/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/service.fidl;l=165)*
@@ -681,9 +665,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Profile_Connect_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Profile_Connect_Response data-text="Profile_Connect_Response"}
 *Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl;l=218)*

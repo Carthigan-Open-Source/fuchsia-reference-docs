@@ -50,9 +50,7 @@ is sent, and this InterceptedComponent handle is closed.</p>
 
 
 #### Response {#InterceptedComponent.OnKill_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## TestHarness {#TestHarness}
 *Defined in [fuchsia.modular.testing/test_harness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular.testing/test_harness.fidl;l=30)*

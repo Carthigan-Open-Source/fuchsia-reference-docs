@@ -236,9 +236,7 @@ or if |data| is invalid for the given |mode|.</p>
 
 
 #### Request {#OutputStream.Start_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#OutputStream.Start_Response}
@@ -256,9 +254,7 @@ or if |data| is invalid for the given |mode|.</p>
 
 
 #### Request {#OutputStream.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#OutputStream.Stop_Response}

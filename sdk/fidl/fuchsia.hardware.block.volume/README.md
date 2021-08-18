@@ -20,9 +20,7 @@ freeing all underlying storage.</p>
 
 
 #### Request {#BlockVolume.Destroy_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BlockVolume.Destroy_Response}
@@ -67,9 +65,7 @@ freeing all underlying storage.</p>
 
 
 #### Request {#BlockVolume.Query_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#BlockVolume.Query_Response}
@@ -195,9 +191,7 @@ however, the client will have no guarantee that the next invocation of
 
 
 #### Request {#Volume.CloseFifo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Volume.CloseFifo_Response}
@@ -217,9 +211,7 @@ freeing all underlying storage. The connection to the volume is also closed.</p>
 
 
 #### Request {#Volume.Destroy_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Volume.Destroy_Response}
@@ -272,9 +264,7 @@ manager header, and the partition limit (see VolumeManager.SetPartitionLimit).</
 
 
 #### Request {#Volume.GetFifo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Volume.GetFifo_Response}
@@ -298,9 +288,7 @@ manager header, and the partition limit (see VolumeManager.SetPartitionLimit).</
 
 
 #### Request {#Volume.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Volume.GetInfo_Response}
@@ -325,9 +313,7 @@ If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
 
 #### Request {#Volume.GetInstanceGuid_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Volume.GetInstanceGuid_Response}
@@ -352,9 +338,7 @@ If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
 
 #### Request {#Volume.GetName_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Volume.GetName_Response}
@@ -411,9 +395,7 @@ If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
 
 #### Request {#Volume.GetTypeGuid_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Volume.GetTypeGuid_Response}
@@ -437,9 +419,7 @@ If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
 
 #### Request {#Volume.Query_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Volume.Query_Response}
@@ -502,9 +482,7 @@ this is going to move into the device FIDL API.</p>
 
 
 #### Request {#Volume.RebindDevice_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Volume.RebindDevice_Response}
@@ -653,9 +631,7 @@ offset zero. The number of slices allocated to a new partition must be at least 
 
 
 #### Request {#VolumeManager.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#VolumeManager.GetInfo_Response}
@@ -714,9 +690,7 @@ future.</p>
 
 
 #### Request {#VolumeManager.Query_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#VolumeManager.Query_Response}

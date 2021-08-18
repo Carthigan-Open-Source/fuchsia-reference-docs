@@ -19,9 +19,7 @@
 
 
 #### Request {#Device.GetNormalizedSample_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetNormalizedSample_Response}
@@ -40,9 +38,7 @@
 
 
 #### Request {#Device.GetResolution_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetResolution_Response}
@@ -61,9 +57,7 @@
 
 
 #### Request {#Device.GetSample_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetSample_Response}

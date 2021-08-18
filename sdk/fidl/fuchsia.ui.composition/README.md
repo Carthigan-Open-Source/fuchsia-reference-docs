@@ -62,9 +62,7 @@ closed.</p>
 
 
 #### Request {#ChildViewWatcher.GetStatus_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ChildViewWatcher.GetStatus_Response}
@@ -122,9 +120,7 @@ View and Viewports without returning the associated Token to the caller.</p>
 
 
 #### Request {#Flatland.Clear_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -817,9 +813,7 @@ closed.</p>
 
 
 #### Request {#ParentViewportWatcher.GetLayout_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ParentViewportWatcher.GetLayout_Response}
@@ -844,9 +838,7 @@ closed.</p>
 
 
 #### Request {#ParentViewportWatcher.GetStatus_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ParentViewportWatcher.GetStatus_Response}
@@ -908,9 +900,7 @@ rendered to using this method.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### BufferCollectionExportToken [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionExportToken data-text="BufferCollectionExportToken"}
 *Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=15)*
@@ -977,9 +967,7 @@ collection.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### TransformId  {#TransformId data-text="TransformId"}
 *Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=133)*

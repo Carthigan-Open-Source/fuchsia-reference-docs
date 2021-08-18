@@ -109,9 +109,7 @@
 
 
 #### Response {#Callbacks.TransportReset_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Device {#Device}
 *Defined in [fuchsia.hardware.vsock/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vsock/vsock.fidl;l=58)*
@@ -123,9 +121,7 @@
 
 
 #### Request {#Device.GetCid_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetCid_Response}

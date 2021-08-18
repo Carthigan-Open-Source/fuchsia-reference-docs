@@ -187,9 +187,7 @@ or if the sound is not currently playing, this method does nothing. If more than
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

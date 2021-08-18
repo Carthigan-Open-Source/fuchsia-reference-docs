@@ -40,9 +40,7 @@
 
 
 #### Request {#Phy.ClearCountry_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Phy.ClearCountry_Response}
@@ -110,9 +108,7 @@
 
 
 #### Request {#Phy.GetCountry_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Phy.GetCountry_Response}
@@ -130,9 +126,7 @@
 
 
 #### Request {#Phy.Query_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Phy.Query_Response}

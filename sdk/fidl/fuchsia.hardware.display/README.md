@@ -46,9 +46,7 @@ being closed.</p>
 
 
 #### Request {#Controller.ApplyConfig_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -130,9 +128,7 @@ is applied and display scopes of each event. See the definition of
 
 
 #### Request {#Controller.CreateLayer_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.CreateLayer_Response}
@@ -187,9 +183,7 @@ is applied and display scopes of each event. See the definition of
 
 
 #### Request {#Controller.GetSingleBufferFramebuffer_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetSingleBufferFramebuffer_Response}
@@ -437,9 +431,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 
 
 #### Request {#Controller.IsCaptureSupported_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.IsCaptureSupported_Response}
@@ -1182,9 +1174,7 @@ conversion and gamma tables.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Controller_SetMinimumRgb_Response  {#Controller_SetMinimumRgb_Response data-text="Controller_SetMinimumRgb_Response"}
 *Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=749)*
@@ -1192,9 +1182,7 @@ conversion and gamma tables.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Controller_StartCapture_Response  {#Controller_StartCapture_Response data-text="Controller_StartCapture_Response"}
 *Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=732)*
@@ -1202,9 +1190,7 @@ conversion and gamma tables.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### CursorInfo  {#CursorInfo data-text="CursorInfo"}
 *Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=36)*

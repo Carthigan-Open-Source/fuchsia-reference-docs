@@ -44,9 +44,7 @@ exception channel.</p>
 
 
 #### Response {#Handler.OnException_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## ProcessLimbo {#ProcessLimbo}
 *Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=25)*
@@ -110,9 +108,7 @@ is inactive, it will return an empty vector.</p>
 
 
 #### Request {#ProcessLimbo.GetFilters_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ProcessLimbo.GetFilters_Response}
@@ -234,9 +230,7 @@ limbo.</p>
 
 
 #### Response {#ProcessLimbo.SetActive_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### WatchActive {#ProcessLimbo.WatchActive}
 
@@ -247,9 +241,7 @@ When a limbo is inactive, there will not be any processes waiting on it.</p>
 
 
 #### Request {#ProcessLimbo.WatchActive_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ProcessLimbo.WatchActive_Response}
@@ -278,9 +270,7 @@ right, so no modification will be able to be done on them.</p>
 
 
 #### Request {#ProcessLimbo.WatchProcessesWaitingOnException_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ProcessLimbo.WatchProcessesWaitingOnException_Response}
@@ -339,9 +329,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### ProcessLimbo_ReleaseProcess_Response  {#ProcessLimbo_ReleaseProcess_Response data-text="ProcessLimbo_ReleaseProcess_Response"}
 *Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=82)*
@@ -349,9 +337,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### ProcessLimbo_RemoveFilters_Response  {#ProcessLimbo_RemoveFilters_Response data-text="ProcessLimbo_RemoveFilters_Response"}
 *Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=116)*
@@ -359,9 +345,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### ProcessLimbo_RetrieveException_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProcessLimbo_RetrieveException_Response data-text="ProcessLimbo_RetrieveException_Response"}
 *Defined in [fuchsia.exception/process_limbo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.exception/process_limbo.fidl;l=73)*

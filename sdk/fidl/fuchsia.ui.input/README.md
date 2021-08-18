@@ -55,9 +55,7 @@
 
 
 #### Request {#ImeService.HideKeyboard_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -66,9 +64,7 @@
 
 
 #### Request {#ImeService.ShowKeyboard_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -183,9 +179,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 #### Request {#InputMethodEditor.Hide_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -242,9 +236,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 #### Request {#InputMethodEditor.Show_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -314,9 +306,7 @@ DEPRECATED: Do not add new uses of this protocol.</p>
 
 
 #### Response {#PointerCaptureListener.OnPointerEvent_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## PointerCaptureListenerRegistry {#PointerCaptureListenerRegistry}
 *Defined in [fuchsia.ui.input/pointer_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/pointer_capture.fidl;l=20)*

@@ -59,9 +59,7 @@ will be closed.</p>
 
 
 #### Request {#Accessibility.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Accessibility.Watch_Response}
@@ -118,9 +116,7 @@ will be closed.</p>
 
 
 #### Request {#Audio.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Audio.Watch_Response}
@@ -152,9 +148,7 @@ will be closed.</p>
 <p><b>DEPRECATED </b>- Use fuchsia.buildinfo.Provider.GetBuildInfo() instead</p>
 
 #### Request {#Device.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.Watch_Response}
@@ -211,9 +205,7 @@ will be closed.</p>
 
 
 #### Request {#Display.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Display.Watch_Response}
@@ -334,9 +326,7 @@ will be closed.</p>
 
 
 #### Request {#DoNotDisturb.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DoNotDisturb.Watch_Response}
@@ -393,9 +383,7 @@ be closed.</p>
 
 
 #### Request {#FactoryReset.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#FactoryReset.Watch_Response}
@@ -483,9 +471,7 @@ will be closed.</p>
 
 
 #### Request {#Input.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Input.Watch_Response}
@@ -511,9 +497,7 @@ will be closed.</p>
 
 
 #### Request {#Input.Watch2_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Input.Watch2_Response}
@@ -572,9 +556,7 @@ will be closed.</p>
 
 
 #### Request {#Intl.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Intl.Watch_Response}
@@ -668,9 +650,7 @@ will be closed.</p>
 
 
 #### Request {#Light.WatchLightGroups_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Light.WatchLightGroups_Response}
@@ -735,9 +715,7 @@ will be closed.</p>
 
 
 #### Request {#NightMode.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#NightMode.Watch_Response}
@@ -795,9 +773,7 @@ wait on a value change before returning the new value. This follows the hanging 
 
 
 #### Request {#Privacy.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Privacy.Watch_Response}
@@ -886,9 +862,7 @@ will be closed.</p>
 
 
 #### Request {#Setup.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Setup.Watch_Response}
@@ -911,9 +885,7 @@ will be closed.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Audio_Set_Response  {#Audio_Set_Response data-text="Audio_Set_Response"}
 *Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=27)*
@@ -921,9 +893,7 @@ will be closed.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Display_Set_Response  {#Display_Set_Response data-text="Display_Set_Response"}
 *Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=53)*
@@ -931,9 +901,7 @@ will be closed.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### DoNotDisturb_Set_Response  {#DoNotDisturb_Set_Response data-text="DoNotDisturb_Set_Response"}
 *Defined in [fuchsia.settings/do_not_disturb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/do_not_disturb.fidl;l=29)*
@@ -941,9 +909,7 @@ will be closed.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### FactoryReset_Set_Response  {#FactoryReset_Set_Response data-text="FactoryReset_Set_Response"}
 *Defined in [fuchsia.settings/factory_reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/factory_reset.fidl;l=25)*
@@ -951,9 +917,7 @@ will be closed.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Input_SetStates_Response  {#Input_SetStates_Response data-text="Input_SetStates_Response"}
 *Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=52)*
@@ -961,9 +925,7 @@ will be closed.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Input_Set_Response  {#Input_Set_Response data-text="Input_Set_Response"}
 *Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=27)*
@@ -971,9 +933,7 @@ will be closed.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Intl_Set_Response  {#Intl_Set_Response data-text="Intl_Set_Response"}
 *Defined in [fuchsia.settings/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/intl.fidl;l=29)*
@@ -981,9 +941,7 @@ will be closed.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Light_SetLightGroupValues_Response  {#Light_SetLightGroupValues_Response data-text="Light_SetLightGroupValues_Response"}
 *Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=117)*
@@ -991,9 +949,7 @@ will be closed.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### NightMode_Set_Response  {#NightMode_Set_Response data-text="NightMode_Set_Response"}
 *Defined in [fuchsia.settings/night_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/night_mode.fidl;l=31)*
@@ -1001,9 +957,7 @@ will be closed.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Privacy_Set_Response  {#Privacy_Set_Response data-text="Privacy_Set_Response"}
 *Defined in [fuchsia.settings/privacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/privacy.fidl;l=28)*
@@ -1011,9 +965,7 @@ will be closed.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Setup_Set2_Response  {#Setup_Set2_Response data-text="Setup_Set2_Response"}
 *Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=34)*
@@ -1021,9 +973,7 @@ will be closed.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Setup_Set_Response  {#Setup_Set_Response data-text="Setup_Set_Response"}
 *Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=28)*
@@ -1031,9 +981,7 @@ will be closed.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

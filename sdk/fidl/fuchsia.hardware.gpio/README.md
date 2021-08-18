@@ -102,9 +102,7 @@
 
 
 #### Request {#Gpio.Read_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Gpio.Read_Response}
@@ -128,9 +126,7 @@
 
 
 #### Request {#Gpio.ReleaseInterrupt_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Gpio.ReleaseInterrupt_Response}
@@ -316,9 +312,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
 
 
 #### Request {#Gpio.Read_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Gpio.Read_Response}
@@ -395,9 +389,7 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Gpio_ConfigOut_Response  {#Gpio_ConfigOut_Response data-text="Gpio_ConfigOut_Response"}
 *Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=25)*
@@ -405,9 +397,7 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Gpio_Read_Response  {#Gpio_Read_Response data-text="Gpio_Read_Response"}
 *Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=28)*
@@ -451,9 +441,7 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

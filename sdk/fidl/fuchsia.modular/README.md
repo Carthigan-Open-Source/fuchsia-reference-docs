@@ -165,9 +165,7 @@ may forcibly terminate the application.</p>
 
 
 #### Request {#Lifecycle.Terminate_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -186,9 +184,7 @@ in the story the story will be deleted.</p>
 
 
 #### Request {#ModuleContext.RemoveSelfFromStory_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -242,18 +238,14 @@ ModuleContext.StartOngoingActivity().</p>
 
 
 #### Response {#PuppetMaster.DeleteStory_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### GetStories {#PuppetMaster.GetStories}
 
 
 
 #### Request {#PuppetMaster.GetStories_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PuppetMaster.GetStories_Response}
@@ -279,9 +271,7 @@ allowing them to request the session to be restarted.</p>
 
 
 #### Request {#SessionRestartController.Restart_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -367,9 +357,7 @@ shell will rather observe a call to Lifecycle.Terminate().</p>
 
 
 #### Response {#SessionShell.DetachView_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## SessionShellContext {#SessionShellContext}
 *Defined in [fuchsia.modular/session_shell.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/session_shell.fidl;l=63)*
@@ -433,9 +421,7 @@ offered than a generic <code>ServiceProvider</code>.</p>
 
 
 #### Request {#SessionShellContext.Logout_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -445,9 +431,7 @@ offered than a generic <code>ServiceProvider</code>.</p>
 
 
 #### Request {#SessionShellContext.Restart_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -493,9 +477,7 @@ does not change.</p>
 
 
 #### Request {#StoryController.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StoryController.GetInfo_Response}
@@ -519,9 +501,7 @@ does not change.</p>
 
 
 #### Request {#StoryController.GetInfo2_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StoryController.GetInfo2_Response}
@@ -547,9 +527,7 @@ story shell will be passed in a call to SessionShell.AttachView().</p>
 
 
 #### Request {#StoryController.RequestStart_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 
@@ -562,15 +540,11 @@ of the story will be taken and saved. Returns when the story is stopped.</p>
 
 
 #### Request {#StoryController.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StoryController.Stop_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Watch {#StoryController.Watch}
 
@@ -902,9 +876,7 @@ deleted if new value is null.</p>
 
 
 #### Request {#StoryPuppetMaster.Execute_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StoryPuppetMaster.Execute_Response}
@@ -927,9 +899,7 @@ annotations once they are updated.</p>
 
 
 #### Request {#StoryPuppetMaster.WatchAnnotations_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StoryPuppetMaster.WatchAnnotations_Response}
@@ -1043,9 +1013,7 @@ focus is obviously missing.
 
 
 #### Response {#StoryShell.DefocusSurface_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### FocusSurface {#StoryShell.FocusSurface}
 
@@ -1246,9 +1214,7 @@ This will be called before the story is stopped.</p>
 
 
 #### Response {#StoryShellFactory.DetachStory_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## StoryWatcher {#StoryWatcher}
 *Defined in [fuchsia.modular/story_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/story_controller.fidl;l=53)*
@@ -1677,9 +1643,7 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### StoryInfo  {#StoryInfo data-text="StoryInfo"}
 *Defined in [fuchsia.modular/story_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/story_info.fidl;l=7)*
@@ -1784,9 +1748,7 @@ StoryProvider#GetStories.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### StoryPuppetMaster_WatchAnnotations_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StoryPuppetMaster_WatchAnnotations_Response data-text="StoryPuppetMaster_WatchAnnotations_Response"}
 *Defined in [fuchsia.modular/puppet_master.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/puppet_master.fidl;l=116)*

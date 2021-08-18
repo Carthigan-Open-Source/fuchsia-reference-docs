@@ -33,9 +33,7 @@
 
 
 #### Response {#FontSetEventListener.OnFontSetUpdated_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Provider {#Provider}
 *Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=108)*
@@ -178,9 +176,7 @@ A client can register as many listeners as it wishes.</p>
 
 
 #### Response {#Provider.RegisterFontSetEventListener_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

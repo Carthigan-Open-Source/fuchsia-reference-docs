@@ -34,9 +34,7 @@ requests for the same Tree.</p>
 
 
 #### Request {#Tree.GetContent_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Tree.GetContent_Response}
@@ -105,9 +103,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 
 
 #### Request {#TreeNameIterator.GetNext_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#TreeNameIterator.GetNext_Response}

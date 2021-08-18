@@ -51,9 +51,7 @@ new soft access point interfaces and notifies when the request is complete.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

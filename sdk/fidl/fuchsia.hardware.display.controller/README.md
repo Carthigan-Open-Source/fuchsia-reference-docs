@@ -44,9 +44,7 @@ callback after doing so.</p>
 
 
 #### Response {#DisplayControllerImpl.ApplyConfiguration_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### CheckConfiguration {#DisplayControllerImpl.CheckConfiguration}
 
@@ -100,9 +98,7 @@ TODO: Fix me...</p>
 
 
 #### Request {#DisplayControllerImpl.GetSingleBufferFramebuffer_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DisplayControllerImpl.GetSingleBufferFramebuffer_Response}
@@ -243,9 +239,7 @@ more recent image.</p>
 
 
 #### Response {#DisplayControllerImpl.ReleaseImage_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SetBufferCollectionConstraints {#DisplayControllerImpl.SetBufferCollectionConstraints}
 
@@ -295,9 +289,7 @@ functions are called.</p>
 
 
 #### Response {#DisplayControllerImpl.SetDisplayControllerInterface_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SetEld {#DisplayControllerImpl.SetEld}
 
@@ -327,9 +319,7 @@ The driver must not retain references to the ELD after this function returns.</p
 
 
 #### Response {#DisplayControllerImpl.SetEld_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## DisplayControllerInterface {#DisplayControllerInterface}
 *Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=122)*
@@ -404,9 +394,7 @@ if the display has no images displayed.</p>
 
 
 #### Response {#DisplayControllerInterface.OnDisplayVsync_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### OnDisplaysChanged {#DisplayControllerInterface.OnDisplaysChanged}
 

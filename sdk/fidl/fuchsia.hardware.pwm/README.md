@@ -20,9 +20,7 @@
 
 
 #### Request {#Pwm.Disable_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Pwm.Disable_Response}
@@ -42,9 +40,7 @@
 
 
 #### Request {#Pwm.Enable_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Pwm.Enable_Response}
@@ -65,9 +61,7 @@
 
 
 #### Request {#Pwm.GetConfig_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Pwm.GetConfig_Response}

@@ -56,9 +56,7 @@ will be directed to.</p>
 
 
 #### Response {#LegacyJoining.MakeJoinable_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

@@ -19,9 +19,7 @@
 
 
 #### Request {#Board.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Board.GetInfo_Response}
@@ -45,9 +43,7 @@
 
 
 #### Request {#Device.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetInfo_Response}
@@ -71,9 +67,7 @@
 
 
 #### Request {#Product.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Product.GetInfo_Response}

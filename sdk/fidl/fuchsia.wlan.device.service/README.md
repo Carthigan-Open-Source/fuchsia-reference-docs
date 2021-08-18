@@ -173,9 +173,7 @@
 
 
 #### Request {#DeviceMonitor.ListPhys_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceMonitor.ListPhys_Response}
@@ -454,9 +452,7 @@
 
 
 #### Request {#DeviceService.ListIfaces_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceService.ListIfaces_Response}

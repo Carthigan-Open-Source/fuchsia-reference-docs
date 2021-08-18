@@ -18,9 +18,7 @@
 
 
 #### Request {#ArchiveIterator.GetNext_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#ArchiveIterator.GetNext_Response}
@@ -54,9 +52,7 @@
 
 
 #### Response {#RemoteControl.AddId_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Connect {#RemoteControl.Connect}
 
@@ -93,9 +89,7 @@
 
 
 #### Request {#RemoteControl.IdentifyHost_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RemoteControl.IdentifyHost_Response}
@@ -168,15 +162,11 @@
 <p><b>DEPRECATED </b>- Hack method - will be removed shortly.</p>
 
 #### Request {#RemoteDiagnosticsBridge.Hello_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RemoteDiagnosticsBridge.Hello_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### StreamDiagnostics {#RemoteDiagnosticsBridge.StreamDiagnostics}
 
@@ -298,9 +288,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### RemoteControl_Select_Response  {#RemoteControl_Select_Response data-text="RemoteControl_Select_Response"}
 *Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=49)*
@@ -326,9 +314,7 @@
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### ServiceMatch  {#ServiceMatch data-text="ServiceMatch"}
 *Defined in [fuchsia.developer.remotecontrol/service-discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/service-discovery.fidl;l=28)*

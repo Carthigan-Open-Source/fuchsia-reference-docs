@@ -89,9 +89,7 @@ trace buffer descriptor is the number of the cpu using the buffer.</p>
 
 
 #### Response {#Controller.FreeBuffer_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### GetAllocation {#Controller.GetAllocation}
 
@@ -99,9 +97,7 @@ trace buffer descriptor is the number of the cpu using the buffer.</p>
 
 
 #### Request {#Controller.GetAllocation_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetAllocation_Response}
@@ -264,15 +260,11 @@ with tracing off.</p>
 
 
 #### Request {#Controller.Start_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.Start_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Stop {#Controller.Stop}
 
@@ -283,15 +275,11 @@ May be called multiple times.</p>
 
 
 #### Request {#Controller.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.Stop_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Terminate {#Controller.Terminate}
 
@@ -304,9 +292,7 @@ terminated differently, in which case the error is <code>ZX_ERR_BAD_STATE</code>
 
 
 #### Request {#Controller.Terminate_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Controller.Terminate_Response}
@@ -502,9 +488,7 @@ wrapped without scanning records.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Controller_Initialize_Response  {#Controller_Initialize_Response data-text="Controller_Initialize_Response"}
 *Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=88)*
@@ -512,9 +496,7 @@ wrapped without scanning records.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Controller_ReleaseThreadBuffer_Response  {#Controller_ReleaseThreadBuffer_Response data-text="Controller_ReleaseThreadBuffer_Response"}
 *Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=123)*
@@ -522,9 +504,7 @@ wrapped without scanning records.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Controller_Terminate_Response  {#Controller_Terminate_Response data-text="Controller_Terminate_Response"}
 *Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=97)*
@@ -532,9 +512,7 @@ wrapped without scanning records.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

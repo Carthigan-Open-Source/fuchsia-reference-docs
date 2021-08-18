@@ -29,9 +29,7 @@ Returns <code>ZX_OK</code> on success.</p>
 
 
 #### Request {#DeviceManager.Seal_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceManager.Seal_Response}
@@ -56,9 +54,7 @@ Returns other errors if operations on the underlying block device return errors.
 
 
 #### Request {#DeviceManager.Shred_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DeviceManager.Shred_Response}

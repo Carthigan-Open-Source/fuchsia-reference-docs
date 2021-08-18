@@ -52,9 +52,7 @@ https://fuchsia.dev/fuchsia-src/concepts/api/fidl#hanging-get</p>
 
 
 #### Request {#Provider.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Provider.Watch_Response}

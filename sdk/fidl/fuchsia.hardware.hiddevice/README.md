@@ -18,9 +18,7 @@
 
 
 #### Request {#HidDevice.GetDescriptor_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HidDevice.GetDescriptor_Response}
@@ -43,9 +41,7 @@
 
 
 #### Request {#HidDevice.GetHidDeviceInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#HidDevice.GetHidDeviceInfo_Response}
@@ -166,9 +162,7 @@ report is an error.</p>
 
 
 #### Request {#HidDevice.UnregisterListener_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

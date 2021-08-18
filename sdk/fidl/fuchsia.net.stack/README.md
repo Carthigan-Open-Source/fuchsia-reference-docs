@@ -30,9 +30,7 @@
 
 
 #### Response {#Log.SetLogPackets_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## Stack {#Stack}
 *Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=142)*
@@ -281,15 +279,11 @@ error is returned.</p>
 
 
 #### Request {#Stack.DisableIpForwarding_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Stack.DisableIpForwarding_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### DisablePacketFilter {#Stack.DisablePacketFilter}
 
@@ -349,15 +343,11 @@ error is returned.</p>
 
 
 #### Request {#Stack.EnableIpForwarding_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Stack.EnableIpForwarding_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### EnablePacketFilter {#Stack.EnablePacketFilter}
 
@@ -408,9 +398,7 @@ error is returned.</p>
 
 
 #### Request {#Stack.GetForwardingTable_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Stack.GetForwardingTable_Response}
@@ -486,9 +474,7 @@ error is returned.</p>
 <p><b>DEPRECATED </b>- Use fuchsia.net.interfaces/Watcher</p>
 
 #### Request {#Stack.ListInterfaces_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Stack.ListInterfaces_Response}
@@ -748,9 +734,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Stack_AddInterfaceAddress_Response  {#Stack_AddInterfaceAddress_Response data-text="Stack_AddInterfaceAddress_Response"}
 *Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=197)*
@@ -758,9 +742,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Stack_AddInterface_Response  {#Stack_AddInterface_Response data-text="Stack_AddInterface_Response"}
 *Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=157)*
@@ -786,9 +768,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Stack_DelForwardingEntry_Response  {#Stack_DelForwardingEntry_Response data-text="Stack_DelForwardingEntry_Response"}
 *Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=226)*
@@ -796,9 +776,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Stack_DelInterfaceAddress_Response  {#Stack_DelInterfaceAddress_Response data-text="Stack_DelInterfaceAddress_Response"}
 *Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=204)*
@@ -806,9 +784,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Stack_DisableInterface_Response  {#Stack_DisableInterface_Response data-text="Stack_DisableInterface_Response"}
 *Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=190)*
@@ -816,9 +792,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Stack_DisablePacketFilter_Response  {#Stack_DisablePacketFilter_Response data-text="Stack_DisablePacketFilter_Response"}
 *Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=236)*
@@ -826,9 +800,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Stack_EnableInterface_Response  {#Stack_EnableInterface_Response data-text="Stack_EnableInterface_Response"}
 *Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=185)*
@@ -836,9 +808,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Stack_EnablePacketFilter_Response  {#Stack_EnablePacketFilter_Response data-text="Stack_EnablePacketFilter_Response"}
 *Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=231)*
@@ -846,9 +816,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### Stack_GetInterfaceInfo_Response  {#Stack_GetInterfaceInfo_Response data-text="Stack_GetInterfaceInfo_Response"}
 *Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=178)*
@@ -892,9 +860,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

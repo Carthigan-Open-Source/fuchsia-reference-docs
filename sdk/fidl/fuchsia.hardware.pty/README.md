@@ -112,9 +112,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 #### Request {#Device.Close_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.Close_Response}
@@ -172,9 +170,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#Device.Describe_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.Describe_Response}
@@ -194,9 +190,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 
 #### Request {#Device.GetAttr_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetAttr_Response}
@@ -259,9 +253,7 @@ requested access rights.</p>
 
 
 #### Request {#Device.GetFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetFlags_Response}
@@ -285,9 +277,7 @@ requested access rights.</p>
 
 
 #### Request {#Device.GetWindowSize_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetWindowSize_Response}
@@ -342,9 +332,7 @@ meant as an in-progress replacement.</p>
 
 
 #### Request {#Device.NodeGetFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.NodeGetFlags_Response}
@@ -540,9 +528,7 @@ Does not affect the seek offset.</p>
 
 
 #### Request {#Device.ReadEvents_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.ReadEvents_Response}
@@ -697,9 +683,7 @@ Supported flags which can be turned on / off:</p>
 
 
 #### Request {#Device.Sync_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.Sync_Response}

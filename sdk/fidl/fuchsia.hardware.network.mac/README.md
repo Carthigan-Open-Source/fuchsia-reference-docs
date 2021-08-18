@@ -19,9 +19,7 @@
 
 
 #### Request {#MacAddr.GetAddress_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MacAddr.GetAddress_Response}
@@ -40,9 +38,7 @@
 
 
 #### Request {#MacAddr.GetFeatures_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#MacAddr.GetFeatures_Response}
@@ -81,9 +77,7 @@ most <code>multicast_filter_count</code> entries.</p>
 
 
 #### Response {#MacAddr.SetMode_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 

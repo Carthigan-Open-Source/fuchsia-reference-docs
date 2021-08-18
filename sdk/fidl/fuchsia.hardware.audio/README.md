@@ -56,9 +56,7 @@ combinations of the parameters in DaiSupportedFormats may be supported.</p>
 
 
 #### Request {#Codec.GetDaiFormats_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Codec.GetDaiFormats_Response}
@@ -77,9 +75,7 @@ combinations of the parameters in DaiSupportedFormats may be supported.</p>
 
 
 #### Request {#Codec.GetGainFormat_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Codec.GetGainFormat_Response}
@@ -98,9 +94,7 @@ combinations of the parameters in DaiSupportedFormats may be supported.</p>
 
 
 #### Request {#Codec.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Codec.GetInfo_Response}
@@ -119,9 +113,7 @@ combinations of the parameters in DaiSupportedFormats may be supported.</p>
 
 
 #### Request {#Codec.GetPlugDetectCapabilities_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Codec.GetPlugDetectCapabilities_Response}
@@ -140,9 +132,7 @@ combinations of the parameters in DaiSupportedFormats may be supported.</p>
 
 
 #### Request {#Codec.IsBridgeable_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Codec.IsBridgeable_Response}
@@ -164,15 +154,11 @@ codec protocol channel and retry.</p>
 
 
 #### Request {#Codec.Reset_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Codec.Reset_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### SetBridgedMode {#Codec.SetBridgedMode}
 
@@ -250,9 +236,7 @@ in this case the client may obtain a new codec protocol channel and retry.</p>
 
 
 #### Request {#Codec.Start_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Codec.Start_Response}
@@ -274,15 +258,11 @@ codec protocol channel and retry.</p>
 
 
 #### Request {#Codec.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Codec.Stop_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### WatchGainState {#Codec.WatchGainState}
 
@@ -293,9 +273,7 @@ from what was most recently reported.</p>
 
 
 #### Request {#Codec.WatchGainState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Codec.WatchGainState_Response}
@@ -316,9 +294,7 @@ from what was most recently reported.</p>
 
 
 #### Request {#Codec.WatchPlugState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Codec.WatchPlugState_Response}
@@ -411,9 +387,7 @@ the parameters in SupportedFormats may be supported.</p>
 
 
 #### Request {#Dai.GetDaiFormats_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Dai.GetDaiFormats_Response}
@@ -432,9 +406,7 @@ the parameters in SupportedFormats may be supported.</p>
 
 
 #### Request {#Dai.GetProperties_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Dai.GetProperties_Response}
@@ -456,9 +428,7 @@ the parameters in <code>SupportedFormats</code> may be supported.</p>
 
 
 #### Request {#Dai.GetRingBufferFormats_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Dai.GetRingBufferFormats_Response}
@@ -481,15 +451,11 @@ protocol channel and retry.</p>
 
 
 #### Request {#Dai.Reset_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Dai.Reset_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ## DaiConnect {#DaiConnect}
 *Defined in [fuchsia.hardware.audio/dai_connect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_connect.fidl;l=8)*
@@ -528,9 +494,7 @@ protocol channel and retry.</p>
 
 
 #### Request {#Device.GetChannel_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.GetChannel_Response}
@@ -556,9 +520,7 @@ protocol channel and retry.</p>
 
 
 #### Request {#RingBuffer.GetProperties_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RingBuffer.GetProperties_Response}
@@ -670,9 +632,7 @@ active.</p>
 
 
 #### Request {#RingBuffer.Start_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RingBuffer.Start_Response}
@@ -692,15 +652,11 @@ notifications will be sent until <code>Start</code> is called again.</p>
 
 
 #### Request {#RingBuffer.Stop_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RingBuffer.Stop_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### WatchClockRecoveryPositionInfo {#RingBuffer.WatchClockRecoveryPositionInfo}
 
@@ -718,9 +674,7 @@ Must be delivered with timestamps that are monotonically increasing.</p>
 
 
 #### Request {#RingBuffer.WatchClockRecoveryPositionInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#RingBuffer.WatchClockRecoveryPositionInfo_Response}
@@ -773,9 +727,7 @@ operations in the process.</p>
 
 
 #### Request {#StreamConfig.GetProperties_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamConfig.GetProperties_Response}
@@ -802,9 +754,7 @@ either 48 or 96KHz, the driver would reply with 1 <code>SupportedFormats</code>:
 
 
 #### Request {#StreamConfig.GetSupportedFormats_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamConfig.GetSupportedFormats_Response}
@@ -843,9 +793,7 @@ from what was most recently reported.</p>
 
 
 #### Request {#StreamConfig.WatchGainState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamConfig.WatchGainState_Response}
@@ -866,9 +814,7 @@ from what was most recently reported.</p>
 
 
 #### Request {#StreamConfig.WatchPlugState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#StreamConfig.WatchPlugState_Response}

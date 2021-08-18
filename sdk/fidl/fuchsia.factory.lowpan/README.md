@@ -166,9 +166,7 @@ using the given interface name.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 ### FactoryRegister_Register_Response  {#FactoryRegister_Register_Response data-text="FactoryRegister_Register_Response"}
 *Defined in [fuchsia.factory.lowpan/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=75)*
@@ -176,9 +174,7 @@ using the given interface name.</p>
 
 
 
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+&lt;EMPTY&gt;
 
 
 

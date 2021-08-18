@@ -32,9 +32,7 @@ current monotonic time or earlier.</p>
 
 
 #### Request {#PullSource.NextPossibleSampleTime_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PullSource.NextPossibleSampleTime_Response}
@@ -57,9 +55,7 @@ source make less frequent requests. In this case, the client should call
 
 
 #### Request {#PullSource.Sample_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PullSource.Sample_Response}
@@ -133,9 +129,7 @@ epitaph.</p>
 
 
 #### Request {#PushSource.WatchSample_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PushSource.WatchSample_Response}
@@ -159,9 +153,7 @@ epitaph.</p>
 
 
 #### Request {#PushSource.WatchStatus_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PushSource.WatchStatus_Response}

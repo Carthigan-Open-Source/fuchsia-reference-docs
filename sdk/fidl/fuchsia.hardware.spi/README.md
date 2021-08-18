@@ -20,9 +20,7 @@ Returns ZX_ERR_NOT_SUPPORTED if there is more than one device on the bus.</p>
 
 
 #### Request {#Device.AssertCs_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.AssertCs_Response}
@@ -41,9 +39,7 @@ Returns ZX_ERR_NOT_SUPPORTED if there is more than one device on the bus.</p>
 
 
 #### Request {#Device.CanAssertCs_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.CanAssertCs_Response}
@@ -64,9 +60,7 @@ Returns ZX_ERR_NOT_SUPPORTED if there is more than one device on the bus.</p>
 
 
 #### Request {#Device.DeassertCs_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Device.DeassertCs_Response}
@@ -342,9 +336,7 @@ See sdk/fidl/fuchsia.hardware.spi/spi.fidl.</p>
 
 
 #### Response {#Spi.ConnectServer_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 ### Exchange {#Spi.Exchange}
 

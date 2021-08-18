@@ -19,9 +19,7 @@
 
 
 #### Request {#CrashReportsDirectoryMigrator.GetDirectories_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#CrashReportsDirectoryMigrator.GetDirectories_Response}
@@ -60,9 +58,7 @@ and will be deleted after the merge has completed.</p>
 
 
 #### Request {#DirectoryMigrator.GetDirectories_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#DirectoryMigrator.GetDirectories_Response}
@@ -91,9 +87,7 @@ and will be deleted after the merge has completed.</p>
 
 
 #### Request {#FeedbackDataDirectoryMigrator.GetDirectories_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#FeedbackDataDirectoryMigrator.GetDirectories_Response}
@@ -122,9 +116,7 @@ and will be deleted after the merge has completed.</p>
 
 
 #### Request {#LastRebootDirectoryMigrator.GetDirectories_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#LastRebootDirectoryMigrator.GetDirectories_Response}

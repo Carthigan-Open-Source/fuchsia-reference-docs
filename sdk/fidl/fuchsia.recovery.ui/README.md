@@ -23,9 +23,7 @@ call per connection and then on change after that.</p>
 
 
 #### Request {#FactoryResetCountdown.Watch_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#FactoryResetCountdown.Watch_Response}

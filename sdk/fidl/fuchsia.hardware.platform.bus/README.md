@@ -93,9 +93,7 @@ differentiate between multiple boards that they support.</p>
 
 
 #### Request {#PBus.GetBoardInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+&lt;EMPTY&gt;
 
 
 #### Response {#PBus.GetBoardInfo_Response}
