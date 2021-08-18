@@ -432,10 +432,15 @@ should stop reporting snooped frames. Upon initialization, device assumes <code>
 <p>Starts the device's data path.</p>
 <p><code>start</code> signals to the device implementation that it should bring up its data path and be
 ready to receive tx frames and <code>iface</code> will start accepting rx frames.</p>
-<p>The device is only considered started once <code>Start</code> returns. Until then, the contract
-guarantees that no other data-path calls will be made to the device (<code>QueueTx</code>,
-<code>RxAvailable</code>, <code>Stop</code>), implementers can safely assume or assert that this contract is
-upheld.</p>
+<p>The device is only considered started once <code>Start</code> returns successfully. Until then, the
+contract guarantees that no other data-path calls will be made to the device (<code>QueueTx</code>,
+<code>RxAvailable</code>, <code>Stop</code>, or a second call to <code>Start</code>), so implementers can safely assume or
+assert that this contract is upheld.</p>
+<ul>
+<li>response <code>s</code> start status. <code>ZX_OK</code> indicates a successful start.
+<code>ZX_ERR_ALREADY_BOUND</code> indicates that the device has already been successfully started.
+Any other status value indicates an implementation specific error.</li>
+</ul>
 
 
 #### Request {#NetworkDeviceImpl.Start_Request}
@@ -447,7 +452,12 @@ upheld.</p>
 #### Response {#NetworkDeviceImpl.Start_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
 
 ### Stop {#NetworkDeviceImpl.Stop}
 
