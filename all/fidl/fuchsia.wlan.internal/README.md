@@ -135,6 +135,24 @@
         </tr>
 </table>
 
+### ChannelSwitchInfo  {#ChannelSwitchInfo data-text="ChannelSwitchInfo"}
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=148)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChannelSwitchInfo.new_channel">
+            <td><code>new_channel</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### HtCapabilities  {#HtCapabilities data-text="HtCapabilities"}
 *Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=71)*
 
@@ -164,6 +182,32 @@
             <td><code>bytes</code></td>
             <td>
                 <code>uint8[22]</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SignalReportIndication  {#SignalReportIndication data-text="SignalReportIndication"}
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=140)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SignalReportIndication.rssi_dbm">
+            <td><code>rssi_dbm</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="SignalReportIndication.snr_db">
+            <td><code>snr_db</code></td>
+            <td>
+                <code>int8</code>
             </td>
             <td>
 </td>
