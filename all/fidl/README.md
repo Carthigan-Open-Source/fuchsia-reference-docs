@@ -2814,6 +2814,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.nand.flashmap/index">fuchsia.nand.flashmap</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.net/index">fuchsia.net</a></td>
     <td></td>
 </tr>
@@ -3439,6 +3443,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.validate.logs/index">fuchsia.validate.logs</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.vboot.fwparam/index">fuchsia.vboot.fwparam</a></td>
     <td></td>
 </tr>
 <tr>

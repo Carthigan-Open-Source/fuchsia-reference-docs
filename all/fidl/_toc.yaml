@@ -1387,6 +1387,8 @@ toc:
     path: /reference/fidl/fuchsia.modular.testing
   - title: fuchsia.nand
     path: /reference/fidl/fuchsia.nand
+  - title: fuchsia.nand.flashmap
+    path: /reference/fidl/fuchsia.nand.flashmap
   - title: fuchsia.net
     path: /reference/fidl/fuchsia.net
   - title: fuchsia.net.dhcp
@@ -1683,6 +1685,8 @@ toc:
     path: /reference/fidl/fuchsia.url
   - title: fuchsia.validate.logs
     path: /reference/fidl/fuchsia.validate.logs
+  - title: fuchsia.vboot.fwparam
+    path: /reference/fidl/fuchsia.vboot.fwparam
   - title: fuchsia.virtualaudio
     path: /reference/fidl/fuchsia.virtualaudio
   - title: fuchsia.virtualconsole
