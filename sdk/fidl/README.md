@@ -147,6 +147,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.camera2.debug/index">fuchsia.camera2.debug</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.camera2.hal/index">fuchsia.camera2.hal</a></td>
     <td></td>
 </tr>

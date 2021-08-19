@@ -71,6 +71,8 @@ toc:
     path: /reference/fidl/fuchsia.camera
   - title: fuchsia.camera2
     path: /reference/fidl/fuchsia.camera2
+  - title: fuchsia.camera2.debug
+    path: /reference/fidl/fuchsia.camera2.debug
   - title: fuchsia.camera2.hal
     path: /reference/fidl/fuchsia.camera2.hal
   - title: fuchsia.camera3
