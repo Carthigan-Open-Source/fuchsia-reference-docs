@@ -16,7 +16,7 @@
 
 ## Constructors
 
-[MethodType](../package-fidl_fidl/MethodType/MethodType.md) ({dynamic request, dynamic response, dynamic name, dynamic requestInlineSize, dynamic responseInlineSize})
+[MethodType](../package-fidl_fidl/MethodType/MethodType.md) ({dynamic request, dynamic response, dynamic name, dynamic requestInlineSizeV1, dynamic requestInlineSizeV2, dynamic responseInlineSizeV1, dynamic responseInlineSizeV2})
 
    _const_ 
 
@@ -50,7 +50,16 @@ _final_
 
 
 
-##### [requestInlineSize](../package-fidl_fidl/MethodType/requestInlineSize.md) &#8594; int
+##### [requestInlineSizeV1](../package-fidl_fidl/MethodType/requestInlineSizeV1.md) &#8594; int
+
+
+
+   
+_final_
+
+
+
+##### [requestInlineSizeV2](../package-fidl_fidl/MethodType/requestInlineSizeV2.md) &#8594; int
 
 
 
@@ -68,7 +77,16 @@ _final_
 
 
 
-##### [responseInlineSize](../package-fidl_fidl/MethodType/responseInlineSize.md) &#8594; int
+##### [responseInlineSizeV1](../package-fidl_fidl/MethodType/responseInlineSizeV1.md) &#8594; int
+
+
+
+   
+_final_
+
+
+
+##### [responseInlineSizeV2](../package-fidl_fidl/MethodType/responseInlineSizeV2.md) &#8594; int
 
 
 
@@ -89,48 +107,30 @@ _read-only, inherited_
 
 ## Methods
 
-##### [decodeRequestInlineSize](../package-fidl_fidl/MethodType/decodeRequestInlineSize.md)() int
-
-
-
-   
-
-
-
-
-##### [decodeResponseInlineSize](../package-fidl_fidl/MethodType/decodeResponseInlineSize.md)() int
-
-
-
-   
-
-
-
-
-##### [encodingRequestInlineSize](../package-fidl_fidl/MethodType/encodingRequestInlineSize.md)() int
-
-
-
-   
-
-
-
-
-##### [encodingResponseInlineSize](../package-fidl_fidl/MethodType/encodingResponseInlineSize.md)() int
-
-
-
-   
-
-
-
-
 ##### [noSuchMethod](../package-fidl_fidl/MethodType/noSuchMethod.md)(Invocation invocation) dynamic
 
 
 
 Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/MethodType/noSuchMethod.md)  
 _inherited_
+
+
+
+##### [requestInlineSize](../package-fidl_fidl/MethodType/requestInlineSize.md)([WireFormat](../package-fidl_fidl/WireFormat-class.md) wireFormat) int
+
+
+
+   
+
+
+
+
+##### [responseInlineSize](../package-fidl_fidl/MethodType/responseInlineSize.md)([WireFormat](../package-fidl_fidl/WireFormat-class.md) wireFormat) int
+
+
+
+   
+
 
 
 

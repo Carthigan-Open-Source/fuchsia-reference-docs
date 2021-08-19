@@ -1,14 +1,14 @@
 
 
 
-# offset property
+# offsetV2 property
 
 
 
 
 
 
-int offset
+int offsetV2
   
 _final_
 
@@ -20,7 +20,7 @@ _final_
 ## Implementation
 
 ```dart
-final int offset;
+final int offsetV2;
 
 
 ```

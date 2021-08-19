@@ -820,8 +820,10 @@ toc:
     - heading: Properties
     - title: hashCode
       path: /reference/dart/package-fidl_fidl/MemberType/hashCode.md
-    - title: offset
-      path: /reference/dart/package-fidl_fidl/MemberType/offset.md
+    - title: offsetV1
+      path: /reference/dart/package-fidl_fidl/MemberType/offsetV1.md
+    - title: offsetV2
+      path: /reference/dart/package-fidl_fidl/MemberType/offsetV2.md
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/MemberType/runtimeType.md
     - title: type
@@ -853,18 +855,14 @@ toc:
     - title: MethodType
       path: /reference/dart/package-fidl_fidl/MethodType/MethodType.md
     - heading: Methods
-    - title: decodeRequestInlineSize
-      path: /reference/dart/package-fidl_fidl/MethodType/decodeRequestInlineSize.md
-    - title: decodeResponseInlineSize
-      path: /reference/dart/package-fidl_fidl/MethodType/decodeResponseInlineSize.md
-    - title: encodingRequestInlineSize
-      path: /reference/dart/package-fidl_fidl/MethodType/encodingRequestInlineSize.md
-    - title: encodingResponseInlineSize
-      path: /reference/dart/package-fidl_fidl/MethodType/encodingResponseInlineSize.md
     - title: noSuchMethod
       path: /reference/dart/package-fidl_fidl/MethodType/noSuchMethod.md
     - title: operator ==
       path: /reference/dart/package-fidl_fidl/MethodType/operator_equals.md
+    - title: requestInlineSize
+      path: /reference/dart/package-fidl_fidl/MethodType/requestInlineSize.md
+    - title: responseInlineSize
+      path: /reference/dart/package-fidl_fidl/MethodType/responseInlineSize.md
     - title: toString
       path: /reference/dart/package-fidl_fidl/MethodType/toString.md
     - heading: Properties
@@ -874,12 +872,16 @@ toc:
       path: /reference/dart/package-fidl_fidl/MethodType/name.md
     - title: request
       path: /reference/dart/package-fidl_fidl/MethodType/request.md
-    - title: requestInlineSize
-      path: /reference/dart/package-fidl_fidl/MethodType/requestInlineSize.md
+    - title: requestInlineSizeV1
+      path: /reference/dart/package-fidl_fidl/MethodType/requestInlineSizeV1.md
+    - title: requestInlineSizeV2
+      path: /reference/dart/package-fidl_fidl/MethodType/requestInlineSizeV2.md
     - title: response
       path: /reference/dart/package-fidl_fidl/MethodType/response.md
-    - title: responseInlineSize
-      path: /reference/dart/package-fidl_fidl/MethodType/responseInlineSize.md
+    - title: responseInlineSizeV1
+      path: /reference/dart/package-fidl_fidl/MethodType/responseInlineSizeV1.md
+    - title: responseInlineSizeV2
+      path: /reference/dart/package-fidl_fidl/MethodType/responseInlineSizeV2.md
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/MethodType/runtimeType.md
   - title: NullableHandleType
@@ -2144,13 +2146,6 @@ toc:
 - heading: fuchsia_logger
 - title: logger
   path: /reference/dart/package-fuchsia_logger_logger/package-fuchsia_logger_logger-library.md
-  section:
-  - heading: Functions
-  - title: setupLogger
-    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
-  - heading: Top-level Properties
-  - title: log
-    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - heading: fuchsia_modular
 - title: agent
   path: /reference/dart/package-fuchsia_modular_agent/package-fuchsia_modular_agent-library.md
@@ -2213,6 +2208,13 @@ toc:
       path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/runtimeType.md
 - title: logger
   path: /reference/dart/package-fuchsia_modular_logger/package-fuchsia_modular_logger-library.md
+  section:
+  - heading: Functions
+  - title: setupLogger
+    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
+  - heading: Top-level Properties
+  - title: log
+    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - title: module
   path: /reference/dart/package-fuchsia_modular_module/package-fuchsia_modular_module-library.md
   section:
