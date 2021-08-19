@@ -46,9 +46,15 @@
         </tr></table>
 
 ## Socket {#Socket}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=61)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=70)*
 
 <p>A raw network socket.</p>
+<p>Once a socket has been retrieved from a provider, this interface is then used to further
+configure and use the socket. This interface is essentially POSIX.</p>
+<p>All methods on this type are nonblocking; their exact behaviors match their Linux counterparts.</p>
+<p><em>Warning:</em> This protocol is not yet ready for direct use by clients. Instead, clients should
+use the BSD sockets API to interact with sockets. We plan to change this protocol substantially
+and clients that couple directly to this protocol will make those changes more difficult.</p>
 
 
 ### AddIpMembership {#Socket.AddIpMembership}
@@ -73,7 +79,7 @@
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_AddIpMembership_Result'>BaseSocket_AddIpMembership_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_AddIpMembership_Result'>BaseNetworkSocket_AddIpMembership_Result</a></code>
             </td>
         </tr></table>
 
@@ -99,7 +105,825 @@
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_AddIpv6Membership_Result'>BaseSocket_AddIpv6Membership_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_AddIpv6Membership_Result'>BaseNetworkSocket_AddIpv6Membership_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketAddIpMembership {#Socket.BaseSocketAddIpMembership}
+
+<p><b>DEPRECATED </b>- Use AddIpMembership instead</p>
+
+#### Request {#Socket.BaseSocketAddIpMembership_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>membership</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#IpMulticastMembership'>IpMulticastMembership</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketAddIpMembership_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketAddIpMembership_Result'>BaseNetworkSocket_BaseSocketAddIpMembership_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketAddIpv6Membership {#Socket.BaseSocketAddIpv6Membership}
+
+<p><b>DEPRECATED </b>- Use AddIpv6Membership instead</p>
+
+#### Request {#Socket.BaseSocketAddIpv6Membership_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>membership</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#Ipv6MulticastMembership'>Ipv6MulticastMembership</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketAddIpv6Membership_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketAddIpv6Membership_Result'>BaseNetworkSocket_BaseSocketAddIpv6Membership_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketBind {#Socket.BaseSocketBind}
+
+<p><b>DEPRECATED </b>- Use Bind instead</p>
+
+#### Request {#Socket.BaseSocketBind_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketBind_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketBind_Result'>BaseNetworkSocket_BaseSocketBind_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketConnect {#Socket.BaseSocketConnect}
+
+<p><b>DEPRECATED </b>- Use Connect instead</p>
+
+#### Request {#Socket.BaseSocketConnect_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketConnect_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketConnect_Result'>BaseNetworkSocket_BaseSocketConnect_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketDisconnect {#Socket.BaseSocketDisconnect}
+
+<p><b>DEPRECATED </b>- Use Disconnect instead</p>
+
+#### Request {#Socket.BaseSocketDisconnect_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.BaseSocketDisconnect_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketDisconnect_Result'>BaseNetworkSocket_BaseSocketDisconnect_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketDropIpMembership {#Socket.BaseSocketDropIpMembership}
+
+<p><b>DEPRECATED </b>- Use DropIpMembership instead</p>
+
+#### Request {#Socket.BaseSocketDropIpMembership_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>membership</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#IpMulticastMembership'>IpMulticastMembership</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketDropIpMembership_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketDropIpMembership_Result'>BaseNetworkSocket_BaseSocketDropIpMembership_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketDropIpv6Membership {#Socket.BaseSocketDropIpv6Membership}
+
+<p><b>DEPRECATED </b>- Use DropIpv6Membership instead</p>
+
+#### Request {#Socket.BaseSocketDropIpv6Membership_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>membership</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#Ipv6MulticastMembership'>Ipv6MulticastMembership</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketDropIpv6Membership_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketDropIpv6Membership_Result'>BaseNetworkSocket_BaseSocketDropIpv6Membership_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketGetIpMulticastInterface {#Socket.BaseSocketGetIpMulticastInterface}
+
+<p><b>DEPRECATED </b>- Use GetIpMulticastInterface instead</p>
+
+#### Request {#Socket.BaseSocketGetIpMulticastInterface_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.BaseSocketGetIpMulticastInterface_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketGetIpMulticastInterface_Result'>BaseNetworkSocket_BaseSocketGetIpMulticastInterface_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketGetIpMulticastLoopback {#Socket.BaseSocketGetIpMulticastLoopback}
+
+<p><b>DEPRECATED </b>- Use GetIpMulticastLoopback instead</p>
+
+#### Request {#Socket.BaseSocketGetIpMulticastLoopback_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.BaseSocketGetIpMulticastLoopback_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketGetIpMulticastLoopback_Result'>BaseNetworkSocket_BaseSocketGetIpMulticastLoopback_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketGetIpMulticastTtl {#Socket.BaseSocketGetIpMulticastTtl}
+
+<p><b>DEPRECATED </b>- Use GetIpMulticastTtl instead</p>
+
+#### Request {#Socket.BaseSocketGetIpMulticastTtl_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.BaseSocketGetIpMulticastTtl_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketGetIpMulticastTtl_Result'>BaseNetworkSocket_BaseSocketGetIpMulticastTtl_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketGetIpPacketInfo {#Socket.BaseSocketGetIpPacketInfo}
+
+<p><b>DEPRECATED </b>- Use GetIpPacketInfo instead</p>
+
+#### Request {#Socket.BaseSocketGetIpPacketInfo_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.BaseSocketGetIpPacketInfo_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketGetIpPacketInfo_Result'>BaseNetworkSocket_BaseSocketGetIpPacketInfo_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketGetIpReceiveTypeOfService {#Socket.BaseSocketGetIpReceiveTypeOfService}
+
+<p><b>DEPRECATED </b>- Use GetIpReceiveTypeOfService instead</p>
+
+#### Request {#Socket.BaseSocketGetIpReceiveTypeOfService_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.BaseSocketGetIpReceiveTypeOfService_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketGetIpReceiveTypeOfService_Result'>BaseNetworkSocket_BaseSocketGetIpReceiveTypeOfService_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketGetIpTtl {#Socket.BaseSocketGetIpTtl}
+
+<p><b>DEPRECATED </b>- Use GetIpTtl instead</p>
+
+#### Request {#Socket.BaseSocketGetIpTtl_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.BaseSocketGetIpTtl_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketGetIpTtl_Result'>BaseNetworkSocket_BaseSocketGetIpTtl_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketGetIpTypeOfService {#Socket.BaseSocketGetIpTypeOfService}
+
+<p><b>DEPRECATED </b>- Use GetIpTypeOfService instead</p>
+
+#### Request {#Socket.BaseSocketGetIpTypeOfService_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.BaseSocketGetIpTypeOfService_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketGetIpTypeOfService_Result'>BaseNetworkSocket_BaseSocketGetIpTypeOfService_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketGetIpv6MulticastHops {#Socket.BaseSocketGetIpv6MulticastHops}
+
+<p><b>DEPRECATED </b>- Use GetIpv6MulticastHops instead</p>
+
+#### Request {#Socket.BaseSocketGetIpv6MulticastHops_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.BaseSocketGetIpv6MulticastHops_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketGetIpv6MulticastHops_Result'>BaseNetworkSocket_BaseSocketGetIpv6MulticastHops_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketGetIpv6MulticastInterface {#Socket.BaseSocketGetIpv6MulticastInterface}
+
+<p><b>DEPRECATED </b>- Use GetIpv6MulticastInterface instead</p>
+
+#### Request {#Socket.BaseSocketGetIpv6MulticastInterface_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.BaseSocketGetIpv6MulticastInterface_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketGetIpv6MulticastInterface_Result'>BaseNetworkSocket_BaseSocketGetIpv6MulticastInterface_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketGetIpv6MulticastLoopback {#Socket.BaseSocketGetIpv6MulticastLoopback}
+
+<p><b>DEPRECATED </b>- Use GetIpv6MulticastLoopback instead</p>
+
+#### Request {#Socket.BaseSocketGetIpv6MulticastLoopback_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.BaseSocketGetIpv6MulticastLoopback_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketGetIpv6MulticastLoopback_Result'>BaseNetworkSocket_BaseSocketGetIpv6MulticastLoopback_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketGetIpv6Only {#Socket.BaseSocketGetIpv6Only}
+
+<p><b>DEPRECATED </b>- Use GetIpv6Only instead</p>
+
+#### Request {#Socket.BaseSocketGetIpv6Only_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.BaseSocketGetIpv6Only_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketGetIpv6Only_Result'>BaseNetworkSocket_BaseSocketGetIpv6Only_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketGetIpv6ReceiveTrafficClass {#Socket.BaseSocketGetIpv6ReceiveTrafficClass}
+
+<p><b>DEPRECATED </b>- Use GetIpv6ReceiveTrafficClass instead</p>
+
+#### Request {#Socket.BaseSocketGetIpv6ReceiveTrafficClass_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.BaseSocketGetIpv6ReceiveTrafficClass_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketGetIpv6ReceiveTrafficClass_Result'>BaseNetworkSocket_BaseSocketGetIpv6ReceiveTrafficClass_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketGetIpv6TrafficClass {#Socket.BaseSocketGetIpv6TrafficClass}
+
+<p><b>DEPRECATED </b>- Use GetIpv6TrafficClass instead</p>
+
+#### Request {#Socket.BaseSocketGetIpv6TrafficClass_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.BaseSocketGetIpv6TrafficClass_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketGetIpv6TrafficClass_Result'>BaseNetworkSocket_BaseSocketGetIpv6TrafficClass_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketGetPeerName {#Socket.BaseSocketGetPeerName}
+
+<p><b>DEPRECATED </b>- Use GetPeerName instead</p>
+
+#### Request {#Socket.BaseSocketGetPeerName_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.BaseSocketGetPeerName_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketGetPeerName_Result'>BaseNetworkSocket_BaseSocketGetPeerName_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketGetSockName {#Socket.BaseSocketGetSockName}
+
+<p><b>DEPRECATED </b>- Use GetSockName instead</p>
+
+#### Request {#Socket.BaseSocketGetSockName_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.BaseSocketGetSockName_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketGetSockName_Result'>BaseNetworkSocket_BaseSocketGetSockName_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketSetIpMulticastInterface {#Socket.BaseSocketSetIpMulticastInterface}
+
+<p><b>DEPRECATED </b>- Use SetIpMulticastInterface instead</p>
+
+#### Request {#Socket.BaseSocketSetIpMulticastInterface_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>iface</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
+            </td>
+        </tr><tr>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketSetIpMulticastInterface_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketSetIpMulticastInterface_Result'>BaseNetworkSocket_BaseSocketSetIpMulticastInterface_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketSetIpMulticastLoopback {#Socket.BaseSocketSetIpMulticastLoopback}
+
+<p><b>DEPRECATED </b>- Use SetIpMulticastLoopback instead</p>
+
+#### Request {#Socket.BaseSocketSetIpMulticastLoopback_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketSetIpMulticastLoopback_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketSetIpMulticastLoopback_Result'>BaseNetworkSocket_BaseSocketSetIpMulticastLoopback_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketSetIpMulticastTtl {#Socket.BaseSocketSetIpMulticastTtl}
+
+<p><b>DEPRECATED </b>- Use SetIpMulticastTtl instead</p>
+
+#### Request {#Socket.BaseSocketSetIpMulticastTtl_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#OptionalUint8'>OptionalUint8</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketSetIpMulticastTtl_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketSetIpMulticastTtl_Result'>BaseNetworkSocket_BaseSocketSetIpMulticastTtl_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketSetIpPacketInfo {#Socket.BaseSocketSetIpPacketInfo}
+
+<p><b>DEPRECATED </b>- Use SetIpPacketInfo instead</p>
+
+#### Request {#Socket.BaseSocketSetIpPacketInfo_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketSetIpPacketInfo_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketSetIpPacketInfo_Result'>BaseNetworkSocket_BaseSocketSetIpPacketInfo_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketSetIpReceiveTypeOfService {#Socket.BaseSocketSetIpReceiveTypeOfService}
+
+<p><b>DEPRECATED </b>- Use SetIpReceiveTypeOfService instead</p>
+
+#### Request {#Socket.BaseSocketSetIpReceiveTypeOfService_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketSetIpReceiveTypeOfService_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketSetIpReceiveTypeOfService_Result'>BaseNetworkSocket_BaseSocketSetIpReceiveTypeOfService_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketSetIpTtl {#Socket.BaseSocketSetIpTtl}
+
+<p><b>DEPRECATED </b>- Use SetIpTtl instead</p>
+
+#### Request {#Socket.BaseSocketSetIpTtl_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#OptionalUint8'>OptionalUint8</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketSetIpTtl_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketSetIpTtl_Result'>BaseNetworkSocket_BaseSocketSetIpTtl_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketSetIpTypeOfService {#Socket.BaseSocketSetIpTypeOfService}
+
+<p><b>DEPRECATED </b>- Use SetIpTypeOfService instead</p>
+
+#### Request {#Socket.BaseSocketSetIpTypeOfService_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketSetIpTypeOfService_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketSetIpTypeOfService_Result'>BaseNetworkSocket_BaseSocketSetIpTypeOfService_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketSetIpv6MulticastHops {#Socket.BaseSocketSetIpv6MulticastHops}
+
+<p><b>DEPRECATED </b>- Use SetIpv6MulticastHops instead</p>
+
+#### Request {#Socket.BaseSocketSetIpv6MulticastHops_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#OptionalUint8'>OptionalUint8</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketSetIpv6MulticastHops_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketSetIpv6MulticastHops_Result'>BaseNetworkSocket_BaseSocketSetIpv6MulticastHops_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketSetIpv6MulticastInterface {#Socket.BaseSocketSetIpv6MulticastInterface}
+
+<p><b>DEPRECATED </b>- Use SetIpv6MulticastInterface instead</p>
+
+#### Request {#Socket.BaseSocketSetIpv6MulticastInterface_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketSetIpv6MulticastInterface_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketSetIpv6MulticastInterface_Result'>BaseNetworkSocket_BaseSocketSetIpv6MulticastInterface_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketSetIpv6MulticastLoopback {#Socket.BaseSocketSetIpv6MulticastLoopback}
+
+<p><b>DEPRECATED </b>- Use SetIpv6MulticastLoopback instead</p>
+
+#### Request {#Socket.BaseSocketSetIpv6MulticastLoopback_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketSetIpv6MulticastLoopback_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketSetIpv6MulticastLoopback_Result'>BaseNetworkSocket_BaseSocketSetIpv6MulticastLoopback_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketSetIpv6Only {#Socket.BaseSocketSetIpv6Only}
+
+<p><b>DEPRECATED </b>- Use SetIpv6Only instead</p>
+
+#### Request {#Socket.BaseSocketSetIpv6Only_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketSetIpv6Only_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketSetIpv6Only_Result'>BaseNetworkSocket_BaseSocketSetIpv6Only_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketSetIpv6ReceiveTrafficClass {#Socket.BaseSocketSetIpv6ReceiveTrafficClass}
+
+<p><b>DEPRECATED </b>- Use SetIpv6ReceiveTrafficClass instead</p>
+
+#### Request {#Socket.BaseSocketSetIpv6ReceiveTrafficClass_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketSetIpv6ReceiveTrafficClass_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketSetIpv6ReceiveTrafficClass_Result'>BaseNetworkSocket_BaseSocketSetIpv6ReceiveTrafficClass_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketSetIpv6TrafficClass {#Socket.BaseSocketSetIpv6TrafficClass}
+
+<p><b>DEPRECATED </b>- Use SetIpv6TrafficClass instead</p>
+
+#### Request {#Socket.BaseSocketSetIpv6TrafficClass_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#OptionalUint8'>OptionalUint8</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketSetIpv6TrafficClass_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketSetIpv6TrafficClass_Result'>BaseNetworkSocket_BaseSocketSetIpv6TrafficClass_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketShutdown {#Socket.BaseSocketShutdown}
+
+<p><b>DEPRECATED </b>- Use Shutdown instead</p>
+
+#### Request {#Socket.BaseSocketShutdown_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#ShutdownMode'>ShutdownMode</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketShutdown_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketShutdown_Result'>BaseNetworkSocket_BaseSocketShutdown_Result</a></code>
+            </td>
+        </tr></table>
+
+### BaseSocketShutdown2 {#Socket.BaseSocketShutdown2}
+
+<p><b>DEPRECATED </b>- Use Shutdown instead</p>
+
+#### Request {#Socket.BaseSocketShutdown2_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#ShutdownMode'>ShutdownMode</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.BaseSocketShutdown2_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketShutdown2_Result'>BaseNetworkSocket_BaseSocketShutdown2_Result</a></code>
             </td>
         </tr></table>
 
@@ -125,7 +949,7 @@
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_Bind_Result'>BaseSocket_Bind_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_Bind_Result'>BaseNetworkSocket_Bind_Result</a></code>
             </td>
         </tr></table>
 
@@ -209,7 +1033,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_Connect_Result'>BaseSocket_Connect_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_Connect_Result'>BaseNetworkSocket_Connect_Result</a></code>
             </td>
         </tr></table>
 
@@ -249,7 +1073,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_Disconnect_Result'>BaseSocket_Disconnect_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_Disconnect_Result'>BaseNetworkSocket_Disconnect_Result</a></code>
             </td>
         </tr></table>
 
@@ -275,7 +1099,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_DropIpMembership_Result'>BaseSocket_DropIpMembership_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_DropIpMembership_Result'>BaseNetworkSocket_DropIpMembership_Result</a></code>
             </td>
         </tr></table>
 
@@ -301,7 +1125,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_DropIpv6Membership_Result'>BaseSocket_DropIpv6Membership_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_DropIpv6Membership_Result'>BaseNetworkSocket_DropIpv6Membership_Result</a></code>
             </td>
         </tr></table>
 
@@ -464,7 +1288,7 @@ Returns the last error if there is an error set on the socket.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_GetIpMulticastInterface_Result'>BaseSocket_GetIpMulticastInterface_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_GetIpMulticastInterface_Result'>BaseNetworkSocket_GetIpMulticastInterface_Result</a></code>
             </td>
         </tr></table>
 
@@ -483,7 +1307,7 @@ Returns the last error if there is an error set on the socket.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_GetIpMulticastLoopback_Result'>BaseSocket_GetIpMulticastLoopback_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_GetIpMulticastLoopback_Result'>BaseNetworkSocket_GetIpMulticastLoopback_Result</a></code>
             </td>
         </tr></table>
 
@@ -502,7 +1326,7 @@ Returns the last error if there is an error set on the socket.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_GetIpMulticastTtl_Result'>BaseSocket_GetIpMulticastTtl_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_GetIpMulticastTtl_Result'>BaseNetworkSocket_GetIpMulticastTtl_Result</a></code>
             </td>
         </tr></table>
 
@@ -521,7 +1345,7 @@ Returns the last error if there is an error set on the socket.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_GetIpPacketInfo_Result'>BaseSocket_GetIpPacketInfo_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_GetIpPacketInfo_Result'>BaseNetworkSocket_GetIpPacketInfo_Result</a></code>
             </td>
         </tr></table>
 
@@ -540,7 +1364,7 @@ Returns the last error if there is an error set on the socket.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_GetIpReceiveTypeOfService_Result'>BaseSocket_GetIpReceiveTypeOfService_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_GetIpReceiveTypeOfService_Result'>BaseNetworkSocket_GetIpReceiveTypeOfService_Result</a></code>
             </td>
         </tr></table>
 
@@ -559,7 +1383,7 @@ Returns the last error if there is an error set on the socket.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_GetIpTtl_Result'>BaseSocket_GetIpTtl_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_GetIpTtl_Result'>BaseNetworkSocket_GetIpTtl_Result</a></code>
             </td>
         </tr></table>
 
@@ -578,7 +1402,7 @@ Returns the last error if there is an error set on the socket.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_GetIpTypeOfService_Result'>BaseSocket_GetIpTypeOfService_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_GetIpTypeOfService_Result'>BaseNetworkSocket_GetIpTypeOfService_Result</a></code>
             </td>
         </tr></table>
 
@@ -597,7 +1421,7 @@ Returns the last error if there is an error set on the socket.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_GetIpv6MulticastHops_Result'>BaseSocket_GetIpv6MulticastHops_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_GetIpv6MulticastHops_Result'>BaseNetworkSocket_GetIpv6MulticastHops_Result</a></code>
             </td>
         </tr></table>
 
@@ -616,7 +1440,7 @@ Returns the last error if there is an error set on the socket.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_GetIpv6MulticastInterface_Result'>BaseSocket_GetIpv6MulticastInterface_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_GetIpv6MulticastInterface_Result'>BaseNetworkSocket_GetIpv6MulticastInterface_Result</a></code>
             </td>
         </tr></table>
 
@@ -635,7 +1459,7 @@ Returns the last error if there is an error set on the socket.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_GetIpv6MulticastLoopback_Result'>BaseSocket_GetIpv6MulticastLoopback_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_GetIpv6MulticastLoopback_Result'>BaseNetworkSocket_GetIpv6MulticastLoopback_Result</a></code>
             </td>
         </tr></table>
 
@@ -654,7 +1478,7 @@ Returns the last error if there is an error set on the socket.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_GetIpv6Only_Result'>BaseSocket_GetIpv6Only_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_GetIpv6Only_Result'>BaseNetworkSocket_GetIpv6Only_Result</a></code>
             </td>
         </tr></table>
 
@@ -673,7 +1497,7 @@ Returns the last error if there is an error set on the socket.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_GetIpv6ReceiveTrafficClass_Result'>BaseSocket_GetIpv6ReceiveTrafficClass_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_GetIpv6ReceiveTrafficClass_Result'>BaseNetworkSocket_GetIpv6ReceiveTrafficClass_Result</a></code>
             </td>
         </tr></table>
 
@@ -692,7 +1516,7 @@ Returns the last error if there is an error set on the socket.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_GetIpv6TrafficClass_Result'>BaseSocket_GetIpv6TrafficClass_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_GetIpv6TrafficClass_Result'>BaseNetworkSocket_GetIpv6TrafficClass_Result</a></code>
             </td>
         </tr></table>
 
@@ -787,7 +1611,7 @@ Returns the last error if there is an error set on the socket.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_GetPeerName_Result'>BaseSocket_GetPeerName_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_GetPeerName_Result'>BaseNetworkSocket_GetPeerName_Result</a></code>
             </td>
         </tr></table>
 
@@ -882,7 +1706,7 @@ Returns the last error if there is an error set on the socket.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_GetSockName_Result'>BaseSocket_GetSockName_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_GetSockName_Result'>BaseNetworkSocket_GetSockName_Result</a></code>
             </td>
         </tr></table>
 
@@ -1236,7 +2060,7 @@ to the connected peer.</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetIpMulticastInterface_Result'>BaseSocket_SetIpMulticastInterface_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_SetIpMulticastInterface_Result'>BaseNetworkSocket_SetIpMulticastInterface_Result</a></code>
             </td>
         </tr></table>
 
@@ -1262,7 +2086,7 @@ to the connected peer.</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetIpMulticastLoopback_Result'>BaseSocket_SetIpMulticastLoopback_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_SetIpMulticastLoopback_Result'>BaseNetworkSocket_SetIpMulticastLoopback_Result</a></code>
             </td>
         </tr></table>
 
@@ -1288,7 +2112,7 @@ to the connected peer.</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetIpMulticastTtl_Result'>BaseSocket_SetIpMulticastTtl_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_SetIpMulticastTtl_Result'>BaseNetworkSocket_SetIpMulticastTtl_Result</a></code>
             </td>
         </tr></table>
 
@@ -1314,7 +2138,7 @@ to the connected peer.</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetIpPacketInfo_Result'>BaseSocket_SetIpPacketInfo_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_SetIpPacketInfo_Result'>BaseNetworkSocket_SetIpPacketInfo_Result</a></code>
             </td>
         </tr></table>
 
@@ -1340,7 +2164,7 @@ to the connected peer.</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetIpReceiveTypeOfService_Result'>BaseSocket_SetIpReceiveTypeOfService_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_SetIpReceiveTypeOfService_Result'>BaseNetworkSocket_SetIpReceiveTypeOfService_Result</a></code>
             </td>
         </tr></table>
 
@@ -1366,7 +2190,7 @@ to the connected peer.</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetIpTtl_Result'>BaseSocket_SetIpTtl_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_SetIpTtl_Result'>BaseNetworkSocket_SetIpTtl_Result</a></code>
             </td>
         </tr></table>
 
@@ -1392,7 +2216,7 @@ to the connected peer.</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetIpTypeOfService_Result'>BaseSocket_SetIpTypeOfService_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_SetIpTypeOfService_Result'>BaseNetworkSocket_SetIpTypeOfService_Result</a></code>
             </td>
         </tr></table>
 
@@ -1418,7 +2242,7 @@ to the connected peer.</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetIpv6MulticastHops_Result'>BaseSocket_SetIpv6MulticastHops_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_SetIpv6MulticastHops_Result'>BaseNetworkSocket_SetIpv6MulticastHops_Result</a></code>
             </td>
         </tr></table>
 
@@ -1444,7 +2268,7 @@ to the connected peer.</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetIpv6MulticastInterface_Result'>BaseSocket_SetIpv6MulticastInterface_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_SetIpv6MulticastInterface_Result'>BaseNetworkSocket_SetIpv6MulticastInterface_Result</a></code>
             </td>
         </tr></table>
 
@@ -1470,7 +2294,7 @@ to the connected peer.</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetIpv6MulticastLoopback_Result'>BaseSocket_SetIpv6MulticastLoopback_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_SetIpv6MulticastLoopback_Result'>BaseNetworkSocket_SetIpv6MulticastLoopback_Result</a></code>
             </td>
         </tr></table>
 
@@ -1496,7 +2320,7 @@ to the connected peer.</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetIpv6Only_Result'>BaseSocket_SetIpv6Only_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_SetIpv6Only_Result'>BaseNetworkSocket_SetIpv6Only_Result</a></code>
             </td>
         </tr></table>
 
@@ -1522,7 +2346,7 @@ to the connected peer.</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetIpv6ReceiveTrafficClass_Result'>BaseSocket_SetIpv6ReceiveTrafficClass_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_SetIpv6ReceiveTrafficClass_Result'>BaseNetworkSocket_SetIpv6ReceiveTrafficClass_Result</a></code>
             </td>
         </tr></table>
 
@@ -1548,7 +2372,7 @@ to the connected peer.</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_SetIpv6TrafficClass_Result'>BaseSocket_SetIpv6TrafficClass_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_SetIpv6TrafficClass_Result'>BaseNetworkSocket_SetIpv6TrafficClass_Result</a></code>
             </td>
         </tr></table>
 
@@ -1813,7 +2637,7 @@ to the connected peer.</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_Shutdown_Result'>BaseSocket_Shutdown_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_Shutdown_Result'>BaseNetworkSocket_Shutdown_Result</a></code>
             </td>
         </tr></table>
 
@@ -1838,7 +2662,7 @@ to the connected peer.</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseSocket_Shutdown2_Result'>BaseSocket_Shutdown2_Result</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_Shutdown2_Result'>BaseNetworkSocket_Shutdown2_Result</a></code>
             </td>
         </tr></table>
 
@@ -1893,7 +2717,7 @@ to the connected peer.</li>
 </table>
 
 ### Socket_GetInfo_Response  {#Socket_GetInfo_Response data-text="Socket_GetInfo_Response"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=111)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=120)*
 
 
 
@@ -1919,7 +2743,7 @@ to the connected peer.</li>
 </table>
 
 ### Socket_GetIpHeaderIncluded_Response  {#Socket_GetIpHeaderIncluded_Response data-text="Socket_GetIpHeaderIncluded_Response"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=121)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=130)*
 
 
 
@@ -1937,7 +2761,7 @@ to the connected peer.</li>
 </table>
 
 ### Socket_RecvMsg_Response  {#Socket_RecvMsg_Response data-text="Socket_RecvMsg_Response"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=82)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=91)*
 
 
 
@@ -1979,7 +2803,7 @@ to the connected peer.</li>
 </table>
 
 ### Socket_SendMsg_Response  {#Socket_SendMsg_Response data-text="Socket_SendMsg_Response"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=103)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=112)*
 
 
 
@@ -1997,7 +2821,7 @@ to the connected peer.</li>
 </table>
 
 ### Socket_SetIpHeaderIncluded_Response  {#Socket_SetIpHeaderIncluded_Response data-text="Socket_SetIpHeaderIncluded_Response"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=119)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=128)*
 
 
 
@@ -2092,7 +2916,7 @@ protocol.</p>
         </tr></table>
 
 ### Socket_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Socket_GetInfo_Result data-text="Socket_GetInfo_Result"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=111)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=120)*
 
 
 
@@ -2114,7 +2938,7 @@ protocol.</p>
         </tr></table>
 
 ### Socket_GetIpHeaderIncluded_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Socket_GetIpHeaderIncluded_Result data-text="Socket_GetIpHeaderIncluded_Result"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=121)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=130)*
 
 
 
@@ -2136,7 +2960,7 @@ protocol.</p>
         </tr></table>
 
 ### Socket_RecvMsg_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Socket_RecvMsg_Result data-text="Socket_RecvMsg_Result"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=82)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=91)*
 
 
 
@@ -2158,7 +2982,7 @@ protocol.</p>
         </tr></table>
 
 ### Socket_SendMsg_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Socket_SendMsg_Result data-text="Socket_SendMsg_Result"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=103)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=112)*
 
 
 
@@ -2180,7 +3004,7 @@ protocol.</p>
         </tr></table>
 
 ### Socket_SetIpHeaderIncluded_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Socket_SetIpHeaderIncluded_Result data-text="Socket_SetIpHeaderIncluded_Result"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=119)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=128)*
 
 
 
