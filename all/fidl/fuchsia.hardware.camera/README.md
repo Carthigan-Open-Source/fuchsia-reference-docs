@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.camera/camera.fidl;l=9)*
+*Defined in [fuchsia.hardware.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.camera/camera.fidl;l=10)*
 
 
 
@@ -47,6 +47,22 @@ versions of the protocol.</p>
             <td><code>server_end</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.camera2.hal/'>fuchsia.camera2.hal</a>/<a class='link' href='../fuchsia.camera2.hal/#Controller'>Controller</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### GetDebugChannel {#Device.GetDebugChannel}
+
+
+
+#### Request {#Device.GetDebugChannel_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>server_end</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.camera2.debug/'>fuchsia.camera2.debug</a>/<a class='link' href='../fuchsia.camera2.debug/#Debug'>Debug</a>&gt;</code>
             </td>
         </tr></table>
 
