@@ -58,6 +58,30 @@ should never be active.</p>
             </td>
         </tr></table>
 
+### QueryConfigurationLastSetActive {#BootManager.QueryConfigurationLastSetActive}
+
+<p>Queries the configuration that was last explicitly marked as active by
+SetConfigurationActive(). The result is not affected by the current status of the slot.</p>
+<p>A newly updated slot is typically marked as active immediately. Therefore this interface
+can be used as a way to identify the newest slot.</p>
+<p>Returns <code>ZX_ERR_IO</code> if fail to load abr metadata. Returns <code>ZX_ERR_INTERNAL</code> if invalid
+slot index is returned by libabr routine.</p>
+
+
+#### Request {#BootManager.QueryConfigurationLastSetActive_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#BootManager.QueryConfigurationLastSetActive_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#BootManager_QueryConfigurationLastSetActive_Result'>BootManager_QueryConfigurationLastSetActive_Result</a></code>
+            </td>
+        </tr></table>
+
 ### QueryConfigurationStatus {#BootManager.QueryConfigurationStatus}
 
 <p>Queries status of <code>configuration</code>.</p>
@@ -927,7 +951,7 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
         </tr></table>
 
 ## Sysconfig {#Sysconfig}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=353)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=365)*
 
 <p>Protocol that provides access to sysconfig-data sub-partition in sysconfig partition.
 The main user of the protocol are pkg-solver and system update-checker, which need to
@@ -1058,8 +1082,26 @@ read/write sysconfig-data channel.</p>
         </tr>
 </table>
 
+### BootManager_QueryConfigurationLastSetActive_Response  {#BootManager_QueryConfigurationLastSetActive_Response data-text="BootManager_QueryConfigurationLastSetActive_Response"}
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=288)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BootManager_QueryConfigurationLastSetActive_Response.configuration">
+            <td><code>configuration</code></td>
+            <td>
+                <code><a class='link' href='#Configuration'>Configuration</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### BootManager_QueryConfigurationStatus_Response  {#BootManager_QueryConfigurationStatus_Response data-text="BootManager_QueryConfigurationStatus_Response"}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=285)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=297)*
 
 
 
@@ -1159,7 +1201,7 @@ read/write sysconfig-data channel.</p>
 </table>
 
 ### Sysconfig_GetPartitionSize_Response  {#Sysconfig_GetPartitionSize_Response data-text="Sysconfig_GetPartitionSize_Response"}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=367)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=379)*
 
 
 
@@ -1177,7 +1219,7 @@ read/write sysconfig-data channel.</p>
 </table>
 
 ### Sysconfig_Read_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Sysconfig_Read_Response data-text="Sysconfig_Read_Response"}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=355)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=367)*
 
 
 
@@ -1308,8 +1350,30 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### BootManager_QueryConfigurationLastSetActive_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BootManager_QueryConfigurationLastSetActive_Result data-text="BootManager_QueryConfigurationLastSetActive_Result"}
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=288)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BootManager_QueryConfigurationLastSetActive_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#BootManager_QueryConfigurationLastSetActive_Response'>BootManager_QueryConfigurationLastSetActive_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="BootManager_QueryConfigurationLastSetActive_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### BootManager_QueryConfigurationStatus_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BootManager_QueryConfigurationStatus_Result data-text="BootManager_QueryConfigurationStatus_Result"}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=285)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=297)*
 
 
 
@@ -1429,7 +1493,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Sysconfig_GetPartitionSize_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Sysconfig_GetPartitionSize_Result data-text="Sysconfig_GetPartitionSize_Result"}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=367)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=379)*
 
 
 
@@ -1451,7 +1515,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Sysconfig_Read_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Sysconfig_Read_Result data-text="Sysconfig_Read_Result"}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=355)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=367)*
 
 
 
