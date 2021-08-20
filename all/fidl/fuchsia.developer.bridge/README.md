@@ -1048,6 +1048,58 @@ repository named <code>name</code>.</p>
             </td>
         </tr></table>
 
+## TargetCollection {#TargetCollection}
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=99)*
+
+<p>A protocol implemented in the daemon as a service.</p>
+
+
+### ListTargets {#TargetCollection.ListTargets}
+
+
+
+#### Request {#TargetCollection.ListTargets_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>query</code></td>
+            <td>
+                <code>string[255]?</code>
+            </td>
+        </tr><tr>
+            <td><code>iterator</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#TargetCollectionIterator'>TargetCollectionIterator</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#TargetCollection.ListTargets_Response}
+&lt;EMPTY&gt;
+
+## TargetCollectionIterator {#TargetCollectionIterator}
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=91)*
+
+
+
+### GetNext {#TargetCollectionIterator.GetNext}
+
+
+
+#### Request {#TargetCollectionIterator.GetNext_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#TargetCollectionIterator.GetNext_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>entry</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Target'>Target</a>&gt;</code>
+            </td>
+        </tr></table>
+
 ## TargetControl {#TargetControl}
 *Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=85)*
 
