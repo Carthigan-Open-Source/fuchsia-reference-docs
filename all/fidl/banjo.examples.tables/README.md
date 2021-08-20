@@ -82,9 +82,49 @@
         </tr>
 </table>
 
+### F  {#F data-text="F"}
+*Defined in [banjo.examples.tables/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/tables.test.fidl;l=29)*
 
 
 
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="F.quuz">
+            <td><code>quuz</code></td>
+            <td>
+                <code><a class='link' href='#E'>E</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+
+
+## **TABLES**
+
+### E  {#E data-text="E"}
+
+
+*Defined in [banjo.examples.tables/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/tables.test.fidl;l=24)*
+
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="E.quux">
+            <td>1</td>
+            <td><code>quux</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td>
+</td>
+        </tr></table>
 
 
 

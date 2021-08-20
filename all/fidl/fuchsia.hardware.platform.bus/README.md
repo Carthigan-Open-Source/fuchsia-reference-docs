@@ -13,9 +13,51 @@
 
 
 
+### AddComposite {#PBus.AddComposite}
+
+<p>Adds a composite platform device to the bus.</p>
+
+
+#### Request {#PBus.AddComposite_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>dev</code></td>
+            <td>
+                <code><a class='link' href='#PbusDev'>PbusDev</a></code>
+            </td>
+        </tr><tr>
+            <td><code>fragments</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>fragment_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>primary_fragment</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#PBus.AddComposite_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 ### CompositeDeviceAdd {#PBus.CompositeDeviceAdd}
 
-<p>Adds a composite platform device to the bus. The platform device specified by |dev|
+<p>Deprecated, use AddComposite() instead.
+Adds a composite platform device to the bus. The platform device specified by |dev|
 is the zeroth fragment and the |fragments| array specifies fragments 1 through n.
 The composite device is started in a the driver host of the
 |primary_fragment| if it is specified, or a new driver host if it is is
