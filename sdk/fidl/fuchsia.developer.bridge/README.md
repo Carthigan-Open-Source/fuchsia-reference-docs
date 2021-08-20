@@ -1905,6 +1905,12 @@ errors from the underlying API.</p>
             <td><p>Repository metadata is expired.</p>
 
 </td>
+        </tr><tr id="RepositoryError.NO_MATCHING_REGISTRATION">
+            <td><code>NO_MATCHING_REGISTRATION</code></td>
+            <td><code>11</code></td>
+            <td><p>No repository registration matches the provided repository and target.</p>
+
+</td>
         </tr></table>
 
 ### RepositoryStorageType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RepositoryStorageType}
