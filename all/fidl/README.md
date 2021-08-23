@@ -3450,7 +3450,7 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.vboot.fwparam/index">fuchsia.vboot.fwparam</a></td>
+    <td><a href="fuchsia.vboot/index">fuchsia.vboot</a></td>
     <td></td>
 </tr>
 <tr>
