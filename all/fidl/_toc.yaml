@@ -989,8 +989,6 @@ toc:
     path: /reference/fidl/fuchsia.fshost
   - title: fuchsia.fxfs
     path: /reference/fidl/fuchsia.fxfs
-  - title: fuchsia.game.tennis
-    path: /reference/fidl/fuchsia.game.tennis
   - title: fuchsia.gpu.magma
     path: /reference/fidl/fuchsia.gpu.magma
   - title: fuchsia.hardware.acpi
