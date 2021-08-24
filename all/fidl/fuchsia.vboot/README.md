@@ -2,14 +2,14 @@
 
 [TOC]
 
-# fuchsia.vboot.fwparam
+# fuchsia.vboot
 
 
 
 ## **PROTOCOLS**
 
 ## FirmwareParam {#FirmwareParam}
-*Defined in [fuchsia.vboot.fwparam/fwparam.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vboot.fwparam/fwparam.fidl;l=123)*
+*Defined in [fuchsia.vboot/vboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vboot/vboot.fidl;l=123)*
 
 
 
@@ -83,7 +83,7 @@ communicating to the firmware parameter storage).</p>
 ## **STRUCTS**
 
 ### FirmwareParam_Get_Response  {#FirmwareParam_Get_Response data-text="FirmwareParam_Get_Response"}
-*Defined in [fuchsia.vboot.fwparam/fwparam.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vboot.fwparam/fwparam.fidl;l=130)*
+*Defined in [fuchsia.vboot/vboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vboot/vboot.fidl;l=130)*
 
 
 
@@ -101,7 +101,7 @@ communicating to the firmware parameter storage).</p>
 </table>
 
 ### FirmwareParam_Set_Response  {#FirmwareParam_Set_Response data-text="FirmwareParam_Set_Response"}
-*Defined in [fuchsia.vboot.fwparam/fwparam.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vboot.fwparam/fwparam.fidl;l=143)*
+*Defined in [fuchsia.vboot/vboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vboot/vboot.fidl;l=143)*
 
 
 
@@ -115,7 +115,7 @@ communicating to the firmware parameter storage).</p>
 ### BootTarget [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BootTarget}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.vboot.fwparam/fwparam.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vboot.fwparam/fwparam.fidl;l=21)*
+*Defined in [fuchsia.vboot/vboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vboot/vboot.fidl;l=21)*
 
 <p>Boot targets for DEV_DEFAULT_BOOT.</p>
 
@@ -145,7 +145,7 @@ Type: <code>uint32</code>
 ### FirmwareResult [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FirmwareResult}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.vboot.fwparam/fwparam.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vboot.fwparam/fwparam.fidl;l=9)*
+*Defined in [fuchsia.vboot/vboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vboot/vboot.fidl;l=9)*
 
 <p>Firmware result codes for NvramKey.FW_RESULT and NvramKey.PREV_RESULT.</p>
 
@@ -181,7 +181,7 @@ Type: <code>uint32</code>
 ### Key [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Key}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.vboot.fwparam/fwparam.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vboot.fwparam/fwparam.fidl;l=33)*
+*Defined in [fuchsia.vboot/vboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vboot/vboot.fidl;l=33)*
 
 <p>Keys found in nvram.
 https://source.chromium.org/chromiumos/chromiumos/codesearch/+/main:src/platform/vboot_reference/firmware/2lib/2nvstorage.c,
@@ -412,7 +412,7 @@ testing Alt OS booting.</p>
 ## **UNIONS**
 
 ### FirmwareParam_Get_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FirmwareParam_Get_Result data-text="FirmwareParam_Get_Result"}
-*Defined in [fuchsia.vboot.fwparam/fwparam.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vboot.fwparam/fwparam.fidl;l=130)*
+*Defined in [fuchsia.vboot/vboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vboot/vboot.fidl;l=130)*
 
 
 
@@ -434,7 +434,7 @@ testing Alt OS booting.</p>
         </tr></table>
 
 ### FirmwareParam_Set_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FirmwareParam_Set_Result data-text="FirmwareParam_Set_Result"}
-*Defined in [fuchsia.vboot.fwparam/fwparam.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vboot.fwparam/fwparam.fidl;l=143)*
+*Defined in [fuchsia.vboot/vboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vboot/vboot.fidl;l=143)*
 
 
 

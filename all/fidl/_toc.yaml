@@ -1687,8 +1687,8 @@ toc:
     path: /reference/fidl/fuchsia.url
   - title: fuchsia.validate.logs
     path: /reference/fidl/fuchsia.validate.logs
-  - title: fuchsia.vboot.fwparam
-    path: /reference/fidl/fuchsia.vboot.fwparam
+  - title: fuchsia.vboot
+    path: /reference/fidl/fuchsia.vboot
   - title: fuchsia.virtualaudio
     path: /reference/fidl/fuchsia.virtualaudio
   - title: fuchsia.virtualconsole
