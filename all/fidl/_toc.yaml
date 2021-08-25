@@ -1803,5 +1803,7 @@ toc:
     path: /reference/fidl/test.time
   - title: test.touch
     path: /reference/fidl/test.touch
+  - title: test.virtualkeyboard
+    path: /reference/fidl/test.virtualkeyboard
   - title: zx
     path: /reference/fidl/zx

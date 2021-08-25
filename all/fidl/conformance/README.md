@@ -5466,7 +5466,25 @@
         </tr>
 </table>
 
-### TableFieldUnknownStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TableFieldUnknownStruct data-text="TableFieldUnknownStruct"}
+### TableFieldUnknownResourceStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TableFieldUnknownResourceStruct data-text="TableFieldUnknownResourceStruct"}
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=105)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableFieldUnknownResourceStruct.t">
+            <td><code>t</code></td>
+            <td>
+                <code><a class='link' href='#TableFieldUnknownResource'>TableFieldUnknownResource</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TableFieldUnknownStruct  {#TableFieldUnknownStruct data-text="TableFieldUnknownStruct"}
 *Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=99)*
 
 
@@ -7378,10 +7396,22 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### TableFieldUnknown [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TableFieldUnknown data-text="TableFieldUnknown"}
+### TableFieldUnknown  {#TableFieldUnknown data-text="TableFieldUnknown"}
 
 
 *Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=97)*
+
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### TableFieldUnknownResource [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TableFieldUnknownResource data-text="TableFieldUnknownResource"}
+
+
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=103)*
 
 
 
