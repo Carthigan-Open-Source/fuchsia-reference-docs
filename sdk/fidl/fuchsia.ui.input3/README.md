@@ -371,13 +371,55 @@ is otherwise unprintable.</p>
 
 ## **BITS**
 
-### Modifiers [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Modifiers}
+### LockState [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LockState}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.ui.input3/modifiers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/modifiers.fidl;l=8)*
+*Defined in [fuchsia.ui.input3/modifiers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/modifiers.fidl;l=26)*
+
+<p>Lock state reports whether the lock is active for the keys which have a lock
+state (need to be pressed once to activate, and one more time to deactivate).
+A set bit denotes active lock state.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LockState.CAPS_LOCK">
+            <td>CAPS_LOCK</td>
+            <td>1</td>
+            <td><p>Applies when the <code>CAPS_LOCK</code> modifier is locked.</p>
+<p>Users should bear in mind that the effect of <code>CAPS_LOCK</code> is limited to
+alphabetic keys (not even <em>alphanumerics</em>) mainly.</p>
+<p>For example, pressing <code>a</code> on a US QWERTY keyboard while <code>CAPS_LOCK</code>
+state is locked results in the key meaning <code>A</code>, just as if the Shift modifier
+was used.  However, pressing <code>[</code> when <code>CAPS_LOCK</code> is locked gives <code>[</code>,
+even though Shift+<code>[</code> gives <code>{</code>.</p>
+<p>The position of alphabetic keys may vary depending on the keymap in
+current use too.</p>
+
+</td>
+        </tr><tr id="LockState.NUM_LOCK">
+            <td>NUM_LOCK</td>
+            <td>2</td>
+            <td><p>Applies when the <code>NUM_LOCK</code> modifier is locked.</p>
+
+</td>
+        </tr><tr id="LockState.SCROLL_LOCK">
+            <td>SCROLL_LOCK</td>
+            <td>4</td>
+            <td><p>Applies when the <code>SCROLL_LOCK</code> modifier is locked.</p>
+
+</td>
+        </tr></table>
+
+### Modifiers [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Modifiers}
+Type: <code>uint64</code>
+
+*Defined in [fuchsia.ui.input3/modifiers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/modifiers.fidl;l=10)*
 
 <p>Modifiers are special keys that modify the purpose or the function
-of other keys when used in combination with them.</p>
+of other keys when used in combination with them.  In the Modifiers type,
+a bit is set if the specific modifier key is actuated (held down),
+irrespective of whether the modifier is has an associated lock state or not.</p>
 
 
 
@@ -385,19 +427,19 @@ of other keys when used in combination with them.</p>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Modifiers.CAPS_LOCK">
             <td>CAPS_LOCK</td>
             <td>1</td>
-            <td><p>Applies when the <code>CAPS_LOCK</code> modifier is locked.</p>
+            <td><p>Applies when the <code>CAPS_LOCK</code> modifier is actuated.</p>
 
 </td>
         </tr><tr id="Modifiers.NUM_LOCK">
             <td>NUM_LOCK</td>
             <td>2</td>
-            <td><p>Applies when the <code>NUM_LOCK</code> modifier is locked.</p>
+            <td><p>Applies when the <code>NUM_LOCK</code> modifier is actuated.</p>
 
 </td>
         </tr><tr id="Modifiers.SCROLL_LOCK">
             <td>SCROLL_LOCK</td>
             <td>4</td>
-            <td><p>Applies when the <code>SCROLL_LOCK</code> modifier is locked.</p>
+            <td><p>Applies when the <code>SCROLL_LOCK</code> modifier is actuated.</p>
 
 </td>
         </tr></table>
