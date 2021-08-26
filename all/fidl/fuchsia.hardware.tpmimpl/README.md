@@ -35,7 +35,7 @@ See //sdk/fidl/fuchsia.hardware.tpmimpl/tpmimpl.fidl.</p>
 &lt;EMPTY&gt;
 
 ## TpmImpl {#TpmImpl}
-*Defined in [fuchsia.hardware.tpmimpl/tpmimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tpmimpl/tpmimpl.fidl;l=33)*
+*Defined in [fuchsia.hardware.tpmimpl/tpmimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tpmimpl/tpmimpl.fidl;l=35)*
 
 <p>Provides access to a TPM device.</p>
 
@@ -117,7 +117,7 @@ See //sdk/fidl/fuchsia.hardware.tpmimpl/tpmimpl.fidl.</p>
 ## **STRUCTS**
 
 ### TpmImpl_Read_Response  {#TpmImpl_Read_Response data-text="TpmImpl_Read_Response"}
-*Defined in [fuchsia.hardware.tpmimpl/tpmimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tpmimpl/tpmimpl.fidl;l=39)*
+*Defined in [fuchsia.hardware.tpmimpl/tpmimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tpmimpl/tpmimpl.fidl;l=41)*
 
 
 
@@ -135,7 +135,7 @@ See //sdk/fidl/fuchsia.hardware.tpmimpl/tpmimpl.fidl.</p>
 </table>
 
 ### TpmImpl_Write_Response  {#TpmImpl_Write_Response data-text="TpmImpl_Write_Response"}
-*Defined in [fuchsia.hardware.tpmimpl/tpmimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tpmimpl/tpmimpl.fidl;l=48)*
+*Defined in [fuchsia.hardware.tpmimpl/tpmimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tpmimpl/tpmimpl.fidl;l=50)*
 
 
 
@@ -203,6 +203,16 @@ Addresses).</p>
             <td><code>48</code></td>
             <td>
 </td>
+        </tr><tr id="RegisterAddress.TPM_DID_VID">
+            <td><code>TPM_DID_VID</code></td>
+            <td><code>3840</code></td>
+            <td>
+</td>
+        </tr><tr id="RegisterAddress.TPM_RID">
+            <td><code>TPM_RID</code></td>
+            <td><code>3844</code></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -212,7 +222,7 @@ Addresses).</p>
 ## **UNIONS**
 
 ### TpmImpl_Read_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TpmImpl_Read_Result data-text="TpmImpl_Read_Result"}
-*Defined in [fuchsia.hardware.tpmimpl/tpmimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tpmimpl/tpmimpl.fidl;l=39)*
+*Defined in [fuchsia.hardware.tpmimpl/tpmimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tpmimpl/tpmimpl.fidl;l=41)*
 
 
 
@@ -234,7 +244,7 @@ Addresses).</p>
         </tr></table>
 
 ### TpmImpl_Write_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TpmImpl_Write_Result data-text="TpmImpl_Write_Result"}
-*Defined in [fuchsia.hardware.tpmimpl/tpmimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tpmimpl/tpmimpl.fidl;l=48)*
+*Defined in [fuchsia.hardware.tpmimpl/tpmimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tpmimpl/tpmimpl.fidl;l=50)*
 
 
 
@@ -263,7 +273,7 @@ Addresses).</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="TPM_MAX_DATA_TRANSFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tpmimpl/tpmimpl.fidl;l=30">TPM_MAX_DATA_TRANSFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tpmimpl/tpmimpl.fidl;l=32">TPM_MAX_DATA_TRANSFER</a></td>
             <td>
                     <code>64</code>
                 </td>

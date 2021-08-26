@@ -3240,6 +3240,10 @@
  protocols such as NTP.</td>
 </tr>
 <tr>
+    <td><a href="fuchsia.tpm/index">fuchsia.tpm</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.tracing.controller/index">fuchsia.tracing.controller</a></td>
     <td></td>
 </tr>
