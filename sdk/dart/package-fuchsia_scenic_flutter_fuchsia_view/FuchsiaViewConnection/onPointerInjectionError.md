@@ -27,7 +27,7 @@ void onPointerInjectionError
 @visibleForTesting
 void onPointerInjectionError() {
   // Dispose the current instance of pointer injector. It gets recreated on
-  // next viewStateChanged event.
+  // next _handlePointerEvent().
   pointerInjector.dispose();
   _pointerInjector = null;
 }
