@@ -3244,6 +3244,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.tpm.cr50/index">fuchsia.tpm.cr50</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.tracing.controller/index">fuchsia.tracing.controller</a></td>
     <td></td>
 </tr>
