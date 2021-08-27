@@ -217,6 +217,7 @@ requested access rights.</p>
 <ul>
 <li><code>OPEN_RIGHT_WRITABLE</code> if <code>flags</code> includes <code>VMO_FLAG_WRITE</code>.</li>
 <li><code>OPEN_RIGHT_READABLE</code> if <code>flags</code> includes <code>VMO_FLAG_READ</code> or <code>VMO_FLAG_EXEC</code>.</li>
+<li><code>OPEN_RIGHT_EXECUTABLE</code> if <code>flags</code> includes <code>VMO_FLAG_EXEC</code>.</li>
 </ul>
 
 
