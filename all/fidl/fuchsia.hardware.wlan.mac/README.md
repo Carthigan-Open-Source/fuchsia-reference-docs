@@ -1023,12 +1023,12 @@ DDK assumes the number of attempts per packet will not exceed 255. (usually &lt;
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanmacInfo.mac_addr">
-            <td><code>mac_addr</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanmacInfo.sta_addr">
+            <td><code>sta_addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
-            <td><p>MAC address.</p>
+            <td><p>Station address.</p>
 
 </td>
             <td>No default</td>
