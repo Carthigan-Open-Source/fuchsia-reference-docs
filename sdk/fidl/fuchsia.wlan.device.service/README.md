@@ -664,7 +664,7 @@
         </tr><tr id="CreateIfaceRequest.mac_addr">
             <td><code>mac_addr</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[6]?</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
             <td>
 </td>
