@@ -287,8 +287,8 @@ alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>
             <td>
 </td>
             <td>No default</td>
-        </tr><tr id="CreateIfaceRequest.init_mac_addr">
-            <td><code>init_mac_addr</code></td>
+        </tr><tr id="CreateIfaceRequest.init_sta_addr">
+            <td><code>init_sta_addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>

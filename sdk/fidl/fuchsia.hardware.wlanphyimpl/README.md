@@ -198,21 +198,21 @@ but an interface is instantiated with a single role.</p>
 
 </td>
             <td>No default</td>
-        </tr><tr id="WlanphyImplCreateIfaceReq.has_init_mac_addr">
-            <td><code>has_init_mac_addr</code></td>
+        </tr><tr id="WlanphyImplCreateIfaceReq.has_init_sta_addr">
+            <td><code>has_init_sta_addr</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Whether this iface creation request come with an initial MAC address.</p>
+            <td><p>Whether this iface creation request come with an initial station address.</p>
 
 </td>
             <td>No default</td>
-        </tr><tr id="WlanphyImplCreateIfaceReq.init_mac_addr">
-            <td><code>init_mac_addr</code></td>
+        </tr><tr id="WlanphyImplCreateIfaceReq.init_sta_addr">
+            <td><code>init_sta_addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
             </td>
-            <td><p>The initial mac address set from configuration layer.</p>
+            <td><p>The initial station address set from configuration layer.</p>
 
 </td>
             <td>No default</td>
