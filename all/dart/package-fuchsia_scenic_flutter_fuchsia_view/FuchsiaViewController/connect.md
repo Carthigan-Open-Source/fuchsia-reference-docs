@@ -32,10 +32,11 @@ Future<void> connect({
   bool focusable = true,
   Rect viewOcclusionHint = Rect.zero,
 }) async {
-  if (_whenConnected.isCompleted) return;
+  if (_viewCreated) return;
+  _viewCreated = true; // Only allow this to be called once
 
   // Setup callbacks for receiving view events.
-  fuchsiaViewsService.register(viewId, (call) async {
+  FuchsiaViewsService.instance.register(viewId, (call) async {
     switch (call.method) {
       case 'View.viewConnected':
         _whenConnected.complete();
@@ -56,7 +57,7 @@ Future<void> connect({
   });
 
   // Now send a create message to the platform view.
-  return fuchsiaViewsService.createView(
+  return FuchsiaViewsService.instance.createView(
     viewId,
     hitTestable: hitTestable,
     focusable: focusable,

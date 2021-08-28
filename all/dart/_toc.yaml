@@ -2146,6 +2146,13 @@ toc:
 - heading: fuchsia_logger
 - title: logger
   path: /reference/dart/package-fuchsia_logger_logger/package-fuchsia_logger_logger-library.md
+  section:
+  - heading: Functions
+  - title: setupLogger
+    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
+  - heading: Top-level Properties
+  - title: log
+    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - heading: fuchsia_modular
 - title: agent
   path: /reference/dart/package-fuchsia_modular_agent/package-fuchsia_modular_agent-library.md
@@ -2208,13 +2215,6 @@ toc:
       path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/runtimeType.md
 - title: logger
   path: /reference/dart/package-fuchsia_modular_logger/package-fuchsia_modular_logger-library.md
-  section:
-  - heading: Functions
-  - title: setupLogger
-    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
-  - heading: Top-level Properties
-  - title: log
-    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - title: module
   path: /reference/dart/package-fuchsia_modular_module/package-fuchsia_modular_module-library.md
   section:
@@ -2421,8 +2421,6 @@ toc:
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/clearFocus.md
     - title: connect
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/connect.md
-    - title: disconnect
-      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/disconnect.md
     - title: dispatchPointerEvent
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/dispatchPointerEvent.md
     - title: dispose
@@ -2440,10 +2438,6 @@ toc:
     - heading: Properties
     - title: connected
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/connected.md
-    - title: focusState
-      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/focusState.md
-    - title: fuchsiaViewsService
-      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/fuchsiaViewsService.md
     - title: hashCode
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/hashCode.md
     - title: onPointerEvent

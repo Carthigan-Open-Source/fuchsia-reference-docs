@@ -33,7 +33,7 @@ Future<void> update({
   bool hitTestable = true,
   Rect viewOcclusionHint = Rect.zero,
 }) async {
-  return fuchsiaViewsService.updateView(
+  return FuchsiaViewsService.instance.updateView(
     viewId,
     hitTestable: hitTestable,
     focusable: focusable,

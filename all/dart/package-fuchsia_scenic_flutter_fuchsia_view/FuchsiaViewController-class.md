@@ -43,24 +43,6 @@ _read-only_
 
 
 
-##### [focusState](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/focusState.md) &#8594; [FocusState](../package-fuchsia_scenic_flutter_fuchsia_view/FocusState-class.md)
-
-
-
-Returns the <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FocusState-class.md">FocusState</a> used to communicated with the embedder.   
-_read-only_
-
-
-
-##### [fuchsiaViewsService](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/fuchsiaViewsService.md) &#8594; [FuchsiaViewsService](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService-class.md)
-
-
-
-Returns the <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService-class.md">FuchsiaViewsService</a> used to communicated with the embedder.   
-_read-only_
-
-
-
 ##### [hashCode](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/hashCode.md) &#8594; int
 
 
@@ -163,15 +145,6 @@ Connects to the platform view given it's <a href="../package-fuchsia_scenic_flut
 
 
 
-##### [disconnect](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/disconnect.md)() Future&lt;void>
-
-
-
-Disconnects the view from the <code>ViewHolderToken</code>. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/disconnect.md)  
-
-
-
-
 ##### [dispatchPointerEvent](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/dispatchPointerEvent.md)(dynamic event) Future&lt;void>
 
 
@@ -186,7 +159,7 @@ directly.
 
 
 
-Dispose the underlying platform view controller.   
+Dispose the underlying platform view controller. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/dispose.md)  
 
 
 
