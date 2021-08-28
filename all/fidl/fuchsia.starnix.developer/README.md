@@ -93,25 +93,25 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="ShellParams.stdin">
+    <tr id="ShellParams.standard_in">
             <td>1</td>
-            <td><code>stdin</code></td>
+            <td><code>standard_in</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
             </td>
             <td>
 </td>
-        </tr><tr id="ShellParams.stdout">
+        </tr><tr id="ShellParams.standard_out">
             <td>2</td>
-            <td><code>stdout</code></td>
+            <td><code>standard_out</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
             </td>
             <td>
 </td>
-        </tr><tr id="ShellParams.stderr">
+        </tr><tr id="ShellParams.standard_err">
             <td>3</td>
-            <td><code>stderr</code></td>
+            <td><code>standard_err</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
             </td>
