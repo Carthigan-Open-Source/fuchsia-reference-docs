@@ -46,7 +46,9 @@ typically on an element or its view.</p>
 <li>If a key in <code>annotations_to_set</code> already exists, the annotation value is updated</li>
 <li>If a key in <code>annotations_to_delete</code> does not exist, it is ignored</li>
 </ul>
-<p>Annotations with the same key cannot be set and deleted in the same operation.</p>
+<p>The same key cannot appear twice in a call to UpdateAnnotations().  In other words,
+to set two Annotations with matching keys is illegal, as is an attempt to set an
+Annotation and also delete it.</p>
 <p>If the operation results in an error, the annotations remain unchanged,
 and will not be partially updated.</p>
 <ul>
@@ -130,7 +132,9 @@ itself, which will cause <code>Controller</code> to close.</p>
 <li>If a key in <code>annotations_to_set</code> already exists, the annotation value is updated</li>
 <li>If a key in <code>annotations_to_delete</code> does not exist, it is ignored</li>
 </ul>
-<p>Annotations with the same key cannot be set and deleted in the same operation.</p>
+<p>The same key cannot appear twice in a call to UpdateAnnotations().  In other words,
+to set two Annotations with matching keys is illegal, as is an attempt to set an
+Annotation and also delete it.</p>
 <p>If the operation results in an error, the annotations remain unchanged,
 and will not be partially updated.</p>
 <ul>
@@ -407,7 +411,7 @@ and validate annotation entries based on their own conventions.</p>
 </table>
 
 ### AnnotationController_GetAnnotations_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AnnotationController_GetAnnotations_Response data-text="AnnotationController_GetAnnotations_Response"}
-*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=97)*
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=99)*
 
 
 
@@ -425,7 +429,7 @@ and validate annotation entries based on their own conventions.</p>
 </table>
 
 ### AnnotationController_UpdateAnnotations_Response  {#AnnotationController_UpdateAnnotations_Response data-text="AnnotationController_UpdateAnnotations_Response"}
-*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=92)*
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=94)*
 
 
 
@@ -494,7 +498,7 @@ within <code>namespace</code>.</p>
 ### GetAnnotationsError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#GetAnnotationsError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=113)*
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=115)*
 
 <p>An error returned from <code>ElementController/GetAnnotations</code>.</p>
 
@@ -554,7 +558,7 @@ Type: <code>uint32</code>
 ### UpdateAnnotationsError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#UpdateAnnotationsError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=103)*
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=105)*
 
 <p>An error returned from <code>AnnotationController/UpdateAnnotations</code></p>
 
@@ -673,7 +677,7 @@ an annotation, the presenter can expect that annotation to be passed back in
 ## **UNIONS**
 
 ### AnnotationController_GetAnnotations_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AnnotationController_GetAnnotations_Result data-text="AnnotationController_GetAnnotations_Result"}
-*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=97)*
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=99)*
 
 
 
@@ -695,7 +699,7 @@ an annotation, the presenter can expect that annotation to be passed back in
         </tr></table>
 
 ### AnnotationController_UpdateAnnotations_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AnnotationController_UpdateAnnotations_Result data-text="AnnotationController_UpdateAnnotations_Result"}
-*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=92)*
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=94)*
 
 
 
