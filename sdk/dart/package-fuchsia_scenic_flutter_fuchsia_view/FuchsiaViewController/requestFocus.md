@@ -27,7 +27,7 @@ this connection.</p>
 
 ```dart
 Future<void> requestFocus(int viewRef) async {
-  return focusState.requestFocus(viewRef);
+  return FocusState.instance.requestFocus(viewRef);
 }
 ```
 

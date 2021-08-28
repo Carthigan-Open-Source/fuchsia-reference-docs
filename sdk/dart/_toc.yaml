@@ -2421,8 +2421,6 @@ toc:
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/clearFocus.md
     - title: connect
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/connect.md
-    - title: disconnect
-      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/disconnect.md
     - title: dispatchPointerEvent
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/dispatchPointerEvent.md
     - title: dispose
@@ -2440,10 +2438,6 @@ toc:
     - heading: Properties
     - title: connected
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/connected.md
-    - title: focusState
-      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/focusState.md
-    - title: fuchsiaViewsService
-      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/fuchsiaViewsService.md
     - title: hashCode
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/hashCode.md
     - title: onPointerEvent
