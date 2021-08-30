@@ -247,13 +247,252 @@ a dependent of this power domain.</p>
             </td>
         </tr></table>
 
+## Source {#Source}
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=60)*
+
+
+
+### GetBatteryInfo {#Source.GetBatteryInfo}
+
+<p>Get battery info. Only supported if type == PowerType::BATTERY.</p>
+
+
+#### Request {#Source.GetBatteryInfo_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Source.GetBatteryInfo_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#BatteryInfo'>BatteryInfo</a></code>
+            </td>
+        </tr></table>
+
+### GetPowerInfo {#Source.GetPowerInfo}
+
+<p>Get device info.</p>
+
+
+#### Request {#Source.GetPowerInfo_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Source.GetPowerInfo_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#SourceInfo'>SourceInfo</a></code>
+            </td>
+        </tr></table>
+
+### GetStateChangeEvent {#Source.GetStateChangeEvent}
+
+<p>Get an event to receive state change notifications on. ZX_USER_SIGNAL_0 is
+asserted when power_info_t.state is changed. It is deasserted when the
+state is read via <code>GetPowerInfo</code>.</p>
+
+
+#### Request {#Source.GetStateChangeEvent_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Source.GetStateChangeEvent_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>handle</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
+### BatteryInfo  {#BatteryInfo data-text="BatteryInfo"}
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=31)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BatteryInfo.unit">
+            <td><code>unit</code></td>
+            <td>
+                <code><a class='link' href='#BatteryUnit'>BatteryUnit</a></code>
+            </td>
+            <td><p>capacity unit. all voltage fields are in millivolts</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="BatteryInfo.design_capacity">
+            <td><code>design_capacity</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>nominal capacity of a new battery</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="BatteryInfo.last_full_capacity">
+            <td><code>last_full_capacity</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>predicted battery capacity when fully charged</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="BatteryInfo.design_voltage">
+            <td><code>design_voltage</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>nominal voltage of a new battery</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="BatteryInfo.capacity_warning">
+            <td><code>capacity_warning</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>capacity when the device will generate a warning notification</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="BatteryInfo.capacity_low">
+            <td><code>capacity_low</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>capacity when the device will generate a low battery notification</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="BatteryInfo.capacity_granularity_low_warning">
+            <td><code>capacity_granularity_low_warning</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>the smallest increment the battery is capable of measuring between the
+low and warning capacities</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="BatteryInfo.capacity_granularity_warning_full">
+            <td><code>capacity_granularity_warning_full</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>the smallest increment the battery is capable of measuring between the low
+and warning capacities</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="BatteryInfo.present_rate">
+            <td><code>present_rate</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td><p>below fields are in units specified the <code>unit</code> field.
+charging/discharging rate in the capacity unit. positive is charging,
+negative is discharging</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="BatteryInfo.remaining_capacity">
+            <td><code>remaining_capacity</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="BatteryInfo.present_voltage">
+            <td><code>present_voltage</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SourceInfo  {#SourceInfo data-text="SourceInfo"}
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=18)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SourceInfo.type">
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#PowerType'>PowerType</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="SourceInfo.state">
+            <td><code>state</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**
+
+### BatteryUnit [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BatteryUnit}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=23)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BatteryUnit.MW">
+            <td><code>MW</code></td>
+            <td><code>0</code></td>
+            <td><p>Milliwatts</p>
+
+</td>
+        </tr><tr id="BatteryUnit.MA">
+            <td><code>MA</code></td>
+            <td><code>1</code></td>
+            <td><p>Milliamps</p>
+
+</td>
+        </tr></table>
 
 ### PowerDomainStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PowerDomainStatus}
 Type: <code>uint8</code>
@@ -276,6 +515,26 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
+### PowerType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PowerType}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=7)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PowerType.AC">
+            <td><code>AC</code></td>
+            <td><code>0</code></td>
+            <td>
+</td>
+        </tr><tr id="PowerType.BATTERY">
+            <td><code>BATTERY</code></td>
+            <td><code>1</code></td>
+            <td>
+</td>
+        </tr></table>
 
 
 
@@ -283,6 +542,49 @@ Type: <code>uint8</code>
 
 
 
+
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="POWER_STATE_CHARGING">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=14">POWER_STATE_CHARGING</a></td>
+            <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td>
+</td>
+        </tr>
+    <tr id="POWER_STATE_CRITICAL">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=15">POWER_STATE_CRITICAL</a></td>
+            <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td>
+</td>
+        </tr>
+    <tr id="POWER_STATE_DISCHARGING">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=13">POWER_STATE_DISCHARGING</a></td>
+            <td>
+                    <code>2</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td>
+</td>
+        </tr>
+    <tr id="POWER_STATE_ONLINE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power/power.fidl;l=12">POWER_STATE_ONLINE</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td>
+</td>
+        </tr>
+    
+</table>
 
 
 
