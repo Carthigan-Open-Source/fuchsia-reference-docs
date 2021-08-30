@@ -1294,7 +1294,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.pkg/local_mirror.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/local_mirror.fidl;l=51)*
 
-<p>Error type for <a class='link' href='#LocalMirror.GetBlob'>LocalMirror.GetBlob</a>.</p>
+<p>Error type for <a class='link' href='../fuchsia.pkg/'>fuchsia.pkg</a>/<a class='link' href='../fuchsia.pkg/#LocalMirror.GetBlob'>LocalMirror.GetBlob</a>.</p>
 
 
 
@@ -1313,7 +1313,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.pkg/local_mirror.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/local_mirror.fidl;l=44)*
 
-<p>Error type for <a class='link' href='#LocalMirror.GetMetadata'>LocalMirror.GetMetadata</a>.</p>
+<p>Error type for <a class='link' href='../fuchsia.pkg/'>fuchsia.pkg</a>/<a class='link' href='../fuchsia.pkg/#LocalMirror.GetMetadata'>LocalMirror.GetMetadata</a>.</p>
 
 
 

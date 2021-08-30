@@ -125,9 +125,9 @@ given <code>id</code>.</p>
 <p>Put the system into the &quot;General Discoverable&quot; mode on the BR/EDR transport. The active
 host will respond to general inquiry (by regularly entering the inquiry scan mode).</p>
 <ul>
-<li>request <code>token</code> <a class='link' href='#ProcedureToken'>ProcedureToken</a> that will remain valid while a
+<li>request <code>token</code> <a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#ProcedureToken'>ProcedureToken</a> that will remain valid while a
 discoverable mode session is active. NOTE: The system may remain discoverable until all
-<a class='link' href='#Access'>Access</a> clients drop their tokens.</li>
+<a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Access'>Access</a> clients drop their tokens.</li>
 </ul>
 <ul>
 <li>error Reports Error.FAILED if inquiry mode cannot be entered.</li>
@@ -287,11 +287,11 @@ previously assigned for this Access instance.</p>
 
 <p>Start a general discovery procedure. All general discoverable BR/EDR, LE,
 and BR/EDR/LE devices will appear in the peer list, which can be observed by calling
-<a class='link' href='#Access.WatchPeers'>Access.WatchPeers</a>.</p>
+<a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Access.WatchPeers'>Access.WatchPeers</a>.</p>
 <ul>
-<li>request <code>token</code> <a class='link' href='#ProcedureToken'>ProcedureToken</a> that will remain valid while
+<li>request <code>token</code> <a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#ProcedureToken'>ProcedureToken</a> that will remain valid while
 discovery is in progress. NOTE: The radio will continue performing discovery until all
-<a class='link' href='#Access'>Access</a> drop their tokens.</li>
+<a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Access'>Access</a> drop their tokens.</li>
 </ul>
 <ul>
 <li>error Reports Error.FAILED if discovery on either transport cannot be initiated.</li>

@@ -63,7 +63,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl;l=10)*
 
 <p>Represents error statuses returned by
-<a class='link' href='#DeprecatedConfigurator.SuggestAccessPointMacAddress'>DeprecatedConfigurator.SuggestAccessPointMacAddress</a></p>
+<a class='link' href='../fuchsia.wlan.product.deprecatedconfiguration/'>fuchsia.wlan.product.deprecatedconfiguration</a>/<a class='link' href='../fuchsia.wlan.product.deprecatedconfiguration/#DeprecatedConfigurator.SuggestAccessPointMacAddress'>DeprecatedConfigurator.SuggestAccessPointMacAddress</a></p>
 
 
 

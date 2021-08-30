@@ -244,7 +244,7 @@ running in stateful mode. If only configuration parameters are requested
 (no addresses), the client runs in stateless mode, as described in
 <a href="https://tools.ietf.org/html/rfc8415#section-6.1">RFC 8415, Section 6.1</a>.</p>
 <p>If the configuration does not request any information (neither addresses
-nor other configuration information), the <a class='link' href='#Client'>Client</a>
+nor other configuration information), the <a class='link' href='../fuchsia.net.dhcpv6/'>fuchsia.net.dhcpv6</a>/<a class='link' href='../fuchsia.net.dhcpv6/#Client'>Client</a>
 creation will fail.</p>
 
 
@@ -306,7 +306,7 @@ configuration information will be requested).</p>
 
 *Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=89)*
 
-<p>Parameters for calling <a class='link' href='#ClientProvider.NewClient'>ClientProvider.NewClient</a>.</p>
+<p>Parameters for calling <a class='link' href='../fuchsia.net.dhcpv6/'>fuchsia.net.dhcpv6</a>/<a class='link' href='../fuchsia.net.dhcpv6/#ClientProvider.NewClient'>ClientProvider.NewClient</a>.</p>
 
 
 
@@ -348,7 +348,7 @@ ID).</li>
             <td>
                 <code><a class='link' href='#ClientConfig'>ClientConfig</a></code>
             </td>
-            <td><p>The <a class='link' href='#ClientConfig'>ClientConfig</a> the client starts with.</p>
+            <td><p>The <a class='link' href='../fuchsia.net.dhcpv6/'>fuchsia.net.dhcpv6</a>/<a class='link' href='../fuchsia.net.dhcpv6/#ClientConfig'>ClientConfig</a> the client starts with.</p>
 <p>Client creation will fail if <code>config</code> is not requesting any
 information, or if it contains invalid fields.</p>
 <p>Required.</p>

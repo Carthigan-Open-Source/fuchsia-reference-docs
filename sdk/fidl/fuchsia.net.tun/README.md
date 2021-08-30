@@ -154,13 +154,13 @@ valid.</li>
 ### ReadFrame {#Device.ReadFrame}
 
 <p>Gets the next frame from the device (data coming from host-end).</p>
-<p>If the device was created with the <a class='link' href='#DeviceConfig.blocking'>DeviceConfig.blocking</a> option set to
+<p>If the device was created with the <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#DeviceConfig.blocking'>DeviceConfig.blocking</a> option set to
 <code>true</code>, calls to <code>ReadFrame</code> block until there is a frame available to be read.</p>
 <ul>
 <li>response <code>frame</code> outbound frame data and metadata.</li>
 </ul>
 <ul>
-<li>error <code>ZX_ERR_NO_RESOURCES</code> if more than <a class='link' href='#MAX_PENDING_OPERATIONS'>MAX_PENDING_OPERATIONS</a> calls
+<li>error <code>ZX_ERR_NO_RESOURCES</code> if more than <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#MAX_PENDING_OPERATIONS'>MAX_PENDING_OPERATIONS</a> calls
 to <code>ReadFrame</code> are pending.</li>
 <li>error <code>ZX_ERR_SHOULD_WAIT</code> if <code>blocking</code> is set to <code>false</code> and there are no frames to be
 read.</li>
@@ -184,7 +184,7 @@ read.</li>
 ### WriteFrame {#Device.WriteFrame}
 
 <p>Writes a frame to the device (data coming from network-end).</p>
-<p>If the device was created with the <a class='link' href='#DeviceConfig.blocking'>DeviceConfig.blocking</a> option set to
+<p>If the device was created with the <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#DeviceConfig.blocking'>DeviceConfig.blocking</a> option set to
 <code>true</code>, calls to <code>WriteFrame</code> block until there is one buffer available to fulfill the
 request.</p>
 <ul>
@@ -195,7 +195,7 @@ request.</p>
 <li>error <code>ZX_ERR_INVALID_ARGS</code> if <code>frame</code> is invalid.</li>
 <li>error <code>ZX_ERR_BAD_STATE</code> if the device is offline.</li>
 <li>error <code>ZX_ERR_BAD_STATE</code> if the device is offline.</li>
-<li>error <code>ZX_ERR_NO_RESOURCES</code> if more than <a class='link' href='#MAX_PENDING_OPERATIONS'>MAX_PENDING_OPERATIONS</a> calls
+<li>error <code>ZX_ERR_NO_RESOURCES</code> if more than <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#MAX_PENDING_OPERATIONS'>MAX_PENDING_OPERATIONS</a> calls
 to <code>WriteFrame</code> are pending.</li>
 <li>error <code>ZX_ERR_SHOULD_WAIT</code> if <code>blocking</code> is set to <code>false</code> and there are no buffers
 available to fulfill the request.</li>
@@ -318,7 +318,7 @@ is alive iff both ends of the protocol are open. That is:</p>
 
 ### RemovePort {#DevicePair.RemovePort}
 
-<p>Removes a logical port created by <a class='link' href='#DevicePair.AddPort'>DevicePair.AddPort</a>.</p>
+<p>Removes a logical port created by <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#DevicePair.AddPort'>DevicePair.AddPort</a>.</p>
 <ul>
 <li>request <code>id</code> identifier of the port to remove.</li>
 </ul>
@@ -351,7 +351,7 @@ is alive iff both ends of the protocol are open. That is:</p>
 ## Port {#Port}
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=231)*
 
-<p>A logical port attached to a <a class='link' href='#Device'>Device</a>.</p>
+<p>A logical port attached to a <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device'>Device</a>.</p>
 <p>This protocol encodes the underlying object's lifetime in both directions; the underlying object
 is alive iff both ends of the protocol are open. That is:</p>
 <ul>
@@ -632,7 +632,7 @@ frames.</p>
 
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=118)*
 
-<p>Configuration used to create a <a class='link' href='#Device'>Device</a>.</p>
+<p>Configuration used to create a <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device'>Device</a>.</p>
 
 
 
@@ -654,7 +654,7 @@ frames.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If <code>true</code>, <a class='link' href='#Device.WriteFrame'>Device.WriteFrame</a> and <a class='link' href='#Device.ReadFrame'>Device.ReadFrame</a>
+            <td><p>If <code>true</code>, <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device.WriteFrame'>Device.WriteFrame</a> and <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device.ReadFrame'>Device.ReadFrame</a>
 blocks returning until the corresponding buffers are available to complete the call.</p>
 <p>It not set, interpreted as <code>false</code>.</p>
 
@@ -666,7 +666,7 @@ blocks returning until the corresponding buffers are available to complete the c
 
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=131)*
 
-<p>Configuration used to create a <a class='link' href='#DevicePair'>DevicePair</a>.</p>
+<p>Configuration used to create a <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#DevicePair'>DevicePair</a>.</p>
 
 
 
@@ -711,7 +711,7 @@ available to copy them to.</p>
 
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=84)*
 
-<p>Logical port configuration for <a class='link' href='#DevicePair'>DevicePair</a> ports.</p>
+<p>Logical port configuration for <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#DevicePair'>DevicePair</a> ports.</p>
 
 
 
@@ -756,7 +756,7 @@ through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
 
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=67)*
 
-<p>Logical port configuration for <a class='link' href='#Device'>Device</a> ports.</p>
+<p>Logical port configuration for <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device'>Device</a> ports.</p>
 
 
 
@@ -800,9 +800,9 @@ through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
 
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=203)*
 
-<p>A frame written to or read from a <a class='link' href='#Device'>Device</a>.</p>
-<p>Required fields must always be provided to <a class='link' href='#Port.WriteFrame'>Port.WriteFrame</a> and are always
-present when returned by <a class='link' href='#Port.ReadFrame'>Port.ReadFrame</a>.</p>
+<p>A frame written to or read from a <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device'>Device</a>.</p>
+<p>Required fields must always be provided to <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Port.WriteFrame'>Port.WriteFrame</a> and are always
+present when returned by <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Port.ReadFrame'>Port.ReadFrame</a>.</p>
 
 
 
@@ -893,7 +893,7 @@ structures upon creation of the port.</p>
 <p>State associated with Mac Address filtering.</p>
 <p>Devices never perform any MAC address filtering, but they implement the
 <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a> interface and store the values to be retrieved
-through the <a class='link' href='#InternalState'>InternalState</a> structure.</p>
+through the <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#InternalState'>InternalState</a> structure.</p>
 
 
 
@@ -1022,7 +1022,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=23)*
 
-<p>Signals set in the <code>eventpair</code> returned by <a class='link' href='#Device.GetSignals'>Device.GetSignals</a>.</p>
+<p>Signals set in the <code>eventpair</code> returned by <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device.GetSignals'>Device.GetSignals</a>.</p>
 
 
 
@@ -1031,14 +1031,14 @@ Type: <code>uint32</code>
             <td>WRITABLE</td>
             <td>16777216</td>
             <td><p>Indicates that write buffers are available to be used through
-<a class='link' href='#Device.WriteFrame'>Device.WriteFrame</a>.</p>
+<a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device.WriteFrame'>Device.WriteFrame</a>.</p>
 
 </td>
         </tr><tr id="Signals.READABLE">
             <td>READABLE</td>
             <td>33554432</td>
             <td><p>Indicates that read buffers are available to be used through
-<a class='link' href='#Device.ReadFrame'>Device.ReadFrame</a>.</p>
+<a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device.ReadFrame'>Device.ReadFrame</a>.</p>
 
 </td>
         </tr></table>
@@ -1074,8 +1074,8 @@ Type: <code>uint32</code>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>Maximum number of pending <a class='link' href='#Device.WriteFrame'>Device.WriteFrame</a> or
-<a class='link' href='#Device.ReadFrame'>Device.ReadFrame</a> that are allowed.</p>
+            <td><p>Maximum number of pending <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device.WriteFrame'>Device.WriteFrame</a> or
+<a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device.ReadFrame'>Device.ReadFrame</a> that are allowed.</p>
 
 </td>
         </tr>

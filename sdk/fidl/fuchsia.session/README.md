@@ -876,7 +876,7 @@ an annotation, the presenter can expect that annotation to be passed back in
 ### Value [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Value data-text="Value"}
 *Defined in [fuchsia.session/annotation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/annotation.fidl;l=11)*
 
-<p>The value of an <a class='link' href='#Annotation'>Annotation</a>.</p>
+<p>The value of an <a class='link' href='../fuchsia.session/'>fuchsia.session</a>/<a class='link' href='../fuchsia.session/#Annotation'>Annotation</a>.</p>
 <p>The actual field used depends on the type of annotation.</p>
 
 

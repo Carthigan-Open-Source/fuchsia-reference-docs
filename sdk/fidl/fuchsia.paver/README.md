@@ -161,7 +161,7 @@ for booting purposes. Should only be called after <code>KERNEL</code> as well as
 
 ### SetConfigurationHealthy {#BootManager.SetConfigurationHealthy}
 
-<p>Updates persistent metadata to mark a <a class='link' href='#Configuration'>Configuration</a>
+<p>Updates persistent metadata to mark a <a class='link' href='../fuchsia.paver/'>fuchsia.paver</a>/<a class='link' href='../fuchsia.paver/#Configuration'>Configuration</a>
 as successful.</p>
 <p>This function is typically used by the OS update system after having
 confirmed that the configuration works as intended and the &quot;rollback to
@@ -172,7 +172,7 @@ successful at one point, it may no longer be. This function adds a
 success mark to the given configuration but also removes any success
 mark on the other.</p>
 <p>If <code>configuration</code> is unbootable or is
-<a class='link' href='#Configuration.RECOVERY'>Configuration.RECOVERY</a>, <code>response</code> will be
+<a class='link' href='../fuchsia.paver/'>fuchsia.paver</a>/<a class='link' href='../fuchsia.paver/#Configuration.RECOVERY'>Configuration.RECOVERY</a>, <code>response</code> will be
 <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <ul>
 <li>request <code>configuration</code> the <code>Configuration</code> to mark as healthy. Must

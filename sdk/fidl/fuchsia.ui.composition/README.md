@@ -409,7 +409,7 @@ one present credit.</p>
 <p>When the commands flushed by <a class='link' href='#Present'>Present</a> make it to display, an <a class='link' href='#OnFramePresented'>OnFramePresented</a> event
 is fired. This event includes information pertaining to all <a class='link' href='#Present'>Present</a>s that had content
 that were part of that frame.</p>
-<p>See <a class='link' href='#PresentArgs'>PresentArgs</a> documentation above for more detailed information
+<p>See <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#PresentArgs'>PresentArgs</a> documentation above for more detailed information
 on what arguments are passed in and their role.</p>
 
 
@@ -1155,7 +1155,7 @@ Type: <code>uint32</code>
             <td><code>0</code></td>
             <td><p>DEFAULT means that the specified buffer collection will be used for
 Flatland and gfx image creation.</p>
-<p>See <a class='link' href='#Flatland.CreateImage'>Flatland.CreateImage</a> for more.</p>
+<p>See <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.CreateImage'>Flatland.CreateImage</a> for more.</p>
 
 </td>
         </tr><tr id="RegisterBufferCollectionUsage.SCREENSHOT">
@@ -1423,11 +1423,11 @@ fields below are REQUIRED.</p>
                 <code><a class='link' href='#BufferCollectionExportToken'>BufferCollectionExportToken</a></code>
             </td>
             <td><p>Clients can send <a class='link' href='#export_token'>export_token</a> to register buffer collections with Allocator to be used
-later in <a class='link' href='#Flatland'>Flatland</a> instances or other Scenic APIs, such as
+later in <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland'>Flatland</a> instances or other Scenic APIs, such as
 Screenshot.</p>
 <p>For example, by passing a <a class='link' href='#BufferCollectionImportToken'>BufferCollectionImportToken</a> containing the matching peer of
 <a class='link' href='#BufferCollectionExportToken'>BufferCollectionExportToken</a>, they can create image resources via
-<a class='link' href='#Flatland.CreateImage'>Flatland.CreateImage</a>.</p>
+<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.CreateImage'>Flatland.CreateImage</a>.</p>
 <p>Clients should wait for the response before using <code>import_token</code>.</p>
 <p>This field is REQUIRED.</p>
 

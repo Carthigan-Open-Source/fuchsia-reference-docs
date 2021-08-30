@@ -64,7 +64,7 @@ files and directories.</p>
 interested in.</li>
 </ul>
 <ul>
-<li><code>info</code> see <a class='link' href='#FilesystemInfo'>FilesystemInfo</a> for details on the fields.</li>
+<li><code>info</code> see <a class='link' href='../fuchsia.fs/'>fuchsia.fs</a>/<a class='link' href='../fuchsia.fs/#FilesystemInfo'>FilesystemInfo</a> for details on the fields.</li>
 </ul>
 
 

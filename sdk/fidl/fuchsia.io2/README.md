@@ -74,7 +74,7 @@ to acquire the given type of lock.</li>
 
 <p>A node for interacting with the kernel debug log.
 It may be manipulated via the debuglog object returned from
-the <code>DebuglogInfo</code> member in <a class='link' href='#Representation'>Representation</a>.</p>
+the <code>DebuglogInfo</code> member in <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Representation'>Representation</a>.</p>
 
 
 ### Close {#Debuglog.Close}
@@ -101,7 +101,7 @@ to calling <code>Close</code> without monitoring the status epitaph.</p>
 interested in.</li>
 </ul>
 <ul>
-<li><code>info</code> see <a class='link' href='#ConnectionInfo'>ConnectionInfo</a> for details on the fields.</li>
+<li><code>info</code> see <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionInfo'>ConnectionInfo</a> for details on the fields.</li>
 </ul>
 <p>When all known bits in <code>query</code> are set, the return value matches
 the one from <a class='link' href='#OnConnectionInfo'>OnConnectionInfo</a>, as if the caller requested that event
@@ -196,7 +196,7 @@ the connection, hence carries the rights information on this connection.</p>
 <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlags.GET_CONNECTION_INFO</a>. This event will be the
 first message from the server, and is sent exactly once.</p>
 <ul>
-<li><code>info</code> See <a class='link' href='#ConnectionInfo'>ConnectionInfo</a> for details on the fields.
+<li><code>info</code> See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionInfo'>ConnectionInfo</a> for details on the fields.
 All members should be present.</li>
 </ul>
 <p>Different from <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#OnOpen'>OnOpen</a>, an error during open/reopen is
@@ -221,7 +221,7 @@ always manifested as an epitaph.</p>
 <ul>
 <li><code>options</code> options applicable to both <code>Open</code> and <code>Reopen</code>,
 including negotiating protocol and restricting rights.
-See <a class='link' href='#ConnectionOptions'>ConnectionOptions</a>.</li>
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionOptions'>ConnectionOptions</a>.</li>
 <li><code>object_request</code> is the server end of a channel created for the new
 connection. The caller may proceed to send messages on the
 corresponding client end right away.</li>
@@ -306,7 +306,7 @@ the intent to update the corresponding attribute.</li>
 ## Directory {#Directory}
 *Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=9)*
 
-<p>A <a class='link' href='#Node'>Node</a> that is capable of containing other nodes.</p>
+<p>A <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Node'>Node</a> that is capable of containing other nodes.</p>
 
 
 ### AddInotifyFilter {#Directory.AddInotifyFilter}
@@ -401,7 +401,7 @@ to calling <code>Close</code> without monitoring the status epitaph.</p>
 interested in.</li>
 </ul>
 <ul>
-<li><code>info</code> see <a class='link' href='#ConnectionInfo'>ConnectionInfo</a> for details on the fields.</li>
+<li><code>info</code> see <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionInfo'>ConnectionInfo</a> for details on the fields.</li>
 </ul>
 <p>When all known bits in <code>query</code> are set, the return value matches
 the one from <a class='link' href='#OnConnectionInfo'>OnConnectionInfo</a>, as if the caller requested that event
@@ -521,7 +521,7 @@ the connection, hence carries the rights information on this connection.</p>
 in a directory represented by <code>dst_parent_token</code>.</p>
 <p>Directories cannot be linked, to prevent reference cycles.</p>
 <p><code>src</code> and <code>dst</code> must be valid node names.
-See <a class='link' href='#Name'>Name</a> for what constitutes a valid name.</p>
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Name'>Name</a> for what constitutes a valid name.</p>
 <p>This method requires the following rights on both the current
 connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <ul>
@@ -577,7 +577,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlags.GET_CONNECTION_INFO</a>. This event will be the
 first message from the server, and is sent exactly once.</p>
 <ul>
-<li><code>info</code> See <a class='link' href='#ConnectionInfo'>ConnectionInfo</a> for details on the fields.
+<li><code>info</code> See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionInfo'>ConnectionInfo</a> for details on the fields.
 All members should be present.</li>
 </ul>
 <p>Different from <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#OnOpen'>OnOpen</a>, an error during open/reopen is
@@ -604,13 +604,13 @@ always manifested as an epitaph.</p>
 If <code>path</code> contains multiple segments, then the directory is traversed,
 one segment at a time, relative to the directory represented by this
 connection.
-See <a class='link' href='#Path'>Path</a> for what constitutes a valid path.
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Path'>Path</a> for what constitutes a valid path.
 To open another connection to the current directory, use
-<a class='link' href='#Node.Reopen'>Node.Reopen</a> instead.</li>
+<a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Node.Reopen'>Node.Reopen</a> instead.</li>
 <li><code>mode</code> controls whether to open existing/create new etc.</li>
 <li><code>options</code> additional options applicable to both <code>Open</code> and <code>Reopen</code>,
 including negotiating protocol and restricting rights.
-See <a class='link' href='#ConnectionOptions'>ConnectionOptions</a>.</li>
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionOptions'>ConnectionOptions</a>.</li>
 <li><code>object_request</code> is the server end of a channel created for the new
 connection. The caller may proceed to send messages on the
 corresponding client end right away.</li>
@@ -660,7 +660,7 @@ what is allowed.</li>
 <p>Renames a node named <code>src</code> to the name <code>dst</code>, in a directory represented
 by <code>dst_parent_token</code>.</p>
 <p><code>src</code> and <code>dst</code> must be valid node names.
-See <a class='link' href='#Name'>Name</a> for what constitutes a valid name.</p>
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Name'>Name</a> for what constitutes a valid name.</p>
 <p>This method requires the following rights on both the current
 connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <ul>
@@ -713,7 +713,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <ul>
 <li><code>options</code> options applicable to both <code>Open</code> and <code>Reopen</code>,
 including negotiating protocol and restricting rights.
-See <a class='link' href='#ConnectionOptions'>ConnectionOptions</a>.</li>
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionOptions'>ConnectionOptions</a>.</li>
 <li><code>object_request</code> is the server end of a channel created for the new
 connection. The caller may proceed to send messages on the
 corresponding client end right away.</li>
@@ -942,7 +942,7 @@ in the <a class='link' href='#Directory.Enumerate'>Directory.Enumerate</a> call.
 
 <p>DirectoryWatcher transmits messages from a filesystem server about
 events happening in the filesystem. Clients can register new watchers
-using the <a class='link' href='#Directory.Watch'>Directory.Watch</a> method, where they can
+using the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Directory.Watch'>Directory.Watch</a> method, where they can
 filter which events they want to receive notifications for.</p>
 
 
@@ -979,7 +979,7 @@ with a <code>ZX_ERR_PEER_CLOSED</code> epitaph.</p>
 ## File {#File}
 *Defined in [fuchsia.io2/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/file.fidl;l=20)*
 
-<p>A <a class='link' href='#Node'>Node</a> which contains a sequence of bytes of definite
+<p>A <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Node'>Node</a> which contains a sequence of bytes of definite
 length.</p>
 
 
@@ -1053,7 +1053,7 @@ to calling <code>Close</code> without monitoring the status epitaph.</p>
 interested in.</li>
 </ul>
 <ul>
-<li><code>info</code> see <a class='link' href='#ConnectionInfo'>ConnectionInfo</a> for details on the fields.</li>
+<li><code>info</code> see <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionInfo'>ConnectionInfo</a> for details on the fields.</li>
 </ul>
 <p>When all known bits in <code>query</code> are set, the return value matches
 the one from <a class='link' href='#OnConnectionInfo'>OnConnectionInfo</a>, as if the caller requested that event
@@ -1190,7 +1190,7 @@ the connection, hence carries the rights information on this connection.</p>
 <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlags.GET_CONNECTION_INFO</a>. This event will be the
 first message from the server, and is sent exactly once.</p>
 <ul>
-<li><code>info</code> See <a class='link' href='#ConnectionInfo'>ConnectionInfo</a> for details on the fields.
+<li><code>info</code> See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionInfo'>ConnectionInfo</a> for details on the fields.
 All members should be present.</li>
 </ul>
 <p>Different from <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#OnOpen'>OnOpen</a>, an error during open/reopen is
@@ -1301,7 +1301,7 @@ read access without actually reading anything, and return an empty
 <ul>
 <li><code>options</code> options applicable to both <code>Open</code> and <code>Reopen</code>,
 including negotiating protocol and restricting rights.
-See <a class='link' href='#ConnectionOptions'>ConnectionOptions</a>.</li>
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionOptions'>ConnectionOptions</a>.</li>
 <li><code>object_request</code> is the server end of a channel created for the new
 connection. The caller may proceed to send messages on the
 corresponding client end right away.</li>
@@ -1569,7 +1569,7 @@ directory.</p>
 <p>A file-like node backed by a VMO.
 No memory-specific methods are provided by this protocol.
 The client should access it via the the <a class='link' href='#MemoryInfo.buffer'>MemoryInfo.buffer</a> object in
-<a class='link' href='#Representation'>Representation</a>.</p>
+<a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Representation'>Representation</a>.</p>
 
 
 ### Close {#Memory.Close}
@@ -1596,7 +1596,7 @@ to calling <code>Close</code> without monitoring the status epitaph.</p>
 interested in.</li>
 </ul>
 <ul>
-<li><code>info</code> see <a class='link' href='#ConnectionInfo'>ConnectionInfo</a> for details on the fields.</li>
+<li><code>info</code> see <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionInfo'>ConnectionInfo</a> for details on the fields.</li>
 </ul>
 <p>When all known bits in <code>query</code> are set, the return value matches
 the one from <a class='link' href='#OnConnectionInfo'>OnConnectionInfo</a>, as if the caller requested that event
@@ -1691,7 +1691,7 @@ the connection, hence carries the rights information on this connection.</p>
 <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlags.GET_CONNECTION_INFO</a>. This event will be the
 first message from the server, and is sent exactly once.</p>
 <ul>
-<li><code>info</code> See <a class='link' href='#ConnectionInfo'>ConnectionInfo</a> for details on the fields.
+<li><code>info</code> See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionInfo'>ConnectionInfo</a> for details on the fields.
 All members should be present.</li>
 </ul>
 <p>Different from <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#OnOpen'>OnOpen</a>, an error during open/reopen is
@@ -1716,7 +1716,7 @@ always manifested as an epitaph.</p>
 <ul>
 <li><code>options</code> options applicable to both <code>Open</code> and <code>Reopen</code>,
 including negotiating protocol and restricting rights.
-See <a class='link' href='#ConnectionOptions'>ConnectionOptions</a>.</li>
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionOptions'>ConnectionOptions</a>.</li>
 <li><code>object_request</code> is the server end of a channel created for the new
 connection. The caller may proceed to send messages on the
 corresponding client end right away.</li>
@@ -1829,7 +1829,7 @@ to calling <code>Close</code> without monitoring the status epitaph.</p>
 interested in.</li>
 </ul>
 <ul>
-<li><code>info</code> see <a class='link' href='#ConnectionInfo'>ConnectionInfo</a> for details on the fields.</li>
+<li><code>info</code> see <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionInfo'>ConnectionInfo</a> for details on the fields.</li>
 </ul>
 <p>When all known bits in <code>query</code> are set, the return value matches
 the one from <a class='link' href='#OnConnectionInfo'>OnConnectionInfo</a>, as if the caller requested that event
@@ -1924,7 +1924,7 @@ the connection, hence carries the rights information on this connection.</p>
 <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlags.GET_CONNECTION_INFO</a>. This event will be the
 first message from the server, and is sent exactly once.</p>
 <ul>
-<li><code>info</code> See <a class='link' href='#ConnectionInfo'>ConnectionInfo</a> for details on the fields.
+<li><code>info</code> See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionInfo'>ConnectionInfo</a> for details on the fields.
 All members should be present.</li>
 </ul>
 <p>Different from <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#OnOpen'>OnOpen</a>, an error during open/reopen is
@@ -1949,7 +1949,7 @@ always manifested as an epitaph.</p>
 <ul>
 <li><code>options</code> options applicable to both <code>Open</code> and <code>Reopen</code>,
 including negotiating protocol and restricting rights.
-See <a class='link' href='#ConnectionOptions'>ConnectionOptions</a>.</li>
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionOptions'>ConnectionOptions</a>.</li>
 <li><code>object_request</code> is the server end of a channel created for the new
 connection. The caller may proceed to send messages on the
 corresponding client end right away.</li>
@@ -2037,7 +2037,7 @@ the intent to update the corresponding attribute.</li>
 <p>A node for streaming unstructured data.
 No pipe-specific methods are provided by this protocol. The client should
 access the pipe via the socket object returned from the <code>PipeInfo</code> member
-in <a class='link' href='#Representation'>Representation</a>.</p>
+in <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Representation'>Representation</a>.</p>
 
 
 ### Close {#Pipe.Close}
@@ -2064,7 +2064,7 @@ to calling <code>Close</code> without monitoring the status epitaph.</p>
 interested in.</li>
 </ul>
 <ul>
-<li><code>info</code> see <a class='link' href='#ConnectionInfo'>ConnectionInfo</a> for details on the fields.</li>
+<li><code>info</code> see <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionInfo'>ConnectionInfo</a> for details on the fields.</li>
 </ul>
 <p>When all known bits in <code>query</code> are set, the return value matches
 the one from <a class='link' href='#OnConnectionInfo'>OnConnectionInfo</a>, as if the caller requested that event
@@ -2159,7 +2159,7 @@ the connection, hence carries the rights information on this connection.</p>
 <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlags.GET_CONNECTION_INFO</a>. This event will be the
 first message from the server, and is sent exactly once.</p>
 <ul>
-<li><code>info</code> See <a class='link' href='#ConnectionInfo'>ConnectionInfo</a> for details on the fields.
+<li><code>info</code> See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionInfo'>ConnectionInfo</a> for details on the fields.
 All members should be present.</li>
 </ul>
 <p>Different from <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#OnOpen'>OnOpen</a>, an error during open/reopen is
@@ -2184,7 +2184,7 @@ always manifested as an epitaph.</p>
 <ul>
 <li><code>options</code> options applicable to both <code>Open</code> and <code>Reopen</code>,
 including negotiating protocol and restricting rights.
-See <a class='link' href='#ConnectionOptions'>ConnectionOptions</a>.</li>
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionOptions'>ConnectionOptions</a>.</li>
 <li><code>object_request</code> is the server end of a channel created for the new
 connection. The caller may proceed to send messages on the
 corresponding client end right away.</li>
@@ -2678,7 +2678,7 @@ and empty set (<code>{}</code>) notations.</p>
                 <code><a class='link' href='#RightsResolution'>RightsResolution</a></code>
             </td>
             <td><p>Controls how the rights on the new connection are computed from
-<code>at_most</code> and <code>at_least</code>. See <a class='link' href='#RightsResolution'>RightsResolution</a>.</p>
+<code>at_most</code> and <code>at_least</code>. See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#RightsResolution'>RightsResolution</a>.</p>
 
 </td>
             <td>No default</td>
@@ -2787,7 +2787,7 @@ closing <code>object_request</code> with <code>ZX_ERR_ACCESS_DENIED</code> if it
             <td><p>The rights will be determined by the following rules:</p>
 <ul>
 <li>If the negotiated protocol on the new connection is
-<a class='link' href='#Directory'>Directory</a>, the rules from the <code>MAXIMIZE</code> case applies.</li>
+<a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Directory'>Directory</a>, the rules from the <code>MAXIMIZE</code> case applies.</li>
 <li>Otherwise, the rights will be <a class='link' href='#RightsRequest.at_least'>RightsRequest.at_least</a> if it
 does not exceed rights on the current connection.</li>
 <li>Otherwise, <code>object_request</code> should be closed with
@@ -3000,7 +3000,7 @@ the resulting protocol is unspecified.</p>
                 <code><a class='link' href='#RightsRequest'>RightsRequest</a></code>
             </td>
             <td><p>Requests rights on the new connection according to the specified rules.
-See <a class='link' href='#RightsRequest'>RightsRequest</a>.</p>
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#RightsRequest'>RightsRequest</a>.</p>
 <h2>Rights Hierarchy</h2>
 <p>Respecting principles of least privileges, rights in general must meet
 the following restrictions:</p>
@@ -3034,7 +3034,7 @@ object may not support it. For convenience, clients may query the
 <a class='link' href='#ConnectionInfo.available_operations'>ConnectionInfo.available_operations</a> field on a new connection,
 which is the intersection of the rights and abilities and indicates the
 guaranteed set of available operations.</p>
-<p>See <a class='link' href='#Rights'>Rights</a> and <a class='link' href='#Abilities'>Abilities</a>.</p>
+<p>See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Rights'>Rights</a> and <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Abilities'>Abilities</a>.</p>
 <h2>Implementation Notes</h2>
 <p>When a directory proxy encounters an absent <code>rights</code> field, let <code>r</code> be
 the rights on the connection where it received this request, the proxy
@@ -3058,7 +3058,7 @@ should fill in this field with the following:</p>
 <p>Auxiliary data for the connector representation of a node, used for
 protocol discovery and connection.</p>
 <p>It supports connecting to arbitrary protocols exported by the filesystem
-server at a path, including ones that do not compose <a class='link' href='#Node'>Node</a>.</p>
+server at a path, including ones that do not compose <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Node'>Node</a>.</p>
 
 
 
@@ -3073,7 +3073,7 @@ server at a path, including ones that do not compose <a class='link' href='#Node
 
 <p>The debuglog representation of a node.
 The selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
-connection speaks the <a class='link' href='#Debuglog'>Debuglog</a> protocol.</p>
+connection speaks the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Debuglog'>Debuglog</a> protocol.</p>
 
 
 
@@ -3159,7 +3159,7 @@ implementations should leave the corresponding field absent.</p>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
-            <td><p>An ID for the node. See <a class='link' href='#Id'>Id</a>.
+            <td><p>An ID for the node. See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Id'>Id</a>.
 This <code>id</code> should be unique among all entries of a directory.</p>
 
 </td>
@@ -3170,7 +3170,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 
 *Defined in [fuchsia.io2/directory-iterator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-iterator.fidl;l=32)*
 
-<p>Options to pass to <a class='link' href='#Directory.Enumerate'>Directory.Enumerate</a>.</p>
+<p>Options to pass to <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Directory.Enumerate'>Directory.Enumerate</a>.</p>
 
 
 
@@ -3185,7 +3185,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 
 <p>Auxiliary data for the directory representation of a node.
 The selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
-connection speaks the <a class='link' href='#Directory'>Directory</a> protocol.</p>
+connection speaks the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Directory'>Directory</a> protocol.</p>
 
 
 
@@ -3212,7 +3212,7 @@ connection speaks the <a class='link' href='#Directory'>Directory</a> protocol.<
 
 <p>Auxiliary data for the file representation of a node.
 The selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
-connection speaks the <a class='link' href='#File'>File</a> protocol.</p>
+connection speaks the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#File'>File</a> protocol.</p>
 
 
 
@@ -3258,7 +3258,7 @@ write, the two steps performed in an atomic manner.</p>
 the file.</p>
 <p>Reading and writing the file using the stream object can be up to 20x
 faster than reading and writing the file using the Read and Write
-operations in the <a class='link' href='#File'>File</a> protocol.</p>
+operations in the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#File'>File</a> protocol.</p>
 
 </td>
         </tr></table>
@@ -3271,7 +3271,7 @@ operations in the <a class='link' href='#File'>File</a> protocol.</p>
 <p>Auxiliary data for the memory object representation of a node.
 The node is a file which is represented as a VMO.
 The selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
-connection speaks the <a class='link' href='#Memory'>Memory</a> protocol.</p>
+connection speaks the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Memory'>Memory</a> protocol.</p>
 
 
 
@@ -3390,7 +3390,7 @@ It may be updated manually after creation.</p>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
-            <td><p>An ID for the node. See <a class='link' href='#Id'>Id</a>.
+            <td><p>An ID for the node. See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Id'>Id</a>.
 This <code>id</code> should be unique among all entries of a directory.</p>
 <p>This attribute is read-only.</p>
 
@@ -3406,7 +3406,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 A pipe is a data streaming interface, commonly used for standard in/out.
 There is no universal requirement as to if it is uni- or bi-directional.
 The selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
-connection speaks the <a class='link' href='#Pipe'>Pipe</a> protocol.</p>
+connection speaks the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Pipe'>Pipe</a> protocol.</p>
 
 
 
@@ -4034,7 +4034,7 @@ message on the protocol request. Requests all fields in the
 It is an error to use this flag with other types of nodes.</p>
 <p>If both <code>GET_CONNECTION_INFO</code> and <code>CONNECT</code> are specified, the channel
 will receive exactly one <a class='link' href='#Node.OnConnectionInfo'>Node.OnConnectionInfo</a> event, after which
-the protocol switches from <a class='link' href='#Node'>Node</a> to the intended protocol.
+the protocol switches from <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Node'>Node</a> to the intended protocol.
 Message sent by the client prior to receiving <a class='link' href='#Node.OnConnectionInfo'>Node.OnConnectionInfo</a>
 are queued and processed after the protocol switch.</p>
 <p><code>CONNECT</code> cannot be supplied together with <code>APPEND</code>.
@@ -4049,7 +4049,7 @@ are queued and processed after the protocol switch.</p>
 end of the node before every write.</p>
 <p>If the node does not support appending, it should result in a
 <code>ZX_ERR_NOT_SUPPORTED</code> epitaph.
-Currently, only <a class='link' href='#NodeProtocols.FILE'>NodeProtocols.FILE</a> connections
+Currently, only <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#NodeProtocols.FILE'>NodeProtocols.FILE</a> connections
 may be configured for appending.</p>
 
 </td>
@@ -4070,7 +4070,7 @@ Type: <code>uint64</code>
 *Defined in [fuchsia.io2/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/connection-info.fidl;l=32)*
 
 <p>Set the relevant bit to one to fetch the corresponding field
-during <a class='link' href='#Node.Describe'>Node.Describe</a>.</p>
+during <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Node.Describe'>Node.Describe</a>.</p>
 
 
 
@@ -4141,7 +4141,7 @@ Type: <code>uint64</code>
 
 *Defined in [fuchsia.io2/directory-watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-watcher.fidl;l=52)*
 
-<p>Used by <a class='link' href='#Directory.Watch'>Directory.Watch</a> to indicate the types of events
+<p>Used by <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Directory.Watch'>Directory.Watch</a> to indicate the types of events
 interested by a watcher.</p>
 
 
@@ -4202,7 +4202,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.io2/inotify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/inotify.fidl;l=17)*
 
 <p>Used by InotifyAddWatch to indicate the server the events to be watched on.
-Also used by <a class='link' href='#Node.Inotify'>Node.Inotify</a> to indicate the types of events
+Also used by <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Node.Inotify'>Node.Inotify</a> to indicate the types of events
 that occured on server side, to be notified to clients. See InotifyEvent.</p>
 
 
@@ -4389,7 +4389,7 @@ Type: <code>uint64</code>
 
 <p>A node may have multiple supported representations when opening, even though
 it may have a fixed underlying identity.</p>
-<p>Today, a file is accessed via the <a class='link' href='#File'>File</a> protocol, and sends a
+<p>Today, a file is accessed via the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#File'>File</a> protocol, and sends a
 <a class='link' href='#Representation.FileInfo'>Representation.FileInfo</a> when opened with <code>GET_CONNECTION_INFO</code>. However,
 in the future we might introduce a more sophisticated <code>FileV2</code> protocol, or
 a more efficient <code>SuperFastFile</code> backed by a specialized kernel object.
@@ -4408,7 +4408,7 @@ negotiation.</p>
             <td>CONNECTOR</td>
             <td>1</td>
             <td><p>The connector representation of a node.
-The connection will speak either <a class='link' href='#Node'>Node</a>, or some custom
+The connection will speak either <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Node'>Node</a>, or some custom
 protocol, depending on the flags used during opening and reopening.</p>
 
 </td>
@@ -4416,14 +4416,14 @@ protocol, depending on the flags used during opening and reopening.</p>
             <td>DIRECTORY</td>
             <td>2</td>
             <td><p>The directory representation of a node.
-The connection will speak the <a class='link' href='#Directory'>Directory</a> protocol.</p>
+The connection will speak the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Directory'>Directory</a> protocol.</p>
 
 </td>
         </tr><tr id="NodeProtocols.FILE">
             <td>FILE</td>
             <td>4</td>
             <td><p>The file representation of a node.
-The connection will speak the <a class='link' href='#File'>File</a> protocol.</p>
+The connection will speak the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#File'>File</a> protocol.</p>
 
 </td>
         </tr><tr id="NodeProtocols.MEMORY">
@@ -4431,7 +4431,7 @@ The connection will speak the <a class='link' href='#File'>File</a> protocol.</p
             <td>8</td>
             <td><p>The memory representation of a node. A memory object is a file whose
 contents are explicitly backed by some VMO.
-The connection will speak the <a class='link' href='#Memory'>Memory</a> protocol, and
+The connection will speak the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Memory'>Memory</a> protocol, and
 <a class='link' href='#Representation'>Representation</a> would contain a <a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a> object
 representing the contents of the file.</p>
 
@@ -4447,14 +4447,14 @@ The connection will speak the <a class='link' href='../fuchsia.posix.socket/'>fu
             <td>PIPE</td>
             <td>32</td>
             <td><p>The pipe representation of a node.
-The connection will speak the <a class='link' href='#Pipe'>Pipe</a> protocol.</p>
+The connection will speak the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Pipe'>Pipe</a> protocol.</p>
 
 </td>
         </tr><tr id="NodeProtocols.DEBUGLOG">
             <td>DEBUGLOG</td>
             <td>64</td>
             <td><p>The debuglog representation of a node.
-The connection will speak the <a class='link' href='#Debuglog'>Debuglog</a> protocol.</p>
+The connection will speak the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Debuglog'>Debuglog</a> protocol.</p>
 
 </td>
         </tr><tr id="NodeProtocols.DEVICE">
@@ -4477,7 +4477,7 @@ Type: <code>uint64</code>
 <p>The common members definition behind <a class='link' href='#Rights'>Rights</a> and <a class='link' href='#Abilities'>Abilities</a>.
 Note that Directory operations are distinct from File operations, with the
 exception of some common operations (e.g. <code>GET_ATTRIBUTES</code>) defined on the
-underlying <a class='link' href='#Node'>Node</a>.</p>
+underlying <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Node'>Node</a>.</p>
 
 
 

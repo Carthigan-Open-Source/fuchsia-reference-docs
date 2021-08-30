@@ -21,10 +21,10 @@ client.</p>
 
 <p>Called when a remote LE central connects to this peripheral when
 connectable advertising is enabled via
-<a class='link' href='#Peripheral.Advertise'>Peripheral.Advertise</a>. When this call is made,
+<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Peripheral.Advertise'>Peripheral.Advertise</a>. When this call is made,
 the system has paused advertising, and will not continue until it
 receives a response.</p>
-<p>The returned <a class='link' href='#Connection'>Connection</a> protocol can be used to
+<p>The returned <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Connection'>Connection</a> protocol can be used to
 interact with the peer. It also represents a peripheral's ownership over
 the connection: the client can drop the protocol to request a
 disconnection. Similarly, the protocol is closed by the system to
@@ -75,11 +75,11 @@ closed to communicate this to the client.</p>
 ### Connect {#Central.Connect}
 
 <p>Connect to the peer with the given identifier.</p>
-<p>The requested <a class='link' href='#Connection'>Connection</a> represents the
+<p>The requested <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Connection'>Connection</a> represents the
 client's interest on the LE connection to the peer. Closing the channel
 removes interest, but may not result in disconnection if another client
-holds a valid <a class='link' href='#Connection'>Connection</a> to the same peer.</p>
-<p>The <a class='link' href='#Connection'>Connection</a> <code>handle</code> will be closed by the
+holds a valid <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Connection'>Connection</a> to the same peer.</p>
+<p>The <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Connection'>Connection</a> <code>handle</code> will be closed by the
 system if the connection to the peer is lost or an error occurs.</p>
 <p>The following epitaphs may be sent by the server on error:
 + <code>INVALID_ARGS</code>: Some of the parameters are invalid.
@@ -301,7 +301,7 @@ Accordingly, only one Scan request can be outstanding at a time.
 Additional calls to Scan will fail.</p>
 <p>The lifetime of the scan session is tied to the <code>result_watcher</code>
 protocol provided. The scan will be stopped if the channel is closed.</p>
-<p>Once a scan is started, the <a class='link' href='#ScanResultWatcher'>ScanResultWatcher</a>
+<p>Once a scan is started, the <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#ScanResultWatcher'>ScanResultWatcher</a>
 can be used to watch for scan results.</p>
 <ul>
 <li>request <code>options</code> Options used to configure the scan session.</li>
@@ -407,7 +407,7 @@ will be returned.</p>
 advertisement, first close the original advertisement and then initiate
 a new advertisement after an empty response is returned.</p>
 <p>If the client closes its end of the
-<a class='link' href='#AdvertisedPeripheral'>AdvertisedPeripheral</a> channel,
+<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#AdvertisedPeripheral'>AdvertisedPeripheral</a> channel,
 advertising will be stopped. If the handle is closed before the request
 is fulfilled, advertising may be briefly enabled before it is
 terminated. AdvertisedPeripheral lifetime is bounded by the lifetime of
@@ -462,8 +462,8 @@ recommended before calling <code>Advertise</code> again.</li>
 
 <p>Event delivered when a remote LE central initiates a connection to this Peripheral when
 connectable advertising is enabled via
-<a class='link' href='#Peripheral.StartAdvertising'>Peripheral.StartAdvertising</a>.</p>
-<p>The returned <a class='link' href='#Connection'>Connection</a> handle can be used to interact with the
+<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Peripheral.StartAdvertising'>Peripheral.StartAdvertising</a>.</p>
+<p>The returned <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Connection'>Connection</a> handle can be used to interact with the
 peer. It also represents a peripheral's ownership over the connection: the client can drop
 the handle to request a disconnection. Similarly, the handle is closed by the system to
 indicate that the connection to the peer has been lost.</p>
@@ -494,14 +494,14 @@ indicate that the connection to the peer has been lost.</p>
 
 <p>Start advertising as a LE peripheral. An empty response is sent to indicate when advertising
 has successfully initiated. If advertising cannot be initiated, then the response will
-contain a <a class='link' href='#PeripheralError'>PeripheralError</a>.</p>
+contain a <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#PeripheralError'>PeripheralError</a>.</p>
 <p>This method can get called any number of times and successive calls can be made to
 reconfigure the advertising parameters. However only the most recent
-<a class='link' href='#AdvertisingHandle'>AdvertisingHandle</a> will remain valid.</p>
-<p>An instance of <a class='link' href='#Peripheral'>Peripheral</a> can only have one active advertisement at
+<a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#AdvertisingHandle'>AdvertisingHandle</a> will remain valid.</p>
+<p>An instance of <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#Peripheral'>Peripheral</a> can only have one active advertisement at
 a time. Clients must obtain multiple Peripheral instances for multiple simultaneous
 advertisements.</p>
-<p>If the client closes its end of the <a class='link' href='#AdvertisingHandle'>AdvertisingHandle</a> channel,
+<p>If the client closes its end of the <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#AdvertisingHandle'>AdvertisingHandle</a> channel,
 advertising will be stopped. If the handle is closed before the request is fulfilled,
 advertising will be briefly enabled before it is terminated.</p>
 <ul>
@@ -509,7 +509,7 @@ advertising will be briefly enabled before it is terminated.</p>
 <li>request <code>handle</code> Handle that remains valid for the duration of this advertising session.</li>
 </ul>
 <ul>
-<li>error Returns a <a class='link' href='#PeripheralError'>PeripheralError</a> if advertising cannot be
+<li>error Returns a <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#PeripheralError'>PeripheralError</a> if advertising cannot be
 initiated. In this case the <code>handle</code> will be closed.</li>
 </ul>
 <p><b>DEPRECATED </b></p>
@@ -670,7 +670,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
 ### ManufacturerData  {#ManufacturerData data-text="ManufacturerData"}
 *Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=30)*
 
-<p>Entry in the <code>manufacturer_data</code> field of a <a class='link' href='#AdvertisingData'>AdvertisingData</a>.</p>
+<p>Entry in the <code>manufacturer_data</code> field of a <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#AdvertisingData'>AdvertisingData</a>.</p>
 
 
 
@@ -866,7 +866,7 @@ loss calculation;</li>
 ### ServiceData  {#ServiceData data-text="ServiceData"}
 *Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=24)*
 
-<p>Entry in the <code>service_data</code> field of a <a class='link' href='#AdvertisingData'>AdvertisingData</a>.</p>
+<p>Entry in the <code>service_data</code> field of a <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#AdvertisingData'>AdvertisingData</a>.</p>
 
 
 
@@ -1176,8 +1176,8 @@ support the advertising data length extensions.</p>
             <td>
                 <code><a class='link' href='#AdvertisingModeHint'>AdvertisingModeHint</a></code>
             </td>
-            <td><p>The desired advertising frequency. See <a class='link' href='#AdvertisingModeHint'>AdvertisingModeHint</a>.
-Defaults to <a class='link' href='#AdvertisingModeHint.SLOW'>AdvertisingModeHint.SLOW</a> if not present.</p>
+            <td><p>The desired advertising frequency. See <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#AdvertisingModeHint'>AdvertisingModeHint</a>.
+Defaults to <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le</a>/<a class='link' href='../fuchsia.bluetooth.le/#AdvertisingModeHint.SLOW'>AdvertisingModeHint.SLOW</a> if not present.</p>
 
 </td>
         </tr><tr id="AdvertisingParameters.connectable">

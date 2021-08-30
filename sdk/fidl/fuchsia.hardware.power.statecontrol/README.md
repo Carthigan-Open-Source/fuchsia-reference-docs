@@ -21,7 +21,7 @@ duration of the call, or even for the remainder of the component's life (in the 
 Therefore, if a synchronous FIDL client is to be used with this protocol then care should be
 taken to avoid handling any shutdown-induced callbacks on the same thread that was used to
 initiate the transition. Example callbacks include <a class='link' href='../fuchsia.process.lifecycle/'>fuchsia.process.lifecycle</a>/<a class='link' href='../fuchsia.process.lifecycle/#Lifecycle.Stop'>Lifecycle.Stop</a>
-and <a class='link' href='#RebootMethodsWatcher.OnReboot'>RebootMethodsWatcher.OnReboot</a>.
+and <a class='link' href='../fuchsia.hardware.power.statecontrol/'>fuchsia.hardware.power.statecontrol</a>/<a class='link' href='../fuchsia.hardware.power.statecontrol/#RebootMethodsWatcher.OnReboot'>RebootMethodsWatcher.OnReboot</a>.
 Alternatively, the caller could choose to use an asynchronous FIDL client with this protocol to
 avoid blocking their calling thread.</p>
 

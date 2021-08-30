@@ -514,7 +514,7 @@ assigned.</p>
 ### StartDiscovery {#Host.StartDiscovery}
 
 <p>Initiates a general discovery procedure for BR/EDR and LE devices. On success, discovered
-peers can be monitored using the <a class='link' href='#Host.WatchPeers'>Host.WatchPeers</a> method.</p>
+peers can be monitored using the <a class='link' href='../fuchsia.bluetooth.host/'>fuchsia.bluetooth.host</a>/<a class='link' href='../fuchsia.bluetooth.host/#Host.WatchPeers'>Host.WatchPeers</a> method.</p>
 <p>On the LE transport, only general-discoverable and connectable peripherals will be reported.</p>
 <p>Discovery will continue until it is terminated via StopDiscovery() or if the Host protocol
 channel gets closed. If the device does not support BR/EDR, only LE discovery will be
