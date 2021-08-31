@@ -1193,6 +1193,36 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 ## **ENUMS**
 
+### AllowedOffers [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AllowedOffers}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.sys2/collection_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/collection_decl.fidl;l=45)*
+
+<p>The kinds of offers that can target the children in a collection.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AllowedOffers.STATIC_ONLY">
+            <td><code>STATIC_ONLY</code></td>
+            <td><code>1</code></td>
+            <td><p>Only static offers may target components in the collection. &quot;Static
+offers&quot; are the offers in the <code>ComponentDecl</code> that target the collection
+itself.</p>
+<p>This is the default behavior.</p>
+
+</td>
+        </tr><tr id="AllowedOffers.STATIC_AND_DYNAMIC">
+            <td><code>STATIC_AND_DYNAMIC</code></td>
+            <td><code>2</code></td>
+            <td><p>Both static offers and dynamic offers may target components in the
+collection. &quot;Static offers&quot; are the offers in the <code>ComponentDecl</code> that
+target the collection itself. &quot;Dynamic offers&quot; are additional offers
+that are passed to <code>CreateChild</code> at runtime.</p>
+
+</td>
+        </tr></table>
+
 ### DependencyType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DependencyType}
 Type: <code>uint32</code>
 
@@ -1229,7 +1259,7 @@ migrated v1 components.</p>
 ### Durability [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Durability}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/collection_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/collection_decl.fidl;l=26)*
+*Defined in [fuchsia.sys2/collection_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/collection_decl.fidl;l=33)*
 
 <p>The durability of component instances created in a collection.</p>
 
@@ -1731,6 +1761,18 @@ scoped to this name.</p>
                 <code><a class='link' href='#Durability'>Durability</a></code>
             </td>
             <td><p>The durability of instances in the collection.</p>
+
+</td>
+        </tr><tr id="CollectionDecl.allowed_offers">
+            <td>4</td>
+            <td><code>allowed_offers</code></td>
+            <td>
+                <code><a class='link' href='#AllowedOffers'>AllowedOffers</a></code>
+            </td>
+            <td><p>The kinds of offers that can target the child instances in this
+collection. The default value is <code>STATIC_ONLY</code>.</p>
+<p>Only components using the <code>dynamic_offers</code> restricted feature may set
+this field.</p>
 
 </td>
         </tr><tr id="CollectionDecl.environment">
