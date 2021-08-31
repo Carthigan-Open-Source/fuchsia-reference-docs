@@ -377,10 +377,18 @@ be connected.</p>
 
 ### ConnectSco {#Profile.ConnectSco}
 
-<p>Attempt to establish a synchronous connection to <code>peer_id</code> configured using <code>params</code>.
-If <code>initiator</code> is true, a connection request will be sent. If <code>initiator</code> is false, the host will
-attempt to accept the next connection request.
-The result of the connection attempt will be returned with <code>receiver</code>. Dropping <code>receiver</code> will cancel the request.</p>
+<p>Attempt to establish a synchronous connection to <code>peer_id</code> configured
+using <code>params</code>.</p>
+<p>If <code>initiator</code> is true, a connection request will be sent. Only 1
+parameter may be specified.</p>
+<p>If <code>initiator</code> is false, the host will attempt to accept the next
+connection request using the parameters given in order. The parameters
+will be tried in order until either a connection is successful, all
+parameters have been rejected (<code>ScoErrorCode.PARAMETERS_REJECTED</code>), or
+the procedure is canceled.</p>
+<p>The result of the connection attempt and the parameters used for the
+connection will be returned with <code>receiver</code>.  Dropping <code>receiver</code> will
+cancel the request.</p>
 
 
 #### Request {#Profile.ConnectSco_Request}
@@ -399,7 +407,7 @@ The result of the connection attempt will be returned with <code>receiver</code>
         </tr><tr>
             <td><code>params</code></td>
             <td>
-                <code><a class='link' href='#ScoConnectionParameters'>ScoConnectionParameters</a></code>
+                <code>vector&lt;<a class='link' href='#ScoConnectionParameters'>ScoConnectionParameters</a>&gt;</code>
             </td>
         </tr><tr>
             <td><code>receiver</code></td>
@@ -492,7 +500,7 @@ Dropping the <code>observer</code> will cease the updates from the server for th
 &lt;EMPTY&gt;
 
 ## ScoConnectionReceiver {#ScoConnectionReceiver}
-*Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl;l=104)*
+*Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl;l=105)*
 
 <p>Represents an active synchronous connection request by a profile.
 Either <code>Connected()</code> or <code>Error()</code> will be called and then server will close the protocol.</p>
@@ -500,7 +508,8 @@ Either <code>Connected()</code> or <code>Error()</code> will be called and then 
 
 ### Connected {#ScoConnectionReceiver.Connected}
 
-<p>Called upon successful connection establishment.</p>
+<p>Called upon successful connection establishment. <code>params</code> contains the
+parameters that were used to establish the connection.</p>
 
 
 #### Request {#ScoConnectionReceiver.Connected_Request}
@@ -510,6 +519,11 @@ Either <code>Connected()</code> or <code>Error()</code> will be called and then 
             <td><code>connection</code></td>
             <td>
                 <code><a class='link' href='#ScoConnection'>ScoConnection</a></code>
+            </td>
+        </tr><tr>
+            <td><code>params</code></td>
+            <td>
+                <code><a class='link' href='#ScoConnectionParameters'>ScoConnectionParameters</a></code>
             </td>
         </tr></table>
 
@@ -772,7 +786,7 @@ description of each mode, see Bluetooth Spec v5.2, Vol 3, Part A, Sec 2.4.</p>
 ### CodingFormat [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CodingFormat}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl;l=28)*
+*Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl;l=29)*
 
 <p>The coding format used for synchronous connection data.</p>
 
@@ -814,7 +828,7 @@ Type: <code>uint8</code>
 ### DataPath [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DataPath}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl;l=39)*
+*Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl;l=40)*
 
 <p>Indicates the audio transport that should be used for the data on a synchronous
 connection.</p>
@@ -845,7 +859,7 @@ connection.</p>
 ### HfpParameterSet [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#HfpParameterSet}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl;l=16)*
+*Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl;l=17)*
 
 <p>Codec parameter sets defined in the Hands-Free Profile specification (v1.8, section 5.7).</p>
 
@@ -1001,6 +1015,11 @@ Type: <code>uint32</code>
         </tr><tr id="ScoErrorCode.INVALID_ARGUMENTS">
             <td><code>INVALID_ARGUMENTS</code></td>
             <td><code>3</code></td>
+            <td>
+</td>
+        </tr><tr id="ScoErrorCode.PARAMETERS_REJECTED">
+            <td><code>PARAMETERS_REJECTED</code></td>
+            <td><code>4</code></td>
             <td>
 </td>
         </tr></table>
@@ -1497,7 +1516,7 @@ Must be present.</p>
 ### ScoConnection [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ScoConnection data-text="ScoConnection"}
 
 
-*Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl;l=95)*
+*Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl;l=96)*
 
 
 
@@ -1520,7 +1539,7 @@ If audio is offloaded, data written to the socket will be dropped and reads will
 ### ScoConnectionParameters  {#ScoConnectionParameters data-text="ScoConnectionParameters"}
 
 
-*Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl;l=51)*
+*Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl;l=52)*
 
 
 

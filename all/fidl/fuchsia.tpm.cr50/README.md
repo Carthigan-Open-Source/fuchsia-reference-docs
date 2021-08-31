@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Cr50 {#Cr50}
-*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=170)*
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=185)*
 
 
 
@@ -29,6 +29,25 @@
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Cr50_CcdGetInfo_Result'>Cr50_CcdGetInfo_Result</a></code>
+            </td>
+        </tr></table>
+
+### WpGetState {#Cr50.WpGetState}
+
+<p>Get the current state of the AP BIOS flash write protect.</p>
+
+
+#### Request {#Cr50.WpGetState_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Cr50.WpGetState_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Cr50_WpGetState_Result'>Cr50_WpGetState_Result</a></code>
             </td>
         </tr></table>
 
@@ -126,7 +145,7 @@
 </table>
 
 ### Cr50_CcdGetInfo_Response  {#Cr50_CcdGetInfo_Response data-text="Cr50_CcdGetInfo_Response"}
-*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=172)*
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=187)*
 
 
 
@@ -144,6 +163,32 @@
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#CcdInfo'>CcdInfo</a>?</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Cr50_WpGetState_Response  {#Cr50_WpGetState_Response data-text="Cr50_WpGetState_Response"}
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=193)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Cr50_WpGetState_Response.rc">
+            <td><code>rc</code></td>
+            <td>
+                <code><a class='link' href='#Cr50Rc'>Cr50Rc</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="Cr50_WpGetState_Response.state">
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#WpState'>WpState</a></code>
             </td>
             <td>
 </td>
@@ -484,7 +529,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Cr50_CcdGetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Cr50_CcdGetInfo_Result data-text="Cr50_CcdGetInfo_Result"}
-*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=172)*
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=187)*
 
 
 
@@ -497,6 +542,28 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Cr50_CcdGetInfo_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### Cr50_WpGetState_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Cr50_WpGetState_Result data-text="Cr50_WpGetState_Result"}
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=193)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Cr50_WpGetState_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Cr50_WpGetState_Response'>Cr50_WpGetState_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Cr50_WpGetState_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -588,6 +655,49 @@ Type: <code>uint8</code>
             <td>ALL_CAPS_DEFAULT</td>
             <td>2</td>
             <td><p>1 if all capabilities are default.</p>
+
+</td>
+        </tr></table>
+
+### WpState [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WpState}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=170)*
+
+<p>Write protect status field.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WpState.UPDATE">
+            <td>UPDATE</td>
+            <td>1</td>
+            <td><p>Appears to be unused.</p>
+
+</td>
+        </tr><tr id="WpState.ENABLE">
+            <td>ENABLE</td>
+            <td>2</td>
+            <td><p>If set, then WP is enabled.</p>
+
+</td>
+        </tr><tr id="WpState.FORCE">
+            <td>FORCE</td>
+            <td>4</td>
+            <td><p>If set, then the current WP state is forced.</p>
+
+</td>
+        </tr><tr id="WpState.AT_BOOT_SET">
+            <td>AT_BOOT_SET</td>
+            <td>8</td>
+            <td><p>If set, then WP state is overriden at boot.
+Otherwise WP is enabled if battery is present, disabled otherwise.</p>
+
+</td>
+        </tr><tr id="WpState.AT_BOOT_ENABLE">
+            <td>AT_BOOT_ENABLE</td>
+            <td>16</td>
+            <td><p>Determines state of WP at boot if AT_BOOT_SET is set.</p>
 
 </td>
         </tr></table>
