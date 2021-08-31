@@ -129,6 +129,38 @@ will be closed.</p>
             </td>
         </tr></table>
 
+## Device {#Device}
+*Defined in [fuchsia.settings/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/device.fidl;l=12)*
+
+<p>Settings related to device info.</p>
+<p>Supported SettingsEpitaph enums:
+FILE_READ_ERROR, INTERNAL_SERVICE_ERROR</p>
+<p><b>DEPRECATED </b>- Use fuchsia.buildinfo.Provider instead</p>
+
+### Watch {#Device.Watch}
+
+<p>Notifies of a change in information about the device.</p>
+<p>On a given connection, the first call will return the current <code>settings</code> value while
+subsequent calls will only return the new <code>settings</code> value upon a value change. This
+follows the hanging get pattern.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+<p><b>DEPRECATED </b>- Use fuchsia.buildinfo.Provider.GetBuildInfo() instead</p>
+
+#### Request {#Device.Watch_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Device.Watch_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_settings</code></td>
+            <td>
+                <code><a class='link' href='#DeviceSettings'>DeviceSettings</a></code>
+            </td>
+        </tr></table>
+
 ## Display {#Display}
 *Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=13)*
 
@@ -1654,6 +1686,29 @@ SetAccessibilityInfo to fail with INVALID_VALUE.</p>
             <td><p>Background color of the closed captions window.</p>
 <p>Each color channel should be a finite number otherwise will cause
 SetAccessibilityInfo to fail with INVALID_VALUE.</p>
+
+</td>
+        </tr></table>
+
+### DeviceSettings  {#DeviceSettings data-text="DeviceSettings"}
+
+
+*Defined in [fuchsia.settings/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/device.fidl;l=28)*
+
+<p>Information about the device.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="DeviceSettings.build_tag">
+            <td>1</td>
+            <td><code>build_tag</code></td>
+            <td>
+                <code>string[50]</code>
+            </td>
+            <td><p>The identifier representing the specific build that the device
+is currently running. Read-only field, cannot be set by client.</p>
 
 </td>
         </tr></table>
