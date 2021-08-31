@@ -223,7 +223,7 @@ well-formed moniker.</li>
 
 <p><code>Sandbox</code> is a hermetic container for network emulation testing.</p>
 <p>Every connection to <code>Sandbox</code> represents a self-contained context where
-<a class='link' href='#ManagedRealm'>ManagedRealm</a>s can be created. The
+<a class='link' href='../fuchsia.netemul/'>fuchsia.netemul</a>/<a class='link' href='../fuchsia.netemul/#ManagedRealm'>ManagedRealm</a>s can be created. The
 <a class='link' href='../fuchsia.netemul.network/'>fuchsia.netemul.network</a>/<a class='link' href='../fuchsia.netemul.network/#NetworkContext'>NetworkContext</a> and
 <a class='link' href='../fuchsia.netemul.sync/'>fuchsia.netemul.sync</a>/<a class='link' href='../fuchsia.netemul.sync/#SyncManager'>SyncManager</a> instances offered by it are the same
 that are exposed to any <code>ManagedRealm</code>s created by the <code>Sandbox</code>.</p>

@@ -738,7 +738,7 @@ appropriate. This includes calls to <code>play()</code> even after media loading
 ### SetConsoleLogSink {#Frame.SetConsoleLogSink}
 
 <p>Specifies where to emit <code>console</code> log output to. By default log output will be routed to a
-<a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a> obtained via the <a class='link' href='#Context'>Context</a>'s service directory.</p>
+<a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a> obtained via the <a class='link' href='../fuchsia.web/'>fuchsia.web</a>/<a class='link' href='../fuchsia.web/#Context'>Context</a>'s service directory.</p>
 <ul>
 <li><code>sink</code>: The <a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a> to use to emit logs. Passing a <code>null</code> handle
 resets logging to use the default <a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a>.</li>
@@ -767,7 +767,7 @@ The default value is <a class='link' href='#ConsoleLogLevel.NONE'>ConsoleLogLeve
 <p>As the system log may be persisted, it is recommended that <a class='link' href='#ConsoleLogLevel.NONE'>ConsoleLogLevel.NONE</a> be used
 in Incognito and other private browsing modes.</p>
 <p>Log lines are written to the <a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogsSink'>LogsSink</a> configured
-for this <a class='link' href='#Frame'>Frame</a>, with severities mapped as follows:</p>
+for this <a class='link' href='../fuchsia.web/'>fuchsia.web</a>/<a class='link' href='../fuchsia.web/#Frame'>Frame</a>, with severities mapped as follows:</p>
 <ul>
 <li><code>debug()</code>, <code>log()</code> and <code>info()</code> are logged at <code>INFO</code> severity.</li>
 <li><code>warn()</code> is logged at <code>WARN</code> severity.</li>

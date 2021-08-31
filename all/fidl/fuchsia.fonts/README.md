@@ -12,13 +12,13 @@
 *Defined in [fuchsia.fonts/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/events.fidl;l=9)*
 
 <p>Protocol for listening to possible events that may occur in the <code>Provider</code>'s set of fonts.</p>
-<p>Register a listener using <a class='link' href='#Provider.RegisterFontSetEventListener'>Provider.RegisterFontSetEventListener</a>.</p>
+<p>Register a listener using <a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Provider.RegisterFontSetEventListener'>Provider.RegisterFontSetEventListener</a>.</p>
 
 
 ### OnFontSetUpdated {#FontSetEventListener.OnFontSetUpdated}
 
 <p>The set of fonts available in the <code>Provider</code> has changed. See
-<a class='link' href='#FontSetUpdatedEvent'>FontSetUpdatedEvent</a>.</p>
+<a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#FontSetUpdatedEvent'>FontSetUpdatedEvent</a>.</p>
 
 
 #### Request {#FontSetEventListener.OnFontSetUpdated_Request}
@@ -432,7 +432,7 @@ for a font.</p>
             <td><code>RETURN_EMPTY_RESPONSE</code></td>
             <td><code>2</code></td>
             <td><p>The server will tell the client that the uncached typeface is unavailable, by returning an
-empty <a class='link' href='#TypefaceResponse'>TypefaceResponse</a>. The uncached typeface may be downloaded
+empty <a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#TypefaceResponse'>TypefaceResponse</a>. The uncached typeface may be downloaded
 asynchronously to be available for future requests.</p>
 <p>This is similar to <code>font-display: block</code> in CSS.</p>
 
@@ -441,7 +441,7 @@ asynchronously to be available for future requests.</p>
             <td><code>RETURN_FALLBACK</code></td>
             <td><code>3</code></td>
             <td><p>The server will attempt to provide a cached fallback typeface (if allowed by the fallback
-restrictions in <a class='link' href='#TypefaceRequestFlags'>TypefaceRequestFlags</a>). The uncached typeface may be
+restrictions in <a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#TypefaceRequestFlags'>TypefaceRequestFlags</a>). The uncached typeface may be
 downloaded asynchronously to be available for future requests.</p>
 <p>This is similar to <code>font-display: swap</code> in CSS.</p>
 
@@ -881,10 +881,10 @@ that would be used as a fallback.</p>
             <td><p>Setting for what to do if the requested typeface exists but is not cached, and therefore
 cannot be served immediately.</p>
 <p>If this field is empty, the default policy is
-<a class='link' href='#CacheMissPolicy.BLOCK_UNTIL_DOWNLOADED'>CacheMissPolicy.BLOCK_UNTIL_DOWNLOADED</a>.</p>
+<a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#CacheMissPolicy.BLOCK_UNTIL_DOWNLOADED'>CacheMissPolicy.BLOCK_UNTIL_DOWNLOADED</a>.</p>
 <p>If the client needs an immediate response, it can choose one of the non-blocking policies.
 In this case, clients can also register to be notified when new fonts have been added to the
-cache by calling <a class='link' href='#Provider.RegisterFontSetEventListener'>Provider.RegisterFontSetEventListener</a>.</p>
+cache by calling <a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Provider.RegisterFontSetEventListener'>Provider.RegisterFontSetEventListener</a>.</p>
 
 </td>
         </tr></table>

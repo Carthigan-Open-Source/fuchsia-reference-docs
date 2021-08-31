@@ -11,9 +11,9 @@ protocol to dynamically discover new neighbor entries for IPv4 or IPv6
 addresses, respectively.</p>
 <p>This library enables inspection and manipulation of the neighbor table.</p>
 <ul>
-<li>See <a class='link' href='#View'>View</a> for viewing neighbor table entries and
+<li>See <a class='link' href='../fuchsia.net.neighbor/'>fuchsia.net.neighbor</a>/<a class='link' href='../fuchsia.net.neighbor/#View'>View</a> for viewing neighbor table entries and
 interface configuration.</li>
-<li>See <a class='link' href='#Controller'>Controller</a> for adding static neighbor table
+<li>See <a class='link' href='../fuchsia.net.neighbor/'>fuchsia.net.neighbor</a>/<a class='link' href='../fuchsia.net.neighbor/#Controller'>Controller</a> for adding static neighbor table
 entries, removing entries, and updating interface configuration.</li>
 </ul>
 <h1>Important Concepts</h1>
@@ -197,7 +197,7 @@ does not exist.</li>
 <li>error <code>ZX_ERR_NOT_SUPPORTED</code> if <code>interface</code> references an interface
 that does not keep a neighbor table (e.g. point-to-point links).</li>
 <li>error <code>ZX_ERR_INVALID_ARGS</code> if <code>config</code> contains an invalid value,
-see <a class='link' href='#UnreachabilityConfig'>UnreachabilityConfig</a> for the list of
+see <a class='link' href='../fuchsia.net.neighbor/'>fuchsia.net.neighbor</a>/<a class='link' href='../fuchsia.net.neighbor/#UnreachabilityConfig'>UnreachabilityConfig</a> for the list of
 constraints.</li>
 </ul>
 
@@ -237,7 +237,7 @@ constraints.</li>
 *Defined in [fuchsia.net.neighbor/entry-iterator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl;l=18)*
 
 <p>Returns entries and events from the neighbor table. Clients can open an
-iterator using the <a class='link' href='#View.EntryIterator'>View.EntryIterator</a> method.</p>
+iterator using the <a class='link' href='../fuchsia.net.neighbor/'>fuchsia.net.neighbor</a>/<a class='link' href='../fuchsia.net.neighbor/#View.EntryIterator'>View.EntryIterator</a> method.</p>
 <p>An atomic snapshot of the neighbor table is queued for clients upon opening
 an EntryIterator. This snapshot consists of <code>existing</code> entries followed by
 an <a class='link' href='#IdleEvent'>IdleEvent</a>. No other types of events will be sent before an

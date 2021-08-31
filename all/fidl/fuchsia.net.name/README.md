@@ -336,7 +336,7 @@ correctly, or was too long).</p>
                 <code><a class='link' href='#DnsServerSource'>DnsServerSource</a></code>
             </td>
             <td><p>The configuration source for this server. Defaults to
-<a class='link' href='#DnsServerSource.static_source'>DnsServerSource.static_source</a>.</p>
+<a class='link' href='../fuchsia.net.name/'>fuchsia.net.name</a>/<a class='link' href='../fuchsia.net.name/#DnsServerSource.static_source'>DnsServerSource.static_source</a>.</p>
 
 </td>
         </tr></table>
@@ -452,7 +452,7 @@ destination address first.</p>
 ### DnsServerSource [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DnsServerSource data-text="DnsServerSource"}
 *Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=30)*
 
-<p>The configuration source for a <a class='link' href='#DnsServer'>DnsServer</a>.</p>
+<p>The configuration source for a <a class='link' href='../fuchsia.net.name/'>fuchsia.net.name</a>/<a class='link' href='../fuchsia.net.name/#DnsServer'>DnsServer</a>.</p>
 
 
 <table>
@@ -462,7 +462,7 @@ destination address first.</p>
                 <code><a class='link' href='#StaticDnsServerSource'>StaticDnsServerSource</a></code>
             </td>
             <td><p>The server is statically configured through
-<a class='link' href='#LookupAdmin.SetDefaultServers'>LookupAdmin.SetDefaultServers</a>.</p>
+<a class='link' href='../fuchsia.net.name/'>fuchsia.net.name</a>/<a class='link' href='../fuchsia.net.name/#LookupAdmin.SetDefaultServers'>LookupAdmin.SetDefaultServers</a>.</p>
 
 </td>
         </tr><tr id="DnsServerSource.dhcp">

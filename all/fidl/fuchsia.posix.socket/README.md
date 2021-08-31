@@ -11060,7 +11060,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=953)*
 
-<p>Protocols supported by <a class='link' href='#DatagramSocket'>DatagramSocket</a>.</p>
+<p>Protocols supported by <a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#DatagramSocket'>DatagramSocket</a>.</p>
 <p><code>DatagramSocketProtocol</code> enumerates the protocols supported by the network stack over datagram
 sockets.</p>
 
@@ -11116,7 +11116,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=972)*
 
-<p>Protocols supported by <a class='link' href='#StreamSocket'>StreamSocket</a>.</p>
+<p>Protocols supported by <a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#StreamSocket'>StreamSocket</a>.</p>
 <p><code>StreamSocketProtocol</code> enumerates the protocols supported by the network stack over stream
 sockets.</p>
 

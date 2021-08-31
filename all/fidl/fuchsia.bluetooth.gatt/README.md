@@ -1280,7 +1280,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
                 <code><a class='link' href='#ReliableMode'>ReliableMode</a></code>
             </td>
             <td><p>The reliable mode of the write operation.</p>
-<p>Defaults to <a class='link' href='#ReliableMode.DISABLED'>ReliableMode.DISABLED</a> if not present.</p>
+<p>Defaults to <a class='link' href='../fuchsia.bluetooth.gatt/'>fuchsia.bluetooth.gatt</a>/<a class='link' href='../fuchsia.bluetooth.gatt/#ReliableMode.DISABLED'>ReliableMode.DISABLED</a> if not present.</p>
 
 </td>
         </tr></table>

@@ -114,7 +114,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.update.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.usb/usb.fidl;l=55)*
 
-<p>Error type for <a class='link' href='#Checker.Check'>Checker.Check</a></p>
+<p>Error type for <a class='link' href='../fuchsia.update.usb/'>fuchsia.update.usb</a>/<a class='link' href='../fuchsia.update.usb/#Checker.Check'>Checker.Check</a></p>
 
 
 
@@ -138,7 +138,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.update.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.usb/usb.fidl;l=37)*
 
-<p>Success type for <a class='link' href='#Checker.Check'>Checker.Check</a></p>
+<p>Success type for <a class='link' href='../fuchsia.update.usb/'>fuchsia.update.usb</a>/<a class='link' href='../fuchsia.update.usb/#Checker.Check'>Checker.Check</a></p>
 
 
 

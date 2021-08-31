@@ -84,7 +84,7 @@ for existing sockets are learned, or indeed as connected networks change.</p>
 ### BeginTransfer  {#BeginTransfer data-text="BeginTransfer"}
 *Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=91)*
 
-<p>Body for <a class='link' href='#StreamControl.begin_transfer'>StreamControl.begin_transfer</a>.</p>
+<p>Body for <a class='link' href='../fuchsia.overnet.protocol/'>fuchsia.overnet.protocol</a>/<a class='link' href='../fuchsia.overnet.protocol/#StreamControl.begin_transfer'>StreamControl.begin_transfer</a>.</p>
 
 
 
@@ -423,7 +423,7 @@ mesh.</p>
 ### TransferInitiator  {#TransferInitiator data-text="TransferInitiator"}
 *Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=114)*
 
-<p>Body for <a class='link' href='#StreamRef.transfer_initiator'>StreamRef.transfer_initiator</a>.</p>
+<p>Body for <a class='link' href='../fuchsia.overnet.protocol/'>fuchsia.overnet.protocol</a>/<a class='link' href='../fuchsia.overnet.protocol/#StreamRef.transfer_initiator'>StreamRef.transfer_initiator</a>.</p>
 
 
 
@@ -464,7 +464,7 @@ Note that this <em>may</em> be the same node that receives this message.</p>
 ### TransferWaiter  {#TransferWaiter data-text="TransferWaiter"}
 *Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=127)*
 
-<p>Body for <a class='link' href='#StreamRef.transfer_waiter'>StreamRef.transfer_waiter</a>.</p>
+<p>Body for <a class='link' href='../fuchsia.overnet.protocol/'>fuchsia.overnet.protocol</a>/<a class='link' href='../fuchsia.overnet.protocol/#StreamRef.transfer_waiter'>StreamRef.transfer_waiter</a>.</p>
 
 
 
@@ -602,7 +602,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=37)*
 
-<p>The type of socket being communicated via <a class='link' href='#SocketHandle'>SocketHandle</a>.</p>
+<p>The type of socket being communicated via <a class='link' href='../fuchsia.overnet.protocol/'>fuchsia.overnet.protocol</a>/<a class='link' href='../fuchsia.overnet.protocol/#SocketHandle'>SocketHandle</a>.</p>
 
 
 

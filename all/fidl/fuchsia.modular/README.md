@@ -2693,7 +2693,7 @@ an external action.</p>
 ### AnnotationValue [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AnnotationValue data-text="AnnotationValue"}
 *Defined in [fuchsia.modular/annotation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/annotation.fidl;l=51)*
 
-<p>The value of a <a class='link' href='#Annotation'>Annotation</a>.</p>
+<p>The value of a <a class='link' href='../fuchsia.modular/'>fuchsia.modular</a>/<a class='link' href='../fuchsia.modular/#Annotation'>Annotation</a>.</p>
 <p>The actual field used depends on the type of annotation, which is
 user-defined, and not enforced by the framework.</p>
 <p>The size of <code>buffer</code> is limited to
@@ -2940,7 +2940,7 @@ annotations.</p>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>Maximum length of <a class='link' href='#AnnotationKey'>AnnotationKey</a>.</p>
+            <td><p>Maximum length of <a class='link' href='../fuchsia.modular/'>fuchsia.modular</a>/<a class='link' href='../fuchsia.modular/#AnnotationKey'>AnnotationKey</a>.</p>
 
 </td>
         </tr>
@@ -2950,7 +2950,7 @@ annotations.</p>
                     <code>102400</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>Maximum length of the <a class='link' href='#AnnotationValue.buffer'>AnnotationValue.buffer</a> field, in
+            <td><p>Maximum length of the <a class='link' href='../fuchsia.modular/'>fuchsia.modular</a>/<a class='link' href='../fuchsia.modular/#AnnotationValue.buffer'>AnnotationValue.buffer</a> field, in
 bytes.</p>
 <p>Does not apply to other fields; see <a class='link' href='#MAX_ANNOTATION_VALUE_LENGTH'>MAX_ANNOTATION_VALUE_LENGTH</a>.</p>
 
@@ -2962,7 +2962,7 @@ bytes.</p>
                     <code>1024</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>Maximum length of <a class='link' href='#AnnotationValue'>AnnotationValue</a> fields:
+            <td><p>Maximum length of <a class='link' href='../fuchsia.modular/'>fuchsia.modular</a>/<a class='link' href='../fuchsia.modular/#AnnotationValue'>AnnotationValue</a> fields:
 <code>text</code> and <code>bytes</code>.</p>
 
 </td>
@@ -2979,7 +2979,7 @@ bytes.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/annotation.fidl;l=42">AnnotationKey</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_ANNOTATION_KEY_LENGTH'>MAX_ANNOTATION_KEY_LENGTH</a></code>]</td>
-            <td><p>An identifier for an <a class='link' href='#Annotation'>Annotation</a>.</p>
+            <td><p>An identifier for an <a class='link' href='../fuchsia.modular/'>fuchsia.modular</a>/<a class='link' href='../fuchsia.modular/#Annotation'>Annotation</a>.</p>
 
 </td>
         </tr></table>

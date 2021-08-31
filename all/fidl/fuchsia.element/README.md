@@ -439,7 +439,7 @@ and validate annotation entries based on their own conventions.</p>
 ### AnnotationKey  {#AnnotationKey data-text="AnnotationKey"}
 *Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=16)*
 
-<p>The key of an <a class='link' href='#Annotation'>Annotation</a>.</p>
+<p>The key of an <a class='link' href='../fuchsia.element/'>fuchsia.element</a>/<a class='link' href='../fuchsia.element/#Annotation'>Annotation</a>.</p>
 
 
 
@@ -723,7 +723,7 @@ an annotation, the presenter can expect that annotation to be passed back in
 ### AnnotationValue [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AnnotationValue data-text="AnnotationValue"}
 *Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=41)*
 
-<p>The value of an <a class='link' href='#Annotation'>Annotation</a>.</p>
+<p>The value of an <a class='link' href='../fuchsia.element/'>fuchsia.element</a>/<a class='link' href='../fuchsia.element/#Annotation'>Annotation</a>.</p>
 <p>The actual field used depends on the type of annotation.</p>
 
 

@@ -95,7 +95,7 @@ rest.</p>
 *Defined in [fuchsia.weave/weavestack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/weavestack.fidl;l=91)*
 
 <p>Watches for changes in pairing state in Weave. Retrieved from
-<a class='link' href='#Stack.GetPairingStateWatcher'>Stack.GetPairingStateWatcher</a>.</p>
+<a class='link' href='../fuchsia.weave/'>fuchsia.weave</a>/<a class='link' href='../fuchsia.weave/#Stack.GetPairingStateWatcher'>Stack.GetPairingStateWatcher</a>.</p>
 
 
 ### WatchPairingState {#PairingStateWatcher.WatchPairingState}
@@ -352,7 +352,7 @@ WLAN network configuration  can be shared amongst multiple components.</p>
 
 <p>Watches for changes in Weave Service Directory entries for a particular endpoint
 ID. The endpoint ID is specified in, and this protocol retrieved from
-<a class='link' href='#Stack.GetServiceDirectoryWatcher'>Stack.GetServiceDirectoryWatcher</a>.</p>
+<a class='link' href='../fuchsia.weave/'>fuchsia.weave</a>/<a class='link' href='../fuchsia.weave/#Stack.GetServiceDirectoryWatcher'>Stack.GetServiceDirectoryWatcher</a>.</p>
 
 
 ### WatchServiceDirectory {#SvcDirectoryWatcher.WatchServiceDirectory}

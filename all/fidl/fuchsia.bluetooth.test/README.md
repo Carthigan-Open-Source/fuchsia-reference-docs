@@ -174,7 +174,7 @@ a response as soon as there is a change to the scan state.
 procedure. This method returns when there has been a state change since the last invocation
 of this method by this client.</p>
 <p>Only one call to this method can be outstanding at a given time. The
-<a class='link' href='#HciEmulator'>HciEmulator</a> channel will be closed if a call received when one is
+<a class='link' href='../fuchsia.bluetooth.test/'>fuchsia.bluetooth.test</a>/<a class='link' href='../fuchsia.bluetooth.test/#HciEmulator'>HciEmulator</a> channel will be closed if a call received when one is
 already pending.
 (see <a href="https://fuchsia.dev/fuchsia-src/concepts/api/fidl#delay-responses-using-hanging-gets">hanging get pattern</a>)</p>
 
@@ -1092,7 +1092,7 @@ This field is always present.</p>
                 <code><a class='link' href='#LegacyAdvertisingType'>LegacyAdvertisingType</a></code>
             </td>
             <td><p>The most recently configured advertising type. This field is always present. Defaults to
-<a class='link' href='#LegacyAdvertisingType.ADV_IND'>LegacyAdvertisingType.ADV_IND</a>.</p>
+<a class='link' href='../fuchsia.bluetooth.test/'>fuchsia.bluetooth.test</a>/<a class='link' href='../fuchsia.bluetooth.test/#LegacyAdvertisingType.ADV_IND'>LegacyAdvertisingType.ADV_IND</a>.</p>
 
 </td>
         </tr><tr id="LegacyAdvertisingState.address_type">
