@@ -2094,7 +2094,7 @@ visible until the light group is back on.</p>
             <td>
                 <code>float32</code>
             </td>
-            <td><p>Brightness from the light sensor measured in lux.</p>
+            <td><p>Brightness from the light sensor (a.k.a. the <code>Clear</code> value in RGBC).</p>
 
 </td>
         </tr><tr id="LightSensorData.color">
