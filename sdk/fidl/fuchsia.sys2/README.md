@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## ChildIterator {#ChildIterator}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=142)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=138)*
 
 <p>A protocol to iterate over the list of children in a realm.</p>
 
@@ -336,11 +336,14 @@ operation fails.</p>
         </tr></table>
 
 ## Realm {#Realm}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=19)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=23)*
 
 <p>A protocol used by a component instance to manage its own realm, such as for
 binding to its children.</p>
-<p>The component manager provides this service to components that use
+<p>Requests to this protocol are processed in the order they are received.
+Clients that wish to send requests in parallel should open multiple
+connections.</p>
+<p>The component framework provides this service to components that use
 <code>fuchsia.sys2.Realm</code>.</p>
 
 
@@ -357,9 +360,6 @@ will remain running until it either stops on its own, or <code>DestroyChild</cod
 causes the child instance to be destroyed.</p>
 <p>For example, if the child exposes a protocol named <code>example.Echo</code> then
 <code>exposed_dir</code> will contain that protocol at <code>/example.Echo</code>.</p>
-<p>NOTE: <code>BindChild</code> does not support pipelining with <code>CreateChild</code>. If
-<code>BindChild</code> is called on an instance before <code>CreateChild</code> successfully
-returns, it may return <code>INSTANCE_NOT_FOUND</code>.</p>
 <p>Errors:</p>
 <ul>
 <li><code>INVALID_ARGUMENTS</code>: <code>child</code> is not a valid child reference.  -</li>
@@ -537,9 +537,6 @@ the component's manifest). The child component will not start as a
 result of this call. Instead, starting will occur iff the parent binds
 to one of the capabilities contained within <code>exposed_dir</code>.</p>
 <p><code>exposed_dir</code> is open as long as <code>child</code> exists.</p>
-<p>NOTE: <code>OpenExposedDir</code> does not support pipelining with <code>CreateChild</code>.
-If <code>OpenExposedDir</code> is called on an instance before <code>CreateChild</code>
-successfully returns, it may return <code>INSTANCE_NOT_FOUND</code>.</p>
 <p>Errors:</p>
 <ul>
 <li><code>INVALID_ARGUMENTS</code>: <code>child</code> is not a valid child reference.</li>
@@ -1072,7 +1069,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 &lt;EMPTY&gt;
 
 ### Realm_CreateChild_Response  {#Realm_CreateChild_Response data-text="Realm_CreateChild_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=93)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=89)*
 
 
 
@@ -1080,7 +1077,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 &lt;EMPTY&gt;
 
 ### Realm_DestroyChild_Response  {#Realm_DestroyChild_Response data-text="Realm_DestroyChild_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=108)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=104)*
 
 
 
@@ -1088,7 +1085,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 &lt;EMPTY&gt;
 
 ### Realm_ListChildren_Response  {#Realm_ListChildren_Response data-text="Realm_ListChildren_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=126)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=122)*
 
 
 
@@ -1096,7 +1093,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 &lt;EMPTY&gt;
 
 ### Realm_OpenExposedDir_Response  {#Realm_OpenExposedDir_Response data-text="Realm_OpenExposedDir_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=72)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=68)*
 
 
 
@@ -1986,7 +1983,7 @@ runtime.</p>
 ### CreateChildArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateChildArgs data-text="CreateChildArgs"}
 
 
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=129)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=125)*
 
 
 
@@ -4620,7 +4617,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_CreateChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_CreateChild_Result data-text="Realm_CreateChild_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=93)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=89)*
 
 
 
@@ -4642,7 +4639,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_DestroyChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_DestroyChild_Result data-text="Realm_DestroyChild_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=108)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=104)*
 
 
 
@@ -4664,7 +4661,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_ListChildren_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_ListChildren_Result data-text="Realm_ListChildren_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=126)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=122)*
 
 
 
@@ -4686,7 +4683,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_OpenExposedDir_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_OpenExposedDir_Result data-text="Realm_OpenExposedDir_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=72)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=68)*
 
 
 
