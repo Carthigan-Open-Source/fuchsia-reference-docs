@@ -652,53 +652,6 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 
 ### Unlink {#IsolatedDevmgr.Unlink}
 
-<p>Detaches an object from this directory object.</p>
-<p>The underlying object may or may not be deleted after this method
-completes: although the link will be removed from the containing directory,
-objects with multiple references (such as files which are still open)
-will not actually be destroyed until all references are removed.</p>
-<p>If a directory is unlinked while it still has an open reference,
-it must become read-only, preventing new entries from being created
-until all references close and the directory is destroyed.</p>
-<p><code>path</code> identifies the file which should be detached.
-If <code>path</code> contains multiple segments, separated by &quot;/&quot; characters,
-then the directory is traversed, one segment at a time, relative to the
-originally accessed Directory.</p>
-<p>Returns:
-<code>ZX_ERR_ACCESS_DENIED</code> if the connection (or the underlying filesystem) does not
-allow writable access.
-<code>ZX_ERR_INVALID_ARGS</code> if <code>path</code> contains &quot;..&quot; segments.
-<code>ZX_ERR_NOT_EMPTY</code> if <code>path</code> refers to a non-empty directory.
-<code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> refers to a mount point, containing a remote channel.
-<code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> is &quot;.&quot;.</p>
-<p>Other errors may be returned for filesystem-specific reasons.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
-<code>ZX_ERR_BAD_HANDLE</code>.</p>
-
-
-#### Request {#IsolatedDevmgr.Unlink_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>path</code></td>
-            <td>
-                <code>string[4096]</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#IsolatedDevmgr.Unlink_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### Unlink2 {#IsolatedDevmgr.Unlink2}
-
 <p>Removes a child node from the this directory's list of entries.</p>
 <p>Note: this does not guarantee that the underlying object is destroyed.
 Although the link will be removed from the containing directory,
@@ -724,7 +677,7 @@ directory was found.</li>
 </ul>
 
 
-#### Request {#IsolatedDevmgr.Unlink2_Request}
+#### Request {#IsolatedDevmgr.Unlink_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -740,13 +693,13 @@ directory was found.</li>
         </tr></table>
 
 
-#### Response {#IsolatedDevmgr.Unlink2_Response}
+#### Response {#IsolatedDevmgr.Unlink_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory_Unlink2_Result'>Directory_Unlink2_Result</a></code>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory_Unlink_Result'>Directory_Unlink_Result</a></code>
             </td>
         </tr></table>
 
