@@ -183,6 +183,11 @@ Type: <code>uint32</code>
             <td><code>1936095334</code></td>
             <td>
 </td>
+        </tr><tr id="FsType.F2FS">
+            <td><code>F2FS</code></td>
+            <td><code>4268313889</code></td>
+            <td>
+</td>
         </tr></table>
 
 
