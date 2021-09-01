@@ -18,7 +18,7 @@ for documentation on the schema.</p>
 ### BuiltinBootResolver [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BuiltinBootResolver}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=103)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=106)*
 
 <p>The builtin resolver to use for the fuchsia-boot scheme, if any.</p>
 
@@ -50,7 +50,7 @@ to a nested component manager that a part of a test package.</p>
 ### BuiltinPkgResolver [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BuiltinPkgResolver}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=92)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=95)*
 
 <p>The builtin resolver to use for the fuchsia-pkg scheme, if any.</p>
 
@@ -76,7 +76,7 @@ by <code>appmgr</code>. Test scenarios commonly use this option.</p>
 ### LogDestination [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LogDestination}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=117)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=120)*
 
 <p>Where to log to.</p>
 
@@ -100,7 +100,7 @@ Type: <code>uint8</code>
 ### OutDirContents [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OutDirContents}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=188)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=191)*
 
 <p>Determine what content to expose through component manager's outgoing
 directory.</p>
@@ -131,7 +131,7 @@ directory.</p>
 ### RealmBuilderResolverAndRunner [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RealmBuilderResolverAndRunner}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=126)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=129)*
 
 <p>If and how the realm builder resolver and runner will be used.</p>
 
@@ -160,7 +160,7 @@ manager's namespace, and made available to the root realm.</p>
 ### AllowlistedDirectory  {#AllowlistedDirectory data-text="AllowlistedDirectory"}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=210)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=213)*
 
 
 
@@ -172,7 +172,7 @@ manager's namespace, and made available to the root realm.</p>
 ### AllowlistedEvent  {#AllowlistedEvent data-text="AllowlistedEvent"}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=212)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=215)*
 
 
 
@@ -184,7 +184,7 @@ manager's namespace, and made available to the root realm.</p>
 ### AllowlistedProtocol  {#AllowlistedProtocol data-text="AllowlistedProtocol"}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=214)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=217)*
 
 
 
@@ -196,7 +196,7 @@ manager's namespace, and made available to the root realm.</p>
 ### AllowlistedResolver  {#AllowlistedResolver data-text="AllowlistedResolver"}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=222)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=225)*
 
 
 
@@ -208,7 +208,7 @@ manager's namespace, and made available to the root realm.</p>
 ### AllowlistedRunner  {#AllowlistedRunner data-text="AllowlistedRunner"}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=220)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=223)*
 
 
 
@@ -220,7 +220,7 @@ manager's namespace, and made available to the root realm.</p>
 ### AllowlistedService  {#AllowlistedService data-text="AllowlistedService"}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=216)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=219)*
 
 
 
@@ -232,7 +232,7 @@ manager's namespace, and made available to the root realm.</p>
 ### AllowlistedStorage  {#AllowlistedStorage data-text="AllowlistedStorage"}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=218)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=221)*
 
 
 
@@ -289,7 +289,7 @@ submitted atomically.</p>
 ### CapabilityAllowlistEntry  {#CapabilityAllowlistEntry data-text="CapabilityAllowlistEntry"}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=226)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=229)*
 
 <p>Defines a single capability policy entry in the set of capability policy
 allowlists.</p>
@@ -351,7 +351,7 @@ that are allowed to use this specific capability.</p>
 ### CapabilityPolicyAllowlists  {#CapabilityPolicyAllowlists data-text="CapabilityPolicyAllowlists"}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=248)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=251)*
 
 <p>Defines the total set of capability allowlists. Each
 <code>source_moniker</code> + <code>capability</code> pair must be unique in the vector.</p>
@@ -373,7 +373,7 @@ that are allowed to use this specific capability.</p>
 ### ChildPolicyAllowlists  {#ChildPolicyAllowlists data-text="ChildPolicyAllowlists"}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=285)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=288)*
 
 <p>Allowlists for privileged child options.</p>
 
@@ -477,6 +477,15 @@ to events before the root component has started.</p>
                 <code>vector&lt;<a class='link' href='../fuchsia.sys2/'>fuchsia.sys2</a>/<a class='link' href='../fuchsia.sys2/#CapabilityDecl'>CapabilityDecl</a>&gt;</code>
             </td>
             <td><p>Capabilities offered from component manager's namespace.</p>
+
+</td>
+        </tr><tr id="Config.builtin_capabilities">
+            <td>17</td>
+            <td><code>builtin_capabilities</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.sys2/'>fuchsia.sys2</a>/<a class='link' href='../fuchsia.sys2/#CapabilityDecl'>CapabilityDecl</a>&gt;</code>
+            </td>
+            <td><p>Capabilities offered from component manager as built-in capabilities.</p>
 
 </td>
         </tr><tr id="Config.use_builtin_process_launcher">
@@ -613,7 +622,7 @@ component manager that is undergoing an integration test.</p>
 ### DebugRegistrationAllowlistEntry  {#DebugRegistrationAllowlistEntry data-text="DebugRegistrationAllowlistEntry"}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=259)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=262)*
 
 <p>Defines a capability policy entry in the set of debug capability policy
 allowlists.</p>
@@ -675,7 +684,7 @@ this capability in its environment's debug sction.</p>
 ### DebugRegistrationPolicyAllowlists  {#DebugRegistrationPolicyAllowlists data-text="DebugRegistrationPolicyAllowlists"}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=280)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=283)*
 
 <p>Defines the total set of debug capability allowlists.</p>
 
@@ -739,7 +748,7 @@ appmgr ignores thie field; it is only consumed by component manager.</p>
 ### JobPolicyAllowlists  {#JobPolicyAllowlists data-text="JobPolicyAllowlists"}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=162)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=165)*
 
 <p>Allowlists for Zircon job policy.</p>
 
@@ -789,7 +798,7 @@ their manifest's program object and must be using the ELF runner.</p>
 ### SecurityPolicy  {#SecurityPolicy data-text="SecurityPolicy"}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=136)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=139)*
 
 <p>Runtime security policy.</p>
 
@@ -840,7 +849,7 @@ their manifest's program object and must be using the ELF runner.</p>
 ## **UNIONS**
 
 ### AllowlistedCapability [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AllowlistedCapability data-text="AllowlistedCapability"}
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=200)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=203)*
 
 <p>Represents the class of capabilities supported to be allowlisted.</p>
 
@@ -898,7 +907,7 @@ their manifest's program object and must be using the ELF runner.</p>
         </tr></table>
 
 ### AllowlistedDebugRegistration [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AllowlistedDebugRegistration data-text="AllowlistedDebugRegistration"}
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=253)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=256)*
 
 <p>Represents the class of capabilities supported to be allowlisted.</p>
 
@@ -940,7 +949,7 @@ This value is currently set arbitrarily.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AllowlistEntryMoniker">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=159">AllowlistEntryMoniker</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=162">AllowlistEntryMoniker</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#MAX_MONIKER_LENGTH'>MAX_MONIKER_LENGTH</a></code>]</td>
             <td><p>A single entry in an allowlist, expressed in one of three forms:</p>
