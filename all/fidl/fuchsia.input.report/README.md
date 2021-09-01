@@ -751,6 +751,11 @@ will be greater than 0xFFFF, which is the max HID ProductId.</p>
             <td><code>2417819650</code></td>
             <td>
 </td>
+        </tr><tr id="VendorGoogleProductId.GOLDFISH_RGBC_LIGHT_SENSOR">
+            <td><code>GOLDFISH_RGBC_LIGHT_SENSOR</code></td>
+            <td><code>2417819651</code></td>
+            <td>
+</td>
         </tr></table>
 
 ### VendorId [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#VendorId}
