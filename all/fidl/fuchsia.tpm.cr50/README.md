@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Cr50 {#Cr50}
-*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=185)*
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=186)*
 
 
 
@@ -32,6 +32,79 @@
             </td>
         </tr></table>
 
+### CcdLock {#Cr50.CcdLock}
+
+<p>Lock case-closed debugging.</p>
+
+
+#### Request {#Cr50.CcdLock_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Cr50.CcdLock_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Cr50_CcdLock_Result'>Cr50_CcdLock_Result</a></code>
+            </td>
+        </tr></table>
+
+### CcdOpen {#Cr50.CcdOpen}
+
+<p>Put case-closed debugging into the OPEN state.
+See |CcdState| for a description of what each state means.</p>
+
+
+#### Request {#Cr50.CcdOpen_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>password</code></td>
+            <td>
+                <code>string[512]?</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Cr50.CcdOpen_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Cr50_CcdOpen_Result'>Cr50_CcdOpen_Result</a></code>
+            </td>
+        </tr></table>
+
+### CcdUnlock {#Cr50.CcdUnlock}
+
+<p>Put case-closed debugging into the UNLOCKED state.
+See |CcdState| for a description of what each state means.</p>
+
+
+#### Request {#Cr50.CcdUnlock_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>password</code></td>
+            <td>
+                <code>string[512]?</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Cr50.CcdUnlock_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Cr50_CcdUnlock_Result'>Cr50_CcdUnlock_Result</a></code>
+            </td>
+        </tr></table>
+
 ### WpGetState {#Cr50.WpGetState}
 
 <p>Get the current state of the AP BIOS flash write protect.</p>
@@ -51,12 +124,41 @@
             </td>
         </tr></table>
 
+## PhysicalPresenceNotifier {#PhysicalPresenceNotifier}
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=246)*
+
+<p>Protocol used to notify client of a pending physical presence event.
+This protocol has no form of backpressure because it is not expected to
+generate a large number of messages. An unlock or open will usually result in less
+than 20 messages.</p>
+
+
+### OnChange {#PhysicalPresenceNotifier.OnChange}
+
+<p>Called when the PP check has changed state.
+If CLOSED is the first event sent, it means that no PP check was necessary
+(i.e. CCD is already open). However, if CLOSED isn't the first event
+sent, then CLOSED indicates that the PP check timed out.</p>
+
+
+
+
+#### Response {#PhysicalPresenceNotifier.OnChange_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='#PhysicalPresenceEvent'>PhysicalPresenceEvent</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
 ### CcdCapabilitySetting  {#CcdCapabilitySetting data-text="CcdCapabilitySetting"}
-*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=114)*
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=115)*
 
 
 
@@ -90,7 +192,7 @@
 </table>
 
 ### CcdInfo  {#CcdInfo data-text="CcdInfo"}
-*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=148)*
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=149)*
 
 
 
@@ -145,7 +247,7 @@
 </table>
 
 ### Cr50_CcdGetInfo_Response  {#Cr50_CcdGetInfo_Response data-text="Cr50_CcdGetInfo_Response"}
-*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=187)*
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=188)*
 
 
 
@@ -170,8 +272,78 @@
         </tr>
 </table>
 
+### Cr50_CcdLock_Response  {#Cr50_CcdLock_Response data-text="Cr50_CcdLock_Response"}
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=194)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Cr50_CcdLock_Response.rc">
+            <td><code>rc</code></td>
+            <td>
+                <code><a class='link' href='#Cr50Rc'>Cr50Rc</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Cr50_CcdOpen_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Cr50_CcdOpen_Response data-text="Cr50_CcdOpen_Response"}
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=202)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Cr50_CcdOpen_Response.rc">
+            <td><code>rc</code></td>
+            <td>
+                <code><a class='link' href='#Cr50Rc'>Cr50Rc</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="Cr50_CcdOpen_Response.presence_checker">
+            <td><code>presence_checker</code></td>
+            <td>
+                <code><a class='link' href='#PhysicalPresenceNotifier'>PhysicalPresenceNotifier</a>?</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Cr50_CcdUnlock_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Cr50_CcdUnlock_Response data-text="Cr50_CcdUnlock_Response"}
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=211)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Cr50_CcdUnlock_Response.rc">
+            <td><code>rc</code></td>
+            <td>
+                <code><a class='link' href='#Cr50Rc'>Cr50Rc</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="Cr50_CcdUnlock_Response.presence_checker">
+            <td><code>presence_checker</code></td>
+            <td>
+                <code><a class='link' href='#PhysicalPresenceNotifier'>PhysicalPresenceNotifier</a>?</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Cr50_WpGetState_Response  {#Cr50_WpGetState_Response data-text="Cr50_WpGetState_Response"}
-*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=193)*
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=217)*
 
 
 
@@ -203,7 +375,7 @@
 ### CcdCapability [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CcdCapability}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=59)*
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=60)*
 
 <p>Case-closed debugging capabilities.</p>
 
@@ -335,7 +507,7 @@ Type: <code>uint32</code>
 ### CcdCapabilityState [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CcdCapabilityState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=103)*
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=104)*
 
 <p>Represents the state of a CCD capability.</p>
 
@@ -371,7 +543,7 @@ Type: <code>uint32</code>
 ### CcdState [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CcdState}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=42)*
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=43)*
 
 <p>State of case-closed debugging features on this device.</p>
 
@@ -410,7 +582,7 @@ Requires a long physical presence check.</p>
 ### Cr50Status [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Cr50Status}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=12)*
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=13)*
 
 <p>Vendor-specific TPM response codes.</p>
 
@@ -497,6 +669,41 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
+### PhysicalPresenceState [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PhysicalPresenceState}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=223)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PhysicalPresenceState.CLOSED">
+            <td><code>CLOSED</code></td>
+            <td><code>0</code></td>
+            <td><p>Physical presence check timed out, or there isn't one currently running.</p>
+
+</td>
+        </tr><tr id="PhysicalPresenceState.AWAITING_PRESS">
+            <td><code>AWAITING_PRESS</code></td>
+            <td><code>1</code></td>
+            <td><p>TPM is ready to receive next press.</p>
+
+</td>
+        </tr><tr id="PhysicalPresenceState.BETWEEN_PRESSES">
+            <td><code>BETWEEN_PRESSES</code></td>
+            <td><code>2</code></td>
+            <td><p>TPM is waiting - not ready to receive a press yet.</p>
+
+</td>
+        </tr><tr id="PhysicalPresenceState.DONE">
+            <td><code>DONE</code></td>
+            <td><code>3</code></td>
+            <td><p>Physical presence check succeeded and CCD is unlocked/open.</p>
+
+</td>
+        </tr></table>
+
 
 
 
@@ -504,7 +711,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### Cr50Rc [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Cr50Rc data-text="Cr50Rc"}
-*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=162)*
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=163)*
 
 <p>Response code type for cr50 commands.</p>
 
@@ -529,7 +736,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Cr50_CcdGetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Cr50_CcdGetInfo_Result data-text="Cr50_CcdGetInfo_Result"}
-*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=187)*
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=188)*
 
 
 
@@ -550,8 +757,74 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
+### Cr50_CcdLock_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Cr50_CcdLock_Result data-text="Cr50_CcdLock_Result"}
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=194)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Cr50_CcdLock_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Cr50_CcdLock_Response'>Cr50_CcdLock_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Cr50_CcdLock_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### Cr50_CcdOpen_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Cr50_CcdOpen_Result data-text="Cr50_CcdOpen_Result"}
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=202)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Cr50_CcdOpen_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Cr50_CcdOpen_Response'>Cr50_CcdOpen_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Cr50_CcdOpen_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### Cr50_CcdUnlock_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Cr50_CcdUnlock_Result data-text="Cr50_CcdUnlock_Result"}
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=211)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Cr50_CcdUnlock_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Cr50_CcdUnlock_Response'>Cr50_CcdUnlock_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Cr50_CcdUnlock_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### Cr50_WpGetState_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Cr50_WpGetState_Result data-text="Cr50_WpGetState_Result"}
-*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=193)*
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=217)*
 
 
 
@@ -572,6 +845,31 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
+### PhysicalPresenceEvent [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PhysicalPresenceEvent data-text="PhysicalPresenceEvent"}
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=235)*
+
+<p>Union passed to OnChange() event handler of |PhysicalPresenceNotifier|.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PhysicalPresenceEvent.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td><p>An error occurred while polling the TPM.</p>
+
+</td>
+        </tr><tr id="PhysicalPresenceEvent.state">
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#PhysicalPresenceState'>PhysicalPresenceState</a></code>
+            </td>
+            <td><p>Physical presence status.</p>
+
+</td>
+        </tr></table>
+
 
 
 ## **BITS**
@@ -579,7 +877,7 @@ Type: <code>uint8</code>
 ### CcdFlags [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CcdFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=120)*
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=121)*
 
 
 
@@ -639,7 +937,7 @@ connected).</p>
 ### CcdIndicator [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CcdIndicator}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=141)*
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=142)*
 
 
 
@@ -662,7 +960,7 @@ Type: <code>uint8</code>
 ### WpState [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WpState}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=170)*
+*Defined in [fuchsia.tpm.cr50/cr50.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=171)*
 
 <p>Write protect status field.</p>
 
@@ -711,6 +1009,15 @@ Otherwise WP is enabled if battery is present, disabled otherwise.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=9">CCD_CAPABILITY_COUNT_MAX</a></td>
             <td>
                     <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td>
+</td>
+        </tr>
+    <tr id="CCD_PASSWORD_MAX">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tpm.cr50/cr50.fidl;l=10">CCD_PASSWORD_MAX</a></td>
+            <td>
+                    <code>512</code>
                 </td>
                 <td><code>uint32</code></td>
             <td>
