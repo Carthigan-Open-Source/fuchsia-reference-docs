@@ -649,53 +649,6 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 
 ### Unlink {#Directory.Unlink}
 
-<p>Detaches an object from this directory object.</p>
-<p>The underlying object may or may not be deleted after this method
-completes: although the link will be removed from the containing directory,
-objects with multiple references (such as files which are still open)
-will not actually be destroyed until all references are removed.</p>
-<p>If a directory is unlinked while it still has an open reference,
-it must become read-only, preventing new entries from being created
-until all references close and the directory is destroyed.</p>
-<p><code>path</code> identifies the file which should be detached.
-If <code>path</code> contains multiple segments, separated by &quot;/&quot; characters,
-then the directory is traversed, one segment at a time, relative to the
-originally accessed Directory.</p>
-<p>Returns:
-<code>ZX_ERR_ACCESS_DENIED</code> if the connection (or the underlying filesystem) does not
-allow writable access.
-<code>ZX_ERR_INVALID_ARGS</code> if <code>path</code> contains &quot;..&quot; segments.
-<code>ZX_ERR_NOT_EMPTY</code> if <code>path</code> refers to a non-empty directory.
-<code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> refers to a mount point, containing a remote channel.
-<code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> is &quot;.&quot;.</p>
-<p>Other errors may be returned for filesystem-specific reasons.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
-<code>ZX_ERR_BAD_HANDLE</code>.</p>
-
-
-#### Request {#Directory.Unlink_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>path</code></td>
-            <td>
-                <code>string[4096]</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Directory.Unlink_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### Unlink2 {#Directory.Unlink2}
-
 <p>Removes a child node from the this directory's list of entries.</p>
 <p>Note: this does not guarantee that the underlying object is destroyed.
 Although the link will be removed from the containing directory,
@@ -721,7 +674,7 @@ directory was found.</li>
 </ul>
 
 
-#### Request {#Directory.Unlink2_Request}
+#### Request {#Directory.Unlink_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -737,13 +690,13 @@ directory was found.</li>
         </tr></table>
 
 
-#### Response {#Directory.Unlink2_Response}
+#### Response {#Directory.Unlink_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Directory_Unlink2_Result'>Directory_Unlink2_Result</a></code>
+                <code><a class='link' href='#Directory_Unlink_Result'>Directory_Unlink_Result</a></code>
             </td>
         </tr></table>
 
@@ -797,7 +750,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 ## DirectoryAdmin {#DirectoryAdmin}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=880)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=846)*
 
 <p>DirectoryAdmin defines a directory which is capable of handling
 administrator tasks within the filesystem.</p>
@@ -1552,53 +1505,6 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 
 ### Unlink {#DirectoryAdmin.Unlink}
 
-<p>Detaches an object from this directory object.</p>
-<p>The underlying object may or may not be deleted after this method
-completes: although the link will be removed from the containing directory,
-objects with multiple references (such as files which are still open)
-will not actually be destroyed until all references are removed.</p>
-<p>If a directory is unlinked while it still has an open reference,
-it must become read-only, preventing new entries from being created
-until all references close and the directory is destroyed.</p>
-<p><code>path</code> identifies the file which should be detached.
-If <code>path</code> contains multiple segments, separated by &quot;/&quot; characters,
-then the directory is traversed, one segment at a time, relative to the
-originally accessed Directory.</p>
-<p>Returns:
-<code>ZX_ERR_ACCESS_DENIED</code> if the connection (or the underlying filesystem) does not
-allow writable access.
-<code>ZX_ERR_INVALID_ARGS</code> if <code>path</code> contains &quot;..&quot; segments.
-<code>ZX_ERR_NOT_EMPTY</code> if <code>path</code> refers to a non-empty directory.
-<code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> refers to a mount point, containing a remote channel.
-<code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> is &quot;.&quot;.</p>
-<p>Other errors may be returned for filesystem-specific reasons.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
-<code>ZX_ERR_BAD_HANDLE</code>.</p>
-
-
-#### Request {#DirectoryAdmin.Unlink_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>path</code></td>
-            <td>
-                <code>string[4096]</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#DirectoryAdmin.Unlink_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### Unlink2 {#DirectoryAdmin.Unlink2}
-
 <p>Removes a child node from the this directory's list of entries.</p>
 <p>Note: this does not guarantee that the underlying object is destroyed.
 Although the link will be removed from the containing directory,
@@ -1624,7 +1530,7 @@ directory was found.</li>
 </ul>
 
 
-#### Request {#DirectoryAdmin.Unlink2_Request}
+#### Request {#DirectoryAdmin.Unlink_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1640,13 +1546,13 @@ directory was found.</li>
         </tr></table>
 
 
-#### Response {#DirectoryAdmin.Unlink2_Response}
+#### Response {#DirectoryAdmin.Unlink_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Directory_Unlink2_Result'>Directory_Unlink2_Result</a></code>
+                <code><a class='link' href='#Directory_Unlink_Result'>Directory_Unlink_Result</a></code>
             </td>
         </tr></table>
 
@@ -2677,15 +2583,15 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 &lt;EMPTY&gt;
 
 ### Directory_Rename2_Response  {#Directory_Rename2_Response data-text="Directory_Rename2_Response"}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=796)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=762)*
 
 
 
 
 &lt;EMPTY&gt;
 
-### Directory_Unlink2_Response  {#Directory_Unlink2_Response data-text="Directory_Unlink2_Response"}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=708)*
+### Directory_Unlink_Response  {#Directory_Unlink_Response data-text="Directory_Unlink_Response"}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=674)*
 
 
 
@@ -2727,7 +2633,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo  {#FilesystemInfo data-text="FilesystemInfo"}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=850)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=816)*
 
 
 
@@ -3109,7 +3015,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Directory_Rename2_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Rename2_Result data-text="Directory_Rename2_Result"}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=796)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=762)*
 
 
 
@@ -3130,20 +3036,20 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Directory_Unlink2_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Unlink2_Result data-text="Directory_Unlink2_Result"}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=708)*
+### Directory_Unlink_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Unlink_Result data-text="Directory_Unlink_Result"}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=674)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Directory_Unlink2_Result.response">
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Directory_Unlink_Result.response">
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Directory_Unlink2_Response'>Directory_Unlink2_Response</a></code>
+                <code><a class='link' href='#Directory_Unlink_Response'>Directory_Unlink_Response</a></code>
             </td>
             <td>
 </td>
-        </tr><tr id="Directory_Unlink2_Result.err">
+        </tr><tr id="Directory_Unlink_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3428,7 +3334,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_FS_NAME_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=848">MAX_FS_NAME_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=814">MAX_FS_NAME_BUFFER</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -3517,7 +3423,7 @@ for a node type is to take 'mode', bitwise AND it with the
 </td>
         </tr>
     <tr id="MOUNT_CREATE_FLAG_REPLACE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=846">MOUNT_CREATE_FLAG_REPLACE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=812">MOUNT_CREATE_FLAG_REPLACE</a></td>
             <td>
                     <code>1</code>
                 </td>
