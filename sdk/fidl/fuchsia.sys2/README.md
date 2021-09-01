@@ -1541,7 +1541,7 @@ started by binding to it.</p>
 ### StorageId [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StorageId}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=82)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=83)*
 
 <p>Declares which identifier to use to key a component's isolated storage directory.</p>
 
@@ -2083,7 +2083,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 ### DirectoryDecl  {#DirectoryDecl data-text="DirectoryDecl"}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=47)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=48)*
 
 <p>Declares a directory capability backed by this component.</p>
 <p>To learn more about directories, see:
@@ -2315,6 +2315,31 @@ it is killed.</p>
             </td>
             <td><p>Handler for resuming from event
 This will be absent if this is an async event.</p>
+
+</td>
+        </tr></table>
+
+### EventDecl  {#EventDecl data-text="EventDecl"}
+
+
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=118)*
+
+<p>Declares an event capability which component instances may subscribe to.
+This type cannot be used in <code>fuchsia.sys2.ComponentDecl</code>. It is only used for
+the framework's built-in capabilities declared in <code>fuchsia.component.internal.Config</code>.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="EventDecl.name">
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+            <td><p>The name of this event.
+Must be non-empty, unique among built-in capabilities.</p>
 
 </td>
         </tr></table>
@@ -3221,7 +3246,7 @@ image, or program arguments.</p>
 ### ProtocolDecl  {#ProtocolDecl data-text="ProtocolDecl"}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=35)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=36)*
 
 <p>Declares a protocol capability backed by this component.</p>
 <p>To learn more about protocols, see:
@@ -3306,7 +3331,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 ### ResolverDecl  {#ResolverDecl data-text="ResolverDecl"}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=105)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=106)*
 
 <p>Declares a resolver which is responsible for resolving component URLs to actual components.
 See <code>fuchsia.sys2.ComponentResolver</code> for the protocol resolvers are expected to implement.</p>
@@ -3383,7 +3408,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
 ### RunnerDecl  {#RunnerDecl data-text="RunnerDecl"}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=94)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=95)*
 
 <p>Declares a runner capability backed by a service.</p>
 
@@ -3501,7 +3526,7 @@ defined by this component.</p>
 ### ServiceDecl  {#ServiceDecl data-text="ServiceDecl"}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=23)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=24)*
 
 <p>Declares a service capability backed by this component.</p>
 <p>To learn more about services, see:
@@ -3598,7 +3623,7 @@ of the ComponentController protocol.</p>
 ### StorageDecl  {#StorageDecl data-text="StorageDecl"}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=60)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=61)*
 
 <p>Declares a storage capability backed by a directory from which data, cache,
 or meta storage can be offered.</p>
@@ -4080,6 +4105,13 @@ until it is canceled.</p>
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#ResolverDecl'>ResolverDecl</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="CapabilityDecl.event">
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='#EventDecl'>EventDecl</a></code>
             </td>
             <td>
 </td>
