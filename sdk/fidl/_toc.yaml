@@ -23,8 +23,6 @@ toc:
     path: /reference/fidl/fuchsia.accessibility.virtualkeyboard
   - title: fuchsia.appmgr
     path: /reference/fidl/fuchsia.appmgr
-  - title: fuchsia.auth
-    path: /reference/fidl/fuchsia.auth
   - title: fuchsia.auth.oldtokens
     path: /reference/fidl/fuchsia.auth.oldtokens
   - title: fuchsia.blobfs
