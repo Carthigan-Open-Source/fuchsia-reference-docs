@@ -51,6 +51,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.auth/index">fuchsia.auth</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.auth.oldtokens/index">fuchsia.auth.oldtokens</a></td>
     <td></td>
 </tr>
