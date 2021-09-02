@@ -545,6 +545,8 @@ toc:
     path: /reference/fidl/fuchsia.posix.socket
   - title: fuchsia.posix.socket.raw
     path: /reference/fidl/fuchsia.posix.socket.raw
+  - title: fuchsia.power.button
+    path: /reference/fidl/fuchsia.power.button
   - title: fuchsia.power.manager
     path: /reference/fidl/fuchsia.power.manager
   - title: fuchsia.power.profile
