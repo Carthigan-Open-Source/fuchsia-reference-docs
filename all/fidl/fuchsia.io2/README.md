@@ -795,31 +795,6 @@ directory was found.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>path</code></td>
-            <td>
-                <code><a class='link' href='#Path'>Path</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Directory.Unlink_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Directory_Unlink_Result'>Directory_Unlink_Result</a></code>
-            </td>
-        </tr></table>
-
-### Unlink2 {#Directory.Unlink2}
-
-
-
-#### Request {#Directory.Unlink2_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#Name'>Name</a></code>
@@ -832,13 +807,13 @@ directory was found.</li>
         </tr></table>
 
 
-#### Response {#Directory.Unlink2_Response}
+#### Response {#Directory.Unlink_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Directory_Unlink2_Result'>Directory_Unlink2_Result</a></code>
+                <code><a class='link' href='#Directory_Unlink_Result'>Directory_Unlink_Result</a></code>
             </td>
         </tr></table>
 
@@ -2343,7 +2318,7 @@ not extend beyond the beginning of the file.</p>
 </table>
 
 ### Directory_Link_Response  {#Directory_Link_Response data-text="Directory_Link_Response"}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=162)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=158)*
 
 
 
@@ -2351,15 +2326,7 @@ not extend beyond the beginning of the file.</p>
 &lt;EMPTY&gt;
 
 ### Directory_Rename_Response  {#Directory_Rename_Response data-text="Directory_Rename_Response"}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=140)*
-
-
-
-
-&lt;EMPTY&gt;
-
-### Directory_Unlink2_Response  {#Directory_Unlink2_Response data-text="Directory_Unlink2_Response"}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=111)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=136)*
 
 
 
@@ -2367,7 +2334,7 @@ not extend beyond the beginning of the file.</p>
 &lt;EMPTY&gt;
 
 ### Directory_Unlink_Response  {#Directory_Unlink_Response data-text="Directory_Unlink_Response"}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=106)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=107)*
 
 
 
@@ -2725,7 +2692,7 @@ on that file.</p>
 ### OpenMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OpenMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=179)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=175)*
 
 <p>Options related to node creation during <a class='link' href='#Directory.Open'>Directory.Open</a>.</p>
 
@@ -3181,7 +3148,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 ### DirectoryInfo  {#DirectoryInfo data-text="DirectoryInfo"}
 
 
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=202)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=198)*
 
 <p>Auxiliary data for the directory representation of a node.
 The selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
@@ -3477,7 +3444,7 @@ node connection.</p>
 ### UnlinkOptions  {#UnlinkOptions data-text="UnlinkOptions"}
 
 
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=205)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=201)*
 
 <p>Options for <a class='link' href='#Directory.Unlink'>Directory.Unlink</a>.</p>
 
@@ -3587,7 +3554,7 @@ directory.</p>
         </tr></table>
 
 ### Directory_Link_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Link_Result data-text="Directory_Link_Result"}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=162)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=158)*
 
 
 
@@ -3609,7 +3576,7 @@ directory.</p>
         </tr></table>
 
 ### Directory_Rename_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Rename_Result data-text="Directory_Rename_Result"}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=140)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=136)*
 
 
 
@@ -3630,30 +3597,8 @@ directory.</p>
 </td>
         </tr></table>
 
-### Directory_Unlink2_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Unlink2_Result data-text="Directory_Unlink2_Result"}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=111)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Directory_Unlink2_Result.response">
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Directory_Unlink2_Response'>Directory_Unlink2_Response</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Directory_Unlink2_Result.err">
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
 ### Directory_Unlink_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Unlink_Result data-text="Directory_Unlink_Result"}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=106)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=107)*
 
 
 
@@ -4553,7 +4498,7 @@ contents by triggering name conflicts during node creation.</p>
 ### UnlinkFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#UnlinkFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=210)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory.fidl;l=206)*
 
 <p>Flags for <a class='link' href='#Directory.Unlink'>Directory.Unlink</a>.</p>
 
