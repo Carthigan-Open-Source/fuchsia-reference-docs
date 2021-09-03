@@ -82,7 +82,7 @@ Command | Category | Description
 [qemu](cmd/qemu.md) | [Run, inspect and debug](run_inspect_and_debug) | start fuchsia in qemu with a FVM disk
 [reboot](cmd/reboot.md) | [Device management](device_management) | reboot a target fuchsia system
 [report-bug](cmd/report-bug.md) | [Software delivery](software_delivery) | report a bug for an fx command
-[repro](cmd/repro.md) | [Build](build) | [EXPERIMENTAL] locally replicate the result of infra builds and tests
+[repro](cmd/repro.md) | [Build](build) | Locally replicate the result of infra builds and tests
 [run](cmd/run.md) | [Software delivery](software_delivery) | build Fuchsia and push to device
 [run-host-tests](cmd/run-host-tests.md) | [Run, inspect and debug](run_inspect_and_debug) | DEPRECATED! build and run tests on host
 [run-netboot](cmd/run-netboot.md) | [Run, inspect and debug](run_inspect_and_debug) | start fuchsia in qemu via netboot
@@ -171,6 +171,7 @@ Command | Category | Description
 [pending-commits](cmd/pending-commits.md) | [Source tree](source_tree) | view commits not yet published to global integration
 [qemu-cipd-ensure](cmd/qemu-cipd-ensure.md) | [Other](other) | Generate CIPD files to download the current QEMU package.
 [regen-goldens](cmd/regen-goldens.md) | [Source tree](source_tree) | regenerates golden files in the source tree
+[remove-update-source](cmd/remove-update-source.md) | [Software delivery](software_delivery) | deregisters dev host as target's update source
 [roll-compiler](cmd/roll-compiler.md) | [Other](other) | 
 [run-dart-action](cmd/run-dart-action.md) | [Run, inspect and debug](run_inspect_and_debug) | Run Dart actions (analysis, test, target-test)
 [run-e2e-tests](cmd/run-e2e-tests.md) | [Run, inspect and debug](run_inspect_and_debug) | run e2e tests
@@ -203,6 +204,7 @@ Command | Category | Description
 [traceutil](cmd/traceutil.md) | [Run, inspect and debug](run_inspect_and_debug) | Fuchsia tracing utility
 [triage](cmd/triage.md) | [Run, inspect and debug](run_inspect_and_debug) | generate a report of error conditions
 [unarchive-package](cmd/unarchive-package.md) | [Software delivery](software_delivery) | unarchive a Fuchsia package archive in FAR format
+[update-rust-3p-outdated](cmd/update-rust-3p-outdated.md) | [Source tree](source_tree) | updates external Rust dependencies with latest from crates.io
 [update-rust-3p-owners](cmd/update-rust-3p-owners.md) | [Source tree](source_tree) | updates OWNERS files for Rust third\_party dependencies
 [update-rustc-third-party](cmd/update-rustc-third-party.md) | [Source tree](source_tree) | updates rustc\_library and rustc\_binary third\_party dependencies
 [wipe-partition-tables](cmd/wipe-partition-tables.md) | [Other](other) | run bootserver for wiping partition tables

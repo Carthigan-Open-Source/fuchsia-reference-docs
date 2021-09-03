@@ -24,7 +24,7 @@ Command | Description
 [list-products](cmd/list-products.md) | list products available for building
 [ninja](cmd/ninja.md) | directly run the build system. Don't use for regular workflows.
 [ninjatrace2json](cmd/ninjatrace2json.md) | Collect Ninja trace information for analysis in chrome://tracing
-[repro](cmd/repro.md) | [EXPERIMENTAL] locally replicate the result of infra builds and tests
+[repro](cmd/repro.md) | Locally replicate the result of infra builds and tests
 [self-build](cmd/self-build.md) | build the minimal host dependencies to run fx main workflows
 [set](cmd/set.md) | set up a build directory
 [set-build-dir](cmd/set-build-dir.md) | set the default build directory used by other fx commands

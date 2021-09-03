@@ -21,6 +21,7 @@ Command | Description
 [delta](cmd/delta.md) | compare all built Fuchsia packages with a prior package snapshot
 [gc](cmd/gc.md) | garbage collect packages on the target (reboots!)
 [mkinstaller](cmd/mkinstaller.md) | make a Fuchsia installer image
+[remove-update-source](cmd/remove-update-source.md) | deregisters dev host as target's update source
 [save-package-stats](cmd/save-package-stats.md) | take a snapshot of all built Fuchsia packages
 [show-package](cmd/show-package.md) | lists package contents
 [unarchive-package](cmd/unarchive-package.md) | unarchive a Fuchsia package archive in FAR format

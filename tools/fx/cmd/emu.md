@@ -3,13 +3,14 @@
 start fuchsia in an emulator
 
 ```none
-usage: fx emu [-a <mode>] [-c <text>] [-N [-I <ifname>]] [-u <path>] [-g <port> [-r <fps>] [-t <cmd>]] [-x <port> [-X <directory>]] [-e <directory>] [-w <size>] [-s <cpus>] [-m <mb>] [-k <authorized_keys_file>] [-K <kernel_image>] [-z <zbi_image>] [-f <fvm_image>] [-p mouse|touch] [-H|--headless] [--audio] [--hidpi-scaling] [--software-gpu] [--debugger]
+usage: fx emu [-a <mode>] [-c <text>] [-N [-I <ifname>]] [-u <path>] [-v <build_variant>] [-g <port> [-r <fps>] [-t <cmd>]] [-x <port> [-X <directory>]] [-e <directory>] [-w <size>] [-s <cpus>] [-m <mb>] [-k <authorized_keys_file>] [-K <kernel_image>] [-z <zbi_image>] [-f <fvm_image>] [-p mouse|touch] [-H|--headless] [--audio] [--hidpi-scaling] [--software-gpu] [--debugger]
   -a <mode> acceleration mode (auto, off, kvm, hvf, hax), default is auto
   -c <text> append item to kernel command line
   -ds <size> extends the fvm image size to <size> bytes. Default is twice the original size
   -N run with emulated nic via tun/tap
   -I <ifname> uses the tun/tap interface named ifname
   -u <path> execute emu if-up script, default: linux: no script, macos: tap ifup script.
+  -v <build_variant> uses the build system variant to modify the total memory.
   -e <directory> location of emulator, defaults to looking in prebuilt/third_party/aemu/PLATFORM
   -g <port> enable gRPC service on port to control the emulator, default is 5556 when WebRTC service is enabled
   -r <fps> webrtc frame rate when using gRPC service, default is 30
