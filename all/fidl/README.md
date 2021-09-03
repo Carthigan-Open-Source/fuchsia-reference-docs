@@ -2983,6 +2983,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.power.button/index">fuchsia.power.button</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.power.manager/index">fuchsia.power.manager</a></td>
     <td></td>
 </tr>
