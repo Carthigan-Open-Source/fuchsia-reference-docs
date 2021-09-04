@@ -261,6 +261,11 @@ Type: <code>uint64</code>
             <td><code>5098138367824181381</code></td>
             <td>
 </td>
+        </tr><tr id="MessageIds.IS_EDITING">
+            <td><code>IS_EDITING</code></td>
+            <td><code>7929397702469018160</code></td>
+            <td>
+</td>
         </tr><tr id="MessageIds.LAST_ELEMENT">
             <td><code>LAST_ELEMENT</code></td>
             <td><code>15462233321486396117</code></td>
@@ -436,6 +441,11 @@ Type: <code>uint64</code>
             <td><code>5953026001641679141</code></td>
             <td>
 </td>
+        </tr><tr id="MessageIds.ROLE_SEARCH_BOX">
+            <td><code>ROLE_SEARCH_BOX</code></td>
+            <td><code>6790524309425674810</code></td>
+            <td>
+</td>
         </tr><tr id="MessageIds.ROLE_SLIDER">
             <td><code>ROLE_SLIDER</code></td>
             <td><code>17559388875724718908</code></td>
@@ -449,6 +459,11 @@ Type: <code>uint64</code>
         </tr><tr id="MessageIds.ROLE_TABLE">
             <td><code>ROLE_TABLE</code></td>
             <td><code>14229885271868736074</code></td>
+            <td>
+</td>
+        </tr><tr id="MessageIds.ROLE_TEXT_FIELD">
+            <td><code>ROLE_TEXT_FIELD</code></td>
+            <td><code>10626877238438731168</code></td>
             <td>
 </td>
         </tr><tr id="MessageIds.ROLE_TOGGLESWITCH">
