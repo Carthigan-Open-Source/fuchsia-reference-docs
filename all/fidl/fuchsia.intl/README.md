@@ -119,6 +119,37 @@ epoch.</p>
             </td>
         </tr></table>
 
+### GetTimeZoneInfo {#TimeZones.GetTimeZoneInfo}
+
+<p>Retrieves details about a time zone at a specified one.</p>
+
+
+#### Request {#TimeZones.GetTimeZoneInfo_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>time_zone_id</code></td>
+            <td>
+                <code><a class='link' href='#TimeZoneId'>TimeZoneId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>at_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#TimeZones.GetTimeZoneInfo_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TimeZones_GetTimeZoneInfo_Result'>TimeZones_GetTimeZoneInfo_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -231,6 +262,24 @@ Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday<
             <td><code>absolute_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TimeZones_GetTimeZoneInfo_Response  {#TimeZones_GetTimeZoneInfo_Response data-text="TimeZones_GetTimeZoneInfo_Response"}
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=99)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TimeZones_GetTimeZoneInfo_Response.time_zone_info">
+            <td><code>time_zone_info</code></td>
+            <td>
+                <code><a class='link' href='#TimeZoneInfo'>TimeZoneInfo</a></code>
             </td>
             <td>
 </td>
@@ -473,7 +522,7 @@ Type: <code>int32</code>
 ### CivilTime  {#CivilTime data-text="CivilTime"}
 
 
-*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=96)*
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=107)*
 
 <p>Describes a time on a civil calendar (Gregorian), with nanosecond precision. This is roughly
 equivalent to the <code>tm</code> struct in <code>time.h</code> in the C standard library, and is intended as a
@@ -703,6 +752,40 @@ used.</p>
 </td>
         </tr></table>
 
+### TimeZoneInfo  {#TimeZoneInfo data-text="TimeZoneInfo"}
+
+
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=135)*
+
+<p>Describes a Time Zone's properties at a particular moment in time.</p>
+<p>TODO(fxbug.dev/81902): Additional fields with a breakdown of offsets and DST status.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="TimeZoneInfo.id">
+            <td>1</td>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#TimeZoneId'>TimeZoneId</a></code>
+            </td>
+            <td><p>The time zone's IANA ID.</p>
+
+</td>
+        </tr><tr id="TimeZoneInfo.total_offset_at_time">
+            <td>2</td>
+            <td><code>total_offset_at_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>The total offset (including Daylight Savings, if the time zone is in Daylight Savings Time)
+from UTC at the queried time (<code>at_time</code>). If the time zone is ahead of UTC, this will be a
+positive value; if behind UTC, a negative value.</p>
+
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
@@ -743,6 +826,28 @@ used.</p>
             <td>
 </td>
         </tr><tr id="TimeZones_CivilToAbsoluteTime_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#TimeZonesError'>TimeZonesError</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### TimeZones_GetTimeZoneInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TimeZones_GetTimeZoneInfo_Result data-text="TimeZones_GetTimeZoneInfo_Result"}
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=99)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TimeZones_GetTimeZoneInfo_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TimeZones_GetTimeZoneInfo_Response'>TimeZones_GetTimeZoneInfo_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="TimeZones_GetTimeZoneInfo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TimeZonesError'>TimeZonesError</a></code>
