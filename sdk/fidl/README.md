@@ -27,6 +27,14 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.examples.routing.echo/index">fidl.examples.routing.echo</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.components/index">fidl.test.components</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.accessibility/index">fuchsia.accessibility</a></td>
     <td></td>
 </tr>
@@ -1254,6 +1262,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.test/index">fuchsia.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.test.echofactory/index">fuchsia.test.echofactory</a></td>
     <td></td>
 </tr>
 <tr>

@@ -11,6 +11,10 @@ toc:
     path: /reference/fidl/ddk.hw.wlan.wlaninfo
   - title: fidl.examples.echo
     path: /reference/fidl/fidl.examples.echo
+  - title: fidl.examples.routing.echo
+    path: /reference/fidl/fidl.examples.routing.echo
+  - title: fidl.test.components
+    path: /reference/fidl/fidl.test.components
   - title: fuchsia.accessibility
     path: /reference/fidl/fuchsia.accessibility
   - title: fuchsia.accessibility.gesture
@@ -613,6 +617,8 @@ toc:
     path: /reference/fidl/fuchsia.telephony.snoop
   - title: fuchsia.test
     path: /reference/fidl/fuchsia.test
+  - title: fuchsia.test.echofactory
+    path: /reference/fidl/fuchsia.test.echofactory
   - title: fuchsia.test.internal
     path: /reference/fidl/fuchsia.test.internal
   - title: fuchsia.test.manager
