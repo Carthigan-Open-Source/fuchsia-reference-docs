@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Io1Harness {#Io1Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=95)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=115)*
 
 
 
@@ -67,10 +67,7 @@ given <code>flags</code>.</p>
 
 <p>Serves a directory that holds a child <code>remote_directory</code> with name
 <code>dir_name</code>. The <code>directory_request</code> connection to the root directory
-has rights defined by <code>flags</code>.
-Note: This might not actually be needed for the defined io1 tests, but
-still might be useful for future testing if a fs forwards the correct
-request to the remote.</p>
+has rights defined by <code>flags</code>.</p>
 <ul>
 <li><code>remote_directory</code> the client end of the child remote directory.</li>
 <li><code>name</code> the name of the child remote directory in the root directory.</li>
@@ -109,7 +106,7 @@ GetDirectory and then delete this method.</p>
 
 
 ## Io2Harness {#Io2Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=140)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=157)*
 
 <p>Stub harness api for the io2.fidl protocol.
 TODO(fxbug.dev/46082): Add separate io2 test harness api once we come up with a
@@ -160,8 +157,10 @@ and directory entires should be read-only.</p>
 ### Directory [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Directory data-text="Directory"}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=70)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=80)*
 
+<p>Directory entries should support opening with any combination of read/write/execute rights.
+If <code>no_admin</code> is false, the admin right should also be supported.</p>
 
 
 
@@ -190,8 +189,12 @@ and directory entires should be read-only.</p>
 ### File  {#File data-text="File"}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=78)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=93)*
 
+<p>File object which supports read rights.  If the configuration parameter <code>immutable_file</code> is
+false, must also support write rights, and attempting to open as executable should fail.</p>
+<p>This is because W^X is enforced at the filesystem level to complement Fuchsia's security model.
+TODO(fxbug.dev/37534): If executable pseudofiles are required, use ExecFile.</p>
 
 
 
@@ -262,13 +265,13 @@ support mutation.</p>
             <td><p>Directories are read-only.</p>
 
 </td>
-        </tr><tr id="Io1Config.no_exec">
+        </tr><tr id="Io1Config.no_execfile">
             <td>3</td>
-            <td><code>no_exec</code></td>
+            <td><code>no_execfile</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>The exec right is not supported.</p>
+            <td><p>ExecFile objects are not supported.</p>
 
 </td>
         </tr><tr id="Io1Config.no_vmofile">
@@ -277,7 +280,7 @@ support mutation.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Vmofiles are not supported.</p>
+            <td><p>VmoFile objects are not supported.</p>
 
 </td>
         </tr><tr id="Io1Config.no_remote_dir">
@@ -334,13 +337,37 @@ support mutation.</p>
             <td><p>The SetAttr method is not supported.</p>
 
 </td>
+        </tr><tr id="Io1Config.no_get_token">
+            <td>11</td>
+            <td><code>no_get_token</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>The GetToken method is not supported.</p>
+
+</td>
+        </tr><tr id="Io1Config.non_conformant_path_handling">
+            <td>12</td>
+            <td><code>non_conformant_path_handling</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Path handling does not conform to in-tree behavior.
+TODO(fxbug.dev/82672): Ensure all libraries are conformant and remove this option.
+Currently the only non-conformant implementation being tested is the SDK VFS.</p>
+
+</td>
         </tr></table>
 
 ### VmoFile [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VmoFile data-text="VmoFile"}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=83)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=103)*
 
+<p>Vmo-backed file object which supports opening as readable + writable.</p>
+<p>Since W^X is currently enforced at the filesystem level to complement Fuchsia's security model,
+and VmoFiles are mutable, attempting to open as executable should fail with ACCESS_DENIED.
+TODO(fxbug.dev/37534): If executable pseudofiles are required, use ExecFile.</p>
 
 
 
@@ -369,7 +396,7 @@ support mutation.</p>
 ## **UNIONS**
 
 ### DirectoryEntry [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DirectoryEntry data-text="DirectoryEntry"}
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=88)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=108)*
 
 
 

@@ -18,11 +18,11 @@ other parts of the system.</p>
 ## **PROTOCOLS**
 
 ## Account {#Account}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=77)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=76)*
 
-<p>A protocol that exposes information about the personae and recovery account
-for a Fuchsia account and provides methods to manipulate these. It also
-exposes a writable data directory.</p>
+<p>A protocol that exposes information about the personae for a system account
+and provides methods to manipulate these. It also exposes a writable data
+directory.</p>
 <p>An Account provides access to sensitive long term identifiers and is only
 intended only for use by a small number of trusted system components.</p>
 
@@ -199,7 +199,7 @@ one of the personae for the account.</p>
     <tr>
             <td><code>id</code></td>
             <td>
-                <code><a class='link' href='#LocalPersonaId'>LocalPersonaId</a></code>
+                <code><a class='link' href='#PersonaId'>PersonaId</a></code>
             </td>
         </tr><tr>
             <td><code>persona</code></td>
@@ -222,7 +222,7 @@ one of the personae for the account.</p>
 ### GetPersonaIds {#Account.GetPersonaIds}
 
 <p>Returns a vector of all the personae defined for the account.
-NOTE: Currently all Fuchsia accounts have exactly one persona.</p>
+NOTE: Currently all accounts have exactly one persona.</p>
 
 
 #### Request {#Account.GetPersonaIds_Request}
@@ -383,7 +383,7 @@ set when creating the AccountListener.</p>
     <tr>
             <td><code>account_id</code></td>
             <td>
-                <code><a class='link' href='#LocalAccountId'>LocalAccountId</a></code>
+                <code><a class='link' href='#AccountId'>AccountId</a></code>
             </td>
         </tr></table>
 
@@ -439,7 +439,7 @@ empty.</p>
 ## AccountManager {#AccountManager}
 *Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=21)*
 
-<p>AccountManager manages the overall state of Fuchsia accounts and personae on
+<p>AccountManager manages the overall state of system accounts and personae on
 a Fuchsia device, installation of the AuthProviders that are used to obtain
 authentication tokens for these accounts, and access to TokenManagers for
 these accounts.</p>
@@ -469,7 +469,7 @@ authentication mechanisms.</p>
     <tr>
             <td><code>id</code></td>
             <td>
-                <code><a class='link' href='#LocalAccountId'>LocalAccountId</a></code>
+                <code><a class='link' href='#AccountId'>AccountId</a></code>
             </td>
         </tr><tr>
             <td><code>password</code></td>
@@ -496,7 +496,7 @@ authentication mechanisms.</p>
 
 ### DeprecatedProvisionNewAccount {#AccountManager.DeprecatedProvisionNewAccount}
 
-<p>Adds a new Fuchsia account to the current device using the
+<p>Adds a new system account to the current device using the
 supplied password as the only authentication mechanism. The
 account is automatically unlocked and the supplied channel
 is connected to read properties of and perform operations on
@@ -562,7 +562,7 @@ authentication on this account
     <tr>
             <td><code>id</code></td>
             <td>
-                <code><a class='link' href='#LocalAccountId'>LocalAccountId</a></code>
+                <code><a class='link' href='#AccountId'>AccountId</a></code>
             </td>
         </tr><tr>
             <td><code>context_provider</code></td>
@@ -648,7 +648,7 @@ account given the provided scenario.</p>
     <tr>
             <td><code>id</code></td>
             <td>
-                <code><a class='link' href='#LocalAccountId'>LocalAccountId</a></code>
+                <code><a class='link' href='#AccountId'>AccountId</a></code>
             </td>
         </tr></table>
 
@@ -684,7 +684,7 @@ account given the provided scenario.</p>
 
 ### ProvisionNewAccount {#AccountManager.ProvisionNewAccount}
 
-<p>Adds a new Fuchsia account to the current device. If a storage
+<p>Adds a new system account to the current device. If a storage
 unlock-capable authentication mechanism is provided, a single
 enrollment will be created of that mechanism.</p>
 <p><code>lifetime</code> The lifetime of the account
@@ -761,7 +761,7 @@ be sent to the listener.</p>
 
 ### RemoveAccount {#AccountManager.RemoveAccount}
 
-<p>Removes a provisioned Fuchsia account from the current device, revoking
+<p>Removes a provisioned system account from the current device, revoking
 any credentials that are held for the account.</p>
 <p><code>id</code> The account's identifier as returned by GetAccountIds()
 <code>force</code> If true, continues removing the account even if revocation of
@@ -776,7 +776,7 @@ of the credentials may have been deleted.</p>
     <tr>
             <td><code>id</code></td>
             <td>
-                <code><a class='link' href='#LocalAccountId'>LocalAccountId</a></code>
+                <code><a class='link' href='#AccountId'>AccountId</a></code>
             </td>
         </tr><tr>
             <td><code>force</code></td>
@@ -797,7 +797,7 @@ of the credentials may have been deleted.</p>
         </tr></table>
 
 ## AuthListener {#AuthListener}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=20)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=19)*
 
 <p>A protocol to receive events when the authentication state of an account
 changes.</p>
@@ -848,11 +848,11 @@ changes.</p>
 &lt;EMPTY&gt;
 
 ## AuthTarget {#AuthTarget}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=39)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=38)*
 
 <p>A protocol that is extended by other protocols defining an entity
-(referred to as the &quot;target&quot;) with an authentication state, such as a
-Fuchsia account or persona.</p>
+(referred to as the &quot;target&quot;) with an authentication state, such as an
+account or persona.</p>
 <p>AuthTarget defines a set of methods to monitor the current authentication
 state of an entity and to request changes in that authentication state.</p>
 
@@ -934,10 +934,10 @@ callback</p>
         </tr></table>
 
 ## Persona {#Persona}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=180)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=179)*
 
-<p>A protocol that exposes basic information about a Fuchsia persona and access
-to the authentication tokens that are visible through it.</p>
+<p>A protocol that exposes basic information about a persona and access to the
+authentication tokens that are visible through it.</p>
 <p>Note a Persona purposefully does not provide access to a long term
 identifier for the persona. This is to support components in the system that
 work with short lived identifiers (e.g. SessionManager), but note that long
@@ -969,45 +969,6 @@ term identifiers can usually still be derived via the TokenManger protocol.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#AuthTarget_GetAuthState_Result'>AuthTarget_GetAuthState_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetKeyManager {#Persona.GetKeyManager}
-
-<p>Connects a channel to access and manage key material that is consistent
-across all devices with access to this persona.</p>
-<p>Persona key storage is a very limited resource. Only a small number of
-core components should use KeyManager, often in order to supply more
-scalable forms of synchronization to other applications (e.g. Ledger).</p>
-<p><code>application_url</code> A url for the component that this channel will be
-used by. Applications are only allowed to access
-their own keys.
-<code>key_manager</code> The server end of a <code>KeyManager</code> channel</p>
-
-
-#### Request {#Persona.GetKeyManager_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>application_url</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#component_url'>component_url</a></code>
-            </td>
-        </tr><tr>
-            <td><code>key_manager</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.identity.keys/'>fuchsia.identity.keys</a>/<a class='link' href='../fuchsia.identity.keys/#KeyManager'>KeyManager</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Persona.GetKeyManager_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Persona_GetKeyManager_Result'>Persona_GetKeyManager_Result</a></code>
             </td>
         </tr></table>
 
@@ -1122,7 +1083,7 @@ callback</p>
 ### AccountAuthState  {#AccountAuthState data-text="AccountAuthState"}
 *Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=169)*
 
-<p>An <code>AuthState</code> along with the account that it applies to.</p>
+<p>An <code>AuthState</code> along with the system account that it applies to.</p>
 
 
 
@@ -1130,9 +1091,9 @@ callback</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountAuthState.account_id">
             <td><code>account_id</code></td>
             <td>
-                <code><a class='link' href='#LocalAccountId'>LocalAccountId</a></code>
+                <code><a class='link' href='#AccountId'>AccountId</a></code>
             </td>
-            <td><p>A unique identifier for the Fuchsia account on the current device.</p>
+            <td><p>A unique identifier for the account.</p>
 
 </td>
             <td>No default</td>
@@ -1141,7 +1102,7 @@ callback</p>
             <td>
                 <code><a class='link' href='#AuthState'>AuthState</a></code>
             </td>
-            <td><p>An authentication state for the Fuchsia account.</p>
+            <td><p>An authentication state for the account.</p>
 
 </td>
             <td>No default</td>
@@ -1301,7 +1262,7 @@ sent. May only be populated if a scenario is provided.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountManager_ProvisionNewAccount_Response.account_id">
             <td><code>account_id</code></td>
             <td>
-                <code><a class='link' href='#LocalAccountId'>LocalAccountId</a></code>
+                <code><a class='link' href='#AccountId'>AccountId</a></code>
             </td>
             <td>
 </td>
@@ -1326,7 +1287,7 @@ sent. May only be populated if a scenario is provided.</p>
 &lt;EMPTY&gt;
 
 ### Account_CreateAuthMechanismEnrollment_Response  {#Account_CreateAuthMechanismEnrollment_Response data-text="Account_CreateAuthMechanismEnrollment_Response"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=134)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=133)*
 
 
 
@@ -1344,7 +1305,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### Account_GetAuthMechanismEnrollments_Response  {#Account_GetAuthMechanismEnrollments_Response data-text="Account_GetAuthMechanismEnrollments_Response"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=119)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=118)*
 
 
 
@@ -1362,7 +1323,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### Account_GetDataDirectory_Response  {#Account_GetDataDirectory_Response data-text="Account_GetDataDirectory_Response"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=170)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=169)*
 
 
 
@@ -1370,7 +1331,7 @@ sent. May only be populated if a scenario is provided.</p>
 &lt;EMPTY&gt;
 
 ### Account_GetDefaultPersona_Response  {#Account_GetDefaultPersona_Response data-text="Account_GetDefaultPersona_Response"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=102)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=101)*
 
 
 
@@ -1379,7 +1340,7 @@ sent. May only be populated if a scenario is provided.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Account_GetDefaultPersona_Response.id">
             <td><code>id</code></td>
             <td>
-                <code><a class='link' href='#LocalPersonaId'>LocalPersonaId</a></code>
+                <code><a class='link' href='#PersonaId'>PersonaId</a></code>
             </td>
             <td>
 </td>
@@ -1388,7 +1349,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### Account_GetPersona_Response  {#Account_GetPersona_Response data-text="Account_GetPersona_Response"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=114)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=113)*
 
 
 
@@ -1396,7 +1357,7 @@ sent. May only be populated if a scenario is provided.</p>
 &lt;EMPTY&gt;
 
 ### Account_Lock_Response  {#Account_Lock_Response data-text="Account_Lock_Response"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=155)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=154)*
 
 
 
@@ -1404,7 +1365,7 @@ sent. May only be populated if a scenario is provided.</p>
 &lt;EMPTY&gt;
 
 ### Account_RemoveAuthMechanismEnrollment_Response  {#Account_RemoveAuthMechanismEnrollment_Response data-text="Account_RemoveAuthMechanismEnrollment_Response"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=145)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=144)*
 
 
 
@@ -1454,7 +1415,7 @@ be reported.</p>
 </table>
 
 ### AuthMechanismEnrollmentMetadata  {#AuthMechanismEnrollmentMetadata data-text="AuthMechanismEnrollmentMetadata"}
-*Defined in [fuchsia.identity.account/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=145)*
+*Defined in [fuchsia.identity.account/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=129)*
 
 <p>Metadata about an enrollment, such as a human readable name.</p>
 
@@ -1484,7 +1445,7 @@ fingerprint authenticator.</p>
 </table>
 
 ### AuthMechanismProperties  {#AuthMechanismProperties data-text="AuthMechanismProperties"}
-*Defined in [fuchsia.identity.account/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=130)*
+*Defined in [fuchsia.identity.account/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=114)*
 
 <p>Properties describing the authentication mechanism.</p>
 
@@ -1564,7 +1525,7 @@ engaged.</p>
 </table>
 
 ### AuthTarget_GetAuthState_Response  {#AuthTarget_GetAuthState_Response data-text="AuthTarget_GetAuthState_Response"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=47)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=46)*
 
 
 
@@ -1582,7 +1543,7 @@ engaged.</p>
 </table>
 
 ### AuthTarget_RegisterAuthListener_Response  {#AuthTarget_RegisterAuthListener_Response data-text="AuthTarget_RegisterAuthListener_Response"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=65)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=64)*
 
 
 
@@ -1592,7 +1553,7 @@ engaged.</p>
 ### InitialAccountState  {#InitialAccountState data-text="InitialAccountState"}
 *Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=178)*
 
-<p>The initial state of an account, reported through an <code>AccountListener</code>.</p>
+<p>The initial state of a system account, reported through an <code>AccountListener</code>.</p>
 
 
 
@@ -1600,9 +1561,9 @@ engaged.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InitialAccountState.account_id">
             <td><code>account_id</code></td>
             <td>
-                <code><a class='link' href='#LocalAccountId'>LocalAccountId</a></code>
+                <code><a class='link' href='#AccountId'>AccountId</a></code>
             </td>
-            <td><p>A unique identifier for the Fuchsia account on the current device.</p>
+            <td><p>A unique identifier for the account on the current device.</p>
 
 </td>
             <td>No default</td>
@@ -1611,7 +1572,7 @@ engaged.</p>
             <td>
                 <code><a class='link' href='#AuthState'>AuthState</a>?</code>
             </td>
-            <td><p>An authentication state for the Fuchsia account. It is only populated if
+            <td><p>An authentication state for the account. It is only populated if
 <code>AccountListenerOptions.scenario</code> was specified when the listener was
 created.</p>
 
@@ -1620,16 +1581,8 @@ created.</p>
         </tr>
 </table>
 
-### Persona_GetKeyManager_Response  {#Persona_GetKeyManager_Response data-text="Persona_GetKeyManager_Response"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=222)*
-
-
-
-
-&lt;EMPTY&gt;
-
 ### Persona_GetTokenManager_Response  {#Persona_GetTokenManager_Response data-text="Persona_GetTokenManager_Response"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=203)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=202)*
 
 
 
@@ -1751,7 +1704,7 @@ current engagement of the account owner.</p>
 ### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.identity.account/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=64)*
+*Defined in [fuchsia.identity.account/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=48)*
 
 <p>Specifies the reason that a fuchsia.identity.account method failed.</p>
 
@@ -1836,7 +1789,7 @@ attempt. User consent or input is required before any retry.</p>
 ### Lifetime [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Lifetime}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.identity.account/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=35)*
+*Defined in [fuchsia.identity.account/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=31)*
 
 <p>Provides an upper bound to how long a Fuchsia account can live on the
 current device.</p>
@@ -1943,7 +1896,7 @@ government agencies.</p>
 ### AccountMetadata  {#AccountMetadata data-text="AccountMetadata"}
 
 
-*Defined in [fuchsia.identity.account/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=115)*
+*Defined in [fuchsia.identity.account/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=99)*
 
 <p>Basic data about a system account. These data are available even while an
 account is locked.</p>
@@ -2168,7 +2121,7 @@ accounts on a single device.</p>
         </tr></table>
 
 ### Account_CreateAuthMechanismEnrollment_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Account_CreateAuthMechanismEnrollment_Result data-text="Account_CreateAuthMechanismEnrollment_Result"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=134)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=133)*
 
 
 
@@ -2190,7 +2143,7 @@ accounts on a single device.</p>
         </tr></table>
 
 ### Account_GetAuthMechanismEnrollments_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Account_GetAuthMechanismEnrollments_Result data-text="Account_GetAuthMechanismEnrollments_Result"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=119)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=118)*
 
 
 
@@ -2212,7 +2165,7 @@ accounts on a single device.</p>
         </tr></table>
 
 ### Account_GetDataDirectory_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Account_GetDataDirectory_Result data-text="Account_GetDataDirectory_Result"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=170)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=169)*
 
 
 
@@ -2234,7 +2187,7 @@ accounts on a single device.</p>
         </tr></table>
 
 ### Account_GetDefaultPersona_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Account_GetDefaultPersona_Result data-text="Account_GetDefaultPersona_Result"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=102)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=101)*
 
 
 
@@ -2256,7 +2209,7 @@ accounts on a single device.</p>
         </tr></table>
 
 ### Account_GetPersona_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Account_GetPersona_Result data-text="Account_GetPersona_Result"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=114)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=113)*
 
 
 
@@ -2278,7 +2231,7 @@ accounts on a single device.</p>
         </tr></table>
 
 ### Account_Lock_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Account_Lock_Result data-text="Account_Lock_Result"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=155)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=154)*
 
 
 
@@ -2300,7 +2253,7 @@ accounts on a single device.</p>
         </tr></table>
 
 ### Account_RemoveAuthMechanismEnrollment_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Account_RemoveAuthMechanismEnrollment_Result data-text="Account_RemoveAuthMechanismEnrollment_Result"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=145)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=144)*
 
 
 
@@ -2322,7 +2275,7 @@ accounts on a single device.</p>
         </tr></table>
 
 ### AuthTarget_GetAuthState_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AuthTarget_GetAuthState_Result data-text="AuthTarget_GetAuthState_Result"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=47)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=46)*
 
 
 
@@ -2344,7 +2297,7 @@ accounts on a single device.</p>
         </tr></table>
 
 ### AuthTarget_RegisterAuthListener_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AuthTarget_RegisterAuthListener_Result data-text="AuthTarget_RegisterAuthListener_Result"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=65)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=64)*
 
 
 
@@ -2365,30 +2318,8 @@ accounts on a single device.</p>
 </td>
         </tr></table>
 
-### Persona_GetKeyManager_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Persona_GetKeyManager_Result data-text="Persona_GetKeyManager_Result"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=222)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Persona_GetKeyManager_Result.response">
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Persona_GetKeyManager_Response'>Persona_GetKeyManager_Response</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Persona_GetKeyManager_Result.err">
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
 ### Persona_GetTokenManager_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Persona_GetTokenManager_Result data-text="Persona_GetTokenManager_Result"}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=203)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=202)*
 
 
 
@@ -2428,7 +2359,7 @@ provisioned on a device. This number may be increased in the future.</p>
 </td>
         </tr>
     <tr id="MAX_AUTH_MECHANISMS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=27">MAX_AUTH_MECHANISMS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=23">MAX_AUTH_MECHANISMS</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -2439,7 +2370,7 @@ for a device.</p>
 </td>
         </tr>
     <tr id="MAX_AUTH_MECHANISM_ENROLLMENTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=31">MAX_AUTH_MECHANISM_ENROLLMENTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=27">MAX_AUTH_MECHANISM_ENROLLMENTS</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2450,7 +2381,7 @@ simultaneously defined within a Fuchsia account.</p>
 </td>
         </tr>
     <tr id="MAX_AUTH_PROVIDER_TYPE_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=23">MAX_AUTH_PROVIDER_TYPE_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=19">MAX_AUTH_PROVIDER_TYPE_SIZE</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -2459,19 +2390,8 @@ simultaneously defined within a Fuchsia account.</p>
 
 </td>
         </tr>
-    <tr id="MAX_ID_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=17">MAX_ID_SIZE</a></td>
-            <td>
-                    <code>256</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maximum length of the global Fuchsia account and persona identifiers,
-in bytes.</p>
-
-</td>
-        </tr>
     <tr id="MAX_NAME_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=20">MAX_NAME_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=16">MAX_NAME_SIZE</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -2510,8 +2430,15 @@ Fuchsia account. This number may be increased in the future.</p>
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AuthMechanismEnrollmentId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=142">AuthMechanismEnrollmentId</a></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AccountId">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=40">AccountId</a></td>
+            <td>
+                <code>uint64</code></td>
+            <td><p>A unique identifier for an account on the current device.</p>
+
+</td>
+        </tr><tr id="AuthMechanismEnrollmentId">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=126">AuthMechanismEnrollmentId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>An identifier for an enrollment of an authentication mechanism. It is
@@ -2519,7 +2446,7 @@ unique within an account and an authentication mechanism.</p>
 
 </td>
         </tr><tr id="AuthMechanismId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=127">AuthMechanismId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=111">AuthMechanismId</a></td>
             <td>
                 <code>string</code></td>
             <td><p>A fuchsia component URI pointing to a component containing an authentication
@@ -2527,36 +2454,13 @@ mechanism. It acts as a unique, stable identifier representing an
 authentication mechanism.</p>
 
 </td>
-        </tr><tr id="GlobalAccountId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=46">GlobalAccountId</a></td>
-            <td>
-                <code>vector</code>[<code><a class='link' href='#MAX_ID_SIZE'>MAX_ID_SIZE</a></code>]</td>
-            <td><p>A globally unique identifier for a Fuchsia account that is constant across
-the devices that the account is provisioned on. Identifiers are not human
-readable.</p>
-
-</td>
-        </tr><tr id="LocalAccountId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=53">LocalAccountId</a></td>
+        </tr><tr id="PersonaId">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=45">PersonaId</a></td>
             <td>
                 <code>uint64</code></td>
-            <td><p>A unique identifier for a Fuchsia account on the current device. If the
-account is removed and re-added it will receive a different LocalAccountId.
-The same account will have different LocalAccountIds on different devices
-and a particular LocalAccountId value may refer to different accounts on
-different devices.</p>
-
-</td>
-        </tr><tr id="LocalPersonaId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.account/common.fidl;l=61">LocalPersonaId</a></td>
-            <td>
-                <code>uint64</code></td>
-            <td><p>A unique identifier for a Persona of a Fuchsia account on the current
-device. If the account is removed and re-added its personae will receive
-different LocalPersonaIds. A particular LocalPersonaId value may refer to
-different personae and/or different accounts on different devices. The
-LocalAccountId for an account cannot be derived from the LocalPersonaId of
-its personae.</p>
+            <td><p>A unique identifier for a persona of an account on the current device.
+The AccountId for an account cannot be derived from the PersonaId of its
+personae.</p>
 
 </td>
         </tr></table>

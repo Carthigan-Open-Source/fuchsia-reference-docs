@@ -416,7 +416,7 @@ has access to.</p>
                 <code><a class='link' href='#ChildUses'>ChildUses</a></code>
             </td>
             <td><p>Capabilities that this child uses.</p>
-<p>If not set, interpreted as <a class='link' href='#ChildUses.all'>ChildUses.all</a>.</p>
+<p>If not set, no capabilities will be routed to the component.</p>
 
 </td>
         </tr><tr id="ChildDef.program_args">

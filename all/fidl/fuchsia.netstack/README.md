@@ -139,7 +139,7 @@ error if the creation fails.</p>
 
 <p>Removes the address for the interface with the given nicid.
 Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
-
+<p><b>DEPRECATED </b>- Use fuchsia.net.interfaces.admin/Control.RemoveAddress</p>
 
 #### Request {#Netstack.RemoveInterfaceAddress_Request}
 <table>
@@ -176,7 +176,7 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
 
 <p>Sets the address for the interface with the given nicid.
 Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
-
+<p><b>DEPRECATED </b>- Use fuchsia.net.interfaces.admin/Control.AddAddress</p>
 
 #### Request {#Netstack.SetInterfaceAddress_Request}
 <table>
@@ -291,7 +291,7 @@ currently in progress.</p>
         </tr></table>
 
 ## RouteTableTransaction {#RouteTableTransaction}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=131)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=133)*
 
 
 
@@ -412,7 +412,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 </table>
 
 ### Netstack_AddEthernetDevice_Response  {#Netstack_AddEthernetDevice_Response data-text="Netstack_AddEthernetDevice_Response"}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=103)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=105)*
 
 
 
@@ -430,7 +430,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 </table>
 
 ### Netstack_GetDhcpClient_Response  {#Netstack_GetDhcpClient_Response data-text="Netstack_GetDhcpClient_Response"}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=117)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=119)*
 
 
 
@@ -557,7 +557,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Netstack_AddEthernetDevice_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Netstack_AddEthernetDevice_Result data-text="Netstack_AddEthernetDevice_Result"}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=103)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=105)*
 
 
 
@@ -579,7 +579,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Netstack_GetDhcpClient_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Netstack_GetDhcpClient_Result data-text="Netstack_GetDhcpClient_Result"}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=117)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=119)*
 
 
 

@@ -9,9 +9,28 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=13)*
+*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=23)*
 
 
+
+### GetActiveApFirmware {#Device.GetActiveApFirmware}
+
+<p>Get the currently booted firmware slot.</p>
+
+
+#### Request {#Device.GetActiveApFirmware_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Device.GetActiveApFirmware_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetActiveApFirmware_Result'>Device_GetActiveApFirmware_Result</a></code>
+            </td>
+        </tr></table>
 
 ### GetFlashmapAddress {#Device.GetFlashmapAddress}
 
@@ -132,8 +151,26 @@ and configuration.</p>
 
 ## **STRUCTS**
 
+### Device_GetActiveApFirmware_Response  {#Device_GetActiveApFirmware_Response data-text="Device_GetActiveApFirmware_Response"}
+*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=57)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetActiveApFirmware_Response.slot">
+            <td><code>slot</code></td>
+            <td>
+                <code><a class='link' href='#BootSlot'>BootSlot</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Device_GetFlashmapAddress_Response  {#Device_GetFlashmapAddress_Response data-text="Device_GetFlashmapAddress_Response"}
-*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=37)*
+*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=47)*
 
 
 
@@ -151,7 +188,7 @@ and configuration.</p>
 </table>
 
 ### Device_GetHardwareId_Response  {#Device_GetHardwareId_Response data-text="Device_GetHardwareId_Response"}
-*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=16)*
+*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=26)*
 
 
 
@@ -169,7 +206,7 @@ and configuration.</p>
 </table>
 
 ### Device_GetNvdataVersion_Response  {#Device_GetNvdataVersion_Response data-text="Device_GetNvdataVersion_Response"}
-*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=42)*
+*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=52)*
 
 
 
@@ -187,7 +224,7 @@ and configuration.</p>
 </table>
 
 ### Device_GetNvramMetadataLocation_Response  {#Device_GetNvramMetadataLocation_Response data-text="Device_GetNvramMetadataLocation_Response"}
-*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=31)*
+*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=41)*
 
 
 
@@ -213,7 +250,7 @@ and configuration.</p>
 </table>
 
 ### Device_GetRoFirmwareVersion_Response  {#Device_GetRoFirmwareVersion_Response data-text="Device_GetRoFirmwareVersion_Response"}
-*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=26)*
+*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=36)*
 
 
 
@@ -231,7 +268,7 @@ and configuration.</p>
 </table>
 
 ### Device_GetRwFirmwareVersion_Response  {#Device_GetRwFirmwareVersion_Response data-text="Device_GetRwFirmwareVersion_Response"}
-*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=21)*
+*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=31)*
 
 
 
@@ -250,14 +287,68 @@ and configuration.</p>
 
 
 
+## **ENUMS**
+
+### BootSlot [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BootSlot}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=14)*
+
+<p>Firmware boot slot.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BootSlot.RECOVERY">
+            <td><code>RECOVERY</code></td>
+            <td><code>0</code></td>
+            <td><p>R/O recovery firmware.</p>
+
+</td>
+        </tr><tr id="BootSlot.A">
+            <td><code>A</code></td>
+            <td><code>1</code></td>
+            <td><p>Slot A.</p>
+
+</td>
+        </tr><tr id="BootSlot.B">
+            <td><code>B</code></td>
+            <td><code>2</code></td>
+            <td><p>Slot B.</p>
+
+</td>
+        </tr></table>
+
 
 
 
 
 ## **UNIONS**
 
+### Device_GetActiveApFirmware_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_GetActiveApFirmware_Result data-text="Device_GetActiveApFirmware_Result"}
+*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=57)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetActiveApFirmware_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetActiveApFirmware_Response'>Device_GetActiveApFirmware_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Device_GetActiveApFirmware_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### Device_GetFlashmapAddress_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_GetFlashmapAddress_Result data-text="Device_GetFlashmapAddress_Result"}
-*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=37)*
+*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=47)*
 
 
 
@@ -279,7 +370,7 @@ and configuration.</p>
         </tr></table>
 
 ### Device_GetHardwareId_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_GetHardwareId_Result data-text="Device_GetHardwareId_Result"}
-*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=16)*
+*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=26)*
 
 
 
@@ -301,7 +392,7 @@ and configuration.</p>
         </tr></table>
 
 ### Device_GetNvdataVersion_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_GetNvdataVersion_Result data-text="Device_GetNvdataVersion_Result"}
-*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=42)*
+*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=52)*
 
 
 
@@ -323,7 +414,7 @@ and configuration.</p>
         </tr></table>
 
 ### Device_GetNvramMetadataLocation_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_GetNvramMetadataLocation_Result data-text="Device_GetNvramMetadataLocation_Result"}
-*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=31)*
+*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=41)*
 
 
 
@@ -345,7 +436,7 @@ and configuration.</p>
         </tr></table>
 
 ### Device_GetRoFirmwareVersion_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_GetRoFirmwareVersion_Result data-text="Device_GetRoFirmwareVersion_Result"}
-*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=26)*
+*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=36)*
 
 
 
@@ -367,7 +458,7 @@ and configuration.</p>
         </tr></table>
 
 ### Device_GetRwFirmwareVersion_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_GetRwFirmwareVersion_Result data-text="Device_GetRwFirmwareVersion_Result"}
-*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=21)*
+*Defined in [fuchsia.acpi.chromeos/chromeos.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.acpi.chromeos/chromeos.fidl;l=31)*
 
 
 

@@ -220,7 +220,7 @@ terminate.</li>
 
 ### CreateAccount {#AccountHandlerControl.CreateAccount}
 
-<p>Creates a completely new Fuchsia account, optionally protecting the
+<p>Creates a completely new system account, optionally protecting the
 account with a single enrollment of an authentication mechanism.</p>
 <p><code>auth_mechanism_id</code> An <code>AuthMechanismId</code> for a storage
 unlock-capable authentication mechanism. If

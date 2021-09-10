@@ -95,6 +95,35 @@
         </tr>
 </table>
 
+### Ipv4AddressWithPrefix  {#Ipv4AddressWithPrefix data-text="Ipv4AddressWithPrefix"}
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=48)*
+
+<p>An IPv4 address with its subnet prefix length.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv4AddressWithPrefix.addr">
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='#Ipv4Address'>Ipv4Address</a></code>
+            </td>
+            <td><p>The IPv4 address.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="Ipv4AddressWithPrefix.prefix_len">
+            <td><code>prefix_len</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>The prefix length. Must be in the range [0, 32].</p>
+
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Ipv4SocketAddress  {#Ipv4SocketAddress data-text="Ipv4SocketAddress"}
 *Defined in [fuchsia.net/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/socket.fidl;l=11)*
 
@@ -190,7 +219,7 @@ interface identifier.</p>
 </table>
 
 ### MacAddress  {#MacAddress data-text="MacAddress"}
-*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=48)*
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=72)*
 
 <p>A MAC address used to identify a network interface on the data link layer within the network.</p>
 
@@ -257,7 +286,7 @@ interface identifier.</p>
             <td>
                 <code><a class='link' href='#IpAddress'>IpAddress</a></code>
             </td>
-            <td><p>The Ipv4 or Ipv6 address.</p>
+            <td><p>The IPv4 or IPv6 address.</p>
 
 </td>
             <td>No default</td>
@@ -413,6 +442,36 @@ destination address first.</p>
 
 
 ## **UNIONS**
+
+### InterfaceAddress [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#InterfaceAddress data-text="InterfaceAddress"}
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=57)*
+
+<p>An address that can be assigned to a network interface.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="InterfaceAddress.ipv4">
+            <td><code>ipv4</code></td>
+            <td>
+                <code><a class='link' href='#Ipv4AddressWithPrefix'>Ipv4AddressWithPrefix</a></code>
+            </td>
+            <td><p>An IPv4 address with the prefix length.</p>
+<p>The prefix length is necessary to determine the subnet to which an
+IPv4 address belongs so that the broadcast address can be inferred.</p>
+
+</td>
+        </tr><tr id="InterfaceAddress.ipv6">
+            <td><code>ipv6</code></td>
+            <td>
+                <code><a class='link' href='#Ipv6Address'>Ipv6Address</a></code>
+            </td>
+            <td><p>An IPv6 address.</p>
+<p>Note that the prefix length is not included because on-link information
+for IPv6 should be configured statically via a a route or be discovered
+through NDP messages.</p>
+
+</td>
+        </tr></table>
 
 ### IpAddress [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#IpAddress data-text="IpAddress"}
 *Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=28)*

@@ -1019,8 +1019,6 @@ toc:
     path: /reference/fidl/fuchsia.hardware.block.volume
   - title: fuchsia.hardware.bluetooth
     path: /reference/fidl/fuchsia.hardware.bluetooth
-  - title: fuchsia.hardware.bt.gattsvc
-    path: /reference/fidl/fuchsia.hardware.bt.gattsvc
   - title: fuchsia.hardware.bt.hci
     path: /reference/fidl/fuchsia.hardware.bt.hci
   - title: fuchsia.hardware.bt.vendor
@@ -1271,8 +1269,6 @@ toc:
     path: /reference/fidl/fuchsia.identity.external
   - title: fuchsia.identity.internal
     path: /reference/fidl/fuchsia.identity.internal
-  - title: fuchsia.identity.keys
-    path: /reference/fidl/fuchsia.identity.keys
   - title: fuchsia.identity.tokens
     path: /reference/fidl/fuchsia.identity.tokens
   - title: fuchsia.images
@@ -1387,6 +1383,8 @@ toc:
     path: /reference/fidl/fuchsia.nand.flashmap
   - title: fuchsia.net
     path: /reference/fidl/fuchsia.net
+  - title: fuchsia.net.debug
+    path: /reference/fidl/fuchsia.net.debug
   - title: fuchsia.net.dhcp
     path: /reference/fidl/fuchsia.net.dhcp
   - title: fuchsia.net.dhcpv6

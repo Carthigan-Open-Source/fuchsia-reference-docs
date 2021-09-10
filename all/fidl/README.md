@@ -2052,10 +2052,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.hardware.bt.gattsvc/index">fuchsia.hardware.bt.gattsvc</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.hardware.bt.hci/index">fuchsia.hardware.bt.hci</a></td>
     <td></td>
 </tr>
@@ -2564,11 +2560,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.identity.keys/index">fuchsia.identity.keys</a></td>
-    <td> Defines protocols to manage and access key material that is consistent
- across all devices provisioned with a particular identity.</td>
-</tr>
-<tr>
     <td><a href="fuchsia.identity.tokens/index">fuchsia.identity.tokens</a></td>
     <td> Defines the data types and protocols used to request user authorization
  tokens and identity information from service providers and identity
@@ -2811,6 +2802,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.net/index">fuchsia.net</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.net.debug/index">fuchsia.net.debug</a></td>
     <td></td>
 </tr>
 <tr>
