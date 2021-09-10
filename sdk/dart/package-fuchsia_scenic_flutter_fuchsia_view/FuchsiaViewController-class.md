@@ -159,7 +159,7 @@ directly.
 
 
 
-Dispose the underlying platform view controller. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/dispose.md)  
+Dispose relevant resources when the view is take <code>OffStage</code> by Flutter. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/dispose.md)  
 
 
 

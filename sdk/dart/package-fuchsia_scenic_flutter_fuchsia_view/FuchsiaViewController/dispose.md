@@ -19,8 +19,10 @@ Future&lt;void> dispose
 
 
 
-<p>Dispose the underlying platform view controller.</p>
-<p>Destroys the underlying <code>ViewHolderToken</code> and cleans up view resources.</p>
+<p>Dispose relevant resources when the view is take <code>OffStage</code> by Flutter.</p>
+<p>There are currently no resources that need to be released when the
+<code>PlatformView</code> is taken <code>Offstage</code> because the underlying Fuchsia view
+owner is still alive and the view can be bought back on stage.</p>
 
 
 
@@ -28,14 +30,7 @@ Future&lt;void> dispose
 
 ```dart
 @override
-Future<void> dispose() async {
-  if (_viewCreated && !_viewDestroyed) {
-    _viewDestroyed = true;
-
-    FuchsiaViewsService.instance.deregister(viewId);
-    await FuchsiaViewsService.instance.destroyView(viewId);
-  }
-}
+Future<void> dispose() async {}
 ```
 
 
