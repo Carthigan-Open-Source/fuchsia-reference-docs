@@ -199,8 +199,6 @@ toc:
     path: /reference/fidl/fuchsia.hardware.block.volume
   - title: fuchsia.hardware.bluetooth
     path: /reference/fidl/fuchsia.hardware.bluetooth
-  - title: fuchsia.hardware.bt.gattsvc
-    path: /reference/fidl/fuchsia.hardware.bt.gattsvc
   - title: fuchsia.hardware.bt.hci
     path: /reference/fidl/fuchsia.hardware.bt.hci
   - title: fuchsia.hardware.bt.vendor
@@ -505,6 +503,8 @@ toc:
     path: /reference/fidl/fuchsia.nand
   - title: fuchsia.net
     path: /reference/fidl/fuchsia.net
+  - title: fuchsia.net.debug
+    path: /reference/fidl/fuchsia.net.debug
   - title: fuchsia.net.dhcp
     path: /reference/fidl/fuchsia.net.dhcp
   - title: fuchsia.net.dhcpv6

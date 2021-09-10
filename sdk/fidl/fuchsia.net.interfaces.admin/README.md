@@ -9,17 +9,29 @@
 ## **PROTOCOLS**
 
 ## AddressStateProvider {#AddressStateProvider}
-*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=104)*
+*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=124)*
 
 <p>Offers state information about an IP address.</p>
 <p>This protocol encodes the underlying object's lifetime in both directions;
-the underlying object is alive iff both ends of the protocol are open. That
-is:</p>
+the underlying object is alive iff both ends of the protocol are open
+(unless <a class='link' href='#AddressStateProvider.Detach'>AddressStateProvider.Detach</a> has been called). That is:</p>
 <ul>
 <li>Closing the client end causes the object to be destroyed.</li>
 <li>Observing a closure of the server end indicates the object no longer
 exists.</li>
 </ul>
+
+
+### Detach {#AddressStateProvider.Detach}
+
+<p>Detaches the address' lifetime from the client end of the protocol.</p>
+<p>The client end of the protocol can be closed immediately after
+calling this method, and the address will not be removed.</p>
+
+
+#### Request {#AddressStateProvider.Detach_Request}
+&lt;EMPTY&gt;
+
 
 
 ### OnAddressRemoved {#AddressStateProvider.OnAddressRemoved}
@@ -98,9 +110,99 @@ Doing so will cause the server end of the protocol to be closed.</p>
             </td>
         </tr></table>
 
+## Control {#Control}
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=21)*
+
+<p>Provides control over an interface.</p>
+<p>This protocol encodes the underlying interface's lifetime in both
+directions; the interface exists iff both ends of the protocol are open.
+That is:</p>
+<ul>
+<li>Closing the client end causes the interface to be removed.</li>
+<li>Observing a closure of the server end indicates the interface no longer
+exists.</li>
+</ul>
+
+
+### AddAddress {#Control.AddAddress}
+
+<p>Assigns an address to the interface.</p>
+<p>Errors are communicated via
+<a class='link' href='../fuchsia.net.interfaces.admin/'>fuchsia.net.interfaces.admin</a>/<a class='link' href='../fuchsia.net.interfaces.admin/#AddressStateProvider.OnAddressRemoved'>AddressStateProvider.OnAddressRemoved</a>.</p>
+<ul>
+<li>request <code>address</code> the address to assign to the interface.</li>
+<li>request <code>parameters</code> additional address-specific options.</li>
+<li>request <code>address_state_provider</code> provides address assignment state
+and enables updating address properties.</li>
+</ul>
+
+
+#### Request {#Control.AddAddress_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#InterfaceAddress'>InterfaceAddress</a></code>
+            </td>
+        </tr><tr>
+            <td><code>parameters</code></td>
+            <td>
+                <code><a class='link' href='#AddressParameters'>AddressParameters</a></code>
+            </td>
+        </tr><tr>
+            <td><code>address_state_provider</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#AddressStateProvider'>AddressStateProvider</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### RemoveAddress {#Control.RemoveAddress}
+
+<p>Removes an address from the interface.</p>
+<ul>
+<li>request <code>address</code> the address to remove.</li>
+</ul>
+<ul>
+<li>error <code>ZX_ERR_NOT_FOUND</code> if the provided address is not associated
+with the interface.</li>
+</ul>
+
+
+#### Request {#Control.RemoveAddress_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#InterfaceAddress'>InterfaceAddress</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Control.RemoveAddress_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Control_RemoveAddress_Result'>Control_RemoveAddress_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
+
+### Control_RemoveAddress_Response  {#Control_RemoveAddress_Response data-text="Control_RemoveAddress_Response"}
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=48)*
+
+
+
+
+&lt;EMPTY&gt;
 
 ### Empty  {#Empty data-text="Empty"}
 *Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=8)*
@@ -126,7 +228,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AddressAssignmentState.TENTATIVE">
             <td><code>TENTATIVE</code></td>
-            <td><code>0</code></td>
+            <td><code>1</code></td>
             <td><p>Address assignment is in progress, e.g. Duplicate Address Detection
 is being performed. The address cannot be used when in this state
 (cannot bind to it yet or receive packets destined to it).</p>
@@ -136,13 +238,13 @@ is being performed. The address cannot be used when in this state
 </td>
         </tr><tr id="AddressAssignmentState.ASSIGNED">
             <td><code>ASSIGNED</code></td>
-            <td><code>1</code></td>
+            <td><code>2</code></td>
             <td><p>The address is assigned to an interface.</p>
 
 </td>
         </tr><tr id="AddressAssignmentState.UNAVAILABLE">
             <td><code>UNAVAILABLE</code></td>
-            <td><code>2</code></td>
+            <td><code>3</code></td>
             <td><p>The address is unavailable, e.g. if the interface holding the address
 is offline.</p>
 
@@ -152,30 +254,42 @@ is offline.</p>
 ### AddressRemovalReason [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AddressRemovalReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=82)*
+*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=89)*
 
 <p>Reasons from IP address removal.</p>
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AddressRemovalReason.DAD_FAILED">
-            <td><code>DAD_FAILED</code></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AddressRemovalReason.INVALID">
+            <td><code>INVALID</code></td>
             <td><code>1</code></td>
-            <td><p>Duplicate Address Detection failed.</p>
-<p>A neighbor was found to hold the address.</p>
+            <td><p>The address is not a valid address.</p>
 
 </td>
         </tr><tr id="AddressRemovalReason.ALREADY_ASSIGNED">
             <td><code>ALREADY_ASSIGNED</code></td>
             <td><code>2</code></td>
-            <td><p>The address is already assigned on a local interface.</p>
+            <td><p>The address is already assigned to the interface.</p>
 
 </td>
-        </tr><tr id="AddressRemovalReason.REMOVED">
-            <td><code>REMOVED</code></td>
+        </tr><tr id="AddressRemovalReason.DAD_FAILED">
+            <td><code>DAD_FAILED</code></td>
             <td><code>3</code></td>
-            <td><p>The address was removed from the interface.</p>
+            <td><p>Duplicate Address Detection failed.</p>
+<p>A neighbor was found to hold the address.</p>
+
+</td>
+        </tr><tr id="AddressRemovalReason.INTERFACE_REMOVED">
+            <td><code>INTERFACE_REMOVED</code></td>
+            <td><code>4</code></td>
+            <td><p>The address was removed as a result of the interface being removed.</p>
+
+</td>
+        </tr><tr id="AddressRemovalReason.USER_REMOVED">
+            <td><code>USER_REMOVED</code></td>
+            <td><code>5</code></td>
+            <td><p>The address was removed from the interface by user action.</p>
 
 </td>
         </tr></table>
@@ -187,7 +301,7 @@ Type: <code>uint32</code>
 ### AddressParameters [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AddressParameters data-text="AddressParameters"}
 
 
-*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=144)*
+*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=175)*
 
 <p>Address assignment parameters.</p>
 
@@ -223,16 +337,6 @@ preferred over non-temporary addresses if both types are available, as
 detailed in
 <a href="https://tools.ietf.org/html/rfc6724#section-5">RFC 6724, section 5</a>.</p>
 <p>If not set, interpreted as false.</p>
-
-</td>
-        </tr><tr id="AddressParameters.address_state_provider">
-            <td>3</td>
-            <td><code>address_state_provider</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#AddressStateProvider'>AddressStateProvider</a>&gt;</code>
-            </td>
-            <td><p>Used for exchanging state information about the address.</p>
-<p>Optional.</p>
 
 </td>
         </tr></table>
@@ -281,6 +385,28 @@ not expire.</p>
 
 
 ## **UNIONS**
+
+### Control_RemoveAddress_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Control_RemoveAddress_Result data-text="Control_RemoveAddress_Result"}
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=48)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Control_RemoveAddress_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Control_RemoveAddress_Response'>Control_RemoveAddress_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Control_RemoveAddress_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
 
 ### PreferredLifetimeInfo [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PreferredLifetimeInfo data-text="PreferredLifetimeInfo"}
 *Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=11)*

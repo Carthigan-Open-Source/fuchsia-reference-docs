@@ -408,10 +408,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.hardware.bt.gattsvc/index">fuchsia.hardware.bt.gattsvc</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.hardware.bt.hci/index">fuchsia.hardware.bt.hci</a></td>
     <td></td>
 </tr>
@@ -1037,6 +1033,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.net/index">fuchsia.net</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.net.debug/index">fuchsia.net.debug</a></td>
     <td></td>
 </tr>
 <tr>

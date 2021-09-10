@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Log {#Log}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=266)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=258)*
 
 
 
@@ -133,7 +133,7 @@ success, returns the identifier assigned by the stack for use in subsequent call
 
 <p>Add an address to the interface. If the interface already has an address of a given type that
 does not allow duplicates, this method will return an error.</p>
-
+<p><b>DEPRECATED </b>- Use fuchsia.net.interfaces.admin/Control.AddAddress</p>
 
 #### Request {#Stack.AddInterfaceAddress_Request}
 <table>
@@ -219,7 +219,7 @@ table. If no entry for the subnet exists, an error is returned.</p>
 
 <p>Remove the address from the interface. If the address is not assigned to the interface, an
 error is returned.</p>
-
+<p><b>DEPRECATED </b>- Use fuchsia.net.interfaces.admin/Control.RemoveAddress</p>
 
 #### Request {#Stack.DelInterfaceAddress_Request}
 <table>
@@ -285,32 +285,6 @@ error is returned.</p>
 #### Response {#Stack.DisableIpForwarding_Response}
 &lt;EMPTY&gt;
 
-### DisablePacketFilter {#Stack.DisablePacketFilter}
-
-<p>Disable the packet filter on a specific interface.</p>
-
-
-#### Request {#Stack.DisablePacketFilter_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Stack.DisablePacketFilter_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Stack_DisablePacketFilter_Result'>Stack_DisablePacketFilter_Result</a></code>
-            </td>
-        </tr></table>
-
 ### EnableInterface {#Stack.EnableInterface}
 
 <p>Enable the interface. Packets may be processed by the stack after this call is processed.</p>
@@ -348,32 +322,6 @@ error is returned.</p>
 
 #### Response {#Stack.EnableIpForwarding_Response}
 &lt;EMPTY&gt;
-
-### EnablePacketFilter {#Stack.EnablePacketFilter}
-
-<p>Enable the packet filter on a specific interface.</p>
-
-
-#### Request {#Stack.EnablePacketFilter_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Stack.EnablePacketFilter_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Stack_EnablePacketFilter_Result'>Stack_EnablePacketFilter_Result</a></code>
-            </td>
-        </tr></table>
 
 ### GetDnsServerWatcher {#Stack.GetDnsServerWatcher}
 
@@ -729,7 +677,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 </table>
 
 ### Stack_AddForwardingEntry_Response  {#Stack_AddForwardingEntry_Response data-text="Stack_AddForwardingEntry_Response"}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=219)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=221)*
 
 
 
@@ -737,7 +685,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 &lt;EMPTY&gt;
 
 ### Stack_AddInterfaceAddress_Response  {#Stack_AddInterfaceAddress_Response data-text="Stack_AddInterfaceAddress_Response"}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=197)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=198)*
 
 
 
@@ -771,7 +719,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 &lt;EMPTY&gt;
 
 ### Stack_DelForwardingEntry_Response  {#Stack_DelForwardingEntry_Response data-text="Stack_DelForwardingEntry_Response"}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=226)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=228)*
 
 
 
@@ -779,7 +727,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 &lt;EMPTY&gt;
 
 ### Stack_DelInterfaceAddress_Response  {#Stack_DelInterfaceAddress_Response data-text="Stack_DelInterfaceAddress_Response"}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=204)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=206)*
 
 
 
@@ -794,24 +742,8 @@ and destruction of the interface, or in accessing the interface using netdump.</
 
 &lt;EMPTY&gt;
 
-### Stack_DisablePacketFilter_Response  {#Stack_DisablePacketFilter_Response data-text="Stack_DisablePacketFilter_Response"}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=236)*
-
-
-
-
-&lt;EMPTY&gt;
-
 ### Stack_EnableInterface_Response  {#Stack_EnableInterface_Response data-text="Stack_EnableInterface_Response"}
 *Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=185)*
-
-
-
-
-&lt;EMPTY&gt;
-
-### Stack_EnablePacketFilter_Response  {#Stack_EnablePacketFilter_Response data-text="Stack_EnablePacketFilter_Response"}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=231)*
 
 
 
@@ -837,7 +769,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 </table>
 
 ### Stack_GetInterfaceIpForwarding_Response  {#Stack_GetInterfaceIpForwarding_Response data-text="Stack_GetInterfaceIpForwarding_Response"}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=248)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=240)*
 
 
 
@@ -855,7 +787,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 </table>
 
 ### Stack_SetInterfaceIpForwarding_Response  {#Stack_SetInterfaceIpForwarding_Response data-text="Stack_SetInterfaceIpForwarding_Response"}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=257)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=249)*
 
 
 
@@ -1088,7 +1020,7 @@ of the next hop in the route.</p>
         </tr></table>
 
 ### Stack_AddForwardingEntry_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Stack_AddForwardingEntry_Result data-text="Stack_AddForwardingEntry_Result"}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=219)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=221)*
 
 
 
@@ -1110,7 +1042,7 @@ of the next hop in the route.</p>
         </tr></table>
 
 ### Stack_AddInterfaceAddress_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Stack_AddInterfaceAddress_Result data-text="Stack_AddInterfaceAddress_Result"}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=197)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=198)*
 
 
 
@@ -1176,7 +1108,7 @@ of the next hop in the route.</p>
         </tr></table>
 
 ### Stack_DelForwardingEntry_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Stack_DelForwardingEntry_Result data-text="Stack_DelForwardingEntry_Result"}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=226)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=228)*
 
 
 
@@ -1198,7 +1130,7 @@ of the next hop in the route.</p>
         </tr></table>
 
 ### Stack_DelInterfaceAddress_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Stack_DelInterfaceAddress_Result data-text="Stack_DelInterfaceAddress_Result"}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=204)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=206)*
 
 
 
@@ -1241,28 +1173,6 @@ of the next hop in the route.</p>
 </td>
         </tr></table>
 
-### Stack_DisablePacketFilter_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Stack_DisablePacketFilter_Result data-text="Stack_DisablePacketFilter_Result"}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=236)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_DisablePacketFilter_Result.response">
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Stack_DisablePacketFilter_Response'>Stack_DisablePacketFilter_Response</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Stack_DisablePacketFilter_Result.err">
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
 ### Stack_EnableInterface_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Stack_EnableInterface_Result data-text="Stack_EnableInterface_Result"}
 *Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=185)*
 
@@ -1277,28 +1187,6 @@ of the next hop in the route.</p>
             <td>
 </td>
         </tr><tr id="Stack_EnableInterface_Result.err">
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
-### Stack_EnablePacketFilter_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Stack_EnablePacketFilter_Result data-text="Stack_EnablePacketFilter_Result"}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=231)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_EnablePacketFilter_Result.response">
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Stack_EnablePacketFilter_Response'>Stack_EnablePacketFilter_Response</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Stack_EnablePacketFilter_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1330,7 +1218,7 @@ of the next hop in the route.</p>
         </tr></table>
 
 ### Stack_GetInterfaceIpForwarding_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Stack_GetInterfaceIpForwarding_Result data-text="Stack_GetInterfaceIpForwarding_Result"}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=248)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=240)*
 
 
 
@@ -1352,7 +1240,7 @@ of the next hop in the route.</p>
         </tr></table>
 
 ### Stack_SetInterfaceIpForwarding_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Stack_SetInterfaceIpForwarding_Result data-text="Stack_SetInterfaceIpForwarding_Result"}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=257)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=249)*
 
 
 

@@ -9,28 +9,58 @@
 ## **PROTOCOLS**
 
 ## Filter {#Filter}
-*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=19)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=23)*
+
+<p>A protocol for filtering TCP/IP traffic and Network Address Translation.</p>
 
 
+### DisableInterface {#Filter.DisableInterface}
 
-### Enable {#Filter.Enable}
+<p>Disable the filter on a specific interface.</p>
+<p>The filter is disabled by default. if the filter is already disabled,
+[Status::OK] is returned.</p>
 
-<p>Enable enables the filter if true is passed.
-It disables the filter if false is passed.</p>
 
-
-#### Request {#Filter.Enable_Request}
+#### Request {#Filter.DisableInterface_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>enabled</code></td>
+            <td><code>id</code></td>
             <td>
-                <code>bool</code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
         </tr></table>
 
 
-#### Response {#Filter.Enable_Response}
+#### Response {#Filter.DisableInterface_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='#Status'>Status</a></code>
+            </td>
+        </tr></table>
+
+### EnableInterface {#Filter.EnableInterface}
+
+<p>Enable the filter on a specific interface.</p>
+<p>The filter is disabled by default. If the filter is already enabled,
+[Status::OK] is returned.</p>
+
+
+#### Request {#Filter.EnableInterface_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Filter.EnableInterface_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -129,25 +159,6 @@ rules.</p>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
-### IsEnabled {#Filter.IsEnabled}
-
-<p>IsEnabled returns true if the filter is enabled.</p>
-
-
-#### Request {#Filter.IsEnabled_Request}
-&lt;EMPTY&gt;
-
-
-#### Response {#Filter.IsEnabled_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>enabled</code></td>
-            <td>
-                <code>bool</code>
             </td>
         </tr></table>
 
@@ -591,7 +602,7 @@ Type: <code>uint32</code>
 ### Status [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Status}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=7)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=9)*
 
 <p>Status codes for commands.</p>
 
@@ -623,6 +634,11 @@ Type: <code>uint32</code>
             <td><code>4</code></td>
             <td>
 </td>
+        </tr><tr id="Status.ERR_NOT_FOUND">
+            <td><code>ERR_NOT_FOUND</code></td>
+            <td><code>5</code></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -637,7 +653,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_RULES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=16">MAX_RULES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=19">MAX_RULES</a></td>
             <td>
                     <code>128</code>
                 </td>
