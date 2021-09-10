@@ -25,7 +25,7 @@ void bind
 ## Implementation
 
 ```dart
-void bind(InterfaceRequest<fidl.ServiceProvider> interfaceRequest) {
+void bind(InterfaceRequest<fuchsia_sys.ServiceProvider> interfaceRequest) {
   _binding.bind(this, interfaceRequest);
 }
 ```
