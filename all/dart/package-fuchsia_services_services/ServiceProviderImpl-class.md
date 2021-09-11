@@ -80,7 +80,7 @@ Closes the connection to the underlying binding.
 
 
 
-See <code>fidl.ServiceProvider#connectToService</code>.   
+See <code>fuchsia_sys.ServiceProvider#connectToService</code>.   
 
 
 
