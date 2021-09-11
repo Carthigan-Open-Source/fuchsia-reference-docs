@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.buildinfo/buildinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buildinfo/buildinfo.fidl;l=32)*
+*Defined in [fuchsia.buildinfo/buildinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buildinfo/buildinfo.fidl;l=33)*
 
 <p>Returns build information about a Fuchsia system.</p>
 
@@ -92,7 +92,8 @@ list of possible values.</p>
                 <code>string[100]</code>
             </td>
             <td><p>A description of the board configuration used at build time, determined by
-the value passed as BOARD in 'fx set'.</p>
+the value passed as BOARD in 'fx set'. See <code>fx list-boards</code> for a list of
+possible values.</p>
 
 </td>
         </tr><tr id="BuildInfo.version">
