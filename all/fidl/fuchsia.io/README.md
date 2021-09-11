@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Directory {#Directory}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=543)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=553)*
 
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
@@ -245,6 +245,20 @@ access to it at a later point in time.</p>
                 <code>handle&lt;handle&gt;?</code>
             </td>
         </tr></table>
+
+### IoToIo2Placeholder {#Directory.IoToIo2Placeholder}
+
+<p>This message should never be sent or received.</p>
+<p>This declaration exists to let keep the Rust bindings compiling as we add and remove
+transitional elements from the fuchsia.io protocols. Without this declaration, the
+users of the Rust bindings fail to compile when there aren't any transitional protocol
+elements.</p>
+<p><b>DEPRECATED </b></p>
+
+#### Request {#Directory.IoToIo2Placeholder_Request}
+&lt;EMPTY&gt;
+
+
 
 ### Link {#Directory.Link}
 
@@ -750,7 +764,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 ## DirectoryAdmin {#DirectoryAdmin}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=813)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=823)*
 
 <p>DirectoryAdmin defines a directory which is capable of handling
 administrator tasks within the filesystem.</p>
@@ -1011,6 +1025,20 @@ access to it at a later point in time.</p>
                 <code>handle&lt;handle&gt;?</code>
             </td>
         </tr></table>
+
+### IoToIo2Placeholder {#DirectoryAdmin.IoToIo2Placeholder}
+
+<p>This message should never be sent or received.</p>
+<p>This declaration exists to let keep the Rust bindings compiling as we add and remove
+transitional elements from the fuchsia.io protocols. Without this declaration, the
+users of the Rust bindings fail to compile when there aren't any transitional protocol
+elements.</p>
+<p><b>DEPRECATED </b></p>
+
+#### Request {#DirectoryAdmin.IoToIo2Placeholder_Request}
+&lt;EMPTY&gt;
+
+
 
 ### Link {#DirectoryAdmin.Link}
 
@@ -1651,7 +1679,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 ## DirectoryWatcher {#DirectoryWatcher}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=535)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=545)*
 
 <p>DirectoryWatcher transmits messages from a filesystem server
 about events happening in the filesystem. Clients can register
@@ -1676,7 +1704,7 @@ filter which events they want to receive notifications for.</p>
 
 
 ## File {#File}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=361)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=371)*
 
 <p>File defines the interface of a node which contains a flat layout of data.</p>
 
@@ -1894,6 +1922,20 @@ requested access rights.</p>
                 <code>uint32</code>
             </td>
         </tr></table>
+
+### IoToIo2Placeholder {#File.IoToIo2Placeholder}
+
+<p>This message should never be sent or received.</p>
+<p>This declaration exists to let keep the Rust bindings compiling as we add and remove
+transitional elements from the fuchsia.io protocols. Without this declaration, the
+users of the Rust bindings fail to compile when there aren't any transitional protocol
+elements.</p>
+<p><b>DEPRECATED </b></p>
+
+#### Request {#File.IoToIo2Placeholder_Request}
+&lt;EMPTY&gt;
+
+
 
 ### NodeGetFlags {#File.NodeGetFlags}
 
@@ -2389,6 +2431,20 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
+### IoToIo2Placeholder {#Node.IoToIo2Placeholder}
+
+<p>This message should never be sent or received.</p>
+<p>This declaration exists to let keep the Rust bindings compiling as we add and remove
+transitional elements from the fuchsia.io protocols. Without this declaration, the
+users of the Rust bindings fail to compile when there aren't any transitional protocol
+elements.</p>
+<p><b>DEPRECATED </b></p>
+
+#### Request {#Node.IoToIo2Placeholder_Request}
+&lt;EMPTY&gt;
+
+
+
 ### NodeGetFlags {#Node.NodeGetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
@@ -2580,7 +2636,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 &lt;EMPTY&gt;
 
 ### Directory_Rename2_Response  {#Directory_Rename2_Response data-text="Directory_Rename2_Response"}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=729)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=739)*
 
 
 
@@ -2588,7 +2644,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 &lt;EMPTY&gt;
 
 ### Directory_Unlink_Response  {#Directory_Unlink_Response data-text="Directory_Unlink_Response"}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=641)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=651)*
 
 
 
@@ -2629,7 +2685,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo  {#FilesystemInfo data-text="FilesystemInfo"}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=783)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=793)*
 
 
 
@@ -2738,7 +2794,7 @@ across reboots.</p>
 </table>
 
 ### NodeAttributes  {#NodeAttributes data-text="NodeAttributes"}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=299)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=309)*
 
 <p>NodeAttributes defines generic information about a filesystem node.</p>
 
@@ -2930,7 +2986,7 @@ across reboots.</p>
 </table>
 
 ### WatchedEvent  {#WatchedEvent data-text="WatchedEvent"}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=524)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=534)*
 
 <p>WatchedEvent describes events returned from a DirectoryWatcher.</p>
 
@@ -2971,7 +3027,7 @@ across reboots.</p>
 ### SeekOrigin [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SeekOrigin}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=332)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=342)*
 
 <p>Update the Seek offset.</p>
 
@@ -3005,7 +3061,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Directory_Rename2_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Rename2_Result data-text="Directory_Rename2_Result"}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=729)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=739)*
 
 
 
@@ -3027,7 +3083,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Directory_Unlink_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Unlink_Result data-text="Directory_Unlink_Result"}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=641)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=651)*
 
 
 
@@ -3212,7 +3268,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="DIRENT_TYPE_BLOCK_DEVICE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=486">DIRENT_TYPE_BLOCK_DEVICE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=496">DIRENT_TYPE_BLOCK_DEVICE</a></td>
             <td>
                     <code>6</code>
                 </td>
@@ -3222,7 +3278,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="DIRENT_TYPE_DIRECTORY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=484">DIRENT_TYPE_DIRECTORY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=494">DIRENT_TYPE_DIRECTORY</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -3232,7 +3288,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="DIRENT_TYPE_FILE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=488">DIRENT_TYPE_FILE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=498">DIRENT_TYPE_FILE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -3242,7 +3298,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="DIRENT_TYPE_SERVICE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=492">DIRENT_TYPE_SERVICE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=502">DIRENT_TYPE_SERVICE</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -3252,7 +3308,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="DIRENT_TYPE_SOCKET">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=490">DIRENT_TYPE_SOCKET</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=500">DIRENT_TYPE_SOCKET</a></td>
             <td>
                     <code>12</code>
                 </td>
@@ -3262,7 +3318,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="DIRENT_TYPE_UNKNOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=482">DIRENT_TYPE_UNKNOWN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=492">DIRENT_TYPE_UNKNOWN</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -3292,7 +3348,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="INO_UNKNOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=496">INO_UNKNOWN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=506">INO_UNKNOWN</a></td>
             <td>
                     <code>18446744073709551615</code>
                 </td>
@@ -3303,7 +3359,7 @@ from Readdir and GetAttr.</p>
 </td>
         </tr>
     <tr id="MAX_BUF">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=318">MAX_BUF</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=328">MAX_BUF</a></td>
             <td>
                     <code>8192</code>
                 </td>
@@ -3314,7 +3370,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_FILENAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=324">MAX_FILENAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=334">MAX_FILENAME</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -3324,7 +3380,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_FS_NAME_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=781">MAX_FS_NAME_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=791">MAX_FS_NAME_BUFFER</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -3333,7 +3389,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_PATH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=322">MAX_PATH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=332">MAX_PATH</a></td>
             <td>
                     <code>4096</code>
                 </td>
@@ -3343,7 +3399,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MODE_PROTECTION_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=287">MODE_PROTECTION_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=297">MODE_PROTECTION_MASK</a></td>
             <td>
                     <code>4095</code>
                 </td>
@@ -3356,7 +3412,7 @@ definitions.</p>
 </td>
         </tr>
     <tr id="MODE_TYPE_BLOCK_DEVICE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=293">MODE_TYPE_BLOCK_DEVICE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=303">MODE_TYPE_BLOCK_DEVICE</a></td>
             <td>
                     <code>24576</code>
                 </td>
@@ -3365,7 +3421,7 @@ definitions.</p>
 </td>
         </tr>
     <tr id="MODE_TYPE_DIRECTORY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=292">MODE_TYPE_DIRECTORY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=302">MODE_TYPE_DIRECTORY</a></td>
             <td>
                     <code>16384</code>
                 </td>
@@ -3374,7 +3430,7 @@ definitions.</p>
 </td>
         </tr>
     <tr id="MODE_TYPE_FILE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=294">MODE_TYPE_FILE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=304">MODE_TYPE_FILE</a></td>
             <td>
                     <code>32768</code>
                 </td>
@@ -3383,7 +3439,7 @@ definitions.</p>
 </td>
         </tr>
     <tr id="MODE_TYPE_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=291">MODE_TYPE_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=301">MODE_TYPE_MASK</a></td>
             <td>
                     <code>1044480</code>
                 </td>
@@ -3395,7 +3451,7 @@ for a node type is to take 'mode', bitwise AND it with the
 </td>
         </tr>
     <tr id="MODE_TYPE_SERVICE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=296">MODE_TYPE_SERVICE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=306">MODE_TYPE_SERVICE</a></td>
             <td>
                     <code>65536</code>
                 </td>
@@ -3404,7 +3460,7 @@ for a node type is to take 'mode', bitwise AND it with the
 </td>
         </tr>
     <tr id="MODE_TYPE_SOCKET">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=295">MODE_TYPE_SOCKET</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=305">MODE_TYPE_SOCKET</a></td>
             <td>
                     <code>49152</code>
                 </td>
@@ -3413,7 +3469,7 @@ for a node type is to take 'mode', bitwise AND it with the
 </td>
         </tr>
     <tr id="MOUNT_CREATE_FLAG_REPLACE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=779">MOUNT_CREATE_FLAG_REPLACE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=789">MOUNT_CREATE_FLAG_REPLACE</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3422,7 +3478,7 @@ for a node type is to take 'mode', bitwise AND it with the
 </td>
         </tr>
     <tr id="NODE_ATTRIBUTE_FLAG_CREATION_TIME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=328">NODE_ATTRIBUTE_FLAG_CREATION_TIME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=338">NODE_ATTRIBUTE_FLAG_CREATION_TIME</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3433,7 +3489,7 @@ by the 'flags' argument.</p>
 </td>
         </tr>
     <tr id="NODE_ATTRIBUTE_FLAG_MODIFICATION_TIME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=329">NODE_ATTRIBUTE_FLAG_MODIFICATION_TIME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=339">NODE_ATTRIBUTE_FLAG_MODIFICATION_TIME</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -3658,7 +3714,7 @@ on the expected behavior for clients.</p>
 </td>
         </tr>
     <tr id="VMO_FLAG_EXACT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=358">VMO_FLAG_EXACT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=368">VMO_FLAG_EXACT</a></td>
             <td>
                     <code>131072</code>
                 </td>
@@ -3670,7 +3726,7 @@ May not be supplied with <code>VMO_FLAG_PRIVATE</code>.</p>
 </td>
         </tr>
     <tr id="VMO_FLAG_EXEC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=348">VMO_FLAG_EXEC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=358">VMO_FLAG_EXEC</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -3680,7 +3736,7 @@ May not be supplied with <code>VMO_FLAG_PRIVATE</code>.</p>
 </td>
         </tr>
     <tr id="VMO_FLAG_PRIVATE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=353">VMO_FLAG_PRIVATE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=363">VMO_FLAG_PRIVATE</a></td>
             <td>
                     <code>65536</code>
                 </td>
@@ -3692,7 +3748,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="VMO_FLAG_READ">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=342">VMO_FLAG_READ</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=352">VMO_FLAG_READ</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3702,7 +3758,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="VMO_FLAG_WRITE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=345">VMO_FLAG_WRITE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=355">VMO_FLAG_WRITE</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -3712,7 +3768,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_EVENT_ADDED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=501">WATCH_EVENT_ADDED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=511">WATCH_EVENT_ADDED</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3722,7 +3778,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_EVENT_DELETED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=499">WATCH_EVENT_DELETED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=509">WATCH_EVENT_DELETED</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -3732,7 +3788,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_EVENT_EXISTING">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=505">WATCH_EVENT_EXISTING</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=515">WATCH_EVENT_EXISTING</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -3742,7 +3798,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_EVENT_IDLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=507">WATCH_EVENT_IDLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=517">WATCH_EVENT_IDLE</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -3752,7 +3808,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_EVENT_REMOVED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=503">WATCH_EVENT_REMOVED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=513">WATCH_EVENT_REMOVED</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -3762,7 +3818,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_MASK_ADDED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=512">WATCH_MASK_ADDED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=522">WATCH_MASK_ADDED</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -3772,7 +3828,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_MASK_ALL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=520">WATCH_MASK_ALL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=530">WATCH_MASK_ALL</a></td>
             <td>
                     <code>31</code>
                 </td>
@@ -3782,7 +3838,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_MASK_DELETED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=510">WATCH_MASK_DELETED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=520">WATCH_MASK_DELETED</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3792,7 +3848,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_MASK_EXISTING">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=516">WATCH_MASK_EXISTING</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=526">WATCH_MASK_EXISTING</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -3802,7 +3858,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_MASK_IDLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=518">WATCH_MASK_IDLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=528">WATCH_MASK_IDLE</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -3812,7 +3868,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="WATCH_MASK_REMOVED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=514">WATCH_MASK_REMOVED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=524">WATCH_MASK_REMOVED</a></td>
             <td>
                     <code>4</code>
                 </td>

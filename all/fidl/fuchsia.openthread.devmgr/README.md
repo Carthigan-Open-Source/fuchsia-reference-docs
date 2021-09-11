@@ -249,6 +249,20 @@ access to it at a later point in time.</p>
             </td>
         </tr></table>
 
+### IoToIo2Placeholder {#IsolatedDevmgr.IoToIo2Placeholder}
+
+<p>This message should never be sent or received.</p>
+<p>This declaration exists to let keep the Rust bindings compiling as we add and remove
+transitional elements from the fuchsia.io protocols. Without this declaration, the
+users of the Rust bindings fail to compile when there aren't any transitional protocol
+elements.</p>
+<p><b>DEPRECATED </b></p>
+
+#### Request {#IsolatedDevmgr.IoToIo2Placeholder_Request}
+&lt;EMPTY&gt;
+
+
+
 ### Link {#IsolatedDevmgr.Link}
 
 <p>Creates a link to an object named src by the name dst, within a directory represented by

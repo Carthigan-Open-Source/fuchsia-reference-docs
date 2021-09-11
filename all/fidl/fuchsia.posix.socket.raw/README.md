@@ -1729,6 +1729,20 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
+### IoToIo2Placeholder {#Socket.IoToIo2Placeholder}
+
+<p>This message should never be sent or received.</p>
+<p>This declaration exists to let keep the Rust bindings compiling as we add and remove
+transitional elements from the fuchsia.io protocols. Without this declaration, the
+users of the Rust bindings fail to compile when there aren't any transitional protocol
+elements.</p>
+<p><b>DEPRECATED </b></p>
+
+#### Request {#Socket.IoToIo2Placeholder_Request}
+&lt;EMPTY&gt;
+
+
+
 ### NodeGetFlags {#Socket.NodeGetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
