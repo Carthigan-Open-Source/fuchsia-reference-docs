@@ -1644,6 +1644,20 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
+### IoToIo2Placeholder {#BaseNetworkSocket.IoToIo2Placeholder}
+
+<p>This message should never be sent or received.</p>
+<p>This declaration exists to let keep the Rust bindings compiling as we add and remove
+transitional elements from the fuchsia.io protocols. Without this declaration, the
+users of the Rust bindings fail to compile when there aren't any transitional protocol
+elements.</p>
+<p><b>DEPRECATED </b></p>
+
+#### Request {#BaseNetworkSocket.IoToIo2Placeholder_Request}
+&lt;EMPTY&gt;
+
+
+
 ### NodeGetFlags {#BaseNetworkSocket.NodeGetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
@@ -2825,6 +2839,20 @@ Returns the last error if there is an error set on the socket.</p>
                 <code><a class='link' href='#BaseSocket_GetTimestamp_Result'>BaseSocket_GetTimestamp_Result</a></code>
             </td>
         </tr></table>
+
+### IoToIo2Placeholder {#BaseSocket.IoToIo2Placeholder}
+
+<p>This message should never be sent or received.</p>
+<p>This declaration exists to let keep the Rust bindings compiling as we add and remove
+transitional elements from the fuchsia.io protocols. Without this declaration, the
+users of the Rust bindings fail to compile when there aren't any transitional protocol
+elements.</p>
+<p><b>DEPRECATED </b></p>
+
+#### Request {#BaseSocket.IoToIo2Placeholder_Request}
+&lt;EMPTY&gt;
+
+
 
 ### NodeGetFlags {#BaseSocket.NodeGetFlags}
 
@@ -4920,6 +4948,20 @@ Returns the last error if there is an error set on the socket.</p>
                 <code><a class='link' href='#BaseSocket_GetTimestamp_Result'>BaseSocket_GetTimestamp_Result</a></code>
             </td>
         </tr></table>
+
+### IoToIo2Placeholder {#DatagramSocket.IoToIo2Placeholder}
+
+<p>This message should never be sent or received.</p>
+<p>This declaration exists to let keep the Rust bindings compiling as we add and remove
+transitional elements from the fuchsia.io protocols. Without this declaration, the
+users of the Rust bindings fail to compile when there aren't any transitional protocol
+elements.</p>
+<p><b>DEPRECATED </b></p>
+
+#### Request {#DatagramSocket.IoToIo2Placeholder_Request}
+&lt;EMPTY&gt;
+
+
 
 ### NodeGetFlags {#DatagramSocket.NodeGetFlags}
 
@@ -7978,6 +8020,20 @@ Returns the last error if there is an error set on the socket.</p>
                 <code><a class='link' href='#BaseSocket_GetTimestamp_Result'>BaseSocket_GetTimestamp_Result</a></code>
             </td>
         </tr></table>
+
+### IoToIo2Placeholder {#StreamSocket.IoToIo2Placeholder}
+
+<p>This message should never be sent or received.</p>
+<p>This declaration exists to let keep the Rust bindings compiling as we add and remove
+transitional elements from the fuchsia.io protocols. Without this declaration, the
+users of the Rust bindings fail to compile when there aren't any transitional protocol
+elements.</p>
+<p><b>DEPRECATED </b></p>
+
+#### Request {#StreamSocket.IoToIo2Placeholder_Request}
+&lt;EMPTY&gt;
+
+
 
 ### Listen {#StreamSocket.Listen}
 
