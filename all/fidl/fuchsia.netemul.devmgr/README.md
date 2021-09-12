@@ -453,7 +453,9 @@ implicitly), or otherwise a server chosen object type.</p>
 <p>Reads a collection of variably sized dirents into a buffer.
 The number of dirents in a directory may be very large: akin to
 calling read multiple times on a file, directories have a seek
-offset which is updated on subsequent calls to ReadDirents.</p>
+offset which is updated on subsequent calls to ReadDirents.
+Each call to ReadDirents will only return whole dirent structures,
+they will not get split across ReadDirent calls.</p>
 <p>These dirents are of the form:</p>
 <pre><code>struct dirent {
   // Describes the inode of the entry.

@@ -449,7 +449,9 @@ implicitly), or otherwise a server chosen object type.</p>
 <p>Reads a collection of variably sized dirents into a buffer.
 The number of dirents in a directory may be very large: akin to
 calling read multiple times on a file, directories have a seek
-offset which is updated on subsequent calls to ReadDirents.</p>
+offset which is updated on subsequent calls to ReadDirents.
+Each call to ReadDirents will only return whole dirent structures,
+they will not get split across ReadDirent calls.</p>
 <p>These dirents are of the form:</p>
 <pre><code>struct dirent {
   // Describes the inode of the entry.
@@ -764,7 +766,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 ## DirectoryAdmin {#DirectoryAdmin}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=823)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=825)*
 
 <p>DirectoryAdmin defines a directory which is capable of handling
 administrator tasks within the filesystem.</p>
@@ -1319,7 +1321,9 @@ implicitly), or otherwise a server chosen object type.</p>
 <p>Reads a collection of variably sized dirents into a buffer.
 The number of dirents in a directory may be very large: akin to
 calling read multiple times on a file, directories have a seek
-offset which is updated on subsequent calls to ReadDirents.</p>
+offset which is updated on subsequent calls to ReadDirents.
+Each call to ReadDirents will only return whole dirent structures,
+they will not get split across ReadDirent calls.</p>
 <p>These dirents are of the form:</p>
 <pre><code>struct dirent {
   // Describes the inode of the entry.
@@ -2636,7 +2640,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 &lt;EMPTY&gt;
 
 ### Directory_Rename2_Response  {#Directory_Rename2_Response data-text="Directory_Rename2_Response"}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=739)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=741)*
 
 
 
@@ -2685,7 +2689,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo  {#FilesystemInfo data-text="FilesystemInfo"}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=793)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=795)*
 
 
 
@@ -3061,7 +3065,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Directory_Rename2_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Rename2_Result data-text="Directory_Rename2_Result"}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=739)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=741)*
 
 
 
@@ -3380,7 +3384,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_FS_NAME_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=791">MAX_FS_NAME_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=793">MAX_FS_NAME_BUFFER</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -3469,7 +3473,7 @@ for a node type is to take 'mode', bitwise AND it with the
 </td>
         </tr>
     <tr id="MOUNT_CREATE_FLAG_REPLACE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=789">MOUNT_CREATE_FLAG_REPLACE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=791">MOUNT_CREATE_FLAG_REPLACE</a></td>
             <td>
                     <code>1</code>
                 </td>
