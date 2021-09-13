@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## ChildIterator {#ChildIterator}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=168)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=142)*
 
 <p>A protocol to iterate over the list of children in a realm.</p>
 
@@ -346,56 +346,6 @@ connections.</p>
 <p>The component framework provides this service to components that use
 <code>fuchsia.sys2.Realm</code>.</p>
 
-
-### BindChild {#Realm.BindChild}
-
-<p>Binds to a child component instance, causing it to start running if it
-is not already. When this function successfully returns, <code>child</code> is
-running and <code>exposed_dir</code> is bound to a directory that contains the
-capabilities which the child exposed to its realm via
-<code>ComponentDecl.exposes</code> (specified via &quot;expose&quot; declarations in the
-component's manifest).</p>
-<p><code>exposed_dir</code> is a valid channel as long as <code>child</code> is running. <code>child</code>
-will remain running until it either stops on its own, or <code>DestroyChild</code>
-causes the child instance to be destroyed.</p>
-<p>For example, if the child exposes a protocol named <code>example.Echo</code> then
-<code>exposed_dir</code> will contain that protocol at <code>/example.Echo</code>.</p>
-<p>Errors:</p>
-<ul>
-<li><code>INVALID_ARGUMENTS</code>: <code>child</code> is not a valid child reference.  -</li>
-<li><code>INSTANCE_NOT_FOUND</code>: <code>child</code> does not exist.</li>
-<li><code>INSTANCE_CANNOT_START</code>: <code>child</code> was not running and there was an error
-starting it.</li>
-<li><code>INSTANCE_CANNOT_RESOLVE</code>: <code>child</code>'s component declaration failed to resolve.</li>
-<li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
-</ul>
-
-
-#### Request {#Realm.BindChild_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>child</code></td>
-            <td>
-                <code><a class='link' href='#ChildRef'>ChildRef</a></code>
-            </td>
-        </tr><tr>
-            <td><code>exposed_dir</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Realm.BindChild_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Realm_BindChild_Result'>Realm_BindChild_Result</a></code>
-            </td>
-        </tr></table>
 
 ### CreateChild {#Realm.CreateChild}
 
@@ -1060,16 +1010,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 &lt;EMPTY&gt;
 
-### Realm_BindChild_Response  {#Realm_BindChild_Response data-text="Realm_BindChild_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=51)*
-
-
-
-
-&lt;EMPTY&gt;
-
 ### Realm_CreateChild_Response  {#Realm_CreateChild_Response data-text="Realm_CreateChild_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=92)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=66)*
 
 
 
@@ -1077,7 +1019,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 &lt;EMPTY&gt;
 
 ### Realm_DestroyChild_Response  {#Realm_DestroyChild_Response data-text="Realm_DestroyChild_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=107)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=81)*
 
 
 
@@ -1085,7 +1027,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 &lt;EMPTY&gt;
 
 ### Realm_ListChildren_Response  {#Realm_ListChildren_Response data-text="Realm_ListChildren_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=125)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=99)*
 
 
 
@@ -1093,7 +1035,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 &lt;EMPTY&gt;
 
 ### Realm_OpenExposedDir_Response  {#Realm_OpenExposedDir_Response data-text="Realm_OpenExposedDir_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=71)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=45)*
 
 
 
@@ -1983,7 +1925,7 @@ runtime.</p>
 ### CreateChildArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateChildArgs data-text="CreateChildArgs"}
 
 
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=128)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=102)*
 
 
 
@@ -4621,30 +4563,8 @@ itself, or one of its other children.</p>
 </td>
         </tr></table>
 
-### Realm_BindChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_BindChild_Result data-text="Realm_BindChild_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=51)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Realm_BindChild_Result.response">
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Realm_BindChild_Response'>Realm_BindChild_Response</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Realm_BindChild_Result.err">
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
 ### Realm_CreateChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_CreateChild_Result data-text="Realm_CreateChild_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=92)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=66)*
 
 
 
@@ -4666,7 +4586,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_DestroyChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_DestroyChild_Result data-text="Realm_DestroyChild_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=107)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=81)*
 
 
 
@@ -4688,7 +4608,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_ListChildren_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_ListChildren_Result data-text="Realm_ListChildren_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=125)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=99)*
 
 
 
@@ -4710,7 +4630,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_OpenExposedDir_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_OpenExposedDir_Result data-text="Realm_OpenExposedDir_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=71)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=45)*
 
 
 
