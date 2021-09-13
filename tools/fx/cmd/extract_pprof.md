@@ -19,7 +19,7 @@ temporary directory.
 usage: fx extract_pprof --inspect FILE --component CMX
 
   --inspect   Path to the inspect.json file
-  --component Component to extract pprof data for (i.e. netstack.cmx)
+  --component Component to extract pprof data for (i.e. netstack)
 ```
 
 [extract_pprof source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/extract_pprof)

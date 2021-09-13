@@ -111,7 +111,7 @@ Command | Category | Description
 [update](cmd/update.md) | [Software delivery](software_delivery) | DEPRECATED! [deprecated] alias for fx ota
 [update-if-in-base](cmd/update-if-in-base.md) | [Software delivery](software_delivery) | check if packages are in base and update the device if needed
 [use](cmd/use.md) | [Build](build) | re-use a previous build directory set up by `fx set`
-[vdl](cmd/vdl.md) | [Other](other) | 
+[vdl](cmd/vdl.md) | [Other](other) | entry point to start/stop the Fuchsia emulator via fuchsia virtual device launcher
 [vendor](cmd/vendor.md) | [Other](other) | forward commands to vendor/\*/scripts/devshell
 [wait](cmd/wait.md) | [Device management](device_management) | wait for a shell to become available
 [zxdb](cmd/zxdb.md) | [Run, inspect and debug](run_inspect_and_debug) | Fuchsia native debugger
