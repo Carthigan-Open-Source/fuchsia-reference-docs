@@ -147,6 +147,16 @@ topology that contains this realm's child components.</li>
             </td>
         </tr></table>
 
+### OnShutdown {#ManagedRealm.OnShutdown}
+
+<p>Signals that shutdown is complete and the channel will be closed.</p>
+
+
+
+
+#### Response {#ManagedRealm.OnShutdown_Response}
+&lt;EMPTY&gt;
+
 ### RemoveDevice {#ManagedRealm.RemoveDevice}
 
 <p>Removes virtual device mounted at <code>path</code>.</p>
@@ -180,6 +190,18 @@ realm, relative to <code>devfs</code> root.</li>
                 <code><a class='link' href='#ManagedRealm_RemoveDevice_Result'>ManagedRealm_RemoveDevice_Result</a></code>
             </td>
         </tr></table>
+
+### Shutdown {#ManagedRealm.Shutdown}
+
+<p>Request that the managed realm shut down.</p>
+<p>The realm will send an <code>OnShutdown</code> event when shutdown is complete and
+before closing the channel.</p>
+
+
+#### Request {#ManagedRealm.Shutdown_Request}
+&lt;EMPTY&gt;
+
+
 
 ### StopChildComponent {#ManagedRealm.StopChildComponent}
 

@@ -526,6 +526,33 @@ after the presented operations have been executed.</p>
 
 
 
+### SetClipBounds {#Flatland.SetClipBounds}
+
+<p>This sets the bounds in pixel space that the renderables can be rendered in. If the area
+of a renderable exceeds the clip bounds, the area outside the bounds will not be
+rendered. These bounds are valid for all children of this transform node as well. The
+default state is for a transform to be unclipped, meaning it will not have any bounds
+placed on its render region. The clip width/height must be positive. The only exception
+is that setting the clip rect to {-1, -1, -1, -1} will remove the clip bounds altogether.</p>
+
+
+#### Request {#Flatland.SetClipBounds_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>transform_id</code></td>
+            <td>
+                <code><a class='link' href='#TransformId'>TransformId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>rect</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Rect'>Rect</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### SetContent {#Flatland.SetContent}
 
 <p>Setting a piece of Content on a Transform makes that Content visible in the render tree as
@@ -711,6 +738,7 @@ objects that are not referenced by the new root.</p>
 <ol>
 <li>Translation (relative to the parent's coordinate space)</li>
 <li>Orientation (around the new origin as defined by the translation)</li>
+<li>Clipping (performed in pixel space to constrain the transform's render region)</li>
 </ol>
 <p>Sets the translation on a Transform. The order of geometric attribute application is
 addressed above.</p>
@@ -759,7 +787,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=648)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=660)*
 
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
