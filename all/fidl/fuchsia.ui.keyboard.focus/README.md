@@ -16,7 +16,7 @@
 <p>This protocol will typically be:</p>
 <ul>
 <li>Implemented by platform components implementing the keyboard
-subsystem. For example, <code>ime_service.cmx</code>.</li>
+subsystem. For example, <code>text_manager.cmx</code>.</li>
 <li>Consumed by platform components which control UI policy.
 E.g. Root Presenter, or the Workstation Session.</li>
 </ul>
