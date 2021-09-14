@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=50)*
+*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=56)*
 
 
 
@@ -70,7 +70,7 @@
 </table>
 
 ### Controller_SendCommand_Response  {#Controller_SendCommand_Response data-text="Controller_SendCommand_Response"}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=56)*
+*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=62)*
 
 
 
@@ -163,6 +163,25 @@
         </tr>
 </table>
 
+### SetDescriptionCommand  {#SetDescriptionCommand data-text="SetDescriptionCommand"}
+*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=43)*
+
+<p>&quot;set-description&quot; command shall turn on or off the text description on displayed streams</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetDescriptionCommand.enable">
+            <td><code>enable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### SetResolutionCommand  {#SetResolutionCommand data-text="SetResolutionCommand"}
 *Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=35)*
 
@@ -235,7 +254,7 @@ the instance of camera-gym running.</p>
 ## **UNIONS**
 
 ### Command [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Command data-text="Command"}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=42)*
+*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=47)*
 
 
 
@@ -268,10 +287,17 @@ the instance of camera-gym running.</p>
             </td>
             <td>
 </td>
+        </tr><tr id="Command.set_description">
+            <td><code>set_description</code></td>
+            <td>
+                <code><a class='link' href='#SetDescriptionCommand'>SetDescriptionCommand</a></code>
+            </td>
+            <td>
+</td>
         </tr></table>
 
 ### Controller_SendCommand_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_SendCommand_Result data-text="Controller_SendCommand_Result"}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=56)*
+*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=62)*
 
 
 
