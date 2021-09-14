@@ -1108,9 +1108,10 @@ repository named <code>name</code>.</p>
         </tr></table>
 
 ## TargetCollection {#TargetCollection}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=99)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=108)*
 
-<p>A protocol implemented in the daemon as a service.</p>
+<p>A protocol defining a collection of Fuchsia targets. This is used to inspect
+and interact with fuchsia targets that the daemon has discovered.</p>
 
 
 ### ListTargets {#TargetCollection.ListTargets}
@@ -1135,6 +1136,40 @@ repository named <code>name</code>.</p>
 
 #### Response {#TargetCollection.ListTargets_Response}
 &lt;EMPTY&gt;
+
+### OpenTarget {#TargetCollection.OpenTarget}
+
+<p>Attempts to open a target handle given the query matches exactly one
+target. If a target does not yet exist in the cache that matches the
+query, then this will hang until one is found. It is the caller's
+responsibility to time out if this call takes too long.</p>
+
+
+#### Request {#TargetCollection.OpenTarget_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>query</code></td>
+            <td>
+                <code>string[255]?</code>
+            </td>
+        </tr><tr>
+            <td><code>target_handle</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#TargetHandle'>TargetHandle</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#TargetCollection.OpenTarget_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TargetCollection_OpenTarget_Result'>TargetCollection_OpenTarget_Result</a></code>
+            </td>
+        </tr></table>
 
 ## TargetCollectionIterator {#TargetCollectionIterator}
 *Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=91)*
@@ -1186,6 +1221,39 @@ repository named <code>name</code>.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#TargetControl_Reboot_Result'>TargetControl_Reboot_Result</a></code>
+            </td>
+        </tr></table>
+
+## TargetHandle {#TargetHandle}
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=128)*
+
+<p>This is a handle to a target received from the target collection.
+Not to be confused with the <code>TargetControl</code> protocol. This is exclusively
+for use with the target collection service.</p>
+
+
+### GetSshAddress {#TargetHandle.GetSshAddress}
+
+<p>Waits for an SSH address to become available on the target.</p>
+<p>Returns:</p>
+<ul>
+<li>The first cached address viable for SSH. If there isn't one, will
+wait until there is. It is the client's responsibility to handle
+potential timeouts.</li>
+</ul>
+
+
+#### Request {#TargetHandle.GetSshAddress_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#TargetHandle.GetSshAddress_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='#TargetAddrInfo'>TargetAddrInfo</a></code>
             </td>
         </tr></table>
 
@@ -1571,6 +1639,14 @@ file.</p>
 
 &lt;EMPTY&gt;
 
+### TargetCollection_OpenTarget_Response  {#TargetCollection_OpenTarget_Response data-text="TargetCollection_OpenTarget_Response"}
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=121)*
+
+
+
+
+&lt;EMPTY&gt;
+
 ### TargetControl_Reboot_Response  {#TargetControl_Reboot_Response data-text="TargetControl_Reboot_Response"}
 *Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=88)*
 
@@ -1830,6 +1906,30 @@ Type: <code>uint32</code>
             <td><code>REBOOT_FAILED</code></td>
             <td><code>6</code></td>
             <td>
+</td>
+        </tr></table>
+
+### OpenTargetError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OpenTargetError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=97)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OpenTargetError.QUERY_AMBIGUOUS">
+            <td><code>QUERY_AMBIGUOUS</code></td>
+            <td><code>1</code></td>
+            <td><p>When querying for a target, an ambiguous query was received (one that
+matched multiple targets).</p>
+
+</td>
+        </tr><tr id="OpenTargetError.TARGET_NOT_FOUND">
+            <td><code>TARGET_NOT_FOUND</code></td>
+            <td><code>2</code></td>
+            <td><p>No targets were able to match the query after waiting.</p>
+
 </td>
         </tr></table>
 
@@ -3159,6 +3259,28 @@ for testing.</p>
             <td><code>ip_port</code></td>
             <td>
                 <code><a class='link' href='#TargetIpPort'>TargetIpPort</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### TargetCollection_OpenTarget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetCollection_OpenTarget_Result data-text="TargetCollection_OpenTarget_Result"}
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=121)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TargetCollection_OpenTarget_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TargetCollection_OpenTarget_Response'>TargetCollection_OpenTarget_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="TargetCollection_OpenTarget_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#OpenTargetError'>OpenTargetError</a></code>
             </td>
             <td>
 </td>
