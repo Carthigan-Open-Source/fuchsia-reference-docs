@@ -177,6 +177,26 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
+### Close2 {#IsolatedDevmgr.Close2}
+
+<p>Terminates connection with object.</p>
+<p>This method does not require any rights.</p>
+
+
+#### Request {#IsolatedDevmgr.Close2_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#IsolatedDevmgr.Close2_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node_Close2_Result'>Node_Close2_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Describe {#IsolatedDevmgr.Describe}
 
 <p>Returns extra information about the type of the object.
@@ -195,6 +215,45 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeInfo'>NodeInfo</a></code>
+            </td>
+        </tr></table>
+
+### Describe2 {#IsolatedDevmgr.Describe2}
+
+<p>Returns extra connection information and auxiliary handles.</p>
+<ul>
+<li><code>query</code> specifies the fields in <code>ConnectionInfo</code> that the caller is
+interested in.</li>
+</ul>
+<ul>
+<li><code>info</code> see <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionInfo'>ConnectionInfo</a> for details on the fields.</li>
+</ul>
+<p>When all known bits in <code>query</code> are set, the return value matches
+the one from <a class='link' href='#OnConnectionInfo'>OnConnectionInfo</a>, as if the caller requested that event
+using <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlags.GET_CONNECTION_INFO</a>.</p>
+<p>If the <code>Describe</code> operation fails, the connection is closed with the
+associated error.</p>
+<p>This method does not require any rights.</p>
+
+
+#### Request {#IsolatedDevmgr.Describe2_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>query</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#ConnectionInfoQuery'>ConnectionInfoQuery</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#IsolatedDevmgr.Describe2_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
         </tr></table>
 
@@ -220,6 +279,42 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             <td><code>attributes</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeAttributes'>NodeAttributes</a></code>
+            </td>
+        </tr></table>
+
+### GetAttributes {#IsolatedDevmgr.GetAttributes}
+
+<p>Acquires information about the node.</p>
+<p>The attributes of a node should be stable, independent of the
+specific protocol used to access it.</p>
+<ul>
+<li><code>query</code> a bit-mask specifying which attributes to fetch. The server
+should not return more than necessary.</li>
+</ul>
+<ul>
+<li><code>attributes</code> the returned attributes.</li>
+</ul>
+<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
+
+
+#### Request {#IsolatedDevmgr.GetAttributes_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>query</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeAttributesQuery'>NodeAttributesQuery</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#IsolatedDevmgr.GetAttributes_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node_GetAttributes_Result'>Node_GetAttributes_Result</a></code>
             </td>
         </tr></table>
 
@@ -593,6 +688,38 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
             </td>
         </tr></table>
 
+### Reopen {#IsolatedDevmgr.Reopen}
+
+<p>Creates another connection to the same node.</p>
+<ul>
+<li><code>options</code> options applicable to both <code>Open</code> and <code>Reopen</code>,
+including negotiating protocol and restricting rights.
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionOptions'>ConnectionOptions</a>.</li>
+<li><code>object_request</code> is the server end of a channel created for the new
+connection. The caller may proceed to send messages on the
+corresponding client end right away.</li>
+</ul>
+<p>For files, the cloned connection and the original connection have
+independent seek offsets.</p>
+
+
+#### Request {#IsolatedDevmgr.Reopen_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#ConnectionOptions'>ConnectionOptions</a></code>
+            </td>
+        </tr><tr>
+            <td><code>object_request</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ### Rewind {#IsolatedDevmgr.Rewind}
 
 <p>Resets the directory seek offset.</p>
@@ -667,6 +794,31 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
             </td>
         </tr></table>
 
+### Sync2 {#IsolatedDevmgr.Sync2}
+
+<p>Synchronizes updates to the node to the underlying media, if it exists.</p>
+<p>This method will return when the filesystem server has flushed the
+relevant updates to the underlying media, but does not guarantee the
+underlying media has persisted the information, nor that any information
+is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
+between operations.</p>
+<p>This method does not require any rights.</p>
+
+
+#### Request {#IsolatedDevmgr.Sync2_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#IsolatedDevmgr.Sync2_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node_Sync2_Result'>Node_Sync2_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Unlink {#IsolatedDevmgr.Unlink}
 
 <p>Removes a child node from the this directory's list of entries.</p>
@@ -717,6 +869,37 @@ directory was found.</li>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory_Unlink_Result'>Directory_Unlink_Result</a></code>
+            </td>
+        </tr></table>
+
+### UpdateAttributes {#IsolatedDevmgr.UpdateAttributes}
+
+<p>Updates information about the node.</p>
+<ul>
+<li><code>attributes</code> the presence of a table field in <code>attributes</code> indicates
+the intent to update the corresponding attribute.</li>
+</ul>
+<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
+
+
+#### Request {#IsolatedDevmgr.UpdateAttributes_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>attributes</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeAttributes2'>NodeAttributes2</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#IsolatedDevmgr.UpdateAttributes_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node_UpdateAttributes_Result'>Node_UpdateAttributes_Result</a></code>
             </td>
         </tr></table>
 

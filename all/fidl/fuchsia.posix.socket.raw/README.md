@@ -1011,6 +1011,26 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
+### Close2 {#Socket.Close2}
+
+<p>Terminates connection with object.</p>
+<p>This method does not require any rights.</p>
+
+
+#### Request {#Socket.Close2_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.Close2_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node_Close2_Result'>Node_Close2_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Connect {#Socket.Connect}
 
 <p>Initiates a connection to a remote address.</p>
@@ -1055,6 +1075,45 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeInfo'>NodeInfo</a></code>
+            </td>
+        </tr></table>
+
+### Describe2 {#Socket.Describe2}
+
+<p>Returns extra connection information and auxiliary handles.</p>
+<ul>
+<li><code>query</code> specifies the fields in <code>ConnectionInfo</code> that the caller is
+interested in.</li>
+</ul>
+<ul>
+<li><code>info</code> see <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionInfo'>ConnectionInfo</a> for details on the fields.</li>
+</ul>
+<p>When all known bits in <code>query</code> are set, the return value matches
+the one from <a class='link' href='#OnConnectionInfo'>OnConnectionInfo</a>, as if the caller requested that event
+using <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlags.GET_CONNECTION_INFO</a>.</p>
+<p>If the <code>Describe</code> operation fails, the connection is closed with the
+associated error.</p>
+<p>This method does not require any rights.</p>
+
+
+#### Request {#Socket.Describe2_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>query</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#ConnectionInfoQuery'>ConnectionInfoQuery</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.Describe2_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
         </tr></table>
 
@@ -1170,6 +1229,42 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             <td><code>attributes</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeAttributes'>NodeAttributes</a></code>
+            </td>
+        </tr></table>
+
+### GetAttributes {#Socket.GetAttributes}
+
+<p>Acquires information about the node.</p>
+<p>The attributes of a node should be stable, independent of the
+specific protocol used to access it.</p>
+<ul>
+<li><code>query</code> a bit-mask specifying which attributes to fetch. The server
+should not return more than necessary.</li>
+</ul>
+<ul>
+<li><code>attributes</code> the returned attributes.</li>
+</ul>
+<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
+
+
+#### Request {#Socket.GetAttributes_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>query</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeAttributesQuery'>NodeAttributesQuery</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.GetAttributes_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node_GetAttributes_Result'>Node_GetAttributes_Result</a></code>
             </td>
         </tr></table>
 
@@ -1883,6 +1978,38 @@ truncated.</li>
                 <code><a class='link' href='#Socket_RecvMsg_Result'>Socket_RecvMsg_Result</a></code>
             </td>
         </tr></table>
+
+### Reopen {#Socket.Reopen}
+
+<p>Creates another connection to the same node.</p>
+<ul>
+<li><code>options</code> options applicable to both <code>Open</code> and <code>Reopen</code>,
+including negotiating protocol and restricting rights.
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionOptions'>ConnectionOptions</a>.</li>
+<li><code>object_request</code> is the server end of a channel created for the new
+connection. The caller may proceed to send messages on the
+corresponding client end right away.</li>
+</ul>
+<p>For files, the cloned connection and the original connection have
+independent seek offsets.</p>
+
+
+#### Request {#Socket.Reopen_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#ConnectionOptions'>ConnectionOptions</a></code>
+            </td>
+        </tr><tr>
+            <td><code>object_request</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
 
 ### SendMsg {#Socket.SendMsg}
 
@@ -2697,6 +2824,62 @@ to the connected peer.</li>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### Sync2 {#Socket.Sync2}
+
+<p>Synchronizes updates to the node to the underlying media, if it exists.</p>
+<p>This method will return when the filesystem server has flushed the
+relevant updates to the underlying media, but does not guarantee the
+underlying media has persisted the information, nor that any information
+is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
+between operations.</p>
+<p>This method does not require any rights.</p>
+
+
+#### Request {#Socket.Sync2_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Socket.Sync2_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node_Sync2_Result'>Node_Sync2_Result</a></code>
+            </td>
+        </tr></table>
+
+### UpdateAttributes {#Socket.UpdateAttributes}
+
+<p>Updates information about the node.</p>
+<ul>
+<li><code>attributes</code> the presence of a table field in <code>attributes</code> indicates
+the intent to update the corresponding attribute.</li>
+</ul>
+<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
+
+
+#### Request {#Socket.UpdateAttributes_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>attributes</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeAttributes2'>NodeAttributes2</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Socket.UpdateAttributes_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node_UpdateAttributes_Result'>Node_UpdateAttributes_Result</a></code>
             </td>
         </tr></table>
 
