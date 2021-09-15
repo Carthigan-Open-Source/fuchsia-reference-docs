@@ -342,6 +342,48 @@ requested access rights.</p>
             </td>
         </tr></table>
 
+### GetBuffer2 {#Device.GetBuffer2}
+
+<p>Acquires a <a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a> representing this file, if
+there is one, with the requested access rights.</p>
+<ul>
+<li>request <code>flags</code> a <a class='link' href='#VmoFlags'>VmoFlags</a> indicating the desired mode of access.</li>
+</ul>
+<ul>
+<li>response <code>buffer</code> the requested <a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a>.</li>
+</ul>
+<ul>
+<li>error a <a class='link' href='#zx.status'>zx.status</a> value indicating the failure.</li>
+</ul>
+<p>This method requires the following rights:</p>
+<ul>
+<li><a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.READ'>VmoFlags.READ</a>.</li>
+<li><a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.WRITE'>VmoFlags.WRITE</a>.</li>
+<li><a class='link' href='#Rights.EXECUTE'>Rights.EXECUTE</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.EXECUTE'>VmoFlags.EXECUTE</a>.</li>
+</ul>
+
+
+#### Request {#Device.GetBuffer2_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#VmoFlags'>VmoFlags</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Device.GetBuffer2_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File_GetBuffer2_Result'>File_GetBuffer2_Result</a></code>
+            </td>
+        </tr></table>
+
 ### GetFlags {#Device.GetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
@@ -592,6 +634,47 @@ The seek offset is moved forward by the number of bytes read.</p>
             </td>
         </tr></table>
 
+### Read2 {#Device.Read2}
+
+<p>Reads up to 'count' bytes at the seek offset.
+The seek offset is moved forward by the number of bytes read.</p>
+<h2>Invariants</h2>
+<ul>
+<li>The returned <code>data.length</code> will never be greater than <code>count</code>.</li>
+<li>If <code>data.length</code> is less than <code>count</code>, it means that the seek offset
+has reached the end of file as part of this operation.</li>
+<li>If <code>data.length</code> is zero while <code>count</code> is not, it means that the
+seek offset is already at or beyond the end of file, and no data could
+be read.</li>
+<li>If <code>count</code> is zero, the server should perform all the checks ensuring
+read access without actually read anything, and return an empty
+<code>data</code> vector.</li>
+</ul>
+<p>This method requires the <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> right.</p>
+<p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_TRANSFER_SIZE</code>.</p>
+
+
+#### Request {#Device.Read2_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Device.Read2_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File_Read2_Result'>File_Read2_Result</a></code>
+            </td>
+        </tr></table>
+
 ### ReadAt {#Device.ReadAt}
 
 <p>Reads up to <code>count</code> bytes at the provided offset.
@@ -629,6 +712,51 @@ Does not affect the seek offset.</p>
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[8192]</code>
+            </td>
+        </tr></table>
+
+### ReadAt2 {#Device.ReadAt2}
+
+<p>Reads up to 'count' bytes at the provided offset.
+Does not affect the seek offset.</p>
+<h2>Invariants</h2>
+<ul>
+<li>The returned <code>data.length</code> will never be greater than <code>count</code>.</li>
+<li>If <code>data.length</code> is less than <code>count</code>, it means that <code>ReadAt</code> has hit
+the end of file as part of this operation.</li>
+<li>If <code>data.length</code> is zero while <code>count</code> is not, it means that <code>offset</code>
+is at or past the end of file, and no data can be read.</li>
+<li>If <code>count</code> is zero, the server should perform all the checks ensuring
+read access without actually reading anything, and return an empty
+<code>data</code> vector.</li>
+</ul>
+<p>This method requires the <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> right.</p>
+<p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_TRANSFER_SIZE</code>.</p>
+
+
+#### Request {#Device.ReadAt2_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Device.ReadAt2_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File_ReadAt2_Result'>File_ReadAt2_Result</a></code>
             </td>
         </tr></table>
 
@@ -688,6 +816,37 @@ independent seek offsets.</p>
 
 
 
+### Resize {#Device.Resize}
+
+<p>Shrinks or grows the file size to 'length' bytes.</p>
+<p>If file size is reduced by this operation, the extra trailing data'
+is discarded.
+If file size is increased by this operation, the extended area appears
+as if it was zeroed.</p>
+<p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
+
+
+#### Request {#Device.Resize_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>length</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Device.Resize_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File_Resize_Result'>File_Resize_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Seek {#Device.Seek}
 
 <p>Moves the offset at which the next invocation of <code>Read()</code> or <code>Write()</code> will
@@ -723,6 +882,47 @@ occur.</p>
             <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
+            </td>
+        </tr></table>
+
+### Seek2 {#Device.Seek2}
+
+<p>Moves the offset at which the next invocation of <a class='link' href='#Read'>Read</a> or <a class='link' href='#Write'>Write</a>
+will occur. The seek offset is specific to each file connection.</p>
+<ul>
+<li>request <code>origin</code> the reference point where <code>offset</code> will be based on.</li>
+<li>request <code>offset</code> the number of bytes to seek.</li>
+</ul>
+<ul>
+<li>response <code>offset_from_start</code> the adjusted seek offset, from the start
+of the file.</li>
+</ul>
+<p>This method does not require any rights.</p>
+
+
+#### Request {#Device.Seek2_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>origin</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#SeekOrigin'>SeekOrigin</a></code>
+            </td>
+        </tr><tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Device.Seek2_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File_Seek2_Result'>File_Seek2_Result</a></code>
             </td>
         </tr></table>
 
@@ -956,6 +1156,53 @@ The seek offset is moved forward by the number of bytes written.</p>
             </td>
         </tr></table>
 
+### Write2 {#Device.Write2}
+
+<p>Writes data at the seek offset.
+The seek offset is moved forward by the number of bytes written.
+If the file is in append mode, the seek offset is first set to the end
+of the file, followed by the write, in one atomic step.</p>
+<p>The file size may grow if the seek offset plus <code>data.length</code> is beyond
+the current end of file.</p>
+<ul>
+<li>request <code>data</code> the byte buffer to write to the file.</li>
+</ul>
+<ul>
+<li>response <code>actual_count</code> the number of bytes written.</li>
+</ul>
+<h2>Invariants</h2>
+<ul>
+<li>The returned <code>actual_count</code> will never be greater than <code>data.length</code>.</li>
+<li>If the server is unable to write all the data due to e.g. not enough
+space, <code>actual_count</code> may be less than <code>data.length</code>.</li>
+<li>If <code>data.length</code> is zero, the server should perform all the checks
+ensuring write access without mutating the file. The seek offset
+is still updated if in append mode.</li>
+</ul>
+<p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
+
+
+#### Request {#Device.Write2_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Transfer'>Transfer</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Device.Write2_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File_Write2_Result'>File_Write2_Result</a></code>
+            </td>
+        </tr></table>
+
 ### WriteAt {#Device.WriteAt}
 
 <p>Writes data to the provided offset.
@@ -992,6 +1239,56 @@ Does not affect the seek offset.</p>
             <td><code>actual</code></td>
             <td>
                 <code>uint64</code>
+            </td>
+        </tr></table>
+
+### WriteAt2 {#Device.WriteAt2}
+
+<p>Writes data at the provided offset.
+Does not affect the seek offset.</p>
+<p>The file size may grow if <code>offset</code> plus <code>data.length</code> is past the
+current end of file.</p>
+<ul>
+<li>request <code>data</code> the byte buffer to write to the file.</li>
+<li>request <code>offset</code> the offset from start of the file to begin writing.</li>
+</ul>
+<ul>
+<li>response <code>actual_count</code> the number of bytes written.</li>
+</ul>
+<h2>Invariants</h2>
+<ul>
+<li>The returned <code>actual_count</code> will never be greater than <code>data.length</code>.</li>
+<li>If the server is unable to write all the data due to e.g. not enough
+space, <code>actual_count</code> may be less than <code>data.length</code>.</li>
+<li>If <code>data.length</code> is zero, the server should perform all the checks
+ensuring write access without mutating the file.</li>
+</ul>
+<p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
+
+
+#### Request {#Device.WriteAt2_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Transfer'>Transfer</a></code>
+            </td>
+        </tr><tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Device.WriteAt2_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File_WriteAt2_Result'>File_WriteAt2_Result</a></code>
             </td>
         </tr></table>
 
