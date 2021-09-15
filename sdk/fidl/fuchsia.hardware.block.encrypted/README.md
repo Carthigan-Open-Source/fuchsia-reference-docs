@@ -19,6 +19,40 @@ providing the appropriate key) and to seal the device (rendering its
 contents inaccessible).</p>
 
 
+### Format {#DeviceManager.Format}
+
+<p>Formats the device, destroying any previously-secured data.  A new data
+key is generated and wrapped with the provided <code>key</code> into key slot <code>slot</code>,
+Returns <code>ZX_ERR_BAD_STATE</code> if the device is not currently sealed.
+Returns <code>ZX_OK</code> on success.</p>
+
+
+#### Request {#DeviceManager.Format_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>key</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[256]</code>
+            </td>
+        </tr><tr>
+            <td><code>slot</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#DeviceManager.Format_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 ### Seal {#DeviceManager.Seal}
 
 <p>Seals the device, causing any previously-created child zxcrypt Device to
