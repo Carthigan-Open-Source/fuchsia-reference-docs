@@ -89,7 +89,7 @@ the <code>error</code> carries back <code>original</code> for the client's use, 
         </tr></table>
 
 ## LocalHit {#LocalHit}
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=118)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=126)*
 
 <p>A method for a client to upgrade its touch event protocol to additionally
 receive local-hit data for touch events.</p>
@@ -160,7 +160,7 @@ augmented data.</p>
         </tr></table>
 
 ## TouchSourceWithLocalHit {#TouchSourceWithLocalHit}
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=136)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=144)*
 
 <p>Like <a class='link' href='#fuchsia.ui.pointer.TouchSource'>fuchsia.ui.pointer.TouchSource</a>, but with additional information
 about the local-hit position of touch events, and otherwise identical in
@@ -253,7 +253,7 @@ augmented data.</p>
 </table>
 
 ### ErrorForLocalHit [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ErrorForLocalHit data-text="ErrorForLocalHit"}
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=108)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=116)*
 
 
 
@@ -281,7 +281,7 @@ augmented data.</p>
 </table>
 
 ### TouchEventWithLocalHit  {#TouchEventWithLocalHit data-text="TouchEventWithLocalHit"}
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=162)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=170)*
 
 <p>An augmentation of <a class='link' href='#fuchsia.ui.pointer.TouchEvent'>fuchsia.ui.pointer.TouchEvent</a> to provide local-hit
 data for a touch event.</p>
@@ -307,7 +307,8 @@ the top-most intersection.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
-            <td><p>Augmented data for <code>touch_event</code> that describes the top-most client KOID that it hits.</p>
+            <td><p>Augmented data for <code>touch_event</code> that describes the top-most client
+KOID that it hits.</p>
 
 </td>
             <td>No default</td>
@@ -353,12 +354,23 @@ Type: <code>uint32</code>
 ### MouseEventWithGlobalMouse  {#MouseEventWithGlobalMouse data-text="MouseEventWithGlobalMouse"}
 
 
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=91)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=99)*
 
-<p>An augmentation of <a class='link' href='#fuchsia.ui.pointer.MouseEvent'>fuchsia.ui.pointer.MouseEvent</a> to provide view-global
-visibility for mouse behavior.</p>
+<p>An augmentation of <a class='link' href='#fuchsia.ui.pointer.MouseEvent'>fuchsia.ui.pointer.MouseEvent</a> to provide global
+visibility for mouse behavior in the injection subtree.</p>
 <ul>
-<li>The augmented data are scoped to the view of the client.</li>
+<li>The augmented data is scoped to the view of the client, meaning no events
+will be delivered when the mouse pointer is outside the view (even when
+the stream is latched to this view).</li>
+<li>Augmented data is only produced for events injected either into or above
+the view in the scene graph.
+<ul>
+<li>This means that local events ~= global events when the view is the
+root of the injection subtree.</li>
+<li>Otherwise the client will see all events up to root of the injection
+subtree.</li>
+</ul>
+</li>
 </ul>
 
 
@@ -409,7 +421,7 @@ the client's view.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Point2">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=153">Point2</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=161">Point2</a></td>
             <td>
                 <code>array</code>[<code>2</code>]</td>
             <td><p>A floating point two-dimensional point.</p>
