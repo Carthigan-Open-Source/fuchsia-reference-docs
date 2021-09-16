@@ -376,7 +376,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
     <tr>
             <td><code>src</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string[255]</code>
             </td>
         </tr><tr>
             <td><code>dst_parent_token</code></td>
@@ -386,7 +386,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
         </tr><tr>
             <td><code>dst</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string[255]</code>
             </td>
         </tr></table>
 
