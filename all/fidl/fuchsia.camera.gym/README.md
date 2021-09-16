@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=56)*
+*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=62)*
 
 
 
@@ -69,8 +69,27 @@
         </tr>
 </table>
 
+### CaptureCommand  {#CaptureCommand data-text="CaptureCommand"}
+*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=48)*
+
+<p>&quot;capture&quot; command shall attempt to capture a frame in the specified stream</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CaptureCommand.stream_id">
+            <td><code>stream_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Controller_SendCommand_Response  {#Controller_SendCommand_Response data-text="Controller_SendCommand_Response"}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=62)*
+*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=68)*
 
 
 
@@ -254,7 +273,7 @@ the instance of camera-gym running.</p>
 ## **UNIONS**
 
 ### Command [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Command data-text="Command"}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=47)*
+*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=52)*
 
 
 
@@ -294,10 +313,17 @@ the instance of camera-gym running.</p>
             </td>
             <td>
 </td>
+        </tr><tr id="Command.capture">
+            <td><code>capture</code></td>
+            <td>
+                <code><a class='link' href='#CaptureCommand'>CaptureCommand</a></code>
+            </td>
+            <td>
+</td>
         </tr></table>
 
 ### Controller_SendCommand_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_SendCommand_Result data-text="Controller_SendCommand_Result"}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=62)*
+*Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=68)*
 
 
 

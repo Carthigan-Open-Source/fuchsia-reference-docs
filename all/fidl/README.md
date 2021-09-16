@@ -2825,10 +2825,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.net.icmp/index">fuchsia.net.icmp</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.net.interfaces/index">fuchsia.net.interfaces</a></td>
     <td></td>
 </tr>

@@ -36,7 +36,7 @@
 &lt;EMPTY&gt;
 
 ## Provider {#Provider}
-*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=108)*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=107)*
 
 <p>Provider of digital font files and metadata.</p>
 <p>TODO(fxbug.dev/8903): Remove deprecated methods and move to provider.fidl.</p>
@@ -183,7 +183,7 @@ A client can register as many listeners as it wishes.</p>
 ## **STRUCTS**
 
 ### FamilyInfo  {#FamilyInfo data-text="FamilyInfo"}
-*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=93)*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=92)*
 
 <p>Deprecated. See <code>FontFamilyInfo</code>.</p>
 <p>Information about font family that can be requested using GetFamilyInfo().</p>
@@ -237,7 +237,7 @@ will FamilyInfo.name = &quot;Robot Slab&quot;.</p>
 </table>
 
 ### Request  {#Request data-text="Request"}
-*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=33)*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=32)*
 
 <p>Deprecated. See <code>FaceRequest</code>.</p>
 
@@ -330,7 +330,7 @@ family.</p>
 </table>
 
 ### Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Response data-text="Response"}
-*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=69)*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=68)*
 
 
 
@@ -369,7 +369,7 @@ than one font per file, e.g. TTC (TrueType Collection).</p>
 </table>
 
 ### Style  {#Style data-text="Style"}
-*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=84)*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=83)*
 
 <p>Deprecated.
 See <code>Style2</code>.</p>
@@ -451,7 +451,7 @@ downloaded asynchronously to be available for future requests.</p>
 ### FallbackGroup [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FallbackGroup}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=12)*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=11)*
 
 <p>Deprecated. See <code>GenericFontFamily</code>.</p>
 
@@ -1039,7 +1039,7 @@ requested &quot;semi-bold&quot; weight, or &quot;oblique&quot; for a requested &
 </td>
         </tr>
     <tr id="REQUEST_FLAG_EXACT_MATCH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=30">REQUEST_FLAG_EXACT_MATCH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=29">REQUEST_FLAG_EXACT_MATCH</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -1051,7 +1051,7 @@ matches the requested style exactly.</p>
 </td>
         </tr>
     <tr id="REQUEST_FLAG_NO_FALLBACK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=25">REQUEST_FLAG_NO_FALLBACK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=24">REQUEST_FLAG_NO_FALLBACK</a></td>
             <td>
                     <code>1</code>
                 </td>

@@ -1393,8 +1393,6 @@ toc:
     path: /reference/fidl/fuchsia.net.filter
   - title: fuchsia.net.http
     path: /reference/fidl/fuchsia.net.http
-  - title: fuchsia.net.icmp
-    path: /reference/fidl/fuchsia.net.icmp
   - title: fuchsia.net.interfaces
     path: /reference/fidl/fuchsia.net.interfaces
   - title: fuchsia.net.interfaces.admin
