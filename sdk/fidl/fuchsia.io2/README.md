@@ -4744,7 +4744,7 @@ are allowed on a connection.</p>
         </tr><tr id="Token">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/io2.fidl;l=51">Token</a></td>
             <td>
-                <code>handle</code></td>
+                <code>zx/handle</code></td>
             <td><p>The type to identify a connection to a node.
 It represents a capability: a reference to a node with associated rights.</p>
 
