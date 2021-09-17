@@ -14,7 +14,7 @@
 <p>A component can implement the Lifecycle protocol to be notified of lifecycle
 events. The ELF Runner uses this protocol to communicate lifecycle changes
 to the component, for more details on how it uses this protocol see:
-https://fuchsia.dev/fuchsia-src/concepts/components/v2/elf_runner?hl=en#lifecycle</p>
+https://fuchsia.dev/fuchsia-src/concepts/components/v2/elf_runner#lifecycle</p>
 
 
 ### Stop {#Lifecycle.Stop}

@@ -8,8 +8,32 @@
 
 ## **PROTOCOLS**
 
+## DeviceInfoIterator {#DeviceInfoIterator}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=125)*
+
+
+
+### GetNext {#DeviceInfoIterator.GetNext}
+
+<p>Return 0 devices when no more entries left.</p>
+
+
+#### Request {#DeviceInfoIterator.GetNext_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#DeviceInfoIterator.GetNext_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>drivers</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DeviceInfo'>DeviceInfo</a>&gt;</code>
+            </td>
+        </tr></table>
+
 ## DriverDevelopment {#DriverDevelopment}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=120)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=135)*
 
 <p>Interface for developing and debugging drivers.
 This interface should only be used for development and disabled in release builds.</p>
@@ -21,7 +45,8 @@ This interface should only be used for development and disabled in release build
 If a |device_filter| is provided, the returned list will be filtered to
 only include devices specified in the filter.
 ZX_ERR_NOT_FOUND indicates that there is no device matching the given path for at least one
-device in |device_filter|.
+device in |device_filter|.</p>
+<p>|iterator| is closed with following epitaphs on error:
 ZX_ERR_BAD_PATH indicates that the given path is not valid.
 ZX_ERR_BUFFER_TOO_SMALL indicates either that the given path is too long,
 or that the device has more than the maximum number of properties (PROPERTIES_MAX).</p>
@@ -35,24 +60,21 @@ or that the device has more than the maximum number of properties (PROPERTIES_MA
             <td>
                 <code>vector&lt;string&gt;</code>
             </td>
-        </tr></table>
-
-
-#### Response {#DriverDevelopment.GetDeviceInfo_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
+        </tr><tr>
+            <td><code>iterator</code></td>
             <td>
-                <code><a class='link' href='#DriverDevelopment_GetDeviceInfo_Result'>DriverDevelopment_GetDeviceInfo_Result</a></code>
+                <code>request&lt;<a class='link' href='#DeviceInfoIterator'>DeviceInfoIterator</a>&gt;</code>
             </td>
         </tr></table>
+
+
 
 ### GetDriverInfo {#DriverDevelopment.GetDriverInfo}
 
 <p>Returns a list of all drivers that are known to the system.
 If a |driver_filter| is provided, the returned list will be filtered to
-only include drivers specified in the filter.
+only include drivers specified in the filter.</p>
+<p>|iterator| is closed with following epitaphs on error:
 ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path for at least
 one driver in |driver_filter|.
 ZX_ERR_BUFFER_TOO_SMALL indicates that the driver's bind program is longer than the
@@ -67,18 +89,14 @@ maximum number of instructions (BIND_PROGRAM_INSTRUCTIONS_MAX).</p>
             <td>
                 <code>vector&lt;string&gt;</code>
             </td>
-        </tr></table>
-
-
-#### Response {#DriverDevelopment.GetDriverInfo_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
+        </tr><tr>
+            <td><code>iterator</code></td>
             <td>
-                <code><a class='link' href='#DriverIndex_GetDriverInfo_Result'>DriverIndex_GetDriverInfo_Result</a></code>
+                <code>request&lt;<a class='link' href='#DriverInfoIterator'>DriverInfoIterator</a>&gt;</code>
             </td>
         </tr></table>
+
+
 
 ### RestartDriverHosts {#DriverDevelopment.RestartDriverHosts}
 
@@ -108,7 +126,7 @@ ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path.</p>
         </tr></table>
 
 ## DriverIndex {#DriverIndex}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=102)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=109)*
 
 <p>Interface for developing and debugging drivers.
 This interface should only be used for development and disabled in release builds.</p>
@@ -118,7 +136,8 @@ This interface should only be used for development and disabled in release build
 
 <p>Returns a list of all drivers that are known to the system.
 If a |driver_filter| is provided, the returned list will be filtered to
-only include drivers specified in the filter.
+only include drivers specified in the filter.</p>
+<p>|iterator| is closed with following epitaphs on error:
 ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path for at least
 one driver in |driver_filter|.
 ZX_ERR_BUFFER_TOO_SMALL indicates that the driver's bind program is longer than the
@@ -133,16 +152,36 @@ maximum number of instructions (BIND_PROGRAM_INSTRUCTIONS_MAX).</p>
             <td>
                 <code>vector&lt;string&gt;</code>
             </td>
+        </tr><tr>
+            <td><code>iterator</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#DriverInfoIterator'>DriverInfoIterator</a>&gt;</code>
+            </td>
         </tr></table>
 
 
-#### Response {#DriverIndex.GetDriverInfo_Response}
+
+## DriverInfoIterator {#DriverInfoIterator}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=99)*
+
+
+
+### GetNext {#DriverInfoIterator.GetNext}
+
+<p>Return 0 drivers when no more entries left.</p>
+
+
+#### Request {#DriverInfoIterator.GetNext_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#DriverInfoIterator.GetNext_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>result</code></td>
+            <td><code>drivers</code></td>
             <td>
-                <code><a class='link' href='#DriverIndex_GetDriverInfo_Result'>DriverIndex_GetDriverInfo_Result</a></code>
+                <code>vector&lt;<a class='link' href='#DriverInfo'>DriverInfo</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -150,49 +189,13 @@ maximum number of instructions (BIND_PROGRAM_INSTRUCTIONS_MAX).</p>
 
 ## **STRUCTS**
 
-### DriverDevelopment_GetDeviceInfo_Response  {#DriverDevelopment_GetDeviceInfo_Response data-text="DriverDevelopment_GetDeviceInfo_Response"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=139)*
-
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverDevelopment_GetDeviceInfo_Response.devices">
-            <td><code>devices</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#DeviceInfo'>DeviceInfo</a>&gt;</code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### DriverDevelopment_RestartDriverHosts_Response  {#DriverDevelopment_RestartDriverHosts_Response data-text="DriverDevelopment_RestartDriverHosts_Response"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=127)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=142)*
 
 
 
 
 &lt;EMPTY&gt;
-
-### DriverIndex_GetDriverInfo_Response  {#DriverIndex_GetDriverInfo_Response data-text="DriverIndex_GetDriverInfo_Response"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=112)*
-
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverIndex_GetDriverInfo_Response.drivers">
-            <td><code>drivers</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#DriverInfo'>DriverInfo</a>&gt;</code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
 
 
 
@@ -372,30 +375,8 @@ device.</p>
 </td>
         </tr></table>
 
-### DriverDevelopment_GetDeviceInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DriverDevelopment_GetDeviceInfo_Result data-text="DriverDevelopment_GetDeviceInfo_Result"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=139)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DriverDevelopment_GetDeviceInfo_Result.response">
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#DriverDevelopment_GetDeviceInfo_Response'>DriverDevelopment_GetDeviceInfo_Response</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="DriverDevelopment_GetDeviceInfo_Result.err">
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
 ### DriverDevelopment_RestartDriverHosts_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DriverDevelopment_RestartDriverHosts_Result data-text="DriverDevelopment_RestartDriverHosts_Result"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=127)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=142)*
 
 
 
@@ -408,28 +389,6 @@ device.</p>
             <td>
 </td>
         </tr><tr id="DriverDevelopment_RestartDriverHosts_Result.err">
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
-### DriverIndex_GetDriverInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DriverIndex_GetDriverInfo_Result data-text="DriverIndex_GetDriverInfo_Result"}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=112)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DriverIndex_GetDriverInfo_Result.response">
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#DriverIndex_GetDriverInfo_Response'>DriverIndex_GetDriverInfo_Response</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="DriverIndex_GetDriverInfo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
