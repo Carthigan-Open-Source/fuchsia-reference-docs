@@ -3573,6 +3573,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="manual.conformance.large/index">manual.conformance.large</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="measuretape/index">measuretape</a></td>
     <td></td>
 </tr>
