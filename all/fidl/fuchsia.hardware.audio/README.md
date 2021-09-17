@@ -41,7 +41,7 @@ control.</p>
         </tr></table>
 
 ## Codec {#Codec}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=69)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=76)*
 
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_codec">[Audio Codec Interface]</a>.</p>
@@ -252,9 +252,13 @@ in this case the client may obtain a new codec protocol channel and retry.</p>
 ### Stop {#Codec.Stop}
 
 <p>Stops the codec operation.
-<code>Stop</code> returns when stopping the codec is completed. If the driver can't successfully stop
-the codec it will close the codec protocol channel, in this case the client may obtain a new
-codec protocol channel and retry.</p>
+<code>Stop</code> returns when configuring the codec to stop is completed but it does not wait for
+the hardware to actually stop playback/capture, i.e. <code>turn_off_delay</code> impact is not
+taken into account to return from <code>Stop</code>.
+The <code>stop_time</code> value (in the CLOCK_MONOTONIC timeline) indicates when when configuring
+the codec to stop is completed.
+If the driver can't successfully configure the codec to stop it will close the codec
+protocol channel, in this case the client may obtain a new codec protocol channel and retry.</p>
 
 
 #### Request {#Codec.Stop_Request}
@@ -262,7 +266,14 @@ codec protocol channel and retry.</p>
 
 
 #### Response {#Codec.Stop_Response}
-&lt;EMPTY&gt;
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>start_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+        </tr></table>
 
 ### WatchGainState {#Codec.WatchGainState}
 
@@ -870,7 +881,7 @@ from what was most recently reported.</p>
 </table>
 
 ### Codec_GetDaiFormats_Response  {#Codec_GetDaiFormats_Response data-text="Codec_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=114)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=127)*
 
 
 
@@ -888,7 +899,7 @@ from what was most recently reported.</p>
 </table>
 
 ### Codec_SetDaiFormat_Response  {#Codec_SetDaiFormat_Response data-text="Codec_SetDaiFormat_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=123)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=136)*
 
 
 
@@ -1573,6 +1584,19 @@ a power state change. This delay must be taken into account if not getting the i
 samples played or captured is not acceptable. Optional.</p>
 
 </td>
+        </tr><tr id="CodecFormatInfo.turn_off_delay">
+            <td>3</td>
+            <td><code>turn_off_delay</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>The driver's best estimate of the amount of time (in nanoseconds) it takes the hardware to
+actually stop playback/capture after a <code>Stop</code> command is issued.
+It may take some time for the hardware to get into fully stopped mode, for example due
+a power state change. This delay must be taken into account if playback/capture of samples
+after a 'Stop' command is not acceptable. Optional.</p>
+
+</td>
         </tr></table>
 
 ### DaiProperties  {#DaiProperties data-text="DaiProperties"}
@@ -2085,7 +2109,7 @@ system wide entity. Required.</p>
 ## **UNIONS**
 
 ### Codec_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Codec_GetDaiFormats_Result data-text="Codec_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=114)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=127)*
 
 
 
@@ -2107,7 +2131,7 @@ system wide entity. Required.</p>
         </tr></table>
 
 ### Codec_SetDaiFormat_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Codec_SetDaiFormat_Result data-text="Codec_SetDaiFormat_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=123)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=136)*
 
 
 
