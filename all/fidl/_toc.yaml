@@ -1297,6 +1297,8 @@ toc:
     path: /reference/fidl/fuchsia.intl.test
   - title: fuchsia.io
     path: /reference/fidl/fuchsia.io
+  - title: fuchsia.io.admin
+    path: /reference/fidl/fuchsia.io.admin
   - title: fuchsia.io.test
     path: /reference/fidl/fuchsia.io.test
   - title: fuchsia.io2

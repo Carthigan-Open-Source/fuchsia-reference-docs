@@ -2620,6 +2620,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.io.admin/index">fuchsia.io.admin</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.io.test/index">fuchsia.io.test</a></td>
     <td></td>
 </tr>
