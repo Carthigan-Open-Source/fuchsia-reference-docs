@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## InputDevice {#InputDevice}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=30)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=39)*
 
 <p>An <code>InputDevice</code> driver represents a single physical input device.
 The InputDevice maintains an internal FIFO of <code>MAX_DEVICE_REPORT_COUNT</code>
@@ -54,6 +54,36 @@ the device's features.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#InputDevice_GetFeatureReport_Result'>InputDevice_GetFeatureReport_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetInputReport {#InputDevice.GetInputReport}
+
+<p>For general cases, InputReportReader is the preferred way of getting
+InputReports. For devices that don't send InputReports naturally, this
+method can be used to request a report from the device type indicated.
+Does not block, and returns ZX_ERR_NOT_SUPPORTED if <code>GetInputReport</code> or
+<code>device_type</code> are not supported.</p>
+
+
+#### Request {#InputDevice.GetInputReport_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_type</code></td>
+            <td>
+                <code><a class='link' href='#DeviceType'>DeviceType</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#InputDevice.GetInputReport_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#InputDevice_GetInputReport_Result'>InputDevice_GetInputReport_Result</a></code>
             </td>
         </tr></table>
 
@@ -130,7 +160,7 @@ the device's features.</p>
         </tr></table>
 
 ## InputReportsReader {#InputReportsReader}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=14)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=23)*
 
 <p>Each <code>InputReportsReader</code> has its own FIFO of InputReports that it maintains.
 When ReadInputReports is called it drains the InputReports FIFO.
@@ -233,7 +263,7 @@ assign sensible ids.</p>
 </table>
 
 ### InputDevice_GetFeatureReport_Response  {#InputDevice_GetFeatureReport_Response data-text="InputDevice_GetFeatureReport_Response"}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=50)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=59)*
 
 
 
@@ -250,8 +280,26 @@ assign sensible ids.</p>
         </tr>
 </table>
 
+### InputDevice_GetInputReport_Response  {#InputDevice_GetInputReport_Response data-text="InputDevice_GetInputReport_Response"}
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=76)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InputDevice_GetInputReport_Response.report">
+            <td><code>report</code></td>
+            <td>
+                <code><a class='link' href='#InputReport'>InputReport</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### InputDevice_SendOutputReport_Response  {#InputDevice_SendOutputReport_Response data-text="InputDevice_SendOutputReport_Response"}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=46)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=55)*
 
 
 
@@ -259,7 +307,7 @@ assign sensible ids.</p>
 &lt;EMPTY&gt;
 
 ### InputDevice_SetFeatureReport_Response  {#InputDevice_SetFeatureReport_Response data-text="InputDevice_SetFeatureReport_Response"}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=58)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=67)*
 
 
 
@@ -267,7 +315,7 @@ assign sensible ids.</p>
 &lt;EMPTY&gt;
 
 ### InputReportsReader_ReadInputReports_Response  {#InputReportsReader_ReadInputReports_Response data-text="InputReportsReader_ReadInputReports_Response"}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=20)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=29)*
 
 
 
@@ -423,6 +471,43 @@ the host's configuration.</p>
             <td><code>7</code></td>
             <td><p>This button represents disabling the camera on the host.</p>
 
+</td>
+        </tr></table>
+
+### DeviceType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DeviceType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=11)*
+
+<p>The InputReport field to be populated by InputDevice.GetInputReport.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceType.MOUSE">
+            <td><code>MOUSE</code></td>
+            <td><code>0</code></td>
+            <td>
+</td>
+        </tr><tr id="DeviceType.SENSOR">
+            <td><code>SENSOR</code></td>
+            <td><code>1</code></td>
+            <td>
+</td>
+        </tr><tr id="DeviceType.TOUCH">
+            <td><code>TOUCH</code></td>
+            <td><code>2</code></td>
+            <td>
+</td>
+        </tr><tr id="DeviceType.KEYBOARD">
+            <td><code>KEYBOARD</code></td>
+            <td><code>3</code></td>
+            <td>
+</td>
+        </tr><tr id="DeviceType.CONSUMER_CONTROL">
+            <td><code>CONSUMER_CONTROL</code></td>
+            <td><code>4</code></td>
+            <td>
 </td>
         </tr></table>
 
@@ -1842,7 +1927,7 @@ to the device.</p>
 ## **UNIONS**
 
 ### InputDevice_GetFeatureReport_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#InputDevice_GetFeatureReport_Result data-text="InputDevice_GetFeatureReport_Result"}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=50)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=59)*
 
 
 
@@ -1863,8 +1948,30 @@ to the device.</p>
 </td>
         </tr></table>
 
+### InputDevice_GetInputReport_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#InputDevice_GetInputReport_Result data-text="InputDevice_GetInputReport_Result"}
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=76)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="InputDevice_GetInputReport_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#InputDevice_GetInputReport_Response'>InputDevice_GetInputReport_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="InputDevice_GetInputReport_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### InputDevice_SendOutputReport_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#InputDevice_SendOutputReport_Result data-text="InputDevice_SendOutputReport_Result"}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=46)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=55)*
 
 
 
@@ -1886,7 +1993,7 @@ to the device.</p>
         </tr></table>
 
 ### InputDevice_SetFeatureReport_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#InputDevice_SetFeatureReport_Result data-text="InputDevice_SetFeatureReport_Result"}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=58)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=67)*
 
 
 
@@ -1908,7 +2015,7 @@ to the device.</p>
         </tr></table>
 
 ### InputReportsReader_ReadInputReports_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#InputReportsReader_ReadInputReports_Result data-text="InputReportsReader_ReadInputReports_Result"}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=20)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=29)*
 
 
 
