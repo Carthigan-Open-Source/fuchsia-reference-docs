@@ -1304,6 +1304,29 @@ potential timeouts.</li>
             </td>
         </tr></table>
 
+### OpenFastboot {#TargetHandle.OpenFastboot}
+
+<p>Opens a Fastboot controller for a given target.</p>
+<p>Returns:</p>
+<ul>
+<li>Nothing on success.</li>
+</ul>
+
+
+#### Request {#TargetHandle.OpenFastboot_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>fastboot</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Fastboot'>Fastboot</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#TargetHandle.OpenFastboot_Response}
+&lt;EMPTY&gt;
+
 ### OpenRemoteControl {#TargetHandle.OpenRemoteControl}
 
 <p>Opens a connection to the RemoteControlService for a given
