@@ -123,7 +123,7 @@ nodename.</p>
 control instance for the target iff there is only one target in the
 cache, else will return an error. If there are no targets in the cache,
 will wait until the client chooses to time out.</p>
-
+<p><b>DEPRECATED </b>- Use target_collection_service -&gt; open_target -&gt; open_fastboot instead</p>
 
 #### Request {#Daemon.GetFastboot_Request}
 <table>
@@ -1496,7 +1496,7 @@ file.</p>
 ## **STRUCTS**
 
 ### Daemon_AddTarget_Response  {#Daemon_AddTarget_Response data-text="Daemon_AddTarget_Response"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=130)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=131)*
 
 
 
@@ -1504,7 +1504,7 @@ file.</p>
 &lt;EMPTY&gt;
 
 ### Daemon_ConnectToService_Response  {#Daemon_ConnectToService_Response data-text="Daemon_ConnectToService_Response"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=192)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=193)*
 
 
 
@@ -1512,7 +1512,7 @@ file.</p>
 &lt;EMPTY&gt;
 
 ### Daemon_GetFastboot_Response  {#Daemon_GetFastboot_Response data-text="Daemon_GetFastboot_Response"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=98)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=99)*
 
 
 
@@ -1528,7 +1528,7 @@ file.</p>
 &lt;EMPTY&gt;
 
 ### Daemon_GetSshAddress_Response  {#Daemon_GetSshAddress_Response data-text="Daemon_GetSshAddress_Response"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=117)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=118)*
 
 
 
@@ -1546,7 +1546,7 @@ file.</p>
 </table>
 
 ### Daemon_GetTarget_Response  {#Daemon_GetTarget_Response data-text="Daemon_GetTarget_Response"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=177)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=178)*
 
 
 
@@ -1554,7 +1554,7 @@ file.</p>
 &lt;EMPTY&gt;
 
 ### Daemon_RemoveTarget_Response  {#Daemon_RemoveTarget_Response data-text="Daemon_RemoveTarget_Response"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=138)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=139)*
 
 
 
@@ -1572,7 +1572,7 @@ file.</p>
 </table>
 
 ### Daemon_StreamDiagnostics_Response  {#Daemon_StreamDiagnostics_Response data-text="Daemon_StreamDiagnostics_Response"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=164)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=165)*
 
 
 
@@ -2763,7 +2763,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 ## **UNIONS**
 
 ### Daemon_AddTarget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_AddTarget_Result data-text="Daemon_AddTarget_Result"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=130)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=131)*
 
 
 
@@ -2785,7 +2785,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
         </tr></table>
 
 ### Daemon_ConnectToService_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_ConnectToService_Result data-text="Daemon_ConnectToService_Result"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=192)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=193)*
 
 
 
@@ -2807,7 +2807,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
         </tr></table>
 
 ### Daemon_GetFastboot_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_GetFastboot_Result data-text="Daemon_GetFastboot_Result"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=98)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=99)*
 
 
 
@@ -2851,7 +2851,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
         </tr></table>
 
 ### Daemon_GetSshAddress_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_GetSshAddress_Result data-text="Daemon_GetSshAddress_Result"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=117)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=118)*
 
 
 
@@ -2873,7 +2873,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
         </tr></table>
 
 ### Daemon_GetTarget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_GetTarget_Result data-text="Daemon_GetTarget_Result"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=177)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=178)*
 
 
 
@@ -2895,7 +2895,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
         </tr></table>
 
 ### Daemon_RemoveTarget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_RemoveTarget_Result data-text="Daemon_RemoveTarget_Result"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=138)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=139)*
 
 
 
@@ -2917,7 +2917,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
         </tr></table>
 
 ### Daemon_StreamDiagnostics_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_StreamDiagnostics_Result data-text="Daemon_StreamDiagnostics_Result"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=164)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=165)*
 
 
 
