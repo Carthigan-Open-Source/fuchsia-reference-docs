@@ -32,7 +32,7 @@
         </tr></table>
 
 ## RemoteControl {#RemoteControl}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=23)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=31)*
 
 
 
@@ -81,6 +81,36 @@
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#RemoteControl_Connect_Result'>RemoteControl_Connect_Result</a></code>
+            </td>
+        </tr></table>
+
+### ForwardTcp {#RemoteControl.ForwardTcp}
+
+
+
+#### Request {#RemoteControl.ForwardTcp_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a></code>
+            </td>
+        </tr><tr>
+            <td><code>socket</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#RemoteControl.ForwardTcp_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#RemoteControl_ForwardTcp_Result'>RemoteControl_ForwardTcp_Result</a></code>
             </td>
         </tr></table>
 
@@ -247,7 +277,7 @@
 </table>
 
 ### RemoteControl_Connect_Response  {#RemoteControl_Connect_Response data-text="RemoteControl_Connect_Response"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=43)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=51)*
 
 
 
@@ -264,8 +294,16 @@
         </tr>
 </table>
 
+### RemoteControl_ForwardTcp_Response  {#RemoteControl_ForwardTcp_Response data-text="RemoteControl_ForwardTcp_Response"}
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=76)*
+
+
+
+
+&lt;EMPTY&gt;
+
 ### RemoteControl_IdentifyHost_Response  {#RemoteControl_IdentifyHost_Response data-text="RemoteControl_IdentifyHost_Response"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=33)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=41)*
 
 
 
@@ -283,7 +321,7 @@
 </table>
 
 ### RemoteControl_OpenHub_Response  {#RemoteControl_OpenHub_Response data-text="RemoteControl_OpenHub_Response"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=31)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=39)*
 
 
 
@@ -291,7 +329,7 @@
 &lt;EMPTY&gt;
 
 ### RemoteControl_Select_Response  {#RemoteControl_Select_Response data-text="RemoteControl_Select_Response"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=49)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=57)*
 
 
 
@@ -440,7 +478,7 @@ Type: <code>uint32</code>
 ### RebootType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RebootType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=13)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=14)*
 
 
 
@@ -506,6 +544,27 @@ Type: <code>uint32</code>
         </tr><tr id="StreamError.SETUP_SUBSCRIPTION_FAILED">
             <td><code>SETUP_SUBSCRIPTION_FAILED</code></td>
             <td><code>4</code></td>
+            <td>
+</td>
+        </tr></table>
+
+### TunnelError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TunnelError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=23)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TunnelError.CONNECT_FAILED">
+            <td><code>CONNECT_FAILED</code></td>
+            <td><code>1</code></td>
+            <td>
+</td>
+        </tr><tr id="TunnelError.SOCKET_FAILED">
+            <td><code>SOCKET_FAILED</code></td>
+            <td><code>2</code></td>
             <td>
 </td>
         </tr></table>
@@ -711,7 +770,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RemoteControl_Connect_Result data-text="RemoteControl_Connect_Result"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=43)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=51)*
 
 
 
@@ -732,8 +791,30 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### RemoteControl_ForwardTcp_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RemoteControl_ForwardTcp_Result data-text="RemoteControl_ForwardTcp_Result"}
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=76)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteControl_ForwardTcp_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RemoteControl_ForwardTcp_Response'>RemoteControl_ForwardTcp_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="RemoteControl_ForwardTcp_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#TunnelError'>TunnelError</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### RemoteControl_IdentifyHost_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RemoteControl_IdentifyHost_Result data-text="RemoteControl_IdentifyHost_Result"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=33)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=41)*
 
 
 
@@ -755,7 +836,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_OpenHub_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RemoteControl_OpenHub_Result data-text="RemoteControl_OpenHub_Result"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=31)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=39)*
 
 
 
@@ -777,7 +858,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_Select_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RemoteControl_Select_Result data-text="RemoteControl_Select_Result"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=49)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=57)*
 
 
 
@@ -837,7 +918,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="MAX_CONNECT_MATCHES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=11">MAX_CONNECT_MATCHES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=12">MAX_CONNECT_MATCHES</a></td>
             <td>
                     <code>5</code>
                 </td>
@@ -864,7 +945,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="MAX_NUM_MATCHES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=10">MAX_NUM_MATCHES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=11">MAX_NUM_MATCHES</a></td>
             <td>
                     <code>250</code>
                 </td>
