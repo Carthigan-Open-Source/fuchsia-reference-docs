@@ -25,6 +25,8 @@ toc:
     path: /reference/fidl/fuchsia.accessibility.tts
   - title: fuchsia.accessibility.virtualkeyboard
     path: /reference/fidl/fuchsia.accessibility.virtualkeyboard
+  - title: fuchsia.acpi.chromeos
+    path: /reference/fidl/fuchsia.acpi.chromeos
   - title: fuchsia.appmgr
     path: /reference/fidl/fuchsia.appmgr
   - title: fuchsia.auth.oldtokens
@@ -501,6 +503,8 @@ toc:
     path: /reference/fidl/fuchsia.modular.testing
   - title: fuchsia.nand
     path: /reference/fidl/fuchsia.nand
+  - title: fuchsia.nand.flashmap
+    path: /reference/fidl/fuchsia.nand.flashmap
   - title: fuchsia.net
     path: /reference/fidl/fuchsia.net
   - title: fuchsia.net.debug
@@ -631,6 +635,8 @@ toc:
     path: /reference/fidl/fuchsia.time.external
   - title: fuchsia.tpm
     path: /reference/fidl/fuchsia.tpm
+  - title: fuchsia.tpm.cr50
+    path: /reference/fidl/fuchsia.tpm.cr50
   - title: fuchsia.tracing.controller
     path: /reference/fidl/fuchsia.tracing.controller
   - title: fuchsia.tracing.kernel
@@ -701,6 +707,8 @@ toc:
     path: /reference/fidl/fuchsia.update.verify
   - title: fuchsia.url
     path: /reference/fidl/fuchsia.url
+  - title: fuchsia.vboot
+    path: /reference/fidl/fuchsia.vboot
   - title: fuchsia.virtualaudio
     path: /reference/fidl/fuchsia.virtualaudio
   - title: fuchsia.virtualconsole

@@ -55,6 +55,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.acpi.chromeos/index">fuchsia.acpi.chromeos</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.appmgr/index">fuchsia.appmgr</a></td>
     <td></td>
 </tr>
@@ -1032,6 +1036,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.nand.flashmap/index">fuchsia.nand.flashmap</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.net/index">fuchsia.net</a></td>
     <td></td>
 </tr>
@@ -1294,6 +1302,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.tpm.cr50/index">fuchsia.tpm.cr50</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.tracing.controller/index">fuchsia.tracing.controller</a></td>
     <td></td>
 </tr>
@@ -1465,6 +1477,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.url/index">fuchsia.url</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.vboot/index">fuchsia.vboot</a></td>
     <td></td>
 </tr>
 <tr>
