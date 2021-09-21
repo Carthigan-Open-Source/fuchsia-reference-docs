@@ -1428,6 +1428,47 @@ file.</p>
             </td>
         </tr></table>
 
+## Tunnel {#Tunnel}
+*Defined in [fuchsia.developer.bridge/tunnel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tunnel.fidl;l=14)*
+
+
+
+### ForwardPort {#Tunnel.ForwardPort}
+
+<p>Forwards a TCP port on the host to the target address, from the target node.</p>
+
+
+#### Request {#Tunnel.ForwardPort_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>target</code></td>
+            <td>
+                <code>string[255]?</code>
+            </td>
+        </tr><tr>
+            <td><code>host_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a></code>
+            </td>
+        </tr><tr>
+            <td><code>target_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Tunnel.ForwardPort_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Tunnel_ForwardPort_Result'>Tunnel_ForwardPort_Result</a></code>
+            </td>
+        </tr></table>
+
 ## UploadProgressListener {#UploadProgressListener}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=18)*
 
@@ -1821,6 +1862,14 @@ file.</p>
 
 ### Tracing_StopRecording_Response  {#Tracing_StopRecording_Response data-text="Tracing_StopRecording_Response"}
 *Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=59)*
+
+
+
+
+&lt;EMPTY&gt;
+
+### Tunnel_ForwardPort_Response  {#Tunnel_ForwardPort_Response data-text="Tunnel_ForwardPort_Response"}
+*Defined in [fuchsia.developer.bridge/tunnel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tunnel.fidl;l=20)*
 
 
 
@@ -2343,6 +2392,23 @@ Type: <code>uint32</code>
             <td><code>UNKNOWN</code></td>
             <td><code>1</code></td>
             <td>
+</td>
+        </tr></table>
+
+### TunnelError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TunnelError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.developer.bridge/tunnel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tunnel.fidl;l=8)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TunnelError.COULD_NOT_LISTEN">
+            <td><code>COULD_NOT_LISTEN</code></td>
+            <td><code>1</code></td>
+            <td><p>Could not listen on the port from which we were attempting to forward.</p>
+
 </td>
         </tr></table>
 
@@ -3443,6 +3509,28 @@ for testing.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RecordingError'>RecordingError</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### Tunnel_ForwardPort_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Tunnel_ForwardPort_Result data-text="Tunnel_ForwardPort_Result"}
+*Defined in [fuchsia.developer.bridge/tunnel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tunnel.fidl;l=20)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Tunnel_ForwardPort_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Tunnel_ForwardPort_Response'>Tunnel_ForwardPort_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Tunnel_ForwardPort_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#TunnelError'>TunnelError</a></code>
             </td>
             <td>
 </td>

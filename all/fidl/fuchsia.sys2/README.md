@@ -554,6 +554,40 @@ subdirectory itself from the backing directory.</p>
             </td>
         </tr></table>
 
+### ListStorageInRealm {#StorageAdmin.ListStorageInRealm}
+
+<p>Lists the descendant components under the specified realm that use the storage
+capability.
+Returns INSTANCE_NOT_FOUND if the realm does not exist, and INVALID_ARGS if
+|relative_moniker| is malformed.</p>
+
+
+#### Request {#StorageAdmin.ListStorageInRealm_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>relative_moniker</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+        </tr><tr>
+            <td><code>iterator</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#StorageIterator'>StorageIterator</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#StorageAdmin.ListStorageInRealm_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#StorageAdmin_ListStorageInRealm_Result'>StorageAdmin_ListStorageInRealm_Result</a></code>
+            </td>
+        </tr></table>
+
 ### OpenComponentStorage {#StorageAdmin.OpenComponentStorage}
 
 <p>Opens the isolated directory for the given component. The open request will fail if
@@ -586,6 +620,34 @@ the given component's storage has not been provisioned yet.</p>
         </tr></table>
 
 
+
+## StorageIterator {#StorageIterator}
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=38)*
+
+<p>An iterator protocol for returning a set of components using a storage capability. See
+|StorageAdmin.ListStorageInRealm| for more information.</p>
+
+
+### Next {#StorageIterator.Next}
+
+<p>Retrieve the next set of components using the storage capability. The returned monikers
+are relative to the component that declares the storage capability. Returns an empty
+vector after all components have been returned.</p>
+
+
+#### Request {#StorageIterator.Next_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#StorageIterator.Next_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>relative_monikers</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+        </tr></table>
 
 ## SystemController {#SystemController}
 *Defined in [fuchsia.sys2/system_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/system_controller.fidl;l=9)*
@@ -1052,7 +1114,15 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 &lt;EMPTY&gt;
 
 ### StorageAdmin_DeleteComponentStorage_Response  {#StorageAdmin_DeleteComponentStorage_Response data-text="StorageAdmin_DeleteComponentStorage_Response"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=24)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=33)*
+
+
+
+
+&lt;EMPTY&gt;
+
+### StorageAdmin_ListStorageInRealm_Response  {#StorageAdmin_ListStorageInRealm_Response data-text="StorageAdmin_ListStorageInRealm_Response"}
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=27)*
 
 
 
@@ -4737,7 +4807,7 @@ number of nanoseconds since the system was powered on.</p>
         </tr></table>
 
 ### StorageAdmin_DeleteComponentStorage_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_DeleteComponentStorage_Result data-text="StorageAdmin_DeleteComponentStorage_Result"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=24)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=33)*
 
 
 
@@ -4750,6 +4820,28 @@ number of nanoseconds since the system was powered on.</p>
             <td>
 </td>
         </tr><tr id="StorageAdmin_DeleteComponentStorage_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### StorageAdmin_ListStorageInRealm_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_ListStorageInRealm_Result data-text="StorageAdmin_ListStorageInRealm_Result"}
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=27)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StorageAdmin_ListStorageInRealm_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#StorageAdmin_ListStorageInRealm_Response'>StorageAdmin_ListStorageInRealm_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="StorageAdmin_ListStorageInRealm_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
