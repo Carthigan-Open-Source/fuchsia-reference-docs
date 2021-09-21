@@ -23,7 +23,7 @@ host tests.</p>
 
 ```dart
 factory Inspect.forTesting(FakeVmoHolder vmo) {
-  return InspectImpl(VmoWriter.withVmo(vmo));
+  return InspectImpl(VmoWriter.withVmo(vmo as VmoHolder));
 }
 ```
 
