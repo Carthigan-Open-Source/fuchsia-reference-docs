@@ -23,6 +23,8 @@ host tests.</p>
 
 ```dart
 factory Inspect.forTesting(FakeVmoHolder vmo) {
+  // Legacy dart analyzer might warn about this.
+  // ignore: unnecessary_cast
   return InspectImpl(VmoWriter.withVmo(vmo as VmoHolder));
 }
 ```
