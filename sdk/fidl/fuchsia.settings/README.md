@@ -1372,12 +1372,6 @@ to determine what that actually means.</p>
             <td><code>2</code></td>
             <td>
 </td>
-        </tr><tr id="ThemeType.AUTO">
-            <td><code>AUTO</code></td>
-            <td><code>3</code></td>
-            <td><p>Product can choose a theme based on ambient cues.</p>
-<p><b>DEPRECATED </b>- AUTO should be indicated using the AUTO value in ThemeMode.</p>
-</td>
         </tr></table>
 
 
@@ -2670,7 +2664,7 @@ Type: <code>uint32</code>
 ### ThemeMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ThemeMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=130)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=124)*
 
 
 
