@@ -219,9 +219,10 @@ accordingly in its own coordinate system.</p>
         </tr><tr id="DispatchPolicy.MOUSE_HOVER_AND_LATCH_IN_TARGET">
             <td><code>MOUSE_HOVER_AND_LATCH_IN_TARGET</code></td>
             <td><code>3</code></td>
-            <td><p>Clients in the |Target|'s view tree receive hover events when a cursor
-is positioned over it, unless the mouse is latched to a specific client.
-A mouse initiates a latch via button down, and until the release of that
+            <td><p>The top hit client in the |Target|'s view tree receives hover events when
+a cursor is positioned over it, unless the mouse is latched to a specific
+client.</p>
+<p>A mouse initiates a latch via button down, and until the release of that
 latch, mouse events are delivered to that latched client; other clients
 do not receive hover events in the latch duration.</p>
 <p>Note: It's possible for no client to latch, if the hit test fails to
