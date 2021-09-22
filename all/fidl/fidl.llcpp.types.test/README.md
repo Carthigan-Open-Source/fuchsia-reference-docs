@@ -39,7 +39,7 @@
         </tr></table>
 
 ## MsgWrapper {#MsgWrapper}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=141)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=149)*
 
 <p>Certain traits are only implemented for top level (i.e. request/response struct)
 types, since LLCPP only calls encode/decode on those top level types.
@@ -159,7 +159,7 @@ do:</li>
         </tr></table>
 
 ## TypesTest {#TypesTest}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=156)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=164)*
 
 
 
@@ -212,7 +212,7 @@ do:</li>
 
 
 ## UsesAnonymous {#UsesAnonymous}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=168)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=176)*
 
 
 
@@ -308,6 +308,24 @@ do:</li>
         </tr>
 </table>
 
+### HandleStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#HandleStruct data-text="HandleStruct"}
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=129)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleStruct.h">
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### MoveOnlyStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MoveOnlyStruct data-text="MoveOnlyStruct"}
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=12)*
 
@@ -345,7 +363,7 @@ do:</li>
 </table>
 
 ### UsesAnonymous_FooMethod_Response  {#UsesAnonymous_FooMethod_Response data-text="UsesAnonymous_FooMethod_Response"}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=175)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=183)*
 
 
 
@@ -434,7 +452,7 @@ Type: <code>uint32</code>
 ### UsesAnonymous_FooMethod_Error [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#UsesAnonymous_FooMethod_Error}
 Type: <code>uint32</code>
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=175)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=183)*
 
 
 
@@ -454,7 +472,7 @@ Type: <code>uint32</code>
 ### ReqMember  {#ReqMember data-text="ReqMember"}
 
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=170)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=178)*
 
 
 
@@ -557,6 +575,26 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### TestHandleTable [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TestHandleTable data-text="TestHandleTable"}
+
+
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=133)*
+
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="TestHandleTable.hs">
+            <td>1</td>
+            <td><code>hs</code></td>
+            <td>
+                <code><a class='link' href='#HandleStruct'>HandleStruct</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### TestResourceTable [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TestResourceTable data-text="TestResourceTable"}
 
 
@@ -602,7 +640,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### InnerTable [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#InnerTable data-text="InnerTable"}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=171)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=179)*
 
 
 
@@ -713,7 +751,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### UsesAnonymous_FooMethod_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UsesAnonymous_FooMethod_Result data-text="UsesAnonymous_FooMethod_Result"}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=175)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=183)*
 
 
 

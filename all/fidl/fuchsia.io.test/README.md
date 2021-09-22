@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Io1Harness {#Io1Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=115)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=127)*
 
 
 
@@ -106,7 +106,7 @@ GetDirectory and then delete this method.</p>
 
 
 ## Io2Harness {#Io2Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=157)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=169)*
 
 <p>Stub harness api for the io2.fidl protocol.
 TODO(fxbug.dev/46082): Add separate io2 test harness api once we come up with a
@@ -186,15 +186,39 @@ If <code>no_admin</code> is false, the admin right should also be supported.</p>
 </td>
         </tr></table>
 
+### ExecutableFile  {#ExecutableFile data-text="ExecutableFile"}
+
+
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=115)*
+
+<p>Adds an executable file that supports opening as readable + executable. The file has a non-zero
+size, but the contents are otherwise unspecified.</p>
+<p>Enabled by setting <code>no_execfile</code> to false. If enabled, <code>no_get_buffer</code> should also be false.</p>
+<p>As the conformance tests verify W^X enforcement, attempting to open an ExecFile as writable
+should fail with ACCESS_DENIED. If writable pseudofiles are required, use File/VmoFile instead.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="ExecutableFile.name">
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### File  {#File data-text="File"}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=93)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=92)*
 
-<p>File object which supports read rights.  If the configuration parameter <code>immutable_file</code> is
-false, must also support write rights, and attempting to open as executable should fail.</p>
-<p>This is because W^X is enforced at the filesystem level to complement Fuchsia's security model.
-TODO(fxbug.dev/37534): If executable pseudofiles are required, use ExecFile.</p>
+<p>File object which supports reading, and if <code>immutable_file</code> is false, also supports writing.</p>
+<p>As the conformance tests verify W^X enforcement, attempting to open a File object as executable
+should fail with ACCESS_DENIED. If executable files are required, use ExecFile.</p>
 
 
 
@@ -365,9 +389,9 @@ Currently the only non-conformant implementation being tested is the SDK VFS.</p
 *Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=103)*
 
 <p>Vmo-backed file object which supports opening as readable + writable.</p>
-<p>Since W^X is currently enforced at the filesystem level to complement Fuchsia's security model,
-and VmoFiles are mutable, attempting to open as executable should fail with ACCESS_DENIED.
-TODO(fxbug.dev/37534): If executable pseudofiles are required, use ExecFile.</p>
+<p>Enabled via the <code>no_vmofile</code> configuration option.</p>
+<p>As the conformance tests verify W^X enforcement, attempting to open a VmoFile as executable
+should fail with ACCESS_DENIED. If executable pseudofiles are required, use ExecFile.</p>
 
 
 
@@ -396,7 +420,7 @@ TODO(fxbug.dev/37534): If executable pseudofiles are required, use ExecFile.</p>
 ## **UNIONS**
 
 ### DirectoryEntry [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DirectoryEntry data-text="DirectoryEntry"}
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=108)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=119)*
 
 
 
@@ -419,6 +443,13 @@ TODO(fxbug.dev/37534): If executable pseudofiles are required, use ExecFile.</p>
             <td><code>vmo_file</code></td>
             <td>
                 <code><a class='link' href='#VmoFile'>VmoFile</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="DirectoryEntry.exec_file">
+            <td><code>exec_file</code></td>
+            <td>
+                <code><a class='link' href='#ExecutableFile'>ExecutableFile</a></code>
             </td>
             <td>
 </td>

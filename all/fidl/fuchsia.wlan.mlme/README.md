@@ -928,7 +928,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AssociateConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
-                <code><a class='link' href='#AssociateResultCode'>AssociateResultCode</a></code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
             </td>
             <td>
 </td>
@@ -1200,7 +1200,7 @@
         </tr><tr id="AuthenticateConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
-                <code><a class='link' href='#AuthenticateResultCode'>AuthenticateResultCode</a></code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
             </td>
             <td>
 </td>
@@ -1799,7 +1799,7 @@ if multiple EAPoL handshakes are ongoing.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="JoinConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
-                <code><a class='link' href='#JoinResultCode'>JoinResultCode</a></code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
             </td>
             <td>
 </td>

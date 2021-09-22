@@ -1085,7 +1085,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAssocConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
-                <code><a class='link' href='#WlanAssocResult'>WlanAssocResult</a></code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
             </td>
             <td>
 </td>
@@ -1293,7 +1293,7 @@
         </tr><tr id="WlanifAuthConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
-                <code><a class='link' href='#WlanAuthResult'>WlanAuthResult</a></code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
             </td>
             <td>
 </td>
@@ -2015,7 +2015,7 @@ described below in the comments for each type.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifJoinConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
-                <code><a class='link' href='#WlanJoinResult'>WlanJoinResult</a></code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
             </td>
             <td>
 </td>
