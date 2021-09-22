@@ -590,8 +590,8 @@ Returns INSTANCE_NOT_FOUND if the realm does not exist, and INVALID_ARGS if
 
 ### OpenComponentStorage {#StorageAdmin.OpenComponentStorage}
 
-<p>Opens the isolated directory for the given component. The open request will fail if
-the given component's storage has not been provisioned yet.</p>
+<p>Opens the isolated directory for the given component. The open request will provision
+the storage if it hasn't been already.</p>
 
 
 #### Request {#StorageAdmin.OpenComponentStorage_Request}
