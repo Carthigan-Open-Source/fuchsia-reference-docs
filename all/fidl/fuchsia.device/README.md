@@ -159,30 +159,6 @@ to manage power for this device.</p>
             </td>
         </tr></table>
 
-### GetDriverLogFlags {#Controller.GetDriverLogFlags}
-
-<p>Return the current logging flags for this device's driver</p>
-
-
-#### Request {#Controller.GetDriverLogFlags_Request}
-&lt;EMPTY&gt;
-
-
-#### Response {#Controller.GetDriverLogFlags_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
 ### GetDriverName {#Controller.GetDriverName}
 
 <p>Return the name of the driver managing this the device</p>
@@ -228,6 +204,30 @@ to manage power for this device.</p>
             <td><code>event</code></td>
             <td>
                 <code>handle&lt;event&gt;?</code>
+            </td>
+        </tr></table>
+
+### GetMinDriverLogSeverity {#Controller.GetMinDriverLogSeverity}
+
+<p>Return the current logging flags for this device's driver</p>
+
+
+#### Request {#Controller.GetMinDriverLogSeverity_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Controller.GetMinDriverLogSeverity_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>severity</code></td>
+            <td>
+                <code>uint32</code>
             </td>
         </tr></table>
 
@@ -389,30 +389,23 @@ This may not complete before it returns.</p>
             </td>
         </tr></table>
 
-### SetDriverLogFlags {#Controller.SetDriverLogFlags}
+### SetMinDriverLogSeverity {#Controller.SetMinDriverLogSeverity}
 
-<p>Set the logging flags for this device's driver.
-Each set bit in <code>clear_flags</code> will be cleared in the log flags state.
-Each set bit in <code>set_flags</code> will then be set in the log flags state.</p>
+<p>Set the logging flags for this device's driver.</p>
 
 
-#### Request {#Controller.SetDriverLogFlags_Request}
+#### Request {#Controller.SetMinDriverLogSeverity_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>clear_flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>set_flags</code></td>
+            <td><code>severity</code></td>
             <td>
                 <code>uint32</code>
             </td>
         </tr></table>
 
 
-#### Response {#Controller.SetDriverLogFlags_Response}
+#### Response {#Controller.SetMinDriverLogSeverity_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -582,7 +575,7 @@ wide power manager to manage power for this device</p>
 &lt;EMPTY&gt;
 
 ### Controller_GetDevicePowerCaps_Response  {#Controller_GetDevicePowerCaps_Response data-text="Controller_GetDevicePowerCaps_Response"}
-*Defined in [fuchsia.device/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=204)*
+*Defined in [fuchsia.device/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=201)*
 
 
 
@@ -600,7 +593,7 @@ wide power manager to manage power for this device</p>
 </table>
 
 ### Controller_GetPowerStateMapping_Response  {#Controller_GetPowerStateMapping_Response data-text="Controller_GetPowerStateMapping_Response"}
-*Defined in [fuchsia.device/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=232)*
+*Defined in [fuchsia.device/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=229)*
 
 
 
@@ -660,7 +653,7 @@ wide power manager to manage power for this device</p>
 &lt;EMPTY&gt;
 
 ### Controller_UpdatePowerStateMapping_Response  {#Controller_UpdatePowerStateMapping_Response data-text="Controller_UpdatePowerStateMapping_Response"}
-*Defined in [fuchsia.device/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=228)*
+*Defined in [fuchsia.device/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=225)*
 
 
 
@@ -928,7 +921,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_GetDevicePowerCaps_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_GetDevicePowerCaps_Result data-text="Controller_GetDevicePowerCaps_Result"}
-*Defined in [fuchsia.device/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=204)*
+*Defined in [fuchsia.device/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=201)*
 
 
 
@@ -950,7 +943,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_GetPowerStateMapping_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_GetPowerStateMapping_Result data-text="Controller_GetPowerStateMapping_Result"}
-*Defined in [fuchsia.device/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=232)*
+*Defined in [fuchsia.device/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=229)*
 
 
 
@@ -1060,7 +1053,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_UpdatePowerStateMapping_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_UpdatePowerStateMapping_Result data-text="Controller_UpdatePowerStateMapping_Result"}
-*Defined in [fuchsia.device/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=228)*
+*Defined in [fuchsia.device/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=225)*
 
 
 

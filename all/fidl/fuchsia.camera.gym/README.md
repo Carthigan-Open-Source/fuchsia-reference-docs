@@ -69,15 +69,15 @@
         </tr>
 </table>
 
-### CaptureCommand  {#CaptureCommand data-text="CaptureCommand"}
+### CaptureFrameCommand  {#CaptureFrameCommand data-text="CaptureFrameCommand"}
 *Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=48)*
 
-<p>&quot;capture&quot; command shall attempt to capture a frame in the specified stream</p>
+<p>&quot;capture-frame&quot; command shall attempt to capture a frame in the specified stream</p>
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CaptureCommand.stream_id">
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CaptureFrameCommand.stream_id">
             <td><code>stream_id</code></td>
             <td>
                 <code>uint32</code>
@@ -313,10 +313,10 @@ the instance of camera-gym running.</p>
             </td>
             <td>
 </td>
-        </tr><tr id="Command.capture">
-            <td><code>capture</code></td>
+        </tr><tr id="Command.capture_frame">
+            <td><code>capture_frame</code></td>
             <td>
-                <code><a class='link' href='#CaptureCommand'>CaptureCommand</a></code>
+                <code><a class='link' href='#CaptureFrameCommand'>CaptureFrameCommand</a></code>
             </td>
             <td>
 </td>

@@ -185,30 +185,6 @@ to manage power for this device.</p>
             </td>
         </tr></table>
 
-### GetDriverLogFlags {#NetworkDeviceInstance.GetDriverLogFlags}
-
-<p>Return the current logging flags for this device's driver</p>
-
-
-#### Request {#NetworkDeviceInstance.GetDriverLogFlags_Request}
-&lt;EMPTY&gt;
-
-
-#### Response {#NetworkDeviceInstance.GetDriverLogFlags_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
 ### GetDriverName {#NetworkDeviceInstance.GetDriverName}
 
 <p>Return the name of the driver managing this the device</p>
@@ -254,6 +230,30 @@ to manage power for this device.</p>
             <td><code>event</code></td>
             <td>
                 <code>handle&lt;event&gt;?</code>
+            </td>
+        </tr></table>
+
+### GetMinDriverLogSeverity {#NetworkDeviceInstance.GetMinDriverLogSeverity}
+
+<p>Return the current logging flags for this device's driver</p>
+
+
+#### Request {#NetworkDeviceInstance.GetMinDriverLogSeverity_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#NetworkDeviceInstance.GetMinDriverLogSeverity_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>severity</code></td>
+            <td>
+                <code>uint32</code>
             </td>
         </tr></table>
 
@@ -415,30 +415,23 @@ This may not complete before it returns.</p>
             </td>
         </tr></table>
 
-### SetDriverLogFlags {#NetworkDeviceInstance.SetDriverLogFlags}
+### SetMinDriverLogSeverity {#NetworkDeviceInstance.SetMinDriverLogSeverity}
 
-<p>Set the logging flags for this device's driver.
-Each set bit in <code>clear_flags</code> will be cleared in the log flags state.
-Each set bit in <code>set_flags</code> will then be set in the log flags state.</p>
+<p>Set the logging flags for this device's driver.</p>
 
 
-#### Request {#NetworkDeviceInstance.SetDriverLogFlags_Request}
+#### Request {#NetworkDeviceInstance.SetMinDriverLogSeverity_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>clear_flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>set_flags</code></td>
+            <td><code>severity</code></td>
             <td>
                 <code>uint32</code>
             </td>
         </tr></table>
 
 
-#### Response {#NetworkDeviceInstance.SetDriverLogFlags_Response}
+#### Response {#NetworkDeviceInstance.SetMinDriverLogSeverity_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
