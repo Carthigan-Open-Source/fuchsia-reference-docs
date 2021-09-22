@@ -11,7 +11,7 @@
 ## **STRUCTS**
 
 ### Union16Struct  {#Union16Struct data-text="Union16Struct"}
-*Defined in [benchmarkfidlunion/benchmarkfidlunion_union.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlunion_union.gen.test.fidl;l=16)*
+*Defined in [benchmarkfidlunion/benchmarkfidlunion_union.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlunion_union.gen.test.fidl;l=17)*
 
 
 
@@ -29,7 +29,7 @@
 </table>
 
 ### Union1Struct  {#Union1Struct data-text="Union1Struct"}
-*Defined in [benchmarkfidlunion/benchmarkfidlunion_union.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlunion_union.gen.test.fidl;l=8)*
+*Defined in [benchmarkfidlunion/benchmarkfidlunion_union.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlunion_union.gen.test.fidl;l=9)*
 
 
 
@@ -47,7 +47,7 @@
 </table>
 
 ### Union256Struct  {#Union256Struct data-text="Union256Struct"}
-*Defined in [benchmarkfidlunion/benchmarkfidlunion_union.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlunion_union.gen.test.fidl;l=39)*
+*Defined in [benchmarkfidlunion/benchmarkfidlunion_union.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlunion_union.gen.test.fidl;l=40)*
 
 
 
@@ -72,8 +72,8 @@
 
 ## **UNIONS**
 
-### Union1 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Union1 data-text="Union1"}
-*Defined in [benchmarkfidlunion/benchmarkfidlunion_union.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlunion_union.gen.test.fidl;l=12)*
+### Union1 [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Union1 data-text="Union1"}
+*Defined in [benchmarkfidlunion/benchmarkfidlunion_union.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlunion_union.gen.test.fidl;l=13)*
 
 
 
@@ -87,8 +87,8 @@
 </td>
         </tr></table>
 
-### Union16 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Union16 data-text="Union16"}
-*Defined in [benchmarkfidlunion/benchmarkfidlunion_union.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlunion_union.gen.test.fidl;l=20)*
+### Union16 [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Union16 data-text="Union16"}
+*Defined in [benchmarkfidlunion/benchmarkfidlunion_union.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlunion_union.gen.test.fidl;l=21)*
 
 
 
@@ -207,8 +207,8 @@
 </td>
         </tr></table>
 
-### Union256 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Union256 data-text="Union256"}
-*Defined in [benchmarkfidlunion/benchmarkfidlunion_union.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlunion_union.gen.test.fidl;l=43)*
+### Union256 [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Union256 data-text="Union256"}
+*Defined in [benchmarkfidlunion/benchmarkfidlunion_union.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlunion_union.gen.test.fidl;l=44)*
 
 
 
