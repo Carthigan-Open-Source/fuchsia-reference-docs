@@ -535,6 +535,8 @@ toc:
     path: /reference/fidl/fuchsia.net.stack
   - title: fuchsia.net.tun
     path: /reference/fidl/fuchsia.net.tun
+  - title: fuchsia.net.virtualization
+    path: /reference/fidl/fuchsia.net.virtualization
   - title: fuchsia.netstack
     path: /reference/fidl/fuchsia.netstack
   - title: fuchsia.overnet

@@ -1101,6 +1101,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.net.virtualization/index">fuchsia.net.virtualization</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.netstack/index">fuchsia.netstack</a></td>
     <td></td>
 </tr>
