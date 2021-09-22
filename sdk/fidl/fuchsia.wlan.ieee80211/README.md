@@ -972,6 +972,19 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
             <td><code>107</code></td>
             <td>
 </td>
+        </tr><tr id="StatusCode.JOIN_FAILURE">
+            <td><code>JOIN_FAILURE</code></td>
+            <td><code>256</code></td>
+            <td><h2>Reserved values we will use for our own purposes.</h2>
+<p>Join failure.</p>
+
+</td>
+        </tr><tr id="StatusCode.SPURIOUS_DEAUTH_OR_DISASSOC">
+            <td><code>SPURIOUS_DEAUTH_OR_DISASSOC</code></td>
+            <td><code>257</code></td>
+            <td><p>Authenticate or associate fails due to spurious deauth or diassoc.</p>
+
+</td>
         </tr></table>
 
 

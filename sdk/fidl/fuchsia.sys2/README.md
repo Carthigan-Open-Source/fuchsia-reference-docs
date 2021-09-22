@@ -272,6 +272,86 @@ operation fails.</p>
             </td>
         </tr></table>
 
+### CreateChild {#LifecycleController.CreateChild}
+
+<p>Creates a child component instance dynamically. This method is equivalent to
+fuchsia.sys2/Realm.CreateChild. See its documentation for more details.</p>
+<p><code>parent_moniker</code> is the moniker of the component that owns the collection
+in which the child will be created, relative to the component to which
+the protocol is scoped.</p>
+
+
+#### Request {#LifecycleController.CreateChild_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>parent_moniker</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+        </tr><tr>
+            <td><code>collection</code></td>
+            <td>
+                <code><a class='link' href='#CollectionRef'>CollectionRef</a></code>
+            </td>
+        </tr><tr>
+            <td><code>decl</code></td>
+            <td>
+                <code><a class='link' href='#ChildDecl'>ChildDecl</a></code>
+            </td>
+        </tr><tr>
+            <td><code>args</code></td>
+            <td>
+                <code><a class='link' href='#CreateChildArgs'>CreateChildArgs</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#LifecycleController.CreateChild_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#LifecycleController_CreateChild_Result'>LifecycleController_CreateChild_Result</a></code>
+            </td>
+        </tr></table>
+
+### DestroyChild {#LifecycleController.DestroyChild}
+
+<p>Destroys a dynamically-created component instance. This method is equivalent to
+fuchsia.sys2/Realm.DestroyChild. See its documentation for more details.</p>
+<p><code>parent_moniker</code> is the moniker of the component that owns the collection
+in which the child will be destroyed, relative to the component to which
+the protocol is scoped.</p>
+
+
+#### Request {#LifecycleController.DestroyChild_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>parent_moniker</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+        </tr><tr>
+            <td><code>child</code></td>
+            <td>
+                <code><a class='link' href='#ChildRef'>ChildRef</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#LifecycleController.DestroyChild_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#LifecycleController_DestroyChild_Result'>LifecycleController_DestroyChild_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Resolve {#LifecycleController.Resolve}
 
 <p>Resolves the component designated by the provided relative moniker
@@ -1020,7 +1100,23 @@ a component declaration. Optional.</p>
 &lt;EMPTY&gt;
 
 ### LifecycleController_Bind_Response  {#LifecycleController_Bind_Response data-text="LifecycleController_Bind_Response"}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=28)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=52)*
+
+
+
+
+&lt;EMPTY&gt;
+
+### LifecycleController_CreateChild_Response  {#LifecycleController_CreateChild_Response data-text="LifecycleController_CreateChild_Response"}
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=32)*
+
+
+
+
+&lt;EMPTY&gt;
+
+### LifecycleController_DestroyChild_Response  {#LifecycleController_DestroyChild_Response data-text="LifecycleController_DestroyChild_Response"}
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=43)*
 
 
 
@@ -1036,7 +1132,7 @@ a component declaration. Optional.</p>
 &lt;EMPTY&gt;
 
 ### LifecycleController_Stop_Response  {#LifecycleController_Stop_Response data-text="LifecycleController_Stop_Response"}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=38)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=62)*
 
 
 
@@ -4508,7 +4604,7 @@ For example, a legacy service exposed by the component at runtime.</p>
         </tr></table>
 
 ### LifecycleController_Bind_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LifecycleController_Bind_Result data-text="LifecycleController_Bind_Result"}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=28)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=52)*
 
 
 
@@ -4521,6 +4617,50 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
 </td>
         </tr><tr id="LifecycleController_Bind_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### LifecycleController_CreateChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LifecycleController_CreateChild_Result data-text="LifecycleController_CreateChild_Result"}
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=32)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LifecycleController_CreateChild_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#LifecycleController_CreateChild_Response'>LifecycleController_CreateChild_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="LifecycleController_CreateChild_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### LifecycleController_DestroyChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LifecycleController_DestroyChild_Result data-text="LifecycleController_DestroyChild_Result"}
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=43)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LifecycleController_DestroyChild_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#LifecycleController_DestroyChild_Response'>LifecycleController_DestroyChild_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="LifecycleController_DestroyChild_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -4552,7 +4692,7 @@ For example, a legacy service exposed by the component at runtime.</p>
         </tr></table>
 
 ### LifecycleController_Stop_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LifecycleController_Stop_Result data-text="LifecycleController_Stop_Result"}
-*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=38)*
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=62)*
 
 
 
