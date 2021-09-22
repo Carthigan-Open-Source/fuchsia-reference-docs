@@ -293,7 +293,7 @@ want to skip 30 seconds each step change.</p>
 ### CheckedState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CheckedState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=212)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=251)*
 
 <p>Represents the state of a UI checkbox.</p>
 
@@ -329,7 +329,7 @@ Type: <code>uint32</code>
 ### LabelOrigin [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LabelOrigin}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=102)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=105)*
 
 <p>The possible origins of a label.</p>
 
@@ -546,12 +546,17 @@ the html tag <th>.</p>
             <td><code>23</code></td>
             <td>
 </td>
+        </tr><tr id="Role.ROW_HEADER">
+            <td><code>ROW_HEADER</code></td>
+            <td><code>24</code></td>
+            <td>
+</td>
         </tr></table>
 
 ### ToggledState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ToggledState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=224)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=263)*
 
 <p>Represents the state of a UI toggle switch.</p>
 
@@ -610,7 +615,7 @@ sparingly.</p>
 ### Attributes  {#Attributes data-text="Attributes"}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=169)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=202)*
 
 <p>An attribute is an essential property to describe an element. Unlike states, attributes do not
 change over the life of an element.
@@ -705,7 +710,7 @@ level 1 to 6 in html or markdown.</p>
             <td>
                 <code><a class='link' href='#TableAttributes'>TableAttributes</a></code>
             </td>
-            <td><p>The table attributes are filled when the element is a cell.</p>
+            <td><p>The table attributes are filled when the element is a table.</p>
 
 </td>
         </tr><tr id="Attributes.label_origin">
@@ -725,6 +730,24 @@ level 1 to 6 in html or markdown.</p>
             </td>
             <td><p>Whether the element is part of a virtual keyboard. For example, a key
 on an onscreen keyboard.</p>
+
+</td>
+        </tr><tr id="Attributes.table_row_attributes">
+            <td>12</td>
+            <td><code>table_row_attributes</code></td>
+            <td>
+                <code><a class='link' href='#TableRowAttributes'>TableRowAttributes</a></code>
+            </td>
+            <td><p>The table row attributes are filled when the element is a table row.</p>
+
+</td>
+        </tr><tr id="Attributes.table_cell_attributes">
+            <td>13</td>
+            <td><code>table_cell_attributes</code></td>
+            <td>
+                <code><a class='link' href='#TableCellAttributes'>TableCellAttributes</a></code>
+            </td>
+            <td><p>The table cell attributes are filled when the element is a table cell.</p>
 
 </td>
         </tr></table>
@@ -766,7 +789,7 @@ node_id will not be filled when there is no hit.</p>
 ### Node  {#Node data-text="Node"}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=284)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=323)*
 
 <p>The Node represents a semantic element on an interface. This may
 be a button, a text field, a checkbox or any element that has a relevant
@@ -874,7 +897,7 @@ If not present, this is interpreted as this node's parent.</p>
 ### RangeAttributes  {#RangeAttributes data-text="RangeAttributes"}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=135)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=138)*
 
 <p>Slider / range control attributes.</p>
 
@@ -915,7 +938,7 @@ INCREMENT are invoked.</p>
 ### SetAttributes  {#SetAttributes data-text="SetAttributes"}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=148)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=151)*
 
 <p>Set attributes that control how an element is connected to others in the
 same set. For example, a group of radio buttons in html containing the same
@@ -957,7 +980,7 @@ name attribute are part of the same set.</p>
 ### States  {#States data-text="States"}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=236)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=275)*
 
 <p>A state is a dynamic property of an element that may change in response to
 user action or automated processes. Thus, they are different from attributes
@@ -1070,9 +1093,9 @@ undetermined if more than one node sets this value to 'true'.</p>
 ### TableAttributes  {#TableAttributes data-text="TableAttributes"}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=158)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=161)*
 
-<p>Attributes that control how a cell inside of a table behaves.</p>
+<p>Attributes that control how a table cell node is interpreted.</p>
 
 
 
@@ -1085,7 +1108,7 @@ undetermined if more than one node sets this value to 'true'.</p>
                 <code>uint32</code>
             </td>
             <td><p>The number of columns this table cell spans.</p>
-
+<p><b>DEPRECATED </b>- Use TableCellAttributes for cell nodes instead</p>
 </td>
         </tr><tr id="TableAttributes.row_span">
             <td>2</td>
@@ -1094,6 +1117,95 @@ undetermined if more than one node sets this value to 'true'.</p>
                 <code>uint32</code>
             </td>
             <td><p>The number of rows this table cell spans.</p>
+<p><b>DEPRECATED </b>- Use TableCellAttributes for cell nodes instead</p>
+</td>
+        </tr><tr id="TableAttributes.number_of_rows">
+            <td>3</td>
+            <td><code>number_of_rows</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Number of rows in this table.</p>
+
+</td>
+        </tr><tr id="TableAttributes.number_of_columns">
+            <td>4</td>
+            <td><code>number_of_columns</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Number of columns in this table.</p>
+
+</td>
+        </tr></table>
+
+### TableCellAttributes  {#TableCellAttributes data-text="TableCellAttributes"}
+
+
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=184)*
+
+<p>Attributes that control how a table cell is interpreted.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="TableCellAttributes.row_index">
+            <td>1</td>
+            <td><code>row_index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Row-index of this cell.</p>
+
+</td>
+        </tr><tr id="TableCellAttributes.column_index">
+            <td>2</td>
+            <td><code>column_index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Column-index of this cell.</p>
+
+</td>
+        </tr><tr id="TableCellAttributes.row_span">
+            <td>3</td>
+            <td><code>row_span</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of rows this table cell spans.</p>
+
+</td>
+        </tr><tr id="TableCellAttributes.column_span">
+            <td>4</td>
+            <td><code>column_span</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of columns this table cell spans.</p>
+
+</td>
+        </tr></table>
+
+### TableRowAttributes  {#TableRowAttributes data-text="TableRowAttributes"}
+
+
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=178)*
+
+<p>Attributes that control how a table row node is interpreted.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="TableRowAttributes.row_index">
+            <td>1</td>
+            <td><code>row_index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Table row index.</p>
 
 </td>
         </tr></table>
