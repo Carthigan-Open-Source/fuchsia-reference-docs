@@ -60,6 +60,32 @@ limited to an unspecified rate, but approximately every few seconds).</p>
             </td>
         </tr></table>
 
+## CpuResource {#CpuResource}
+*Defined in [fuchsia.kernel/cpu-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/cpu-resource.fidl;l=11)*
+
+<p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
+<code>ZX_RSRC_SYSTEM_CPU_BASE</code>.</p>
+
+
+### Get {#CpuResource.Get}
+
+<p>Get a info resource handle as <code>info_resource</code>.</p>
+
+
+#### Request {#CpuResource.Get_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#CpuResource.Get_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>cpu_resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr></table>
+
 ## DebugBroker {#DebugBroker}
 *Defined in [fuchsia.kernel/kernel-debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-debug.fidl;l=14)*
 
