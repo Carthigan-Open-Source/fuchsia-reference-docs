@@ -1813,6 +1813,31 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
+### OnConnectionInfo {#BaseNetworkSocket.OnConnectionInfo}
+
+<p>An event produced eagerly by the server if requested by
+<a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlags.GET_CONNECTION_INFO</a>. This event will be the
+first message from the server, and is sent exactly once.</p>
+<ul>
+<li><code>info</code> See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionInfo'>ConnectionInfo</a> for details on the fields.
+All members should be present.</li>
+</ul>
+<p>Different from <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#OnOpen'>OnOpen</a>, an error during open/reopen is
+always manifested as an epitaph.</p>
+
+
+
+
+#### Response {#BaseNetworkSocket.OnConnectionInfo_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#ConnectionInfo'>ConnectionInfo</a></code>
+            </td>
+        </tr></table>
+
 ### OnOpen {#BaseNetworkSocket.OnOpen}
 
 <p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
@@ -3189,6 +3214,31 @@ meant as an in-progress replacement.</p>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### OnConnectionInfo {#BaseSocket.OnConnectionInfo}
+
+<p>An event produced eagerly by the server if requested by
+<a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlags.GET_CONNECTION_INFO</a>. This event will be the
+first message from the server, and is sent exactly once.</p>
+<ul>
+<li><code>info</code> See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionInfo'>ConnectionInfo</a> for details on the fields.
+All members should be present.</li>
+</ul>
+<p>Different from <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#OnOpen'>OnOpen</a>, an error during open/reopen is
+always manifested as an epitaph.</p>
+
+
+
+
+#### Response {#BaseSocket.OnConnectionInfo_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
         </tr></table>
 
@@ -5481,6 +5531,31 @@ meant as an in-progress replacement.</p>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### OnConnectionInfo {#DatagramSocket.OnConnectionInfo}
+
+<p>An event produced eagerly by the server if requested by
+<a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlags.GET_CONNECTION_INFO</a>. This event will be the
+first message from the server, and is sent exactly once.</p>
+<ul>
+<li><code>info</code> See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionInfo'>ConnectionInfo</a> for details on the fields.
+All members should be present.</li>
+</ul>
+<p>Different from <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#OnOpen'>OnOpen</a>, an error during open/reopen is
+always manifested as an epitaph.</p>
+
+
+
+
+#### Response {#DatagramSocket.OnConnectionInfo_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
         </tr></table>
 
@@ -8763,6 +8838,31 @@ meant as an in-progress replacement.</p>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### OnConnectionInfo {#StreamSocket.OnConnectionInfo}
+
+<p>An event produced eagerly by the server if requested by
+<a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlags.GET_CONNECTION_INFO</a>. This event will be the
+first message from the server, and is sent exactly once.</p>
+<ul>
+<li><code>info</code> See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionInfo'>ConnectionInfo</a> for details on the fields.
+All members should be present.</li>
+</ul>
+<p>Different from <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#OnOpen'>OnOpen</a>, an error during open/reopen is
+always manifested as an epitaph.</p>
+
+
+
+
+#### Response {#StreamSocket.OnConnectionInfo_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
         </tr></table>
 
