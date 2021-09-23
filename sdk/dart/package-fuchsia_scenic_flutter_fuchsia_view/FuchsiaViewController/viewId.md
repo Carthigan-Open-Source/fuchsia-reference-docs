@@ -15,7 +15,8 @@ _final_
 
 
 
-<p>The raw value of the <code>ViewHolderToken</code> where this view is attached.</p>
+<p>The raw value of the <code>ViewHolderToken</code> or <code>ViewportCreationToken</code> where
+this view is attached.</p>
 
 
 

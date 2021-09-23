@@ -101,7 +101,8 @@ _read-only, inherited_
 
 
 
-The raw value of the <code>ViewHolderToken</code> where this view is attached.   
+The raw value of the <code>ViewHolderToken</code> or <code>ViewportCreationToken</code> where
+this view is attached.   
 _final_
 
 

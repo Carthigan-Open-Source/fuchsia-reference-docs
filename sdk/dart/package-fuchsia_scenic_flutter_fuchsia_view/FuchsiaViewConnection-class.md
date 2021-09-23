@@ -36,6 +36,10 @@ will be moved to Flutter framework, which cannot have Fuchsia data types.)</p>
 
 Constructor.    
 
+[FuchsiaViewConnection.flatland](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/FuchsiaViewConnection.flatland.md) (dynamic viewportCreationToken, {dynamic viewRef, [FuchsiaViewConnectionCallback](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionCallback.md)? onViewConnected, [FuchsiaViewConnectionCallback](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionCallback.md)? onViewDisconnected, [FuchsiaViewConnectionStateCallback](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionStateCallback.md)? onViewStateChanged, bool usePointerInjection = false})
+
+    
+
 
 ## Properties
 
@@ -134,7 +138,7 @@ _final_
 
 
 
-The scenic view tree token when the view is attached.   
+The Gfx view tree token when the view is attached.   
 _final_
 
 
@@ -143,7 +147,8 @@ _final_
 
 
 
-The raw value of the <code>ViewHolderToken</code> where this view is attached.   
+The raw value of the <code>ViewHolderToken</code> or <code>ViewportCreationToken</code> where
+this view is attached.   
 _final, inherited_
 
 
@@ -154,6 +159,15 @@ _final, inherited_
 
 Returns the viewport rect of the child view in parent's coordinates. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewport.md)  
 _read-only, inherited_
+
+
+
+##### [viewportCreationToken](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/viewportCreationToken.md) &#8594; dynamic
+
+
+
+The Flatland token when the view is attached.   
+_final_
 
 
 

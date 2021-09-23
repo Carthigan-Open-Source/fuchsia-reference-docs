@@ -15,14 +15,14 @@ _final_
 
 
 
-<p>The scenic view tree token when the view is attached.</p>
+<p>The Gfx view tree token when the view is attached.</p>
 
 
 
 ## Implementation
 
 ```dart
-final ViewHolderToken viewHolderToken;
+final ViewHolderToken? viewHolderToken;
 
 
 ```

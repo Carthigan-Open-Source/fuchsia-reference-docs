@@ -27,15 +27,16 @@ FuchsiaViewConnection(
   FuchsiaViewConnectionCallback? onViewDisconnected,
   FuchsiaViewConnectionStateCallback? onViewStateChanged,
   this.usePointerInjection = false,
-})  : assert(viewHolderToken.value != null && viewHolderToken.value.isValid),
+})  : assert(viewHolderToken!.value != null && viewHolderToken.value.isValid),
       assert(
           viewRef?.reference == null || viewRef!.reference.handle!.isValid),
       assert(!usePointerInjection || viewRef?.reference != null),
+      viewportCreationToken = null,
       _onViewConnected = onViewConnected,
       _onViewDisconnected = onViewDisconnected,
       _onViewStateChanged = onViewStateChanged,
       super(
-        viewId: viewHolderToken.value.handle!.handle,
+        viewId: viewHolderToken!.value.handle!.handle,
         onViewConnected: _handleViewConnected,
         onViewDisconnected: _handleViewDisconnected,
         onViewStateChanged: _handleViewStateChanged,

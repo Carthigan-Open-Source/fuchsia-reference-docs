@@ -2394,6 +2394,8 @@ toc:
     - heading: Constructors
     - title: FuchsiaViewConnection
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/FuchsiaViewConnection.md
+    - title: FuchsiaViewConnection.flatland
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/FuchsiaViewConnection.flatland.md
     - heading: Methods
     - title: onPointerInjectionError
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/onPointerInjectionError.md
@@ -2410,6 +2412,8 @@ toc:
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/viewHolderToken.md
     - title: viewRef
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/viewRef.md
+    - title: viewportCreationToken
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/viewportCreationToken.md
   - title: FuchsiaViewController
     path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController-class.md
     section:
