@@ -10,8 +10,26 @@
 
 ## **STRUCTS**
 
+### AnotherTopLevelThing  {#AnotherTopLevelThing data-text="AnotherTopLevelThing"}
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=36)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AnotherTopLevelThing.just_a_simple_example">
+            <td><code>just_a_simple_example</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### StructWithAVector  {#StructWithAVector data-text="StructWithAVector"}
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=90)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=95)*
 
 
 
@@ -29,7 +47,7 @@
 </table>
 
 ### StructWithOneHandle [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StructWithOneHandle data-text="StructWithOneHandle"}
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=70)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=75)*
 
 
 
@@ -63,7 +81,7 @@
 </table>
 
 ### StructWithOptString  {#StructWithOptString data-text="StructWithOptString"}
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=41)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=46)*
 
 
 
@@ -81,7 +99,7 @@
 </table>
 
 ### StructWithString  {#StructWithString data-text="StructWithString"}
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=36)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=41)*
 
 
 
@@ -99,7 +117,7 @@
 </table>
 
 ### StructWithTwoArrays  {#StructWithTwoArrays data-text="StructWithTwoArrays"}
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=64)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=69)*
 
 
 
@@ -125,7 +143,7 @@
 </table>
 
 ### StructWithTwoHandles [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StructWithTwoHandles data-text="StructWithTwoHandles"}
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=77)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=82)*
 
 
 
@@ -159,7 +177,7 @@
 </table>
 
 ### StructWithTwoVectors  {#StructWithTwoVectors data-text="StructWithTwoVectors"}
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=84)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=89)*
 
 
 
@@ -193,7 +211,7 @@
 ### Table [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Table data-text="Table"}
 
 
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=46)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=51)*
 
 
 
@@ -247,7 +265,7 @@
 ## **UNIONS**
 
 ### FlexibleUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FlexibleUnion data-text="FlexibleUnion"}
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=59)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=64)*
 
 
 
@@ -431,7 +449,7 @@
         </tr></table>
 
 ### Union [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Union data-text="Union"}
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=55)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=60)*
 
 
 
