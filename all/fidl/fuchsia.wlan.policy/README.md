@@ -633,7 +633,7 @@ appropriate credentials when required).</p>
 ### ConnectionState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ConnectionState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=259)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=256)*
 
 <p>Connection states used to update registered wlan observers.</p>
 
@@ -696,7 +696,7 @@ to other network connections (ex., tethering mode).</p>
 ### DisconnectStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DisconnectStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=275)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=272)*
 
 <p>Disconnect and connection attempt failure status codes</p>
 
@@ -763,11 +763,6 @@ Type: <code>uint32</code>
         </tr><tr id="NetworkConfigChangeError.SSID_EMPTY_ERROR">
             <td><code>SSID_EMPTY_ERROR</code></td>
             <td><code>4</code></td>
-            <td>
-</td>
-        </tr><tr id="NetworkConfigChangeError.SSID_EXCEEDS_MAX_LEN_ERROR">
-            <td><code>SSID_EXCEEDS_MAX_LEN_ERROR</code></td>
-            <td><code>5</code></td>
             <td>
 </td>
         </tr><tr id="NetworkConfigChangeError.CREDENTIAL_LEN_ERROR">

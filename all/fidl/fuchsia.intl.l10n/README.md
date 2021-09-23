@@ -461,6 +461,26 @@ Type: <code>uint64</code>
             <td><code>14229885271868736074</code></td>
             <td>
 </td>
+        </tr><tr id="MessageIds.ROLE_TABLE_CELL">
+            <td><code>ROLE_TABLE_CELL</code></td>
+            <td><code>5035511248771982859</code></td>
+            <td>
+</td>
+        </tr><tr id="MessageIds.ROLE_TABLE_COLUMN_HEADER">
+            <td><code>ROLE_TABLE_COLUMN_HEADER</code></td>
+            <td><code>14742257614514645596</code></td>
+            <td>
+</td>
+        </tr><tr id="MessageIds.ROLE_TABLE_ROW">
+            <td><code>ROLE_TABLE_ROW</code></td>
+            <td><code>9319770593113611993</code></td>
+            <td>
+</td>
+        </tr><tr id="MessageIds.ROLE_TABLE_ROW_HEADER">
+            <td><code>ROLE_TABLE_ROW_HEADER</code></td>
+            <td><code>4875453354897078145</code></td>
+            <td>
+</td>
         </tr><tr id="MessageIds.ROLE_TEXT_FIELD">
             <td><code>ROLE_TEXT_FIELD</code></td>
             <td><code>10626877238438731168</code></td>
@@ -469,6 +489,11 @@ Type: <code>uint64</code>
         </tr><tr id="MessageIds.ROLE_TOGGLESWITCH">
             <td><code>ROLE_TOGGLESWITCH</code></td>
             <td><code>9126186242554161423</code></td>
+            <td>
+</td>
+        </tr><tr id="MessageIds.ROW_SUMMARY">
+            <td><code>ROW_SUMMARY</code></td>
+            <td><code>7701634160831727142</code></td>
             <td>
 </td>
         </tr><tr id="MessageIds.SCREEN_READER_OFF_HINT">
