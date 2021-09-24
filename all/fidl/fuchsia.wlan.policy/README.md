@@ -426,7 +426,7 @@ will result in the new caller's provided channel being closed.</p>
 
 
 ## ClientStateUpdates {#ClientStateUpdates}
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=176)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=177)*
 
 <p>Wlan status changes for client connections and the associated network state.
 These updates contain information about whether or not the device will attempt
@@ -460,7 +460,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 &lt;EMPTY&gt;
 
 ## NetworkConfigIterator {#NetworkConfigIterator}
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=161)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=162)*
 
 <p>Iterator used by callers to retrieve saved network information.</p>
 
@@ -599,7 +599,7 @@ to distinguish between different network protection (or lack thereof) types.</p>
 ### Compatibility [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Compatibility}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=220)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=221)*
 
 <p>High level compatibility for the scan result.  Not all network security protocols
 are supported.  New protocols may be detected before they are connectable
@@ -633,7 +633,7 @@ appropriate credentials when required).</p>
 ### ConnectionState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ConnectionState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=256)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=257)*
 
 <p>Connection states used to update registered wlan observers.</p>
 
@@ -696,7 +696,7 @@ to other network connections (ex., tethering mode).</p>
 ### DisconnectStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DisconnectStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=272)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=273)*
 
 <p>Disconnect and connection attempt failure status codes</p>
 
@@ -738,7 +738,7 @@ firmware, etc.), beacon loss, access point failure.</p>
 ### NetworkConfigChangeError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#NetworkConfigChangeError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=233)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=234)*
 
 <p>Potential error cases for saving and removing network configurations.</p>
 
@@ -911,7 +911,7 @@ to proper scan results.</p>
 ### WlanClientState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanClientState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=211)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=212)*
 
 <p>Wlan operating state for client connections</p>
 
@@ -1046,7 +1046,8 @@ information about any connected clients.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
-            <td><p>Realtime timestamp for this scan result entry.</p>
+            <td><p>Time of the scan result relative to when the system was powered on.
+See https://fuchsia.dev/fuchsia-src/concepts/time/language_support?hl=en#monotonic_time</p>
 
 </td>
         </tr></table>
@@ -1054,7 +1055,7 @@ information about any connected clients.</p>
 ### ClientStateSummary  {#ClientStateSummary data-text="ClientStateSummary"}
 
 
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=190)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=191)*
 
 <p>Information about the current client state for the device.  This includes if the
 device will attempt to connect to access points (when applicable), any existing
@@ -1141,7 +1142,7 @@ connected clients.</p>
 ### NetworkState  {#NetworkState data-text="NetworkState"}
 
 
-*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=199)*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=200)*
 
 <p>Information about current network connections and attempts.</p>
 

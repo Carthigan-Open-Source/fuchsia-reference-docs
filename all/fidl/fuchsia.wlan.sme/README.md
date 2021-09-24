@@ -176,7 +176,7 @@
         </tr></table>
 
 ## ConnectTransaction {#ConnectTransaction}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=115)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=118)*
 
 
 
@@ -208,14 +208,9 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>code</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#ConnectResultCode'>ConnectResultCode</a></code>
-            </td>
-        </tr><tr>
-            <td><code>is_reconnect</code></td>
-            <td>
-                <code>bool</code>
+                <code><a class='link' href='#ConnectResult'>ConnectResult</a></code>
             </td>
         </tr></table>
 
@@ -326,7 +321,7 @@ attempting to reconnect by itself, there's not need for caller to intervene for 
         </tr></table>
 
 ## ScanTransaction {#ScanTransaction}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=64)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=68)*
 
 
 
@@ -376,7 +371,7 @@ attempting to reconnect by itself, there's not need for caller to intervene for 
 ## **STRUCTS**
 
 ### ActiveScanRequest  {#ActiveScanRequest data-text="ActiveScanRequest"}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=82)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=86)*
 
 
 
@@ -567,8 +562,46 @@ currently SoftMAC still honor this argument.</p>
         </tr>
 </table>
 
+### ConnectResult  {#ConnectResult data-text="ConnectResult"}
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=93)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConnectResult.code">
+            <td><code>code</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="ConnectResult.is_credential_rejected">
+            <td><code>is_credential_rejected</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p><code>is_credential_rejected</code> is true if connect failure is likely due to wrong credential.
+Policy uses this to determine whether to retry with the same password.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="ConnectResult.is_reconnect">
+            <td><code>is_reconnect</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If <code>is_reconnect</code> is false, the result comes from the initial connection request.
+If it's true, the result comes from an SME-initiated reconnection.</p>
+
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### DisconnectInfo  {#DisconnectInfo data-text="DisconnectInfo"}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=106)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=109)*
 
 
 
@@ -640,7 +673,7 @@ currently SoftMAC still honor this argument.</p>
 </table>
 
 ### PassiveScanRequest  {#PassiveScanRequest data-text="PassiveScanRequest"}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=80)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=84)*
 
 
 
@@ -706,7 +739,7 @@ currently SoftMAC still honor this argument.</p>
 </table>
 
 ### ScanError  {#ScanError data-text="ScanError"}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=59)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=63)*
 
 
 
@@ -732,7 +765,7 @@ currently SoftMAC still honor this argument.</p>
 </table>
 
 ### ScanResult  {#ScanResult data-text="ScanResult"}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=46)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=47)*
 
 
 
@@ -742,6 +775,14 @@ currently SoftMAC still honor this argument.</p>
             <td><code>compatible</code></td>
             <td>
                 <code>bool</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="ScanResult.timestamp_nanos">
+            <td><code>timestamp_nanos</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td>
 </td>
@@ -819,41 +860,10 @@ currently SoftMAC still honor this argument.</p>
 
 ## **ENUMS**
 
-### ConnectResultCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ConnectResultCode}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=89)*
-
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConnectResultCode.SUCCESS">
-            <td><code>SUCCESS</code></td>
-            <td><code>0</code></td>
-            <td>
-</td>
-        </tr><tr id="ConnectResultCode.CANCELED">
-            <td><code>CANCELED</code></td>
-            <td><code>1</code></td>
-            <td>
-</td>
-        </tr><tr id="ConnectResultCode.FAILED">
-            <td><code>FAILED</code></td>
-            <td><code>2</code></td>
-            <td>
-</td>
-        </tr><tr id="ConnectResultCode.CREDENTIAL_REJECTED">
-            <td><code>CREDENTIAL_REJECTED</code></td>
-            <td><code>3</code></td>
-            <td>
-</td>
-        </tr></table>
-
 ### DisconnectSource [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DisconnectSource}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=100)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=103)*
 
 
 
@@ -957,7 +967,7 @@ Type: <code>uint32</code>
 ### Protection [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Protection}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=12)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=13)*
 
 <p>Security protection which should mirror the Protection enum defined in wlan lib common</p>
 
@@ -1029,7 +1039,7 @@ Type: <code>uint32</code>
 ### ScanErrorCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ScanErrorCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=51)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=55)*
 
 
 
@@ -1142,7 +1152,7 @@ Type: <code>uint32</code>
 ### UserDisconnectReason [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#UserDisconnectReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=27)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=28)*
 
 
 
@@ -1311,7 +1321,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### ScanRequest [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ScanRequest data-text="ScanRequest"}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=75)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=79)*
 
 
 

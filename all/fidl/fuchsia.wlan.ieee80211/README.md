@@ -480,7 +480,7 @@ IEEE Std 802.11-2016, 9.4.1.7, Table 9-45</p>
 ### StatusCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StatusCode}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.wlan.ieee80211/status_code.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/status_code.fidl;l=8)*
+*Defined in [fuchsia.wlan.ieee80211/status_code.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/status_code.fidl;l=10)*
 
 <p>802.11 status codes.  These values are common throughout the standard.
 IEEE Std 802.11-2016, 9.4.1.9, Table 9-46</p>
@@ -976,13 +976,25 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
             <td><code>JOIN_FAILURE</code></td>
             <td><code>256</code></td>
             <td><h2>Reserved values we will use for our own purposes.</h2>
-<p>Join failure.</p>
+<p>Failure when joining the BSS.</p>
 
 </td>
         </tr><tr id="StatusCode.SPURIOUS_DEAUTH_OR_DISASSOC">
             <td><code>SPURIOUS_DEAUTH_OR_DISASSOC</code></td>
             <td><code>257</code></td>
             <td><p>Authenticate or associate fails due to spurious deauth or diassoc.</p>
+
+</td>
+        </tr><tr id="StatusCode.CANCELED">
+            <td><code>CANCELED</code></td>
+            <td><code>258</code></td>
+            <td><p>Connect attempt is canceled</p>
+
+</td>
+        </tr><tr id="StatusCode.ESTABLISH_RSNA_FAILURE">
+            <td><code>ESTABLISH_RSNA_FAILURE</code></td>
+            <td><code>259</code></td>
+            <td><p>Failure establishing security association</p>
 
 </td>
         </tr></table>

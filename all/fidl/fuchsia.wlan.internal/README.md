@@ -75,22 +75,6 @@
             <td>
 </td>
             <td>No default</td>
-        </tr><tr id="BssDescription.timestamp">
-            <td><code>timestamp</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr><tr id="BssDescription.local_time">
-            <td><code>local_time</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
         </tr><tr id="BssDescription.capability_info">
             <td><code>capability_info</code></td>
             <td>
@@ -136,7 +120,7 @@
 </table>
 
 ### ChannelSwitchInfo  {#ChannelSwitchInfo data-text="ChannelSwitchInfo"}
-*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=148)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=145)*
 
 
 
@@ -190,7 +174,7 @@
 </table>
 
 ### SignalReportIndication  {#SignalReportIndication data-text="SignalReportIndication"}
-*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=140)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=137)*
 
 
 
@@ -252,7 +236,7 @@
 </table>
 
 ### WmmAcParams  {#WmmAcParams data-text="WmmAcParams"}
-*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=123)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=120)*
 
 <p>WFA WMM v1.2, 2.2.2</p>
 
@@ -312,7 +296,7 @@ is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
 </table>
 
 ### WmmStatusResponse  {#WmmStatusResponse data-text="WmmStatusResponse"}
-*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=114)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=111)*
 
 
 
