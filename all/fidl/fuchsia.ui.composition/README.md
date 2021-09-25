@@ -76,7 +76,7 @@ closed.</p>
         </tr></table>
 
 ## Flatland {#Flatland}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=247)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=273)*
 
 <p>Each Flatland instance contains a Graph, which consists of a set of objects, and the
 relationships between those objects. The client can specify a subset of those objects
@@ -601,6 +601,54 @@ current process name (see fsl::GetCurrentProcessName()) is a good default.</p>
 
 
 
+### SetHitRegions {#Flatland.SetHitRegions}
+
+<p>Sets the interactive areas for a Transform. By default, Content is not interactive; hit
+regions must be placed for a user to interact with the Content in a View. Because hit
+regions are described in the Flatland protocol, a Flatland instance can synchronize Content
+and hit regions.</p>
+<p>Each hit region is placed in the coordinate space of the owning Transform, and may or may
+not interact with different types of hit testing, depending on its <a class='link' href='#HitTestInteraction'>HitTestInteraction</a>
+type. When there are multiple hit regions that intersect with a hit test, the precedence
+rules given below dictate which hit region has interacted with the hit test. Only Transforms
+that transitively connect to the root Transform have their hit regions interact with a hit
+test.</p>
+<p>Precedence rules
+Within a Transform, if multiple hit regions overlap, the hit test examines each
+intersecting hit region for a possible interaction. Thus, for a regular hit test H and an
+accessibility hit test A, where R and A both intersect two hit regions D (<a class='link' href='#DEFAULT'>DEFAULT</a>) and
+S (<a class='link' href='#SEMANTICALLY_INVISIBLE'>SEMANTICALLY_INVISIBLE</a>) on the same Transform, (1) R interacts with both D and S,
+and (2) A only interacts with D. Generally, hit regions that overlap in a single Transform
+can cause confusing behavior.</p>
+<p>Within a view, for a given hit test, the front-most Transform's hit regions take
+precedence over those behind. This follows the expected reverse &quot;render order&quot; of
+Transforms (described in <a class='link' href='#CreateTransform'>CreateTransform</a>), where a user expects to interact with
+Content that is visible, or front-most.</p>
+<p>Across Flatland instances, for a given hit test, the front-most instance's front-most
+Transform's hit regions take precedence over those behind. This follows the expected
+reverse &quot;render order&quot; of views, where a user expects to interact with the view that is
+visible, or front-most. For example, if a child view owns Content that is rendered over
+the parent view, the user expects to interact with the child's Content.</p>
+<p>To reset a Transform to &quot;no hit testing&quot;: send an empty vector.</p>
+
+
+#### Request {#Flatland.SetHitRegions_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>transform_id</code></td>
+            <td>
+                <code><a class='link' href='#TransformId'>TransformId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>regions</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#HitRegion'>HitRegion</a>&gt;[64]</code>
+            </td>
+        </tr></table>
+
+
+
 ### SetImageDestinationSize {#Flatland.SetImageDestinationSize}
 
 <p>The content size for an Image is the size of the rectangle in the parent's space that the
@@ -787,7 +835,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=660)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=724)*
 
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
@@ -1054,6 +1102,37 @@ collection.</p>
         </tr>
 </table>
 
+### HitRegion  {#HitRegion data-text="HitRegion"}
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=251)*
+
+<p>An interactive area of a view, placed in the coordinate space of a specific Transform.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HitRegion.region">
+            <td><code>region</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#RectF'>RectF</a></code>
+            </td>
+            <td><p>The position and size of this hit region, in the coordinate space of the Transform that owns
+this hit region.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="HitRegion.hit_test">
+            <td><code>hit_test</code></td>
+            <td>
+                <code><a class='link' href='#HitTestInteraction'>HitTestInteraction</a></code>
+            </td>
+            <td><p>The interaction behavior specified for this hit region.
+To specify &quot;no interaction at all&quot;, remove this hit region from the owning Transform.</p>
+
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Screenshot_CreateImage_Response  {#Screenshot_CreateImage_Response data-text="Screenshot_CreateImage_Response"}
 *Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=86)*
 
@@ -1149,6 +1228,33 @@ queued more <a class='link' href='#Present'>Present</a>s than allowed.</p>
             <td><code>BAD_HANGING_GET</code></td>
             <td><code>3</code></td>
             <td><p>Indicates that the client has overwritten hanging gets in the protocols returned.</p>
+
+</td>
+        </tr></table>
+
+### HitTestInteraction [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#HitTestInteraction}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=239)*
+
+<p>The kind of hit test interaction expected for a hit region.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HitTestInteraction.DEFAULT">
+            <td><code>DEFAULT</code></td>
+            <td><code>0</code></td>
+            <td><p>The natural default behavior is for a hit region to interact with both regular hit testing
+and accessibility hit testing.</p>
+
+</td>
+        </tr><tr id="HitTestInteraction.SEMANTICALLY_INVISIBLE">
+            <td><code>SEMANTICALLY_INVISIBLE</code></td>
+            <td><code>1</code></td>
+            <td><p>Some use cases require that a hit region to interact with regular hit testing, but not
+interact with accessibility hit testing. Here, &quot;semantics&quot; refers to accessibility's
+semantic tree data, which describes UI elements in a view.</p>
 
 </td>
         </tr></table>
@@ -1847,6 +1953,16 @@ LayoutInfo.</p>
                 </td>
                 <td><code>int32</code></td>
             <td>
+</td>
+        </tr>
+    <tr id="MAX_HIT_REGION_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=236">MAX_HIT_REGION_COUNT</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>int32</code></td>
+            <td><p>A maximum of 64 hit regions is enough for the expected usage of these APIs.</p>
+
 </td>
         </tr>
     
