@@ -597,6 +597,8 @@ toc:
     path: /reference/fidl/fuchsia.stash
   - title: fuchsia.storage.metrics
     path: /reference/fidl/fuchsia.storage.metrics
+  - title: fuchsia.stresstest
+    path: /reference/fidl/fuchsia.stresstest
   - title: fuchsia.sys
     path: /reference/fidl/fuchsia.sys
   - title: fuchsia.sys.index

@@ -1225,6 +1225,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.stresstest/index">fuchsia.stresstest</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.sys/index">fuchsia.sys</a></td>
     <td></td>
 </tr>
