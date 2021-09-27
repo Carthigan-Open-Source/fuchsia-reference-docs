@@ -237,7 +237,8 @@
 </tr>
 <tr>
     <td><a href="fuchsia.developer.bridge/index">fuchsia.developer.bridge</a></td>
-    <td></td>
+    <td> A simple mDNS service for the daemon. Includes an API for subscribing to
+ events, as well as inspecting cached info.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.developer.remotecontrol/index">fuchsia.developer.remotecontrol</a></td>

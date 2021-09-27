@@ -4,6 +4,14 @@
 
 # fuchsia.developer.bridge
 
+<p>A simple mDNS service for the daemon. Includes an API for subscribing to
+events, as well as inspecting cached info.</p>
+<p>Some more context on how targets are cached: when receiving an mDNS packet,
+there is an additional record section that contains the nodename of the
+target, its TTL (in seconds), and some additional metadata.</p>
+<p>This library also covers the FFX tracing service, which is for running trace
+readouts on a Fuchsia target. For more information/usage examples, see the
+FFX trace plugin.</p>
 
 
 ## **PROTOCOLS**
@@ -726,7 +734,7 @@ currently offline.</p>
         </tr></table>
 
 ## Mdns {#Mdns}
-*Defined in [fuchsia.developer.bridge/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/mdns.fidl;l=36)*
+*Defined in [fuchsia.developer.bridge/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/mdns.fidl;l=30)*
 
 
 
@@ -1354,7 +1362,7 @@ to handle potential timeouts here otherwise it will wait indefinitely.</p>
 &lt;EMPTY&gt;
 
 ## Tracing {#Tracing}
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=44)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=40)*
 
 
 
@@ -1853,7 +1861,7 @@ file.</p>
 </table>
 
 ### Tracing_StartRecording_Response  {#Tracing_StartRecording_Response data-text="Tracing_StartRecording_Response"}
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=53)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=49)*
 
 
 
@@ -1861,7 +1869,7 @@ file.</p>
 &lt;EMPTY&gt;
 
 ### Tracing_StopRecording_Response  {#Tracing_StopRecording_Response data-text="Tracing_StopRecording_Response"}
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=59)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=55)*
 
 
 
@@ -2081,7 +2089,7 @@ matched multiple targets).</p>
 ### RecordingError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RecordingError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=15)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=11)*
 
 <p>This covers erorr from using the <code>Tracing</code> protocol below (specifically
 trace recording errors).</p>
@@ -2469,7 +2477,7 @@ Type: <code>uint32</code>
 ### MdnsBindEvent  {#MdnsBindEvent data-text="MdnsBindEvent"}
 
 
-*Defined in [fuchsia.developer.bridge/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/mdns.fidl;l=13)*
+*Defined in [fuchsia.developer.bridge/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/mdns.fidl;l=7)*
 
 <p>Contains information about the socket bound during mDNS setup.</p>
 
@@ -2764,7 +2772,7 @@ port number has been set.</p>
 ### TraceOptions  {#TraceOptions data-text="TraceOptions"}
 
 
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=32)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=28)*
 
 <p>Covers how a trace will be run when invoking <code>StartRecording</code>.</p>
 
@@ -3225,7 +3233,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
         </tr></table>
 
 ### MdnsEventType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#MdnsEventType data-text="MdnsEventType"}
-*Defined in [fuchsia.developer.bridge/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/mdns.fidl;l=17)*
+*Defined in [fuchsia.developer.bridge/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/mdns.fidl;l=11)*
 
 
 
@@ -3471,7 +3479,7 @@ for testing.</p>
         </tr></table>
 
 ### Tracing_StartRecording_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Tracing_StartRecording_Result data-text="Tracing_StartRecording_Result"}
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=53)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=49)*
 
 
 
@@ -3493,7 +3501,7 @@ for testing.</p>
         </tr></table>
 
 ### Tracing_StopRecording_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Tracing_StopRecording_Result data-text="Tracing_StopRecording_Result"}
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=59)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=55)*
 
 
 
