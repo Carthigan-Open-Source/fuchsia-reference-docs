@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## ArchiveIterator {#ArchiveIterator}
-*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=53)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=57)*
 
 
 
@@ -183,7 +183,7 @@
         </tr></table>
 
 ## RemoteDiagnosticsBridge {#RemoteDiagnosticsBridge}
-*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=60)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=64)*
 
 
 
@@ -233,7 +233,7 @@
 ## **STRUCTS**
 
 ### ArchiveIterator_GetNext_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ArchiveIterator_GetNext_Response data-text="ArchiveIterator_GetNext_Response"}
-*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=54)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=58)*
 
 
 
@@ -251,7 +251,7 @@
 </table>
 
 ### InlineData  {#InlineData data-text="InlineData"}
-*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=37)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=39)*
 
 
 
@@ -270,7 +270,7 @@
             <td>
                 <code>uint32</code>
             </td>
-            <td>
+            <td><p><b>DEPRECATED </b>- Data is no longer truncated, instead large messages use the socket variant of the DiagnosticsData union</p>
 </td>
             <td>No default</td>
         </tr>
@@ -347,7 +347,7 @@
 </table>
 
 ### RemoteDiagnosticsBridge_StreamDiagnostics_Response  {#RemoteDiagnosticsBridge_StreamDiagnostics_Response data-text="RemoteDiagnosticsBridge_StreamDiagnostics_Response"}
-*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=64)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=68)*
 
 
 
@@ -395,7 +395,7 @@
 ### ArchiveIteratorError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ArchiveIteratorError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=47)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=51)*
 
 
 
@@ -589,7 +589,7 @@ Type: <code>uint32</code>
             <td>
                 <code>string[32768]</code>
             </td>
-            <td>
+            <td><p><b>DEPRECATED </b>- The data is now sent using the diagnostics_data field</p>
 </td>
         </tr><tr id="ArchiveIteratorEntry.truncated_chars">
             <td>2</td>
@@ -597,7 +597,7 @@ Type: <code>uint32</code>
             <td>
                 <code>uint32</code>
             </td>
-            <td>
+            <td><p><b>DEPRECATED </b>- The data is now sent using the diagnostics_data field</p>
 </td>
         </tr><tr id="ArchiveIteratorEntry.diagnostics_data">
             <td>3</td>
@@ -726,7 +726,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### ArchiveIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ArchiveIterator_GetNext_Result data-text="ArchiveIterator_GetNext_Result"}
-*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=54)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=58)*
 
 
 
@@ -748,7 +748,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### DiagnosticsData [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DiagnosticsData data-text="DiagnosticsData"}
-*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=42)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=46)*
 
 
 
@@ -880,7 +880,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteDiagnosticsBridge_StreamDiagnostics_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RemoteDiagnosticsBridge_StreamDiagnostics_Result data-text="RemoteDiagnosticsBridge_StreamDiagnostics_Result"}
-*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=64)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=68)*
 
 
 
