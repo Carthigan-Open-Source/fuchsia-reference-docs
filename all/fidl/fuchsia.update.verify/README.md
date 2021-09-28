@@ -111,7 +111,7 @@ If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> sho
 ### VerifyError [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#VerifyError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=36)*
+*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=33)*
 
 <p>A problem occured when doing an update verification.</p>
 
@@ -132,9 +132,8 @@ Type: <code>uint32</code>
 ### VerifyOptions  {#VerifyOptions data-text="VerifyOptions"}
 
 
-*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=33)*
+*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=22)*
 
-<p>A configuration for an update verification.</p>
 
 
 

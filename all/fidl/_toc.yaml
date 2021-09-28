@@ -691,6 +691,8 @@ toc:
     path: /reference/fidl/fidl.test.handles
   - title: fidl.test.handlesintypes
     path: /reference/fidl/fidl.test.handlesintypes
+  - title: fidl.test.importedconstvalues
+    path: /reference/fidl/fidl.test.importedconstvalues
   - title: fidl.test.inheritance
     path: /reference/fidl/fidl.test.inheritance
   - title: fidl.test.inheritancewithrecursivedecl
@@ -1711,6 +1713,8 @@ toc:
     path: /reference/fidl/fuchsia.web
   - title: fuchsia.wlan.common
     path: /reference/fidl/fuchsia.wlan.common
+  - title: fuchsia.wlan.common.security
+    path: /reference/fidl/fuchsia.wlan.common.security
   - title: fuchsia.wlan.device
     path: /reference/fidl/fuchsia.wlan.device
   - title: fuchsia.wlan.device.service

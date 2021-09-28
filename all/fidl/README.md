@@ -1390,6 +1390,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.importedconstvalues/index">fidl.test.importedconstvalues</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.inheritance/index">fidl.test.inheritance</a></td>
     <td></td>
 </tr>
@@ -3495,6 +3499,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.wlan.common/index">fuchsia.wlan.common</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.wlan.common.security/index">fuchsia.wlan.common.security</a></td>
     <td></td>
 </tr>
 <tr>

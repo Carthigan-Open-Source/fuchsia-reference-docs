@@ -170,7 +170,7 @@ Type: <code>uint16</code>
 ### uint32_enum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#uint32_enum}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.enums/enums.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl;l=49)*
+*Defined in [banjo.examples.enums/enums.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl;l=50)*
 
 
 
@@ -216,7 +216,7 @@ Type: <code>uint32</code>
 ### uint64_enum [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#uint64_enum}
 Type: <code>uint64</code>
 
-*Defined in [banjo.examples.enums/enums.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl;l=59)*
+*Defined in [banjo.examples.enums/enums.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl;l=60)*
 
 
 
