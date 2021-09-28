@@ -1517,6 +1517,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.wlan.common.security/index">fuchsia.wlan.common.security</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.wlan.device/index">fuchsia.wlan.device</a></td>
     <td></td>
 </tr>
