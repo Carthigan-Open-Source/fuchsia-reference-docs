@@ -3328,6 +3328,14 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.ui.observation/index">fuchsia.ui.observation</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.observation.test/index">fuchsia.ui.observation.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.ui.pointer/index">fuchsia.ui.pointer</a></td>
     <td></td>
 </tr>

@@ -1643,6 +1643,10 @@ toc:
     path: /reference/fidl/fuchsia.ui.keyboard.focus
   - title: fuchsia.ui.lifecycle
     path: /reference/fidl/fuchsia.ui.lifecycle
+  - title: fuchsia.ui.observation
+    path: /reference/fidl/fuchsia.ui.observation
+  - title: fuchsia.ui.observation.test
+    path: /reference/fidl/fuchsia.ui.observation.test
   - title: fuchsia.ui.pointer
     path: /reference/fidl/fuchsia.ui.pointer
   - title: fuchsia.ui.pointer.augment
