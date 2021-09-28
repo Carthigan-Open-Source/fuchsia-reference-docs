@@ -9,10 +9,11 @@
 ## **PROTOCOLS**
 
 ## Control {#Control}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=374)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=404)*
 
-<p>Control interface.
-<code>Control</code> allows creating an arbitrary number of <code>Device</code>s and <code>DevicePair</code>s.</p>
+<p>Control interface.</p>
+<p><code>Control</code> allows creating an arbitrary number of <code>Device</code>s and
+<code>DevicePair</code>s.</p>
 
 
 ### CreateDevice {#Control.CreateDevice}
@@ -20,8 +21,8 @@
 <p>Creates a <code>Device</code> with given <code>config</code>.</p>
 <ul>
 <li>request <code>config</code> new device configuration.</li>
-<li>request <code>device</code> grants control over the device. Closed with an epitaph if <code>config</code> is not
-valid.</li>
+<li>request <code>device</code> grants control over the device. Closed with an
+epitaph if <code>config</code> is not valid.</li>
 </ul>
 
 
@@ -44,12 +45,14 @@ valid.</li>
 
 ### CreatePair {#Control.CreatePair}
 
-<p>Creates a <code>DevicePair</code> with given <code>config</code>.
-If <code>config</code> is not valid or the device could not be created, <code>device_pair</code> is closed
-with an error epitaph.
-+ request <code>config</code> new device pair configuration.
-+ request <code>device_pair</code> grants control over the device pair. Closed with an epitaph if
-<code>config</code> is not valid.</p>
+<p>Creates a <code>DevicePair</code> with given <code>config</code>.</p>
+<p>If <code>config</code> is not valid or the device could not be created,
+<code>device_pair</code> is closed with an error epitaph.</p>
+<ul>
+<li>request <code>config</code> new device pair configuration.</li>
+<li>request <code>device_pair</code> grants control over the device pair. Closed with
+an epitaph if <code>config</code> is not valid.</li>
+</ul>
 
 
 #### Request {#Control.CreatePair_Request}
@@ -70,14 +73,16 @@ with an error epitaph.
 
 
 ## Device {#Device}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=269)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=286)*
 
 <p>Provides control over the created device.</p>
-<p>This protocol encodes the underlying object's lifetime in both directions; the underlying object
-is alive iff both ends of the protocol are open. That is:</p>
+<p>This protocol encodes the underlying object's lifetime in both directions;
+the underlying object is alive iff both ends of the protocol are open. That
+is:</p>
 <ul>
 <li>Closing the client end causes the object to be destroyed.</li>
-<li>Observing a closure of the server end indicates the object no longer exists.</li>
+<li>Observing a closure of the server end indicates the object no longer
+exists.</li>
 </ul>
 
 
@@ -86,8 +91,8 @@ is alive iff both ends of the protocol are open. That is:</p>
 <p>Creates a new port on this device.</p>
 <ul>
 <li>request <code>config</code> new port configuration.</li>
-<li>request <code>port</code> grants control over the port. Closed with an epitaph if <code>config</code> is not
-valid.</li>
+<li>request <code>port</code> grants control over the port. Closed with an epitaph if
+<code>config</code> is not valid.</li>
 </ul>
 
 
@@ -132,8 +137,9 @@ valid.</li>
 
 <p>Retrieves signals eventpair.</p>
 <ul>
-<li>response <code>signals</code> an eventpair that is signalled with <code>SIGNAL_READABLE</code> and
-<code>SIGNAL_WRITABLE</code> when read and write buffers are available, respectively.</li>
+<li>response <code>signals</code> an eventpair that is signalled with
+<code>SIGNAL_READABLE</code> and <code>SIGNAL_WRITABLE</code> when read and write buffers are
+available, respectively.</li>
 </ul>
 
 
@@ -154,16 +160,18 @@ valid.</li>
 ### ReadFrame {#Device.ReadFrame}
 
 <p>Gets the next frame from the device (data coming from host-end).</p>
-<p>If the device was created with the <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#DeviceConfig.blocking'>DeviceConfig.blocking</a> option set to
-<code>true</code>, calls to <code>ReadFrame</code> block until there is a frame available to be read.</p>
+<p>If the device was created with the
+<a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#DeviceConfig.blocking'>DeviceConfig.blocking</a> option set to <code>true</code>, calls to
+<code>ReadFrame</code> block until there is a frame available to be read.</p>
 <ul>
 <li>response <code>frame</code> outbound frame data and metadata.</li>
 </ul>
 <ul>
-<li>error <code>ZX_ERR_NO_RESOURCES</code> if more than <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#MAX_PENDING_OPERATIONS'>MAX_PENDING_OPERATIONS</a> calls
-to <code>ReadFrame</code> are pending.</li>
-<li>error <code>ZX_ERR_SHOULD_WAIT</code> if <code>blocking</code> is set to <code>false</code> and there are no frames to be
-read.</li>
+<li>error <code>ZX_ERR_NO_RESOURCES</code> if more than
+<a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#MAX_PENDING_OPERATIONS'>MAX_PENDING_OPERATIONS</a> calls to <code>ReadFrame</code> are
+pending.</li>
+<li>error <code>ZX_ERR_SHOULD_WAIT</code> if <code>blocking</code> is set to <code>false</code> and there
+are no frames to be read.</li>
 </ul>
 
 
@@ -184,8 +192,9 @@ read.</li>
 ### WriteFrame {#Device.WriteFrame}
 
 <p>Writes a frame to the device (data coming from network-end).</p>
-<p>If the device was created with the <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#DeviceConfig.blocking'>DeviceConfig.blocking</a> option set to
-<code>true</code>, calls to <code>WriteFrame</code> block until there is one buffer available to fulfill the
+<p>If the device was created with the
+<a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#DeviceConfig.blocking'>DeviceConfig.blocking</a> option set to <code>true</code>, calls to
+<code>WriteFrame</code> block until there is one buffer available to fulfill the
 request.</p>
 <ul>
 <li>request <code>frame</code> inbound frame data and metadata.</li>
@@ -195,10 +204,11 @@ request.</p>
 <li>error <code>ZX_ERR_INVALID_ARGS</code> if <code>frame</code> is invalid.</li>
 <li>error <code>ZX_ERR_BAD_STATE</code> if the device is offline.</li>
 <li>error <code>ZX_ERR_BAD_STATE</code> if the device is offline.</li>
-<li>error <code>ZX_ERR_NO_RESOURCES</code> if more than <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#MAX_PENDING_OPERATIONS'>MAX_PENDING_OPERATIONS</a> calls
-to <code>WriteFrame</code> are pending.</li>
-<li>error <code>ZX_ERR_SHOULD_WAIT</code> if <code>blocking</code> is set to <code>false</code> and there are no buffers
-available to fulfill the request.</li>
+<li>error <code>ZX_ERR_NO_RESOURCES</code> if more than
+<a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#MAX_PENDING_OPERATIONS'>MAX_PENDING_OPERATIONS</a> calls to <code>WriteFrame</code> are
+pending.</li>
+<li>error <code>ZX_ERR_SHOULD_WAIT</code> if <code>blocking</code> is set to <code>false</code> and there
+are no buffers available to fulfill the request.</li>
 </ul>
 
 
@@ -224,22 +234,26 @@ available to fulfill the request.</li>
         </tr></table>
 
 ## DevicePair {#DevicePair}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=341)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=367)*
 
 <p>Provides control over a pair of network devices.</p>
-<p>A <code>DevicePair</code> is a simpler version of <code>Device</code> that &quot;shorts&quot; two network device interfaces,
-named its &quot;left&quot; and &quot;right&quot; ends. The internal state of a <code>DevicePair</code> is not accessible, like
-it is for <code>Device</code> and it provides a more streamlined (and considerably faster) pair of
-<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Device'>Device</a>s. The transmit side of each port of the left end is
-connected to the receive side of the port with the same identifier on the right end, and
-vice-versa. A <code>DevicePair</code>'s port online signal is handled internally (online if any of the ends
-has an active data session). If MAC addresses are provided on creation, the only supported MAC
+<p>A <code>DevicePair</code> is a simpler version of <code>Device</code> that &quot;shorts&quot; two network
+device interfaces, named its &quot;left&quot; and &quot;right&quot; ends. The internal state of
+a <code>DevicePair</code> is not accessible, like it is for <code>Device</code> and it provides a
+more streamlined (and considerably faster) pair of
+<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Device'>Device</a>s. The transmit side of each port of the
+left end is connected to the receive side of the port with the same
+identifier on the right end, and vice-versa. A <code>DevicePair</code>'s port online
+signal is handled internally (online if any of the ends has an active data
+session). If MAC addresses are provided on creation, the only supported MAC
 filtering mode is <code>PROMISCUOUS</code>.</p>
-<p>This protocol encodes the underlying object's lifetime in both directions; the underlying object
-is alive iff both ends of the protocol are open. That is:</p>
+<p>This protocol encodes the underlying object's lifetime in both directions;
+the underlying object is alive iff both ends of the protocol are open. That
+is:</p>
 <ul>
 <li>Closing the client end causes the object to be destroyed.</li>
-<li>Observing a closure of the server end indicates the object no longer exists.</li>
+<li>Observing a closure of the server end indicates the object no longer
+exists.</li>
 </ul>
 
 
@@ -251,7 +265,8 @@ is alive iff both ends of the protocol are open. That is:</p>
 </ul>
 <ul>
 <li>error <code>ZX_ERR_INVALID_ARGS</code> if <code>config</code> is invalid.</li>
-<li>error <code>ZX_ERR_ALREADY_EXISTS</code> if the provided port identifier is already in use.</li>
+<li>error <code>ZX_ERR_ALREADY_EXISTS</code> if the provided port identifier is
+already in use.</li>
 </ul>
 
 
@@ -318,7 +333,8 @@ is alive iff both ends of the protocol are open. That is:</p>
 
 ### RemovePort {#DevicePair.RemovePort}
 
-<p>Removes a logical port created by <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#DevicePair.AddPort'>DevicePair.AddPort</a>.</p>
+<p>Removes a logical port created by
+<a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#DevicePair.AddPort'>DevicePair.AddPort</a>.</p>
 <ul>
 <li>request <code>id</code> identifier of the port to remove.</li>
 </ul>
@@ -349,14 +365,16 @@ is alive iff both ends of the protocol are open. That is:</p>
         </tr></table>
 
 ## Port {#Port}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=231)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=243)*
 
 <p>A logical port attached to a <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device'>Device</a>.</p>
-<p>This protocol encodes the underlying object's lifetime in both directions; the underlying object
-is alive iff both ends of the protocol are open. That is:</p>
+<p>This protocol encodes the underlying object's lifetime in both directions;
+the underlying object is alive iff both ends of the protocol are open. That
+is:</p>
 <ul>
 <li>Closing the client end causes the object to be destroyed.</li>
-<li>Observing a closure of the server end indicates the object no longer exists.</li>
+<li>Observing a closure of the server end indicates the object no longer
+exists.</li>
 </ul>
 
 
@@ -385,8 +403,9 @@ is alive iff both ends of the protocol are open. That is:</p>
 ### SetOnline {#Port.SetOnline}
 
 <p>Sets the port's online status.</p>
-<p>The online status is visible through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Port.GetStatus'>Port.GetStatus</a>. Once
-<code>SetOnline</code> returns, the status reported through <code>GetStatus</code> is guaranteed to be the one
+<p>The online status is visible through
+<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Port.GetStatus'>Port.GetStatus</a>. Once <code>SetOnline</code> returns,
+the status reported through <code>GetStatus</code> is guaranteed to be the one
 passed to <code>SetOnline</code>.</p>
 <ul>
 <li>request <code>online</code> desired port online state.</li>
@@ -410,10 +429,12 @@ passed to <code>SetOnline</code>.</p>
 ### WatchState {#Port.WatchState}
 
 <p>Observes changes to internal state.</p>
-<p>The first call always returns the current internal state, subsequent calls block until the
-internal state differs from the last one returned from a <code>WatchState</code> call.</p>
-<p><code>WatchState</code> does not provide full history of internal state changes. It is possible that
-intermediary internal state changes are missed in between <code>WatchState</code> calls.</p>
+<p>The first call always returns the current internal state, subsequent
+calls block until the internal state differs from the last one returned
+from a <code>WatchState</code> call.</p>
+<p><code>WatchState</code> does not provide full history of internal state changes. It
+is possible that intermediary internal state changes are missed in
+between <code>WatchState</code> calls.</p>
 <ul>
 <li>response <code>state</code> the latest observed port internal state.</li>
 </ul>
@@ -438,7 +459,7 @@ intermediary internal state changes are missed in between <code>WatchState</code
 ## **STRUCTS**
 
 ### DevicePair_AddPort_Response  {#DevicePair_AddPort_Response data-text="DevicePair_AddPort_Response"}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=349)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=376)*
 
 
 
@@ -446,7 +467,7 @@ intermediary internal state changes are missed in between <code>WatchState</code
 &lt;EMPTY&gt;
 
 ### DevicePair_RemovePort_Response  {#DevicePair_RemovePort_Response data-text="DevicePair_RemovePort_Response"}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=356)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=384)*
 
 
 
@@ -454,7 +475,7 @@ intermediary internal state changes are missed in between <code>WatchState</code
 &lt;EMPTY&gt;
 
 ### Device_ReadFrame_Response  {#Device_ReadFrame_Response data-text="Device_ReadFrame_Response"}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=298)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=319)*
 
 
 
@@ -472,7 +493,7 @@ intermediary internal state changes are missed in between <code>WatchState</code
 </table>
 
 ### Device_WriteFrame_Response  {#Device_WriteFrame_Response data-text="Device_WriteFrame_Response"}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=287)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=306)*
 
 
 
@@ -480,11 +501,11 @@ intermediary internal state changes are missed in between <code>WatchState</code
 &lt;EMPTY&gt;
 
 ### FrameMetadata  {#FrameMetadata data-text="FrameMetadata"}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=184)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=192)*
 
 <p>Extra frame metadata.</p>
-<p>This is an opaque holder for extra information that is associated with Network Device data
-frames.</p>
+<p>This is an opaque holder for extra information that is associated with
+Network Device data frames.</p>
 
 
 
@@ -495,7 +516,8 @@ frames.</p>
                 <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#InfoType'>InfoType</a></code>
             </td>
             <td><p>Additional frame information type.</p>
-<p>If not set, interpreted as <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#InfoType.NO_INFO'>InfoType.NO_INFO</a>.</p>
+<p>If not set, interpreted as
+<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#InfoType.NO_INFO'>InfoType.NO_INFO</a>.</p>
 
 </td>
             <td>No default</td>
@@ -531,7 +553,7 @@ frames.</p>
 ### BaseDeviceConfig  {#BaseDeviceConfig data-text="BaseDeviceConfig"}
 
 
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=102)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=106)*
 
 <p>Base device configuration.</p>
 
@@ -574,7 +596,7 @@ frames.</p>
 ### BasePortConfig  {#BasePortConfig data-text="BasePortConfig"}
 
 
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=40)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=44)*
 
 <p>Logical device port configuration.</p>
 
@@ -630,7 +652,7 @@ frames.</p>
 ### DeviceConfig  {#DeviceConfig data-text="DeviceConfig"}
 
 
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=118)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=122)*
 
 <p>Configuration used to create a <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device'>Device</a>.</p>
 
@@ -654,8 +676,9 @@ frames.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If <code>true</code>, <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device.WriteFrame'>Device.WriteFrame</a> and <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device.ReadFrame'>Device.ReadFrame</a>
-blocks returning until the corresponding buffers are available to complete the call.</p>
+            <td><p>If <code>true</code>, <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device.WriteFrame'>Device.WriteFrame</a> and
+<a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device.ReadFrame'>Device.ReadFrame</a> blocks returning until the
+corresponding buffers are available to complete the call.</p>
 <p>It not set, interpreted as <code>false</code>.</p>
 
 </td>
@@ -664,7 +687,7 @@ blocks returning until the corresponding buffers are available to complete the c
 ### DevicePairConfig  {#DevicePairConfig data-text="DevicePairConfig"}
 
 
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=131)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=136)*
 
 <p>Configuration used to create a <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#DevicePair'>DevicePair</a>.</p>
 
@@ -688,9 +711,10 @@ blocks returning until the corresponding buffers are available to complete the c
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If <code>true</code>, transmit buffers on the left end are dropped if no receive buffers are available
-on the right end to receive it. Otherwise, transmit buffers wait until a receive buffer is
-available to copy them to.</p>
+            <td><p>If <code>true</code>, transmit buffers on the left end are dropped if no receive
+buffers are available on the right end to receive it. Otherwise,
+transmit buffers wait until a receive buffer is available to copy them
+to.</p>
 <p>It not set, interpreted as <code>false</code>.</p>
 
 </td>
@@ -700,7 +724,8 @@ available to copy them to.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Like <code>fallible_transmit_left</code> but allows writes to the right end to be fallible.</p>
+            <td><p>Like <code>fallible_transmit_left</code> but allows writes to the right end to be
+fallible.</p>
 <p>It not set, interpreted as <code>false</code>.</p>
 
 </td>
@@ -709,7 +734,7 @@ available to copy them to.</p>
 ### DevicePairPortConfig  {#DevicePairPortConfig data-text="DevicePairPortConfig"}
 
 
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=84)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=88)*
 
 <p>Logical port configuration for <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#DevicePair'>DevicePair</a> ports.</p>
 
@@ -734,8 +759,8 @@ available to copy them to.</p>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a></code>
             </td>
             <td><p>MAC address to report.</p>
-<p>If set, left port provides a <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a> implementation
-through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Port.GetMac'>Port.GetMac</a>.</p>
+<p>If set, left port provides a <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a>
+implementation through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Port.GetMac'>Port.GetMac</a>.</p>
 
 </td>
         </tr><tr id="DevicePairPortConfig.mac_right">
@@ -745,8 +770,8 @@ through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a></code>
             </td>
             <td><p>MAC address to report.</p>
-<p>If set, right port provides a <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a> implementation
-through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Port.GetMac'>Port.GetMac</a>.</p>
+<p>If set, right port provides a <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a>
+implementation through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Port.GetMac'>Port.GetMac</a>.</p>
 
 </td>
         </tr></table>
@@ -754,7 +779,7 @@ through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
 ### DevicePortConfig  {#DevicePortConfig data-text="DevicePortConfig"}
 
 
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=67)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=71)*
 
 <p>Logical port configuration for <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device'>Device</a> ports.</p>
 
@@ -789,8 +814,8 @@ through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a></code>
             </td>
             <td><p>MAC address to report.</p>
-<p>If set, the port provides a <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a> implementation
-through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Port.GetMac'>Port.GetMac</a>.</p>
+<p>If set, the port provides a <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a>
+implementation through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Port.GetMac'>Port.GetMac</a>.</p>
 
 </td>
         </tr></table>
@@ -798,11 +823,12 @@ through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
 ### Frame  {#Frame data-text="Frame"}
 
 
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=203)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=213)*
 
 <p>A frame written to or read from a <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device'>Device</a>.</p>
-<p>Required fields must always be provided to <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Port.WriteFrame'>Port.WriteFrame</a> and are always
-present when returned by <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Port.ReadFrame'>Port.ReadFrame</a>.</p>
+<p>Required fields must always be provided to
+<a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Port.WriteFrame'>Port.WriteFrame</a> and are always present when returned by
+<a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Port.ReadFrame'>Port.ReadFrame</a>.</p>
 
 
 
@@ -854,7 +880,7 @@ present when returned by <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.
 ### InternalState  {#InternalState data-text="InternalState"}
 
 
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=165)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=172)*
 
 <p>Internal device state.</p>
 
@@ -869,8 +895,8 @@ present when returned by <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.
                 <code><a class='link' href='#MacState'>MacState</a></code>
             </td>
             <td><p>Mac addressing state.</p>
-<p>Set iff <code>mac</code> is provided in the <a class='link' href='#DevicePortConfig'>DevicePortConfig</a> or <a class='link' href='#DevicePairPortConfig'>DevicePairPortConfig</a>
-structures upon creation of the port.</p>
+<p>Set iff <code>mac</code> is provided in the <a class='link' href='#DevicePortConfig'>DevicePortConfig</a> or
+<a class='link' href='#DevicePairPortConfig'>DevicePairPortConfig</a> structures upon creation of the port.</p>
 
 </td>
         </tr><tr id="InternalState.has_session">
@@ -888,12 +914,12 @@ structures upon creation of the port.</p>
 ### MacState  {#MacState data-text="MacState"}
 
 
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=153)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=160)*
 
 <p>State associated with Mac Address filtering.</p>
 <p>Devices never perform any MAC address filtering, but they implement the
-<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a> interface and store the values to be retrieved
-through the <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#InternalState'>InternalState</a> structure.</p>
+<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a> interface and store the values to
+be retrieved through the <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#InternalState'>InternalState</a> structure.</p>
 
 
 
@@ -926,7 +952,7 @@ through the <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a cl
 ## **UNIONS**
 
 ### DevicePair_AddPort_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DevicePair_AddPort_Result data-text="DevicePair_AddPort_Result"}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=349)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=376)*
 
 
 
@@ -948,7 +974,7 @@ through the <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a cl
         </tr></table>
 
 ### DevicePair_RemovePort_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DevicePair_RemovePort_Result data-text="DevicePair_RemovePort_Result"}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=356)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=384)*
 
 
 
@@ -970,7 +996,7 @@ through the <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a cl
         </tr></table>
 
 ### Device_ReadFrame_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_ReadFrame_Result data-text="Device_ReadFrame_Result"}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=298)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=319)*
 
 
 
@@ -992,7 +1018,7 @@ through the <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a cl
         </tr></table>
 
 ### Device_WriteFrame_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_WriteFrame_Result data-text="Device_WriteFrame_Result"}
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=287)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=306)*
 
 
 
@@ -1020,9 +1046,10 @@ through the <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a cl
 ### Signals [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Signals}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=23)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=25)*
 
-<p>Signals set in the <code>eventpair</code> returned by <a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device.GetSignals'>Device.GetSignals</a>.</p>
+<p>Signals set in the <code>eventpair</code> returned by
+<a class='link' href='../fuchsia.net.tun/'>fuchsia.net.tun</a>/<a class='link' href='../fuchsia.net.tun/#Device.GetSignals'>Device.GetSignals</a>.</p>
 
 
 
@@ -1049,7 +1076,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_MTU">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=37">MAX_MTU</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=41">MAX_MTU</a></td>
             <td>
                     <code>16384</code>
                 </td>
@@ -1059,7 +1086,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="MAX_MULTICAST_FILTERS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=14">MAX_MULTICAST_FILTERS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=15">MAX_MULTICAST_FILTERS</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1069,7 +1096,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="MAX_PENDING_OPERATIONS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=20">MAX_PENDING_OPERATIONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.tun/tun.fidl;l=21">MAX_PENDING_OPERATIONS</a></td>
             <td>
                     <code>32</code>
                 </td>
