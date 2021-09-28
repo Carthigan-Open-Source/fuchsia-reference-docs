@@ -131,7 +131,7 @@ call, and (2) the |Device| is connected.</p>
 ### DeviceType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DeviceType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=66)*
+*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=78)*
 
 <p>A characterization of a device that issues pointer event streams.</p>
 
@@ -155,7 +155,7 @@ Type: <code>uint32</code>
 ### DispatchPolicy [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DispatchPolicy}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=163)*
+*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=175)*
 
 <p>A specification of the UI clients that may have injected events dispatched
 to them in an |Target|. One is specified in |Config|.</p>
@@ -373,7 +373,17 @@ as surface occlusion by clients inside and outside of |target|.</p>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
-            <td><p>Mouse button identifiers issued by the device.</p>
+            <td><p>Mouse button identifiers issued by the device, in priority order.</p>
+<p>The priority order of mouse buttons is a policy choice enacted by the injector.
+This priority order is conveyed verbatim to UI clients via
+<a class='link' href='#fuchsia.ui.pointer.MouseDeviceInfo.buttons'>fuchsia.ui.pointer.MouseDeviceInfo.buttons</a>, so button priority is shared consistently
+between multiple UI clients. For example, to swap the left-side (0x1) and right-side (0x2)
+physical buttons from their traditional roles of primary and secondary mouse buttons, the
+injector can specify [0x2, 0x1, ... ] in this <a class='link' href='#buttons'>buttons</a> vector.</p>
+<p>Note that preserving the physical button ID is also a policy choice. If preserved, a
+discerning UI client can distinguish between the ground truth (which physical button was
+pressed) versus the desired interpretation (what priority does that physical button have, on
+the current system).</p>
 
 </td>
         </tr></table>
@@ -491,7 +501,7 @@ It is unique only to a specific pointer device.</p>
 ### Viewport  {#Viewport data-text="Viewport"}
 
 
-*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=129)*
+*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=141)*
 
 <p>A rectangular region that directs injected events into a target.</p>
 <p>The viewport relates a pointer's position across multiple independent
@@ -559,7 +569,7 @@ non-invertible matrix is rejected.</p>
 ## **UNIONS**
 
 ### Context [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Context data-text="Context"}
-*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=81)*
+*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=93)*
 
 <p>The region from which injection is attempted for injected events. As the
 context, it serves two purposes:
@@ -619,7 +629,7 @@ interpret the position and scale of pointer events dispatched to it.</p>
         </tr></table>
 
 ### Target [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Target data-text="Target"}
-*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=90)*
+*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/config.fidl;l=102)*
 
 <p>The region in which dispatch is attempted for injected events.
 The particular dispatch policy is specified in |Config|.</p>
