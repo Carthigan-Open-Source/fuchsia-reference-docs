@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Wlanmac {#Wlanmac}
-*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=280)*
+*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=281)*
 
 
 
@@ -410,7 +410,7 @@ Safe to call if the wlanmac is already stopped.</p>
         </tr></table>
 
 ## WlanmacIfc {#WlanmacIfc}
-*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=234)*
+*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=235)*
 
 
 
@@ -546,7 +546,7 @@ the completion state of the transmission itself.</p>
 ## **STRUCTS**
 
 ### WlanBcnConfig  {#WlanBcnConfig data-text="WlanBcnConfig"}
-*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=217)*
+*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=218)*
 
 <p>Includes the information about beacon template.</p>
 
@@ -588,7 +588,7 @@ which is the tag ID.</p>
 </table>
 
 ### WlanHwScanConfig  {#WlanHwScanConfig data-text="WlanHwScanConfig"}
-*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=197)*
+*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=198)*
 
 
 
@@ -633,7 +633,7 @@ which is the tag ID.</p>
 </table>
 
 ### WlanHwScanResult  {#WlanHwScanResult data-text="WlanHwScanResult"}
-*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=212)*
+*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=213)*
 
 
 
@@ -1095,7 +1095,7 @@ DDK assumes the number of attempts per packet will not exceed 255. (usually &lt;
 ### WlanHwScan [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanHwScan}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=207)*
+*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=208)*
 
 
 
@@ -1116,7 +1116,7 @@ Type: <code>uint8</code>
 ### WlanHwScanType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanHwScanType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=192)*
+*Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=193)*
 
 
 

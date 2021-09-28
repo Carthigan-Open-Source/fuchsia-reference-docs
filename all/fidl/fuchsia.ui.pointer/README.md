@@ -640,7 +640,7 @@ Required.</p>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
-            <td><p>Button identifiers issued by the device.</p>
+            <td><p>Button identifiers issued by the device, in priority order.</p>
 
 </td>
         </tr></table>
