@@ -603,7 +603,7 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
         </tr></table>
 
 ## StorageAdmin {#StorageAdmin}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=10)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=15)*
 
 
 
@@ -701,8 +701,40 @@ the storage if it hasn't been already.</p>
 
 
 
+### OpenComponentStorageById {#StorageAdmin.OpenComponentStorageById}
+
+<p>Opens the isolated directory for the given storage ID. The open request will provision
+the storage if it hasn't been already.</p>
+
+
+#### Request {#StorageAdmin.OpenComponentStorageById_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+        </tr><tr>
+            <td><code>object</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#StorageAdmin.OpenComponentStorageById_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#StorageAdmin_OpenComponentStorageById_Result'>StorageAdmin_OpenComponentStorageById_Result</a></code>
+            </td>
+        </tr></table>
+
 ## StorageIterator {#StorageIterator}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=38)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=50)*
 
 <p>An iterator protocol for returning a set of components using a storage capability. See
 |StorageAdmin.ListStorageInRealm| for more information.</p>
@@ -1210,7 +1242,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 &lt;EMPTY&gt;
 
 ### StorageAdmin_DeleteComponentStorage_Response  {#StorageAdmin_DeleteComponentStorage_Response data-text="StorageAdmin_DeleteComponentStorage_Response"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=33)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=45)*
 
 
 
@@ -1218,7 +1250,15 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 &lt;EMPTY&gt;
 
 ### StorageAdmin_ListStorageInRealm_Response  {#StorageAdmin_ListStorageInRealm_Response data-text="StorageAdmin_ListStorageInRealm_Response"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=27)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=32)*
+
+
+
+
+&lt;EMPTY&gt;
+
+### StorageAdmin_OpenComponentStorageById_Response  {#StorageAdmin_OpenComponentStorageById_Response data-text="StorageAdmin_OpenComponentStorageById_Response"}
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=39)*
 
 
 
@@ -4947,7 +4987,7 @@ number of nanoseconds since the system was powered on.</p>
         </tr></table>
 
 ### StorageAdmin_DeleteComponentStorage_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_DeleteComponentStorage_Result data-text="StorageAdmin_DeleteComponentStorage_Result"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=33)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=45)*
 
 
 
@@ -4969,7 +5009,7 @@ number of nanoseconds since the system was powered on.</p>
         </tr></table>
 
 ### StorageAdmin_ListStorageInRealm_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_ListStorageInRealm_Result data-text="StorageAdmin_ListStorageInRealm_Result"}
-*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=27)*
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=32)*
 
 
 
@@ -4982,6 +5022,28 @@ number of nanoseconds since the system was powered on.</p>
             <td>
 </td>
         </tr><tr id="StorageAdmin_ListStorageInRealm_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### StorageAdmin_OpenComponentStorageById_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StorageAdmin_OpenComponentStorageById_Result data-text="StorageAdmin_OpenComponentStorageById_Result"}
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=39)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StorageAdmin_OpenComponentStorageById_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#StorageAdmin_OpenComponentStorageById_Response'>StorageAdmin_OpenComponentStorageById_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="StorageAdmin_OpenComponentStorageById_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -5247,6 +5309,18 @@ This value is currently set arbitrarily.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of handles that can be passed to a created component.</p>
+
+</td>
+        </tr>
+    <tr id="MAX_STORAGE_ID_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=12">MAX_STORAGE_ID_LENGTH</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum length of a storage instance ID.
+A storage instance ID is a 128-bit UUID, which when encoded
+in hex notation is 32 characters long.</p>
 
 </td>
         </tr>
