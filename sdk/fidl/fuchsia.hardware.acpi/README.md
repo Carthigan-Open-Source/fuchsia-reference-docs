@@ -215,7 +215,7 @@ clearer.</p>
 &lt;EMPTY&gt;
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=274)*
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=286)*
 
 <p>Provides access to an ACPI device.</p>
 
@@ -436,7 +436,7 @@ Otherwise returns ZX_ERR_BAD_STATE.</p>
 </table>
 
 ### Device_EvaluateObject_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_EvaluateObject_Response data-text="Device_EvaluateObject_Response"}
-*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=312)*
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=324)*
 
 
 
@@ -454,7 +454,7 @@ Otherwise returns ZX_ERR_BAD_STATE.</p>
 </table>
 
 ### Device_GetBusId_Response  {#Device_GetBusId_Response data-text="Device_GetBusId_Response"}
-*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=277)*
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=289)*
 
 
 
@@ -472,7 +472,7 @@ Otherwise returns ZX_ERR_BAD_STATE.</p>
 </table>
 
 ### Device_GetMmio_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetMmio_Response data-text="Device_GetMmio_Response"}
-*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=298)*
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=310)*
 
 
 
@@ -490,7 +490,7 @@ Otherwise returns ZX_ERR_BAD_STATE.</p>
 </table>
 
 ### Device_GetPio_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetPio_Response data-text="Device_GetPio_Response"}
-*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=291)*
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=303)*
 
 
 
@@ -508,7 +508,7 @@ Otherwise returns ZX_ERR_BAD_STATE.</p>
 </table>
 
 ### Device_MapInterrupt_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_MapInterrupt_Response data-text="Device_MapInterrupt_Response"}
-*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=284)*
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=296)*
 
 
 
@@ -1368,7 +1368,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_EvaluateObject_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_EvaluateObject_Result data-text="Device_EvaluateObject_Result"}
-*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=312)*
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=324)*
 
 
 
@@ -1390,7 +1390,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_GetBusId_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_GetBusId_Result data-text="Device_GetBusId_Result"}
-*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=277)*
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=289)*
 
 
 
@@ -1412,7 +1412,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_GetMmio_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetMmio_Result data-text="Device_GetMmio_Result"}
-*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=298)*
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=310)*
 
 
 
@@ -1434,7 +1434,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_GetPio_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_GetPio_Result data-text="Device_GetPio_Result"}
-*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=291)*
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=303)*
 
 
 
@@ -1456,7 +1456,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_MapInterrupt_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_MapInterrupt_Result data-text="Device_MapInterrupt_Result"}
-*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=284)*
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=296)*
 
 
 
@@ -1478,10 +1478,9 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### EncodedObject [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EncodedObject data-text="EncodedObject"}
-*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=265)*
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=274)*
 
-<p>This type will eventually include resource types returned by passing
-EvaluteObjectMode.PARSE_RESOURCES to Device.EvaluteObject().</p>
+<p>Result of evaluating an object, returned by Device.EvaluateObject().</p>
 
 
 <table>
@@ -1490,7 +1489,16 @@ EvaluteObjectMode.PARSE_RESOURCES to Device.EvaluteObject().</p>
             <td>
                 <code><a class='link' href='#Object'>Object</a></code>
             </td>
+            <td><p>Always returned for EvaluateObjectMode.PLAIN_OBJECT.</p>
+
+</td>
+        </tr><tr id="EncodedObject.resources">
+            <td><code>resources</code></td>
             <td>
+                <code>vector&lt;<a class='link' href='#Resource'>Resource</a>&gt;</code>
+            </td>
+            <td><p>Always returned for EvaluateObjectMode.PARSE_RESOURCES.</p>
+
 </td>
         </tr></table>
 
@@ -1553,6 +1561,39 @@ fuchsia.hardware.acpi/Device.EvaluateMethod().</p>
 </td>
         </tr></table>
 
+### Resource [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Resource data-text="Resource"}
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=264)*
+
+<p>Represents a resource.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Resource.mmio">
+            <td><code>mmio</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a></code>
+            </td>
+            <td><p>A region of physical memory.</p>
+
+</td>
+        </tr><tr id="Resource.irq">
+            <td><code>irq</code></td>
+            <td>
+                <code>handle&lt;interrupt&gt;</code>
+            </td>
+            <td><p>An interrupt.</p>
+
+</td>
+        </tr><tr id="Resource.pio">
+            <td><code>pio</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+            <td><p>An I/O port.</p>
+
+</td>
+        </tr></table>
+
 
 
 
@@ -1570,7 +1611,7 @@ fuchsia.hardware.acpi/Device.EvaluateMethod().</p>
 </td>
         </tr>
     <tr id="MAX_METHOD_ARG">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=271">MAX_METHOD_ARG</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=283">MAX_METHOD_ARG</a></td>
             <td>
                     <code>7</code>
                 </td>
