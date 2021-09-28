@@ -315,6 +315,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.pty
   - title: fuchsia.hardware.pwm
     path: /reference/fidl/fuchsia.hardware.pwm
+  - title: fuchsia.hardware.radar
+    path: /reference/fidl/fuchsia.hardware.radar
   - title: fuchsia.hardware.ram.metrics
     path: /reference/fidl/fuchsia.hardware.ram.metrics
   - title: fuchsia.hardware.ramdisk
