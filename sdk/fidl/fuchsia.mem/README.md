@@ -11,14 +11,13 @@
 ## **STRUCTS**
 
 ### Buffer [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Buffer data-text="Buffer"}
-*Defined in [fuchsia.mem/buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mem/buffer.fidl;l=16)*
+*Defined in [fuchsia.mem/buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mem/buffer.fidl;l=17)*
 
 <p>A buffer for data whose size is not necessarily a multiple of the page
 size.</p>
-<p>VMO objects have a physical size that is always a multiple of the page
-size. As such, VMO alone cannot serve as a buffer for arbitrarly sized
-data. <code>fuchsia.mem.Buffer</code> is a standard struct that aggregate the VMO
-and its size.</p>
+<p>DEPRECATED: This type is superfluous and deprecated. Instead of using this type,
+use a zx.handle:VMO object and store the size of the contents in the ZX_PROP_VMO_CONTENT_SIZE
+property.</p>
 
 
 
@@ -102,7 +101,7 @@ physical size of the VMO.</p>
 ## **UNIONS**
 
 ### Data [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Data data-text="Data"}
-*Defined in [fuchsia.mem/buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mem/buffer.fidl;l=36)*
+*Defined in [fuchsia.mem/buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mem/buffer.fidl;l=37)*
 
 <p>Binary data that might be stored inline or in a VMO.</p>
 <p>Useful for performance-sensitive protocols that sometimes receive small
