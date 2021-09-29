@@ -102,36 +102,6 @@ read.</p>
 
 
 
-### GetInterrupt {#I2c.GetInterrupt}
-
-
-
-#### Request {#I2c.GetInterrupt_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#I2c.GetInterrupt_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>irq</code></td>
-            <td>
-                <code>handle&lt;interrupt&gt;</code>
-            </td>
-        </tr></table>
-
 ### GetMaxTransferSize {#I2c.GetMaxTransferSize}
 
 <p>Returns the maximum transfer size for read and write operations on the channel.</p>
