@@ -940,7 +940,8 @@ of data within <code>bits_per_slot</code> arranged in <code>frame_format</code>.
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>Which channels to use.</p>
+            <td><p>Sets which channels are active via a bitmask.
+The least significant bit corresponds to channel index 0.</p>
 
 </td>
             <td>No default</td>
@@ -1043,7 +1044,7 @@ For example, for I2S with 32 bits slots set to 32, for TDM usually set to 1.</p>
 </table>
 
 ### DaiSupportedFormats  {#DaiSupportedFormats data-text="DaiSupportedFormats"}
-*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=99)*
+*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=100)*
 
 <p>Formats supported by the DAI. Frames are made up of <code>number_of_channels</code> samples which have
 <code>bits_per_sample</code> bits of data within <code>bits_per_slot</code> bits arranged in <code>frame_formats</code>.
