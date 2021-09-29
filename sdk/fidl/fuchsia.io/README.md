@@ -1249,6 +1249,48 @@ should not return more than necessary.</li>
             </td>
         </tr></table>
 
+### GetBackingMemory {#File.GetBackingMemory}
+
+<p>Acquires a <a class='link' href='#zx.handle:VMO'>zx.handle:VMO</a> representing this file, if
+there is one, with the requested access rights.</p>
+<ul>
+<li>request <code>flags</code> a <a class='link' href='#VmoFlags'>VmoFlags</a> indicating the desired mode of access.</li>
+</ul>
+<ul>
+<li>response <code>vmo</code> the requested <a class='link' href='#zx.handle:VMO'>zx.handle:VMO</a>.</li>
+</ul>
+<ul>
+<li>error a <a class='link' href='#zx.status'>zx.status</a> value indicating the failure.</li>
+</ul>
+<p>This method requires the following rights:</p>
+<ul>
+<li><a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.READ'>VmoFlags.READ</a>.</li>
+<li><a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.WRITE'>VmoFlags.WRITE</a>.</li>
+<li><a class='link' href='#Rights.EXECUTE'>Rights.EXECUTE</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.EXECUTE'>VmoFlags.EXECUTE</a>.</li>
+</ul>
+
+
+#### Request {#File.GetBackingMemory_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#VmoFlags'>VmoFlags</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#File.GetBackingMemory_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#File_GetBackingMemory_Result'>File_GetBackingMemory_Result</a></code>
+            </td>
+        </tr></table>
+
 ### GetBuffer {#File.GetBuffer}
 
 <p>Acquires a buffer representing this file, if there is one, with the
@@ -1285,48 +1327,6 @@ requested access rights.</p>
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a>?</code>
-            </td>
-        </tr></table>
-
-### GetBuffer2 {#File.GetBuffer2}
-
-<p>Acquires a <a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a> representing this file, if
-there is one, with the requested access rights.</p>
-<ul>
-<li>request <code>flags</code> a <a class='link' href='#VmoFlags'>VmoFlags</a> indicating the desired mode of access.</li>
-</ul>
-<ul>
-<li>response <code>buffer</code> the requested <a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a>.</li>
-</ul>
-<ul>
-<li>error a <a class='link' href='#zx.status'>zx.status</a> value indicating the failure.</li>
-</ul>
-<p>This method requires the following rights:</p>
-<ul>
-<li><a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.READ'>VmoFlags.READ</a>.</li>
-<li><a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.WRITE'>VmoFlags.WRITE</a>.</li>
-<li><a class='link' href='#Rights.EXECUTE'>Rights.EXECUTE</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.EXECUTE'>VmoFlags.EXECUTE</a>.</li>
-</ul>
-
-
-#### Request {#File.GetBuffer2_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#VmoFlags'>VmoFlags</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response {#File.GetBuffer2_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#File_GetBuffer2_Result'>File_GetBuffer2_Result</a></code>
             </td>
         </tr></table>
 
@@ -2692,17 +2692,17 @@ connection that does not have the capability to read.</p>
         </tr>
 </table>
 
-### File_GetBuffer2_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File_GetBuffer2_Response data-text="File_GetBuffer2_Response"}
+### File_GetBackingMemory_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File_GetBackingMemory_Response data-text="File_GetBackingMemory_Response"}
 *Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=382)*
 
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_GetBuffer2_Response.buffer">
-            <td><code>buffer</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_GetBackingMemory_Response.vmo">
+            <td><code>vmo</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+                <code>handle&lt;vmo&gt;</code>
             </td>
             <td>
 </td>
@@ -3841,20 +3841,20 @@ node connection.</p>
 </td>
         </tr></table>
 
-### File_GetBuffer2_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File_GetBuffer2_Result data-text="File_GetBuffer2_Result"}
+### File_GetBackingMemory_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File_GetBackingMemory_Result data-text="File_GetBackingMemory_Result"}
 *Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=382)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_GetBuffer2_Result.response">
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_GetBackingMemory_Result.response">
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#File_GetBuffer2_Response'>File_GetBuffer2_Response</a></code>
+                <code><a class='link' href='#File_GetBackingMemory_Response'>File_GetBackingMemory_Response</a></code>
             </td>
             <td>
 </td>
-        </tr><tr id="File_GetBuffer2_Result.err">
+        </tr><tr id="File_GetBackingMemory_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
