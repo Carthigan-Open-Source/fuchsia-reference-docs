@@ -477,7 +477,7 @@ is sent over either the tx or rx FIFOs. Invalid descriptors include:
 the data FIFOs and it may send frames destined to the specified <code>port</code>.</p>
 <ul>
 <li>request <code>port</code> port to subscribe to.</li>
-<li>request <code>fx_frames</code> Frame types of interest on the port.</li>
+<li>request <code>rx_frames</code> Frame types of interest on the port.</li>
 </ul>
 <ul>
 <li>error <code>ZX_ERR_NOT_FOUND</code> if <code>port</code> is not valid.</li>
