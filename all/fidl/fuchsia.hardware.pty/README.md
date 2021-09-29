@@ -303,6 +303,48 @@ should not return more than necessary.</li>
             </td>
         </tr></table>
 
+### GetBackingMemory {#Device.GetBackingMemory}
+
+<p>Acquires a <a class='link' href='#zx.handle:VMO'>zx.handle:VMO</a> representing this file, if
+there is one, with the requested access rights.</p>
+<ul>
+<li>request <code>flags</code> a <a class='link' href='#VmoFlags'>VmoFlags</a> indicating the desired mode of access.</li>
+</ul>
+<ul>
+<li>response <code>vmo</code> the requested <a class='link' href='#zx.handle:VMO'>zx.handle:VMO</a>.</li>
+</ul>
+<ul>
+<li>error a <a class='link' href='#zx.status'>zx.status</a> value indicating the failure.</li>
+</ul>
+<p>This method requires the following rights:</p>
+<ul>
+<li><a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.READ'>VmoFlags.READ</a>.</li>
+<li><a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.WRITE'>VmoFlags.WRITE</a>.</li>
+<li><a class='link' href='#Rights.EXECUTE'>Rights.EXECUTE</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.EXECUTE'>VmoFlags.EXECUTE</a>.</li>
+</ul>
+
+
+#### Request {#Device.GetBackingMemory_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#VmoFlags'>VmoFlags</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Device.GetBackingMemory_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File_GetBackingMemory_Result'>File_GetBackingMemory_Result</a></code>
+            </td>
+        </tr></table>
+
 ### GetBuffer {#Device.GetBuffer}
 
 <p>Acquires a buffer representing this file, if there is one, with the
@@ -339,48 +381,6 @@ requested access rights.</p>
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a>?</code>
-            </td>
-        </tr></table>
-
-### GetBuffer2 {#Device.GetBuffer2}
-
-<p>Acquires a <a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a> representing this file, if
-there is one, with the requested access rights.</p>
-<ul>
-<li>request <code>flags</code> a <a class='link' href='#VmoFlags'>VmoFlags</a> indicating the desired mode of access.</li>
-</ul>
-<ul>
-<li>response <code>buffer</code> the requested <a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a>.</li>
-</ul>
-<ul>
-<li>error a <a class='link' href='#zx.status'>zx.status</a> value indicating the failure.</li>
-</ul>
-<p>This method requires the following rights:</p>
-<ul>
-<li><a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.READ'>VmoFlags.READ</a>.</li>
-<li><a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.WRITE'>VmoFlags.WRITE</a>.</li>
-<li><a class='link' href='#Rights.EXECUTE'>Rights.EXECUTE</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.EXECUTE'>VmoFlags.EXECUTE</a>.</li>
-</ul>
-
-
-#### Request {#Device.GetBuffer2_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#VmoFlags'>VmoFlags</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Device.GetBuffer2_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File_GetBuffer2_Result'>File_GetBuffer2_Result</a></code>
             </td>
         </tr></table>
 
