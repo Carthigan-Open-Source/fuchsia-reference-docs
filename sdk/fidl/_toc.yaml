@@ -29,6 +29,8 @@ toc:
     path: /reference/fidl/fuchsia.acpi.chromeos
   - title: fuchsia.appmgr
     path: /reference/fidl/fuchsia.appmgr
+  - title: fuchsia.audio.effects
+    path: /reference/fidl/fuchsia.audio.effects
   - title: fuchsia.auth.oldtokens
     path: /reference/fidl/fuchsia.auth.oldtokens
   - title: fuchsia.blobfs
@@ -485,6 +487,8 @@ toc:
     path: /reference/fidl/fuchsia.media.target
   - title: fuchsia.mediacodec
     path: /reference/fidl/fuchsia.mediacodec
+  - title: fuchsia.mediastreams
+    path: /reference/fidl/fuchsia.mediastreams
   - title: fuchsia.mem
     path: /reference/fidl/fuchsia.mem
   - title: fuchsia.memory

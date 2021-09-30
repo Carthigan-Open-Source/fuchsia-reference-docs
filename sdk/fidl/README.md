@@ -63,6 +63,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.audio.effects/index">fuchsia.audio.effects</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.auth.oldtokens/index">fuchsia.auth.oldtokens</a></td>
     <td></td>
 </tr>
@@ -992,6 +996,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.mediacodec/index">fuchsia.mediacodec</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.mediastreams/index">fuchsia.mediastreams</a></td>
     <td></td>
 </tr>
 <tr>
