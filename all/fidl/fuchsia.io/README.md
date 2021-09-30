@@ -615,48 +615,6 @@ directory contents by triggering name conflicts during file creation.</p>
             </td>
         </tr></table>
 
-### Rename {#Directory.Rename}
-
-<p>Renames an object named src to the name dst, in a directory represented by token.</p>
-<p><code>src/dst</code> must be resolved object names. Including &quot;/&quot; in any position
-other than the end of the string will return <code>ZX_ERR_INVALID_ARGS</code>.
-Returning &quot;/&quot; at the end of either string implies that it must be a
-directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
-<code>ZX_ERR_BAD_HANDLE</code>.</p>
-
-
-#### Request {#Directory.Rename_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>src</code></td>
-            <td>
-                <code>string[4096]</code>
-            </td>
-        </tr><tr>
-            <td><code>dst_parent_token</code></td>
-            <td>
-                <code>handle&lt;handle&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>dst</code></td>
-            <td>
-                <code>string[4096]</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Directory.Rename_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ### Rename2 {#Directory.Rename2}
 
 <p>Renames a node named <code>src</code> to the name <code>dst</code>, in a directory represented
@@ -2644,7 +2602,7 @@ the intent to update the corresponding attribute.</li>
 &lt;EMPTY&gt;
 
 ### Directory_Rename2_Response  {#Directory_Rename2_Response data-text="Directory_Rename2_Response"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=376)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=357)*
 
 
 
@@ -3798,7 +3756,7 @@ node connection.</p>
 ## **UNIONS**
 
 ### Directory_Rename2_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Rename2_Result data-text="Directory_Rename2_Result"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=376)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=357)*
 
 
 
