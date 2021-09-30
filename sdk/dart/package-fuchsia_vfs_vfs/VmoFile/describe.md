@@ -19,7 +19,6 @@ _override_
 
 
 
-<p>Describes this node. Returns null on error.</p>
 
 
 
@@ -28,16 +27,11 @@ _override_
 ```dart
 @override
 NodeInfo describe() {
-  if (_sharingMode == VmoSharingMode.shareDuplicate) {
-    final Vmo duplicatedVmo =
-        _vmo.duplicate(ZX.RIGHTS_BASIC | ZX.RIGHT_READ | ZX.RIGHT_MAP);
-
-    if (duplicatedVmo != null) {
-      return NodeInfo.withVmofile(Vmofile(
-          vmo: duplicatedVmo, offset: 0, length: _vmo.getSize().size));
-    }
+  var vmo = _getVmoForDescription();
+  if (vmo != null) {
+    return NodeInfo.withVmofile(
+        Vmofile(vmo: vmo, offset: 0, length: vmo.getSize().size));
   }
-
   return NodeInfo.withFile(FileObject(event: null));
 }
 ```

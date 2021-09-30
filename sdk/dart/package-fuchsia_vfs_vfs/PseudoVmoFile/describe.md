@@ -19,9 +19,6 @@ _override_
 
 
 
-<p>Describes this node and exposes a duplicate of the underlying Vmo.</p>
-<p>Returns null when vmoFn returns null or duplicate fails.</p>
-<p>The function calls the passed callback.</p>
 
 
 
@@ -30,15 +27,12 @@ _override_
 ```dart
 @override
 NodeInfo describe() {
-  final Vmo? originalVmo = _vmoFn!();
-  final Vmo? duplicatedVmo =
-      originalVmo?.duplicate(ZX.RIGHTS_BASIC | ZX.RIGHT_READ | ZX.RIGHT_MAP);
-  if (duplicatedVmo == null) {
-    return NodeInfo.withFile(FileObject(event: null));
+  var vmo = _getVmoForDescription();
+  if (vmo != null) {
+    return NodeInfo.withVmofile(
+        Vmofile(vmo: vmo, offset: 0, length: vmo.getSize().size));
   }
-
-  return NodeInfo.withVmofile(Vmofile(
-      vmo: duplicatedVmo, offset: 0, length: duplicatedVmo.getSize().size));
+  return NodeInfo.withFile(FileObject(event: null));
 }
 ```
 

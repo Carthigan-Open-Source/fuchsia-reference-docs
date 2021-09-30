@@ -2707,6 +2707,8 @@ toc:
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/connect.md
     - title: describe
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/describe.md
+    - title: describe2
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/describe2.md
     - title: inodeNumber
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/inodeNumber.md
     - title: type
@@ -2720,6 +2722,8 @@ toc:
     - heading: Methods
     - title: describe
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/describe.md
+    - title: describe2
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/describe2.md
   - title: Service
     path: /reference/dart/package-fuchsia_vfs_vfs/Service-class.md
     section:
@@ -2744,6 +2748,8 @@ toc:
     - heading: Methods
     - title: describe
       path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/describe.md
+    - title: describe2
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/describe2.md
   - title: Vnode
     path: /reference/dart/package-fuchsia_vfs_vfs/Vnode-class.md
     section:
