@@ -158,11 +158,108 @@ service provider will be used in serving filesystem requests from the TEE.</p>
 
 
 
+## **TABLES**
+
+### CustomThreadConfig  {#CustomThreadConfig data-text="CustomThreadConfig"}
+
+
+*Defined in [fuchsia.hardware.tee/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tee/metadata.fidl;l=12)*
+
+<p>Used to inform TEE driver about thread pool configuration</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="CustomThreadConfig.role">
+            <td>1</td>
+            <td><code>role</code></td>
+            <td>
+                <code>string[2048]</code>
+            </td>
+            <td><p>Role name for custom thread pool.</p>
+
+</td>
+        </tr><tr id="CustomThreadConfig.count">
+            <td>2</td>
+            <td><code>count</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Number of threads in the thread pool.</p>
+
+</td>
+        </tr><tr id="CustomThreadConfig.trusted_apps">
+            <td>3</td>
+            <td><code>trusted_apps</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.tee/'>fuchsia.tee</a>/<a class='link' href='../fuchsia.tee/#Uuid'>Uuid</a>&gt;[64]</code>
+            </td>
+            <td><p>List of TA UUIDs which should be assigned to this thread pool.</p>
+
+</td>
+        </tr></table>
+
+### TeeMetadata  {#TeeMetadata data-text="TeeMetadata"}
+
+
+*Defined in [fuchsia.hardware.tee/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tee/metadata.fidl;l=22)*
+
+<p>Passed to the TEE driver in metadata as DEVICE_METADATA_TEE_THREAD_CONFIG</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="TeeMetadata.default_thread_count">
+            <td>1</td>
+            <td><code>default_thread_count</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Number of threads in the default pool.</p>
+
+</td>
+        </tr><tr id="TeeMetadata.custom_threads">
+            <td>2</td>
+            <td><code>custom_threads</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#CustomThreadConfig'>CustomThreadConfig</a>&gt;[64]</code>
+            </td>
+            <td><p>List of custom pool configurations.</p>
+
+</td>
+        </tr></table>
 
 
 
 
 
+
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NUM_OF_THREAD_POOLS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tee/metadata.fidl;l=9">MAX_NUM_OF_THREAD_POOLS</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td>
+</td>
+        </tr>
+    <tr id="MAX_NUM_OF_TRUSTED_APPS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tee/metadata.fidl;l=8">MAX_NUM_OF_TRUSTED_APPS</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td>
+</td>
+        </tr>
+    
+</table>
 
 
 
