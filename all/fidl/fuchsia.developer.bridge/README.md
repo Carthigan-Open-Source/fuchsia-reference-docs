@@ -1116,7 +1116,7 @@ repository named <code>name</code>.</p>
         </tr></table>
 
 ## TargetCollection {#TargetCollection}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=109)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=117)*
 
 <p>A protocol defining a collection of Fuchsia targets. This is used to inspect
 and interact with fuchsia targets that the daemon has discovered.</p>
@@ -1227,7 +1227,7 @@ to interpret it as an IP.</p>
         </tr></table>
 
 ## TargetCollectionIterator {#TargetCollectionIterator}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=92)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=100)*
 
 
 
@@ -1250,7 +1250,7 @@ to interpret it as an IP.</p>
         </tr></table>
 
 ## TargetControl {#TargetControl}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=86)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=94)*
 
 
 
@@ -1280,7 +1280,7 @@ to interpret it as an IP.</p>
         </tr></table>
 
 ## TargetHandle {#TargetHandle}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=144)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=152)*
 
 <p>This is a handle to a target received from the target collection.
 Not to be confused with the <code>TargetControl</code> protocol. This is exclusively
@@ -1785,7 +1785,7 @@ file.</p>
 &lt;EMPTY&gt;
 
 ### TargetCollection_OpenTarget_Response  {#TargetCollection_OpenTarget_Response data-text="TargetCollection_OpenTarget_Response"}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=122)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=130)*
 
 
 
@@ -1793,7 +1793,7 @@ file.</p>
 &lt;EMPTY&gt;
 
 ### TargetControl_Reboot_Response  {#TargetControl_Reboot_Response data-text="TargetControl_Reboot_Response"}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=89)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=97)*
 
 
 
@@ -2062,10 +2062,37 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### FastbootInterface [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FastbootInterface}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=49)*
+
+<p>Interface fastboot is connected over.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FastbootInterface.USB">
+            <td><code>USB</code></td>
+            <td><code>0</code></td>
+            <td>
+</td>
+        </tr><tr id="FastbootInterface.UDP">
+            <td><code>UDP</code></td>
+            <td><code>1</code></td>
+            <td>
+</td>
+        </tr><tr id="FastbootInterface.TCP">
+            <td><code>TCP</code></td>
+            <td><code>2</code></td>
+            <td>
+</td>
+        </tr></table>
+
 ### OpenTargetError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OpenTargetError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=98)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=106)*
 
 
 
@@ -2293,7 +2320,7 @@ Type: <code>uint32</code>
 ### TargetRebootError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TargetRebootError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=68)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=76)*
 
 
 
@@ -2328,7 +2355,7 @@ target.</p>
 ### TargetRebootState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TargetRebootState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=79)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=87)*
 
 
 
@@ -2677,7 +2704,7 @@ to be EPHEMERAL.</p>
 ### Target  {#Target data-text="Target"}
 
 
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=48)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=55)*
 
 
 
@@ -2766,6 +2793,14 @@ to be EPHEMERAL.</p>
 device over SSH, and will include a port number if a custom SSH
 port number has been set.</p>
 
+</td>
+        </tr><tr id="Target.fastboot_interface">
+            <td>11</td>
+            <td><code>fastboot_interface</code></td>
+            <td>
+                <code><a class='link' href='#FastbootInterface'>FastbootInterface</a></code>
+            </td>
+            <td>
 </td>
         </tr></table>
 
@@ -3435,7 +3470,7 @@ for testing.</p>
         </tr></table>
 
 ### TargetCollection_OpenTarget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetCollection_OpenTarget_Result data-text="TargetCollection_OpenTarget_Result"}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=122)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=130)*
 
 
 
@@ -3457,7 +3492,7 @@ for testing.</p>
         </tr></table>
 
 ### TargetControl_Reboot_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetControl_Reboot_Result data-text="TargetControl_Reboot_Result"}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=89)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=97)*
 
 
 
