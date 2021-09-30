@@ -13,7 +13,7 @@
 - @override
 
 dynamic build
-({required dynamic webViewPlatformCallbacksHandler, dynamic context, dynamic creationParams, dynamic onWebViewPlatformCreated, Set? gestureRecognizers})
+({required dynamic context, required dynamic creationParams, required dynamic webViewPlatformCallbacksHandler, required dynamic javascriptChannelRegistry, dynamic onWebViewPlatformCreated, Set? gestureRecognizers})
 
 
 
@@ -27,15 +27,17 @@ dynamic build
 ```dart
 @override
 Widget build({
+  required BuildContext context,
+  required CreationParams creationParams,
   required WebViewPlatformCallbacksHandler webViewPlatformCallbacksHandler,
-  BuildContext? context,
-  CreationParams? creationParams,
+  required JavascriptChannelRegistry javascriptChannelRegistry,
   WebViewPlatformCreatedCallback? onWebViewPlatformCreated,
   Set<Factory<OneSequenceGestureRecognizer>>? gestureRecognizers,
 }) {
   return _EmbeddedWebview(
-    webViewPlatformCallbacksHandler: webViewPlatformCallbacksHandler,
     creationParams: creationParams,
+    webViewPlatformCallbacksHandler: webViewPlatformCallbacksHandler,
+    javascriptChannelRegistry: javascriptChannelRegistry,
     onWebViewPlatformCreated: onWebViewPlatformCreated,
     fuchsiaWebServices: fuchsiaWebServices,
   );
