@@ -60,7 +60,7 @@ _read-only, inherited_
 
 ## Methods
 
-##### [build](../package-fuchsia_webview_flutter_webview/FuchsiaWebView/build.md)({required dynamic webViewPlatformCallbacksHandler, dynamic context, dynamic creationParams, dynamic onWebViewPlatformCreated, Set? gestureRecognizers}) dynamic
+##### [build](../package-fuchsia_webview_flutter_webview/FuchsiaWebView/build.md)({required dynamic context, required dynamic creationParams, required dynamic webViewPlatformCallbacksHandler, required dynamic javascriptChannelRegistry, dynamic onWebViewPlatformCreated, Set? gestureRecognizers}) dynamic
 
 
 
