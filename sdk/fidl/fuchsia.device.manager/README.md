@@ -71,7 +71,7 @@ will immediatetly return.</p>
         </tr></table>
 
 ## Coordinator {#Coordinator}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=262)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=261)*
 
 <p>Interface for drivers in driver host to coordinate with the driver
 manager.</p>
@@ -178,6 +178,11 @@ On success, the returned <code>local_device_id</code> is the identifier assigned
             <td><code>client_remote</code></td>
             <td>
                 <code>handle&lt;channel&gt;?</code>
+            </td>
+        </tr><tr>
+            <td><code>outgoing_dir</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>?</code>
             </td>
         </tr></table>
 
@@ -768,44 +773,35 @@ ZX_ERR_ALREADY_BOUND.</p>
         </tr></table>
 
 ## DriverHostController {#DriverHostController}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=199)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=237)*
 
 <p>Protocol for controlling a driver host process from the driver manager</p>
 
 
-### CreateCompositeDevice {#DriverHostController.CreateCompositeDevice}
+### CreateDevice {#DriverHostController.CreateDevice}
 
-<p>Introduce a composite device that has the given name and properties.
-<code>fragments</code> will be a list of all of the composite's fragments,
-described using devhost local device ids.  The order of the fragments
-will match the original composite creation request.  The new device will
-communicate with devcoordinator via <code>rpc</code>.</p>
-<p><code>local_device_id</code> will be a unique value within the device's devhost, identifying
-the resulting composite device.</p>
+<p>Create a device in the driver host. |type| describes what type of device
+is set up, how it communicates with it's parent (if it has one).</p>
+<p><code>local_device_id</code> will be a unique value within the device's devhost</p>
 
 
-#### Request {#DriverHostController.CreateCompositeDevice_Request}
+#### Request {#DriverHostController.CreateDevice_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>coordinator_rpc</code></td>
+            <td><code>coordinator</code></td>
             <td>
                 <code><a class='link' href='#Coordinator'>Coordinator</a></code>
             </td>
         </tr><tr>
-            <td><code>device_controller_rpc</code></td>
+            <td><code>device_controller</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#DeviceController'>DeviceController</a>&gt;</code>
             </td>
         </tr><tr>
-            <td><code>fragments</code></td>
+            <td><code>type</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Fragment'>Fragment</a>&gt;[16]</code>
-            </td>
-        </tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[31]</code>
+                <code><a class='link' href='#DeviceType'>DeviceType</a></code>
             </td>
         </tr><tr>
             <td><code>local_device_id</code></td>
@@ -815,7 +811,7 @@ the resulting composite device.</p>
         </tr></table>
 
 
-#### Response {#DriverHostController.CreateCompositeDevice_Response}
+#### Response {#DriverHostController.CreateDevice_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -824,97 +820,6 @@ the resulting composite device.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
-
-### CreateDevice {#DriverHostController.CreateDevice}
-
-<p>Create a device in the devhost representing the shadowed half of device
-in another devhost.  This new device will communicate with the devcoordinator
-via <code>rpc</code>, and with its other half via <code>parent_proxy</code>.</p>
-<p>The new device will have the given driver responsible for running its half
-of the driver's cross-process protocol.  It's create() method will be invoked,
-giving it access to <code>parent_proxy</code> and <code>proxy_args</code>.</p>
-<p>parent_proxy, if present, will usually be a channel to the upper half of
-a shadowed device.  The one exception is when this method is used
-to create the Platform Bus, in which case it will be a channel to a
-fuchsia.boot.Items protocol.</p>
-<p><code>local_device_id</code> will be a unique value within the device's devhost</p>
-
-
-#### Request {#DriverHostController.CreateDevice_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>coordinator_rpc</code></td>
-            <td>
-                <code><a class='link' href='#Coordinator'>Coordinator</a></code>
-            </td>
-        </tr><tr>
-            <td><code>device_controller_rpc</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#DeviceController'>DeviceController</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>driver_path</code></td>
-            <td>
-                <code>string[1024]</code>
-            </td>
-        </tr><tr>
-            <td><code>driver</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>parent_proxy</code></td>
-            <td>
-                <code>handle&lt;handle&gt;?</code>
-            </td>
-        </tr><tr>
-            <td><code>proxy_args</code></td>
-            <td>
-                <code>string[1024]?</code>
-            </td>
-        </tr><tr>
-            <td><code>local_device_id</code></td>
-            <td>
-                <code><a class='link' href='#LocalDeviceId'>LocalDeviceId</a></code>
-            </td>
-        </tr></table>
-
-
-
-### CreateDeviceStub {#DriverHostController.CreateDeviceStub}
-
-<p>Create a device in the devhost that only implements the device protocol
-and claims to support the given <code>protocol_id</code>.  This device will communicate
-with the devcoordinator via <code>coordinator</code>. Implements DeviceController on device_controller_rpc</p>
-
-
-#### Request {#DriverHostController.CreateDeviceStub_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>coordinator_rpc</code></td>
-            <td>
-                <code><a class='link' href='#Coordinator'>Coordinator</a></code>
-            </td>
-        </tr><tr>
-            <td><code>device_controller_rpc</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#DeviceController'>DeviceController</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>protocol_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>local_device_id</code></td>
-            <td>
-                <code><a class='link' href='#LocalDeviceId'>LocalDeviceId</a></code>
-            </td>
-        </tr></table>
-
-
 
 ### Restart {#DriverHostController.Restart}
 
@@ -1012,6 +917,32 @@ Each time the api is called the termination state is updated and cached.</p>
             </td>
             <td><p>bitfield that encodes debugging information</p>
 
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### CompositeDevice  {#CompositeDevice data-text="CompositeDevice"}
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=213)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CompositeDevice.fragments">
+            <td><code>fragments</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Fragment'>Fragment</a>&gt;[16]</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="CompositeDevice.name">
+            <td><code>name</code></td>
+            <td>
+                <code>string[31]</code>
+            </td>
+            <td>
 </td>
             <td>No default</td>
         </tr>
@@ -1436,6 +1367,84 @@ Each time the api is called the termination state is updated and cached.</p>
         </tr>
 </table>
 
+### NewProxyDevice [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#NewProxyDevice data-text="NewProxyDevice"}
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=209)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NewProxyDevice.incoming_dir">
+            <td><code>incoming_dir</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ProxyDevice [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProxyDevice data-text="ProxyDevice"}
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=202)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProxyDevice.driver_path">
+            <td><code>driver_path</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="ProxyDevice.driver">
+            <td><code>driver</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="ProxyDevice.parent_proxy">
+            <td><code>parent_proxy</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="ProxyDevice.proxy_args">
+            <td><code>proxy_args</code></td>
+            <td>
+                <code>string[1024]?</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StubDevice  {#StubDevice data-text="StubDevice"}
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=198)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StubDevice.protocol_id">
+            <td><code>protocol_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### SystemStateTransition_SetTerminationSystemState_Response  {#SystemStateTransition_SetTerminationSystemState_Response data-text="SystemStateTransition_SetTerminationSystemState_Response"}
 *Defined in [fuchsia.device.manager/system-state-transition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/system-state-transition.fidl;l=23)*
 
@@ -1740,6 +1749,50 @@ Type: <code>uint32</code>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
             <td>
+</td>
+        </tr></table>
+
+### DeviceType [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceType data-text="DeviceType"}
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=218)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceType.stub">
+            <td><code>stub</code></td>
+            <td>
+                <code><a class='link' href='#StubDevice'>StubDevice</a></code>
+            </td>
+            <td><p>The device has no parent to communicate with and no driver to load.</p>
+
+</td>
+        </tr><tr id="DeviceType.proxy">
+            <td><code>proxy</code></td>
+            <td>
+                <code><a class='link' href='#ProxyDevice'>ProxyDevice</a></code>
+            </td>
+            <td><p>The device acts as a proxy for it's parent and talks to it via it's
+proxy channel.</p>
+
+</td>
+        </tr><tr id="DeviceType.new_proxy">
+            <td><code>new_proxy</code></td>
+            <td>
+                <code><a class='link' href='#NewProxyDevice'>NewProxyDevice</a></code>
+            </td>
+            <td><p>The parent device lives in another driver host, and provides a directory
+of protocols. This will replace ProxyDevice eventually.</p>
+
+</td>
+        </tr><tr id="DeviceType.composite">
+            <td><code>composite</code></td>
+            <td>
+                <code><a class='link' href='#CompositeDevice'>CompositeDevice</a></code>
+            </td>
+            <td><p>The device is a composite device with several parents, referred to as
+fragments. The device aggregates all parent devices together. The order of the
+fragments will match the original composite creation request.</p>
+
 </td>
         </tr></table>
 
