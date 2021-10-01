@@ -1047,7 +1047,7 @@ information about any connected clients.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>Time of the scan result relative to when the system was powered on.
-See https://fuchsia.dev/fuchsia-src/concepts/time/language_support?hl=en#monotonic_time</p>
+See https://fuchsia.dev/fuchsia-src/concepts/time/language_support#monotonic_time</p>
 
 </td>
         </tr></table>
