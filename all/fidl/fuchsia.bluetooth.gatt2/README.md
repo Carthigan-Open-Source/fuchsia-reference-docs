@@ -48,13 +48,16 @@ acknowledgement that the notification was received (for flow control).</li>
 
 ### ConnectToService {#Client.ConnectToService}
 
-<p>Connects the RemoteService with the given identifier.</p>
+<p>Connects the RemoteService with the given identifier. Only 1 connection
+per service is allowed.</p>
 <p><code>service</code> will be closed on error, with an epitaph that provides a
 reason.</p>
 <ul>
-<li>error Returns a <code>ZX_ERR_BAD_HANDLE</code> if <code>handle</code> is invalid.</li>
+<li>error Returns a <code>ZX_ERR_INVALID_ARGS</code> if <code>handle</code> is invalid.</li>
+<li>error Returns a <code>ZX_ERR_NOT_FOUND</code> if the service is not found.</li>
 <li>error Returns a <code>ZX_ERR_CONNECTION_RESET</code> if the service is removed.</li>
 <li>error Returns a <code>ZX_ERR_NOT_CONNECTED</code> if the peer disconnects.</li>
+<li>error Returns a <code>ZX_ERR_ALREADY_EXISTS</code> if the service is already connected.</li>
 </ul>
 
 
@@ -77,12 +80,17 @@ reason.</p>
 
 ### WatchServices {#Client.WatchServices}
 
-<p>Enumerates services found on the peer that this Client represents.
-Results can be restricted by specifying a list of UUIDs in <code>uuids</code>. On
-the initial request, a complete snapshot will be returned. Subsequent
-calls receive a response only when one or more services have been added,
-modified, or removed from the entries reported since the most recent
-call.</p>
+<p>Enumerates services found on the peer that this Client represents.</p>
+<p>Results can be filtered by specifying a list of UUIDs in <code>uuids</code>. This
+method follows the hanging get pattern. On the initial request, a
+complete snapshot will be returned. Subsequent calls with the same set
+of <code>uuids</code> receive a response only when one or more services have been
+added, modified, or removed from the entries reported since the most
+recent call. Calls with new values of <code>uuids</code> will reset the filter and
+receive a complete snapshot.</p>
+<p>Handles may be reused across services, so a handle may be in both
+<code>updated</code> and <code>removed</code>. For this reason, it is recommended to process
+removed services before updated services.</p>
 <p>To further interact with services, clients must obtain a RemoteService
 protocol by calling ConnectToService().</p>
 <ul>
@@ -93,7 +101,9 @@ returned.</li>
 <li>response <code>updated</code> the services that have been added or modified since
 WatchServices() was last called. The returned ServiceInfo tables will
 contain only basic information about each service and the
-<code>characteristics</code> and <code>includes</code> fields will be null.</li>
+<code>characteristics</code> and <code>includes</code> fields will be null. If a service has
+been added/modified and then removed since the last call, it will only
+be present in <code>removed</code>, not <code>updated</code>.</li>
 <li>response <code>removed</code> the handles of the services that have been removed
 since the last call to WatchServices().</li>
 </ul>
@@ -1068,6 +1078,7 @@ Default: true</p>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
             </td>
             <td><p>The UUID that identifies the type of this service.
+There may be multiple services with the same UUID.
 Always present for remote services. Required for local services.</p>
 
 </td>
@@ -1078,7 +1089,7 @@ Always present for remote services. Required for local services.</p>
                 <code>vector&lt;<a class='link' href='#Characteristic'>Characteristic</a>&gt;[32767]</code>
             </td>
             <td><p>The characteristics of this service.
-Always present for remote services. Required for local services.</p>
+Required for local services. Never present for remote services.</p>
 
 </td>
         </tr><tr id="ServiceInfo.includes">
@@ -1088,8 +1099,7 @@ Always present for remote services. Required for local services.</p>
                 <code>vector&lt;<a class='link' href='#Handle'>Handle</a>&gt;[65535]</code>
             </td>
             <td><p>Handles of other services that are included by this service.
-Only present for remote services if non-empty. Optional for local
-services.</p>
+Optional for local services. Never present for remote services.</p>
 
 </td>
         </tr></table>

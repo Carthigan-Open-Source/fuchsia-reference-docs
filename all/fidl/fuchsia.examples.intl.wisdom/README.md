@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## IntlWisdomServer {#IntlWisdomServer}
-*Defined in [fuchsia.examples.intl.wisdom/intl_wisdom.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/examples/intl/wisdom/fidl/intl_wisdom.fidl;l=11)*
+*Defined in [fuchsia.examples.intl.wisdom/intl_wisdom.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/intl/wisdom/fidl/intl_wisdom.fidl;l=11)*
 
 <p>Interface for a service that, given a <code>fuchsia.intl.Profile</code> and some basic parameters, can
 provide pithy strings of wisdom to demonstrate the use of <code>Profile</code>.</p>

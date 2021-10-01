@@ -22,7 +22,7 @@ will automatically dismiss the virtual keyboard.</p>
 <h1>Roles</h1>
 <p>This protocol will typically be:</p>
 <ul>
-<li>Implemented by platform components which control keyboard visbility.</li>
+<li>Implemented by platform components which control keyboard visibility.</li>
 <li>Consumed by application runtimes. For example, Flutter, Chromium.</li>
 </ul>
 <h1>Related protocols</h1>
@@ -172,7 +172,7 @@ focus to limit when a <code>Controller</code> can influence virtual keyboard
 configuration.</p>
 <p>Note that the <code>Controller</code> itself allows configuration of the virtual
 keyboard's presentation (visibility and layout), but does not pertain
-to text events. See the <code>Controler</code> documentation for details.</p>
+to text events. See the <code>Controller</code> documentation for details.</p>
 <h1>Roles</h1>
 <p>This protocol will typically be:</p>
 <ul>
@@ -189,7 +189,7 @@ For example, Root Presenter, or the Workstation Session.</li>
 referenced by <code>view_ref</code>.</p>
 <p>When <code>Controller.RequestShow()</code> is called, the <code>Controller</code>
 implementer will will attempt to provide a keyboard optimized
-for the entry of <code>text_type</code> (unless the type is overriden by a
+for the entry of <code>text_type</code> (unless the type is overridden by a
 call to <code>Controller.SetType()</code>).</p>
 <p>Implementers of <code>ControllerCreator</code> <em>should</em> use knowledge of
 the associated <code>View</code>'s focus state to apply access controls to
