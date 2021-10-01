@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## PublicationResponder {#PublicationResponder}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=279)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=285)*
 
 <p>Client-supplied publication responder interface.</p>
 
@@ -88,7 +88,7 @@ subtype collection is empty.</p>
         </tr></table>
 
 ## PublicationResponder2 {#PublicationResponder2}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=323)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=329)*
 
 <p>Client-supplied publication responder interface.</p>
 
@@ -565,7 +565,7 @@ unbound.</p>
 ## **STRUCTS**
 
 ### Publication  {#Publication data-text="Publication"}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=359)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=365)*
 
 <p>Describes an initial instance announcement or query response. In typical
 use, the default SRV priority, SRV weight and TTL values should be used. TTL
@@ -704,7 +704,7 @@ a conflicting instance.</p>
 ### PublicationCause [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PublicationCause}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=309)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=315)*
 
 <p>Describes the cause of a publication.</p>
 
@@ -837,12 +837,21 @@ Type: <code>uint32</code>
 <a href="https://tools.ietf.org/html/rfc6763">RFC6763</a> for details.</p>
 
 </td>
+        </tr><tr id="ServiceInstance.target">
+            <td>8</td>
+            <td><code>target</code></td>
+            <td>
+                <code><a class='link' href='#host_name'>host_name</a></code>
+            </td>
+            <td><p>The domain name of the target host.</p>
+
+</td>
         </tr></table>
 
 ### ServiceInstance2  {#ServiceInstance2 data-text="ServiceInstance2"}
 
 
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=253)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=256)*
 
 <p>Describes a service instance.</p>
 
@@ -913,6 +922,15 @@ Type: <code>uint32</code>
             </td>
             <td><p>The weight of the SRV resource record for this publication. See
 <a href="https://tools.ietf.org/html/rfc6763">RFC6763</a> for details.</p>
+
+</td>
+        </tr><tr id="ServiceInstance2.target">
+            <td>8</td>
+            <td><code>target</code></td>
+            <td>
+                <code><a class='link' href='#host_name'>host_name</a></code>
+            </td>
+            <td><p>The domain name of the target host.</p>
 
 </td>
         </tr></table>
@@ -999,7 +1017,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEFAULT_PTR_TTL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=386">DEFAULT_PTR_TTL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=392">DEFAULT_PTR_TTL</a></td>
             <td>
                     <code>120000000000</code>
                 </td>
@@ -1008,7 +1026,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="DEFAULT_SRV_PRIORITY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=384">DEFAULT_SRV_PRIORITY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=390">DEFAULT_SRV_PRIORITY</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -1017,7 +1035,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="DEFAULT_SRV_TTL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=387">DEFAULT_SRV_TTL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=393">DEFAULT_SRV_TTL</a></td>
             <td>
                     <code>120000000000</code>
                 </td>
@@ -1026,7 +1044,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="DEFAULT_SRV_WEIGHT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=385">DEFAULT_SRV_WEIGHT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=391">DEFAULT_SRV_WEIGHT</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -1035,7 +1053,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="DEFAULT_TXT_TTL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=388">DEFAULT_TXT_TTL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=394">DEFAULT_TXT_TTL</a></td>
             <td>
                     <code>4500000000000</code>
                 </td>
@@ -1044,7 +1062,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="MAX_SUBTYPES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=390">MAX_SUBTYPES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=396">MAX_SUBTYPES</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -1053,7 +1071,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="MAX_TEXT_STRINGS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=389">MAX_TEXT_STRINGS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=395">MAX_TEXT_STRINGS</a></td>
             <td>
                     <code>256</code>
                 </td>
