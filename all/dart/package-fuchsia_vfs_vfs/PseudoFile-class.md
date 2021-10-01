@@ -112,8 +112,16 @@ _override_
 
 
 
-Return the description of this file.
-This function may return null if describing the node fails. In that case, the connection should be closed.   
+   
+
+
+
+
+##### [describe2](../package-fuchsia_vfs_vfs/PseudoFile/describe2.md)(dynamic query) dynamic
+
+
+
+   
 
 
 

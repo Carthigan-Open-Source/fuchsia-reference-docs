@@ -84,7 +84,16 @@ _inherited_
 
 
 
-Describes this node and exposes a duplicate of the underlying Vmo. [...](../package-fuchsia_vfs_vfs/PseudoVmoFile/describe.md)  
+   
+_override_
+
+
+
+##### [describe2](../package-fuchsia_vfs_vfs/PseudoVmoFile/describe2.md)(dynamic query) dynamic
+
+
+
+   
 _override_
 
 

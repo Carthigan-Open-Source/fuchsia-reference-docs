@@ -84,7 +84,16 @@ _inherited_
 
 
 
-Describes this node. Returns null on error.   
+   
+_override_
+
+
+
+##### [describe2](../package-fuchsia_vfs_vfs/VmoFile/describe2.md)(dynamic query) dynamic
+
+
+
+   
 _override_
 
 
