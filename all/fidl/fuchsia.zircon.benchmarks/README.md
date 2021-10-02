@@ -22,16 +22,16 @@
 
 
 
-## RoundTripService {#RoundTripService}
-*Defined in [fuchsia.zircon.benchmarks/round_trip_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/microbenchmarks/round_trip_service.fidl;l=7)*
+## RoundTripper {#RoundTripper}
+*Defined in [fuchsia.zircon.benchmarks/round_tripper.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/microbenchmarks/round_tripper.fidl;l=7)*
 
 
 
-### RoundTripTest {#RoundTripService.RoundTripTest}
+### RoundTripTest {#RoundTripper.RoundTripTest}
 
 
 
-#### Request {#RoundTripService.RoundTripTest_Request}
+#### Request {#RoundTripper.RoundTripTest_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -42,7 +42,7 @@
         </tr></table>
 
 
-#### Response {#RoundTripService.RoundTripTest_Response}
+#### Response {#RoundTripper.RoundTripTest_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

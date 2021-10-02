@@ -8,16 +8,16 @@
 
 ## **PROTOCOLS**
 
-## FibonacciService {#FibonacciService}
-*Defined in [fuchsia.fibonacci/fibonacci_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/dart/fuchsia_modular/fidl/fibonacci_service.fidl;l=7)*
+## Fibonacci {#Fibonacci}
+*Defined in [fuchsia.fibonacci/fibonacci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/dart/fuchsia_modular/fidl/fibonacci.fidl;l=7)*
 
 
 
-### CalcFibonacci {#FibonacciService.CalcFibonacci}
+### Calculate {#Fibonacci.Calculate}
 
 
 
-#### Request {#FibonacciService.CalcFibonacci_Request}
+#### Request {#Fibonacci.Calculate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -28,7 +28,7 @@
         </tr></table>
 
 
-#### Response {#FibonacciService.CalcFibonacci_Response}
+#### Response {#Fibonacci.Calculate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

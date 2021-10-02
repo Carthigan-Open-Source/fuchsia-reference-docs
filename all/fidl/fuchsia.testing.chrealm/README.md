@@ -8,20 +8,20 @@
 
 ## **PROTOCOLS**
 
-## TestService {#TestService}
-*Defined in [fuchsia.testing.chrealm/test_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/tools/chrealm/integration_tests/fidl/fuchsia.testing.chrealm/test_service.fidl;l=8)*
+## Tester {#Tester}
+*Defined in [fuchsia.testing.chrealm/tester.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/tools/chrealm/integration_tests/fidl/fuchsia.testing.chrealm/tester.fidl;l=8)*
 
 
 
-### GetMessage {#TestService.GetMessage}
+### GetMessage {#Tester.GetMessage}
 
 
 
-#### Request {#TestService.GetMessage_Request}
+#### Request {#Tester.GetMessage_Request}
 &lt;EMPTY&gt;
 
 
-#### Response {#TestService.GetMessage_Response}
+#### Response {#Tester.GetMessage_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>

@@ -8,16 +8,16 @@
 
 ## **PROTOCOLS**
 
-## TerminateService {#TerminateService}
+## Terminator {#Terminator}
 *Defined in [test.peridot.lib.fidl.appclient/app_client_unittest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/app_client_unittest.fidl;l=9)*
 
 
 
-### Terminate {#TerminateService.Terminate}
+### Terminate {#Terminator.Terminate}
 
 
 
-#### Request {#TerminateService.Terminate_Request}
+#### Request {#Terminator.Terminate_Request}
 &lt;EMPTY&gt;
 
 
