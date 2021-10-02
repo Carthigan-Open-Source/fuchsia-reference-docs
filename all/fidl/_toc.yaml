@@ -1507,8 +1507,6 @@ toc:
     path: /reference/fidl/fuchsia.services.examples
   - title: fuchsia.session
     path: /reference/fidl/fuchsia.session
-  - title: fuchsia.session.examples
-    path: /reference/fidl/fuchsia.session.examples
   - title: fuchsia.session.scene
     path: /reference/fidl/fuchsia.session.scene
   - title: fuchsia.sessionmanager

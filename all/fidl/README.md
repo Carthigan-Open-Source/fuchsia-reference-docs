@@ -3055,10 +3055,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.session.examples/index">fuchsia.session.examples</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.session.scene/index">fuchsia.session.scene</a></td>
     <td></td>
 </tr>
