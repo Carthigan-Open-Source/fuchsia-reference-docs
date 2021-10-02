@@ -11,7 +11,7 @@
 ## **STRUCTS**
 
 ### WlanInfoBandInfo  {#WlanInfoBandInfo data-text="WlanInfoBandInfo"}
-*Defined in [ddk.hw.wlan.wlaninfo/wlaninfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.wlaninfo/wlaninfo.fidl;l=149)*
+*Defined in [ddk.hw.wlan.wlaninfo/wlaninfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.wlaninfo/wlaninfo.fidl;l=154)*
 
 <p>Information about a particular WLAN band. Capabilities are grouped by band, by
 de facto industry standard.</p>
@@ -85,7 +85,7 @@ IEEE Std 802.11-2016, 9.4.2.3). For example, 1 Mbit/s is represented as 0x02.</p
 </table>
 
 ### WlanInfoChannelList  {#WlanInfoChannelList data-text="WlanInfoChannelList"}
-*Defined in [ddk.hw.wlan.wlaninfo/wlaninfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.wlaninfo/wlaninfo.fidl;l=135)*
+*Defined in [ddk.hw.wlan.wlaninfo/wlaninfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.wlaninfo/wlaninfo.fidl;l=140)*
 
 <p>A list of channels in a band. Channels are numbered as in IEEE Std 802.11-2016,
 17.3.8.4.2, where each channel is defined as:</p>
@@ -127,7 +127,7 @@ n = 1-14</p>
 ### WlanInfoBand [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanInfoBand}
 Type: <code>uint32</code>
 
-*Defined in [ddk.hw.wlan.wlaninfo/wlaninfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.wlaninfo/wlaninfo.fidl;l=107)*
+*Defined in [ddk.hw.wlan.wlaninfo/wlaninfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.wlaninfo/wlaninfo.fidl;l=112)*
 
 <p>This is a simplified expression of channel starting frequencies. Expand this
 list as Fuchsia evolves.</p>
@@ -222,12 +222,17 @@ channel is safe to transmit before doing so).</p>
             <td><p>Driver supports management frame protection and IGTK installation.</p>
 
 </td>
+        </tr><tr id="WlanInfoDriverFeature.SEPARATE_DATA_PLANE">
+            <td><code>SEPARATE_DATA_PLANE</code></td>
+            <td><code>512</code></td>
+            <td>
+</td>
         </tr></table>
 
 ### WlanInfoHardwareCapability [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#WlanInfoHardwareCapability}
 Type: <code>uint32</code>
 
-*Defined in [ddk.hw.wlan.wlaninfo/wlaninfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.wlaninfo/wlaninfo.fidl;l=82)*
+*Defined in [ddk.hw.wlan.wlaninfo/wlaninfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.wlaninfo/wlaninfo.fidl;l=87)*
 
 <p>IEEE Std 802.11-206 Section 9.4.1.4 Capability Information Field</p>
 
@@ -359,7 +364,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="WLAN_INFO_BAND_2GHZ">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.wlaninfo/wlaninfo.fidl;l=118">WLAN_INFO_BAND_2GHZ</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.wlaninfo/wlaninfo.fidl;l=123">WLAN_INFO_BAND_2GHZ</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -368,7 +373,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="WLAN_INFO_BAND_5GHZ">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.wlaninfo/wlaninfo.fidl;l=119">WLAN_INFO_BAND_5GHZ</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.wlaninfo/wlaninfo.fidl;l=124">WLAN_INFO_BAND_5GHZ</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -377,7 +382,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="WLAN_INFO_BAND_INFO_MAX_RATES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.wlaninfo/wlaninfo.fidl;l=145">WLAN_INFO_BAND_INFO_MAX_RATES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.wlaninfo/wlaninfo.fidl;l=150">WLAN_INFO_BAND_INFO_MAX_RATES</a></td>
             <td>
                     <code>12</code>
                 </td>
@@ -387,7 +392,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="WLAN_INFO_CHANNEL_LIST_MAX_CHANNELS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.wlaninfo/wlaninfo.fidl;l=122">WLAN_INFO_CHANNEL_LIST_MAX_CHANNELS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.wlaninfo/wlaninfo.fidl;l=127">WLAN_INFO_CHANNEL_LIST_MAX_CHANNELS</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -397,7 +402,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="WLAN_INFO_MAX_BANDS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.wlaninfo/wlaninfo.fidl;l=171">WLAN_INFO_MAX_BANDS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/ddk.hw.wlan.wlaninfo/wlaninfo.fidl;l=176">WLAN_INFO_MAX_BANDS</a></td>
             <td>
                     <code>2</code>
                 </td>
