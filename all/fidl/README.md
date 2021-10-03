@@ -2863,10 +2863,6 @@
  translation between IP addresses and MAC addresses.</td>
 </tr>
 <tr>
-    <td><a href="fuchsia.net.oldhttp/index">fuchsia.net.oldhttp</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.net.routes/index">fuchsia.net.routes</a></td>
     <td></td>
 </tr>
