@@ -3,7 +3,7 @@
 configure jiri to manage a specific petal
 
 ```none
-usage: fx set-petal none|fuchsia|topaz
+usage: fx set-petal none|fuchsia
 
 "none" configures jiri to fetch all repos at the global integration version,
 and is the recommended default.

@@ -105,8 +105,7 @@ optional arguments:
                         provided delimited by commas or the --with-host
                         argument can be provided multiple times.
   --cargo-toml-gen      Enable generation of Cargo.toml files
-  --dev                 Always recompile fx-set from source. Ignored unless
-                        the legacy_set feature is disabled.
+  --dev                 Always recompile fx-set from source.
 
 Example:
 

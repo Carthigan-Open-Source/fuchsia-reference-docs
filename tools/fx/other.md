@@ -22,6 +22,7 @@ Command | Description
 [vendor](cmd/vendor.md) | forward commands to vendor/\*/scripts/devshell
 [arm-esr](cmd/arm-esr.md) | decode ARM Exception Syndrome Register values
 [bisect-rustc](cmd/bisect-rustc.md) | 
+[clippy](cmd/clippy.md) | Runs a Rust helper script inside the fx environment
 [component-surveyor](cmd/component-surveyor.md) | produce a dump of v1 components in CSV form.
 [exec-host-tests](cmd/exec-host-tests.md) | 
 [extract-zbi](cmd/extract-zbi.md) | 
@@ -45,4 +46,5 @@ Command | Description
 [test-stats](cmd/test-stats.md) | Query and calculate test stats.
 [test-stats.py](cmd/test-stats.py.md) | Query and calculate test stats.
 [wipe-partition-tables](cmd/wipe-partition-tables.md) | run bootserver for wiping partition tables
+[zbi_json_to_d3js.py](cmd/zbi_json_to_d3js.py.md) | 
 [zedmon](cmd/zedmon.md) | run zedmon client

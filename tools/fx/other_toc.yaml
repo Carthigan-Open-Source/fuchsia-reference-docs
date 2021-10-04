@@ -39,6 +39,8 @@ toc:
   path: /reference/tools/fx/cmd/arm-esr.md
 - title: "bisect-rustc"
   path: /reference/tools/fx/cmd/bisect-rustc.md
+- title: "clippy"
+  path: /reference/tools/fx/cmd/clippy.md
 - title: "component-surveyor"
   path: /reference/tools/fx/cmd/component-surveyor.md
 - title: "exec-host-tests"
@@ -85,5 +87,7 @@ toc:
   path: /reference/tools/fx/cmd/test-stats.py.md
 - title: "wipe-partition-tables"
   path: /reference/tools/fx/cmd/wipe-partition-tables.md
+- title: "zbi_json_to_d3js.py"
+  path: /reference/tools/fx/cmd/zbi_json_to_d3js.py.md
 - title: "zedmon"
   path: /reference/tools/fx/cmd/zedmon.md

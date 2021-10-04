@@ -18,6 +18,7 @@ Command | Category | Description
 ------- | -------- | -----------
 [add-update-source](cmd/add-update-source.md) | [Software delivery](software_delivery) | register dev host as target's update source
 [args](cmd/args.md) | [Build](build) | manually edit args.gn for the current build directory
+[bootfs-size-report](cmd/bootfs-size-report.md) | [Run, inspect and debug](run_inspect_and_debug) | produce an uncompressed size report from a ZBI
 [build](cmd/build.md) | [Build](build) | Run Ninja to build Fuchsia
 [build-push](cmd/build-push.md) | [Software delivery](software_delivery) | DEPRECATED! build Fuchsia and push to device
 [cipd](cmd/cipd.md) | [Source tree](source_tree) | run the cipd command line tool
@@ -70,6 +71,7 @@ Command | Category | Description
 [netboot](cmd/netboot.md) | [Software delivery](software_delivery) | run bootserver for netbooting
 [netboot-remote](cmd/netboot-remote.md) | [Other](other) | Remotely build, fetch and netboot
 [netls](cmd/netls.md) | [Device discovery](device_discovery) | list running fuchsia systems on the local network
+[new-sync-to](cmd/new-sync-to.md) | [Source tree](source_tree) | [EXPERIMENTAL] Sync the local Fuchsia source tree to a given state
 [ninja](cmd/ninja.md) | [Build](build) | directly run the build system. Don't use for regular workflows.
 [ninjatrace2json](cmd/ninjatrace2json.md) | [Build](build) | Collect Ninja trace information for analysis in chrome://tracing
 [node-names](cmd/node-names.md) | [Device management](device_management) | find other names for the same node
@@ -133,6 +135,8 @@ Command | Category | Description
 [check-deps](cmd/check-deps.md) | [Build](build) | checks dependency graph in areas
 [check-licenses](cmd/check-licenses.md) | [Documentation](documentation) | analyze the license state of a given package or directory
 [clang-tidy](cmd/clang-tidy.md) | [Source tree](source_tree) | runs clang-tidy on specified files
+[clippy](cmd/clippy.md) | [Other](other) | Runs a Rust helper script inside the fx environment
+[clippy](cmd/clippy.md) | [Diagnostic](diagnostic) | 
 [codesize](cmd/codesize.md) | [Run, inspect and debug](run_inspect_and_debug) | Code size attribution on binaries from the system image
 [compdb](cmd/compdb.md) | [Build](build) | DEPRECATED
 [component-graph](cmd/component-graph.md) | [Run, inspect and debug](run_inspect_and_debug) | start component graph server to map component topology
@@ -157,9 +161,11 @@ Command | Category | Description
 [fuzz](cmd/fuzz.md) | [Run, inspect and debug](run_inspect_and_debug) | run a fuzz test on target a device
 [gc](cmd/gc.md) | [Software delivery](software_delivery) | garbage collect packages on the target (reboots!)
 [gce](cmd/gce.md) | [Other](other) | Google Compute Engine commands
+[gdb](cmd/gdb.md) | [Run, inspect and debug](run_inspect_and_debug) | Run GDB, the GNU DeBugger.
 [gen-cargo](cmd/gen-cargo.md) | [Other](other) | Runs a Rust helper script inside the fx environment
 [gen-cargo](cmd/gen-cargo.md) | [Source tree](source_tree) | generate symlinks to Rust Cargo.toml output files
 [gerrit-submit](cmd/gerrit-submit.md) | [Code submission and review](code_submission_and_review) | Submits chains of CLs to Gerrit
+[gnu](cmd/gnu.md) | [Run, inspect and debug](run_inspect_and_debug) | Provides a shortcut to the prebuilt GNU diagnostic tools
 [goma](cmd/goma.md) | [Build](build) | manage Goma distributed compilation client
 [grep](cmd/grep.md) | [Source tree](source_tree) | print lines in the Fuchsia and Zircon sources matching the given pattern
 [init-partition-tables](cmd/init-partition-tables.md) | [Other](other) | run bootserver for initializing partition tables
@@ -208,4 +214,5 @@ Command | Category | Description
 [update-rust-3p-owners](cmd/update-rust-3p-owners.md) | [Source tree](source_tree) | updates OWNERS files for Rust third\_party dependencies
 [update-rustc-third-party](cmd/update-rustc-third-party.md) | [Source tree](source_tree) | updates rustc\_library and rustc\_binary third\_party dependencies
 [wipe-partition-tables](cmd/wipe-partition-tables.md) | [Other](other) | run bootserver for wiping partition tables
+[zbi_json_to_d3js.py](cmd/zbi_json_to_d3js.py.md) | [Other](other) | 
 [zedmon](cmd/zedmon.md) | [Other](other) | run zedmon client

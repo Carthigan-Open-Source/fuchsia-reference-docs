@@ -2,6 +2,7 @@
 
 Command | Description
 ------- | -----------
+[bootfs-size-report](cmd/bootfs-size-report.md) | produce an uncompressed size report from a ZBI
 [emu](cmd/emu.md) | start fuchsia in an emulator
 [fdt](cmd/fdt.md) | run fuchsia devtools
 [host-tool](cmd/host-tool.md) | run a host tool produced by the build
@@ -32,6 +33,8 @@ Command | Description
 [fidlcat](cmd/fidlcat.md) | run fidlcat on given target.
 [flutter-attach](cmd/flutter-attach.md) | attach to a running flutter module to enable hot reload and debugging
 [fuzz](cmd/fuzz.md) | run a fuzz test on target a device
+[gdb](cmd/gdb.md) | Run GDB, the GNU DeBugger.
+[gnu](cmd/gnu.md) | Provides a shortcut to the prebuilt GNU diagnostic tools
 [overnet](cmd/overnet.md) | start an overnet host-pipe to target device
 [run-dart-action](cmd/run-dart-action.md) | Run Dart actions (analysis, test, target-test)
 [run-e2e-tests](cmd/run-e2e-tests.md) | run e2e tests
