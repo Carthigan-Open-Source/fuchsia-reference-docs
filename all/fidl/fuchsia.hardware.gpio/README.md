@@ -306,6 +306,34 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
             </td>
         </tr></table>
 
+### GetInterrupt {#Gpio.GetInterrupt}
+
+<p>Gets an interrupt object pertaining to a particular GPIO pin. <code>flags</code>
+is passed as the <code>options</code> parameter when
+<a href="https://fuchsia.dev/fuchsia-src/reference/syscalls/interrupt_create">creating the interrupt</a>.</p>
+
+
+#### Request {#Gpio.GetInterrupt_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Gpio.GetInterrupt_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Gpio_GetInterrupt_Result'>Gpio_GetInterrupt_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Read {#Gpio.Read}
 
 <p>Reads the current value of a GPIO (0 or 1).</p>
@@ -322,6 +350,25 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Gpio_Read_Result'>Gpio_Read_Result</a></code>
+            </td>
+        </tr></table>
+
+### ReleaseInterrupt {#Gpio.ReleaseInterrupt}
+
+<p>Release the interrupt.</p>
+
+
+#### Request {#Gpio.ReleaseInterrupt_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Gpio.ReleaseInterrupt_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Gpio_ReleaseInterrupt_Result'>Gpio_ReleaseInterrupt_Result</a></code>
             </td>
         </tr></table>
 
@@ -399,6 +446,24 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 
 &lt;EMPTY&gt;
 
+### Gpio_GetInterrupt_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Gpio_GetInterrupt_Response data-text="Gpio_GetInterrupt_Response"}
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=51)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Gpio_GetInterrupt_Response.irq">
+            <td><code>irq</code></td>
+            <td>
+                <code>handle&lt;interrupt&gt;</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Gpio_Read_Response  {#Gpio_Read_Response data-text="Gpio_Read_Response"}
 *Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=28)*
 
@@ -416,6 +481,14 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
             <td>No default</td>
         </tr>
 </table>
+
+### Gpio_ReleaseInterrupt_Response  {#Gpio_ReleaseInterrupt_Response data-text="Gpio_ReleaseInterrupt_Response"}
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=56)*
+
+
+
+
+&lt;EMPTY&gt;
 
 ### Gpio_SetDriveStrength_Response  {#Gpio_SetDriveStrength_Response data-text="Gpio_SetDriveStrength_Response"}
 *Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=42)*
@@ -551,6 +624,28 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### Gpio_GetInterrupt_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Gpio_GetInterrupt_Result data-text="Gpio_GetInterrupt_Result"}
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=51)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Gpio_GetInterrupt_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Gpio_GetInterrupt_Response'>Gpio_GetInterrupt_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Gpio_GetInterrupt_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### Gpio_Read_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Gpio_Read_Result data-text="Gpio_Read_Result"}
 *Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=28)*
 
@@ -565,6 +660,28 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Gpio_Read_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### Gpio_ReleaseInterrupt_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Gpio_ReleaseInterrupt_Result data-text="Gpio_ReleaseInterrupt_Result"}
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=56)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Gpio_ReleaseInterrupt_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Gpio_ReleaseInterrupt_Response'>Gpio_ReleaseInterrupt_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Gpio_ReleaseInterrupt_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

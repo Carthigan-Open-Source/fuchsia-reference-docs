@@ -53,7 +53,7 @@
 
 
 ## Realm {#Realm}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=26)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=30)*
 
 <p>This protocol is for the DriverTestRealm. It is an integration test
 framework for drivers.</p>
@@ -93,7 +93,7 @@ Calling <code>Start</code> while the realm is already started will return ZX_ERR
 ## **STRUCTS**
 
 ### Realm_Start_Response  {#Realm_Start_Response data-text="Realm_Start_Response"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=33)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=37)*
 
 
 
@@ -177,6 +177,16 @@ NOTE: The test parent driver is not included by default. This must
 be included in your package to work correctly.</p>
 
 </td>
+        </tr><tr id="RealmArgs.use_driver_framework_v2">
+            <td>3</td>
+            <td><code>use_driver_framework_v2</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If this is true, then DriverManager will load DFv2 drivers.
+Default: false</p>
+
+</td>
         </tr></table>
 
 
@@ -184,7 +194,7 @@ be included in your package to work correctly.</p>
 ## **UNIONS**
 
 ### Realm_Start_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_Start_Result data-text="Realm_Start_Result"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=33)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=37)*
 
 
 
