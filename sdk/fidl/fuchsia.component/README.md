@@ -25,7 +25,7 @@ by the framework.</p>
 
 
 ## ChildIterator {#ChildIterator}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=148)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=149)*
 
 <p>A protocol to iterate over the list of children in a realm.</p>
 
@@ -47,12 +47,12 @@ no more children.</p>
     <tr>
             <td><code>children</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ChildRef'>ChildRef</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#ChildRef'>ChildRef</a>&gt;[128]</code>
             </td>
         </tr></table>
 
 ## Realm {#Realm}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=32)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=33)*
 
 <p>A protocol used by a component instance to manage its own realm, such as for
 binding to its children.</p>
@@ -88,12 +88,12 @@ in a <code>SingleRun</code> collection.</li>
     <tr>
             <td><code>collection</code></td>
             <td>
-                <code><a class='link' href='#CollectionRef'>CollectionRef</a></code>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#CollectionRef'>CollectionRef</a></code>
             </td>
         </tr><tr>
             <td><code>decl</code></td>
             <td>
-                <code><a class='link' href='#ChildDecl'>ChildDecl</a></code>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Child'>Child</a></code>
             </td>
         </tr><tr>
             <td><code>args</code></td>
@@ -135,7 +135,7 @@ to a dynamic instance.</li>
     <tr>
             <td><code>child</code></td>
             <td>
-                <code><a class='link' href='#ChildRef'>ChildRef</a></code>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#ChildRef'>ChildRef</a></code>
             </td>
         </tr></table>
 
@@ -173,7 +173,7 @@ return <code>ACCESS_DENIED</code> or component manager may close <code>iter</cod
     <tr>
             <td><code>collection</code></td>
             <td>
-                <code><a class='link' href='#CollectionRef'>CollectionRef</a></code>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#CollectionRef'>CollectionRef</a></code>
             </td>
         </tr><tr>
             <td><code>iter</code></td>
@@ -218,7 +218,7 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
     <tr>
             <td><code>child</code></td>
             <td>
-                <code><a class='link' href='#ChildRef'>ChildRef</a></code>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#ChildRef'>ChildRef</a></code>
             </td>
         </tr><tr>
             <td><code>exposed_dir</code></td>
@@ -242,106 +242,8 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
 
 ## **STRUCTS**
 
-### CapabilityRef  {#CapabilityRef data-text="CapabilityRef"}
-*Defined in [fuchsia.component/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/relative_refs.fidl;l=48)*
-
-<p>A reference to a capability declared in this component.</p>
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CapabilityRef.name">
-            <td><code>name</code></td>
-            <td>
-                <code>string[100]</code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ChildRef  {#ChildRef data-text="ChildRef"}
-*Defined in [fuchsia.component/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/relative_refs.fidl;l=28)*
-
-<p>A reference to one of the component's child instances.</p>
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChildRef.name">
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>The name assigned to the child by its parent. If <code>collection</code> is set,
-<code>name</code> is scoped to <code>collection</code> and the child is a dynamic instance.
-Required.</p>
-
-</td>
-            <td>No default</td>
-        </tr><tr id="ChildRef.collection">
-            <td><code>collection</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>The collection <code>name</code> belongs to. If omitted, <code>name</code> references a static
-instance. This field must be omitted if the <code>ChildRef</code> is being used in
-a component declaration. Optional.</p>
-
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### CollectionRef  {#CollectionRef data-text="CollectionRef"}
-*Defined in [fuchsia.component/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/relative_refs.fidl;l=40)*
-
-<p>A reference to one of the component's collections.</p>
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CollectionRef.name">
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### DebugRef  {#DebugRef data-text="DebugRef"}
-*Defined in [fuchsia.component/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/relative_refs.fidl;l=25)*
-
-<p>A reference to the environment's debug capabilities.</p>
-
-
-
-&lt;EMPTY&gt;
-
-### FrameworkRef  {#FrameworkRef data-text="FrameworkRef"}
-*Defined in [fuchsia.component/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/relative_refs.fidl;l=45)*
-
-<p>A reference to the component framework itself.</p>
-
-
-
-&lt;EMPTY&gt;
-
-### ParentRef  {#ParentRef data-text="ParentRef"}
-*Defined in [fuchsia.component/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/relative_refs.fidl;l=19)*
-
-<p>A reference to a component's parent instance.</p>
-
-
-
-&lt;EMPTY&gt;
-
 ### Realm_CreateChild_Response  {#Realm_CreateChild_Response data-text="Realm_CreateChild_Response"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=72)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=73)*
 
 
 
@@ -349,7 +251,7 @@ a component declaration. Optional.</p>
 &lt;EMPTY&gt;
 
 ### Realm_DestroyChild_Response  {#Realm_DestroyChild_Response data-text="Realm_DestroyChild_Response"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=87)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=88)*
 
 
 
@@ -357,7 +259,7 @@ a component declaration. Optional.</p>
 &lt;EMPTY&gt;
 
 ### Realm_ListChildren_Response  {#Realm_ListChildren_Response data-text="Realm_ListChildren_Response"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=105)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=106)*
 
 
 
@@ -365,17 +267,8 @@ a component declaration. Optional.</p>
 &lt;EMPTY&gt;
 
 ### Realm_OpenExposedDir_Response  {#Realm_OpenExposedDir_Response data-text="Realm_OpenExposedDir_Response"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=51)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=52)*
 
-
-
-
-&lt;EMPTY&gt;
-
-### SelfRef  {#SelfRef data-text="SelfRef"}
-*Defined in [fuchsia.component/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/relative_refs.fidl;l=22)*
-
-<p>A reference to the component itself.</p>
 
 
 
@@ -384,101 +277,6 @@ a component declaration. Optional.</p>
 
 
 ## **ENUMS**
-
-### AllowedOffers [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AllowedOffers}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.component/collection_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/collection_decl.fidl;l=43)*
-
-<p>The kinds of offers that can target the children in a collection.</p>
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AllowedOffers.STATIC_ONLY">
-            <td><code>STATIC_ONLY</code></td>
-            <td><code>1</code></td>
-            <td><p>Only static offers may target components in the collection. &quot;Static
-offers&quot; are the offers in the <code>ComponentDecl</code> that target the collection
-itself.</p>
-<p>This is the default behavior.</p>
-
-</td>
-        </tr><tr id="AllowedOffers.STATIC_AND_DYNAMIC">
-            <td><code>STATIC_AND_DYNAMIC</code></td>
-            <td><code>2</code></td>
-            <td><p>Both static offers and dynamic offers may target components in the
-collection. &quot;Static offers&quot; are the offers in the <code>ComponentDecl</code> that
-target the collection itself. &quot;Dynamic offers&quot; are additional offers
-that are passed to <code>CreateChild</code> at runtime.</p>
-
-</td>
-        </tr></table>
-
-### DependencyType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DependencyType}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.component/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/offer_decl.fidl;l=23)*
-
-<p>Describes the type of dependency implied by the capability.</p>
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DependencyType.STRONG">
-            <td><code>STRONG</code></td>
-            <td><code>1</code></td>
-            <td><p>A strong dependency which may be required by components that use it.</p>
-
-</td>
-        </tr><tr id="DependencyType.WEAK">
-            <td><code>WEAK</code></td>
-            <td><code>2</code></td>
-            <td><p>A weak dependency which is allowed to form a cycle. Components that use
-a weak dependency must support the dependency being unavailable at
-arbitrary times.</p>
-
-</td>
-        </tr><tr id="DependencyType.WEAK_FOR_MIGRATION">
-            <td><code>WEAK_FOR_MIGRATION</code></td>
-            <td><code>3</code></td>
-            <td><p>A weak dependency specifically used to mark cyclic dependencies from
-migrated v1 components.</p>
-
-</td>
-        </tr></table>
-
-### Durability [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Durability}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.component/collection_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/collection_decl.fidl;l=31)*
-
-<p>The durability of component instances created in a collection.</p>
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Durability.PERSISTENT">
-            <td><code>PERSISTENT</code></td>
-            <td><code>1</code></td>
-            <td><p>An instance exists until either it or its parent is destroyed.</p>
-
-</td>
-        </tr><tr id="Durability.TRANSIENT">
-            <td><code>TRANSIENT</code></td>
-            <td><code>2</code></td>
-            <td><p>An instance exists until either its parent instance is stopped
-or it is explicitly destroyed.</p>
-
-</td>
-        </tr><tr id="Durability.SINGLE_RUN">
-            <td><code>SINGLE_RUN</code></td>
-            <td><code>3</code></td>
-            <td><p>An instance is started upon creation and is immediately destroyed when
-it stops.</p>
-
-</td>
-        </tr></table>
 
 ### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
@@ -566,213 +364,14 @@ or one of the handles provided to the call had insufficient rights.</p>
 </td>
         </tr></table>
 
-### EventMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EventMode}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=7)*
-
-<p>Describes the consumption mode of an event.</p>
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventMode.ASYNC">
-            <td><code>ASYNC</code></td>
-            <td><code>0</code></td>
-            <td><p>The event source dispatches the event and doesn't wait for the listener
-to handle it.</p>
-
-</td>
-        </tr><tr id="EventMode.SYNC">
-            <td><code>SYNC</code></td>
-            <td><code>1</code></td>
-            <td><p>The event source awaits the listener to notify it that it's done handling the event.</p>
-
-</td>
-        </tr></table>
-
-### OnTerminate [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OnTerminate}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.component/child_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/child_decl.fidl;l=54)*
-
-<p>Describes the action to take if this component instance terminates
-unexpectedly.</p>
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OnTerminate.NONE">
-            <td><code>NONE</code></td>
-            <td><code>0</code></td>
-            <td><p>No action, the default</p>
-
-</td>
-        </tr><tr id="OnTerminate.REBOOT">
-            <td><code>REBOOT</code></td>
-            <td><code>1</code></td>
-            <td><p>Trigger a graceful system reboot if the component terminates for any
-reason. This is a specialized feature gated by Component Framework
-security policy.</p>
-
-</td>
-        </tr></table>
-
-### StartupMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StartupMode}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.component/child_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/child_decl.fidl;l=43)*
-
-<p>Describes under what conditions the component may be started.</p>
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StartupMode.LAZY">
-            <td><code>LAZY</code></td>
-            <td><code>0</code></td>
-            <td><p>Start component instance only when another instance binds to it.</p>
-
-</td>
-        </tr><tr id="StartupMode.EAGER">
-            <td><code>EAGER</code></td>
-            <td><code>1</code></td>
-            <td><p>Start component instance as soon as parent starts. This mode is only
-supported for statically declared children -- a dynamic instance may only be
-started by binding to it.</p>
-
-</td>
-        </tr></table>
-
 
 
 ## **TABLES**
 
-### ChildDecl  {#ChildDecl data-text="ChildDecl"}
-
-
-*Defined in [fuchsia.component/child_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/child_decl.fidl;l=9)*
-
-<p>Statically declares a child component instance.</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="ChildDecl.name">
-            <td>1</td>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>The name assigned to the child by its parent.</p>
-<p>Must be non-empty, unique among all siblings, and contain only the
-following characters: [a-z0-9-_.].</p>
-
-</td>
-        </tr><tr id="ChildDecl.url">
-            <td>2</td>
-            <td><code>url</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
-            </td>
-            <td><p>The child component's URL.</p>
-<p>Must be non-empty and a well-formed URL.</p>
-
-</td>
-        </tr><tr id="ChildDecl.startup">
-            <td>3</td>
-            <td><code>startup</code></td>
-            <td>
-                <code><a class='link' href='#StartupMode'>StartupMode</a></code>
-            </td>
-            <td><p>The startup mode for the component instance.</p>
-
-</td>
-        </tr><tr id="ChildDecl.environment">
-            <td>4</td>
-            <td><code>environment</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>The environment assigned to this child.</p>
-<p>Must be non-empty, reference an environment defined in the containing
-<code>ComponentDecl</code>, and contain only the following characters:
-[a-z0-9-_.].</p>
-
-</td>
-        </tr><tr id="ChildDecl.on_terminate">
-            <td>5</td>
-            <td><code>on_terminate</code></td>
-            <td>
-                <code><a class='link' href='#OnTerminate'>OnTerminate</a></code>
-            </td>
-            <td><p>The action to take if this component instance terminates unexpectedly.</p>
-<p>May be unset, in which case defaults to <code>NONE</code>.</p>
-
-</td>
-        </tr></table>
-
-### CollectionDecl  {#CollectionDecl data-text="CollectionDecl"}
-
-
-*Defined in [fuchsia.component/collection_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/collection_decl.fidl;l=7)*
-
-<p>Statically declares a component instance collection.</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="CollectionDecl.name">
-            <td>1</td>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>The name of the collection. Instances created in the collection are
-scoped to this name.</p>
-
-</td>
-        </tr><tr id="CollectionDecl.durability">
-            <td>2</td>
-            <td><code>durability</code></td>
-            <td>
-                <code><a class='link' href='#Durability'>Durability</a></code>
-            </td>
-            <td><p>The durability of instances in the collection.</p>
-
-</td>
-        </tr><tr id="CollectionDecl.allowed_offers">
-            <td>4</td>
-            <td><code>allowed_offers</code></td>
-            <td>
-                <code><a class='link' href='#AllowedOffers'>AllowedOffers</a></code>
-            </td>
-            <td><p>The kinds of offers that can target the child instances in this
-collection. The default value is <code>STATIC_ONLY</code>.</p>
-<p>Only components using the <code>dynamic_offers</code> restricted feature may set
-this field.</p>
-
-</td>
-        </tr><tr id="CollectionDecl.environment">
-            <td>3</td>
-            <td><code>environment</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>The environment assigned to child instances in this collection.</p>
-<p>Must be non-empty, reference an environment defined in the containing
-<code>ComponentDecl</code>, and contain only the following characters:
-[a-z0-9-_.].</p>
-
-</td>
-        </tr></table>
-
 ### CreateChildArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateChildArgs data-text="CreateChildArgs"}
 
 
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=108)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=109)*
 
 
 
@@ -797,7 +396,7 @@ expected to close the handles.</p>
             <td>2</td>
             <td><code>dynamic_offers</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#OfferDecl'>OfferDecl</a>&gt;[128]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Offer'>Offer</a>&gt;[128]</code>
             </td>
             <td><p>Dynamic offers that will target the component instance.</p>
 <p>Including <code>OfferDecl</code>s in this vector will cause additional capabilities
@@ -822,500 +421,12 @@ the child component is being created must specify
 </td>
         </tr></table>
 
-### OfferDirectoryDecl  {#OfferDirectoryDecl data-text="OfferDirectoryDecl"}
-
-
-*Defined in [fuchsia.component/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/offer_decl.fidl;l=85)*
-
-<p>Declares a directory offered by a component to one of its children, which
-may have been offered by the component's containing realm, the component
-itself, or one of its other children.</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="OfferDirectoryDecl.source">
-            <td>1</td>
-            <td><code>source</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>The provider of the capability relative to the component itself. Must be
-<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
-
-</td>
-        </tr><tr id="OfferDirectoryDecl.source_name">
-            <td>2</td>
-            <td><code>source_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>Name identifying the directory being offered.</p>
-
-</td>
-        </tr><tr id="OfferDirectoryDecl.target">
-            <td>3</td>
-            <td><code>target</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>Reference to the target of the capability. Must be <code>child</code> or
-<code>collection</code>.</p>
-
-</td>
-        </tr><tr id="OfferDirectoryDecl.target_name">
-            <td>4</td>
-            <td><code>target_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>The name by which the capability is being offered.</p>
-
-</td>
-        </tr><tr id="OfferDirectoryDecl.rights">
-            <td>5</td>
-            <td><code>rights</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Rights'>Rights</a></code>
-            </td>
-            <td><p>The maximum rights that can be set by a component using this directory,
-required iff <code>source == self</code>.</p>
-
-</td>
-        </tr><tr id="OfferDirectoryDecl.subdir">
-            <td>6</td>
-            <td><code>subdir</code></td>
-            <td>
-                <code>string[1024]</code>
-            </td>
-            <td><p>The subdirectory of this directory to offer instead of the root. Optional.</p>
-
-</td>
-        </tr><tr id="OfferDirectoryDecl.dependency_type">
-            <td>7</td>
-            <td><code>dependency_type</code></td>
-            <td>
-                <code><a class='link' href='#DependencyType'>DependencyType</a></code>
-            </td>
-            <td><p>The dependency type this offer represents. A component which recieves a
-weak offer must support the offered capability being unavailable at any
-point.</p>
-
-</td>
-        </tr></table>
-
-### OfferEventDecl  {#OfferEventDecl data-text="OfferEventDecl"}
-
-
-*Defined in [fuchsia.component/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/offer_decl.fidl;l=170)*
-
-<p>Declares an event offered by a component.</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="OfferEventDecl.source">
-            <td>1</td>
-            <td><code>source</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>The provider of the event. Must be <code>parent</code>.</p>
-
-</td>
-        </tr><tr id="OfferEventDecl.source_name">
-            <td>2</td>
-            <td><code>source_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>Name of the event being offered.</p>
-
-</td>
-        </tr><tr id="OfferEventDecl.target">
-            <td>3</td>
-            <td><code>target</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>Reference to the target of the event. Must be <code>child</code> or <code>collection</code>.</p>
-
-</td>
-        </tr><tr id="OfferEventDecl.target_name">
-            <td>4</td>
-            <td><code>target_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>Name under which the event is being offered.</p>
-
-</td>
-        </tr><tr id="OfferEventDecl.mode">
-            <td>5</td>
-            <td><code>mode</code></td>
-            <td>
-                <code><a class='link' href='#EventMode'>EventMode</a></code>
-            </td>
-            <td><p>The mode offered for the event.</p>
-
-</td>
-        </tr><tr id="OfferEventDecl.filter">
-            <td>6</td>
-            <td><code>filter</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
-            </td>
-            <td><p>Filter for the event. The structure of the filter depends on the event type. May be absent
-for some events.</p>
-
-</td>
-        </tr></table>
-
-### OfferProtocolDecl  {#OfferProtocolDecl data-text="OfferProtocolDecl"}
-
-
-*Defined in [fuchsia.component/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/offer_decl.fidl;l=62)*
-
-<p>Declares a protocol offered by a component to one of its children,
-which may have been offered by the component's containing realm, the
-component itself, or one of its other children.</p>
-<p>To learn more about protocols, see:
-https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="OfferProtocolDecl.source">
-            <td>1</td>
-            <td><code>source</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>The provider of the capability relative to the component itself. Must be
-<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
-
-</td>
-        </tr><tr id="OfferProtocolDecl.source_name">
-            <td>2</td>
-            <td><code>source_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>Name identifying the protocol being offered.</p>
-
-</td>
-        </tr><tr id="OfferProtocolDecl.target">
-            <td>3</td>
-            <td><code>target</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>Reference to the target. Must be <code>child</code> or <code>collection</code>.</p>
-
-</td>
-        </tr><tr id="OfferProtocolDecl.target_name">
-            <td>4</td>
-            <td><code>target_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>The name by which the capability is being offered.</p>
-
-</td>
-        </tr><tr id="OfferProtocolDecl.dependency_type">
-            <td>5</td>
-            <td><code>dependency_type</code></td>
-            <td>
-                <code><a class='link' href='#DependencyType'>DependencyType</a></code>
-            </td>
-            <td><p>The dependency type this offer represents. A component which recieves a
-weak offer must support the offered capability being unavailable at any
-point.</p>
-
-</td>
-        </tr></table>
-
-### OfferResolverDecl  {#OfferResolverDecl data-text="OfferResolverDecl"}
-
-
-*Defined in [fuchsia.component/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/offer_decl.fidl;l=153)*
-
-<p>Declares a resolver capability offered by a component to one of its children, which
-may have been offered by the component's containing realm, the component itself,
-or one of its other children.</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="OfferResolverDecl.source">
-            <td>1</td>
-            <td><code>source</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>The provider of the capability relative to the component itself. Must be
-<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
-
-</td>
-        </tr><tr id="OfferResolverDecl.source_name">
-            <td>2</td>
-            <td><code>source_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>Name of the resolver being offered.</p>
-
-</td>
-        </tr><tr id="OfferResolverDecl.target">
-            <td>3</td>
-            <td><code>target</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>Reference to the target of the capability. Must be <code>child</code> or
-<code>collection</code>.</p>
-
-</td>
-        </tr><tr id="OfferResolverDecl.target_name">
-            <td>4</td>
-            <td><code>target_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>Name under which the capability is being offered.</p>
-
-</td>
-        </tr></table>
-
-### OfferRunnerDecl  {#OfferRunnerDecl data-text="OfferRunnerDecl"}
-
-
-*Defined in [fuchsia.component/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/offer_decl.fidl;l=134)*
-
-<p>Declares a runner offered by a component to one of its children, which may
-have been offered by the component's containing realm, the component itself,
-or one of its other children.</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="OfferRunnerDecl.source">
-            <td>1</td>
-            <td><code>source</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>The provider of the capability relative to the component itself. Must be
-<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
-
-</td>
-        </tr><tr id="OfferRunnerDecl.source_name">
-            <td>2</td>
-            <td><code>source_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>Name of the runner being offered.</p>
-
-</td>
-        </tr><tr id="OfferRunnerDecl.target">
-            <td>3</td>
-            <td><code>target</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>Reference to the target of the capability. Must be <code>child</code> or
-<code>collection</code>.</p>
-
-</td>
-        </tr><tr id="OfferRunnerDecl.target_name">
-            <td>4</td>
-            <td><code>target_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>Name under which the capability is being offered.</p>
-
-</td>
-        </tr></table>
-
-### OfferServiceDecl  {#OfferServiceDecl data-text="OfferServiceDecl"}
-
-
-*Defined in [fuchsia.component/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/offer_decl.fidl;l=41)*
-
-<p>Declares a service offered by a component to one of its children, which may
-have been offered by the component's containing realm, the component itself,
-or one of its other children.</p>
-<p>To learn more about services, see:
-https://fuchsia.dev/fuchsia-src/glossary#service</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="OfferServiceDecl.source">
-            <td>1</td>
-            <td><code>source</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>The provider of the capability relative to the component itself. Must be
-<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
-
-</td>
-        </tr><tr id="OfferServiceDecl.source_name">
-            <td>2</td>
-            <td><code>source_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>Name identifying the service being offered.</p>
-
-</td>
-        </tr><tr id="OfferServiceDecl.target">
-            <td>3</td>
-            <td><code>target</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>Reference to the target. Must be <code>child</code> or <code>collection</code>.</p>
-
-</td>
-        </tr><tr id="OfferServiceDecl.target_name">
-            <td>4</td>
-            <td><code>target_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>The name under which the capability is being offered.</p>
-
-</td>
-        </tr></table>
-
-### OfferStorageDecl  {#OfferStorageDecl data-text="OfferStorageDecl"}
-
-
-*Defined in [fuchsia.component/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/offer_decl.fidl;l=116)*
-
-<p>Declares a storage capability offered by a component to one of its children,
-such as meta storage offered by the component's containing realm or cache
-storage offered by the component itself.</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="OfferStorageDecl.source_name">
-            <td>1</td>
-            <td><code>source_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>The name of the storage capability being offered</p>
-
-</td>
-        </tr><tr id="OfferStorageDecl.source">
-            <td>2</td>
-            <td><code>source</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>The source of the storage capability. Must be <code>parent</code> or <code>storage</code>.</p>
-
-</td>
-        </tr><tr id="OfferStorageDecl.target">
-            <td>3</td>
-            <td><code>target</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>Reference to the target of the capability. Must be <code>child</code> or
-<code>collection</code>.</p>
-
-</td>
-        </tr><tr id="OfferStorageDecl.target_name">
-            <td>4</td>
-            <td><code>target_name</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>The name the storage capability is being offered as</p>
-
-</td>
-        </tr></table>
-
 
 
 ## **UNIONS**
 
-### OfferDecl [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#OfferDecl data-text="OfferDecl"}
-*Defined in [fuchsia.component/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/offer_decl.fidl;l=12)*
-
-<p>Declares a capability offered by a component to one of its children, which
-may have been offered by the component's containing realm, the component
-itself, or one of its other children.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="OfferDecl.service">
-            <td><code>service</code></td>
-            <td>
-                <code><a class='link' href='#OfferServiceDecl'>OfferServiceDecl</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="OfferDecl.protocol">
-            <td><code>protocol</code></td>
-            <td>
-                <code><a class='link' href='#OfferProtocolDecl'>OfferProtocolDecl</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="OfferDecl.directory">
-            <td><code>directory</code></td>
-            <td>
-                <code><a class='link' href='#OfferDirectoryDecl'>OfferDirectoryDecl</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="OfferDecl.storage">
-            <td><code>storage</code></td>
-            <td>
-                <code><a class='link' href='#OfferStorageDecl'>OfferStorageDecl</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="OfferDecl.runner">
-            <td><code>runner</code></td>
-            <td>
-                <code><a class='link' href='#OfferRunnerDecl'>OfferRunnerDecl</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="OfferDecl.resolver">
-            <td><code>resolver</code></td>
-            <td>
-                <code><a class='link' href='#OfferResolverDecl'>OfferResolverDecl</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="OfferDecl.event">
-            <td><code>event</code></td>
-            <td>
-                <code><a class='link' href='#OfferEventDecl'>OfferEventDecl</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
 ### Realm_CreateChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_CreateChild_Result data-text="Realm_CreateChild_Result"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=72)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=73)*
 
 
 
@@ -1337,7 +448,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_DestroyChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_DestroyChild_Result data-text="Realm_DestroyChild_Result"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=87)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=88)*
 
 
 
@@ -1359,7 +470,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_ListChildren_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_ListChildren_Result data-text="Realm_ListChildren_Result"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=105)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=106)*
 
 
 
@@ -1381,7 +492,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_OpenExposedDir_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_OpenExposedDir_Result data-text="Realm_OpenExposedDir_Result"}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=51)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=52)*
 
 
 
@@ -1402,65 +513,6 @@ itself, or one of its other children.</p>
 </td>
         </tr></table>
 
-### Ref [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Ref data-text="Ref"}
-*Defined in [fuchsia.component/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/decls/relative_refs.fidl;l=8)*
-
-<p>A reference to a capability source or destination relative to this
-component.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Ref.parent">
-            <td><code>parent</code></td>
-            <td>
-                <code><a class='link' href='#ParentRef'>ParentRef</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Ref.self">
-            <td><code>self</code></td>
-            <td>
-                <code><a class='link' href='#SelfRef'>SelfRef</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Ref.child">
-            <td><code>child</code></td>
-            <td>
-                <code><a class='link' href='#ChildRef'>ChildRef</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Ref.collection">
-            <td><code>collection</code></td>
-            <td>
-                <code><a class='link' href='#CollectionRef'>CollectionRef</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Ref.framework">
-            <td><code>framework</code></td>
-            <td>
-                <code><a class='link' href='#FrameworkRef'>FrameworkRef</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Ref.capability">
-            <td><code>capability</code></td>
-            <td>
-                <code><a class='link' href='#CapabilityRef'>CapabilityRef</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Ref.debug">
-            <td><code>debug</code></td>
-            <td>
-                <code><a class='link' href='#DebugRef'>DebugRef</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
 
 
 
@@ -1469,7 +521,7 @@ component.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_CHILD_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=20">MAX_CHILD_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=21">MAX_CHILD_COUNT</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -1483,7 +535,7 @@ to a component. This is merely a limit for a single invocation of the
 </td>
         </tr>
     <tr id="MAX_DYNAMIC_OFFER_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=13">MAX_DYNAMIC_OFFER_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=14">MAX_DYNAMIC_OFFER_COUNT</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -1493,7 +545,7 @@ to a component. This is merely a limit for a single invocation of the
 </td>
         </tr>
     <tr id="MAX_HANDLE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=10">MAX_HANDLE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=11">MAX_HANDLE_COUNT</a></td>
             <td>
                     <code>128</code>
                 </td>

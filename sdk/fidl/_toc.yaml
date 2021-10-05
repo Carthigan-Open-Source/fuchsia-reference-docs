@@ -101,6 +101,8 @@ toc:
     path: /reference/fidl/fuchsia.cobalt
   - title: fuchsia.component
     path: /reference/fidl/fuchsia.component
+  - title: fuchsia.component.decl
+    path: /reference/fidl/fuchsia.component.decl
   - title: fuchsia.component.internal
     path: /reference/fidl/fuchsia.component.internal
   - title: fuchsia.component.runner
