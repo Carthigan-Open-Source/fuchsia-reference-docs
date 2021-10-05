@@ -984,6 +984,14 @@ set to this, the audio volume is set to <code>user_volume</code>.</p>
 calculates and changes the volume. The volume is not stored for this source.</p>
 
 </td>
+        </tr><tr id="AudioStreamSettingSource.SYSTEM_WITH_FEEDBACK">
+            <td><code>SYSTEM_WITH_FEEDBACK</code></td>
+            <td><code>2</code></td>
+            <td><p>The system takes control of the volume. This is used when the system changes
+the volume, but we still want to play feedback sounds for these changes. The
+volume is not stored for this source.</p>
+
+</td>
         </tr></table>
 
 ### CaptionFontFamily [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CaptionFontFamily}
@@ -1454,7 +1462,7 @@ that explains what is happening visually while there is no dialogue.</p>
 ### AudioInput  {#AudioInput data-text="AudioInput"}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=74)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=79)*
 
 
 
@@ -1475,7 +1483,7 @@ that explains what is happening visually while there is no dialogue.</p>
 ### AudioSettings  {#AudioSettings data-text="AudioSettings"}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=65)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=70)*
 
 
 
@@ -1506,7 +1514,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 ### AudioStreamSettings  {#AudioStreamSettings data-text="AudioStreamSettings"}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=53)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=58)*
 
 
 
@@ -2281,7 +2289,7 @@ over during setup.</p>
 ### Volume  {#Volume data-text="Volume"}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=42)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=47)*
 
 
 

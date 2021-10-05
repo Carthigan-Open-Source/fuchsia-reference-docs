@@ -1141,7 +1141,7 @@ repository named <code>name</code>.</p>
         </tr></table>
 
 ## TargetCollection {#TargetCollection}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=117)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=122)*
 
 <p>A protocol defining a collection of Fuchsia targets. This is used to inspect
 and interact with fuchsia targets that the daemon has discovered.</p>
@@ -1252,7 +1252,7 @@ to interpret it as an IP.</p>
         </tr></table>
 
 ## TargetCollectionIterator {#TargetCollectionIterator}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=100)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=105)*
 
 
 
@@ -1275,13 +1275,13 @@ to interpret it as an IP.</p>
         </tr></table>
 
 ## TargetControl {#TargetControl}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=94)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=98)*
 
 
 
 ### Reboot {#TargetControl.Reboot}
 
-
+<p><b>DEPRECATED </b>- Please use target collection -&gt; target handle instead.</p>
 
 #### Request {#TargetControl.Reboot_Request}
 <table>
@@ -1305,7 +1305,7 @@ to interpret it as an IP.</p>
         </tr></table>
 
 ## TargetHandle {#TargetHandle}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=152)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=157)*
 
 <p>This is a handle to a target received from the target collection.
 Not to be confused with the <code>TargetControl</code> protocol. This is exclusively
@@ -1385,6 +1385,40 @@ to handle potential timeouts here otherwise it will wait indefinitely.</p>
 
 #### Response {#TargetHandle.OpenRemoteControl_Response}
 &lt;EMPTY&gt;
+
+### Reboot {#TargetHandle.Reboot}
+
+<p>Reboots the target to the desired state.</p>
+<p>Returns:</p>
+<ul>
+<li>Empty struct on success.</li>
+</ul>
+<p>Errors:</p>
+<ul>
+<li>See [TargetRebootError] for failure states.</li>
+</ul>
+
+
+#### Request {#TargetHandle.Reboot_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#TargetRebootState'>TargetRebootState</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#TargetHandle.Reboot_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TargetHandle_Reboot_Result'>TargetHandle_Reboot_Result</a></code>
+            </td>
+        </tr></table>
 
 ## Tracing {#Tracing}
 *Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=40)*
@@ -1845,7 +1879,7 @@ file.</p>
 &lt;EMPTY&gt;
 
 ### TargetCollection_OpenTarget_Response  {#TargetCollection_OpenTarget_Response data-text="TargetCollection_OpenTarget_Response"}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=130)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=135)*
 
 
 
@@ -1853,7 +1887,15 @@ file.</p>
 &lt;EMPTY&gt;
 
 ### TargetControl_Reboot_Response  {#TargetControl_Reboot_Response data-text="TargetControl_Reboot_Response"}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=97)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=102)*
+
+
+
+
+&lt;EMPTY&gt;
+
+### TargetHandle_Reboot_Response  {#TargetHandle_Reboot_Response data-text="TargetHandle_Reboot_Response"}
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=196)*
 
 
 
@@ -2152,7 +2194,7 @@ Type: <code>uint32</code>
 ### OpenTargetError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OpenTargetError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=106)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=111)*
 
 
 
@@ -2386,28 +2428,36 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TargetRebootError.UNKNOWN">
-            <td><code>UNKNOWN</code></td>
-            <td><code>1</code></td>
-            <td>
-</td>
-        </tr><tr id="TargetRebootError.FASTBOOT_TO_RECOVERY">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TargetRebootError.FASTBOOT_TO_RECOVERY">
             <td><code>FASTBOOT_TO_RECOVERY</code></td>
-            <td><code>2</code></td>
+            <td><code>1</code></td>
             <td><p>Cannot reboot from fastboot to recovery.</p>
 
 </td>
         </tr><tr id="TargetRebootError.TARGET_COMMUNICATION">
             <td><code>TARGET_COMMUNICATION</code></td>
-            <td><code>3</code></td>
+            <td><code>2</code></td>
             <td><p>There was an Overnet communication issue with the target.</p>
 
 </td>
         </tr><tr id="TargetRebootError.FASTBOOT_COMMUNICATION">
             <td><code>FASTBOOT_COMMUNICATION</code></td>
-            <td><code>4</code></td>
+            <td><code>3</code></td>
             <td><p>There was a Fastboot protocol communication issue with the
 target.</p>
+
+</td>
+        </tr><tr id="TargetRebootError.NETSVC_ADDRESS_NOT_FOUND">
+            <td><code>NETSVC_ADDRESS_NOT_FOUND</code></td>
+            <td><code>4</code></td>
+            <td><p>No netsvc address was found for the target when attempting
+to reboot from Zedboot.</p>
+
+</td>
+        </tr><tr id="TargetRebootError.NETSVC_COMMUNICATION">
+            <td><code>NETSVC_COMMUNICATION</code></td>
+            <td><code>5</code></td>
+            <td><p>Error when running a function through netsvc protocol.</p>
 
 </td>
         </tr></table>
@@ -2415,7 +2465,7 @@ target.</p>
 ### TargetRebootState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TargetRebootState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=87)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=91)*
 
 
 
@@ -3552,7 +3602,7 @@ for testing.</p>
         </tr></table>
 
 ### TargetCollection_OpenTarget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetCollection_OpenTarget_Result data-text="TargetCollection_OpenTarget_Result"}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=130)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=135)*
 
 
 
@@ -3574,7 +3624,7 @@ for testing.</p>
         </tr></table>
 
 ### TargetControl_Reboot_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetControl_Reboot_Result data-text="TargetControl_Reboot_Result"}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=97)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=102)*
 
 
 
@@ -3587,6 +3637,28 @@ for testing.</p>
             <td>
 </td>
         </tr><tr id="TargetControl_Reboot_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#TargetRebootError'>TargetRebootError</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### TargetHandle_Reboot_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetHandle_Reboot_Result data-text="TargetHandle_Reboot_Result"}
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=196)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TargetHandle_Reboot_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TargetHandle_Reboot_Response'>TargetHandle_Reboot_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="TargetHandle_Reboot_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TargetRebootError'>TargetRebootError</a></code>
