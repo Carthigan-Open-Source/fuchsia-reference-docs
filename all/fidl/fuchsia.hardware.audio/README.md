@@ -318,6 +318,32 @@ from what was most recently reported.</p>
             </td>
         </tr></table>
 
+## CodecConnect {#CodecConnect}
+*Defined in [fuchsia.hardware.audio/codec_connect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec_connect.fidl;l=8)*
+
+<p>For an overview of the Codec protocols see
+<a href="//docs/concepts/drivers/driver_architectures/audio_drivers/audio_codec.md">Codec Interface</a></p>
+
+
+### Connect {#CodecConnect.Connect}
+
+<p>Connect to a Codec protocol server.
+This indirection into the Codec protocol allows us to support independent codec client
+connections.</p>
+
+
+#### Request {#CodecConnect.Connect_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>codec_protocol</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Codec'>Codec</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ## Dai {#Dai}
 *Defined in [fuchsia.hardware.audio/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.audio/audio.fidl;l=20)*
 

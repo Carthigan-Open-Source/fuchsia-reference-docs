@@ -869,6 +869,8 @@ toc:
     path: /reference/fidl/fuchsia.component
   - title: fuchsia.component.client.test
     path: /reference/fidl/fuchsia.component.client.test
+  - title: fuchsia.component.decl
+    path: /reference/fidl/fuchsia.component.decl
   - title: fuchsia.component.internal
     path: /reference/fidl/fuchsia.component.internal
   - title: fuchsia.component.runner

@@ -1751,6 +1751,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.component.decl/index">fuchsia.component.decl</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.component.internal/index">fuchsia.component.internal</a></td>
     <td> The FIDL representation of the component ID Index.</td>
 </tr>
