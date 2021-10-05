@@ -23,8 +23,8 @@ parameters in the methods in this file.</p>
 system being managed by the Cobalt team is currently intended to be used by
 software engineers at Google in order to collect metrics in a way that
 preserves our users' privacy. If you are a Google software engineer
-please see our internal <a href="go/fuchsia-cobalt-userguide">user guide</a> or
-ask for assistance from the Cobalt <a href="go/fuchsia-cobalt#comms">team</a>.</p>
+please see our internal <a href="http://go/fuchsia-cobalt-userguide">user guide</a> or
+ask for assistance from the Cobalt <a href="http://go/fuchsia-cobalt#comms">team</a>.</p>
 <p>Usage: First use LoggerFactory to get a Logger for your
 project. Then you log Events using the Log*() methods.
 Events are accumulated by the cobalt FIDL service and periodically
