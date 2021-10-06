@@ -2001,6 +2001,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.fuzzer/index">fuchsia.fuzzer</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.fxfs/index">fuchsia.fxfs</a></td>
     <td></td>
 </tr>
