@@ -111,7 +111,7 @@ Doing so will cause the server end of the protocol to be closed.</p>
         </tr></table>
 
 ## Control {#Control}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=21)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=23)*
 
 <p>Provides control over an interface.</p>
 <p>This protocol encodes the underlying interface's lifetime in both
@@ -159,6 +159,28 @@ and enables updating address properties.</li>
 
 
 
+### GetId {#Control.GetId}
+
+<p>Gets the interface identifier.</p>
+<ul>
+<li>response <code>id</code> the interface identifier.</li>
+</ul>
+
+
+#### Request {#Control.GetId_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Control.GetId_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
+            </td>
+        </tr></table>
+
 ### RemoveAddress {#Control.RemoveAddress}
 
 <p>Removes an address from the interface.</p>
@@ -192,12 +214,100 @@ with the interface.</li>
             </td>
         </tr></table>
 
+## DeviceControl {#DeviceControl}
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=95)*
+
+<p>Administrative control over an installed device on the network stack.</p>
+<p>An instance of <code>DeviceControl</code> maps to an instance of
+<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Session'>Session</a>. All interfaces generated from a single
+<code>DeviceControl</code> instance share the same <code>Session</code> and set of device buffers;
+and are therefore subject to backpressure over the same pool of resources.</p>
+<p>By the same measure, creating multiple <code>DeviceControl</code> instances attached to
+the same underlying device causes data copies, because each <code>DeviceControl</code>
+starts a new <code>Session</code>. For that reason, users should avoid creating
+multiple <code>DeviceControl</code> instances for the same device and prefer
+instantiating ports into interfaces from a single <code>DeviceControl</code> instance
+per device.</p>
+<p>This protocol encodes the underlying device's lifetime in both
+directions; the device exists iff both ends of the protocol are open.
+That is:</p>
+<ul>
+<li>Closing the client end causes the device to be removed, including all
+interfaces created from it.</li>
+<li>Observing a closure of the server end indicates the device (and all
+interfaces created from it) no longer exists.</li>
+</ul>
+
+
+### CreateInterface {#DeviceControl.CreateInterface}
+
+<p>Creates an interface on the network stack.</p>
+<ul>
+<li>request <code>port</code> the device's port to instantiate as an interface.</li>
+<li>request <code>control</code> grants access to the created interface.</li>
+</ul>
+
+
+#### Request {#DeviceControl.CreateInterface_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>port</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#port_id'>port_id</a></code>
+            </td>
+        </tr><tr>
+            <td><code>control</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Control'>Control</a>&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#Options'>Options</a></code>
+            </td>
+        </tr></table>
+
+
+
+## Installer {#Installer}
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=62)*
+
+<p>Installs devices on the network stack.</p>
+
+
+### InstallDevice {#Installer.InstallDevice}
+
+<p>Installs a device on the network stack.</p>
+<ul>
+<li>request <code>device</code> the device to install on the network stack.</li>
+<li>request <code>device_control</code> grants access to the installed device.</li>
+</ul>
+
+
+#### Request {#Installer.InstallDevice_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Device'>Device</a></code>
+            </td>
+        </tr><tr>
+            <td><code>device_control</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#DeviceControl'>DeviceControl</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 
 
 ## **STRUCTS**
 
 ### Control_RemoveAddress_Response  {#Control_RemoveAddress_Response data-text="Control_RemoveAddress_Response"}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=48)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=50)*
 
 
 
@@ -382,12 +492,44 @@ not expire.</p>
 </td>
         </tr></table>
 
+### Options  {#Options data-text="Options"}
+
+
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=103)*
+
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="Options.name">
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#name'>name</a></code>
+            </td>
+            <td><p>New interface name.</p>
+<p>If not set, an implementation-defined name will be selected.</p>
+
+</td>
+        </tr><tr id="Options.metric">
+            <td>2</td>
+            <td><code>metric</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The default metric value used for routes through this interface.</p>
+<p>If not set, interpreted as 0.</p>
+
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
 
 ### Control_RemoveAddress_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Control_RemoveAddress_Result data-text="Control_RemoveAddress_Result"}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=48)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=50)*
 
 
 
