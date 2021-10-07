@@ -567,6 +567,65 @@ implicitly), or otherwise a server chosen object type.</p>
 
 
 
+### Open2 {#IsolatedDevmgr.Open2}
+
+<p>Opens or creates a new node relative to this directory node.</p>
+<ul>
+<li><code>path</code> identifies the node to open.
+If <code>path</code> contains multiple segments, then the directory is traversed,
+one segment at a time, relative to the directory represented by this
+connection.
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Path'>Path</a> for what constitutes a valid path.
+To open another connection to the current directory, use
+<a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Node.Reopen'>Node.Reopen</a> instead.</li>
+<li><code>mode</code> controls whether to open existing/create new etc.</li>
+<li><code>options</code> additional options applicable to both <code>Open</code> and <code>Reopen</code>,
+including negotiating protocol and restricting rights.
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionOptions'>ConnectionOptions</a>.</li>
+<li><code>object_request</code> is the server end of a channel created for the new
+connection. The caller may proceed to send messages on the
+corresponding client end right away.</li>
+</ul>
+<p>This method requires the following rights on the current connection:</p>
+<ul>
+<li><a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a></li>
+<li><a class='link' href='#Rights.TRAVERSE'>Rights.TRAVERSE</a></li>
+</ul>
+<p>Errors are presented as an epitaph on the <code>object_request</code> channel.</p>
+<ul>
+<li>error <code>ZX_ERR_ACCESS_DENIED</code> if the requested rights exceeds
+what is allowed.</li>
+<li>error <code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid.</li>
+</ul>
+
+
+#### Request {#IsolatedDevmgr.Open2_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>path</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Path'>Path</a></code>
+            </td>
+        </tr><tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#OpenMode'>OpenMode</a></code>
+            </td>
+        </tr><tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#ConnectionOptions'>ConnectionOptions</a></code>
+            </td>
+        </tr><tr>
+            <td><code>object_request</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ### ReadDirents {#IsolatedDevmgr.ReadDirents}
 
 <p>Reads a collection of variably sized dirents into a buffer.

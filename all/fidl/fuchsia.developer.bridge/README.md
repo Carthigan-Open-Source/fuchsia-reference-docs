@@ -1511,7 +1511,7 @@ file.</p>
     <tr>
             <td><code>target</code></td>
             <td>
-                <code>string[255]?</code>
+                <code>string[255]</code>
             </td>
         </tr><tr>
             <td><code>host_address</code></td>

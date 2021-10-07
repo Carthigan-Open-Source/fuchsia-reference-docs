@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Directory {#Directory}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=183)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=225)*
 
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
@@ -559,6 +559,65 @@ implicitly), or otherwise a server chosen object type.</p>
             <td><code>object</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### Open2 {#Directory.Open2}
+
+<p>Opens or creates a new node relative to this directory node.</p>
+<ul>
+<li><code>path</code> identifies the node to open.
+If <code>path</code> contains multiple segments, then the directory is traversed,
+one segment at a time, relative to the directory represented by this
+connection.
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Path'>Path</a> for what constitutes a valid path.
+To open another connection to the current directory, use
+<a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Node.Reopen'>Node.Reopen</a> instead.</li>
+<li><code>mode</code> controls whether to open existing/create new etc.</li>
+<li><code>options</code> additional options applicable to both <code>Open</code> and <code>Reopen</code>,
+including negotiating protocol and restricting rights.
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#ConnectionOptions'>ConnectionOptions</a>.</li>
+<li><code>object_request</code> is the server end of a channel created for the new
+connection. The caller may proceed to send messages on the
+corresponding client end right away.</li>
+</ul>
+<p>This method requires the following rights on the current connection:</p>
+<ul>
+<li><a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a></li>
+<li><a class='link' href='#Rights.TRAVERSE'>Rights.TRAVERSE</a></li>
+</ul>
+<p>Errors are presented as an epitaph on the <code>object_request</code> channel.</p>
+<ul>
+<li>error <code>ZX_ERR_ACCESS_DENIED</code> if the requested rights exceeds
+what is allowed.</li>
+<li>error <code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid.</li>
+</ul>
+
+
+#### Request {#Directory.Open2_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>path</code></td>
+            <td>
+                <code><a class='link' href='#Path'>Path</a></code>
+            </td>
+        </tr><tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#OpenMode'>OpenMode</a></code>
+            </td>
+        </tr><tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#ConnectionOptions'>ConnectionOptions</a></code>
+            </td>
+        </tr><tr>
+            <td><code>object_request</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
             </td>
         </tr></table>
 
@@ -2602,7 +2661,7 @@ the intent to update the corresponding attribute.</li>
 &lt;EMPTY&gt;
 
 ### Directory_Rename2_Response  {#Directory_Rename2_Response data-text="Directory_Rename2_Response"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=357)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=435)*
 
 
 
@@ -2610,7 +2669,7 @@ the intent to update the corresponding attribute.</li>
 &lt;EMPTY&gt;
 
 ### Directory_Unlink_Response  {#Directory_Unlink_Response data-text="Directory_Unlink_Response"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=282)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=360)*
 
 
 
@@ -3123,6 +3182,46 @@ and empty set (<code>{}</code>) notations.</p>
 
 
 ## **ENUMS**
+
+### OpenMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OpenMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=204)*
+
+<p>Options related to node creation during <a class='link' href='#Directory.Open'>Directory.Open</a>.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OpenMode.OPEN_EXISTING">
+            <td><code>OPEN_EXISTING</code></td>
+            <td><code>1</code></td>
+            <td><p>Only succeed if the object exists.</p>
+
+</td>
+        </tr><tr id="OpenMode.MAYBE_CREATE">
+            <td><code>MAYBE_CREATE</code></td>
+            <td><code>2</code></td>
+            <td><p>Create the object if it does not exist, otherwise open existing.
+The check and the creation are performed in one atomic step.</p>
+
+</td>
+        </tr><tr id="OpenMode.ALWAYS_CREATE">
+            <td><code>ALWAYS_CREATE</code></td>
+            <td><code>3</code></td>
+            <td><p>Assert that the object does not exist, then create it.
+The assertion and creation are performed in one atomic step.</p>
+
+</td>
+        </tr><tr id="OpenMode.OPEN_MOUNT_POINT">
+            <td><code>OPEN_MOUNT_POINT</code></td>
+            <td><code>268435456</code></td>
+            <td><p>If the object is a mount point, open the local directory
+instead of forwarding the request. The object must be a directory.</p>
+<p>This option implies the behavior of <code>OPEN_EXISTING</code>.</p>
+<p><b>DEPRECATED </b>- Mount points will be replaced by components.</p>
+</td>
+        </tr></table>
 
 ### RightsResolution [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RightsResolution}
 Type: <code>uint32</code>
@@ -3756,7 +3855,7 @@ node connection.</p>
 ## **UNIONS**
 
 ### Directory_Rename2_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Rename2_Result data-text="Directory_Rename2_Result"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=357)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=435)*
 
 
 
@@ -3778,7 +3877,7 @@ node connection.</p>
         </tr></table>
 
 ### Directory_Unlink_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Directory_Unlink_Result data-text="Directory_Unlink_Result"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=282)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=360)*
 
 
 
@@ -4794,6 +4893,16 @@ This capacity is currently set somewhat arbitrarily.</p>
 
 </td>
         </tr>
+    <tr id="MAX_PATH_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=201">MAX_PATH_LENGTH</a></td>
+            <td>
+                    <code>4095</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>The maximum length, in bytes, of a filesystem path.</p>
+
+</td>
+        </tr>
     <tr id="MAX_TRANSFER_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=94">MAX_TRANSFER_SIZE</a></td>
             <td>
@@ -5348,6 +5457,26 @@ used for debugging and informational purposes.</p>
 <p>If the implementation also supports <a class='link' href='../fuchsia.fs/'>fuchsia.fs</a>/<a class='link' href='../fuchsia.fs/#Query'>Query</a>, the
 <a class='link' href='../fuchsia.fs/'>fuchsia.fs</a>/<a class='link' href='../fuchsia.fs/#FilesystemInfo.fs_id'>FilesystemInfo.fs_id</a> field may be used to disambiguate IDs
 from different backing instances.</p>
+
+</td>
+        </tr><tr id="Path">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=198">Path</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#MAX_PATH_LENGTH'>MAX_PATH_LENGTH</a></code>]</td>
+            <td><p>A path is a string of one or more components, separated by &quot;/&quot;.
+E.g. <code>foo/bar/baz</code></p>
+<h2>Invariants</h2>
+<p>A valid path must meet the following criteria:</p>
+<ul>
+<li>It cannot be empty.</li>
+<li>It cannot be longer than <a class='link' href='#MAX_PATH_LENGTH'>MAX_PATH_LENGTH</a>.</li>
+<li>It cannot have a leading &quot;/&quot;.</li>
+<li>It cannot have a trailing &quot;/&quot;.</li>
+<li>Each component must be a valid <a class='link' href='#Name'>Name</a>.</li>
+</ul>
+<p>Paths should be transformed into their canonical forms at client side.
+For example, a client should convert <code>&quot;foo/bar/.././baz/&quot;</code> to <code>&quot;foo/baz&quot;</code>
+before using it as a path.</p>
 
 </td>
         </tr><tr id="Rights">
