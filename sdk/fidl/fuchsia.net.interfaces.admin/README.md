@@ -111,7 +111,7 @@ Doing so will cause the server end of the protocol to be closed.</p>
         </tr></table>
 
 ## Control {#Control}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=23)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=22)*
 
 <p>Provides control over an interface.</p>
 <p>This protocol encodes the underlying interface's lifetime in both
@@ -188,8 +188,8 @@ and enables updating address properties.</li>
 <li>request <code>address</code> the address to remove.</li>
 </ul>
 <ul>
-<li>error <code>ZX_ERR_NOT_FOUND</code> if the provided address is not associated
-with the interface.</li>
+<li>response <code>removed</code> <code>true</code> iff <code>address</code> was attached to the interface
+before this call completed.</li>
 </ul>
 
 
@@ -215,7 +215,7 @@ with the interface.</li>
         </tr></table>
 
 ## DeviceControl {#DeviceControl}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=95)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=99)*
 
 <p>Administrative control over an installed device on the network stack.</p>
 <p>An instance of <code>DeviceControl</code> maps to an instance of
@@ -271,7 +271,7 @@ interfaces created from it) no longer exists.</li>
 
 
 ## Installer {#Installer}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=62)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=66)*
 
 <p>Installs devices on the network stack.</p>
 
@@ -307,12 +307,22 @@ interfaces created from it) no longer exists.</li>
 ## **STRUCTS**
 
 ### Control_RemoveAddress_Response  {#Control_RemoveAddress_Response data-text="Control_RemoveAddress_Response"}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=50)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=49)*
 
 
 
 
-&lt;EMPTY&gt;
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Control_RemoveAddress_Response.removed">
+            <td><code>removed</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Empty  {#Empty data-text="Empty"}
 *Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=8)*
@@ -401,6 +411,22 @@ Type: <code>uint32</code>
             <td><code>5</code></td>
             <td><p>The address was removed from the interface by user action.</p>
 
+</td>
+        </tr></table>
+
+### Control_RemoveAddress_Error [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Control_RemoveAddress_Error}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=51)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Control_RemoveAddress_Error.RESERVED">
+            <td><code>RESERVED</code></td>
+            <td><code>0</code></td>
+            <td>
 </td>
         </tr></table>
 
@@ -495,7 +521,7 @@ not expire.</p>
 ### Options  {#Options data-text="Options"}
 
 
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=103)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=107)*
 
 
 
@@ -529,7 +555,7 @@ not expire.</p>
 ## **UNIONS**
 
 ### Control_RemoveAddress_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Control_RemoveAddress_Result data-text="Control_RemoveAddress_Result"}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=50)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=49)*
 
 
 
@@ -544,7 +570,7 @@ not expire.</p>
         </tr><tr id="Control_RemoveAddress_Result.err">
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#Control_RemoveAddress_Error'>Control_RemoveAddress_Error</a></code>
             </td>
             <td>
 </td>
