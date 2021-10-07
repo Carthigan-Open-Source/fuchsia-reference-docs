@@ -3336,7 +3336,7 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.ui.observation/index">fuchsia.ui.observation</a></td>
+    <td><a href="fuchsia.ui.observation.geometry/index">fuchsia.ui.observation.geometry</a></td>
     <td></td>
 </tr>
 <tr>

@@ -19,7 +19,7 @@ factory function (such as |fuchsia.ui.scenic.Scenic.CreateSessionT|), which
 securely ties observation protocols to a specific graphics client.</p>
 
 
-### RegisterGlobalGeometryObserver {#Registry.RegisterGlobalGeometryObserver}
+### RegisterGlobalGeometryProvider {#Registry.RegisterGlobalGeometryProvider}
 
 <p>Sets up a channel for receiving global view geometry.</p>
 <p>This method may be called multiple times to obtain multiple geometry
@@ -30,18 +30,18 @@ time. Subsequent calls must wait until the acknowledgment returns.
 Non-compliance results in channel closure.</p>
 
 
-#### Request {#Registry.RegisterGlobalGeometryObserver_Request}
+#### Request {#Registry.RegisterGlobalGeometryProvider_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>provider</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.ui.observation/'>fuchsia.ui.observation</a>/<a class='link' href='../fuchsia.ui.observation/#Geometry'>Geometry</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.ui.observation.geometry/'>fuchsia.ui.observation.geometry</a>/<a class='link' href='../fuchsia.ui.observation.geometry/#Provider'>Provider</a>&gt;</code>
             </td>
         </tr></table>
 
 
-#### Response {#Registry.RegisterGlobalGeometryObserver_Response}
+#### Response {#Registry.RegisterGlobalGeometryProvider_Response}
 &lt;EMPTY&gt;
 
 

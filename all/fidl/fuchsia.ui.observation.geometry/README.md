@@ -2,14 +2,14 @@
 
 [TOC]
 
-# fuchsia.ui.observation
+# fuchsia.ui.observation.geometry
 
 
 
 ## **PROTOCOLS**
 
-## Geometry {#Geometry}
-*Defined in [fuchsia.ui.observation/geometry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation/geometry.fidl;l=45)*
+## Provider {#Provider}
+*Defined in [fuchsia.ui.observation.geometry/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation.geometry/provider.fidl;l=45)*
 
 <p>A method of obtaining view tree snapshots for a particular view, the &quot;context
 view&quot;, and its child views, if any. The returned data is a sequence of
@@ -34,7 +34,7 @@ sit quietly.</p>
 <p>Lifecycle: The server endpoint is closed when the context view dies.</p>
 
 
-### Watch {#Geometry.Watch}
+### Watch {#Provider.Watch}
 
 <p>A method of obtaining view tree snapshots for a particular view.</p>
 <p>This call is formulated as a &quot;hanging get&quot; pattern: the client asks for
@@ -46,21 +46,22 @@ at a time; it is a logical error to have concurrent calls to |Watch|.
 Non-compliance results in channel closure.</p>
 <p>Client pacing. The server will dispatch snapshots to the caller on a
 lossless, best-effort basis, but the caller must allocate enough time to
-keep up with new snapshots. If Error.BUFFER_OVERFLOW is returned, the
-client may try again.</p>
+keep up with new snapshots.</p>
+<p>In case of BUFFER_OVERFLOW, the most recent updates are returned. If
+Error.BUFFER_OVERFLOW is returned, the client may try again.</p>
 
 
-#### Request {#Geometry.Watch_Request}
+#### Request {#Provider.Watch_Request}
 &lt;EMPTY&gt;
 
 
-#### Response {#Geometry.Watch_Response}
+#### Response {#Provider.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Geometry_Watch_Result'>Geometry_Watch_Result</a></code>
+                <code><a class='link' href='#Provider_Watch_Result'>Provider_Watch_Result</a></code>
             </td>
         </tr></table>
 
@@ -69,7 +70,7 @@ client may try again.</p>
 ## **STRUCTS**
 
 ### AlignedExtent  {#AlignedExtent data-text="AlignedExtent"}
-*Defined in [fuchsia.ui.observation/geometry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation/geometry.fidl;l=96)*
+*Defined in [fuchsia.ui.observation.geometry/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation.geometry/provider.fidl;l=98)*
 
 <p>A view's bounding box, described in the view's own coordinate system.
 Concretely, |AlignedExtent| describes the minimal and maximal points of a
@@ -103,74 +104,8 @@ The size is: (abs(max.x - min.x), abs(max.y - min.y)).</p>
         </tr>
 </table>
 
-### Child  {#Child data-text="Child"}
-*Defined in [fuchsia.ui.observation/geometry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation/geometry.fidl;l=167)*
-
-<p>The direct descendants of a view.</p>
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Child.view_ref_koid">
-            <td><code>view_ref_koid</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
-            </td>
-            <td><p>The child view's identifier.</p>
-
-</td>
-            <td>No default</td>
-        </tr><tr id="Child.extent_in_parent">
-            <td><code>extent_in_parent</code></td>
-            <td>
-                <code><a class='link' href='#RotatableExtent'>RotatableExtent</a></code>
-            </td>
-            <td><p>The space occupied within the parent view's coordinate system.
-It does NOT describe the child view's logical size.</p>
-
-</td>
-            <td>No default</td>
-        </tr><tr id="Child.index_in_parent">
-            <td><code>index_in_parent</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The position of this |Child| in the parent |ViewDescriptor|'s |children|
-field.</p>
-
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Geometry_Watch_Response  {#Geometry_Watch_Response data-text="Geometry_Watch_Response"}
-*Defined in [fuchsia.ui.observation/geometry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation/geometry.fidl;l=61)*
-
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Geometry_Watch_Response.epoch_end">
-            <td><code>epoch_end</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr><tr id="Geometry_Watch_Response.updates">
-            <td><code>updates</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ViewTreeSnapshot'>ViewTreeSnapshot</a>&gt;[512]</code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Layout  {#Layout data-text="Layout"}
-*Defined in [fuchsia.ui.observation/geometry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation/geometry.fidl;l=152)*
+*Defined in [fuchsia.ui.observation.geometry/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation.geometry/provider.fidl;l=154)*
 
 <p>Geometric data of a view.</p>
 <p>Note that these are server-side values, and some graphics APIs do not have
@@ -215,8 +150,34 @@ that view.</p>
         </tr>
 </table>
 
+### Provider_Watch_Response  {#Provider_Watch_Response data-text="Provider_Watch_Response"}
+*Defined in [fuchsia.ui.observation.geometry/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation.geometry/provider.fidl;l=63)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_Watch_Response.epoch_end">
+            <td><code>epoch_end</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="Provider_Watch_Response.updates">
+            <td><code>updates</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ViewTreeSnapshot'>ViewTreeSnapshot</a>&gt;[512]</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### RotatableExtent  {#RotatableExtent data-text="RotatableExtent"}
-*Defined in [fuchsia.ui.observation/geometry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation/geometry.fidl;l=124)*
+*Defined in [fuchsia.ui.observation.geometry/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation.geometry/provider.fidl;l=126)*
 
 <p>A view bounding box, described in another view's coordinate system.
 Concretely, |RotatableExtent| describes the origin, size, and rotation angle
@@ -287,7 +248,7 @@ increases), in W's coordinate system.</p>
 ### Error [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.observation/geometry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation/geometry.fidl;l=14)*
+*Defined in [fuchsia.ui.observation.geometry/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation.geometry/provider.fidl;l=14)*
 
 <p>A description of abnormal conditions.</p>
 
@@ -309,7 +270,7 @@ Type: <code>uint32</code>
 ### ViewDescriptor  {#ViewDescriptor data-text="ViewDescriptor"}
 
 
-*Defined in [fuchsia.ui.observation/geometry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation/geometry.fidl;l=181)*
+*Defined in [fuchsia.ui.observation.geometry/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation.geometry/provider.fidl;l=169)*
 
 <p>Data for a particular view: identifier, position, and children.</p>
 
@@ -326,13 +287,28 @@ Type: <code>uint32</code>
             <td><p>This view's fuchsia.ui.views.ViewRef koid.</p>
 
 </td>
-        </tr><tr id="ViewDescriptor.extent_in_context">
+        </tr><tr id="ViewDescriptor.layout">
             <td>2</td>
+            <td><code>layout</code></td>
+            <td>
+                <code><a class='link' href='#Layout'>Layout</a></code>
+            </td>
+            <td><p>This view's origin, logical size, pixel scale, and inset data, in the view's
+own coordinate system.</p>
+<p>Limitations. Data consistency between server and client depend on the
+specific graphics API. Some APIs provide weak consistency, where the
+server-side data (this data) and the client-side data (in the view's UI
+client) are allowed to diverge for some time.</p>
+
+</td>
+        </tr><tr id="ViewDescriptor.extent_in_context">
+            <td>3</td>
             <td><code>extent_in_context</code></td>
             <td>
                 <code><a class='link' href='#RotatableExtent'>RotatableExtent</a></code>
             </td>
-            <td><p>This view's extent, in the context view's coordinate system.</p>
+            <td><p>This view's extent, in the context view's coordinate system.
+It does NOT describe the child view's logical size.</p>
 <p>This describes the &quot;ground truth&quot; position of this view within the context
 view, regardless of view tree depth, or specific layout state of
 intermediate views.</p>
@@ -342,35 +318,34 @@ and it does NOT describe whether the view is &quot;hittable&quot; (e.g., whether
 view is positioned fully inside of every ancestor view's bounding box).</p>
 
 </td>
-        </tr><tr id="ViewDescriptor.layout">
-            <td>3</td>
-            <td><code>layout</code></td>
+        </tr><tr id="ViewDescriptor.extent_in_parent">
+            <td>4</td>
+            <td><code>extent_in_parent</code></td>
             <td>
-                <code><a class='link' href='#Layout'>Layout</a></code>
+                <code><a class='link' href='#RotatableExtent'>RotatableExtent</a></code>
             </td>
-            <td><p>This view's origin, size, pixel scale, and inset data, in the view's own
-coordinate system.</p>
-<p>Limitations. Data consistency between server and client depend on the
-specific graphics API. Some APIs provide weak consistency, where the
-server-side data (this data) and the client-side data (in the view's UI
-client) are allowed to diverge for some time.</p>
+            <td><p>The space occupied within the parent view's coordinate system.
+It does NOT describe the child view's logical size.</p>
 
 </td>
         </tr><tr id="ViewDescriptor.children">
-            <td>4</td>
+            <td>5</td>
             <td><code>children</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Child'>Child</a>&gt;[1024]</code>
+                <code>vector&lt;uint32&gt;[1024]</code>
             </td>
-            <td><p>The identity, position, and size of each child view. Position and size are
+            <td><p>The list of child views, in the order known to the graphics API.</p>
+<p>Each integer in this vector refers to the child's position in the
+|views| or |incomplete| vector that the parent is in.</p>
+<p>The identity, position, and size of each child view. Position and size are
 described by the extent of the child view within the parent view's
 coordinate system.</p>
 <p>The view tree topology is reliable. A child placed here is equivalent to
 the parent view receiving a &quot;child view connected&quot; signal.</p>
-<p>Limitations. A child's extent is described in the parent view's coordinate
-system, which is subject to weak consistency (depending on the graphics
-API). That is, when a parent view has a change in size or metrics, the
-context view may observe a &quot;jump&quot; as the parent view incorporates those
+<p>Limitations. A child's view boundary is described in the parent view's
+coordinate system, which is subject to weak consistency (depending on the
+graphics API). That is, when a parent view has a change in size or metrics,
+the context view may observe a &quot;jump&quot; as the parent view incorporates those
 data. In such cases, a new ViewTreeSnapshot is issued to describe the
 change in position, relative to the context view.</p>
 
@@ -380,7 +355,7 @@ change in position, relative to the context view.</p>
 ### ViewTreeSnapshot  {#ViewTreeSnapshot data-text="ViewTreeSnapshot"}
 
 
-*Defined in [fuchsia.ui.observation/geometry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation/geometry.fidl;l=68)*
+*Defined in [fuchsia.ui.observation.geometry/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation.geometry/provider.fidl;l=70)*
 
 <p>A description of the context view and its descendant views, if any.</p>
 
@@ -428,20 +403,20 @@ incomplete data.</p>
 
 ## **UNIONS**
 
-### Geometry_Watch_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Geometry_Watch_Result data-text="Geometry_Watch_Result"}
-*Defined in [fuchsia.ui.observation/geometry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation/geometry.fidl;l=61)*
+### Provider_Watch_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Provider_Watch_Result data-text="Provider_Watch_Result"}
+*Defined in [fuchsia.ui.observation.geometry/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation.geometry/provider.fidl;l=63)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Geometry_Watch_Result.response">
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_Watch_Result.response">
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Geometry_Watch_Response'>Geometry_Watch_Response</a></code>
+                <code><a class='link' href='#Provider_Watch_Response'>Provider_Watch_Response</a></code>
             </td>
             <td>
 </td>
-        </tr><tr id="Geometry_Watch_Result.err">
+        </tr><tr id="Provider_Watch_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -458,7 +433,7 @@ incomplete data.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="BUFFER_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation/geometry.fidl;l=10">BUFFER_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation.geometry/provider.fidl;l=10">BUFFER_SIZE</a></td>
             <td>
                     <code>512</code>
                 </td>
@@ -467,7 +442,7 @@ incomplete data.</p>
 </td>
         </tr>
     <tr id="MAX_VIEW_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation/geometry.fidl;l=11">MAX_VIEW_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation.geometry/provider.fidl;l=11">MAX_VIEW_COUNT</a></td>
             <td>
                     <code>1024</code>
                 </td>
@@ -484,7 +459,7 @@ incomplete data.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PixelScale">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation/geometry.fidl;l=143">PixelScale</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation.geometry/provider.fidl;l=145">PixelScale</a></td>
             <td>
                 <code>array</code>[<code>2</code>]</td>
             <td><p>The ratio from physical pixels (of a display) to logical pixels (of the
