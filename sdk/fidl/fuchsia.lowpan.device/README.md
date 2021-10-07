@@ -1063,6 +1063,132 @@ error codes would be a better description.</p>
             <td><p>MAC Counters for RX</p>
 
 </td>
+        </tr><tr id="AllCounters.coex_tx">
+            <td>3</td>
+            <td><code>coex_tx</code></td>
+            <td>
+                <code><a class='link' href='#CoexCounters'>CoexCounters</a></code>
+            </td>
+            <td><p>Coex Counters for TX</p>
+
+</td>
+        </tr><tr id="AllCounters.coex_rx">
+            <td>4</td>
+            <td><code>coex_rx</code></td>
+            <td>
+                <code><a class='link' href='#CoexCounters'>CoexCounters</a></code>
+            </td>
+            <td><p>Coex Counters for RX</p>
+
+</td>
+        </tr><tr id="AllCounters.coex_saturated">
+            <td>5</td>
+            <td><code>coex_saturated</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Coex stats may be incorrect due to internal counter overflow.</p>
+<p>Reset the counters to clear this flag.</p>
+
+</td>
+        </tr></table>
+
+### CoexCounters  {#CoexCounters data-text="CoexCounters"}
+
+
+*Defined in [fuchsia.lowpan.device/device_counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_counters.fidl;l=143)*
+
+<p>Counters associated with RF Coexistance.</p>
+<p>Some counters are only valid for RX or TX. See <a href="https://github.com/openthread/wpantund/blob/4ae4619/third_party/openthread/src/ncp/spinel.h#L1738-L1775">this</a> for more info.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="CoexCounters.requests">
+            <td>1</td>
+            <td><code>requests</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of requests</p>
+
+</td>
+        </tr><tr id="CoexCounters.grant_immediate">
+            <td>2</td>
+            <td><code>grant_immediate</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of requests while grant was active</p>
+
+</td>
+        </tr><tr id="CoexCounters.grant_wait">
+            <td>3</td>
+            <td><code>grant_wait</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of requests while grant was inactive</p>
+
+</td>
+        </tr><tr id="CoexCounters.grant_wait_activated">
+            <td>4</td>
+            <td><code>grant_wait_activated</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of requests while grant was inactive that were
+ultimately granted</p>
+
+</td>
+        </tr><tr id="CoexCounters.grant_wait_timeout">
+            <td>5</td>
+            <td><code>grant_wait_timeout</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of requests while grant was inactive that timed out</p>
+
+</td>
+        </tr><tr id="CoexCounters.grant_deactivated_during_request">
+            <td>6</td>
+            <td><code>grant_deactivated_during_request</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of requests that were in progress when grant was
+deactivated</p>
+
+</td>
+        </tr><tr id="CoexCounters.delayed_grant">
+            <td>7</td>
+            <td><code>delayed_grant</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of requests that were not granted within 50µs</p>
+
+</td>
+        </tr><tr id="CoexCounters.avg_delay_request_to_grant_usec">
+            <td>8</td>
+            <td><code>avg_delay_request_to_grant_usec</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The average time in µsec from request to grant</p>
+
+</td>
+        </tr><tr id="CoexCounters.grant_none">
+            <td>9</td>
+            <td><code>grant_none</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of requests that completed without receiving grant.</p>
+<p>Receive only.</p>
+
+</td>
         </tr></table>
 
 ### DeviceState  {#DeviceState data-text="DeviceState"}
@@ -1242,7 +1368,7 @@ Specification.</p>
 ### MacCounters  {#MacCounters data-text="MacCounters"}
 
 
-*Defined in [fuchsia.lowpan.device/device_counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_counters.fidl;l=33)*
+*Defined in [fuchsia.lowpan.device/device_counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_counters.fidl;l=44)*
 
 <p>Counters associated with the MAC layer.</p>
 <p>Some counters are only valid for RX or TX.</p>
