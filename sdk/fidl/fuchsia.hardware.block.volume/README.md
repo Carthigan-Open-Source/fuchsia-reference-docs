@@ -142,7 +142,7 @@ of start offsets.</p>
         </tr></table>
 
 ## Volume {#Volume}
-*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=151)*
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=158)*
 
 <p>Volume is a partition which may access virtually-mapped blocks within a device.</p>
 
@@ -528,7 +528,7 @@ freed, even if part of the requested range contains unallocated slices.</p>
         </tr></table>
 
 ## VolumeManager {#VolumeManager}
-*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=51)*
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=50)*
 
 <p>VolumeManager controls a collection of Volumes.</p>
 
@@ -745,6 +745,39 @@ future.</p>
             </td>
         </tr></table>
 
+### SetPartitionName {#VolumeManager.SetPartitionName}
+
+<p>Renames the specified partition. Any existing devices that include the name of the partition
+in their topological path might <em>not</em> reflect the name change until the next time that the
+device is instantiated.</p>
+
+
+#### Request {#VolumeManager.SetPartitionName_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>guid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.block.partition/'>fuchsia.hardware.block.partition</a>/<a class='link' href='../fuchsia.hardware.block.partition/#GUID'>GUID</a></code>
+            </td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#VolumeManager.SetPartitionName_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#VolumeManager_SetPartitionName_Result'>VolumeManager_SetPartitionName_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -945,8 +978,16 @@ and adjusts the result of <code>current_slice_count</code> to reflect the curren
         </tr>
 </table>
 
+### VolumeManager_SetPartitionName_Response  {#VolumeManager_SetPartitionName_Response data-text="VolumeManager_SetPartitionName_Response"}
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=136)*
+
+
+
+
+&lt;EMPTY&gt;
+
 ### VsliceRange  {#VsliceRange data-text="VsliceRange"}
-*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=141)*
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=148)*
 
 <p>VsliceRange describes a range of virtual slices: start, length, and allocated status.</p>
 <p>These ranges are returned in an ordered container, which implicitly describes the
@@ -982,6 +1023,30 @@ starting offset, starting from the &quot;index zero&quot; slice.</p>
 
 
 
+## **UNIONS**
+
+### VolumeManager_SetPartitionName_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#VolumeManager_SetPartitionName_Result data-text="VolumeManager_SetPartitionName_Result"}
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=136)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="VolumeManager_SetPartitionName_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#VolumeManager_SetPartitionName_Response'>VolumeManager_SetPartitionName_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="VolumeManager_SetPartitionName_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 
 
 
@@ -1010,7 +1075,7 @@ will be destroyed on reboot (unless activated by a call to &quot;Activate&quot;)
 </td>
         </tr>
     <tr id="MAX_SLICE_REQUESTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=134">MAX_SLICE_REQUESTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=141">MAX_SLICE_REQUESTS</a></td>
             <td>
                     <code>16</code>
                 </td>
