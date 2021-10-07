@@ -239,10 +239,149 @@ as the index to SetInput.</p>
             </td>
         </tr></table>
 
+## Device {#Device}
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=15)*
+
+
+
+### Disable {#Device.Disable}
+
+
+
+#### Request {#Device.Disable_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>clock</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Device.Disable_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_Disable_Result'>Device_Disable_Result</a></code>
+            </td>
+        </tr></table>
+
+### Enable {#Device.Enable}
+
+
+
+#### Request {#Device.Enable_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>clock</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Device.Enable_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_Enable_Result'>Device_Enable_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetCount {#Device.GetCount}
+
+
+
+#### Request {#Device.GetCount_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Device.GetCount_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>count</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+### Measure {#Device.Measure}
+
+
+
+#### Request {#Device.Measure_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>clock</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Device.Measure_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#FrequencyInfo'>FrequencyInfo</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
+### Device_Disable_Response  {#Device_Disable_Response data-text="Device_Disable_Response"}
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=32)*
+
+
+
+
+&lt;EMPTY&gt;
+
+### Device_Enable_Response  {#Device_Enable_Response data-text="Device_Enable_Response"}
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=28)*
+
+
+
+
+&lt;EMPTY&gt;
+
+### FrequencyInfo  {#FrequencyInfo data-text="FrequencyInfo"}
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=10)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrequencyInfo.name">
+            <td><code>name</code></td>
+            <td>
+                <code>uint8[30]</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="FrequencyInfo.frequency">
+            <td><code>frequency</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
 
 
 
@@ -250,8 +389,70 @@ as the index to SetInput.</p>
 
 
 
+## **UNIONS**
+
+### Device_Disable_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_Disable_Result data-text="Device_Disable_Result"}
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=32)*
 
 
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_Disable_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_Disable_Response'>Device_Disable_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Device_Disable_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### Device_Enable_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_Enable_Result data-text="Device_Enable_Result"}
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=28)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_Enable_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_Enable_Response'>Device_Enable_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Device_Enable_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+
+
+
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="NAME_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=8">NAME_LEN</a></td>
+            <td>
+                    <code>30</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td>
+</td>
+        </tr>
+    
+</table>
 
 
 
