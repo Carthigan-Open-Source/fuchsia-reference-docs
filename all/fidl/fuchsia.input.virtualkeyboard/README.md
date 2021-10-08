@@ -122,9 +122,14 @@ focus, the  callee will apply the value from the most recent call.</li>
 <p>Waits for the visibility to change, then reports the new value.</p>
 <ul>
 <li>
-<p>Returns <code>true</code> after the callee decides to show the keyboard
-due to this Controller's request. This <em>may</em> occur before the
-keyboard is visible on screen.</p>
+<p>Returns <code>true</code> after the callee receives a RequestShow()
+call from this Controller, when this Controller was not
+already requesting the keyboard be shown.</p>
+<ul>
+<li>This <em>may</em> occur before the keyboard is visible on screen.</li>
+<li>This <em>may</em> occur before the <code>View</code> for this Controller is
+focused.</li>
+</ul>
 </li>
 <li>
 <p>Returns <code>false</code> when the callee decides to hide the keyboard
@@ -222,7 +227,7 @@ connection, without affecting their Controller(s).</p>
 
 
 ## Manager {#Manager}
-*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=181)*
+*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=184)*
 
 <p>Enables the virtual keyboard UI to synchronize state with the platform.</p>
 <h1>Roles</h1>

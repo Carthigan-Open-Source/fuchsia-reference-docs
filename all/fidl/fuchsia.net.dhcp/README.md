@@ -61,7 +61,7 @@ value in case new errors are returned in the future.</p>
         </tr></table>
 
 ## Server {#Server}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=100)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=102)*
 
 <p>Provides methods for DHCP Server configuration.</p>
 
@@ -422,7 +422,7 @@ server is stopped.</p>
 &lt;EMPTY&gt;
 
 ### Server_ClearLeases_Response  {#Server_ClearLeases_Response data-text="Server_ClearLeases_Response"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=222)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=224)*
 
 
 
@@ -430,7 +430,7 @@ server is stopped.</p>
 &lt;EMPTY&gt;
 
 ### Server_GetOption_Response  {#Server_GetOption_Response data-text="Server_GetOption_Response"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=133)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=135)*
 
 
 
@@ -448,7 +448,7 @@ server is stopped.</p>
 </table>
 
 ### Server_GetParameter_Response  {#Server_GetParameter_Response data-text="Server_GetParameter_Response"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=144)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=146)*
 
 
 
@@ -466,7 +466,7 @@ server is stopped.</p>
 </table>
 
 ### Server_ListOptions_Response  {#Server_ListOptions_Response data-text="Server_ListOptions_Response"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=182)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=184)*
 
 
 
@@ -484,7 +484,7 @@ server is stopped.</p>
 </table>
 
 ### Server_ListParameters_Response  {#Server_ListParameters_Response data-text="Server_ListParameters_Response"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=195)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=197)*
 
 
 
@@ -502,7 +502,7 @@ server is stopped.</p>
 </table>
 
 ### Server_ResetOptions_Response  {#Server_ResetOptions_Response data-text="Server_ResetOptions_Response"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=203)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=205)*
 
 
 
@@ -510,7 +510,7 @@ server is stopped.</p>
 &lt;EMPTY&gt;
 
 ### Server_ResetParameters_Response  {#Server_ResetParameters_Response data-text="Server_ResetParameters_Response"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=214)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=216)*
 
 
 
@@ -518,7 +518,7 @@ server is stopped.</p>
 &lt;EMPTY&gt;
 
 ### Server_SetOption_Response  {#Server_SetOption_Response data-text="Server_SetOption_Response"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=156)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=158)*
 
 
 
@@ -526,7 +526,7 @@ server is stopped.</p>
 &lt;EMPTY&gt;
 
 ### Server_SetParameter_Response  {#Server_SetParameter_Response data-text="Server_SetParameter_Response"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=171)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=173)*
 
 
 
@@ -534,7 +534,7 @@ server is stopped.</p>
 &lt;EMPTY&gt;
 
 ### Server_StartServing_Response  {#Server_StartServing_Response data-text="Server_StartServing_Response"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=109)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=111)*
 
 
 
@@ -984,7 +984,7 @@ Type: <code>uint8</code>
 ### ParameterName [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ParameterName}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=88)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=90)*
 
 <p>The name of the Parameter to be retrieved by Server.GetParameter().</p>
 
@@ -1035,21 +1035,8 @@ Type: <code>uint32</code>
 ### AddressPool  {#AddressPool data-text="AddressPool"}
 
 
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=22)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=35)*
 
-<p>The pool of addresses managed by a DHCP server and from which leases are supplied.</p>
-<p>The pool is valid iff all of the following are true:</p>
-<ol>
-<li>All fields are present.</li>
-<li>The stop address is larger than the start address.</li>
-<li>The prefix length is large enough to fit the full range of addresses.</li>
-</ol>
-<p>For example, a pool of 4 addresses with a 24 bit subnet mask could be specified:
-{
-prefix_length: 24,
-range_start: 192.168.1.2,
-range_stop: 192.168.1.5,
-} </p>
 
 
 
@@ -1070,8 +1057,8 @@ range_stop: 192.168.1.5,
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
             </td>
-            <td><p>The starting address, inclusive, of the range of addresses which the DHCP server
-will lease to clients.</p>
+            <td><p>The starting address, inclusive, of the range of addresses which the
+DHCP server will lease to clients.</p>
 
 </td>
         </tr><tr id="AddressPool.range_stop">
@@ -1080,8 +1067,8 @@ will lease to clients.</p>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
             </td>
-            <td><p>The ending address, inclusive, of the range of addresses which the server will
-lease to clients.</p>
+            <td><p>The ending address, inclusive, of the range of addresses which the
+server will lease to clients.</p>
 
 </td>
         </tr></table>
@@ -1089,9 +1076,8 @@ lease to clients.</p>
 ### LeaseLength  {#LeaseLength data-text="LeaseLength"}
 
 
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=34)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=46)*
 
-<p>The duration of leases offered by the server.</p>
 
 
 
@@ -1103,7 +1089,8 @@ lease to clients.</p>
             <td>
                 <code><a class='link' href='#Duration'>Duration</a></code>
             </td>
-            <td><p>The default lease length to be issued to clients. This field must have a value.</p>
+            <td><p>The default lease length to be issued to clients. This field must
+have a value.</p>
 
 </td>
         </tr><tr id="LeaseLength.max">
@@ -1112,9 +1099,9 @@ lease to clients.</p>
             <td>
                 <code><a class='link' href='#Duration'>Duration</a></code>
             </td>
-            <td><p>The maximum lease length value which the server will issue to clients who
-have requested a specific lease length. If omitted, the max lease length is
-equivalent to the default lease length.</p>
+            <td><p>The maximum lease length value which the server will issue to
+clients who have requested a specific lease length. If omitted, the
+max lease length is equivalent to the default lease length.</p>
 
 </td>
         </tr></table>
@@ -1122,9 +1109,8 @@ equivalent to the default lease length.</p>
 ### StaticAssignment  {#StaticAssignment data-text="StaticAssignment"}
 
 
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=44)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=67)*
 
-<p>A static IP address assignment for a host or device on the network managed by Server.</p>
 
 
 
@@ -1136,7 +1122,8 @@ equivalent to the default lease length.</p>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a></code>
             </td>
-            <td><p>The MAC address of the host or device which will have the static IP address assignment.</p>
+            <td><p>The MAC address of the host or device which will have the static IP
+address assignment.</p>
 
 </td>
         </tr><tr id="StaticAssignment.assigned_addr">
@@ -1145,7 +1132,8 @@ equivalent to the default lease length.</p>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
             </td>
-            <td><p>The IP address which the host or device will always be assigned by dhcpd.</p>
+            <td><p>The IP address which the host or device will always be assigned the
+server.</p>
 
 </td>
         </tr></table>
@@ -1797,7 +1785,7 @@ to the Rebinding state.</p>
         </tr></table>
 
 ### Parameter [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Parameter data-text="Parameter"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=52)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=10)*
 
 <p>The configurable server parameters.</p>
 
@@ -1817,9 +1805,26 @@ arbitrarily selected as a generous upper limit.</p>
             <td>
                 <code><a class='link' href='#AddressPool'>AddressPool</a></code>
             </td>
-            <td><p>The server's pool of managed addresses. Changing the address pool will not cancel existing
-leases because the DHCP protocol does not provide a mechanism for doing so. Administrators
-should take care when changing the address pool for a server with active leases.</p>
+            <td><p>The pool of addresses managed by a DHCP server and from which leases are
+supplied.</p>
+<p>The pool is valid iff all of the following are true:</p>
+<ol>
+<li>All fields are present.</li>
+<li>The stop address is larger than the start address.</li>
+<li>The prefix length is large enough to fit the full range of
+addresses.</li>
+</ol>
+<p>For example, a pool of 4 addresses with a 24 bit subnet mask could be
+specified as:
+{
+prefix_length: 24,
+range_start: 192.168.1.2,
+range_stop: 192.168.1.5,
+}</p>
+<p>Changing the address pool will not cancel existing leases because the
+DHCP protocol does not provide a mechanism for doing so. Administrators
+should take care when changing the address pool for a server with active
+leases.</p>
 
 </td>
         </tr><tr id="Parameter.lease">
@@ -1827,7 +1832,7 @@ should take care when changing the address pool for a server with active leases.
             <td>
                 <code><a class='link' href='#LeaseLength'>LeaseLength</a></code>
             </td>
-            <td><p>The duration of leases issued by dhcpd.</p>
+            <td><p>The duration of leases offered by the server.</p>
 
 </td>
         </tr><tr id="Parameter.permitted_macs">
@@ -1835,11 +1840,12 @@ should take care when changing the address pool for a server with active leases.
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a>&gt;[256]</code>
             </td>
-            <td><p>The client MAC addresses which the server will issue leases to. By default,
-the server will not have a permitted MAC list, in which case it will attempt to
-issue a lease to every client which requests one. If permitted_macs has a non-zero length
-then the server will only respond to lease requests from clients with a MAC in the list. The
-vector bound has been arbitrarily selected as a generous upper limit.</p>
+            <td><p>The client MAC addresses which the server will issue leases to. By
+default, the server will not have a permitted MAC list, in which case it
+will attempt to issue a lease to every client which requests one. If
+permitted_macs has a non-zero length then the server will only respond
+to lease requests from clients with  MAC in the list. The vector bound
+has been arbitrarily selected as a generous upper limit.</p>
 
 </td>
         </tr><tr id="Parameter.statically_assigned_addrs">
@@ -1847,10 +1853,11 @@ vector bound has been arbitrarily selected as a generous upper limit.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#StaticAssignment'>StaticAssignment</a>&gt;[256]</code>
             </td>
-            <td><p>Addresses statically assigned to specific hosts or devices. Typically, a network
-administrator will statically assign addresses to always-on network
-devices which should always have the same IP address, such as network printers. The vector
-bound has been arbitrarily selected as a generous upper limit.</p>
+            <td><p>Addresses statically assigned to specific hosts or devices. Typically, a
+network administrator will statically assign addresses to always-on
+network devices which should always have the same IP address, such as
+network printers. The vector bound has been arbitrarily selected as a
+generous upper limit.</p>
 
 </td>
         </tr><tr id="Parameter.arp_probe">
@@ -1858,9 +1865,9 @@ bound has been arbitrarily selected as a generous upper limit.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Enables server behavior where the server ARPs an IP address prior to issuing
-it in a lease. If the server receives a response, the server will mark the
-address as in-use and try again with a different address.</p>
+            <td><p>Enables server behavior where the server ARPs an IP address prior to
+issuing it in a lease. If the server receives a response, the server
+will mark the address as in-use and try again with a different address.</p>
 
 </td>
         </tr><tr id="Parameter.bound_device_names">
@@ -1870,17 +1877,17 @@ address as in-use and try again with a different address.</p>
             </td>
             <td><p>The names of the interface to which the server will listen. If this
 vector is empty, the server will listen on all interfaces and will
-process incoming DHCP messages regardless of the interface on which
-they arrive. If this vector is not empty, then the server will only
-listen for incoming DHCP messages on the named interfaces contained by
-this vector. The string and vectors bounds have been arbitrarily
-selected as generous upper limits.</p>
+process incoming DHCP messages regardless of the interface on which they
+arrive. If this vector is not empty, then the server will only listen
+for incoming DHCP messages on the named interfaces contained by this
+vector. The string and vectors bounds have been arbitrarily selected as
+generous upper limits.</p>
 
 </td>
         </tr></table>
 
 ### Server_ClearLeases_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_ClearLeases_Result data-text="Server_ClearLeases_Result"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=222)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=224)*
 
 
 
@@ -1902,7 +1909,7 @@ selected as generous upper limits.</p>
         </tr></table>
 
 ### Server_GetOption_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_GetOption_Result data-text="Server_GetOption_Result"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=133)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=135)*
 
 
 
@@ -1924,7 +1931,7 @@ selected as generous upper limits.</p>
         </tr></table>
 
 ### Server_GetParameter_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_GetParameter_Result data-text="Server_GetParameter_Result"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=144)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=146)*
 
 
 
@@ -1946,7 +1953,7 @@ selected as generous upper limits.</p>
         </tr></table>
 
 ### Server_ListOptions_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_ListOptions_Result data-text="Server_ListOptions_Result"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=182)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=184)*
 
 
 
@@ -1968,7 +1975,7 @@ selected as generous upper limits.</p>
         </tr></table>
 
 ### Server_ListParameters_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_ListParameters_Result data-text="Server_ListParameters_Result"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=195)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=197)*
 
 
 
@@ -1990,7 +1997,7 @@ selected as generous upper limits.</p>
         </tr></table>
 
 ### Server_ResetOptions_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_ResetOptions_Result data-text="Server_ResetOptions_Result"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=203)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=205)*
 
 
 
@@ -2012,7 +2019,7 @@ selected as generous upper limits.</p>
         </tr></table>
 
 ### Server_ResetParameters_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_ResetParameters_Result data-text="Server_ResetParameters_Result"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=214)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=216)*
 
 
 
@@ -2034,7 +2041,7 @@ selected as generous upper limits.</p>
         </tr></table>
 
 ### Server_SetOption_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_SetOption_Result data-text="Server_SetOption_Result"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=156)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=158)*
 
 
 
@@ -2056,7 +2063,7 @@ selected as generous upper limits.</p>
         </tr></table>
 
 ### Server_SetParameter_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_SetParameter_Result data-text="Server_SetParameter_Result"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=171)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=173)*
 
 
 
@@ -2078,7 +2085,7 @@ selected as generous upper limits.</p>
         </tr></table>
 
 ### Server_StartServing_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Server_StartServing_Result data-text="Server_StartServing_Result"}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=109)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcp/server.fidl;l=111)*
 
 
 

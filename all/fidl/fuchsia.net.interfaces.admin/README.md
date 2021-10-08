@@ -159,6 +159,52 @@ and enables updating address properties.</li>
 
 
 
+### Disable {#Control.Disable}
+
+<p>Disables the interface.</p>
+<ul>
+<li>response <code>did_disable</code> <code>true</code> iff the interface moved from enabled to
+disabled as a consequence of this call.</li>
+</ul>
+
+
+#### Request {#Control.Disable_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Control.Disable_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Control_Disable_Result'>Control_Disable_Result</a></code>
+            </td>
+        </tr></table>
+
+### Enable {#Control.Enable}
+
+<p>Enables the interface.</p>
+<ul>
+<li>response <code>did_enable</code> <code>true</code> iff the interface moved from disabled to
+enabled as a consequence of this call.</li>
+</ul>
+
+
+#### Request {#Control.Enable_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Control.Enable_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Control_Enable_Result'>Control_Enable_Result</a></code>
+            </td>
+        </tr></table>
+
 ### GetId {#Control.GetId}
 
 <p>Gets the interface identifier.</p>
@@ -188,8 +234,8 @@ and enables updating address properties.</li>
 <li>request <code>address</code> the address to remove.</li>
 </ul>
 <ul>
-<li>response <code>removed</code> <code>true</code> iff <code>address</code> was attached to the interface
-before this call completed.</li>
+<li>response <code>did_remove</code> <code>true</code> iff <code>address</code> was removed from the
+interface as a consequence of this call.</li>
 </ul>
 
 
@@ -215,7 +261,7 @@ before this call completed.</li>
         </tr></table>
 
 ## DeviceControl {#DeviceControl}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=99)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=121)*
 
 <p>Administrative control over an installed device on the network stack.</p>
 <p>An instance of <code>DeviceControl</code> maps to an instance of
@@ -271,7 +317,7 @@ interfaces created from it) no longer exists.</li>
 
 
 ## Installer {#Installer}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=66)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=88)*
 
 <p>Installs devices on the network stack.</p>
 
@@ -306,6 +352,42 @@ interfaces created from it) no longer exists.</li>
 
 ## **STRUCTS**
 
+### Control_Disable_Response  {#Control_Disable_Response data-text="Control_Disable_Response"}
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=78)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Control_Disable_Response.did_disable">
+            <td><code>did_disable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Control_Enable_Response  {#Control_Enable_Response data-text="Control_Enable_Response"}
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=67)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Control_Enable_Response.did_enable">
+            <td><code>did_enable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Control_RemoveAddress_Response  {#Control_RemoveAddress_Response data-text="Control_RemoveAddress_Response"}
 *Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=49)*
 
@@ -313,8 +395,8 @@ interfaces created from it) no longer exists.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Control_RemoveAddress_Response.removed">
-            <td><code>removed</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Control_RemoveAddress_Response.did_remove">
+            <td><code>did_remove</code></td>
             <td>
                 <code>bool</code>
             </td>
@@ -411,6 +493,38 @@ Type: <code>uint32</code>
             <td><code>5</code></td>
             <td><p>The address was removed from the interface by user action.</p>
 
+</td>
+        </tr></table>
+
+### Control_Disable_Error [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Control_Disable_Error}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=80)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Control_Disable_Error.RESERVED">
+            <td><code>RESERVED</code></td>
+            <td><code>0</code></td>
+            <td>
+</td>
+        </tr></table>
+
+### Control_Enable_Error [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Control_Enable_Error}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=69)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Control_Enable_Error.RESERVED">
+            <td><code>RESERVED</code></td>
+            <td><code>0</code></td>
+            <td>
 </td>
         </tr></table>
 
@@ -521,7 +635,7 @@ not expire.</p>
 ### Options  {#Options data-text="Options"}
 
 
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=107)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=129)*
 
 
 
@@ -553,6 +667,50 @@ not expire.</p>
 
 
 ## **UNIONS**
+
+### Control_Disable_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Control_Disable_Result data-text="Control_Disable_Result"}
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=78)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Control_Disable_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Control_Disable_Response'>Control_Disable_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Control_Disable_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Control_Disable_Error'>Control_Disable_Error</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### Control_Enable_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Control_Enable_Result data-text="Control_Enable_Result"}
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=67)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Control_Enable_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Control_Enable_Response'>Control_Enable_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Control_Enable_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Control_Enable_Error'>Control_Enable_Error</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
 
 ### Control_RemoveAddress_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Control_RemoveAddress_Result data-text="Control_RemoveAddress_Result"}
 *Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=49)*
