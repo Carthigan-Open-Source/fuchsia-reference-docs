@@ -1,9 +1,9 @@
 # fx zxdb
 
-Fuchsia native debugger
+Deprecated, please use "fx debug"
 
 ```none
-Usage: fx zxdb
+No help found. Try `fx zxdb -h`
 ```
 
-[zxdb source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/zxdb.fx)
+[zxdb source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/zxdb)

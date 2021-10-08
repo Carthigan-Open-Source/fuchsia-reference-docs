@@ -27,8 +27,6 @@ toc:
   path: /reference/tools/fx/cmd/syslog.md
 - title: "test"
   path: /reference/tools/fx/cmd/test.md
-- title: "zxdb"
-  path: /reference/tools/fx/cmd/zxdb.md
 - title: "bindc"
   path: /reference/tools/fx/cmd/bindc.md
 - title: "binutils"
@@ -89,3 +87,5 @@ toc:
   path: /reference/tools/fx/cmd/traceutil.md
 - title: "triage"
   path: /reference/tools/fx/cmd/triage.md
+- title: "zxdb"
+  path: /reference/tools/fx/cmd/zxdb.md
