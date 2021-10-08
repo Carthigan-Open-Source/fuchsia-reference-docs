@@ -71,7 +71,6 @@ Command | Category | Description
 [netboot](cmd/netboot.md) | [Software delivery](software_delivery) | run bootserver for netbooting
 [netboot-remote](cmd/netboot-remote.md) | [Other](other) | Remotely build, fetch and netboot
 [netls](cmd/netls.md) | [Device discovery](device_discovery) | list running fuchsia systems on the local network
-[new-sync-to](cmd/new-sync-to.md) | [Source tree](source_tree) | [EXPERIMENTAL] Sync the local Fuchsia source tree to a given state
 [ninja](cmd/ninja.md) | [Build](build) | directly run the build system. Don't use for regular workflows.
 [ninjatrace2json](cmd/ninjatrace2json.md) | [Build](build) | Collect Ninja trace information for analysis in chrome://tracing
 [node-names](cmd/node-names.md) | [Device management](device_management) | find other names for the same node
@@ -107,6 +106,7 @@ Command | Category | Description
 [ssh](cmd/ssh.md) | [Device management](device_management) | invoke ssh with the keys from $FUCHSIA\_BUILD\_DIR/ssh-keys
 [status](cmd/status.md) | [Other](other) | print relevant information about the developer setup
 [symbolize](cmd/symbolize.md) | [Run, inspect and debug](run_inspect_and_debug) | symbolize backtraces and program locations provided as input on stdin
+[sync-to](cmd/sync-to.md) | [Source tree](source_tree) | Sync the local Fuchsia source tree to a given state
 [syslog](cmd/syslog.md) | [Run, inspect and debug](run_inspect_and_debug) | DEPRECATED! [deprecated] alias for fx log
 [test](cmd/test.md) | [Run, inspect and debug](run_inspect_and_debug) | Entry point for all Fuchsia tests (host, target and end-to-end)
 [unset-device](cmd/unset-device.md) | [Device discovery](device_discovery) | unset the default device to interact with
@@ -116,7 +116,6 @@ Command | Category | Description
 [vdl](cmd/vdl.md) | [Other](other) | entry point to start/stop the Fuchsia emulator via fuchsia virtual device launcher
 [vendor](cmd/vendor.md) | [Other](other) | forward commands to vendor/\*/scripts/devshell
 [wait](cmd/wait.md) | [Device management](device_management) | wait for a shell to become available
-[zxdb](cmd/zxdb.md) | [Run, inspect and debug](run_inspect_and_debug) | Fuchsia native debugger
 
 ## Contrib subcommands
 
@@ -216,3 +215,4 @@ Command | Category | Description
 [wipe-partition-tables](cmd/wipe-partition-tables.md) | [Other](other) | run bootserver for wiping partition tables
 [zbi_json_to_d3js.py](cmd/zbi_json_to_d3js.py.md) | [Other](other) | 
 [zedmon](cmd/zedmon.md) | [Other](other) | run zedmon client
+[zxdb](cmd/zxdb.md) | [Run, inspect and debug](run_inspect_and_debug) | Deprecated, please use "fx debug"

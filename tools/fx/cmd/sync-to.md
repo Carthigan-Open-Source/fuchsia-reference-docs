@@ -1,12 +1,9 @@
-# fx new-sync-to
+# fx sync-to
 
-[EXPERIMENTAL] Sync the local Fuchsia source tree to a given state
+Sync the local Fuchsia source tree to a given state
 
 ```none
-usage: fx new-sync-to [-h|--help] <STATE>
-
-THIS COMMAND IS EXPERIMENTAL. It's recommended to use the internal `fx
-sync-to` command instead until this command reaches stability.
+usage: fx sync-to [-h|--help] <STATE>
 
 To reproduce builds at a given repo state, or bisect bugs among a series of
 checkins, this command synchronizes the local Fuchsia source tree to a given
@@ -50,26 +47,26 @@ Known limitations:
 Examples:
 
 # Sync to the source used by build https://ci.chromium.org/b/8835832080588336881
-fx new-sync-to 8835832080588336881
+fx sync-to 8835832080588336881
 
 # Sync to the source tagged as release 0.20210822.2.5:
-fx new-sync-to releases/0.20210822.2.5
+fx sync-to releases/0.20210822.2.5
 
 # Sync to the same tree updated in 2021-08-28T14:26:22-07:00 (this is
 # local to your local tree - to reproduce, look for timestamps in your
 # own .jiri_root/update_history directory):
-fx new-sync-to 2021-08-28T14:26:22-07:00
+fx sync-to 2021-08-28T14:26:22-07:00
 
 # Sync to integration commit 901ed5b
 # (https://fuchsia.googlesource.com/integration/+/901ed5bf7db253bb6feb4832ac1a752248e2361d):
-fx new-sync-to 901ed5b
+fx sync-to 901ed5b
 
 # Sync to release branch f1:
-fx new-sync-to refs/heads/releases/f1
+fx sync-to refs/heads/releases/f1
 
 # Restore your source to the top of the tree:
-fx new-sync-to reset
+fx sync-to reset
 
 ```
 
-[new-sync-to source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/new-sync-to)
+[sync-to source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/sync-to)
