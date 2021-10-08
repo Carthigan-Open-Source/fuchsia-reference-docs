@@ -244,7 +244,7 @@ Inherited properties include any fields defined in <code>EnvironmentDecl</code>.
 ### EventMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EventMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/events.fidl;l=7)*
+*Defined in [fuchsia.component.decl/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/events.fidl;l=10)*
 
 <p>Describes the consumption mode of an event.</p>
 
@@ -767,6 +767,36 @@ the framework's built-in capabilities declared in <code>internal.Config</code>.<
             </td>
             <td><p>The name of this event.
 Must be non-empty, unique among built-in capabilities.</p>
+
+</td>
+        </tr></table>
+
+### EventSubscription  {#EventSubscription data-text="EventSubscription"}
+
+
+*Defined in [fuchsia.component.decl/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/events.fidl;l=20)*
+
+<p>Indicates the event name to subscribe to with a given event mode.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="EventSubscription.event_name">
+            <td>1</td>
+            <td><code>event_name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="EventSubscription.mode">
+            <td>2</td>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#EventMode'>EventMode</a></code>
+            </td>
+            <td><p>The event mode with which to subscribe to the event names above.</p>
 
 </td>
         </tr></table>
@@ -1809,7 +1839,7 @@ This field is required.</p>
 ### UseDirectory  {#UseDirectory data-text="UseDirectory"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=77)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=80)*
 
 <p>Declares a directory used by a component, which was offered to it.</p>
 
@@ -1883,10 +1913,116 @@ dependency, the parent shuts down before the child.</p>
 </td>
         </tr></table>
 
+### UseEvent  {#UseEvent data-text="UseEvent"}
+
+
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=126)*
+
+<p>Declares an event used by a component, which was offered to it.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="UseEvent.source">
+            <td>1</td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>The provider of the event. Must be |realm| or |framework|.</p>
+
+</td>
+        </tr><tr id="UseEvent.source_name">
+            <td>2</td>
+            <td><code>source_name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>Name identifying the event which was presented to this component.</p>
+
+</td>
+        </tr><tr id="UseEvent.target_name">
+            <td>3</td>
+            <td><code>target_name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>The name which the component will use to refer to this event.</p>
+
+</td>
+        </tr><tr id="UseEvent.filter">
+            <td>4</td>
+            <td><code>filter</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
+            </td>
+            <td><p>Filter for the event. The structure of the filter depends on the event type. May be absent
+for some events.</p>
+
+</td>
+        </tr><tr id="UseEvent.mode">
+            <td>5</td>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#EventMode'>EventMode</a></code>
+            </td>
+            <td><p>The mode that the event can use.</p>
+
+</td>
+        </tr><tr id="UseEvent.dependency_type">
+            <td>6</td>
+            <td><code>dependency_type</code></td>
+            <td>
+                <code><a class='link' href='#DependencyType'>DependencyType</a></code>
+            </td>
+            <td><p>The dependency type this use represents.</p>
+<p>A component which offers a capability to a child from itself and uses a
+capability from the same child, must mark the dependency as <code>weak</code>.  A
+<code>weak</code> dependency implies that the capability may become unavailable at
+any point. Taking a strong dependency on a child's capability will
+cause this the child to shut down before its parent. When using a weak
+dependency, the parent shuts down before the child.</p>
+
+</td>
+        </tr></table>
+
+### UseEventStream  {#UseEventStream data-text="UseEventStream"}
+
+
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=155)*
+
+<p>Declares a static EventStream used by a component.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="UseEventStream.name">
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>The name of the event stream.</p>
+
+</td>
+        </tr><tr id="UseEventStream.subscriptions">
+            <td>2</td>
+            <td><code>subscriptions</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#EventSubscription'>EventSubscription</a>&gt;[100]</code>
+            </td>
+            <td><p>The set of events to which this EventStream is subscribed.
+Note: This vector must be non-empty.</p>
+
+</td>
+        </tr></table>
+
 ### UseProtocol  {#UseProtocol data-text="UseProtocol"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=50)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=53)*
 
 <p>Declares a protocol used by a component, which was offered to it.</p>
 <p>A protocol is a service with a single instance, provided by a single FIDL
@@ -1947,7 +2083,7 @@ dependency, the parent shuts down before the child.</p>
 ### UseService  {#UseService data-text="UseService"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=20)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=23)*
 
 <p>Declares a service used by a component, which was offered to it.</p>
 <p>To learn more about services, see:
@@ -2008,7 +2144,7 @@ dependency, the parent shuts down before the child.</p>
 ### UseStorage  {#UseStorage data-text="UseStorage"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=110)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=113)*
 
 <p>Declares storage used by a component, which was offered to it.</p>
 
@@ -2282,7 +2418,7 @@ component.</p>
         </tr></table>
 
 ### Use [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Use data-text="Use"}
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=9)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=10)*
 
 <p>Declares a capability used by a component, which was offered to it.</p>
 
@@ -2316,6 +2452,20 @@ component.</p>
             </td>
             <td>
 </td>
+        </tr><tr id="Use.event">
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='#UseEvent'>UseEvent</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Use.event_stream">
+            <td><code>event_stream</code></td>
+            <td>
+                <code><a class='link' href='#UseEventStream'>UseEventStream</a></code>
+            </td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -2341,6 +2491,16 @@ component.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td>
+</td>
+        </tr>
+    <tr id="MAX_NUM_EVENT_STREAM_SUBSCRIPTIONS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/events.fidl;l=7">MAX_NUM_EVENT_STREAM_SUBSCRIPTIONS</a></td>
+            <td>
+                    <code>100</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>The maximum number of EventSubscriptions in an EventStream.</p>
+
 </td>
         </tr>
     <tr id="MAX_PATH_LENGTH">
