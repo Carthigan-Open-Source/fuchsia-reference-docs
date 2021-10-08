@@ -44,7 +44,7 @@ any time.</p>
 
 
 ## Interface {#Interface}
-*Defined in [fuchsia.net.virtualization/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.virtualization/control.fidl;l=70)*
+*Defined in [fuchsia.net.virtualization/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.virtualization/control.fidl;l=72)*
 
 <p>Provides control over an interface.</p>
 <p>This protocol encodes the lifetime of the underlying interface in both
@@ -55,14 +55,10 @@ from the network it belongs to and detach the network device;</li>
 <li>if the server end is closed, the interface has been detached from
 the network it was attached to and destroyed.</li>
 </ul>
-<p>Terminated with the epitaph <code>ZX_ERR_WRONG_TYPE</code> if the device could not
-be added to the network due to incompatibility, e.g. if the network is
-bridged and the device does not support the same L2 protocol as other
-devices on the bridge.</p>
 
 
 ## Network {#Network}
-*Defined in [fuchsia.net.virtualization/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.virtualization/control.fidl;l=44)*
+*Defined in [fuchsia.net.virtualization/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.virtualization/control.fidl;l=47)*
 
 <p>Provides control over a network.</p>
 <p>This protocol encodes the lifetime of the underlying network in both
@@ -82,7 +78,11 @@ network itself have been destroyed.</li>
 <ul>
 <li>request <code>port_id</code> the netdevice port ID.</li>
 <li>request <code>device</code> the network device to be added.</li>
-<li>request <code>interface</code> provides control over the device.</li>
+<li>request <code>interface</code> provides control over the device. The protocol
+will be terminated with the epitaph <code>ZX_ERR_WRONG_TYPE</code> if the
+device could not be added to the network due to incompatibility,
+e.g. if the network is bridged and the device does not support
+the same L2 protocol as other devices on the bridge.</li>
 </ul>
 
 
@@ -121,7 +121,7 @@ network itself have been destroyed.</li>
 ### Bridged  {#Bridged data-text="Bridged"}
 
 
-*Defined in [fuchsia.net.virtualization/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.virtualization/control.fidl;l=29)*
+*Defined in [fuchsia.net.virtualization/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.virtualization/control.fidl;l=32)*
 
 
 
