@@ -234,8 +234,8 @@ enabled as a consequence of this call.</li>
 <li>request <code>address</code> the address to remove.</li>
 </ul>
 <ul>
-<li>response <code>removed</code> <code>true</code> iff <code>address</code> was attached to the interface
-before this call completed.</li>
+<li>response <code>did_remove</code> <code>true</code> iff <code>address</code> was removed from the
+interface as a consequence of this call.</li>
 </ul>
 
 
@@ -395,8 +395,8 @@ interfaces created from it) no longer exists.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Control_RemoveAddress_Response.removed">
-            <td><code>removed</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Control_RemoveAddress_Response.did_remove">
+            <td><code>did_remove</code></td>
             <td>
                 <code>bool</code>
             </td>
