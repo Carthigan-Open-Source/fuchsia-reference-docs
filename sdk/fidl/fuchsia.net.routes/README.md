@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## State {#State}
-*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=37)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=26)*
 
 <p>Provides access to the system's routing state.</p>
 
@@ -18,10 +18,10 @@
 
 <p>Resolves the route to a destination.</p>
 <ul>
-<li>request <code>destination</code> the IP address to resolve a route to. If the unspecified address
-(all zeroes) is provided, the default route will be returned. The variant of
-<code>destination</code> determines variant of <a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a> fields in the
-resolved route.</li>
+<li>request <code>destination</code> the IP address to resolve a route to. If the
+unspecified address (all zeroes) is provided, the default route will
+be returned. The variant of <code>destination</code> determines variant of
+<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a> fields in the resolved route.</li>
 </ul>
 <ul>
 <li>response <code>result</code> contains the resolved route to <code>destination</code>.</li>
@@ -57,7 +57,7 @@ resolved route.</li>
 ## **STRUCTS**
 
 ### State_Resolve_Response  {#State_Resolve_Response data-text="State_Resolve_Response"}
-*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=51)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=41)*
 
 
 
@@ -68,7 +68,11 @@ resolved route.</li>
             <td>
                 <code><a class='link' href='#Resolved'>Resolved</a></code>
             </td>
-            <td>
+            <td><p>A resolved route.</p>
+<p>Contains the information for the &quot;next-hop&quot; or immediate-destination
+that is the result of a route resolution. A resolved route is only
+meaningful in the context of a requested destination.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -107,8 +111,8 @@ resolved route.</li>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a></code>
             </td>
-            <td><p>The MAC address of the destination. Only set if the destination is on a link that requires a
-MAC address.</p>
+            <td><p>The MAC address of the destination. Only set if the destination is on a
+link that requires a MAC address.</p>
 
 </td>
         </tr><tr id="Destination.interface_id">
@@ -136,11 +140,8 @@ MAC address.</p>
 ## **UNIONS**
 
 ### Resolved [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Resolved data-text="Resolved"}
-*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=28)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=47)*
 
-<p>A resolved route.</p>
-<p>Contains the information for the &quot;next-hop&quot; or immediate-destination that is the result of a
-route resolution. A resolved route is only meaningful in the context of a requested destination.</p>
 
 
 <table>
@@ -157,13 +158,14 @@ route resolution. A resolved route is only meaningful in the context of a reques
             <td>
                 <code><a class='link' href='#Destination'>Destination</a></code>
             </td>
-            <td><p>The requested destination is reachable through a gateway, thus the next hop is the gateway.</p>
+            <td><p>The requested destination is reachable through a gateway, thus
+the next hop is the gateway.</p>
 
 </td>
         </tr></table>
 
 ### State_Resolve_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#State_Resolve_Result data-text="State_Resolve_Result"}
-*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=51)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=41)*
 
 
 

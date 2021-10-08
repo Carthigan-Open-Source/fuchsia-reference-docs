@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## State {#State}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=92)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=61)*
 
 <p>Network interface state inspection and observation.</p>
 
@@ -21,8 +21,9 @@
 they occur, which can then be retrieved via the pipelined protocol.</p>
 <ul>
 <li>request <code>options</code> specifies the behavior of the <a class='link' href='#Watcher'>Watcher</a>.</li>
-<li>request <code>watcher</code> grants access to a <a class='link' href='#Watcher'>Watcher</a>. Closed if the queue cannot be
-allocated or if the queue is full when the server attempts to enqueue an event.</li>
+<li>request <code>watcher</code> grants access to a <a class='link' href='#Watcher'>Watcher</a>. Closed if the queue
+cannot be allocated or if the queue is full when the server attempts
+to enqueue an event.</li>
 </ul>
 
 
@@ -44,7 +45,7 @@ allocated or if the queue is full when the server attempts to enqueue an event.<
 
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=109)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=83)*
 
 <p>Observer protocol for changes to network interfaces (addition, deletion, and
 interface property changes).</p>
@@ -54,8 +55,8 @@ interface property changes).</p>
 
 <p>Hanging get for an interface addition/deletion change.</p>
 <p>Clients should only have one call of this method at a time; a second
-call to this method while a call is already pending will cause
-the server end of the protocol to be closed.</p>
+call to this method while a call is already pending will cause the
+server end of the protocol to be closed.</p>
 <p>If there are N interfaces present at the time the server end of the
 protocol is initialized, then the first N invocations of this method
 will return <a class='link' href='#Event.existing'>Event.existing</a> followed by a single <a class='link' href='#Event.idle'>Event.idle</a>
@@ -94,7 +95,7 @@ if the property has changed.</li>
 ## **STRUCTS**
 
 ### Empty  {#Empty data-text="Empty"}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=17)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=18)*
 
 
 
@@ -110,9 +111,8 @@ if the property has changed.</li>
 ### Address  {#Address data-text="Address"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=50)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=26)*
 
-<p>An address and its properties.</p>
 
 
 
@@ -135,12 +135,12 @@ if the property has changed.</li>
             </td>
             <td><p>The time after which the address will no longer be valid.</p>
 <p>Its value must be greater than 0. A value of <code>ZX_TIME_INFINITE</code>
-indicates that the address will always be valid. The value is derived
-from the monotonic clock.</p>
-<p>As a <code>zx.time</code>, the value has <a href="https://fuchsia.dev/fuchsia-src/concepts/time/monotonic">monotonic clock
-semantics</a>,
-which implies that it has no meaning outside of the host on which it was
-generated and no meaning across host restarts.</p>
+indicates that the address will always be valid. The value is
+derived from the monotonic clock.</p>
+<p>As a <code>zx.time</code>, the value has
+<a href="https://fuchsia.dev/fuchsia-src/concepts/time/monotonic">monotonic clock semantics</a>,
+which implies that it has no meaning outside of the host on which it
+was generated and no meaning across host restarts.</p>
 
 </td>
         </tr></table>
@@ -148,7 +148,7 @@ generated and no meaning across host restarts.</p>
 ### Properties  {#Properties data-text="Properties"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=67)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=21)*
 
 <p>Properties of a network interface.</p>
 
@@ -225,9 +225,8 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 ### WatcherOptions  {#WatcherOptions data-text="WatcherOptions"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=88)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=76)*
 
-<p>Options for configuring the interface state watcher.</p>
 
 
 
@@ -240,9 +239,8 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 ## **UNIONS**
 
 ### DeviceClass [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DeviceClass data-text="DeviceClass"}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=40)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=44)*
 
-<p>An interface's device class.</p>
 
 
 <table>
@@ -265,9 +263,8 @@ even if the device is removed and subsequently re-added. Immutable.</p>
         </tr></table>
 
 ### Event [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Event data-text="Event"}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=20)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=108)*
 
-<p>An interface-state change event.</p>
 
 
 <table>
@@ -311,7 +308,8 @@ even if the device is removed and subsequently re-added. Immutable.</p>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
             </td>
-            <td><p>Sentinel value indicating no more <a class='link' href='#existing'>existing</a> events will be sent.</p>
+            <td><p>Sentinel value indicating no more <a class='link' href='#existing'>existing</a> events will be
+sent.</p>
 
 </td>
         </tr></table>
@@ -324,7 +322,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="INTERFACE_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=12">INTERFACE_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=13">INTERFACE_NAME_LENGTH</a></td>
             <td>
                     <code>15</code>
                 </td>
@@ -342,7 +340,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="name">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=15">name</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=16">name</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#INTERFACE_NAME_LENGTH'>INTERFACE_NAME_LENGTH</a></code>]</td>
             <td><p>An interface name as a sequence of bytes.</p>

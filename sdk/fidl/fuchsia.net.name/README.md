@@ -44,7 +44,7 @@ server end of the protocol to be closed.</p>
         </tr></table>
 
 ## Lookup {#Lookup}
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=73)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=36)*
 
 <p>Provides name and address resolution.</p>
 
@@ -78,7 +78,8 @@ server end of the protocol to be closed.</p>
 ### LookupIp {#Lookup.LookupIp}
 
 <p>Lookup a list of IP addresses by hostname.</p>
-<p>If <code>hostname</code> is an Internationalized Domain Name, it must be encoded as per RFC 3490.</p>
+<p>If <code>hostname</code> is an Internationalized Domain Name, it must be encoded as
+per RFC 3490.</p>
 
 
 #### Request {#Lookup.LookupIp_Request}
@@ -184,7 +185,7 @@ conditions above.</li>
 &lt;EMPTY&gt;
 
 ### Lookup_LookupHostname_Response  {#Lookup_LookupHostname_Response data-text="Lookup_LookupHostname_Response"}
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=86)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=76)*
 
 
 
@@ -202,7 +203,7 @@ conditions above.</li>
 </table>
 
 ### Lookup_LookupIp_Response  {#Lookup_LookupIp_Response data-text="Lookup_LookupIp_Response"}
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=80)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=64)*
 
 
 
@@ -226,7 +227,7 @@ conditions above.</li>
 ### LookupError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LookupError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=58)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=21)*
 
 <p>Lookup operation errors.</p>
 
@@ -249,8 +250,8 @@ network or DNS server may be unreachable.</p>
         </tr><tr id="LookupError.INVALID_ARGS">
             <td><code>INVALID_ARGS</code></td>
             <td><code>3</code></td>
-            <td><p>The lookup failed due to an invalid argument (for instance, the hostname was not encoded
-correctly, or was too long).</p>
+            <td><p>The lookup failed due to an invalid argument (for instance, the hostname
+was not encoded correctly, or was too long).</p>
 
 </td>
         </tr><tr id="LookupError.INTERNAL_ERROR">
@@ -268,9 +269,8 @@ correctly, or was too long).</p>
 ### DhcpDnsServerSource  {#DhcpDnsServerSource data-text="DhcpDnsServerSource"}
 
 
-*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=12)*
+*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=19)*
 
-<p>Extra information about DNS servers discovered through DHCPv4.</p>
 
 
 
@@ -290,9 +290,8 @@ correctly, or was too long).</p>
 ### Dhcpv6DnsServerSource  {#Dhcpv6DnsServerSource data-text="Dhcpv6DnsServerSource"}
 
 
-*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=24)*
+*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=29)*
 
-<p>Extra information about DNS servers discovered through DHCPv6.</p>
 
 
 
@@ -312,7 +311,7 @@ correctly, or was too long).</p>
 ### DnsServer  {#DnsServer data-text="DnsServer"}
 
 
-*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=43)*
+*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=9)*
 
 <p>A DNS server configuration.</p>
 
@@ -344,9 +343,8 @@ correctly, or was too long).</p>
 ### LookupIpOptions  {#LookupIpOptions data-text="LookupIpOptions"}
 
 
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=28)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=43)*
 
-<p>Lookup operation options.</p>
 
 
 
@@ -379,8 +377,9 @@ correctly, or was too long).</p>
                 <code>bool</code>
             </td>
             <td><p>Sort addresses in order of preference.</p>
-<p>It true, Addresses are sorted according to destination address selection described in <a href="https://tools.ietf.org/html/rfc6724#section-6">RFC
-6724 Section 6</a>.</p>
+<p>It true, Addresses are sorted according to destination address
+selection described in
+<a href="https://tools.ietf.org/html/rfc6724#section-6">RFC 6724 Section 6</a>.</p>
 <p>If not set, interpreted as false.</p>
 
 </td>
@@ -389,9 +388,8 @@ correctly, or was too long).</p>
 ### LookupResult  {#LookupResult data-text="LookupResult"}
 
 
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=49)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=65)*
 
-<p>The result of a lookup operation.</p>
 
 
 
@@ -404,8 +402,8 @@ correctly, or was too long).</p>
                 <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>&gt;</code>
             </td>
             <td><p>The IP addresses resulting from a lookup.</p>
-<p>If sorting was requested, <code>addresses</code> is sorted in order of preference, most preferred
-destination address first.</p>
+<p>If sorting was requested, <code>addresses</code> is sorted in order of
+preference, most preferred destination address first.</p>
 
 </td>
         </tr></table>
@@ -413,9 +411,8 @@ destination address first.</p>
 ### NdpDnsServerSource  {#NdpDnsServerSource data-text="NdpDnsServerSource"}
 
 
-*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=18)*
+*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=24)*
 
-<p>Extra information about DNS servers discovered through NDP.</p>
 
 
 
@@ -435,9 +432,8 @@ destination address first.</p>
 ### StaticDnsServerSource  {#StaticDnsServerSource data-text="StaticDnsServerSource"}
 
 
-*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=9)*
+*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=17)*
 
-<p>Extra information about statically set DNS servers.</p>
 
 
 
@@ -450,9 +446,8 @@ destination address first.</p>
 ## **UNIONS**
 
 ### DnsServerSource [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DnsServerSource data-text="DnsServerSource"}
-*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=30)*
+*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=14)*
 
-<p>The configuration source for a <a class='link' href='../fuchsia.net.name/'>fuchsia.net.name</a>/<a class='link' href='../fuchsia.net.name/#DnsServer'>DnsServer</a>.</p>
 
 
 <table>
@@ -514,7 +509,7 @@ destination address first.</p>
         </tr></table>
 
 ### Lookup_LookupHostname_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Lookup_LookupHostname_Result data-text="Lookup_LookupHostname_Result"}
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=86)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=76)*
 
 
 
@@ -536,7 +531,7 @@ destination address first.</p>
         </tr></table>
 
 ### Lookup_LookupIp_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Lookup_LookupIp_Result data-text="Lookup_LookupIp_Result"}
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=80)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=64)*
 
 
 
