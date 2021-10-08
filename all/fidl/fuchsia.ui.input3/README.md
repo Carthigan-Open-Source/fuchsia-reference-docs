@@ -331,6 +331,20 @@ Event sequence is as follows:</p>
             <td><p>Meaning of the key.</p>
 
 </td>
+        </tr><tr id="KeyEvent.repeat_sequence">
+            <td>6</td>
+            <td><code>repeat_sequence</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The sequence number of this <code>KeyEvent</code> in the sequence of autorepeated
+keys.</p>
+<p>Unset if this event has been generated in the immediate response to an
+input from the keyboard driver.  If the <code>KeyEvent</code> has been generated
+through the autorepeat mechanism, this property is set and is
+incremented by one for each successive generated key event.</p>
+
+</td>
         </tr></table>
 
 
