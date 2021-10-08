@@ -1069,33 +1069,6 @@ a component declaration. Optional.</p>
 
 &lt;EMPTY&gt;
 
-### Entry  {#Entry data-text="Entry"}
-*Defined in [fuchsia.sys2/object.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/object.fidl;l=29)*
-
-<p>A key/value pair in an <code>Object</code>.</p>
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Entry.key">
-            <td><code>key</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr><tr id="Entry.value">
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#Value'>Value</a>?</code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### EventSource_Subscribe_Response  {#EventSource_Subscribe_Response data-text="EventSource_Subscribe_Response"}
 *Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=311)*
 
@@ -1171,26 +1144,6 @@ a component declaration. Optional.</p>
 
 &lt;EMPTY&gt;
 
-### Object  {#Object data-text="Object"}
-*Defined in [fuchsia.sys2/object.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/object.fidl;l=24)*
-
-<p>An object is a sequence of key/value pairs.
-Keys must be unique and sorted in lexicographically increasing order.</p>
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Object.entries">
-            <td><code>entries</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Entry'>Entry</a>&gt;</code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### ParentRef  {#ParentRef data-text="ParentRef"}
 *Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=21)*
 
@@ -1264,25 +1217,6 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 &lt;EMPTY&gt;
-
-### Vector  {#Vector data-text="Vector"}
-*Defined in [fuchsia.sys2/object.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/object.fidl;l=18)*
-
-<p>A vector is a sequence of values.</p>
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Vector.values">
-            <td><code>values</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Value'>Value</a>&gt;</code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### WorkSchedulerControl_GetBatchPeriod_Response  {#WorkSchedulerControl_GetBatchPeriod_Response data-text="WorkSchedulerControl_GetBatchPeriod_Response"}
 *Defined in [fuchsia.sys2/work_scheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/work_scheduler.fidl;l=80)*
@@ -2021,7 +1955,7 @@ rights in order to run the resolved component.</p>
 ### ComponentDecl  {#ComponentDecl data-text="ComponentDecl"}
 
 
-*Defined in [fuchsia.sys2/component_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/component_decl.fidl;l=11)*
+*Defined in [fuchsia.sys2/component_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/component_decl.fidl;l=13)*
 
 <p>A component declaration.</p>
 <p>This information is typically encoded in the component manifest (.cm file)
@@ -2121,7 +2055,7 @@ runtime.</p>
             <td>9</td>
             <td><code>facets</code></td>
             <td>
-                <code><a class='link' href='#Object'>Object</a></code>
+                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
             </td>
             <td><p>Additional metadata about the component.</p>
 
@@ -5098,57 +5032,6 @@ number of nanoseconds since the system was powered on.</p>
             <td><code>event_stream</code></td>
             <td>
                 <code><a class='link' href='#UseEventStreamDecl'>UseEventStreamDecl</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
-### Value [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
-*Defined in [fuchsia.sys2/object.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/object.fidl;l=7)*
-
-<p>A value is a boolean, integer, float, string, vector, or object.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Value.bit">
-            <td><code>bit</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Value.inum">
-            <td><code>inum</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Value.fnum">
-            <td><code>fnum</code></td>
-            <td>
-                <code>float64</code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Value.str">
-            <td><code>str</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Value.vec">
-            <td><code>vec</code></td>
-            <td>
-                <code><a class='link' href='#Vector'>Vector</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Value.obj">
-            <td><code>obj</code></td>
-            <td>
-                <code><a class='link' href='#Object'>Object</a></code>
             </td>
             <td>
 </td>
