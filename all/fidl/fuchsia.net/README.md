@@ -174,6 +174,35 @@
         </tr>
 </table>
 
+### Ipv6AddressWithPrefix  {#Ipv6AddressWithPrefix data-text="Ipv6AddressWithPrefix"}
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=57)*
+
+<p>An IPv6 address with its subnet prefix length.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv6AddressWithPrefix.addr">
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='#Ipv6Address'>Ipv6Address</a></code>
+            </td>
+            <td><p>The IPv6 address.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="Ipv6AddressWithPrefix.prefix_len">
+            <td><code>prefix_len</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>The prefix length. Must be in the range [0, 128].</p>
+
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Ipv6SocketAddress  {#Ipv6SocketAddress data-text="Ipv6SocketAddress"}
 *Defined in [fuchsia.net/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/socket.fidl;l=23)*
 
@@ -219,7 +248,7 @@ interface identifier.</p>
 </table>
 
 ### MacAddress  {#MacAddress data-text="MacAddress"}
-*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=72)*
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=81)*
 
 <p>A MAC address used to identify a network interface on the data link layer within the network.</p>
 
@@ -444,7 +473,7 @@ destination address first.</p>
 ## **UNIONS**
 
 ### InterfaceAddress [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#InterfaceAddress data-text="InterfaceAddress"}
-*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=57)*
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=66)*
 
 <p>An address that can be assigned to a network interface.</p>
 

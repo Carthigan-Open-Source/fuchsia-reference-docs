@@ -1521,7 +1521,7 @@ file.</p>
         </tr></table>
 
 ## Tunnel {#Tunnel}
-*Defined in [fuchsia.developer.bridge/tunnel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tunnel.fidl;l=14)*
+*Defined in [fuchsia.developer.bridge/tunnel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tunnel.fidl;l=16)*
 
 
 
@@ -1558,6 +1558,42 @@ file.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Tunnel_ForwardPort_Result'>Tunnel_ForwardPort_Result</a></code>
+            </td>
+        </tr></table>
+
+### ReversePort {#Tunnel.ReversePort}
+
+<p>Forwards a TCP port on the target to the host address, from the host.</p>
+
+
+#### Request {#Tunnel.ReversePort_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>target</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+        </tr><tr>
+            <td><code>host_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a></code>
+            </td>
+        </tr><tr>
+            <td><code>target_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Tunnel.ReversePort_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Tunnel_ReversePort_Result'>Tunnel_ReversePort_Result</a></code>
             </td>
         </tr></table>
 
@@ -2004,7 +2040,15 @@ file.</p>
 &lt;EMPTY&gt;
 
 ### Tunnel_ForwardPort_Response  {#Tunnel_ForwardPort_Response data-text="Tunnel_ForwardPort_Response"}
-*Defined in [fuchsia.developer.bridge/tunnel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tunnel.fidl;l=20)*
+*Defined in [fuchsia.developer.bridge/tunnel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tunnel.fidl;l=22)*
+
+
+
+
+&lt;EMPTY&gt;
+
+### Tunnel_ReversePort_Response  {#Tunnel_ReversePort_Response data-text="Tunnel_ReversePort_Response"}
+*Defined in [fuchsia.developer.bridge/tunnel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tunnel.fidl;l=29)*
 
 
 
@@ -2578,6 +2622,12 @@ Type: <code>uint32</code>
             <td><code>COULD_NOT_LISTEN</code></td>
             <td><code>1</code></td>
             <td><p>Could not listen on the port from which we were attempting to forward.</p>
+
+</td>
+        </tr><tr id="TunnelError.TARGET_CONNECT_FAILED">
+            <td><code>TARGET_CONNECT_FAILED</code></td>
+            <td><code>2</code></td>
+            <td><p>Could not connect to the target to establish a tunnel.</p>
 
 </td>
         </tr></table>
@@ -3758,7 +3808,7 @@ for testing.</p>
         </tr></table>
 
 ### Tunnel_ForwardPort_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Tunnel_ForwardPort_Result data-text="Tunnel_ForwardPort_Result"}
-*Defined in [fuchsia.developer.bridge/tunnel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tunnel.fidl;l=20)*
+*Defined in [fuchsia.developer.bridge/tunnel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tunnel.fidl;l=22)*
 
 
 
@@ -3771,6 +3821,28 @@ for testing.</p>
             <td>
 </td>
         </tr><tr id="Tunnel_ForwardPort_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#TunnelError'>TunnelError</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### Tunnel_ReversePort_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Tunnel_ReversePort_Result data-text="Tunnel_ReversePort_Result"}
+*Defined in [fuchsia.developer.bridge/tunnel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tunnel.fidl;l=29)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Tunnel_ReversePort_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Tunnel_ReversePort_Response'>Tunnel_ReversePort_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Tunnel_ReversePort_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TunnelError'>TunnelError</a></code>

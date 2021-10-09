@@ -31,8 +31,34 @@
             </td>
         </tr></table>
 
+## ForwardCallback {#ForwardCallback}
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=88)*
+
+
+
+### Forward {#ForwardCallback.Forward}
+
+
+
+#### Request {#ForwardCallback.Forward_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>socket</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a></code>
+            </td>
+        </tr></table>
+
+
+
 ## RemoteControl {#RemoteControl}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=31)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=33)*
 
 
 
@@ -157,6 +183,36 @@
             </td>
         </tr></table>
 
+### ReverseTcp {#RemoteControl.ReverseTcp}
+
+
+
+#### Request {#RemoteControl.ReverseTcp_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a></code>
+            </td>
+        </tr><tr>
+            <td><code>client</code></td>
+            <td>
+                <code><a class='link' href='#ForwardCallback'>ForwardCallback</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#RemoteControl.ReverseTcp_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#RemoteControl_ReverseTcp_Result'>RemoteControl_ReverseTcp_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Select {#RemoteControl.Select}
 
 
@@ -277,7 +333,7 @@
 </table>
 
 ### RemoteControl_Connect_Response  {#RemoteControl_Connect_Response data-text="RemoteControl_Connect_Response"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=51)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=53)*
 
 
 
@@ -295,7 +351,7 @@
 </table>
 
 ### RemoteControl_ForwardTcp_Response  {#RemoteControl_ForwardTcp_Response data-text="RemoteControl_ForwardTcp_Response"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=76)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=78)*
 
 
 
@@ -303,7 +359,7 @@
 &lt;EMPTY&gt;
 
 ### RemoteControl_IdentifyHost_Response  {#RemoteControl_IdentifyHost_Response data-text="RemoteControl_IdentifyHost_Response"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=41)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=43)*
 
 
 
@@ -321,7 +377,15 @@
 </table>
 
 ### RemoteControl_OpenHub_Response  {#RemoteControl_OpenHub_Response data-text="RemoteControl_OpenHub_Response"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=39)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=41)*
+
+
+
+
+&lt;EMPTY&gt;
+
+### RemoteControl_ReverseTcp_Response  {#RemoteControl_ReverseTcp_Response data-text="RemoteControl_ReverseTcp_Response"}
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=85)*
 
 
 
@@ -329,7 +393,7 @@
 &lt;EMPTY&gt;
 
 ### RemoteControl_Select_Response  {#RemoteControl_Select_Response data-text="RemoteControl_Select_Response"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=57)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=59)*
 
 
 
@@ -567,6 +631,11 @@ Type: <code>uint32</code>
             <td><code>2</code></td>
             <td>
 </td>
+        </tr><tr id="TunnelError.CALLBACK_ERROR">
+            <td><code>CALLBACK_ERROR</code></td>
+            <td><code>3</code></td>
+            <td>
+</td>
         </tr></table>
 
 
@@ -770,7 +839,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RemoteControl_Connect_Result data-text="RemoteControl_Connect_Result"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=51)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=53)*
 
 
 
@@ -792,7 +861,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_ForwardTcp_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RemoteControl_ForwardTcp_Result data-text="RemoteControl_ForwardTcp_Result"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=76)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=78)*
 
 
 
@@ -814,7 +883,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_IdentifyHost_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RemoteControl_IdentifyHost_Result data-text="RemoteControl_IdentifyHost_Result"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=41)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=43)*
 
 
 
@@ -836,7 +905,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_OpenHub_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RemoteControl_OpenHub_Result data-text="RemoteControl_OpenHub_Result"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=39)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=41)*
 
 
 
@@ -857,8 +926,30 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### RemoteControl_ReverseTcp_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RemoteControl_ReverseTcp_Result data-text="RemoteControl_ReverseTcp_Result"}
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=85)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteControl_ReverseTcp_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RemoteControl_ReverseTcp_Response'>RemoteControl_ReverseTcp_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="RemoteControl_ReverseTcp_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#TunnelError'>TunnelError</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### RemoteControl_Select_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RemoteControl_Select_Result data-text="RemoteControl_Select_Result"}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=57)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=59)*
 
 
 
