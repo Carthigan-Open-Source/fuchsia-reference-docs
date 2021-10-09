@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Registry {#Registry}
-*Defined in [fuchsia.ui.observation.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation.test/test.fidl;l=16)*
+*Defined in [fuchsia.ui.observation.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.observation.test/test.fidl;l=17)*
 
 <p>*** ONLY FOR USE IN TESTS ***
 This is a sensitive protocol. It provides unlimited access to the global
